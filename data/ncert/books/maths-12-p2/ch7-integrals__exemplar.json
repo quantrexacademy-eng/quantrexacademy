@@ -411,7 +411,7 @@
       "options": [],
       "answer": "$\\dfrac{\\pi}{2\\sqrt{2}}$",
       "answerText": "$\\dfrac{\\pi}{2\\sqrt{2}}$",
-      "solution": "**Concept:** Use the substitution or identity that matches the integrand.\n\nPut $x=\\sin\\theta$. The integral becomes $\\int_0^{\\pi/2}\\dfrac{d\\theta}{1+\\sin^2\\theta}=\\dfrac{\\pi}{2\\sqrt{2}}$.\n\n**Final Answer:** $\\dfrac{\\pi}{2\\sqrt{2}}$"
+      "solution": "**Concept:** Put $x=\\sin\\theta$, so $dx=\\cos\\theta\\,d\\theta$ and $\\sqrt{1-x^2}=\\cos\\theta$.\n\nThe integral becomes $\\displaystyle\\int_0^{\\pi/2}\\dfrac{d\\theta}{1+\\sin^2\\theta}$. With $t=\\tan\\theta$ this is $\\displaystyle\\int_0^{\\infty}\\dfrac{dt}{1+2t^2}=\\dfrac{\\pi}{2\\sqrt{2}}$.\n\n**Final Answer:** $\\dfrac{\\pi}{2\\sqrt{2}}$"
     },
     {
       "id": "ex-7-35",
@@ -662,7 +662,7 @@
       "tag": "MCQ",
       "type": "single",
       "difficulty": "Medium",
-      "question": "The integral $\\displaystyle\\int e^x\\dfrac{1-x}{1+x^2}\\,dx$ is equal to",
+      "question": "The integral $\\displaystyle\\int e^x\\left(\\dfrac{1-x}{1+x^2}\\right)^2\\,dx$ is equal to",
       "options": [
         {
           "key": "a",
@@ -685,7 +685,7 @@
         "a"
       ],
       "answerText": "(A)",
-      "solution": "**Concept:** Use the substitution or identity that matches the integrand.\n\nDifferentiate $e^x/(1+x^2)$: the product rule gives $e^x(1-x)/(1+x^2)$. So the integral is $e^x/(1+x^2)+C$.\n\n**Final Answer:** (A)"
+      "solution": "**Concept:** Differentiate the option and compare it with the integrand.\n\n$$\\dfrac{d}{dx}\\left(\\dfrac{e^x}{1+x^2}\\right)=e^x\\dfrac{(1+x^2)-2x}{(1+x^2)^2}=e^x\\dfrac{(1-x)^2}{(1+x^2)^2}=e^x\\left(\\dfrac{1-x}{1+x^2}\\right)^2.$$\n\nSo the integral is $\\dfrac{e^x}{1+x^2}+C$.\n\n**Final Answer:** (A)"
     },
     {
       "id": "ex-7-52",
