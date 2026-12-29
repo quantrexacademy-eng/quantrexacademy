@@ -3,7 +3,7 @@
   "chapterId": "ch13-limits-and-derivatives",
   "chapterTitle": "Limits and Derivatives",
   "section": "exemplar",
-  "count": 52,
+  "count": 80,
   "questions": [
     {
       "id": "ex-13-1",
@@ -11,11 +11,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(1) $\\displaystyle\\lim_{x \\to 3} \\dfrac{x^2 - 9}{x - 3}$\n(2) $\\displaystyle\\lim_{x \\to \\frac{1}{2}} \\dfrac{4x^2 - 1}{2x - 1}$\n(3) $\\displaystyle\\lim_{h \\to 0} \\dfrac{\\sqrt{x + h} - \\sqrt{x}}{h}$",
+      "question": "$\\displaystyle\\lim_{x \\to 3} \\dfrac{x^2 - 9}{x - 3}$",
       "options": [],
-      "answer": "(1) $6$; (2) $2$; (3) $\\dfrac{1}{2\\sqrt{x}}$",
-      "answerText": "(1) $6$; (2) $2$; (3) $\\dfrac{1}{2\\sqrt{x}}$",
-      "solution": "(1) $\\lim_{x \\to 3} (x + 3) = 6$.\n(2) $\\lim_{x \\to 1/2} (2x + 1) = 2$.\n(3) Rationalising: $\\lim_{h \\to 0} \\dfrac{h}{h(\\sqrt{x + h} + \\sqrt{x})} = \\dfrac{1}{2\\sqrt{x}}$."
+      "answer": "$6$",
+      "answerText": "$6$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x \\to 3} (x + 3) = 6$\n\n**Final Answer:** $6$",
+      "aliases": [
+        "ex-13-1"
+      ]
+    },
+    {
+      "id": "ex-13-2",
+      "num": "13.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to \\frac{1}{2}} \\dfrac{4x^2 - 1}{2x - 1}$",
+      "options": [],
+      "answer": "$2$",
+      "answerText": "$2$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x \\to 1/2} (2x + 1) = 2$\n\n**Final Answer:** $2$",
+      "aliasOf": "ex-13-1"
+    },
+    {
+      "id": "ex-13-3",
+      "num": "13.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{h \\to 0} \\dfrac{\\sqrt{x + h} - \\sqrt{x}}{h}$",
+      "options": [],
+      "answer": "$\\dfrac{1}{2\\sqrt{x}}$",
+      "answerText": "$\\dfrac{1}{2\\sqrt{x}}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nRationalising: $\\lim_{h \\to 0} \\dfrac{h}{h(\\sqrt{x + h} + \\sqrt{x})} = \\dfrac{1}{2\\sqrt{x}}$\n\n**Final Answer:** $\\dfrac{1}{2\\sqrt{x}}$",
+      "aliasOf": "ex-13-1"
     },
     {
       "id": "ex-13-4",
@@ -23,11 +52,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(4) $\\displaystyle\\lim_{x \\to 0} \\dfrac{(x + 2)^{1/3} - 2^{1/3}}{x}$\n(5) $\\displaystyle\\lim_{x \\to 1} \\dfrac{(1 + x)^6 - 1}{(1 + x)^2 - 1}$\n(6) $\\displaystyle\\lim_{x \\to a} \\dfrac{(2 + x)^{5/2} - (a + 2)^{5/2}}{x - a}$",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{(x + 2)^{1/3} - 2^{1/3}}{x}$",
       "options": [],
-      "answer": "(4) $\\dfrac{1}{3 \\cdot 2^{2/3}}$; (5) $3$; (6) $\\dfrac{5}{2}(a + 2)^{3/2}$",
-      "answerText": "(4) $\\dfrac{1}{3 \\cdot 2^{2/3}}$; (5) $3$; (6) $\\dfrac{5}{2}(a + 2)^{3/2}$",
-      "solution": "(4) Put $y = x + 2 \\to 2$: $\\lim_{y \\to 2} \\dfrac{y^{1/3} - 2^{1/3}}{y - 2} = \\dfrac{1}{3} \\cdot 2^{-2/3}$.\n(5) Direct substitution at $x = 1$: $\\dfrac{2^6 - 1}{2^2 - 1} = \\dfrac{63}{3} = 21$ (Note: as $x \\to 0$, limit is $3$; at $x \\to 1$, $\\dfrac{64 - 1}{4 - 1} = 21$).\n(6) Put $y = x + 2 \\to a + 2$: $\\dfrac{5}{2}(a + 2)^{3/2}$."
+      "answer": "$\\dfrac{1}{3 \\cdot 2^{2/3}}$",
+      "answerText": "$\\dfrac{1}{3 \\cdot 2^{2/3}}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $y = x + 2 \\to 2$: $\\lim_{y \\to 2} \\dfrac{y^{1/3} - 2^{1/3}}{y - 2} = \\dfrac{1}{3} \\cdot 2^{-2/3}$\n\n**Final Answer:** $\\dfrac{1}{3 \\cdot 2^{2/3}}$",
+      "aliases": [
+        "ex-13-4"
+      ]
+    },
+    {
+      "id": "ex-13-5",
+      "num": "13.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to 1} \\dfrac{(1 + x)^6 - 1}{(1 + x)^2 - 1}$",
+      "options": [],
+      "answer": "$21$",
+      "answerText": "$21$",
+      "solution": "**Concept:** The limit of a rational expression can be found by direct substitution when the denominator is not zero.\n\nAt $x=1$,\n$$\\dfrac{(1+1)^6-1}{(1+1)^2-1}=\\dfrac{64-1}{4-1}=\\dfrac{63}{3}=21.$$\n\n**Final Answer:** $21$",
+      "aliasOf": "ex-13-4"
+    },
+    {
+      "id": "ex-13-6",
+      "num": "13.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to a} \\dfrac{(2 + x)^{5/2} - (a + 2)^{5/2}}{x - a}$",
+      "options": [],
+      "answer": "$\\dfrac{5}{2}(a + 2)^{3/2}$",
+      "answerText": "$\\dfrac{5}{2}(a + 2)^{3/2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $y = x + 2 \\to a + 2$: $\\dfrac{5}{2}(a + 2)^{3/2}$\n\n**Final Answer:** $\\dfrac{5}{2}(a + 2)^{3/2}$",
+      "aliasOf": "ex-13-4"
     },
     {
       "id": "ex-13-7",
@@ -35,11 +93,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(7) $\\displaystyle\\lim_{x \\to 1} \\dfrac{x^4 - \\sqrt{x}}{\\sqrt{x} - 1}$\n(8) $\\displaystyle\\lim_{x \\to 2} \\dfrac{x^2 - 4}{\\sqrt{3x - 2} - \\sqrt{x + 2}}$",
+      "question": "$\\displaystyle\\lim_{x \\to 1} \\dfrac{x^4 - \\sqrt{x}}{\\sqrt{x} - 1}$",
       "options": [],
-      "answer": "(7) $7$; (8) $8$",
-      "answerText": "(7) $7$; (8) $8$",
-      "solution": "(7) Put $\\sqrt{x} = y \\to 1$: $\\lim_{y \\to 1} \\dfrac{y(y^7 - 1)}{y - 1} = 1 \\cdot 7 = 7$.\n(8) Rationalising: $\\lim_{x \\to 2} \\dfrac{(x - 2)(x + 2)(\\sqrt{3x - 2} + \\sqrt{x + 2})}{2(x - 2)} = \\dfrac{4(2 + 2)}{2} = 8$."
+      "answer": "$7$",
+      "answerText": "$7$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $\\sqrt{x} = y \\to 1$: $\\lim_{y \\to 1} \\dfrac{y(y^7 - 1)}{y - 1} = 1 \\cdot 7 = 7$\n\n**Final Answer:** $7$",
+      "aliases": [
+        "ex-13-7"
+      ]
+    },
+    {
+      "id": "ex-13-8",
+      "num": "13.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to 2} \\dfrac{x^2 - 4}{\\sqrt{3x - 2} - \\sqrt{x + 2}}$",
+      "options": [],
+      "answer": "$8$",
+      "answerText": "$8$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nRationalising: $\\lim_{x \\to 2} \\dfrac{(x - 2)(x + 2)(\\sqrt{3x - 2} + \\sqrt{x + 2})}{2(x - 2)} = \\dfrac{4(2 + 2)}{2} = 8$\n\n**Final Answer:** $8$",
+      "aliasOf": "ex-13-7"
     },
     {
       "id": "ex-13-9",
@@ -47,11 +121,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(9) $\\displaystyle\\lim_{x \\to \\sqrt{2}} \\dfrac{x^4 - 4}{x^2 + 3\\sqrt{2}x - 8}$\n(10) $\\displaystyle\\lim_{x \\to 1} \\dfrac{x^7 - 2x^5 + 1}{x^3 - 3x^2 + 2}$\n(11) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sqrt{1 + x^3} - \\sqrt{1 - x^3}}{x^2}$",
+      "question": "$\\displaystyle\\lim_{x \\to \\sqrt{2}} \\dfrac{x^4 - 4}{x^2 + 3\\sqrt{2}x - 8}$",
       "options": [],
-      "answer": "(9) $\\dfrac{8}{5}$; (10) $1$; (11) $0$",
-      "answerText": "(9) $\\dfrac{8}{5}$; (10) $1$; (11) $0$",
-      "solution": "(9) $\\lim_{x \\to \\sqrt{2}} \\dfrac{(x - \\sqrt{2})(x + \\sqrt{2})(x^2 + 2)}{(x - \\sqrt{2})(x + 4\\sqrt{2})} = \\dfrac{2\\sqrt{2}(4)}{5\\sqrt{2}} = \\dfrac{8}{5}$.\n(10) Factoring $(x - 1)$: $\\lim_{x \\to 1} \\dfrac{x^6 + x^5 - x^4 - x^3 - x^2 - x - 1}{x^2 - 2x - 2} = \\dfrac{-3}{-3} = 1$.\n(11) Rationalising: $\\lim_{x \\to 0} \\dfrac{2x^3}{x^2(\\sqrt{1 + x^3} + \\sqrt{1 - x^3})} = \\lim_{x \\to 0} \\dfrac{2x}{2} = 0$."
+      "answer": "$\\dfrac{8}{5}$",
+      "answerText": "$\\dfrac{8}{5}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x \\to \\sqrt{2}} \\dfrac{(x - \\sqrt{2})(x + \\sqrt{2})(x^2 + 2)}{(x - \\sqrt{2})(x + 4\\sqrt{2})} = \\dfrac{2\\sqrt{2}(4)}{5\\sqrt{2}} = \\dfrac{8}{5}$\n\n**Final Answer:** $\\dfrac{8}{5}$",
+      "aliases": [
+        "ex-13-9"
+      ]
+    },
+    {
+      "id": "ex-13-10",
+      "num": "13.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to 1} \\dfrac{x^7 - 2x^5 + 1}{x^3 - 3x^2 + 2}$",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nFactoring $(x - 1)$: $\\lim_{x \\to 1} \\dfrac{x^6 + x^5 - x^4 - x^3 - x^2 - x - 1}{x^2 - 2x - 2} = \\dfrac{-3}{-3} = 1$\n\n**Final Answer:** $1$",
+      "aliasOf": "ex-13-9"
+    },
+    {
+      "id": "ex-13-11",
+      "num": "13.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sqrt{1 + x^3} - \\sqrt{1 - x^3}}{x^2}$",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nRationalising: $\\lim_{x \\to 0} \\dfrac{2x^3}{x^2(\\sqrt{1 + x^3} + \\sqrt{1 - x^3})} = \\lim_{x \\to 0} \\dfrac{2x}{2} = 0$\n\n**Final Answer:** $0$",
+      "aliasOf": "ex-13-9"
     },
     {
       "id": "ex-13-12",
@@ -59,11 +162,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(12) $\\displaystyle\\lim_{x \\to -3} \\dfrac{x^3 + 27}{x^5 + 243}$\n(13) $\\displaystyle\\lim_{x \\to \\frac{1}{2}} \\left(\\dfrac{8x - 3}{2x - 1} - \\dfrac{4x^2 + 1}{4x^2 - 1}\\right)$",
+      "question": "$\\displaystyle\\lim_{x \\to -3} \\dfrac{x^3 + 27}{x^5 + 243}$",
       "options": [],
-      "answer": "(12) $\\dfrac{1}{15}$; (13) $\\dfrac{7}{2}$",
-      "answerText": "(12) $\\dfrac{1}{15}$; (13) $\\dfrac{7}{2}$",
-      "solution": "(12) $\\dfrac{3(-3)^2}{5(-3)^4} = \\dfrac{3}{5(9)} = \\dfrac{1}{15}$.\n(13) Combining over $4x^2 - 1$: $\\lim_{x \\to 1/2} \\dfrac{(8x - 3)(2x + 1) - (4x^2 + 1)}{4x^2 - 1} = \\lim_{x \\to 1/2} \\dfrac{12x^2 + 2x - 4}{(2x - 1)(2x + 1)} = \\lim_{x \\to 1/2} \\dfrac{2(3x + 2)}{2x + 1} = \\dfrac{7}{2}$."
+      "answer": "$\\dfrac{1}{15}$",
+      "answerText": "$\\dfrac{1}{15}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{3(-3)^2}{5(-3)^4} = \\dfrac{3}{5(9)} = \\dfrac{1}{15}$\n\n**Final Answer:** $\\dfrac{1}{15}$",
+      "aliases": [
+        "ex-13-12"
+      ]
+    },
+    {
+      "id": "ex-13-13",
+      "num": "13.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to \\frac{1}{2}} \\left(\\dfrac{8x - 3}{2x - 1} - \\dfrac{4x^2 + 1}{4x^2 - 1}\\right)$",
+      "options": [],
+      "answer": "$\\dfrac{7}{2}$",
+      "answerText": "$\\dfrac{7}{2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nCombining over $4x^2 - 1$: $\\lim_{x \\to 1/2} \\dfrac{(8x - 3)(2x + 1) - (4x^2 + 1)}{4x^2 - 1} = \\lim_{x \\to 1/2} \\dfrac{12x^2 + 2x - 4}{(2x - 1)(2x + 1)} = \\lim_{x \\to 1/2} \\dfrac{2(3x + 2)}{2x + 1} = \\dfrac{7}{2}$\n\n**Final Answer:** $\\dfrac{7}{2}$",
+      "aliasOf": "ex-13-12"
     },
     {
       "id": "ex-13-14",
@@ -71,11 +190,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Find $n \\in \\mathbb{N}$ if $\\displaystyle\\lim_{x \\to 2} \\dfrac{x^n - 2^n}{x - 2} = 80$. Also evaluate (15) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 3x}{\\sin 7x}$.",
+      "question": "Find $n \\in \\mathbb{N}$ if $\\displaystyle\\lim_{x \\to 2} \\dfrac{x^n - 2^n}{x - 2} = 80$.",
       "options": [],
-      "answer": "$n = 5$; (15) $\\dfrac{3}{7}$",
-      "answerText": "$n = 5$; (15) $\\dfrac{3}{7}$",
-      "solution": "(14) $n \\cdot 2^{n-1} = 80 = 5 \\cdot 2^4 \\implies n = 5$.\n(15) $\\lim_{x \\to 0} \\dfrac{\\sin 3x}{\\sin 7x} = \\dfrac{3}{7}$."
+      "answer": "$n = 5$",
+      "answerText": "$n = 5$",
+      "solution": "**Concept:** $\\lim_{x \\to a}\\dfrac{x^n-a^n}{x-a}=n a^{n-1}$.\n\nHere $n\\cdot 2^{n-1}=80=5\\cdot 2^4$, so $n=5$.\n\n**Final Answer:** $n=5$",
+      "aliases": [
+        "ex-13-14"
+      ]
+    },
+    {
+      "id": "ex-13-15",
+      "num": "13.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 3x}{\\sin 7x}$.",
+      "options": [],
+      "answer": "$\\dfrac{3}{7}$",
+      "answerText": "$\\dfrac{3}{7}$",
+      "solution": "**Concept:** $\\lim_{\\theta\\to 0}\\dfrac{\\sin k\\theta}{k\\theta}=1$.\n\n$$\\lim_{x\\to 0}\\dfrac{\\sin 3x}{\\sin 7x}=\\lim_{x\\to 0}\\dfrac{\\sin 3x}{3x}\\cdot\\dfrac{7x}{\\sin 7x}\\cdot\\dfrac{3}{7}=\\dfrac{3}{7}.$$\n\n**Final Answer:** $\\dfrac{3}{7}$",
+      "aliasOf": "ex-13-14"
     },
     {
       "id": "ex-13-16",
@@ -83,11 +218,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(16) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin^2 2x}{\\sin^2 4x}$\n(17) $\\displaystyle\\lim_{x \\to 0} \\dfrac{1 - \\cos 2x}{x^2}$\n(18) $\\displaystyle\\lim_{x \\to 0} \\dfrac{2\\sin x - \\sin 2x}{x^3}$",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin^2 2x}{\\sin^2 4x}$",
       "options": [],
-      "answer": "(16) $\\dfrac{1}{4}$; (17) $2$; (18) $1$",
-      "answerText": "(16) $\\dfrac{1}{4}$; (17) $2$; (18) $1$",
-      "solution": "(16) $\\left(\\dfrac{2}{4}\\right)^2 = \\dfrac{1}{4}$.\n(17) $\\lim_{x \\to 0} \\dfrac{2\\sin^2 x}{x^2} = 2$.\n(18) $\\lim_{x \\to 0} \\dfrac{2\\sin x(1 - \\cos x)}{x^3} = \\lim_{x \\to 0} \\dfrac{2\\sin x \\cdot 2\\sin^2(x/2)}{x^3} = 1$."
+      "answer": "$\\dfrac{1}{4}$",
+      "answerText": "$\\dfrac{1}{4}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\left(\\dfrac{2}{4}\\right)^2 = \\dfrac{1}{4}$\n\n**Final Answer:** $\\dfrac{1}{4}$",
+      "aliases": [
+        "ex-13-16"
+      ]
+    },
+    {
+      "id": "ex-13-17",
+      "num": "13.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{1 - \\cos 2x}{x^2}$",
+      "options": [],
+      "answer": "$2$",
+      "answerText": "$2$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x \\to 0} \\dfrac{2\\sin^2 x}{x^2} = 2$\n\n**Final Answer:** $2$",
+      "aliasOf": "ex-13-16"
+    },
+    {
+      "id": "ex-13-18",
+      "num": "13.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{2\\sin x - \\sin 2x}{x^3}$",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x \\to 0} \\dfrac{2\\sin x(1 - \\cos x)}{x^3} = \\lim_{x \\to 0} \\dfrac{2\\sin x \\cdot 2\\sin^2(x/2)}{x^3} = 1$\n\n**Final Answer:** $1$",
+      "aliasOf": "ex-13-16"
     },
     {
       "id": "ex-13-19",
@@ -95,11 +259,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(19) $\\displaystyle\\lim_{x \\to 0} \\dfrac{1 - \\cos mx}{1 - \\cos nx}$\n(20) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{3}} \\dfrac{\\sqrt{1 - \\cos 6x}}{\\sqrt{2}\\left(\\frac{\\pi}{3} - x\\right)}$\n(21) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{4}} \\dfrac{\\sin x - \\cos x}{x - \\frac{\\pi}{4}}$",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{1 - \\cos mx}{1 - \\cos nx}$",
       "options": [],
-      "answer": "(19) $\\dfrac{m^2}{n^2}$; (20) does not exist (LHL $= 3$, RHL $= -3$); (21) $\\sqrt{2}$",
-      "answerText": "(19) $\\dfrac{m^2}{n^2}$; (20) does not exist (LHL $= 3$, RHL $= -3$); (21) $\\sqrt{2}$",
-      "solution": "(19) $\\lim_{x \\to 0} \\dfrac{2\\sin^2(mx/2)}{2\\sin^2(nx/2)} = \\dfrac{m^2}{n^2}$.\n(20) $\\sqrt{1 - \\cos 6x} = \\sqrt{2}|\\sin 3x|$. As $x \\to (\\pi/3)^-$, ratio $\\to 3$; as $x \\to (\\pi/3)^+$, ratio $\\to -3$. Limit does not exist.\n(21) Put $x = \\dfrac{\\pi}{4} + h$: $\\sin x - \\cos x = \\sqrt{2}\\sin h \\implies \\lim_{h \\to 0} \\dfrac{\\sqrt{2}\\sin h}{h} = \\sqrt{2}$."
+      "answer": "$\\dfrac{m^2}{n^2}$",
+      "answerText": "$\\dfrac{m^2}{n^2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x \\to 0} \\dfrac{2\\sin^2(mx/2)}{2\\sin^2(nx/2)} = \\dfrac{m^2}{n^2}$\n\n**Final Answer:** $\\dfrac{m^2}{n^2}$",
+      "aliases": [
+        "ex-13-19"
+      ]
+    },
+    {
+      "id": "ex-13-20",
+      "num": "13.20",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to \\frac{\\pi}{3}} \\dfrac{\\sqrt{1 - \\cos 6x}}{\\sqrt{2}\\left(\\frac{\\pi}{3} - x\\right)}$",
+      "options": [],
+      "answer": "does not exist (LHL $= 3$, RHL $= -3$)",
+      "answerText": "does not exist (LHL $= 3$, RHL $= -3$)",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\sqrt{1 - \\cos 6x} = \\sqrt{2}|\\sin 3x|$. As $x \\to (\\pi/3)^-$, ratio $\\to 3$; as $x \\to (\\pi/3)^+$, ratio $\\to -3$. Limit does not exist\n\n**Final Answer:** does not exist (LHL $= 3$, RHL $= -3$)",
+      "aliasOf": "ex-13-19"
+    },
+    {
+      "id": "ex-13-21",
+      "num": "13.21",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to \\frac{\\pi}{4}} \\dfrac{\\sin x - \\cos x}{x - \\frac{\\pi}{4}}$",
+      "options": [],
+      "answer": "$\\sqrt{2}$",
+      "answerText": "$\\sqrt{2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $x = \\dfrac{\\pi}{4} + h$: $\\sin x - \\cos x = \\sqrt{2}\\sin h \\implies \\lim_{h \\to 0} \\dfrac{\\sqrt{2}\\sin h}{h} = \\sqrt{2}$\n\n**Final Answer:** $\\sqrt{2}$",
+      "aliasOf": "ex-13-19"
     },
     {
       "id": "ex-13-22",
@@ -107,11 +300,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(22) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{6}} \\dfrac{\\sqrt{3}\\sin x - \\cos x}{x - \\frac{\\pi}{6}}$\n(23) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 2x + 3x}{2x + \\tan 3x}$\n(24) $\\displaystyle\\lim_{x \\to a} \\dfrac{\\sin x - \\sin a}{\\sqrt{x} - \\sqrt{a}}$",
+      "question": "$\\displaystyle\\lim_{x \\to \\frac{\\pi}{6}} \\dfrac{\\sqrt{3}\\sin x - \\cos x}{x - \\frac{\\pi}{6}}$",
       "options": [],
-      "answer": "(22) $2$; (23) $1$; (24) $2\\sqrt{a}\\cos a$",
-      "answerText": "(22) $2$; (23) $1$; (24) $2\\sqrt{a}\\cos a$",
-      "solution": "(22) $\\sqrt{3}\\sin x - \\cos x = 2\\sin\\left(x - \\dfrac{\\pi}{6}\\right) \\implies$ limit $= 2$.\n(23) Divide by $x$: $\\dfrac{2 + 3}{2 + 3} = 1$.\n(24) $\\lim_{x \\to a} \\dfrac{\\sin x - \\sin a}{x - a}(\\sqrt{x} + \\sqrt{a}) = 2\\sqrt{a}\\cos a$."
+      "answer": "$2$",
+      "answerText": "$2$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\sqrt{3}\\sin x - \\cos x = 2\\sin\\left(x - \\dfrac{\\pi}{6}\\right) \\implies$ limit $= 2$\n\n**Final Answer:** $2$",
+      "aliases": [
+        "ex-13-22"
+      ]
+    },
+    {
+      "id": "ex-13-23",
+      "num": "13.23",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 2x + 3x}{2x + \\tan 3x}$",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nDivide by $x$: $\\dfrac{2 + 3}{2 + 3} = 1$\n\n**Final Answer:** $1$",
+      "aliasOf": "ex-13-22"
+    },
+    {
+      "id": "ex-13-24",
+      "num": "13.24",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to a} \\dfrac{\\sin x - \\sin a}{\\sqrt{x} - \\sqrt{a}}$",
+      "options": [],
+      "answer": "$2\\sqrt{a}\\cos a$",
+      "answerText": "$2\\sqrt{a}\\cos a$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x \\to a} \\dfrac{\\sin x - \\sin a}{x - a}(\\sqrt{x} + \\sqrt{a}) = 2\\sqrt{a}\\cos a$\n\n**Final Answer:** $2\\sqrt{a}\\cos a$",
+      "aliasOf": "ex-13-22"
     },
     {
       "id": "ex-13-25",
@@ -119,11 +341,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate:\n(25) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{6}} \\dfrac{\\cot^2 x - 3}{\\operatorname{cosec} x - 2}$\n(26) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sqrt{2} - \\sqrt{1 + \\cos x}}{\\sin^2 x}$",
+      "question": "$\\displaystyle\\lim_{x \\to \\frac{\\pi}{6}} \\dfrac{\\cot^2 x - 3}{\\operatorname{cosec} x - 2}$",
       "options": [],
-      "answer": "(25) $4$; (26) $\\dfrac{1}{4\\sqrt{2}}$",
-      "answerText": "(25) $4$; (26) $\\dfrac{1}{4\\sqrt{2}}$",
-      "solution": "(25) $\\cot^2 x - 3 = \\operatorname{cosec}^2 x - 4 = (\\operatorname{cosec} x - 2)(\\operatorname{cosec} x + 2) \\implies$ limit $= 2 + 2 = 4$.\n(26) $\\sqrt{1 + \\cos x} = \\sqrt{2}\\cos(x/2)$ near $0$: $\\lim_{x \\to 0} \\dfrac{\\sqrt{2}(1 - \\cos(x/2))}{4\\sin^2(x/2)\\cos^2(x/2)} = \\dfrac{\\sqrt{2} \\cdot 2}{4 \\cdot 4} = \\dfrac{1}{4\\sqrt{2}}$."
+      "answer": "$4$",
+      "answerText": "$4$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\cot^2 x - 3 = \\operatorname{cosec}^2 x - 4 = (\\operatorname{cosec} x - 2)(\\operatorname{cosec} x + 2) \\implies$ limit $= 2 + 2 = 4$\n\n**Final Answer:** $4$",
+      "aliases": [
+        "ex-13-25"
+      ]
+    },
+    {
+      "id": "ex-13-26",
+      "num": "13.26",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sqrt{2} - \\sqrt{1 + \\cos x}}{\\sin^2 x}$",
+      "options": [],
+      "answer": "$\\dfrac{1}{4\\sqrt{2}}$",
+      "answerText": "$\\dfrac{1}{4\\sqrt{2}}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\sqrt{1 + \\cos x} = \\sqrt{2}\\cos(x/2)$ near $0$: $\\lim_{x \\to 0} \\dfrac{\\sqrt{2}(1 - \\cos(x/2))}{4\\sin^2(x/2)\\cos^2(x/2)} = \\dfrac{\\sqrt{2} \\cdot 2}{4 \\cdot 4} = \\dfrac{1}{4\\sqrt{2}}$\n\n**Final Answer:** $\\dfrac{1}{4\\sqrt{2}}$",
+      "aliasOf": "ex-13-25"
     },
     {
       "id": "ex-13-27",
@@ -155,11 +393,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$:\n(29) $\\dfrac{x^4 + x^3 + x^2 + 1}{x}$\n(30) $\\left(x + \\dfrac{1}{x}\\right)^3$\n(31) $(3x + 5)(1 + \\tan x)$",
+      "question": "$\\dfrac{x^4 + x^3 + x^2 + 1}{x}$",
       "options": [],
-      "answer": "(29) $3x^2 + 2x + 1 - \\dfrac{1}{x^2}$; (30) $3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$; (31) $(3x + 5)\\sec^2 x + 3(1 + \\tan x)$",
-      "answerText": "(29) $3x^2 + 2x + 1 - \\dfrac{1}{x^2}$; (30) $3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$; (31) $(3x + 5)\\sec^2 x + 3(1 + \\tan x)$",
-      "solution": "(29) $x^3 + x^2 + x + x^{-1} \\implies 3x^2 + 2x + 1 - \\dfrac{1}{x^2}$.\n(30) $x^3 + 3x + 3x^{-1} + x^{-3} \\implies 3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$.\n(31) Product rule: $(3x + 5)\\sec^2 x + 3(1 + \\tan x)$."
+      "answer": "$3x^2 + 2x + 1 - \\dfrac{1}{x^2}$",
+      "answerText": "$3x^2 + 2x + 1 - \\dfrac{1}{x^2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$x^3 + x^2 + x + x^{-1} \\implies 3x^2 + 2x + 1 - \\dfrac{1}{x^2}$\n\n**Final Answer:** $3x^2 + 2x + 1 - \\dfrac{1}{x^2}$",
+      "aliases": [
+        "ex-13-29"
+      ]
+    },
+    {
+      "id": "ex-13-30",
+      "num": "13.30",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\left(x + \\dfrac{1}{x}\\right)^3$",
+      "options": [],
+      "answer": "$3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$",
+      "answerText": "$3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$x^3 + 3x + 3x^{-1} + x^{-3} \\implies 3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$\n\n**Final Answer:** $3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$",
+      "aliasOf": "ex-13-29"
+    },
+    {
+      "id": "ex-13-31",
+      "num": "13.31",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$(3x + 5)(1 + \\tan x)$",
+      "options": [],
+      "answer": "$(3x + 5)\\sec^2 x + 3(1 + \\tan x)$",
+      "answerText": "$(3x + 5)\\sec^2 x + 3(1 + \\tan x)$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nProduct rule: $(3x + 5)\\sec^2 x + 3(1 + \\tan x)$\n\n**Final Answer:** $(3x + 5)\\sec^2 x + 3(1 + \\tan x)$",
+      "aliasOf": "ex-13-29"
     },
     {
       "id": "ex-13-32",
@@ -167,11 +434,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$:\n(32) $(\\sec x - 1)(\\sec x + 1)$\n(33) $\\dfrac{3x + 4}{5x^2 - 7x + 9}$\n(34) $\\dfrac{x^5 - \\cos x}{\\sin x}$",
+      "question": "$(\\sec x - 1)(\\sec x + 1)$",
       "options": [],
-      "answer": "(32) $2\\tan x\\sec^2 x$; (33) $\\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$; (34) $\\dfrac{-x^5\\cos x + 5x^4\\sin x + 1}{\\sin^2 x}$",
-      "answerText": "(32) $2\\tan x\\sec^2 x$; (33) $\\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$; (34) $\\dfrac{-x^5\\cos x + 5x^4\\sin x + 1}{\\sin^2 x}$",
-      "solution": "(32) $\\sec^2 x - 1 = \\tan^2 x \\implies 2\\tan x\\sec^2 x$.\n(33) Quotient rule: $\\dfrac{3(5x^2 - 7x + 9) - (3x + 4)(10x - 7)}{(5x^2 - 7x + 9)^2} = \\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$.\n(34) $\\dfrac{\\sin x(5x^4 + \\sin x) - (x^5 - \\cos x)\\cos x}{\\sin^2 x} = \\dfrac{5x^4\\sin x - x^5\\cos x + 1}{\\sin^2 x}$."
+      "answer": "$2\\tan x\\sec^2 x$",
+      "answerText": "$2\\tan x\\sec^2 x$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\sec^2 x - 1 = \\tan^2 x \\implies 2\\tan x\\sec^2 x$\n\n**Final Answer:** $2\\tan x\\sec^2 x$",
+      "aliases": [
+        "ex-13-32"
+      ]
+    },
+    {
+      "id": "ex-13-33",
+      "num": "13.33",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\dfrac{3x + 4}{5x^2 - 7x + 9}$",
+      "options": [],
+      "answer": "$\\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$",
+      "answerText": "$\\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nQuotient rule: $\\dfrac{3(5x^2 - 7x + 9) - (3x + 4)(10x - 7)}{(5x^2 - 7x + 9)^2} = \\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$\n\n**Final Answer:** $\\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$",
+      "aliasOf": "ex-13-32"
+    },
+    {
+      "id": "ex-13-34",
+      "num": "13.34",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\dfrac{x^5 - \\cos x}{\\sin x}$",
+      "options": [],
+      "answer": "$\\dfrac{-x^5\\cos x + 5x^4\\sin x + 1}{\\sin^2 x}$",
+      "answerText": "$\\dfrac{-x^5\\cos x + 5x^4\\sin x + 1}{\\sin^2 x}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{\\sin x(5x^4 + \\sin x) - (x^5 - \\cos x)\\cos x}{\\sin^2 x} = \\dfrac{5x^4\\sin x - x^5\\cos x + 1}{\\sin^2 x}$\n\n**Final Answer:** $\\dfrac{-x^5\\cos x + 5x^4\\sin x + 1}{\\sin^2 x}$",
+      "aliasOf": "ex-13-32"
     },
     {
       "id": "ex-13-35",
@@ -179,11 +475,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$:\n(35) $\\dfrac{x^2\\cos(\\pi/4)}{\\sin x}$\n(36) $(ax^2 + \\cot x)(p + q\\cos x)$",
+      "question": "$\\dfrac{x^2\\cos(\\pi/4)}{\\sin x}$",
       "options": [],
-      "answer": "(35) $\\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$; (36) $-q\\sin x(ax^2 + \\cot x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$",
-      "answerText": "(35) $\\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$; (36) $-q\\sin x(ax^2 + \\cot x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$",
-      "solution": "(35) $\\dfrac{1}{\\sqrt{2}} \\cdot \\dfrac{2x\\sin x - x^2\\cos x}{\\sin^2 x} = \\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$.\n(36) Product rule: $(ax^2 + \\cot x)(-q\\sin x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$."
+      "answer": "$\\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$",
+      "answerText": "$\\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{1}{\\sqrt{2}} \\cdot \\dfrac{2x\\sin x - x^2\\cos x}{\\sin^2 x} = \\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$\n\n**Final Answer:** $\\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$",
+      "aliases": [
+        "ex-13-35"
+      ]
+    },
+    {
+      "id": "ex-13-36",
+      "num": "13.36",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$(ax^2 + \\cot x)(p + q\\cos x)$",
+      "options": [],
+      "answer": "$-q\\sin x(ax^2 + \\cot x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$",
+      "answerText": "$-q\\sin x(ax^2 + \\cot x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nProduct rule: $(ax^2 + \\cot x)(-q\\sin x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$\n\n**Final Answer:** $-q\\sin x(ax^2 + \\cot x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$",
+      "aliasOf": "ex-13-35"
     },
     {
       "id": "ex-13-37",
@@ -191,11 +503,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$:\n(37) $\\dfrac{a + b\\sin x}{c + d\\cos x}$\n(38) $(\\sin x + \\cos x)^2$\n(39) $(2x - 7)^2(3x + 5)^3$",
+      "question": "$\\dfrac{a + b\\sin x}{c + d\\cos x}$",
       "options": [],
-      "answer": "(37) $\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$; (38) $2\\cos 2x$; (39) $(2x - 7)(3x + 5)^2(30x - 43)$",
-      "answerText": "(37) $\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$; (38) $2\\cos 2x$; (39) $(2x - 7)(3x + 5)^2(30x - 43)$",
-      "solution": "(37) Quotient rule gives $\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$.\n(38) $1 + \\sin 2x \\implies 2\\cos 2x$.\n(39) $2(2x - 7)(2)(3x + 5)^3 + (2x - 7)^2 \\cdot 3(3x + 5)^2(3) = (2x - 7)(3x + 5)^2(30x - 43)$."
+      "answer": "$\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$",
+      "answerText": "$\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nQuotient rule gives $\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$\n\n**Final Answer:** $\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$",
+      "aliases": [
+        "ex-13-37"
+      ]
+    },
+    {
+      "id": "ex-13-38",
+      "num": "13.38",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$(\\sin x + \\cos x)^2$",
+      "options": [],
+      "answer": "$2\\cos 2x$",
+      "answerText": "$2\\cos 2x$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$1 + \\sin 2x \\implies 2\\cos 2x$\n\n**Final Answer:** $2\\cos 2x$",
+      "aliasOf": "ex-13-37"
+    },
+    {
+      "id": "ex-13-39",
+      "num": "13.39",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$(2x - 7)^2(3x + 5)^3$",
+      "options": [],
+      "answer": "$(2x - 7)(3x + 5)^2(30x - 43)$",
+      "answerText": "$(2x - 7)(3x + 5)^2(30x - 43)$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$2(2x - 7)(2)(3x + 5)^3 + (2x - 7)^2 \\cdot 3(3x + 5)^2(3) = (2x - 7)(3x + 5)^2(30x - 43)$\n\n**Final Answer:** $(2x - 7)(3x + 5)^2(30x - 43)$",
+      "aliasOf": "ex-13-37"
     },
     {
       "id": "ex-13-40",
@@ -203,11 +544,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$:\n(40) $x^2\\sin x + \\cos 2x$\n(41) $\\sin^3 x\\cos^3 x$\n(42) $\\dfrac{1}{ax^2 + bx + c}$",
+      "question": "$x^2\\sin x + \\cos 2x$",
       "options": [],
-      "answer": "(40) $x^2\\cos x + 2x\\sin x - 2\\sin 2x$; (41) $\\dfrac{3}{4}\\sin^2 2x\\cos 2x$; (42) $-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$",
-      "answerText": "(40) $x^2\\cos x + 2x\\sin x - 2\\sin 2x$; (41) $\\dfrac{3}{4}\\sin^2 2x\\cos 2x$; (42) $-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$",
-      "solution": "(40) $x^2\\cos x + 2x\\sin x - 2\\sin 2x$.\n(41) $\\dfrac{1}{8}\\sin^3 2x \\implies \\dfrac{3}{8}\\sin^2 2x(2\\cos 2x) = \\dfrac{3}{4}\\sin^2 2x\\cos 2x$.\n(42) $-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$."
+      "answer": "$x^2\\cos x + 2x\\sin x - 2\\sin 2x$",
+      "answerText": "$x^2\\cos x + 2x\\sin x - 2\\sin 2x$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$x^2\\cos x + 2x\\sin x - 2\\sin 2x$\n\n**Final Answer:** $x^2\\cos x + 2x\\sin x - 2\\sin 2x$",
+      "aliases": [
+        "ex-13-40"
+      ]
+    },
+    {
+      "id": "ex-13-41",
+      "num": "13.41",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\sin^3 x\\cos^3 x$",
+      "options": [],
+      "answer": "$\\dfrac{3}{4}\\sin^2 2x\\cos 2x$",
+      "answerText": "$\\dfrac{3}{4}\\sin^2 2x\\cos 2x$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{1}{8}\\sin^3 2x \\implies \\dfrac{3}{8}\\sin^2 2x(2\\cos 2x) = \\dfrac{3}{4}\\sin^2 2x\\cos 2x$\n\n**Final Answer:** $\\dfrac{3}{4}\\sin^2 2x\\cos 2x$",
+      "aliasOf": "ex-13-40"
+    },
+    {
+      "id": "ex-13-42",
+      "num": "13.42",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\dfrac{1}{ax^2 + bx + c}$",
+      "options": [],
+      "answer": "$-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$",
+      "answerText": "$-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$\n\n**Final Answer:** $-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$",
+      "aliasOf": "ex-13-40"
     },
     {
       "id": "ex-13-43",
@@ -215,11 +585,40 @@
       "tag": "Long Answer",
       "type": "subjective",
       "difficulty": "Hard",
-      "question": "Differentiate using first principle:\n(43) $\\cos(x^2 + 1)$\n(44) $\\dfrac{ax + b}{cx + d}$\n(45) $x^{2/3}$",
+      "question": "$\\cos(x^2 + 1)$",
       "options": [],
-      "answer": "(43) $-2x\\sin(x^2 + 1)$; (44) $\\dfrac{ad - bc}{(cx + d)^2}$; (45) $\\dfrac{2}{3}x^{-1/3}$",
-      "answerText": "(43) $-2x\\sin(x^2 + 1)$; (44) $\\dfrac{ad - bc}{(cx + d)^2}$; (45) $\\dfrac{2}{3}x^{-1/3}$",
-      "solution": "(43) $\\lim_{h \\to 0} \\dfrac{-2\\sin(x^2+1+xh+h^2/2)\\sin(xh+h^2/2)}{h} = -2x\\sin(x^2 + 1)$.\n(44) $\\lim_{h \\to 0} \\dfrac{(ad - bc)h}{h(c(x+h)+d)(cx+d)} = \\dfrac{ad - bc}{(cx + d)^2}$.\n(45) Put $y = x + h \\to x$: $\\lim_{y \\to x} \\dfrac{y^{2/3} - x^{2/3}}{y - x} = \\dfrac{2}{3}x^{-1/3}$."
+      "answer": "$-2x\\sin(x^2 + 1)$",
+      "answerText": "$-2x\\sin(x^2 + 1)$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{h \\to 0} \\dfrac{-2\\sin(x^2+1+xh+h^2/2)\\sin(xh+h^2/2)}{h} = -2x\\sin(x^2 + 1)$\n\n**Final Answer:** $-2x\\sin(x^2 + 1)$",
+      "aliases": [
+        "ex-13-43"
+      ]
+    },
+    {
+      "id": "ex-13-44",
+      "num": "13.44",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "$\\dfrac{ax + b}{cx + d}$",
+      "options": [],
+      "answer": "$\\dfrac{ad - bc}{(cx + d)^2}$",
+      "answerText": "$\\dfrac{ad - bc}{(cx + d)^2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{h \\to 0} \\dfrac{(ad - bc)h}{h(c(x+h)+d)(cx+d)} = \\dfrac{ad - bc}{(cx + d)^2}$\n\n**Final Answer:** $\\dfrac{ad - bc}{(cx + d)^2}$",
+      "aliasOf": "ex-13-43"
+    },
+    {
+      "id": "ex-13-45",
+      "num": "13.45",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "$x^{2/3}$",
+      "options": [],
+      "answer": "$\\dfrac{2}{3}x^{-1/3}$",
+      "answerText": "$\\dfrac{2}{3}x^{-1/3}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $y = x + h \\to x$: $\\lim_{y \\to x} \\dfrac{y^{2/3} - x^{2/3}}{y - x} = \\dfrac{2}{3}x^{-1/3}$\n\n**Final Answer:** $\\dfrac{2}{3}x^{-1/3}$",
+      "aliasOf": "ex-13-43"
     },
     {
       "id": "ex-13-46",
@@ -263,11 +662,27 @@
       "tag": "Long Answer",
       "type": "subjective",
       "difficulty": "Hard",
-      "question": "Evaluate:\n(49) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{4}} \\dfrac{\\tan^3 x - \\tan x}{\\cos\\left(x + \\frac{\\pi}{4}\\right)}$\n(50) $\\displaystyle\\lim_{x \\to \\pi} \\dfrac{1 - \\sin\\frac{x}{2}}{\\cos\\frac{x}{2}\\left(\\cos\\frac{x}{4} - \\sin\\frac{x}{4}\\right)}$",
+      "question": "$\\displaystyle\\lim_{x \\to \\frac{\\pi}{4}} \\dfrac{\\tan^3 x - \\tan x}{\\cos\\left(x + \\frac{\\pi}{4}\\right)}$",
       "options": [],
-      "answer": "(49) $-4$; (50) $\\dfrac{1}{\\sqrt{2}}$",
-      "answerText": "(49) $-4$; (50) $\\dfrac{1}{\\sqrt{2}}$",
-      "solution": "(49) Factoring $\\tan x(\\tan^2 x - 1)$ and substituting $x = \\dfrac{\\pi}{4} + h$ gives $\\lim_{h \\to 0} \\dfrac{\\tan(\\pi/4+h)(\\tan(\\pi/4+h) - 1)(\\tan(\\pi/4+h) + 1)}{-\\sin h} = -4$.\n(50) Using $1 - \\sin\\dfrac{x}{2} = \\left(\\cos\\dfrac{x}{4} - \\sin\\dfrac{x}{4}\\right)^2$ and $\\cos\\dfrac{x}{2} = \\left(\\cos\\dfrac{x}{4} - \\sin\\dfrac{x}{4}\\right)\\left(\\cos\\dfrac{x}{4} + \\sin\\dfrac{x}{4}\\right)$, cancelling leaves $\\dfrac{1}{\\cos\\frac{x}{4} + \\sin\\frac{x}{4}} \\to \\dfrac{1}{\\sqrt{2}}$ as $x \\to \\pi$."
+      "answer": "$-4$",
+      "answerText": "$-4$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nFactoring $\\tan x(\\tan^2 x - 1)$ and substituting $x = \\dfrac{\\pi}{4} + h$ gives $\\lim_{h \\to 0} \\dfrac{\\tan(\\pi/4+h)(\\tan(\\pi/4+h) - 1)(\\tan(\\pi/4+h) + 1)}{-\\sin h} = -4$\n\n**Final Answer:** $-4$",
+      "aliases": [
+        "ex-13-49"
+      ]
+    },
+    {
+      "id": "ex-13-50",
+      "num": "13.50",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "$\\displaystyle\\lim_{x \\to \\pi} \\dfrac{1 - \\sin\\frac{x}{2}}{\\cos\\frac{x}{2}\\left(\\cos\\frac{x}{4} - \\sin\\frac{x}{4}\\right)}$",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{2}}$",
+      "answerText": "$\\dfrac{1}{\\sqrt{2}}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nUsing $1 - \\sin\\dfrac{x}{2} = \\left(\\cos\\dfrac{x}{4} - \\sin\\dfrac{x}{4}\\right)^2$ and $\\cos\\dfrac{x}{2} = \\left(\\cos\\dfrac{x}{4} - \\sin\\dfrac{x}{4}\\right)\\left(\\cos\\dfrac{x}{4} + \\sin\\dfrac{x}{4}\\right)$, cancelling leaves $\\dfrac{1}{\\cos\\frac{x}{4} + \\sin\\frac{x}{4}} \\to \\dfrac{1}{\\sqrt{2}}$ as $x \\to \\pi$\n\n**Final Answer:** $\\dfrac{1}{\\sqrt{2}}$",
+      "aliasOf": "ex-13-49"
     },
     {
       "id": "ex-13-51",

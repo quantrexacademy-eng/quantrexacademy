@@ -3,7 +3,7 @@
   "chapterId": "ch4-determinants",
   "chapterTitle": "Determinants",
   "section": "exemplar",
-  "count": 53,
+  "count": 58,
   "questions": [
     {
       "id": "ex-4-1",
@@ -11,11 +11,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate: (1) $\\begin{vmatrix} x^2 - x + 1 & x - 1 \\\\ x + 1 & x + 1 \\end{vmatrix}$ (2) $\\begin{vmatrix} a + x & y & z \\\\ x & a + y & z \\\\ x & y & a + z \\end{vmatrix}$.",
+      "question": "$\\begin{vmatrix} x^2 - x + 1 & x - 1 \\\\ x + 1 & x + 1 \\end{vmatrix}$",
       "options": [],
-      "answer": "(1) $x^3 - x^2 + 2$, (2) $a^2(a + x + y + z)$",
-      "answerText": "(1) $x^3 - x^2 + 2$, (2) $a^2(a + x + y + z)$",
-      "solution": "**(1)** $(x^2 - x + 1)(x + 1) - (x - 1)(x + 1) = x^3 - x^2 + 2$.\n\n**(2)** Apply $C_1 \\to C_1 + C_2 + C_3$ to factor out $(a + x + y + z)$, then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$:\n$$\\Delta = (a + x + y + z)\\begin{vmatrix} 1 & y & z \\\\ 0 & a & 0 \\\\ 0 & 0 & a \\end{vmatrix} = a^2(a + x + y + z)$$"
+      "answer": "$x^3 - x^2 + 2$,",
+      "answerText": "$x^3 - x^2 + 2$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$(x^2 - x + 1)(x + 1) - (x - 1)(x + 1) = x^3 - x^2 + 2$\n\n**Final Answer:** $x^3 - x^2 + 2$,",
+      "aliases": [
+        "ex-4-1"
+      ]
+    },
+    {
+      "id": "ex-4-2",
+      "num": "4.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\begin{vmatrix} a + x & y & z \\\\ x & a + y & z \\\\ x & y & a + z \\end{vmatrix}$",
+      "options": [],
+      "answer": "$a^2(a + x + y + z)$",
+      "answerText": "$a^2(a + x + y + z)$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nApply $C_1 \\to C_1 + C_2 + C_3$ to factor out $(a + x + y + z)$, then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$:\n$$\\Delta = (a + x + y + z)\\begin{vmatrix} 1 & y & z \\\\ 0 & a & 0 \\\\ 0 & 0 & a \\end{vmatrix} = a^2(a + x + y + z)$$\n\n**Final Answer:** $a^2(a + x + y + z)$",
+      "aliasOf": "ex-4-1"
     },
     {
       "id": "ex-4-3",
@@ -23,11 +39,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate: (3) $\\begin{vmatrix} 0 & xy^2 & xz^2 \\\\ x^2 y & 0 & yz^2 \\\\ x^2 z & zy^2 & 0 \\end{vmatrix}$ (4) $\\begin{vmatrix} 3x & -x+y & -x+z \\\\ x-y & 3y & z-y \\\\ x-z & y-z & 3z \\end{vmatrix}$.",
+      "question": "$\\begin{vmatrix} 0 & xy^2 & xz^2 \\\\ x^2 y & 0 & yz^2 \\\\ x^2 z & zy^2 & 0 \\end{vmatrix}$",
       "options": [],
-      "answer": "(3) $2x^3 y^3 z^3$, (4) $3(x+y+z)(xy+yz+zx)$",
-      "answerText": "(3) $2x^3 y^3 z^3$, (4) $3(x+y+z)(xy+yz+zx)$",
-      "solution": "**(3)** Factoring $x, y, z$ from rows and $x, y, z$ from columns gives $x^2 y^2 z^2 \\begin{vmatrix} 0 & y & z \\\\ x & 0 & z \\\\ x & y & 0 \\end{vmatrix} = 2x^3 y^3 z^3$.\n\n**(4)** Applying $C_1 \\to C_1 + C_2 + C_3$ factors out $(x + y + z)$; then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$ yields $3(x+y+z)(xy+yz+zx)$."
+      "answer": "$2x^3 y^3 z^3$,",
+      "answerText": "$2x^3 y^3 z^3$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nFactoring $x, y, z$ from rows and $x, y, z$ from columns gives $x^2 y^2 z^2 \\begin{vmatrix} 0 & y & z \\\\ x & 0 & z \\\\ x & y & 0 \\end{vmatrix} = 2x^3 y^3 z^3$\n\n**Final Answer:** $2x^3 y^3 z^3$,",
+      "aliases": [
+        "ex-4-3"
+      ]
+    },
+    {
+      "id": "ex-4-4",
+      "num": "4.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\begin{vmatrix} 3x & -x+y & -x+z \\\\ x-y & 3y & z-y \\\\ x-z & y-z & 3z \\end{vmatrix}$",
+      "options": [],
+      "answer": "$3(x+y+z)(xy+yz+zx)$",
+      "answerText": "$3(x+y+z)(xy+yz+zx)$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nApplying $C_1 \\to C_1 + C_2 + C_3$ factors out $(x + y + z)$; then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$ yields $3(x+y+z)(xy+yz+zx)$\n\n**Final Answer:** $3(x+y+z)(xy+yz+zx)$",
+      "aliasOf": "ex-4-3"
     },
     {
       "id": "ex-4-5",
@@ -35,11 +67,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Evaluate: (5) $\\begin{vmatrix} x+4 & x & x \\\\ x & x+4 & x \\\\ x & x & x+4 \\end{vmatrix}$ (6) $\\begin{vmatrix} a-b-c & 2a & 2a \\\\ 2b & b-c-a & 2b \\\\ 2c & 2c & c-a-b \\end{vmatrix}$.",
+      "question": "$\\begin{vmatrix} x+4 & x & x \\\\ x & x+4 & x \\\\ x & x & x+4 \\end{vmatrix}$",
       "options": [],
-      "answer": "(5) $16(3x + 4)$, (6) $(a + b + c)^3$",
-      "answerText": "(5) $16(3x + 4)$, (6) $(a + b + c)^3$",
-      "solution": "**(5)** $C_1 \\to C_1 + C_2 + C_3$ factors out $(3x + 4)$; then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$ gives $(3x + 4)\\cdot 4 \\cdot 4 = 16(3x + 4)$.\n\n**(6)** $R_1 \\to R_1 + R_2 + R_3$ factors out $(a + b + c)$; then $C_2 \\to C_2 - C_1$, $C_3 \\to C_3 - C_1$ gives $(a + b + c)(-(a+b+c))^2 = (a + b + c)^3$."
+      "answer": "$16(3x + 4)$,",
+      "answerText": "$16(3x + 4)$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$C_1 \\to C_1 + C_2 + C_3$ factors out $(3x + 4)$; then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$ gives $(3x + 4)\\cdot 4 \\cdot 4 = 16(3x + 4)$\n\n**Final Answer:** $16(3x + 4)$,",
+      "aliases": [
+        "ex-4-5"
+      ]
+    },
+    {
+      "id": "ex-4-6",
+      "num": "4.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\begin{vmatrix} a-b-c & 2a & 2a \\\\ 2b & b-c-a & 2b \\\\ 2c & 2c & c-a-b \\end{vmatrix}$",
+      "options": [],
+      "answer": "$(a + b + c)^3$",
+      "answerText": "$(a + b + c)^3$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$R_1 \\to R_1 + R_2 + R_3$ factors out $(a + b + c)$; then $C_2 \\to C_2 - C_1$, $C_3 \\to C_3 - C_1$ gives $(a + b + c)(-(a+b+c))^2 = (a + b + c)^3$\n\n**Final Answer:** $(a + b + c)^3$",
+      "aliasOf": "ex-4-5"
     },
     {
       "id": "ex-4-7",
@@ -47,11 +95,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Prove using properties of determinants: (7) $\\begin{vmatrix} y^2 z^2 & yz & y+z \\\\ z^2 x^2 & zx & z+x \\\\ x^2 y^2 & xy & x+y \\end{vmatrix} = 0$ (8) $\\begin{vmatrix} y+z & z & y \\\\ z & z+x & x \\\\ y & x & x+y \\end{vmatrix} = 4xyz$ (9) $\\begin{vmatrix} a^2+2a & 2a+1 & 1 \\\\ 2a+1 & a+2 & 1 \\\\ 3 & 3 & 1 \\end{vmatrix} = (a - 1)^3$.",
+      "question": "$\\begin{vmatrix} y^2 z^2 & yz & y+z \\\\ z^2 x^2 & zx & z+x \\\\ x^2 y^2 & xy & x+y \\end{vmatrix} = 0$",
       "options": [],
       "answer": "Proved.",
       "answerText": "Proved.",
-      "solution": "**(7)** Multiply $R_1, R_2, R_3$ by $x, y, z$ and divide outside by $xyz$; factor $xyz$ from $C_1$ and $C_2$. Then $C_1 \\to C_1 + C_3$ yields $(xy+yz+zx)$ in $C_1$ proportional to $C_2$ (all $1$s), so $\\Delta = 0$.\n\n**(8)** Applying $R_1 \\to R_1 - R_2 - R_3$ gives $\\begin{vmatrix} 0 & -2x & -2x \\\\ z & z+x & x \\\\ y & x & x+y \\end{vmatrix}$; expanding gives $4xyz$.\n\n**(9)** Apply $R_1 \\to R_1 - R_3$ and $R_2 \\to R_2 - R_3$:\n$$\\begin{vmatrix} (a-1)(a+3) & 2(a-1) & 0 \\\\ 2(a-1) & a-1 & 0 \\\\ 3 & 3 & 1 \\end{vmatrix} = (a-1)^2[(a+3) - 4] = (a - 1)^3$$"
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nMultiply $R_1, R_2, R_3$ by $x, y, z$ and divide outside by $xyz$; factor $xyz$ from $C_1$ and $C_2$. Then $C_1 \\to C_1 + C_3$ yields $(xy+yz+zx)$ in $C_1$ proportional to $C_2$ (all $1$s), so $\\Delta = 0$\n\n**Final Answer:** Proved.",
+      "aliases": [
+        "ex-4-7"
+      ]
+    },
+    {
+      "id": "ex-4-8",
+      "num": "4.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\begin{vmatrix} y+z & z & y \\\\ z & z+x & x \\\\ y & x & x+y \\end{vmatrix} = 4xyz$",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nApplying $R_1 \\to R_1 - R_2 - R_3$ gives $\\begin{vmatrix} 0 & -2x & -2x \\\\ z & z+x & x \\\\ y & x & x+y \\end{vmatrix}$; expanding gives $4xyz$\n\n**Final Answer:** Proved.",
+      "aliasOf": "ex-4-7"
+    },
+    {
+      "id": "ex-4-9",
+      "num": "4.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\begin{vmatrix} a^2+2a & 2a+1 & 1 \\\\ 2a+1 & a+2 & 1 \\\\ 3 & 3 & 1 \\end{vmatrix} = (a - 1)^3$",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nApply $R_1 \\to R_1 - R_3$ and $R_2 \\to R_2 - R_3$:\n$$\\begin{vmatrix} (a-1)(a+3) & 2(a-1) & 0 \\\\ 2(a-1) & a-1 & 0 \\\\ 3 & 3 & 1 \\end{vmatrix} = (a-1)^2[(a+3) - 4] = (a - 1)^3$$\n\n**Final Answer:** Proved.",
+      "aliasOf": "ex-4-7"
     },
     {
       "id": "ex-4-10",

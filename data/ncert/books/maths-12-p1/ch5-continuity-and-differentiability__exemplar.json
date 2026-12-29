@@ -3,7 +3,7 @@
   "chapterId": "ch5-continuity-and-differentiability",
   "chapterTitle": "Continuity and Differentiability",
   "section": "exemplar",
-  "count": 90,
+  "count": 106,
   "questions": [
     {
       "id": "ex-5-1",
@@ -23,11 +23,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Examine continuity: (2) $f(x) = \\begin{cases} 3x+5, & x \\ge 2 \\\\ x^2, & x < 2 \\end{cases}$ at $x = 2$; (3) $f(x) = \\begin{cases} \\frac{1-\\cos 2x}{x^2}, & x \\ne 0 \\\\ 5, & x = 0 \\end{cases}$ at $x = 0$.",
+      "question": "$f(x) = \\begin{cases} 3x+5, & x \\ge 2 \\\\ x^2, & x < 2 \\end{cases}$ at $x = 2$",
       "options": [],
-      "answer": "(2) Discontinuous at $x = 2$; (3) Discontinuous at $x = 0$.",
-      "answerText": "(2) Discontinuous at $x = 2$; (3) Discontinuous at $x = 0$.",
-      "solution": "**(2)** $\\text{LHL} = 4$, $\\text{RHL} = 11 \\ne 4 \\implies$ Discontinuous at $x = 2$.\n**(3)** $\\lim_{x\\to 0}\\dfrac{2\\sin^2 x}{x^2} = 2 \\ne 5 = f(0) \\implies$ Discontinuous at $x = 0$."
+      "answer": "Discontinuous at $x = 2$",
+      "answerText": "Discontinuous at $x = 2$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\text{LHL} = 4$, $\\text{RHL} = 11 \\ne 4 \\implies$ Discontinuous at $x = 2$\n\n**Final Answer:** Discontinuous at $x = 2$",
+      "aliases": [
+        "ex-5-2"
+      ]
+    },
+    {
+      "id": "ex-5-3",
+      "num": "5.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$f(x) = \\begin{cases} \\frac{1-\\cos 2x}{x^2}, & x \\ne 0 \\\\ 5, & x = 0 \\end{cases}$ at $x = 0$",
+      "options": [],
+      "answer": "Discontinuous at $x = 0$",
+      "answerText": "Discontinuous at $x = 0$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x\\to 0}\\dfrac{2\\sin^2 x}{x^2} = 2 \\ne 5 = f(0) \\implies$ Discontinuous at $x = 0$\n\n**Final Answer:** Discontinuous at $x = 0$",
+      "aliasOf": "ex-5-2"
     },
     {
       "id": "ex-5-4",
@@ -35,11 +51,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Examine continuity: (4) $f(x) = \\begin{cases} \\frac{2x^2-3x-2}{x-2}, & x \\ne 2 \\\\ 5, & x = 2 \\end{cases}$ at $x = 2$; (5) $f(x) = \\begin{cases} \\frac{|x-4|}{2(x-4)}, & x \\ne 4 \\\\ 0, & x = 4 \\end{cases}$ at $x = 4$.",
+      "question": "$f(x) = \\begin{cases} \\frac{2x^2-3x-2}{x-2}, & x \\ne 2 \\\\ 5, & x = 2 \\end{cases}$ at $x = 2$",
       "options": [],
-      "answer": "(4) Continuous at $x = 2$; (5) Discontinuous at $x = 4$.",
-      "answerText": "(4) Continuous at $x = 2$; (5) Discontinuous at $x = 4$.",
-      "solution": "**(4)** $\\lim_{x\\to 2}\\dfrac{(2x+1)(x-2)}{x-2} = 5 = f(2) \\implies$ Continuous at $x = 2$.\n**(5)** $\\text{LHL} = -\\dfrac{1}{2}$ and $\\text{RHL} = \\dfrac{1}{2} \\implies$ Discontinuous at $x = 4$."
+      "answer": "Continuous at $x = 2$",
+      "answerText": "Continuous at $x = 2$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\lim_{x\\to 2}\\dfrac{(2x+1)(x-2)}{x-2} = 5 = f(2) \\implies$ Continuous at $x = 2$\n\n**Final Answer:** Continuous at $x = 2$",
+      "aliases": [
+        "ex-5-4"
+      ]
+    },
+    {
+      "id": "ex-5-5",
+      "num": "5.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$f(x) = \\begin{cases} \\frac{|x-4|}{2(x-4)}, & x \\ne 4 \\\\ 0, & x = 4 \\end{cases}$ at $x = 4$",
+      "options": [],
+      "answer": "Discontinuous at $x = 4$",
+      "answerText": "Discontinuous at $x = 4$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\text{LHL} = -\\dfrac{1}{2}$ and $\\text{RHL} = \\dfrac{1}{2} \\implies$ Discontinuous at $x = 4$\n\n**Final Answer:** Discontinuous at $x = 4$",
+      "aliasOf": "ex-5-4"
     },
     {
       "id": "ex-5-6",
@@ -47,11 +79,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Examine continuity: (6) $f(x) = \\begin{cases} |x|\\cos\\frac{1}{x}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases}$ at $x = 0$; (7) $f(x) = \\begin{cases} |x-a|\\sin\\frac{1}{x-a}, & x \\ne a \\\\ 0, & x = a \\end{cases}$ at $x = a$.",
+      "question": "$f(x) = \\begin{cases} |x|\\cos\\frac{1}{x}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases}$ at $x = 0$",
       "options": [],
-      "answer": "(6) Continuous at $x = 0$; (7) Continuous at $x = a$.",
-      "answerText": "(6) Continuous at $x = 0$; (7) Continuous at $x = a$.",
-      "solution": "**(6)** Since $|\\cos(1/x)| \\le 1$, $\\lim_{x\\to 0} |x|\\cos\\dfrac{1}{x} = 0 = f(0) \\implies$ Continuous at $x = 0$.\n**(7)** Similarly $|\\sin\\frac{1}{x-a}| \\le 1 \\implies \\lim_{x\\to a}|x-a|\\sin\\dfrac{1}{x-a} = 0 = f(a) \\implies$ Continuous at $x = a$."
+      "answer": "Continuous at $x = 0$",
+      "answerText": "Continuous at $x = 0$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nSince $|\\cos(1/x)| \\le 1$, $\\lim_{x\\to 0} |x|\\cos\\dfrac{1}{x} = 0 = f(0) \\implies$ Continuous at $x = 0$\n\n**Final Answer:** Continuous at $x = 0$",
+      "aliases": [
+        "ex-5-6"
+      ]
+    },
+    {
+      "id": "ex-5-7",
+      "num": "5.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$f(x) = \\begin{cases} |x-a|\\sin\\frac{1}{x-a}, & x \\ne a \\\\ 0, & x = a \\end{cases}$ at $x = a$",
+      "options": [],
+      "answer": "Continuous at $x = a$",
+      "answerText": "Continuous at $x = a$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nSimilarly $|\\sin\\frac{1}{x-a}| \\le 1 \\implies \\lim_{x\\to a}|x-a|\\sin\\dfrac{1}{x-a} = 0 = f(a) \\implies$ Continuous at $x = a$\n\n**Final Answer:** Continuous at $x = a$",
+      "aliasOf": "ex-5-6"
     },
     {
       "id": "ex-5-8",
@@ -59,11 +107,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Examine continuity: (8) $f(x) = \\begin{cases} \\frac{e^{1/x}}{1+e^{1/x}}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases}$ at $x = 0$; (9) $f(x) = \\begin{cases} \\frac{x^2}{2}, & 0 \\le x \\le 1 \\\\ 2x^2 - 3x + \\frac{3}{2}, & 1 < x \\le 2 \\end{cases}$ at $x = 1$.",
+      "question": "$f(x) = \\begin{cases} \\frac{e^{1/x}}{1+e^{1/x}}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases}$ at $x = 0$",
       "options": [],
-      "answer": "(8) Discontinuous at $x = 0$; (9) Continuous at $x = 1$.",
-      "answerText": "(8) Discontinuous at $x = 0$; (9) Continuous at $x = 1$.",
-      "solution": "**(8)** $\\text{LHL} = 0$ while $\\text{RHL} = \\lim_{x\\to 0^+}\\dfrac{1}{e^{-1/x} + 1} = 1 \\ne 0 \\implies$ Discontinuous at $x = 0$.\n**(9)** $\\text{LHL} = \\dfrac{1}{2}$, $\\text{RHL} = 2 - 3 + \\dfrac{3}{2} = \\dfrac{1}{2} = f(1) \\implies$ Continuous at $x = 1$."
+      "answer": "Discontinuous at $x = 0$",
+      "answerText": "Discontinuous at $x = 0$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\text{LHL} = 0$ while $\\text{RHL} = \\lim_{x\\to 0^+}\\dfrac{1}{e^{-1/x} + 1} = 1 \\ne 0 \\implies$ Discontinuous at $x = 0$\n\n**Final Answer:** Discontinuous at $x = 0$",
+      "aliases": [
+        "ex-5-8"
+      ]
+    },
+    {
+      "id": "ex-5-9",
+      "num": "5.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$f(x) = \\begin{cases} \\frac{x^2}{2}, & 0 \\le x \\le 1 \\\\ 2x^2 - 3x + \\frac{3}{2}, & 1 < x \\le 2 \\end{cases}$ at $x = 1$",
+      "options": [],
+      "answer": "Continuous at $x = 1$",
+      "answerText": "Continuous at $x = 1$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\text{LHL} = \\dfrac{1}{2}$, $\\text{RHL} = 2 - 3 + \\dfrac{3}{2} = \\dfrac{1}{2} = f(1) \\implies$ Continuous at $x = 1$\n\n**Final Answer:** Continuous at $x = 1$",
+      "aliasOf": "ex-5-8"
     },
     {
       "id": "ex-5-10",
@@ -83,11 +147,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Find $k$ for continuity: (11) $f(x) = \\begin{cases} 3x - 8, & x \\le 5 \\\\ 2k, & x > 5 \\end{cases}$ at $x = 5$; (12) $f(x) = \\begin{cases} \\frac{2^{x+2} - 16}{4^x - 16}, & x \\ne 2 \\\\ k, & x = 2 \\end{cases}$ at $x = 2$.",
+      "question": "$f(x) = \\begin{cases} 3x - 8, & x \\le 5 \\\\ 2k, & x > 5 \\end{cases}$ at $x = 5$",
       "options": [],
-      "answer": "(11) $k = \\dfrac{7}{2}$; (12) $k = \\dfrac{1}{2}$",
-      "answerText": "(11) $k = \\dfrac{7}{2}$; (12) $k = \\dfrac{1}{2}$",
-      "solution": "**(11)** $3(5) - 8 = 2k \\implies 7 = 2k \\implies k = \\dfrac{7}{2}$.\n**(12)** Put $u = 2^x \\to 4$: $\\lim_{u\\to 4}\\dfrac{4(u - 4)}{(u - 4)(u + 4)} = \\dfrac{4}{8} = \\dfrac{1}{2} \\implies k = \\dfrac{1}{2}$."
+      "answer": "$k = \\dfrac{7}{2}$",
+      "answerText": "$k = \\dfrac{7}{2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$3(5) - 8 = 2k \\implies 7 = 2k \\implies k = \\dfrac{7}{2}$\n\n**Final Answer:** $k = \\dfrac{7}{2}$",
+      "aliases": [
+        "ex-5-11"
+      ]
+    },
+    {
+      "id": "ex-5-12",
+      "num": "5.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$f(x) = \\begin{cases} \\frac{2^{x+2} - 16}{4^x - 16}, & x \\ne 2 \\\\ k, & x = 2 \\end{cases}$ at $x = 2$",
+      "options": [],
+      "answer": "$k = \\dfrac{1}{2}$",
+      "answerText": "$k = \\dfrac{1}{2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $u = 2^x \\to 4$: $\\lim_{u\\to 4}\\dfrac{4(u - 4)}{(u - 4)(u + 4)} = \\dfrac{4}{8} = \\dfrac{1}{2} \\implies k = \\dfrac{1}{2}$\n\n**Final Answer:** $k = \\dfrac{1}{2}$",
+      "aliasOf": "ex-5-11"
     },
     {
       "id": "ex-5-13",
@@ -239,11 +319,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$: (25) $2^{\\cos^2 x}$ (26) $\\dfrac{8^x}{x^8}$ (27) $\\log(x + \\sqrt{x^2 + a})$.",
+      "question": "$2^{\\cos^2 x}$",
       "options": [],
-      "answer": "(25) $-(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$, (26) $\\dfrac{8^x(x\\log 8 - 8)}{x^9}$, (27) $\\dfrac{1}{\\sqrt{x^2 + a}}$",
-      "answerText": "(25) $-(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$, (26) $\\dfrac{8^x(x\\log 8 - 8)}{x^9}$, (27) $\\dfrac{1}{\\sqrt{x^2 + a}}$",
-      "solution": "**(25)** $2^{\\cos^2 x}(\\log 2)(-2\\cos x\\sin x) = -(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$.\n**(26)** $\\dfrac{8^x\\log 8\\cdot x^8 - 8^x\\cdot 8x^7}{x^{16}} = \\dfrac{8^x(x\\log 8 - 8)}{x^9}$.\n**(27)** $\\dfrac{1}{x + \\sqrt{x^2+a}}\\left(1 + \\dfrac{x}{\\sqrt{x^2+a}}\\right) = \\dfrac{1}{\\sqrt{x^2 + a}}$."
+      "answer": "$-(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$,",
+      "answerText": "$-(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$2^{\\cos^2 x}(\\log 2)(-2\\cos x\\sin x) = -(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$\n\n**Final Answer:** $-(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$,",
+      "aliases": [
+        "ex-5-25"
+      ]
+    },
+    {
+      "id": "ex-5-26",
+      "num": "5.26",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\dfrac{8^x}{x^8}$",
+      "options": [],
+      "answer": "$\\dfrac{8^x(x\\log 8 - 8)}{x^9}$,",
+      "answerText": "$\\dfrac{8^x(x\\log 8 - 8)}{x^9}$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{8^x\\log 8\\cdot x^8 - 8^x\\cdot 8x^7}{x^{16}} = \\dfrac{8^x(x\\log 8 - 8)}{x^9}$\n\n**Final Answer:** $\\dfrac{8^x(x\\log 8 - 8)}{x^9}$,",
+      "aliasOf": "ex-5-25"
+    },
+    {
+      "id": "ex-5-27",
+      "num": "5.27",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\log(x + \\sqrt{x^2 + a})$",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{x^2 + a}}$",
+      "answerText": "$\\dfrac{1}{\\sqrt{x^2 + a}}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{1}{x + \\sqrt{x^2+a}}\\left(1 + \\dfrac{x}{\\sqrt{x^2+a}}\\right) = \\dfrac{1}{\\sqrt{x^2 + a}}$\n\n**Final Answer:** $\\dfrac{1}{\\sqrt{x^2 + a}}$",
+      "aliasOf": "ex-5-25"
     },
     {
       "id": "ex-5-28",
@@ -251,11 +360,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$: (28) $\\log[\\log(\\log x^5)]$ (29) $\\sin\\sqrt{x} + \\cos^2\\sqrt{x}$ (30) $\\sin^n(ax^2 + bx + c)$.",
+      "question": "$\\log[\\log(\\log x^5)]$",
       "options": [],
-      "answer": "(28) $\\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$, (29) $\\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$, (30) $n(2ax+b)\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)$",
-      "answerText": "(28) $\\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$, (29) $\\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$, (30) $n(2ax+b)\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)$",
-      "solution": "**(28)** By chain rule: $\\dfrac{1}{\\log(\\log x^5)}\\cdot\\dfrac{1}{\\log x^5}\\cdot\\dfrac{5x^4}{x^5} = \\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$.\n**(29)** $\\dfrac{\\cos\\sqrt{x}}{2\\sqrt{x}} + 2\\cos\\sqrt{x}(-\\sin\\sqrt{x})\\dfrac{1}{2\\sqrt{x}} = \\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$.\n**(30)** $n\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)(2ax + b)$."
+      "answer": "$\\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$,",
+      "answerText": "$\\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nBy chain rule: $\\dfrac{1}{\\log(\\log x^5)}\\cdot\\dfrac{1}{\\log x^5}\\cdot\\dfrac{5x^4}{x^5} = \\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$\n\n**Final Answer:** $\\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$,",
+      "aliases": [
+        "ex-5-28"
+      ]
+    },
+    {
+      "id": "ex-5-29",
+      "num": "5.29",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\sin\\sqrt{x} + \\cos^2\\sqrt{x}$",
+      "options": [],
+      "answer": "$\\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$,",
+      "answerText": "$\\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{\\cos\\sqrt{x}}{2\\sqrt{x}} + 2\\cos\\sqrt{x}(-\\sin\\sqrt{x})\\dfrac{1}{2\\sqrt{x}} = \\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$\n\n**Final Answer:** $\\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$,",
+      "aliasOf": "ex-5-28"
+    },
+    {
+      "id": "ex-5-30",
+      "num": "5.30",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\sin^n(ax^2 + bx + c)$",
+      "options": [],
+      "answer": "$n(2ax+b)\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)$",
+      "answerText": "$n(2ax+b)\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$n\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)(2ax + b)$\n\n**Final Answer:** $n(2ax+b)\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)$",
+      "aliasOf": "ex-5-28"
     },
     {
       "id": "ex-5-31",
@@ -263,11 +401,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$: (31) $\\cos(\\tan\\sqrt{x + 1})$ (32) $\\sin x^2 + \\sin^2 x + \\sin^2(x^2)$ (33) $\\sin^{-1}\\dfrac{1}{\\sqrt{x + 1}}$.",
+      "question": "$\\cos(\\tan\\sqrt{x + 1})$",
       "options": [],
-      "answer": "(31) $-\\dfrac{\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}}{2\\sqrt{x+1}}$, (32) $2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$, (33) $-\\dfrac{1}{2(x+1)\\sqrt{x}}$",
-      "answerText": "(31) $-\\dfrac{\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}}{2\\sqrt{x+1}}$, (32) $2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$, (33) $-\\dfrac{1}{2(x+1)\\sqrt{x}}$",
-      "solution": "**(31)** $-\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}\\cdot\\dfrac{1}{2\\sqrt{x+1}}$.\n**(32)** $2x\\cos x^2 + 2\\sin x\\cos x + 2\\sin(x^2)\\cos(x^2)\\cdot 2x = 2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$.\n**(33)** Put $\\sqrt{x} = \\cot\\theta$: $y = \\sin^{-1}(\\sin\\theta) = \\cot^{-1}\\sqrt{x} \\implies y' = -\\dfrac{1}{2(x+1)\\sqrt{x}}$."
+      "answer": "$-\\dfrac{\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}}{2\\sqrt{x+1}}$,",
+      "answerText": "$-\\dfrac{\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}}{2\\sqrt{x+1}}$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$-\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}\\cdot\\dfrac{1}{2\\sqrt{x+1}}$\n\n**Final Answer:** $-\\dfrac{\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}}{2\\sqrt{x+1}}$,",
+      "aliases": [
+        "ex-5-31"
+      ]
+    },
+    {
+      "id": "ex-5-32",
+      "num": "5.32",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\sin x^2 + \\sin^2 x + \\sin^2(x^2)$",
+      "options": [],
+      "answer": "$2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$,",
+      "answerText": "$2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$2x\\cos x^2 + 2\\sin x\\cos x + 2\\sin(x^2)\\cos(x^2)\\cdot 2x = 2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$\n\n**Final Answer:** $2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$,",
+      "aliasOf": "ex-5-31"
+    },
+    {
+      "id": "ex-5-33",
+      "num": "5.33",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\sin^{-1}\\dfrac{1}{\\sqrt{x + 1}}$",
+      "options": [],
+      "answer": "$-\\dfrac{1}{2(x+1)\\sqrt{x}}$",
+      "answerText": "$-\\dfrac{1}{2(x+1)\\sqrt{x}}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $\\sqrt{x} = \\cot\\theta$: $y = \\sin^{-1}(\\sin\\theta) = \\cot^{-1}\\sqrt{x} \\implies y' = -\\dfrac{1}{2(x+1)\\sqrt{x}}$\n\n**Final Answer:** $-\\dfrac{1}{2(x+1)\\sqrt{x}}$",
+      "aliasOf": "ex-5-31"
     },
     {
       "id": "ex-5-34",
@@ -275,11 +442,40 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$: (34) $(\\sin x)^{\\cos x}$ (35) $\\sin^m x\\cdot\\cos^n x$ (36) $(x+1)^2(x+2)^3(x+3)^4$.",
+      "question": "$(\\sin x)^{\\cos x}$",
       "options": [],
-      "answer": "(34) $(\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$, (35) $\\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$, (36) $(x+1)(x+2)^2(x+3)^3(9x^2+34x+29)$",
-      "answerText": "(34) $(\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$, (35) $\\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$, (36) $(x+1)(x+2)^2(x+3)^3(9x^2+34x+29)$",
-      "solution": "**(34)** Taking logs: $y' = (\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$.\n**(35)** $m\\sin^{m-1}x\\cos^{n+1}x - n\\sin^{m+1}x\\cos^{n-1}x = \\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$.\n**(36)** $y' = y\\left(\\dfrac{2}{x+1} + \\dfrac{3}{x+2} + \\dfrac{4}{x+3}\\right) = (x+1)(x+2)^2(x+3)^3(9x^2 + 34x + 29)$."
+      "answer": "$(\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$,",
+      "answerText": "$(\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nTaking logs: $y' = (\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$\n\n**Final Answer:** $(\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$,",
+      "aliases": [
+        "ex-5-34"
+      ]
+    },
+    {
+      "id": "ex-5-35",
+      "num": "5.35",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\sin^m x\\cdot\\cos^n x$",
+      "options": [],
+      "answer": "$\\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$,",
+      "answerText": "$\\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$m\\sin^{m-1}x\\cos^{n+1}x - n\\sin^{m+1}x\\cos^{n-1}x = \\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$\n\n**Final Answer:** $\\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$,",
+      "aliasOf": "ex-5-34"
+    },
+    {
+      "id": "ex-5-36",
+      "num": "5.36",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$(x+1)^2(x+2)^3(x+3)^4$",
+      "options": [],
+      "answer": "$(x+1)(x+2)^2(x+3)^3(9x^2+34x+29)$",
+      "answerText": "$(x+1)(x+2)^2(x+3)^3(9x^2+34x+29)$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$y' = y\\left(\\dfrac{2}{x+1} + \\dfrac{3}{x+2} + \\dfrac{4}{x+3}\\right) = (x+1)(x+2)^2(x+3)^3(9x^2 + 34x + 29)$\n\n**Final Answer:** $(x+1)(x+2)^2(x+3)^3(9x^2+34x+29)$",
+      "aliasOf": "ex-5-34"
     },
     {
       "id": "ex-5-37",
@@ -287,11 +483,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$: (37) $\\cos^{-1}\\left(\\dfrac{\\sin x + \\cos x}{\\sqrt{2}}\\right), -\\dfrac{\\pi}{4} < x < \\dfrac{\\pi}{4}$ (38) $\\tan^{-1}\\sqrt{\\dfrac{1 - \\cos x}{1 + \\cos x}}, -\\dfrac{\\pi}{4} < x < \\dfrac{\\pi}{4}$.",
+      "question": "$\\cos^{-1}\\left(\\dfrac{\\sin x + \\cos x}{\\sqrt{2}}\\right), -\\dfrac{\\pi}{4} < x < \\dfrac{\\pi}{4}$",
       "options": [],
-      "answer": "(37) $-1$, (38) $\\dfrac{1}{2}$ (for $x > 0$), $-\\dfrac{1}{2}$ (for $x < 0$)",
-      "answerText": "(37) $-1$, (38) $\\dfrac{1}{2}$ (for $x > 0$), $-\\dfrac{1}{2}$ (for $x < 0$)",
-      "solution": "**(37)** $\\cos^{-1}\\left(\\cos\\left(\\dfrac{\\pi}{4} - x\\right)\\right) = \\dfrac{\\pi}{4} - x \\implies y' = -1$.\n**(38)** $\\tan^{-1}|\\tan(x/2)| = \\dfrac{|x|}{2}$, whose derivative is $\\dfrac{1}{2}$ for $0 < x < \\dfrac{\\pi}{4}$ and $-\\dfrac{1}{2}$ for $-\\dfrac{\\pi}{4} < x < 0$."
+      "answer": "$-1$,",
+      "answerText": "$-1$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\cos^{-1}\\left(\\cos\\left(\\dfrac{\\pi}{4} - x\\right)\\right) = \\dfrac{\\pi}{4} - x \\implies y' = -1$\n\n**Final Answer:** $-1$,",
+      "aliases": [
+        "ex-5-37"
+      ]
+    },
+    {
+      "id": "ex-5-38",
+      "num": "5.38",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\tan^{-1}\\sqrt{\\dfrac{1 - \\cos x}{1 + \\cos x}}, -\\dfrac{\\pi}{4} < x < \\dfrac{\\pi}{4}$",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$ (for $x > 0$), $-\\dfrac{1}{2}$ (for $x < 0$)",
+      "answerText": "$\\dfrac{1}{2}$ (for $x > 0$), $-\\dfrac{1}{2}$ (for $x < 0$)",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\tan^{-1}|\\tan(x/2)| = \\dfrac{|x|}{2}$, whose derivative is $\\dfrac{1}{2}$ for $0 < x < \\dfrac{\\pi}{4}$ and $-\\dfrac{1}{2}$ for $-\\dfrac{\\pi}{4} < x < 0$\n\n**Final Answer:** $\\dfrac{1}{2}$ (for $x > 0$), $-\\dfrac{1}{2}$ (for $x < 0$)",
+      "aliasOf": "ex-5-37"
     },
     {
       "id": "ex-5-39",
@@ -323,11 +535,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Differentiate w.r.t. $x$: (41) $\\sec^{-1}\\left(\\dfrac{1}{4x^3 - 3x}\\right), 0 < x < \\dfrac{1}{\\sqrt{2}}$ (42) $\\tan^{-1}\\left(\\dfrac{3a^2 x - x^3}{a^3 - 3ax^2}\\right), -\\dfrac{1}{\\sqrt{3}} < \\dfrac{x}{a} < \\dfrac{1}{\\sqrt{3}}$.",
+      "question": "$\\sec^{-1}\\left(\\dfrac{1}{4x^3 - 3x}\\right), 0 < x < \\dfrac{1}{\\sqrt{2}}$",
       "options": [],
-      "answer": "(41) $-\\dfrac{3}{\\sqrt{1 - x^2}}$, (42) $\\dfrac{3a}{a^2 + x^2}$",
-      "answerText": "(41) $-\\dfrac{3}{\\sqrt{1 - x^2}}$, (42) $\\dfrac{3a}{a^2 + x^2}$",
-      "solution": "**(41)** Put $x = \\cos\\theta$: $y = \\sec^{-1}(\\sec 3\\theta) = 3\\cos^{-1} x \\implies y' = -\\dfrac{3}{\\sqrt{1 - x^2}}$.\n**(42)** Put $x = a\\tan\\theta$: $y = 3\\tan^{-1}\\dfrac{x}{a} \\implies y' = \\dfrac{3a}{a^2 + x^2}$."
+      "answer": "$-\\dfrac{3}{\\sqrt{1 - x^2}}$,",
+      "answerText": "$-\\dfrac{3}{\\sqrt{1 - x^2}}$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $x = \\cos\\theta$: $y = \\sec^{-1}(\\sec 3\\theta) = 3\\cos^{-1} x \\implies y' = -\\dfrac{3}{\\sqrt{1 - x^2}}$\n\n**Final Answer:** $-\\dfrac{3}{\\sqrt{1 - x^2}}$,",
+      "aliases": [
+        "ex-5-41"
+      ]
+    },
+    {
+      "id": "ex-5-42",
+      "num": "5.42",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\tan^{-1}\\left(\\dfrac{3a^2 x - x^3}{a^3 - 3ax^2}\\right), -\\dfrac{1}{\\sqrt{3}} < \\dfrac{x}{a} < \\dfrac{1}{\\sqrt{3}}$",
+      "options": [],
+      "answer": "$\\dfrac{3a}{a^2 + x^2}$",
+      "answerText": "$\\dfrac{3a}{a^2 + x^2}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nPut $x = a\\tan\\theta$: $y = 3\\tan^{-1}\\dfrac{x}{a} \\implies y' = \\dfrac{3a}{a^2 + x^2}$\n\n**Final Answer:** $\\dfrac{3a}{a^2 + x^2}$",
+      "aliasOf": "ex-5-41"
     },
     {
       "id": "ex-5-43",
@@ -347,11 +575,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "Find $\\dfrac{dy}{dx}$: (44) $x = t + \\dfrac{1}{t}, y = t - \\dfrac{1}{t}$ (45) $x = e^\\theta\\left(\\theta + \\dfrac{1}{\\theta}\\right), y = e^{-\\theta}\\left(\\theta - \\dfrac{1}{\\theta}\\right)$.",
+      "question": "$x = t + \\dfrac{1}{t}, y = t - \\dfrac{1}{t}$",
       "options": [],
-      "answer": "(44) $\\dfrac{t^2 + 1}{t^2 - 1}$, (45) $e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$",
-      "answerText": "(44) $\\dfrac{t^2 + 1}{t^2 - 1}$, (45) $e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$",
-      "solution": "**(44)** $\\dfrac{dy}{dx} = \\dfrac{1 + 1/t^2}{1 - 1/t^2} = \\dfrac{t^2 + 1}{t^2 - 1}$.\n**(45)** $\\dfrac{dy/d\\theta}{dx/d\\theta} = \\dfrac{e^{-\\theta}(-\\theta + 1 + 1/\\theta + 1/\\theta^2)}{e^\\theta(\\theta + 1 + 1/\\theta - 1/\\theta^2)} = e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$."
+      "answer": "$\\dfrac{t^2 + 1}{t^2 - 1}$,",
+      "answerText": "$\\dfrac{t^2 + 1}{t^2 - 1}$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{dy}{dx} = \\dfrac{1 + 1/t^2}{1 - 1/t^2} = \\dfrac{t^2 + 1}{t^2 - 1}$\n\n**Final Answer:** $\\dfrac{t^2 + 1}{t^2 - 1}$,",
+      "aliases": [
+        "ex-5-44"
+      ]
+    },
+    {
+      "id": "ex-5-45",
+      "num": "5.45",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$x = e^\\theta\\left(\\theta + \\dfrac{1}{\\theta}\\right), y = e^{-\\theta}\\left(\\theta - \\dfrac{1}{\\theta}\\right)$",
+      "options": [],
+      "answer": "$e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$",
+      "answerText": "$e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n$\\dfrac{dy/d\\theta}{dx/d\\theta} = \\dfrac{e^{-\\theta}(-\\theta + 1 + 1/\\theta + 1/\\theta^2)}{e^\\theta(\\theta + 1 + 1/\\theta - 1/\\theta^2)} = e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$\n\n**Final Answer:** $e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$",
+      "aliasOf": "ex-5-44"
     },
     {
       "id": "ex-5-46",

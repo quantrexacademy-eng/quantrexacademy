@@ -3,7 +3,7 @@
   "chapterId": "ch2-inverse-trigonometric-functions",
   "chapterTitle": "Inverse Trigonometric Functions",
   "section": "exemplar",
-  "count": 53,
+  "count": 55,
   "questions": [
     {
       "id": "ex-2-1",
@@ -11,11 +11,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "(1) Find the value of $\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{6}\\right) + \\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)$. (2) Evaluate $\\cos\\left[\\cos^{-1}\\left(-\\dfrac{\\sqrt{3}}{2}\\right) + \\dfrac{\\pi}{6}\\right]$.",
+      "question": "Find the value of $\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{6}\\right) + \\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)$",
       "options": [],
-      "answer": "(1) $0$, (2) $-1$",
-      "answerText": "(1) $0$, (2) $-1$",
-      "solution": "**(1)** Write $\\tan\\dfrac{5\\pi}{6} = \\tan\\left(\\pi - \\dfrac{\\pi}{6}\\right) = \\tan\\left(-\\dfrac{\\pi}{6}\\right)$ and $\\cos\\dfrac{13\\pi}{6} = \\cos\\left(2\\pi + \\dfrac{\\pi}{6}\\right) = \\cos\\dfrac{\\pi}{6}$.\n$$\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{6}\\right) + \\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right) = -\\dfrac{\\pi}{6} + \\dfrac{\\pi}{6} = 0$$\n\n**(2)** Since $\\cos^{-1}\\left(-\\dfrac{\\sqrt{3}}{2}\\right) = \\pi - \\dfrac{\\pi}{6} = \\dfrac{5\\pi}{6}$:\n$$\\cos\\left(\\dfrac{5\\pi}{6} + \\dfrac{\\pi}{6}\\right) = \\cos\\pi = -1$$"
+      "answer": "$0$,",
+      "answerText": "$0$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nWrite $\\tan\\dfrac{5\\pi}{6} = \\tan\\left(\\pi - \\dfrac{\\pi}{6}\\right) = \\tan\\left(-\\dfrac{\\pi}{6}\\right)$ and $\\cos\\dfrac{13\\pi}{6} = \\cos\\left(2\\pi + \\dfrac{\\pi}{6}\\right) = \\cos\\dfrac{\\pi}{6}$.\n$$\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{6}\\right) + \\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right) = -\\dfrac{\\pi}{6} + \\dfrac{\\pi}{6} = 0$$\n\n**Final Answer:** $0$,",
+      "aliases": [
+        "ex-2-1"
+      ]
+    },
+    {
+      "id": "ex-2-2",
+      "num": "2.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\cos\\left[\\cos^{-1}\\left(-\\dfrac{\\sqrt{3}}{2}\\right) + \\dfrac{\\pi}{6}\\right]$",
+      "options": [],
+      "answer": "$-1$",
+      "answerText": "$-1$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nSince $\\cos^{-1}\\left(-\\dfrac{\\sqrt{3}}{2}\\right) = \\pi - \\dfrac{\\pi}{6} = \\dfrac{5\\pi}{6}$:\n$$\\cos\\left(\\dfrac{5\\pi}{6} + \\dfrac{\\pi}{6}\\right) = \\cos\\pi = -1$$\n\n**Final Answer:** $-1$",
+      "aliasOf": "ex-2-1"
     },
     {
       "id": "ex-2-3",
@@ -71,11 +87,27 @@
       "tag": "Short Answer",
       "type": "subjective",
       "difficulty": "Medium",
-      "question": "(7) Find the real solutions of $\\tan^{-1}\\sqrt{x(x + 1)} + \\sin^{-1}\\sqrt{x^2 + x + 1} = \\dfrac{\\pi}{2}$. (8) Find the value of $\\sin\\left(2\\tan^{-1}\\dfrac{1}{3}\\right) + \\cos(\\tan^{-1} 2\\sqrt{2})$.",
+      "question": "Find the real solutions of $\\tan^{-1}\\sqrt{x(x + 1)} + \\sin^{-1}\\sqrt{x^2 + x + 1} = \\dfrac{\\pi}{2}$",
       "options": [],
-      "answer": "(7) $x = 0, -1$, (8) $\\dfrac{14}{15}$",
-      "answerText": "(7) $x = 0, -1$, (8) $\\dfrac{14}{15}$",
-      "solution": "**(7)** For $\\sin^{-1}\\sqrt{x^2 + x + 1}$ to be defined, $0 \\le x^2 + x + 1 \\le 1 \\implies x(x + 1) \\le 0$.\nFor $\\sqrt{x(x + 1)}$ to be real, $x(x + 1) \\ge 0$.\nCombining both gives $x(x + 1) = 0 \\implies x = 0$ or $x = -1$.\nChecking both: $\\tan^{-1}(0) + \\sin^{-1}(1) = 0 + \\dfrac{\\pi}{2} = \\dfrac{\\pi}{2}$. Thus $x = 0, -1$.\n\n**(8)** Using $\\sin(2\\tan^{-1} u) = \\dfrac{2u}{1 + u^2}$ with $u = \\dfrac{1}{3}$:\n$$\\sin\\left(2\\tan^{-1}\\dfrac{1}{3}\\right) = \\dfrac{2/3}{1 + 1/9} = \\dfrac{3}{5}$$\nFor $\\theta = \\tan^{-1}(2\\sqrt{2})$, $\\sec\\theta = \\sqrt{1 + 8} = 3 \\implies \\cos\\theta = \\dfrac{1}{3}$.\n$$\\text{Sum} = \\dfrac{3}{5} + \\dfrac{1}{3} = \\dfrac{14}{15}$$"
+      "answer": "$x = 0, -1$,",
+      "answerText": "$x = 0, -1$,",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nFor $\\sin^{-1}\\sqrt{x^2 + x + 1}$ to be defined, $0 \\le x^2 + x + 1 \\le 1 \\implies x(x + 1) \\le 0$.\nFor $\\sqrt{x(x + 1)}$ to be real, $x(x + 1) \\ge 0$.\nCombining both gives $x(x + 1) = 0 \\implies x = 0$ or $x = -1$.\nChecking both: $\\tan^{-1}(0) + \\sin^{-1}(1) = 0 + \\dfrac{\\pi}{2} = \\dfrac{\\pi}{2}$. Thus $x = 0, -1$\n\n**Final Answer:** $x = 0, -1$,",
+      "aliases": [
+        "ex-2-7"
+      ]
+    },
+    {
+      "id": "ex-2-8",
+      "num": "2.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the value of $\\sin\\left(2\\tan^{-1}\\dfrac{1}{3}\\right) + \\cos(\\tan^{-1} 2\\sqrt{2})$",
+      "options": [],
+      "answer": "$\\dfrac{14}{15}$",
+      "answerText": "$\\dfrac{14}{15}$",
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nUsing $\\sin(2\\tan^{-1} u) = \\dfrac{2u}{1 + u^2}$ with $u = \\dfrac{1}{3}$:\n$$\\sin\\left(2\\tan^{-1}\\dfrac{1}{3}\\right) = \\dfrac{2/3}{1 + 1/9} = \\dfrac{3}{5}$$\nFor $\\theta = \\tan^{-1}(2\\sqrt{2})$, $\\sec\\theta = \\sqrt{1 + 8} = 3 \\implies \\cos\\theta = \\dfrac{1}{3}$.\n$$\\text{Sum} = \\dfrac{3}{5} + \\dfrac{1}{3} = \\dfrac{14}{15}$$\n\n**Final Answer:** $\\dfrac{14}{15}$",
+      "aliasOf": "ex-2-7"
     },
     {
       "id": "ex-2-9",
