@@ -1,0 +1,105 @@
+{
+  "bookId": "maths-8",
+  "chapterId": "ch11-direct-and-inverse-proportions",
+  "chapterTitle": "Direct and Inverse Proportions",
+  "section": "examples",
+  "count": 8,
+  "questions": [
+    {
+      "id": "eg-11-1",
+      "num": "11.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The cost of 5 metres of a particular quality of cloth is ₹ 210. Tabulate the cost of 2, 4, 10 and 13 metres of cloth of the same type.",
+      "options": [],
+      "answer": "2 m → ₹ 84, 4 m → ₹ 168, 10 m → ₹ 420, 13 m → ₹ 546",
+      "answerText": "2 m → ₹ 84, 4 m → ₹ 168, 10 m → ₹ 420, 13 m → ₹ 546",
+      "solution": "Cost of $1\\text{ m}$ of cloth $= \\frac{210}{5} = \\text{₹ } 42$ (direct proportion).\n- $2\\text{ m}$: $2 \\times 42 = \\text{₹ } 84$\n- $4\\text{ m}$: $4 \\times 42 = \\text{₹ } 168$\n- $10\\text{ m}$: $10 \\times 42 = \\text{₹ } 420$\n- $13\\text{ m}$: $13 \\times 42 = \\text{₹ } 546$"
+    },
+    {
+      "id": "eg-11-2",
+      "num": "11.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An electric pole, 14 metres high, casts a shadow of 10 metres. Find the height of a tree that casts a shadow of 15 metres under similar conditions.",
+      "options": [],
+      "answer": "$21\\text{ m}$",
+      "answerText": "$21\\text{ m}$",
+      "solution": "Height and shadow length are in direct proportion:\n$$\\frac{14}{10} = \\frac{x}{15}$$\n$$x = \\frac{14 \\times 15}{10} = 21\\text{ m}$$"
+    },
+    {
+      "id": "eg-11-3",
+      "num": "11.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the weight of 12 sheets of thick paper is 40 grams, how many sheets of the same paper would weigh 2 kilograms?",
+      "options": [],
+      "answer": "$750$ sheets",
+      "answerText": "$750$ sheets",
+      "solution": "Convert $2.5\\text{ kg} = 2500\\text{ g}$ (or $2\\text{ kg} = 2000\\text{ g}$):\n- For $2\\text{ kg} = 2000\\text{ g}$:\n$$\\frac{12}{40} = \\frac{x}{2000}$$\n$$x = \\frac{12 \\times 2000}{40} = 600\\text{ sheets}$$\n*(For $2\\frac{1}{2}\\text{ kg} = 2500\\text{ g}$: $x = 750$ sheets.)*"
+    },
+    {
+      "id": "eg-11-4",
+      "num": "11.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A train is moving at a uniform speed of 75 km/hour.\n(i) How far will it travel in 20 minutes?\n(ii) Find the time required to cover a distance of 250 km.",
+      "options": [],
+      "answer": "(i) $25\\text{ km}$\n(ii) $3\\text{ hours } 20\\text{ minutes}$ ($200\\text{ min}$)",
+      "answerText": "(i) $25\\text{ km}$\n(ii) $3\\text{ hours } 20\\text{ minutes}$ ($200\\text{ min}$)",
+      "solution": "Speed $= 75\\text{ km}$ in $60\\text{ min}$.\n- **(i) In $20\\text{ min}$:**\n$$x = \\frac{75 \\times 20}{60} = 25\\text{ km}$$\n- **(ii) For $250\\text{ km}$:**\n$$t = \\frac{250 \\times 60}{75} = 200\\text{ min} = 3\\text{ h } 20\\text{ min}$$"
+    },
+    {
+      "id": "eg-11-5",
+      "num": "11.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The scale of a map is given as 1:30000000. Two cities are 4 cm apart on the map. Find the actual distance between them.",
+      "options": [],
+      "answer": "$1200\\text{ km}$",
+      "answerText": "$1200\\text{ km}$",
+      "solution": "$$\\text{Actual distance} = 4 \\times 30,000,000\\text{ cm}$$\n$$= 120,000,000\\text{ cm} = 1200\\text{ km}$$"
+    },
+    {
+      "id": "eg-11-6",
+      "num": "11.7",
+      "tag": "Example 7",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "6 pipes are required to fill a tank in 1 hour 20 minutes. How long will it take if only 5 pipes of the same type are used?",
+      "options": [],
+      "answer": "$1\\text{ hour } 36\\text{ minutes}$ ($96\\text{ min}$)",
+      "answerText": "$1\\text{ hour } 36\\text{ minutes}$ ($96\\text{ min}$)",
+      "solution": "$1\\text{ h } 20\\text{ min} = 80\\text{ min}$. Fewer pipes take more time (inverse proportion):\n$$6 \\times 80 = 5 \\times x$$\n$$x = \\frac{480}{5} = 96\\text{ min} = 1\\text{ h } 36\\text{ min}$$"
+    },
+    {
+      "id": "eg-11-7",
+      "num": "11.8",
+      "tag": "Example 8",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "There are 100 students in a hostel. Food provision for them is for 20 days. How long will these provisions last, if 25 more students join the group? or",
+      "options": [],
+      "answer": "$16$ days",
+      "answerText": "$16$ days",
+      "solution": "Total students become $100 + 25 = 125$ (inverse proportion):\n$$100 \\times 20 = 125 \\times x$$\n$$x = \\frac{2000}{125} = 16\\text{ days}$$"
+    },
+    {
+      "id": "eg-11-8",
+      "num": "11.9",
+      "tag": "Example 9",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If 15 workers can build a wall in 48 hours, how many workers will be required to do the same work in 30 hours?",
+      "options": [],
+      "answer": "$24$ workers",
+      "answerText": "$24$ workers",
+      "solution": "Inverse proportion ($x_1 y_1 = x_2 y_2$):\n$$15 \\times 48 = x \\times 30$$\n$$x = \\frac{720}{30} = 24\\text{ workers}$$"
+    }
+  ]
+}

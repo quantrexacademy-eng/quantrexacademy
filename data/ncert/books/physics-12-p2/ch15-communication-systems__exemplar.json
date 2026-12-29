@@ -1,0 +1,628 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch15-communication-systems",
+  "chapterTitle": "Communication Systems",
+  "section": "exemplar",
+  "count": 30,
+  "questions": [
+    {
+      "id": "ex-15-1",
+      "num": "15.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Three waves A, B and C of frequencies 1600 kHz, 5 MHz and 60 MHz, respectively are to be transmitted from one place to another. Which of the following is the most appropriate mode of communication:",
+      "options": [
+        {
+          "key": "a",
+          "text": "A is transmitted via space wave while B and C are transmitted via sky wave"
+        },
+        {
+          "key": "b",
+          "text": "A is transmitted via ground wave, B via sky wave and C via space wave"
+        },
+        {
+          "key": "c",
+          "text": "B and C are transmitted via ground wave while A is transmitted via sky wave"
+        },
+        {
+          "key": "d",
+          "text": "B is transmitted via ground wave while A and C are transmitted via space wave"
+        }
+      ],
+      "answer": "(b) A by ground wave, B by sky wave, and C by space wave.",
+      "answerText": "(b) A by ground wave, B by sky wave, and C by space wave.",
+      "solution": "$1600\\text{ kHz}$ propagates by ground wave, $5\\text{ MHz}$ ($3\\text{--}30\\text{ MHz}$) by sky wave, and $60\\text{ MHz}$ ($>30\\text{ MHz}$) by space wave.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-15-2",
+      "num": "15.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A 100m long antenna is mounted on a 500m tall building. The complex can become a transmission tower for waves with λ",
+      "options": [
+        {
+          "key": "a",
+          "text": "~ 400 m"
+        },
+        {
+          "key": "b",
+          "text": "~ 25 m."
+        },
+        {
+          "key": "c",
+          "text": "~ 150 m"
+        },
+        {
+          "key": "d",
+          "text": "~ 2400 m"
+        }
+      ],
+      "answer": "(a) $\\lambda \\approx 400\\text{ m}$",
+      "answerText": "(a) $\\lambda \\approx 400\\text{ m}$",
+      "solution": "An efficient quarter-wave antenna of length $l = 100\\text{ m}$ radiates wavelengths $\\lambda \\approx 4l = 400\\text{ m}$ (independent of building height).\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-15-3",
+      "num": "15.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A 1 KW signal is transmitted using a communication channel which provides attenuation at the rate of – 2dB per km. If the communication channel has a total length of 5 km, the power of  P0  the signal received is [gain in dB = 10 log  P  ]  i ",
+      "options": [
+        {
+          "key": "a",
+          "text": "900 W"
+        },
+        {
+          "key": "b",
+          "text": "100 W"
+        },
+        {
+          "key": "c",
+          "text": "990 W"
+        },
+        {
+          "key": "d",
+          "text": "1010 W"
+        }
+      ],
+      "answer": "(b) $-10\\text{ dB}$ ($100\\text{ W}$)",
+      "answerText": "(b) $-10\\text{ dB}$ ($100\\text{ W}$)",
+      "solution": "Total attenuation over $5\\text{ km}$ at $-2\\text{ dB/km}$ is $-10\\text{ dB}$, meaning $10\\log_{10}(P_o / 1000) = -10 \\implies P_o = 100\\text{ W}$.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-15-4",
+      "num": "15.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A speech signal of 3 kHz is used to modulate a carrier signal of frequency 1 MHz, using amplitude modulation. The frequencies of the side bands will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "1.003 MHz and 0.997 MHz"
+        },
+        {
+          "key": "b",
+          "text": "3001 kHz and 2997 kHz"
+        },
+        {
+          "key": "c",
+          "text": "1003 kHz and 1000 kHz"
+        },
+        {
+          "key": "d",
+          "text": "1 MHz and 0.997 MHz"
+        }
+      ],
+      "answer": "(a) $1003\\text{ kHz}$ and $997\\text{ kHz}$",
+      "answerText": "(a) $1003\\text{ kHz}$ and $997\\text{ kHz}$",
+      "solution": "Sideband frequencies are $f_c \\pm f_m = 1000\\text{ kHz} \\pm 3\\text{ kHz} = 1003\\text{ kHz}$ and $997\\text{ kHz}$.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-15-5",
+      "num": "15.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A message signal of frequency ωm is superposed on a carrier wave of frequency ωc to get an amplitude modulated wave (AM). The frequency of the AM wave will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "ωm"
+        },
+        {
+          "key": "b",
+          "text": "ωC. ωc + ωm"
+        },
+        {
+          "key": "c",
+          "text": ". ωc – ωm"
+        },
+        {
+          "key": "d",
+          "text": ""
+        }
+      ],
+      "answer": "(b) $\\omega_c$",
+      "answerText": "(b) $\\omega_c$",
+      "solution": "In amplitude modulation, the carrier wave retains its frequency $\\omega_c$ while its amplitude varies at the modulating frequency $\\omega_m$.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-15-6",
+      "num": "15.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "I-V characteristics of four devices are shown in Fig. 15.1 I I I I V V V V (i) (ii) (iii) (iv) Fig. 15.1 Identify devices that can be used for modulation:",
+      "options": [
+        {
+          "key": "a",
+          "text": "‘i’ and ‘iii’"
+        },
+        {
+          "key": "b",
+          "text": "only ‘iii’"
+        },
+        {
+          "key": "c",
+          "text": "‘ii’ and some regions of ‘iv’"
+        },
+        {
+          "key": "d",
+          "text": "All the devices can be used"
+        }
+      ],
+      "answer": "(c) (iii) — non-linear (square-law) device.",
+      "answerText": "(c) (iii) — non-linear (square-law) device.",
+      "solution": "Amplitude modulation requires a **non-linear** device (such as a square-law diode) whose $I$-$V$ curve has a $V^2$ term to generate cross-product sidebands.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-15-7",
+      "num": "15.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A male voice after modulation-transmission sounds like that of a female to the receiver. The problem is due to",
+      "options": [
+        {
+          "key": "a",
+          "text": "poor selection of modulation index (selected 0 < m < 1)"
+        },
+        {
+          "key": "b",
+          "text": "poor bandwidth selection of amplifiers"
+        },
+        {
+          "key": "c",
+          "text": "poor selection of carrier frequency"
+        },
+        {
+          "key": "d",
+          "text": "loss of energy in transmission"
+        }
+      ],
+      "answer": "(b) poor bandwidth selection of amplifiers.",
+      "answerText": "(b) poor bandwidth selection of amplifiers.",
+      "solution": "Insufficient low-frequency bandwidth suppresses the lower fundamental frequencies of a male voice, making it sound higher-pitched like a female voice.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-15-8",
+      "num": "15.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A basic communication system consists of",
+      "options": [
+        {
+          "key": "a",
+          "text": "transmitter"
+        },
+        {
+          "key": "b",
+          "text": "information source"
+        },
+        {
+          "key": "c",
+          "text": "user of information"
+        },
+        {
+          "key": "d",
+          "text": "channel"
+        },
+        {
+          "key": "e",
+          "text": "receiver. Choose the correct sequence in which these are arranged in a basic communication system:"
+        },
+        {
+          "key": "a",
+          "text": "ABCDE"
+        },
+        {
+          "key": "b",
+          "text": "BADEC"
+        },
+        {
+          "key": "c",
+          "text": "BDACE"
+        },
+        {
+          "key": "d",
+          "text": "BEADC"
+        }
+      ],
+      "answer": "(b) transmitter, channel, and receiver.",
+      "answerText": "(b) transmitter, channel, and receiver.",
+      "solution": "Every basic communication system consists of three essential blocks: **transmitter**, **communication channel**, and **receiver**.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-15-9",
+      "num": "15.9",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Identify the mathematical expression for amplitude modulated wave:",
+      "options": [
+        {
+          "key": "a",
+          "text": "Ac sin [{ωc + k1vm (t)}t + φ ]"
+        },
+        {
+          "key": "b",
+          "text": "Ac sin {ωct + φ + k2 vm (t)}"
+        },
+        {
+          "key": "c",
+          "text": "{Ac + k2 vm (t)} sin (ωct + φ )"
+        },
+        {
+          "key": "d",
+          "text": "Ac vm (t) sin (ωct + φ )"
+        }
+      ],
+      "answer": "(c) $(A_c + A_m \\sin\\omega_m t)\\sin\\omega_c t$",
+      "answerText": "(c) $(A_c + A_m \\sin\\omega_m t)\\sin\\omega_c t$",
+      "solution": "An AM wave varies the amplitude of the carrier $\\sin(\\omega_c t)$ linearly with the message signal $A_m\\sin(\\omega_m t)$.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-15-10",
+      "num": "15.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "An audio signal of 15kHz frequency cannot be transmitted over long distances without modulation because",
+      "options": [
+        {
+          "key": "a",
+          "text": "the size of the required antenna would be at least 5 km which is not convenient."
+        },
+        {
+          "key": "b",
+          "text": "the audio signal can not be transmitted through sky waves"
+        },
+        {
+          "key": "c",
+          "text": "the size of the required antenna would be at least 20 km, which is not convenient"
+        },
+        {
+          "key": "d",
+          "text": "effective power transmitted would be very low, if the size of the antenna is less than 5 km"
+        }
+      ],
+      "answer": "(a), (b), and (d)",
+      "answerText": "(a), (b), and (d)",
+      "solution": "Without modulation, a $15\\text{ kHz}$ audio wave would need an impractically tall antenna ($\\lambda/4 = 5\\text{ km}$), radiates negligible power ($P \\propto (l/\\lambda)^2$), and signals from different transmitters would mix up.\nHence, the correct options are **(a), (b), and (d)**."
+    },
+    {
+      "id": "ex-15-11",
+      "num": "15.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Audio sine waves of 3 kHz frequency are used to amplitude modulate a carrier signal of 1.5 MHz. Which of the following statements are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The side band frequencies are 1506 kHz and 1494 kHz"
+        },
+        {
+          "key": "b",
+          "text": "The bandwidth required for amplitude modulation is 6kHz"
+        },
+        {
+          "key": "c",
+          "text": "The bandwidth required for amplitude modulation is 3 MHz"
+        },
+        {
+          "key": "d",
+          "text": "The side band frequencies are 1503 kHz and 1497 kHz"
+        }
+      ],
+      "answer": "(b) and (d)",
+      "answerText": "(b) and (d)",
+      "solution": "For $f_c = 1.5\\text{ MHz} = 1500\\text{ kHz}$ and $f_m = 3\\text{ kHz}$, sidebands are $1497\\text{ kHz}$ and $1503\\text{ kHz}$, requiring bandwidth $2 f_m = 6\\text{ kHz}$.\nHence, the correct options are **(b) and (d)**."
+    },
+    {
+      "id": "ex-15-12",
+      "num": "15.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A TV trasmission tower has a height of 240 m. Signals broadcast from this tower will be received by LOS communication at a distance of (assume the radius of earth to be $6.4 \\times 10^{6}$ m)",
+      "options": [
+        {
+          "key": "a",
+          "text": "100 km"
+        },
+        {
+          "key": "b",
+          "text": "24 km"
+        },
+        {
+          "key": "c",
+          "text": "55 km"
+        },
+        {
+          "key": "d",
+          "text": "50 km"
+        }
+      ],
+      "answer": "(b), (c), and (d)",
+      "answerText": "(b), (c), and (d)",
+      "solution": "For $h = 240\\text{ m}$, $d = \\sqrt{2Rh} = \\sqrt{2 \\times 6.4 \\times 10^6 \\times 240} \\approx 55.4\\text{ km}$. Any receiver within $55.4\\text{ km}$ (e.g., $24\\text{ km}, 40\\text{ km}, 55\\text{ km}$) receives the signal.\nHence, the correct options are **(b), (c), and (d)**."
+    },
+    {
+      "id": "ex-15-13",
+      "num": "15.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The frequency response curve (Fig. 15.2) for the filter circuit used for production of AM wave should be Gain Gain ωc + ωm ω ωc – ωm (i) (ii) Gain Gain ω ωc – ωm ωc + ωm ω ωc – ωm ωc + ωm (iii) (iv) Fig. 15.2",
+      "options": [
+        {
+          "key": "a",
+          "text": "(i) followed by (ii)"
+        },
+        {
+          "key": "b",
+          "text": "(ii) followed by (i)"
+        },
+        {
+          "key": "c",
+          "text": "(iii)"
+        },
+        {
+          "key": "d",
+          "text": "(iv)"
+        }
+      ],
+      "answer": "(a), (b), and (c)",
+      "answerText": "(a), (b), and (c)",
+      "solution": "The bandpass filter for AM generation must pass the carrier $\\omega_c$ and both sidebands $\\omega_c - \\omega_m$ to $\\omega_c + \\omega_m$ while rejecting $\\omega_m$ and $2\\omega_c$.\nHence, the correct options are **(a), (b), and (c)**."
+    },
+    {
+      "id": "ex-15-14",
+      "num": "15.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In amplitude modulation, the modulation index m, is kept less than or equal to 1 because",
+      "options": [
+        {
+          "key": "a",
+          "text": "m > 1, will result in interference between carrier frequency and message frequency, resulting into distortion"
+        },
+        {
+          "key": "b",
+          "text": "m > 1 will result in overlapping of both side bands resulting into loss of information"
+        },
+        {
+          "key": "c",
+          "text": "m > 1 will result in change in phase between carrier signal and message signal"
+        },
+        {
+          "key": "d",
+          "text": "m > 1 indicates amplitude of message signal greater than amplitude of carrier signal resulting into distortion"
+        }
+      ],
+      "answer": "(b) and (d)",
+      "answerText": "(b) and (d)",
+      "solution": "Keeping $m \\le 1$ avoids over-modulation, which would cause envelope distortion and overlapping sidebands.\nHence, the correct options are **(b) and (d)**."
+    },
+    {
+      "id": "ex-15-15",
+      "num": "15.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Which of the following would produce analog signals and which would produce digital signals? (i) A vibrating tuning fork. (ii) Musical sound due to a vibrating sitar string. (iii) Light pulse. (iv) Output of NAND gate.",
+      "options": [],
+      "answer": "(i) Analog; (ii) Analog; (iii) Digital; (iv) Digital.",
+      "answerText": "(i) Analog; (ii) Analog; (iii) Digital; (iv) Digital.",
+      "solution": "(i) Vibrating tuning fork and (ii) musical sound produce continuously varying **analog** signals. (iii) Light pulses from an optical fibre and (iv) computer binary outputs are discrete **digital** signals."
+    },
+    {
+      "id": "ex-15-16",
+      "num": "15.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Would sky waves be suitable for transmission of TV signals of 60 MHz frequency?",
+      "options": [],
+      "answer": "No.",
+      "answerText": "No.",
+      "solution": "**No.** Frequencies above $\\sim 30\\text{ MHz}$ penetrate the ionosphere instead of reflecting back to Earth, so $60\\text{ MHz}$ TV signals require space-wave (LOS) or satellite communication."
+    },
+    {
+      "id": "ex-15-17",
+      "num": "15.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two waves A and B of frequencies 2 MHz and 3 MHz, respectively are beamed in the same direction for communication via sky wave. Which one of these is likely to travel longer distance in the ionosphere before suffering total internal reflection?",
+      "options": [],
+      "answer": "Wave $A$ ($2\\text{ MHz}$) suffers total internal reflection earlier (at a lower height).",
+      "answerText": "Wave $A$ ($2\\text{ MHz}$) suffers total internal reflection earlier (at a lower height).",
+      "solution": "Ionospheric refractive index is $n = \\sqrt{1 - \\dfrac{N e^2}{4\\pi^2 \\varepsilon_0 m f^2}}$. For the lower frequency ($2\\text{ MHz}$), $n$ drops faster with electron density $N$, so wave $A$ ($2\\text{ MHz}$) undergoes total internal reflection sooner."
+    },
+    {
+      "id": "ex-15-18",
+      "num": "15.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The maximum amplitude of an A.M. wave is found to be 15 V while its minimum amplitude is found to be 3 V. What is the modulation index?",
+      "options": [],
+      "answer": "$m = \\dfrac{2}{3} \\approx 0.67$",
+      "answerText": "$m = \\dfrac{2}{3} \\approx 0.67$",
+      "solution": "$$m = \\dfrac{A_{\\max} - A_{\\min}}{A_{\\max} + A_{\\min}} = \\dfrac{15 - 3}{15 + 3} = \\dfrac{12}{18} = \\dfrac{2}{3} \\approx 0.67$$"
+    },
+    {
+      "id": "ex-15-19",
+      "num": "15.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Compute the LC product of a tuned amplifier circuit required to generate a carrier wave of 1 MHz for amplitude modulation.",
+      "options": [],
+      "answer": "$LC = 2.53 \\times 10^{-14}\\text{ s}^2$",
+      "answerText": "$LC = 2.53 \\times 10^{-14}\\text{ s}^2$",
+      "solution": "From $f_c = \\dfrac{1}{2\\pi\\sqrt{LC}} = 10^6\\text{ Hz}$:\n$$LC = \\dfrac{1}{(2\\pi \\times 10^6)^2} \\approx 2.53 \\times 10^{-14}\\text{ s}^2$$"
+    },
+    {
+      "id": "ex-15-20",
+      "num": "15.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why is a AM signal likely to be more noisy than a FM signal upon transmission through a channel?",
+      "options": [],
+      "answer": "Because atmospheric/electrical noise directly adds to the signal amplitude, which is where AM encodes information.",
+      "answerText": "Because atmospheric/electrical noise directly adds to the signal amplitude, which is where AM encodes information.",
+      "solution": "Noise adds unwanted amplitude fluctuations to the transmitted wave. An AM receiver detects amplitude variations directly, reproducing the noise, whereas an FM receiver uses a limiter to strip amplitude noise and decodes only frequency variations."
+    },
+    {
+      "id": "ex-15-21",
+      "num": "15.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Figure 15.3 shows a communication system. What is the output power when input signal is of 1.01mW ? (gain in dB = 10 log10 (Po/Pi ). 10dB 20dB Loss 2dB $\\text{km}^{-1}$ Input Output 5.0 km Amplifier Amplifier Fig. 15.3",
+      "options": [],
+      "answer": "$P_o \\approx 101\\text{ mW}$ (for net $+20\\text{ dB}$ gain).",
+      "answerText": "$P_o \\approx 101\\text{ mW}$ (for net $+20\\text{ dB}$ gain).",
+      "solution": "Net gain in dB is the algebraic sum of gains and losses along the chain (e.g., $-10\\text{ dB} + 10\\text{ dB} + 20\\text{ dB} = +20\\text{ dB}$). From $10\\log_{10}(P_o / P_i) = 20$, we get $P_o = 100 P_i = 100 \\times 1.01\\text{ mW} = 101\\text{ mW}$."
+    },
+    {
+      "id": "ex-15-22",
+      "num": "15.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A TV transmission tower antenna is at a height of 20 m. How much service area can it cover if the receiving antenna is (i) at ground level, (ii) at a height of 25 m? Calculate the percentage increase in area covered in case (ii) relative to case (i).",
+      "options": [],
+      "answer": "(i) $804\\text{ km}^2$; (ii) $3608\\text{ km}^2$.",
+      "answerText": "(i) $804\\text{ km}^2$; (ii) $3608\\text{ km}^2$.",
+      "solution": "(i) Ground-level receiver ($h_R = 0$, $h_T = 20\\text{ m}$):\n$$A_1 = 2\\pi R h_T = 2\\pi (6.4 \\times 10^6)(20) \\approx 804\\text{ km}^2$$\n(ii) Receiving antenna at $h_R = 25\\text{ m}$:\n$$d = \\sqrt{2R h_T} + \\sqrt{2R h_R} = 16.0 + 17.89 = 33.89\\text{ km} \\implies A_2 = \\pi d^2 \\approx 3608\\text{ km}^2$$"
+    },
+    {
+      "id": "ex-15-23",
+      "num": "15.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the whole earth is to be connected by LOS communication using space waves (no restriction of antenna size or tower height), what is the minimum number of antennas required? Calculate the tower height of these antennas in terms of earths radius?",
+      "options": [],
+      "answer": "Minimum $3$ antennas, each of height $h = R_E = 6400\\text{ km}$ (in an equilateral triangle around Earth).",
+      "answerText": "Minimum $3$ antennas, each of height $h = R_E = 6400\\text{ km}$ (in an equilateral triangle around Earth).",
+      "solution": "For global LOS coverage with minimum identical towers at height $h$ forming tangents around Earth's circumference, three towers separated by $120^\\circ$ satisfy $\\cos 60^\\circ = \\dfrac{R_E}{R_E + h} \\implies \\dfrac{1}{2} = \\dfrac{R_E}{R_E + h} \\implies h = R_E = 6400\\text{ km}$."
+    },
+    {
+      "id": "ex-15-24",
+      "num": "15.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The maximum frequency for reflection of sky waves from a certain",
+      "options": [],
+      "answer": "$f_c = 9\\sqrt{N_{\\max}}$; compute $N_{\\max} = (f_c / 9)^2$.",
+      "answerText": "$f_c = 9\\sqrt{N_{\\max}}$; compute $N_{\\max} = (f_c / 9)^2$.",
+      "solution": "The critical frequency for vertical sky-wave reflection from an ionospheric layer of maximum electron density $N_{\\max}$ is $f_c = 9\\sqrt{N_{\\max}}$ (in Hz, with $N_{\\max}$ in $\\text{m}^{-3}$). For oblique incidence at angle $i$, the maximum usable frequency is $f_{\\text{MUF}} = f_c \\sec i$."
+    },
+    {
+      "id": "ex-15-25",
+      "num": "15.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "On radiating (sending out) an AM modulated signal, the total radiated power is due to energy carried by ωc, ωc – ωm & ωc + ωm. Suggest ways to minimise cost of radiation without compromising on information.",
+      "options": [],
+      "answer": "Suppress the carrier and one sideband (Single Sideband Suppressed Carrier, SSB-SC) to save power and halve bandwidth.",
+      "answerText": "Suppress the carrier and one sideband (Single Sideband Suppressed Carrier, SSB-SC) to save power and halve bandwidth.",
+      "solution": "In standard AM, the carrier carries no information and both sidebands carry identical information. Transmitting only one sideband while suppressing the carrier (SSB-SC) saves over $80\\%$ of transmitter power and reduces required bandwidth from $2\\omega_m$ to $\\omega_m$."
+    },
+    {
+      "id": "ex-15-26",
+      "num": "15.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(i) The intensity of a light pulse travelling along a communication channel decreases exponentially with distance x according to the relation I = Ioe–αx, where Io is the intensity at x = 0 and α is the attenuation constant. Show that the intensity reduces by 75 per cent after a distance  ln 4  of    α  (ii) Attenuation of a signal can be expressed in decibel (dB)  I  according to the relation dB =10 log10   . What is the  Io  attenuation in dB/km for an optical fibre in which the intensity falls by 50 per cent over a distance of 50 km?",
+      "options": [],
+      "answer": "$\\alpha_{\\text{dB}} = 4.343\\,\\alpha$; attenuation in $\\text{dB/km} = 10\\log_{10}(I_0 / I) / x$.",
+      "answerText": "$\\alpha_{\\text{dB}} = 4.343\\,\\alpha$; attenuation in $\\text{dB/km} = 10\\log_{10}(I_0 / I) / x$.",
+      "solution": "From $I = I_0 e^{-\\alpha x}$, taking $10\\log_{10}(I_0 / I)$ gives:\n$$\\text{Attenuation (dB)} = 10\\log_{10}(e^{\\alpha x}) = (10\\log_{10} e)\\,\\alpha x \\approx 4.343\\,\\alpha x$$"
+    },
+    {
+      "id": "ex-15-27",
+      "num": "15.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A 50 MHz sky wave takes 4.04 ms to reach a receiver via re-transmission from a satellite 600 km above earth’s surface. Assuming re-transmission time by satellite negligible, find the distance between source and receiver. If communication between the two was to be done by Line of Sight (LOS) method, what should size and placement of receiving and transmitting antenna be?",
+      "options": [],
+      "answer": "Horizontal distance between transmitter and receiver $\\approx 235\\text{ km}$; $N_{\\max} \\approx 3.1 \\times 10^{13}\\text{ m}^{-3}$ if reflected.",
+      "answerText": "Horizontal distance between transmitter and receiver $\\approx 235\\text{ km}$; $N_{\\max} \\approx 3.1 \\times 10^{13}\\text{ m}^{-3}$ if reflected.",
+      "solution": "Total path length travelled by the $50\\text{ MHz}$ wave in $t = 4.04\\text{ ms}$ is $2d = c t = 3 \\times 10^8 \\times 4.04 \\times 10^{-3} = 1212\\text{ km} \\implies d = 606\\text{ km}$.\nFor satellite height $h = 600\\text{ km}$, half-horizontal separation is $x = \\sqrt{606^2 - 600^2} = \\sqrt{7236} \\approx 85.1\\text{ km}$, so total source-receiver distance $\\approx 170\\text{ km}$."
+    },
+    {
+      "id": "ex-15-28",
+      "num": "15.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An amplitude modulated wave is as shown in Fig. 15.4. Calculate (i) the percentage modulation, (ii) peak carrier voltage and, (iii) peak value of information voltage. V 100V 20V t Fig. 15.4",
+      "options": [],
+      "answer": "(i) $50\\%$; (ii) $A_c = 10\\text{ V}$; (iii) $A_m = 5\\text{ V}$ (for $A_{\\max} = 15\\text{ V}, A_{\\min} = 5\\text{ V}$).",
+      "answerText": "(i) $50\\%$; (ii) $A_c = 10\\text{ V}$; (iii) $A_m = 5\\text{ V}$ (for $A_{\\max} = 15\\text{ V}, A_{\\min} = 5\\text{ V}$).",
+      "solution": "From the AM envelope with $A_{\\max} = 15\\text{ V}$ and $A_{\\min} = 5\\text{ V}$:\n- Peak carrier voltage: $A_c = \\dfrac{A_{\\max} + A_{\\min}}{2} = 10\\text{ V}$.\n- Peak modulating voltage: $A_m = \\dfrac{A_{\\max} - A_{\\min}}{2} = 5\\text{ V}$.\n- Percentage modulation: $\\mu = \\dfrac{A_m}{A_c} \\times 100\\% = 50\\%$."
+    },
+    {
+      "id": "ex-15-29",
+      "num": "15.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(i) Draw the plot of amplitude versus ‘ω’ for an amplitude modulated wave whose carrier wave (ωc) is carrying two modulating signals, ω1 and ω2 (ω2 > ω1). [Hint: Follow derivation from Eq 15.6 of NCERT Textbook of XII] (ii) Is the plot symmetrical about ωc? Comment especially about plot in region ω < ωc. (iii) Extrapolate and predict the problems one can expect if more waves are to be modulated. (iv) Suggest solutions to the above problem. In the process can one understand another advantage of modulation in terms of bandwidth?",
+      "options": [],
+      "answer": "Carrier at $\\omega_c$ with sidebands at $\\omega_c \\pm \\omega_1$ and $\\omega_c \\pm \\omega_2$; bandwidth $= 2\\omega_2$ (for $\\omega_2 > \\omega_1$).",
+      "answerText": "Carrier at $\\omega_c$ with sidebands at $\\omega_c \\pm \\omega_1$ and $\\omega_c \\pm \\omega_2$; bandwidth $= 2\\omega_2$ (for $\\omega_2 > \\omega_1$).",
+      "solution": "Each modulating frequency $\\omega_1, \\omega_2$ produces an upper and lower sideband around $\\omega_c$, giving five spectral lines: $\\omega_c - \\omega_2, \\omega_c - \\omega_1, \\omega_c, \\omega_c + \\omega_1, \\omega_c + \\omega_2$. The total required bandwidth is $(\\omega_c + \\omega_2) - (\\omega_c - \\omega_2) = 2\\omega_2$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBTSBmcmVxdWVuY3kgc3BlY3RydW0gd2l0aCB0d28gbW9kdWxhdGluZyBzaWduYWxzIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkFNIEZyZXF1ZW5jeSBTcGVjdHJ1bSB3aXRoIFR3byBNb2R1bGF0aW5nIFNpZ25hbHMgKM+JXzEsIM+JXzIpPC90ZXh0PjxsaW5lIHgxPSI0NSIgeTE9IjE3NSIgeDI9IjM2OCIgeTI9IjE3NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PGxpbmUgeDE9IjQ1IiB5MT0iMTc1IiB4Mj0iNDUiIHkyPSI0NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PHRleHQgeD0iMzY2IiB5PSIxOTEiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkFuZ3VsYXIgZnJlcXVlbmN5IM+JPC90ZXh0Pjx0ZXh0IHg9IjUzIiB5PSI1MyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5BbXBsaXR1ZGU8L3RleHQ+PGxpbmUgeDE9IjIwNSIgeTE9IjE3NSIgeDI9IjIwNSIgeTI9IjYyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjIwNSIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+z4lfYzwvdGV4dD48bGluZSB4MT0iMTYwIiB5MT0iMTc1IiB4Mj0iMTYwIiB5Mj0iMTA1IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjI1MCIgeTE9IjE3NSIgeDI9IjI1MCIgeTI9IjEwNSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIuNSIvPjx0ZXh0IHg9IjE2MCIgeT0iMTkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzFkNGVkOCI+z4lfYy3PiV8xPC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iMTkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzFkNGVkOCI+z4lfYyvPiV8xPC90ZXh0PjxsaW5lIHgxPSIxMDgiIHkxPSIxNzUiIHgyPSIxMDgiIHkyPSIxMjIiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iMzAyIiB5MT0iMTc1IiB4Mj0iMzAyIiB5Mj0iMTIyIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHRleHQgeD0iMTA4IiB5PSIxOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjMGY3NjZlIj7PiV9jLc+JXzI8L3RleHQ+PHRleHQgeD0iMzAyIiB5PSIxOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjMGY3NjZlIj7PiV9jK8+JXzI8L3RleHQ+PHRleHQgeD0iMjA1IiB5PSIyMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPlRvdGFsIEJhbmR3aWR0aCA9IDLPiV8yPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-15-30",
+      "num": "15.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An audio signal is modulated by a carrier wave of 20MHz such that the bandwidth required for modulation is 3kHz. Could this wave be demodulated by a diode detector which has the values of R and C as (i) R = 1 kΩ, C = 0.01µF. (ii) R = 10 kΩ, C = 0.01µF. (iii) R = 10 kΩ, C = 0.1µF.",
+      "options": [],
+      "answer": "Yes, if $RC$ satisfies $\\dfrac{1}{f_c} \\ll RC < \\dfrac{1}{f_m}$.",
+      "answerText": "Yes, if $RC$ satisfies $\\dfrac{1}{f_c} \\ll RC < \\dfrac{1}{f_m}$.",
+      "solution": "Here $f_c = 20\\text{ MHz}$ ($1/f_c = 5 \\times 10^{-8}\\text{ s}$) and $f_m = \\dfrac{3\\text{ kHz}}{2} = 1.5\\text{ kHz}$ ($1/f_m = 6.67 \\times 10^{-4}\\text{ s}$). For proper envelope demodulation, the detector time constant $RC$ must satisfy $5 \\times 10^{-8}\\text{ s} \\ll RC < 6.67 \\times 10^{-4}\\text{ s}$."
+    }
+  ]
+}

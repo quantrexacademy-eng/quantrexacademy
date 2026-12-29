@@ -99,10 +99,34 @@
       "*.bat",
       "*.ps1",
       "*.py",
+      "*.map",
+      "**/*.map",
+      "*.csv",
+      "**/*.csv",
+      "reports/**",
       "serviceAccount*.json",
       "data/marks_config.json",
       "tools/marks_credentials.json",
-      "tools/marks_token.json"],
+      "tools/marks_token.json",
+      "_live_aiims.json",
+      "_live_data.js",
+      "index_original.html",
+      "landing_old.html",
+      "scratch_vercel.html",
+      "body.txt",
+      "ncert-textbook.html",
+      "assets/quantrex-cinematic.mp4",
+      "data/qx_image_scan.json",
+      "data/qx_question_audit.json",
+      "data/qx_audit_report.json",
+      "data/qx_image_review.json",
+      "data/_proofread_fix.json",
+      "data/_proofread_summary.json",
+      "data/qx_watermark_audit.json",
+      "data/qx_watermark_progress.json",
+      "data/qx_adv_rty_audit.json",
+      "data/qx_adv_rty_repair_log.json",
+      "data/qx_medical_import_report.json"],
     "headers": [
       {
         "source": "**",
@@ -137,6 +161,15 @@
       },
       {
         "source": "**/*.@(woff|woff2|ttf|otf|eot)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(mp4|webm|mp3|ogg|wav)",
         "headers": [
           {
             "key": "Cache-Control",

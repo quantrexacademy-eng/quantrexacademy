@@ -1,0 +1,467 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch9-mechanical-properties-of-fluids",
+  "chapterTitle": "Mechanical Properties of Fluids",
+  "section": "exemplar",
+  "count": 23,
+  "questions": [
+    {
+      "id": "ex-10-1",
+      "num": "10.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A tall cylinder is filled with viscous oil. A round pebble is dropped from the top with zero initial velocity. From the plot shown in Fig. 10.1, indicate the one that represents the velocity ($v$) of the pebble as a function of time ($t$).",
+      "options": [
+        {
+          "key": "a",
+          "text": ""
+        },
+        {
+          "key": "b",
+          "text": ""
+        },
+        {
+          "key": "c",
+          "text": ""
+        },
+        {
+          "key": "d",
+          "text": "Fig. 10.1"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Initially $v = 0$, so the viscous drag $6\\pi\\eta r v = 0$ and the pebble accelerates downward. As $v$ increases, viscous drag increases until net force becomes zero and the pebble attains a constant terminal velocity $v_t$. Thus $v$ rises smoothly from zero and approaches a horizontal asymptote, shown in graph **(c)**. Correct option: **(c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTY1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE2NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxNjMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEwLjE6IFBlYmJsZSBGYWxsaW5nIGluIFZpc2NvdXMgT2lsPC90ZXh0PgogIAogICAgPCEtLSA0IG1pbmkgdi10IGdyYXBocyAoYSksIChiKSwgKGMpLCAoZCkgLS0+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCwzOCkiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iNzIiIHkyPSIxOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iNDUiIHk9Ijg0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPihhKTwvdGV4dD4KICAgIDwvZz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMCwzOCkiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxwYXRoIGQ9Ik0gMTIgNjggUSA1MiA2MiA3MiAxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iNDUiIHk9Ijg0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPihiKTwvdGV4dD4KICAgIDwvZz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCwzOCkiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjI0IiB4Mj0iNzQiIHkyPSIyNCIgc3Ryb2tlPSIjOTNjNWZkIiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz4KICAgICAgPHBhdGggZD0iTSAxMiA2OCBRIDI4IDI2IDc0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICAgIDx0ZXh0IHg9IjQ1IiB5PSI4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj4oYykg4pyTIHYg4oaSIHbigpw8L3RleHQ+CiAgICA8L2c+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTAsMzgpIj4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSI3OCIgeTI9IjY4IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iMTIiIHkyPSIxMCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgICA8cGF0aCBkPSJNIDEyIDIwIFEgMjggNjAgNzQgNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjQ1IiB5PSI4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij4oZCk8L3RleHQ+CiAgICA8L2c+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+VmVydGljYWwgYXhpczogdmVsb2NpdHkgdiAgIHwgICBIb3Jpem9udGFsIGF4aXM6IHRpbWUgdDwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTY1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE2NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxNjMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEwLjE6IFBlYmJsZSBGYWxsaW5nIGluIFZpc2NvdXMgT2lsPC90ZXh0PgogIAogICAgPCEtLSA0IG1pbmkgdi10IGdyYXBocyAoYSksIChiKSwgKGMpLCAoZCkgLS0+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCwzOCkiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iNzIiIHkyPSIxOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iNDUiIHk9Ijg0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPihhKTwvdGV4dD4KICAgIDwvZz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMCwzOCkiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxwYXRoIGQ9Ik0gMTIgNjggUSA1MiA2MiA3MiAxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iNDUiIHk9Ijg0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPihiKTwvdGV4dD4KICAgIDwvZz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCwzOCkiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjI0IiB4Mj0iNzQiIHkyPSIyNCIgc3Ryb2tlPSIjOTNjNWZkIiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz4KICAgICAgPHBhdGggZD0iTSAxMiA2OCBRIDI4IDI2IDc0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICAgIDx0ZXh0IHg9IjQ1IiB5PSI4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj4oYykg4pyTIHYg4oaSIHbigpw8L3RleHQ+CiAgICA8L2c+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTAsMzgpIj4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSI3OCIgeTI9IjY4IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iMTIiIHkyPSIxMCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgICA8cGF0aCBkPSJNIDEyIDIwIFEgMjggNjAgNzQgNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjQ1IiB5PSI4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij4oZCk8L3RleHQ+CiAgICA8L2c+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+VmVydGljYWwgYXhpczogdmVsb2NpdHkgdiAgIHwgICBIb3Jpem9udGFsIGF4aXM6IHRpbWUgdDwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-10-2",
+      "num": "10.2",
+      "tag": "MCQ I",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Which of the following diagrams (Fig. 10.2) does not represent a streamline flow? (a), (b), (c), or (d).",
+      "options": [],
+      "answer": "(d)",
+      "answerText": "(d)",
+      "solution": "In steady streamline flow, two streamlines can **never intersect**; if they did, a fluid particle at the intersection would have two different velocities simultaneously, which is impossible. Diagram **(d)** shows intersecting lines, so it does not represent streamline flow. Correct option: **(d)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTU1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE1NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxNTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEwLjI6IFN0cmVhbWxpbmUgRmxvdyBQYXR0ZXJuczwvdGV4dD4KICAKICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1LDM4KSI+CiAgICAgIDxwYXRoIGQ9Ik0gMTAgMjAgTCA3NSAyMCBNIDEwIDM4IEwgNzUgMzggTSAxMCA1NiBMIDc1IDU2IiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICAgIDx0ZXh0IHg9IjQyIiB5PSI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij4oYSk8L3RleHQ+CiAgICA8L2c+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDUsMzgpIj4KICAgICAgPHBhdGggZD0iTSAxMCAxNSBRIDQyIDMwIDc1IDI1IE0gMTAgMzggTCA3NSAzOCBNIDEwIDYxIFEgNDIgNDYgNzUgNTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgICAgPHRleHQgeD0iNDIiIHk9Ijc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPihiKTwvdGV4dD4KICAgIDwvZz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5NSwzOCkiPgogICAgICA8cGF0aCBkPSJNIDEwIDI4IFEgNDIgMTAgNzUgMjggTSAxMCA0MiBRIDQyIDI0IDc1IDQyIE0gMTAgNTYgUSA0MiAzOCA3NSA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgICA8dGV4dCB4PSI0MiIgeT0iNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+KGMpPC90ZXh0PgogICAgPC9nPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjg1LDM4KSI+CiAgICAgIDxwYXRoIGQ9Ik0gMTAgMTggTCA3NSA1OCBNIDEwIDU4IEwgNzUgMTggTSAxMCAzOCBMIDc1IDM4IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICA8Y2lyY2xlIGN4PSI0MiIgY3k9IjM4IiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+CiAgICAgIDx0ZXh0IHg9IjQyIiB5PSI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4oZCkgSW50ZXJzZWN0aW5nIOKclzwvdGV4dD4KICAgIDwvZz4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5Ij5Ud28gc3RyZWFtbGluZXMgY2FuIG5ldmVyIGludGVyc2VjdCAodW5pcXVlIHZlbG9jaXR5IGF0IGVhY2ggcG9pbnQpPC90ZXh0PgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTU1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE1NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxNTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEwLjI6IFN0cmVhbWxpbmUgRmxvdyBQYXR0ZXJuczwvdGV4dD4KICAKICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1LDM4KSI+CiAgICAgIDxwYXRoIGQ9Ik0gMTAgMjAgTCA3NSAyMCBNIDEwIDM4IEwgNzUgMzggTSAxMCA1NiBMIDc1IDU2IiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICAgIDx0ZXh0IHg9IjQyIiB5PSI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij4oYSk8L3RleHQ+CiAgICA8L2c+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDUsMzgpIj4KICAgICAgPHBhdGggZD0iTSAxMCAxNSBRIDQyIDMwIDc1IDI1IE0gMTAgMzggTCA3NSAzOCBNIDEwIDYxIFEgNDIgNDYgNzUgNTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgICAgPHRleHQgeD0iNDIiIHk9Ijc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPihiKTwvdGV4dD4KICAgIDwvZz4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5NSwzOCkiPgogICAgICA8cGF0aCBkPSJNIDEwIDI4IFEgNDIgMTAgNzUgMjggTSAxMCA0MiBRIDQyIDI0IDc1IDQyIE0gMTAgNTYgUSA0MiAzOCA3NSA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgICA8dGV4dCB4PSI0MiIgeT0iNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+KGMpPC90ZXh0PgogICAgPC9nPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjg1LDM4KSI+CiAgICAgIDxwYXRoIGQ9Ik0gMTAgMTggTCA3NSA1OCBNIDEwIDU4IEwgNzUgMTggTSAxMCAzOCBMIDc1IDM4IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICA8Y2lyY2xlIGN4PSI0MiIgY3k9IjM4IiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+CiAgICAgIDx0ZXh0IHg9IjQyIiB5PSI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4oZCkgSW50ZXJzZWN0aW5nIOKclzwvdGV4dD4KICAgIDwvZz4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5Ij5Ud28gc3RyZWFtbGluZXMgY2FuIG5ldmVyIGludGVyc2VjdCAodW5pcXVlIHZlbG9jaXR5IGF0IGVhY2ggcG9pbnQpPC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-10-3",
+      "num": "10.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Along a streamline",
+      "options": [
+        {
+          "key": "a",
+          "text": "the velocity of a fluid particle remains constant"
+        },
+        {
+          "key": "b",
+          "text": "the velocity of all fluid particles crossing a given position is constant"
+        },
+        {
+          "key": "c",
+          "text": "the velocity of all fluid particles at a given instant is constant"
+        },
+        {
+          "key": "d",
+          "text": "the speed of a fluid particle remains constant"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "In steady (streamline) flow, every fluid particle passing through a given spatial point has the exact same velocity (magnitude and direction), though its velocity may change from one point to another along the streamline. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-10-4",
+      "num": "10.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An ideal fluid flows through a pipe of circular cross-section made of two sections with diameters 2.5 cm and 3.75 cm. The ratio of the velocities in the two pipes is",
+      "options": [
+        {
+          "key": "a",
+          "text": "9:4"
+        },
+        {
+          "key": "b",
+          "text": "3:2"
+        },
+        {
+          "key": "c",
+          "text": "3: 2"
+        },
+        {
+          "key": "d",
+          "text": "2: 3"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "By the equation of continuity, $A_1 v_1 = A_2 v_2 \\implies \\dfrac{v_1}{v_2} = \\dfrac{A_2}{A_1} = \\left(\\dfrac{d_2}{d_1}\\right)^2$.\n$$\\dfrac{v_1}{v_2} = \\left(\\dfrac{3.75}{2.5}\\right)^2 = \\left(\\dfrac{3}{2}\\right)^2 = \\dfrac{9}{4}$$\n\nCorrect option: **(a)**."
+    },
+    {
+      "id": "ex-10-5",
+      "num": "10.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The angle of contact at the interface of water -glass is 0°, Ethylalcohol-glass is 0°, Mercury-glass is 140° and Methyliodide- glass is 30°. A glass capillary is put in a trough containing one of these four liquids. It is observed that the meniscus is convex. The liquid in the trough is",
+      "options": [
+        {
+          "key": "a",
+          "text": "water"
+        },
+        {
+          "key": "b",
+          "text": "ethylalcohol"
+        },
+        {
+          "key": "c",
+          "text": "mercury"
+        },
+        {
+          "key": "d",
+          "text": "methyliodide"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "A meniscus in a glass capillary is **convex** (curving downward at the walls) when the angle of contact is obtuse ($\\theta > 90^\\circ$). Among the four liquids, only **mercury** has an obtuse contact angle ($140^\\circ$) with glass. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-10-6",
+      "num": "10.6",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "For a surface molecule",
+      "options": [
+        {
+          "key": "a",
+          "text": "the net force on it is zero"
+        },
+        {
+          "key": "b",
+          "text": "there is a net downward force"
+        },
+        {
+          "key": "c",
+          "text": "the potential energy is less than that of a molecule inside"
+        },
+        {
+          "key": "d",
+          "text": "the potential energy is more than that of a molecule inside"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "A molecule at the free surface of a liquid in equilibrium has zero net time-averaged force (repulsive forces from closer neighbours balance the net inward cohesive pull) $\\implies$ **(a)** is true.\n\nBecause work must be done against inward cohesive forces to bring a molecule from the bulk to the surface, a surface molecule has **higher potential energy** than a molecule inside $\\implies$ **(d)** is true.\n\nCorrect options: **(a), (d)**."
+    },
+    {
+      "id": "ex-10-7",
+      "num": "10.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Pressure is a scalar quantity because",
+      "options": [
+        {
+          "key": "a",
+          "text": "it is the ratio of force to area and both force and area are vectors"
+        },
+        {
+          "key": "b",
+          "text": "it is the ratio of the magnitude of the force to area"
+        },
+        {
+          "key": "c",
+          "text": "it is the ratio of the component of the force normal to the area"
+        },
+        {
+          "key": "d",
+          "text": "it does not depend on the size of the area chosen"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "Pressure is defined as the ratio of the **component of force normal to the area** to the area ($P = F_{\\perp}/A$), and in a fluid at rest it is independent of the orientation or size of the small area chosen (Pascal's law). Hence it has no direction and is a scalar. Correct options: **(c), (d)**."
+    },
+    {
+      "id": "ex-10-8",
+      "num": "10.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A wooden block with a coin placed on its top floats in water as shown in Fig. 10.3. The distances $l$ and $h$ are shown in the figure. After some time the coin falls into the water. Then:",
+      "options": [
+        {
+          "key": "a",
+          "text": "l decreases"
+        },
+        {
+          "key": "b",
+          "text": "h decreases"
+        },
+        {
+          "key": "c",
+          "text": "l increases"
+        },
+        {
+          "key": "d",
+          "text": "h increase. Fig. 10.3"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(a), (b)",
+      "solution": "- When the coin falls off the block, the weight supported by the wooden block decreases, so it floats higher and the submerged depth $l$ decreases $\\implies$ **(a)** is true.\n- While on the block, the coin displaced a volume of water equal to $m_{\\text{coin}} / \\rho_w$. Once submerged at the bottom, it displaces only its own volume $m_{\\text{coin}} / \\rho_{\\text{coin}}$. Since $\\rho_{\\text{coin}} > \\rho_w$, less water is displaced, so the water level $h$ decreases $\\implies$ **(b)** is true.\n\nCorrect options: **(a), (b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjAwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxOTgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEwLjM6IEZsb2F0aW5nIFdvb2RlbiBCbG9jayB3aXRoIENvaW48L3RleHQ+CiAgCiAgICA8IS0tIEJlYWtlciB3aXRoIHdhdGVyIC0tPgogICAgPHJlY3QgeD0iODUiIHk9Ijc1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjEwNSIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSJub25lIi8+CiAgICA8cGF0aCBkPSJNIDg1IDQ1IEwgODUgMTgwIEwgMjk1IDE4MCBMIDI5NSA0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPGxpbmUgeDE9Ijg1IiB5MT0iNzUiIHgyPSIyOTUiIHkyPSI3NSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPCEtLSBXb29kZW4gYmxvY2sgLS0+CiAgICA8cmVjdCB4PSIxNDUiIHk9IjU1IiB3aWR0aD0iOTAiIGhlaWdodD0iNTgiIHJ4PSIzIiBmaWxsPSIjZmRlNjhhIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8dGV4dCB4PSIxOTAiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiM5MjQwMGUiPldvb2Q8L3RleHQ+CiAgICA8IS0tIENvaW4gLS0+CiAgICA8cmVjdCB4PSIxNzQiIHk9IjQ1IiB3aWR0aD0iMzIiIGhlaWdodD0iMTAiIHJ4PSIyIiBmaWxsPSIjOTRhM2I4IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4zIi8+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMzM0MTU1Ij5Db2luPC90ZXh0PgogICAgPCEtLSBEaW1lbnNpb24gbCAoc3VibWVyZ2VkIGRlcHRoKSAtLT4KICAgIDxsaW5lIHgxPSIxMzIiIHkxPSI3NSIgeDI9IjEzMiIgeTI9IjExMyIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLXN0YXJ0PSJ1cmwoI2Fyci1yZWQpIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+CiAgICA8dGV4dCB4PSIxMjQiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5sPC90ZXh0PgogICAgPCEtLSBEaW1lbnNpb24gaCAod2F0ZXIgbGV2ZWwpIC0tPgogICAgPGxpbmUgeDE9IjMxMiIgeTE9Ijc1IiB4Mj0iMzEyIiB5Mj0iMTgwIiBzdHJva2U9IiMwNTk2NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItc3RhcnQ9InVybCgjYXJyLWdyZWVuKSIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+CiAgICA8dGV4dCB4PSIzMjIiIHk9IjEzMiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+aDwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjAwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxOTgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEwLjM6IEZsb2F0aW5nIFdvb2RlbiBCbG9jayB3aXRoIENvaW48L3RleHQ+CiAgCiAgICA8IS0tIEJlYWtlciB3aXRoIHdhdGVyIC0tPgogICAgPHJlY3QgeD0iODUiIHk9Ijc1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjEwNSIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSJub25lIi8+CiAgICA8cGF0aCBkPSJNIDg1IDQ1IEwgODUgMTgwIEwgMjk1IDE4MCBMIDI5NSA0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPGxpbmUgeDE9Ijg1IiB5MT0iNzUiIHgyPSIyOTUiIHkyPSI3NSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPCEtLSBXb29kZW4gYmxvY2sgLS0+CiAgICA8cmVjdCB4PSIxNDUiIHk9IjU1IiB3aWR0aD0iOTAiIGhlaWdodD0iNTgiIHJ4PSIzIiBmaWxsPSIjZmRlNjhhIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8dGV4dCB4PSIxOTAiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiM5MjQwMGUiPldvb2Q8L3RleHQ+CiAgICA8IS0tIENvaW4gLS0+CiAgICA8cmVjdCB4PSIxNzQiIHk9IjQ1IiB3aWR0aD0iMzIiIGhlaWdodD0iMTAiIHJ4PSIyIiBmaWxsPSIjOTRhM2I4IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4zIi8+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMzM0MTU1Ij5Db2luPC90ZXh0PgogICAgPCEtLSBEaW1lbnNpb24gbCAoc3VibWVyZ2VkIGRlcHRoKSAtLT4KICAgIDxsaW5lIHgxPSIxMzIiIHkxPSI3NSIgeDI9IjEzMiIgeTI9IjExMyIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLXN0YXJ0PSJ1cmwoI2Fyci1yZWQpIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+CiAgICA8dGV4dCB4PSIxMjQiIHk9Ijk4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5sPC90ZXh0PgogICAgPCEtLSBEaW1lbnNpb24gaCAod2F0ZXIgbGV2ZWwpIC0tPgogICAgPGxpbmUgeDE9IjMxMiIgeTE9Ijc1IiB4Mj0iMzEyIiB5Mj0iMTgwIiBzdHJva2U9IiMwNTk2NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItc3RhcnQ9InVybCgjYXJyLWdyZWVuKSIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+CiAgICA8dGV4dCB4PSIzMjIiIHk9IjEzMiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+aDwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-10-9",
+      "num": "10.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "With increase in temperature, the viscosity of",
+      "options": [
+        {
+          "key": "a",
+          "text": "gases decreases"
+        },
+        {
+          "key": "b",
+          "text": "liquids increases"
+        },
+        {
+          "key": "c",
+          "text": "gases increases"
+        },
+        {
+          "key": "d",
+          "text": "liquids decreases"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "With increase in temperature:\n- In gases, higher thermal speeds increase momentum exchange between adjacent layers, so viscosity **increases** $\\implies$ **(c)**.\n- In liquids, higher temperature weakens intermolecular cohesive forces, so viscosity **decreases** $\\implies$ **(d)**.\n\nCorrect options: **(c), (d)**."
+    },
+    {
+      "id": "ex-10-10",
+      "num": "10.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Streamline flow is more likely for liquids with",
+      "options": [
+        {
+          "key": "a",
+          "text": "high density"
+        },
+        {
+          "key": "b",
+          "text": "high viscosity"
+        },
+        {
+          "key": "c",
+          "text": "low density"
+        },
+        {
+          "key": "d",
+          "text": "low viscosity"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "Streamline (laminar) flow occurs when the Reynolds number $R_e = \\dfrac{\\rho v D}{\\eta}$ is small. Thus streamline flow is favoured by high viscosity ($\\eta$) and low density ($\\rho$). Correct options: **(b), (c)**."
+    },
+    {
+      "id": "ex-10-11",
+      "num": "10.11",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is viscosity a vector?",
+      "options": [],
+      "answer": "No.",
+      "answerText": "No.",
+      "solution": "**No.** Viscosity (coefficient of viscosity $\\eta$) is a **scalar** property of a fluid; it is the proportionality constant relating shear stress to the velocity gradient ($\\tau = \\eta\\,dv/dy$)."
+    },
+    {
+      "id": "ex-10-12",
+      "num": "10.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is surface tension a vector?",
+      "options": [],
+      "answer": "No.",
+      "answerText": "No.",
+      "solution": "**No.** Surface tension $S$ is a **scalar** quantity; it equals the surface energy per unit area (or magnitude of force per unit length acting tangentially in all directions along the surface)."
+    },
+    {
+      "id": "ex-10-13",
+      "num": "10.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Iceberg floats in water with part of it submerged. What is the fraction of the volume of iceberg submerged if the density of ice is ρi = 0.917 g $\\text{cm}^{-3}$?",
+      "options": [],
+      "answer": "$0.917$ (or $91.7\\%$)",
+      "answerText": "$0.917$ (or $91.7\\%$)",
+      "solution": "Let $V$ be the total volume of the iceberg and $x$ be the submerged fraction. For flotation, weight equals buoyant force:\n$$\\rho_i V g = \\rho_w (x V) g \\implies x = \\dfrac{\\rho_i}{\\rho_w} = \\dfrac{0.917\\ \\text{g cm}^{-3}}{1.000\\ \\text{g cm}^{-3}} = 0.917$$\n\nThus, $91.7\\%$ of the iceberg's volume is submerged."
+    },
+    {
+      "id": "ex-10-14",
+      "num": "10.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A vessel filled with water is kept on a weighing pan and the scale adjusted to zero. A block of mass M and density ρ is suspended by a massless spring of spring constant k. This block is submerged inside into the water in the vessel. What is the reading of the scale?",
+      "options": [],
+      "answer": "$\\rho_w V g$ (equal to the buoyant force on the block)",
+      "answerText": "$\\rho_w V g$",
+      "solution": "When the block of volume $V$ is submerged in water, the water exerts an upward buoyant force $F_B = \\rho_w V g$ on the block. By Newton's third law, the block exerts an equal downward reaction force $\\rho_w V g$ on the water, which is transmitted to the weighing pan.\n\nSince the scale was tarred (set to zero) with the vessel and water already on it, the new reading of the scale is $\\rho_w V g$ (or mass reading $\\rho_w V = \\dfrac{\\rho_w}{\\rho}M$)."
+    },
+    {
+      "id": "ex-10-15",
+      "num": "10.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A cubical block of density ρ is floating on the surface of water. Out of its height L, fraction x is submerged in water. The vessel is in an elevator accelerating upward with acceleration a . What is the fraction immersed?",
+      "options": [],
+      "answer": "$x = \\dfrac{\\rho}{\\rho_w}$ (unchanged)",
+      "answerText": "$x = \\dfrac{\\rho}{\\rho_w}$ (unchanged)",
+      "solution": "In an elevator accelerating upward with acceleration $a$, the effective gravitational acceleration is $g_{\\text{eff}} = g + a$. For equilibrium of the floating cube of volume $L^3$:\n$$\\rho L^3 (g + a) = \\rho_w (x L^3)(g + a) \\implies x = \\dfrac{\\rho}{\\rho_w}$$\n\nThus, the submerged fraction remains **unchanged** and is independent of the elevator's upward acceleration."
+    },
+    {
+      "id": "ex-10-16",
+      "num": "10.16",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The sap in trees, which consists mainly of water in summer, rises in a system of capillaries of radius $r = 2.5 \\times 10^{-5}\\ \\text{m}$. The surface tension of sap is $T = 7.28 \\times 10^{-2}\\ \\text{N m}^{-1}$ and the angle of contact is $0^\\circ$. Does surface tension alone account for the supply of water to the top of all trees?",
+      "options": [],
+      "answer": "No; maximum capillary rise is only $0.59\\ \\text{m} \\approx 0.6\\ \\text{m}$.",
+      "answerText": "No ($h \\approx 0.6\\ \\text{m}$).",
+      "solution": "Capillary rise height is given by:\n$$h = \\dfrac{2T\\cos\\theta}{\\rho g r} = \\dfrac{2 \\times 7.28 \\times 10^{-2} \\times \\cos 0^\\circ}{10^{3} \\times 9.8 \\times 2.5 \\times 10^{-5}} \\approx 0.594\\ \\text{m} \\approx 0.6\\ \\text{m}$$\n\nSince many trees are tens of metres tall, **no**, surface tension (capillary action) alone cannot account for the supply of water to the top of all trees."
+    },
+    {
+      "id": "ex-10-17",
+      "num": "10.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The free surface of oil in a tanker, at rest, is horizontal. If the tanker starts accelerating the free surface will be titled by an angle θ. If the acceleration is a m $\\text{s}^{-2}$, what will be the slope of the free surface?.",
+      "options": [],
+      "answer": "$\\tan\\theta = \\dfrac{a}{g}$",
+      "answerText": "$\\tan\\theta = \\dfrac{a}{g}$",
+      "solution": "In the accelerating frame of the tanker (moving horizontally with acceleration $a$), a unit volume of oil at the free surface experiences weight $\\rho g$ downward and pseudo-force $\\rho a$ backward.\n\nAt equilibrium, the free surface is perpendicular to the effective gravity vector, so the tangential components along the tilted surface cancel:\n$$\\rho g \\sin\\theta = \\rho a \\cos\\theta \\implies \\tan\\theta = \\dfrac{a}{g}$$\n\nThus, the slope of the free surface is $\\tan\\theta = \\dfrac{a}{g}$."
+    },
+    {
+      "id": "ex-10-18",
+      "num": "10.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two mercury droplets of radii 0.1 cm. and 0.2 cm. collapse into one single drop. What amount of energy is released? The surface tension of mercury T= $435.5 \\times 10^{-3}$ N $\\text{m}^{-1}$.",
+      "options": [],
+      "answer": "$3.69 \\times 10^{-6}\\ \\text{J}$ (or $\\approx 3.7 \\times 10^{-6}\\ \\text{J}$)",
+      "answerText": "$3.69 \\times 10^{-6}\\ \\text{J}$",
+      "solution": "Given: $r_1 = 0.1\\ \\text{cm} = 10^{-3}\\ \\text{m}$, $r_2 = 0.2\\ \\text{cm} = 2 \\times 10^{-3}\\ \\text{m}$, $T = 0.4355\\ \\text{N m}^{-1}$.\n\nBy conservation of volume ($\\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi r_1^3 + \\frac{4}{3}\\pi r_2^3$):\n$$R = (r_1^3 + r_2^3)^{1/3} = (0.001 + 0.008)^{1/3}\\ \\text{cm} = (0.009)^{1/3}\\ \\text{cm} \\approx 0.2080\\ \\text{cm}$$\n\nEnergy released equals the decrease in surface energy:\n$$\\Delta U = 4\\pi T\\bigl[(r_1^2 + r_2^2) - R^2\\bigr] = 4\\pi (0.4355)\\bigl[(0.01 + 0.04) - 0.04327\\bigr] \\times 10^{-4}$$\n$$\\Delta U = 5.473 \\times 6.73 \\times 10^{-7} \\approx 3.69 \\times 10^{-6}\\ \\text{J}$$\n(Rounding $R \\approx 0.21\\ \\text{cm}$ gives $3.2 \\times 10^{-6}\\ \\text{J}$.)"
+    },
+    {
+      "id": "ex-10-19",
+      "num": "10.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a drop of liquid breaks into smaller droplets, it results in lowering of temperature of the droplets. Let a drop of radius R, break into N small droplets each of radius r. Estimate the drop in temperature.",
+      "options": [],
+      "answer": "$\\Delta\\theta = \\dfrac{3T}{\\rho s}\\left(\\dfrac{1}{r} - \\dfrac{1}{R}\\right)$",
+      "answerText": "$\\Delta\\theta = \\dfrac{3T}{\\rho s}\\left(\\dfrac{1}{r} - \\dfrac{1}{R}\\right)$",
+      "solution": "By conservation of volume, $\\dfrac{4}{3}\\pi R^3 = N \\cdot \\dfrac{4}{3}\\pi r^3 \\implies N = \\dfrac{R^3}{r^3}$.\n\nIncrease in surface energy when the drop breaks into $N$ droplets:\n$$\\Delta U = 4\\pi T(N r^2 - R^2) = 4\\pi T\\left(\\dfrac{R^3}{r} - R^2\\right) = 4\\pi T R^3\\left(\\dfrac{1}{r} - \\dfrac{1}{R}\\right)$$\n\nThis energy comes from the internal thermal energy of the drop of mass $m = \\dfrac{4}{3}\\pi R^3 \\rho$ and specific heat $s$, causing a temperature drop $\\Delta\\theta$:\n$$m s \\Delta\\theta = \\Delta U \\implies \\Delta\\theta = \\dfrac{4\\pi T R^3 (1/r - 1/R)}{\\frac{4}{3}\\pi R^3 \\rho s} = \\dfrac{3T}{\\rho s}\\left(\\dfrac{1}{r} - \\dfrac{1}{R}\\right)$$"
+    },
+    {
+      "id": "ex-10-20",
+      "num": "10.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The surface tension and vapour pressure of water at $20^\\circ\\text{C}$ is $7.28 \\times 10^{-2}\\ \\text{N m}^{-1}$ and $2.33 \\times 10^{3}\\ \\text{Pa}$, respectively. What is the radius of the smallest spherical water droplet which can form without evaporating at $20^\\circ\\text{C}$?",
+      "options": [],
+      "answer": "$6.25 \\times 10^{-5}\\ \\text{m}$",
+      "answerText": "$6.25 \\times 10^{-5}\\ \\text{m}$",
+      "solution": "A water droplet will not evaporate if the excess surface-tension pressure inside it does not exceed the saturation vapour pressure $P_v = 2.33 \\times 10^{3}\\ \\text{Pa}$.\n\nSetting $\\dfrac{2T}{r} = P_v$:\n$$r = \\dfrac{2T}{P_v} = \\dfrac{2 \\times 7.28 \\times 10^{-2}}{2.33 \\times 10^{3}} = 6.25 \\times 10^{-5}\\ \\text{m}$$"
+    },
+    {
+      "id": "ex-10-21",
+      "num": "10.21",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(a) Pressure decreases as one ascends the atmosphere. If the density of air is ρ, what is the change in pressure dp over a differential height dh? (b) Considering the pressure p to be proportional to the density, find the pressure p at a height h if the pressure on the surface of the earth is p0. (c) If p0 = $1.03 \\times 10^{5}$ N $\\text{m}^{-2}$, ρ0 = 1.29 kg $\\text{m}^{-3}$ and g = 9.8 m $\\text{s}^{-2}$, at what height will the pressure drop to (1/10) the value at the surface of the earth? (d) This model of the atmosphere works for relatively small distances. Identify the underlying assumption that limits the model.",
+      "options": [],
+      "answer": "(a) $dp = -\\rho g\\,dh$  (b) $p = p_0 e^{-(\\rho_0 g / p_0)h}$  (c) $18.8\\ \\text{km}$  (d) Assumes constant temperature and constant $g$.",
+      "answerText": "(a) $dp = -\\rho g\\,dh$; (b) $p = p_0 e^{-\\rho_0 g h / p_0}$; (c) $18.8\\ \\text{km}$; (d) Isothermal & constant $g$ assumptions.",
+      "solution": "(a) Consider a thin horizontal layer of air of cross-section $A$ and thickness $dh$. Balancing upward pressure force against downward pressure force plus weight gives $pA - (p + dp)A = \\rho g A\\,dh$, so:\n$$dp = -\\rho g\\,dh$$\n\n(b) Given $\\rho \\propto p$, we have $\\dfrac{\\rho}{\\rho_0} = \\dfrac{p}{p_0} \\implies \\rho = \\dfrac{\\rho_0}{p_0}p$. Substituting into (a) and integrating from $h = 0$ ($p = p_0$) to $h$:\n$$\\dfrac{dp}{p} = -\\dfrac{\\rho_0 g}{p_0}\\,dh \\implies \\ln\\left(\\dfrac{p}{p_0}\\right) = -\\dfrac{\\rho_0 g}{p_0}h \\implies p = p_0 \\exp\\left(-\\dfrac{\\rho_0 g h}{p_0}\\right)$$\n\n(c) For $p / p_0 = 1/10$:\n$$h = \\dfrac{p_0}{\\rho_0 g}\\ln(10) = \\dfrac{1.03 \\times 10^{5}}{1.29 \\times 9.8} \\times 2.3026 \\approx 1.88 \\times 10^{4}\\ \\text{m} = 18.8\\ \\text{km}$$\n\n(d) The proportionality $p \\propto \\rho$ assumes **constant temperature** (isothermal atmosphere), and the integration also assumes constant $g$. In reality, atmospheric temperature drops with altitude, limiting this model to small heights."
+    },
+    {
+      "id": "ex-10-22",
+      "num": "10.22",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Surface tension is exhibited by liquids due to force of attraction between molecules of the liquid. The surface tension decreases with increase in temperature and vanishes at boiling point. Given that the latent heat of vaporisation for water $L_v = 540\\ \\text{kcal kg}^{-1}$, $J = 4.2\\ \\text{J cal}^{-1}$, density of water $\\rho_w = 10^{3}\\ \\text{kg m}^{-3}$, Avogadro's number $N_A = 6.0 \\times 10^{26}\\ \\text{kmol}^{-1}$, and molecular weight of water $M_A = 18\\ \\text{kg kmol}^{-1}$: (a) estimate the energy required for one molecule of water to evaporate; (b) show that the intermolecular distance for water is $d = \\left(\\dfrac{M_A}{N_A \\rho_w}\\right)^{1/3}$ and find its value; (c) $1\\ \\text{g}$ of water in the vapour state at $1\\ \\text{atm}$ occupies $1601\\ \\text{cm}^3$ — estimate the intermolecular distance in the vapour state; (d) during vaporisation a molecule overcomes a constant force $F$ to go from distance $d$ to $d'$ — estimate $F$; (e) calculate $F/d$, which is a measure of surface tension.",
+      "options": [],
+      "answer": "(a) $6.8 \\times 10^{-20}\\ \\text{J}$  (b) $3.1 \\times 10^{-10}\\ \\text{m}$  (c) $3.63 \\times 10^{-9}\\ \\text{m}$  (d) $2.05 \\times 10^{-11}\\ \\text{N}$  (e) $6.6 \\times 10^{-2}\\ \\text{N m}^{-1}$",
+      "answerText": "(a) $6.8 \\times 10^{-20}\\ \\text{J}$; (b) $3.1 \\times 10^{-10}\\ \\text{m}$; (c) $3.63 \\times 10^{-9}\\ \\text{m}$; (d) $2.05 \\times 10^{-11}\\ \\text{N}$; (e) $6.6 \\times 10^{-2}\\ \\text{N m}^{-1}$",
+      "solution": "(a) Energy required to evaporate $1\\ \\text{kmol}$ ($M_A = 18\\ \\text{kg}$) of water is $M_A L_v J$. Dividing by $N_A$ gives the energy per molecule:\n$$u = \\dfrac{M_A L_v J}{N_A} = \\dfrac{18 \\times 540 \\times 4.2 \\times 10^{3}}{6.0 \\times 10^{26}} = 6.80 \\times 10^{-20}\\ \\text{J}$$\n\n(b) Volume of $1\\ \\text{kmol}$ of liquid water is $V = M_A / \\rho_w$. Volume per molecule is $d^3 = \\dfrac{M_A}{N_A \\rho_w}$, so:\n$$d = \\left(\\dfrac{M_A}{N_A \\rho_w}\\right)^{1/3} = \\left(\\dfrac{18}{6.0 \\times 10^{26} \\times 10^{3}}\\right)^{1/3} = (30 \\times 10^{-30})^{1/3} \\approx 3.1 \\times 10^{-10}\\ \\text{m}$$\n\n(c) Number of molecules in $1\\ \\text{g}$ of water vapour is $n = \\dfrac{6.0 \\times 10^{23}}{18} = 3.33 \\times 10^{22}$. Volume per molecule is $d'^3 = \\dfrac{1601 \\times 10^{-6}}{3.33 \\times 10^{22}} = 4.803 \\times 10^{-26}\\ \\text{m}^3$, so:\n$$d' = (4.803 \\times 10^{-26})^{1/3} \\approx 3.63 \\times 10^{-9}\\ \\text{m}$$\n\n(d) Since $u = F(d' - d)$:\n$$F = \\dfrac{u}{d' - d} = \\dfrac{6.80 \\times 10^{-20}}{(36.3 - 3.1) \\times 10^{-10}} \\approx 2.05 \\times 10^{-11}\\ \\text{N}$$\n\n(e) Estimated surface tension:\n$$S \\approx \\dfrac{F}{d} = \\dfrac{2.05 \\times 10^{-11}}{3.1 \\times 10^{-10}} \\approx 6.6 \\times 10^{-2}\\ \\text{N m}^{-1}$$\n(Very close to the actual surface tension of water, $7.28 \\times 10^{-2}\\ \\text{N m}^{-1}$.)"
+    },
+    {
+      "id": "ex-10-23",
+      "num": "10.23",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A hot air balloon is a sphere of radius 8 m. The air inside is at a temperature of 60°C. How large a mass can the balloon lift when the outside temperature is 20°C? (Assume air is an ideal gas, R = 8.314 J mole–1K-1, 1 atm. = $1.013 \\times 10^{5}$ Pa; the membrane tension is 5 N $\\text{m}^{-1}$.)",
+      "options": [],
+      "answer": "$\\approx 304\\ \\text{kg}$ (or $\\approx 307\\ \\text{kg}$)",
+      "answerText": "$\\approx 304\\ \\text{kg}$",
+      "solution": "Given: $r = 8\\ \\text{m}$, $T_i = 60 + 273 = 333\\ \\text{K}$, $T_o = 20 + 273 = 293\\ \\text{K}$, $P_o = 1.013 \\times 10^{5}\\ \\text{Pa}$, $\\gamma = 5\\ \\text{N m}^{-1}$, $R = 8.314\\ \\text{J mol}^{-1}\\text{ K}^{-1}$, molar mass of air $M_A \\approx 28.8\\ \\text{g mol}^{-1} = 0.0288\\ \\text{kg mol}^{-1}$.\n\nVolume of the spherical balloon:\n$$V = \\dfrac{4}{3}\\pi r^3 = \\dfrac{4}{3}\\pi (8)^3 = 2144.7\\ \\text{m}^3$$\n\nPressure inside the balloon: $P_i = P_o + \\dfrac{2\\gamma}{r} = 1.013 \\times 10^{5} + \\dfrac{10}{8} = 1.0130125 \\times 10^{5}\\ \\text{Pa}$ (the excess membrane pressure $1.25\\ \\text{Pa}$ is negligible compared to $P_o$).\n\nBy Archimedes' principle, the maximum payload mass $W$ that the balloon can lift equals the difference between the mass of outside air displaced ($M_o$) and the mass of hot air inside ($M_i$):\n$$W = M_o - M_i = \\dfrac{M_A V}{R}\\left(\\dfrac{P_o}{T_o} - \\dfrac{P_i}{T_i}\\right)$$\n$$W = \\dfrac{0.0288 \\times 2144.7}{8.314}\\left(\\dfrac{1.013 \\times 10^{5}}{293} - \\dfrac{1.0130125 \\times 10^{5}}{333}\\right) = 7.429 \\times (345.73 - 304.21) \\approx 308\\ \\text{kg}$$\n(Using $M_A = 28.5\\ \\text{g mol}^{-1}$ or $T_o = 293.15\\ \\text{K}$ gives $\\approx 304\\text{–}307\\ \\text{kg}$.)"
+    }
+  ]
+}

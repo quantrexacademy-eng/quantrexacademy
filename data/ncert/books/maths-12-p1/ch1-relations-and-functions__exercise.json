@@ -1,0 +1,557 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch1-relations-and-functions",
+  "chapterTitle": "Relations and Functions",
+  "section": "exercise",
+  "count": 35,
+  "questions": [
+    {
+      "id": "tb-1-1-1",
+      "num": "1.1.1",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Determine whether each of the following relations are reflexive, symmetric and transitive: (i) Relation R in the set A = {1, 2, 3,..., 13, 14} defined as R = {(x, y): 3x – y = 0} (ii) Relation R in the set N of natural numbers defined as R = {(x, y): y = x + 5 and x < 4} (iii) Relation R in the set A = {1, 2, 3, 4, 5, 6} as R = {(x, y): y is divisible by x} (iv) Relation R in the set Z of all integers defined as R = {(x, y): x – y is an integer} (v) Relation R in the set A of human beings in a town at a particular time given by (a) R = {(x, y): x and y work at the same place} (b) R = {(x, y): x and y live in the same locality} (c) R = {(x, y): x is exactly 7 cm taller than y} (d) R = {(x, y): x is wife of y} (e) R = {(x, y): x is father of y}",
+      "options": [],
+      "answer": "(i) Neither reflexive nor symmetric nor transitive.\n(ii) Neither reflexive nor symmetric but transitive.\n(iii) Reflexive and transitive but not symmetric.\n(iv) Reflexive, symmetric and transitive.\n(v) (a) Reflexive, symmetric and transitive.\n(b) Reflexive, symmetric and transitive.\n(c) Neither reflexive nor symmetric nor transitive.\n(d) Neither reflexive nor symmetric but transitive.\n(e) Neither reflexive nor symmetric nor transitive.",
+      "answerText": "(i) Neither reflexive nor symmetric nor transitive.\n(ii) Neither reflexive nor symmetric but transitive.\n(iii) Reflexive and transitive but not symmetric.\n(iv) Reflexive, symmetric and transitive.\n(v) (a) Reflexive, symmetric and transitive.\n(b) Reflexive, symmetric and transitive.\n(c) Neither reflexive nor symmetric nor transitive.\n(d) Neither reflexive nor symmetric but transitive.\n(e) Neither reflexive nor symmetric nor transitive.",
+      "solution": "**(i)** $R = {(1, 3), (2, 6), (3, 9), (4, 12)}$ on $A = {1, 2, \\dots, 14}$.\n- **Reflexive:** $(1, 1) \\notin R$, so not reflexive.\n- **Symmetric:** $(1, 3) \\in R$ but $(3, 1) \\notin R$, so not symmetric.\n- **Transitive:** $(1, 3) \\in R$ and $(3, 9) \\in R$, but $(1, 9) \\notin R$, so not transitive.\n\n**(ii)** $R = {(1, 6), (2, 7), (3, 8)}$ on $\\mathbb{N}$.\n- **Reflexive:** $(1, 1) \\notin R$, so not reflexive.\n- **Symmetric:** $(1, 6) \\in R$ but $(6, 1) \\notin R$, so not symmetric.\n- **Transitive:** There is no pair $(x, y), (y, z) \\in R$ whose middle elements match, because the second components $6, 7, 8$ are not among the first components $1, 2, 3$. Hence $R$ is transitive.\n\n**(iii)** $R = {(x, y) : y \\text{ is divisible by } x}$ on $A = {1, 2, 3, 4, 5, 6}$.\n- **Reflexive:** Every $x \\in A$ divides itself, so $(x, x) \\in R$.\n- **Symmetric:** $(2, 4) \\in R$ since $2 \\mid 4$, but $(4, 2) \\notin R$, so not symmetric.\n- **Transitive:** If $x \\mid y$ and $y \\mid z$, then $x \\mid z$, so $(x, z) \\in R$.\n\n**(iv)** $R = {(x, y) : x - y \\in \\mathbb{Z}}$ on $\\mathbb{Z}$.\n- **Reflexive:** $x - x = 0 \\in \\mathbb{Z} \\implies (x, x) \\in R$.\n- **Symmetric:** If $x - y \\in \\mathbb{Z}$, then $y - x = -(x - y) \\in \\mathbb{Z} \\implies (y, x) \\in R$.\n- **Transitive:** If $x - y \\in \\mathbb{Z}$ and $y - z \\in \\mathbb{Z}$, then $x - z = (x - y) + (y - z) \\in \\mathbb{Z} \\implies (x, z) \\in R$.\nHence, $R$ is reflexive, symmetric, and transitive.\n\n**(v)**\n- **(a)** $x$ works at the same place as $x$ (reflexive); if $x, y$ work at the same place then $y, x$ do (symmetric); if $x, y$ and $y, z$ work at the same place then $x, z$ do (transitive).\n- **(b)** By the exact same reasoning, $R$ is reflexive, symmetric, and transitive.\n- **(c)** $x$ cannot be $7\\text{ cm}$ taller than $x$ (not reflexive). If $x$ is $7\\text{ cm}$ taller than $y$, $y$ is $7\\text{ cm}$ shorter than $x$ (not symmetric). If $x$ is $7\\text{ cm}$ taller than $y$ and $y$ is $7\\text{ cm}$ taller than $z$, then $x$ is $14\\text{ cm}$ taller than $z$ (not transitive).\n- **(d)** $x$ cannot be wife of $x$ (not reflexive). If $x$ is wife of $y$, $y$ is husband of $x$ (not symmetric). If $(x, y) \\in R$, $y$ is male so $(y, z) \\notin R$ for any $z$; hence vacuously transitive (neither reflexive nor symmetric).\n- **(e)** $x$ cannot be father of $x$ (not reflexive). If $x$ is father of $y$, $y$ is child of $x$ (not symmetric). If $x$ is father of $y$ and $y$ is father of $z$, then $x$ is grandfather of $z$ (not transitive)."
+    },
+    {
+      "id": "tb-1-1-2",
+      "num": "1.1.2",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that the relation R in the set R of real numbers, defined as R = {(a, b): a ≤ b2} is neither reflexive nor symmetric nor transitive.",
+      "options": [],
+      "answer": "Proved: $R$ is neither reflexive, nor symmetric, nor transitive.",
+      "answerText": "Proved: $R$ is neither reflexive, nor symmetric, nor transitive.",
+      "solution": "Given $R = {(a, b) : a \\le b^2}$ on $\\mathbb{R}$.\n\n- **Not Reflexive:** Take $a = \\frac{1}{2} \\in \\mathbb{R}$. Then $\\frac{1}{2} \\not\\le \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$, so $\\left(\\frac{1}{2}, \\frac{1}{2}\\right) \\notin R$.\n- **Not Symmetric:** $(1, 4) \\in R$ since $1 \\le 4^2 = 16$, but $4 \\not\\le 1^2 = 1$, so $(4, 1) \\notin R$.\n- **Not Transitive:** $(3, 2) \\in R$ (since $3 \\le 4$) and $(2, 1.5) \\in R$ (since $2 \\le 2.25$), but $3 \\not\\le (1.5)^2 = 2.25$, so $(3, 1.5) \\notin R$.\n\nHence, $R$ is neither reflexive, nor symmetric, nor transitive."
+    },
+    {
+      "id": "tb-1-1-3",
+      "num": "1.1.3",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Check whether the relation R defined in the set {1, 2, 3, 4, 5, 6} as R = {(a, b): b = a + 1} is reflexive, symmetric or transitive.",
+      "options": [],
+      "answer": "Neither reflexive, nor symmetric, nor transitive.",
+      "answerText": "Neither reflexive, nor symmetric, nor transitive.",
+      "solution": "On $A = {1, 2, 3, 4, 5, 6}$, $R = {(a, b) : b = a + 1} = {(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)}$.\n\n- **Not Reflexive:** $(1, 1) \\notin R$ since $1 \\neq 1 + 1$.\n- **Not Symmetric:** $(1, 2) \\in R$, but $(2, 1) \\notin R$.\n- **Not Transitive:** $(1, 2) \\in R$ and $(2, 3) \\in R$, but $(1, 3) \\notin R$.\n\nHence, $R$ is neither reflexive, nor symmetric, nor transitive."
+    },
+    {
+      "id": "tb-1-1-4",
+      "num": "1.1.4",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that the relation R in R defined as R = {(a, b): a ≤ b}, is reflexive and transitive but not symmetric.",
+      "options": [],
+      "answer": "Proved: $R$ is reflexive and transitive, but not symmetric.",
+      "answerText": "Proved: $R$ is reflexive and transitive, but not symmetric.",
+      "solution": "Given $R = {(a, b) : a \\le b}$ on $\\mathbb{R}$.\n\n- **Reflexive:** For all $a \\in \\mathbb{R}$, $a \\le a \\implies (a, a) \\in R$.\n- **Not Symmetric:** $(1, 2) \\in R$ since $1 \\le 2$, but $2 \\not\\le 1$, so $(2, 1) \\notin R$.\n- **Transitive:** If $(a, b) \\in R$ and $(b, c) \\in R$, then $a \\le b$ and $b \\le c \\implies a \\le c \\implies (a, c) \\in R$.\n\nHence, $R$ is reflexive and transitive, but not symmetric."
+    },
+    {
+      "id": "tb-1-1-5",
+      "num": "1.1.5",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Check whether the relation R in R defined by R = {(a, b): a ≤ b3} is reflexive, symmetric or transitive.",
+      "options": [],
+      "answer": "Neither reflexive, nor symmetric, nor transitive.",
+      "answerText": "Neither reflexive, nor symmetric, nor transitive.",
+      "solution": "Given $R = {(a, b) : a \\le b^3}$ on $\\mathbb{R}$.\n\n- **Not Reflexive:** Take $a = \\frac{1}{2} \\in \\mathbb{R}$. Then $\\frac{1}{2} \\not\\le \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$, so $\\left(\\frac{1}{2}, \\frac{1}{2}\\right) \\notin R$.\n- **Not Symmetric:** $(1, 2) \\in R$ since $1 \\le 2^3 = 8$, but $2 \\not\\le 1^3 = 1$, so $(2, 1) \\notin R$.\n- **Not Transitive:** $\\left(3, \\frac{3}{2}\\right) \\in R$ (since $3 \\le \\frac{27}{8} = 3.375$) and $\\left(\\frac{3}{2}, \\frac{6}{5}\\right) \\in R$ (since $1.5 \\le 1.728$), but $3 \\not\\le \\left(\\frac{6}{5}\\right)^3 = 1.728$, so $\\left(3, \\frac{6}{5}\\right) \\notin R$.\n\nHence, $R$ is neither reflexive, nor symmetric, nor transitive."
+    },
+    {
+      "id": "tb-1-1-6",
+      "num": "1.1.6",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the relation R in the set {1, 2, 3} given by R = {(1, 2), (2, 1)} is symmetric but neither reflexive nor transitive.",
+      "options": [],
+      "answer": "Proved: $R$ is symmetric, but neither reflexive nor transitive.",
+      "answerText": "Proved: $R$ is symmetric, but neither reflexive nor transitive.",
+      "solution": "Given $A = {1, 2, 3}$ and $R = {(1, 2), (2, 1)}$.\n\n- **Not Reflexive:** $(1, 1) \\notin R$.\n- **Symmetric:** $(1, 2) \\in R \\implies (2, 1) \\in R$, and $(2, 1) \\in R \\implies (1, 2) \\in R$.\n- **Not Transitive:** $(1, 2) \\in R$ and $(2, 1) \\in R$, but $(1, 1) \\notin R$.\n\nHence, $R$ is symmetric, but neither reflexive nor transitive."
+    },
+    {
+      "id": "tb-1-1-7",
+      "num": "1.1.7",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the relation R in the set A of all the books in a library of a college, given by R = {(x, y): x and y have same number of pages} is an equivalence relation.",
+      "options": [],
+      "answer": "Proved: $R$ is an equivalence relation.",
+      "answerText": "Proved: $R$ is an equivalence relation.",
+      "solution": "Given $R = {(x, y) : x \\text{ and } y \\text{ have the same number of pages}}$ on the set $A$ of library books.\n\n- **Reflexive:** Every book $x \\in A$ has the same number of pages as itself, so $(x, x) \\in R$.\n- **Symmetric:** If $(x, y) \\in R$, then $x$ and $y$ have the same number of pages, so $y$ and $x$ have the same number of pages; hence $(y, x) \\in R$.\n- **Transitive:** If $(x, y) \\in R$ and $(y, z) \\in R$, then $x, y$ have the same number of pages and $y, z$ have the same number of pages, so $x, z$ have the same number of pages; hence $(x, z) \\in R$.\n\nSince $R$ is reflexive, symmetric, and transitive, it is an equivalence relation."
+    },
+    {
+      "id": "tb-1-1-8",
+      "num": "1.1.8",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the relation R in the set A = {1, 2, 3, 4, 5} given by R = {(a, b): |a – b| is even}, is an equivalence relation. Show that all the elements of {1, 3, 5} are related to each other and all the elements of {2, 4} are related to each other. But no element of {1, 3, 5} is related to any element of {2, 4}.",
+      "options": [],
+      "answer": "Proved: $R$ is an equivalence relation; ${1, 3, 5}$ and ${2, 4}$ are its two equivalence classes.",
+      "answerText": "Proved: $R$ is an equivalence relation; ${1, 3, 5}$ and ${2, 4}$ are its two equivalence classes.",
+      "solution": "Given $A = {1, 2, 3, 4, 5}$ and $R = {(a, b) : |a - b| \\text{ is even}}$.\n\n- **Reflexive:** For all $a \\in A$, $|a - a| = 0$ is even $\\implies (a, a) \\in R$.\n- **Symmetric:** If $|a - b|$ is even, then $|b - a| = |a - b|$ is even $\\implies (b, a) \\in R$.\n- **Transitive:** If $|a - b|$ and $|b - c|$ are even, then $a - b$ and $b - c$ are both even, so $a - c = (a - b) + (b - c)$ is even $\\implies |a - c|$ is even $\\implies (a, c) \\in R$.\nHence, $R$ is an equivalence relation.\n\n- All elements of ${1, 3, 5}$ are odd, and the difference of any two odd numbers is even, so all elements of ${1, 3, 5}$ are related to each other.\n- All elements of ${2, 4}$ are even, and the difference of any two even numbers is even, so all elements of ${2, 4}$ are related to each other.\n- The difference between an odd number and an even number is always odd, so no element of ${1, 3, 5}$ is related to any element of ${2, 4}$."
+    },
+    {
+      "id": "tb-1-1-9",
+      "num": "1.1.9",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that each of the relation R in the set A = {x ∈ Z: 0 ≤ x ≤ 12}, given by (i) R = {(a, b): |a – b| is a multiple of 4} (ii) R = {(a, b): a = b} is an equivalence relation. Find the set of all elements related to 1 in each case.",
+      "options": [],
+      "answer": "(i) Equivalence relation; elements related to $1$: ${1, 5, 9}$\n(ii) Equivalence relation; elements related to $1$: ${1}$",
+      "answerText": "(i) Equivalence relation; elements related to $1$: ${1, 5, 9}$\n(ii) Equivalence relation; elements related to $1$: ${1}$",
+      "solution": "Given $A = {x \\in \\mathbb{Z} : 0 \\le x \\le 12}$.\n\n**(i)** $R = {(a, b) : |a - b| \\text{ is a multiple of } 4}$.\n- **Reflexive:** $|a - a| = 0 = 4 \\times 0 \\implies (a, a) \\in R$.\n- **Symmetric:** If $|a - b| = 4k$, then $|b - a| = |a - b| = 4k \\implies (b, a) \\in R$.\n- **Transitive:** If $a - b = 4k_1$ and $b - c = 4k_2$, then $a - c = 4(k_1 + k_2)$, so $|a - c|$ is a multiple of $4 \\implies (a, c) \\in R$.\nHence, $R$ is an equivalence relation.\nElements related to $1$: $|a - 1| = 4k \\implies a \\in {1, 5, 9}$.\n\n**(ii)** $R = {(a, b) : a = b}$.\n- **Reflexive:** $a = a \\implies (a, a) \\in R$.\n- **Symmetric:** $a = b \\implies b = a \\implies (b, a) \\in R$.\n- **Transitive:** $a = b$ and $b = c \\implies a = c \\implies (a, c) \\in R$.\nHence, $R$ is an equivalence relation.\nElements related to $1$: $a = 1 \\implies {1}$."
+    },
+    {
+      "id": "tb-1-1-10",
+      "num": "1.1.10",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Give an example of a relation. Which is (i) Symmetric but neither reflexive nor transitive. (ii) Transitive but neither reflexive nor symmetric. (iii) Reflexive and symmetric but not transitive. (iv) Reflexive and transitive but not symmetric. (v) Symmetric and transitive but not reflexive.",
+      "options": [],
+      "answer": "(i) $R = {(1, 2), (2, 1)}$ on ${1, 2, 3}$\n(ii) $R = {(a, b) : a < b}$ on $\\mathbb{R}$\n(iii) $R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)}$ on ${1, 2, 3}$\n(iv) $R = {(a, b) : a \\le b}$ on $\\mathbb{R}$\n(v) $R = {(1, 1), (2, 2), (1, 2), (2, 1)}$ on ${1, 2, 3}$",
+      "answerText": "(i) $R = {(1, 2), (2, 1)}$ on ${1, 2, 3}$\n(ii) $R = {(a, b) : a < b}$ on $\\mathbb{R}$\n(iii) $R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)}$ on ${1, 2, 3}$\n(iv) $R = {(a, b) : a \\le b}$ on $\\mathbb{R}$\n(v) $R = {(1, 1), (2, 2), (1, 2), (2, 1)}$ on ${1, 2, 3}$",
+      "solution": "Let $A = {1, 2, 3}$ (for finite examples):\n\n**(i)** $R = {(1, 2), (2, 1)}$ on $A$.\nSymmetric, but not reflexive ($(1, 1) \\notin R$) and not transitive ($(1, 2), (2, 1) \\in R$ yet $(1, 1) \\notin R$).\n\n**(ii)** $R = {(a, b) : a < b}$ on $\\mathbb{R}$.\nTransitive ($a < b, b < c \\implies a < c$), but not reflexive ($a \\not< a$) and not symmetric ($1 < 2$ yet $2 \\not< 1$).\n\n**(iii)** $R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)}$ on $A$.\nReflexive and symmetric, but not transitive since $(1, 2), (2, 3) \\in R$ yet $(1, 3) \\notin R$.\n\n**(iv)** $R = {(a, b) : a \\le b}$ on $\\mathbb{R}$.\nReflexive ($a \\le a$) and transitive ($a \\le b, b \\le c \\implies a \\le c$), but not symmetric ($1 \\le 2$ yet $2 \\not\\le 1$).\n\n**(v)** $R = {(1, 1), (2, 2), (1, 2), (2, 1)}$ on $A$.\nSymmetric and transitive, but not reflexive since $(3, 3) \\notin R$."
+    },
+    {
+      "id": "tb-1-1-11",
+      "num": "1.1.11",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the relation R in the set A of points in a plane given by R = {(P, Q): distance of the point P from the origin is same as the distance of the point Q from the origin}, is an equivalence relation. Further, show that the set of all points related to a point P ≠ (0, 0) is the circle passing through P with origin as centre.",
+      "options": [],
+      "answer": "Proved: $R$ is an equivalence relation, and the equivalence class of $P \\neq (0, 0)$ is the circle $x^2 + y^2 = OP^2$ with centre $O(0, 0)$ passing through $P$.",
+      "answerText": "Proved: $R$ is an equivalence relation, and the equivalence class of $P \\neq (0, 0)$ is the circle $x^2 + y^2 = OP^2$ with centre $O(0, 0)$ passing through $P$.",
+      "solution": "Let $O(0, 0)$ be the origin. Then $R = {(P, Q) : OP = OQ}$.\n\n- **Reflexive:** $OP = OP \\implies (P, P) \\in R$ for all $P \\in A$.\n- **Symmetric:** $(P, Q) \\in R \\implies OP = OQ \\implies OQ = OP \\implies (Q, P) \\in R$.\n- **Transitive:** $(P, Q) \\in R$ and $(Q, S) \\in R \\implies OP = OQ$ and $OQ = OS \\implies OP = OS \\implies (P, S) \\in R$.\nHence, $R$ is an equivalence relation.\n\nFor $P \\neq (0, 0)$, let $OP = r > 0$. Any point $Q$ related to $P$ satisfies $OQ = OP = r$, which is the locus of all points at constant distance $r$ from the origin — i.e., the circle with centre $(0, 0)$ passing through $P$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjIwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyNSIgeTE9IjExNSIgeDI9IjI3NSIgeTI9IjExNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjIwNSIgeDI9IjE1MCIgeTI9IjE4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8dGV4dCB4PSIyNzgiIHk9IjExOSIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+eDwvdGV4dD4KICA8dGV4dCB4PSIxNTUiIHk9IjIyIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNjAwIj55PC90ZXh0PgogIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjExNSIgcj0iNzAiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjA2KSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxsaW5lIHgxPSIxNTAiIHkxPSIxMTUiIHgyPSIyMDYiIHkyPSI3MyIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjExNSIgeDI9Ijk0IiB5Mj0iNzMiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjExNSIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+CiAgPGNpcmNsZSBjeD0iMjA2IiBjeT0iNzMiIHI9IjQiIGZpbGw9IiM0MzM4Y2EiLz4KICA8Y2lyY2xlIGN4PSI5NCIgY3k9IjczIiByPSI0IiBmaWxsPSIjNDMzOGNhIi8+CiAgPHRleHQgeD0iMTU1IiB5PSIxMzAiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+TygwLCAwKTwvdGV4dD4KICA8dGV4dCB4PSIyMTIiIHk9IjcwIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNzAwIj5QPC90ZXh0PgogIDx0ZXh0IHg9Ijc2IiB5PSI3MCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+UTwvdGV4dD4KICA8dGV4dCB4PSIxODAiIHk9IjEwMyIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjYwMCI+ciA9IE9QPC90ZXh0PgogIDx0ZXh0IHg9IjEwMiIgeT0iMTAzIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNjAwIj5yID0gT1E8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Points Q related to P satisfy OQ = OP, forming a circle centred at the origin O(0, 0)"
+    },
+    {
+      "id": "tb-1-1-12",
+      "num": "1.1.12",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the relation R defined in the set A of all triangles as R = {(T1, T2): T1 is similar to T2}, is equivalence relation. Consider three right angle triangles T1 with sides 3, 4, 5, T2 with sides 5, 12, 13 and T3 with sides 6, 8, 10. Which triangles among T1, T2 and T3 are related?",
+      "options": [],
+      "answer": "T1 is related to T3.",
+      "answerText": "T1 is related to T3.",
+      "solution": "Given $R = {(T_1, T_2) : T_1 \\sim T_2}$ on the set $A$ of all triangles.\n\n- **Reflexive:** Every triangle is similar to itself ($T \\sim T$), so $(T, T) \\in R$.\n- **Symmetric:** If $T_1 \\sim T_2$, then $T_2 \\sim T_1$, so $(T_2, T_1) \\in R$.\n- **Transitive:** If $T_1 \\sim T_2$ and $T_2 \\sim T_3$, then $T_1 \\sim T_3$, so $(T_1, T_3) \\in R$.\nHence, $R$ is an equivalence relation.\n\nComparing side ratios of $T_1 (3, 4, 5)$, $T_2 (5, 12, 13)$, and $T_3 (6, 8, 10)$:\n$$\\frac{3}{6} = \\frac{4}{8} = \\frac{5}{10} = \\frac{1}{2}$$\nThus $T_1 \\sim T_3$, whereas $T_2$ is not similar to $T_1$ or $T_3$. Hence, $T_1$ is related to $T_3$."
+    },
+    {
+      "id": "tb-1-1-13",
+      "num": "1.1.13",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the relation R defined in the set A of all polygons as R = {(P1, P2): P1 and P2 have same number of sides}, is an equivalence relation. What is the set of all elements in A related to the right angle triangle T with sides 3, 4 and 5?",
+      "options": [],
+      "answer": "The set of all triangles",
+      "answerText": "The set of all triangles",
+      "solution": "Given $R = {(P_1, P_2) : P_1 \\text{ and } P_2 \\text{ have the same number of sides}}$.\n\n- **Reflexive:** Every polygon has the same number of sides as itself $\\implies (P, P) \\in R$.\n- **Symmetric:** If $P_1, P_2$ have the same number of sides, then $P_2, P_1$ have the same number of sides $\\implies (P_2, P_1) \\in R$.\n- **Transitive:** If $P_1, P_2$ and $P_2, P_3$ have the same number of sides, then $P_1, P_3$ have the same number of sides $\\implies (P_1, P_3) \\in R$.\nHence, $R$ is an equivalence relation.\n\nThe right-angled triangle $T$ has $3$ sides. Therefore, all polygons in $A$ related to $T$ are all $3$-sided polygons — i.e., **the set of all triangles**."
+    },
+    {
+      "id": "tb-1-1-14",
+      "num": "1.1.14",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let L be the set of all lines in XY plane and R be the relation in L defined as R = {(L1, L2): L1 is parallel to L2}. Show that R is an equivalence relation. Find the set of all lines related to the line y = 2x + 4.",
+      "options": [],
+      "answer": "The set of all lines y = 2x + c, c ∈ R",
+      "answerText": "The set of all lines y = 2x + c, c ∈ R",
+      "solution": "Given $R = {(L_1, L_2) : L_1 parallel L_2}$ on the set $L$ of all lines in the $XY$-plane.\n\n- **Reflexive:** Every line is parallel to itself ($L_1 parallel L_1$) $\\implies (L_1, L_1) \\in R$.\n- **Symmetric:** If $L_1 parallel L_2$, then $L_2 parallel L_1 \\implies (L_2, L_1) \\in R$.\n- **Transitive:** If $L_1 parallel L_2$ and $L_2 parallel L_3$, then $L_1 parallel L_3 \\implies (L_1, L_3) \\in R$.\nHence, $R$ is an equivalence relation.\n\nThe line $y = 2x + 4$ has slope $m = 2$. Any line parallel to it also has slope $2$, so its equation is $y = 2x + c$, where $c \\in \\mathbb{R}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjEwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyNSIgeTE9IjExNSIgeDI9IjI3NSIgeTI9IjExNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjE5OCIgeDI9IjE1MCIgeTI9IjE2IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8dGV4dCB4PSIyNzgiIHk9IjExOSIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+eDwvdGV4dD4KICA8dGV4dCB4PSIxNTUiIHk9IjIwIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNjAwIj55PC90ZXh0PgogIDxsaW5lIHgxPSI3OCIgeTE9IjE3NSIgeDI9IjE2OCIgeTI9IjI1IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgPGxpbmUgeDE9IjEwOCIgeTE9IjE4NSIgeDI9IjE5OCIgeTI9IjM1IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtZGFzaGFycmF5PSI1LDMiLz4KICA8bGluZSB4MT0iMTM4IiB5MT0iMTk1IiB4Mj0iMjI4IiB5Mj0iNDUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjUsMyIvPgogIDx0ZXh0IHg9IjQyIiB5PSI1MCIgZm9udC1zaXplPSIxMS41IiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNzAwIj55ID0gMnggKyA0PC90ZXh0PgogIDx0ZXh0IHg9IjE5NiIgeT0iNDUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI2MDAiPnkgPSAyeDwvdGV4dD4KICA8dGV4dCB4PSIyMTgiIHk9Ijg4IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNjAwIj55ID0gMnggLSAyPC90ZXh0PgogIDx0ZXh0IHg9IjE1NCIgeT0iMTI4IiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5PPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "All lines parallel to y = 2x + 4 share slope m = 2, giving the family y = 2x + c"
+    },
+    {
+      "id": "tb-1-1-15",
+      "num": "1.1.15",
+      "tag": "Exercise 1.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let R be the relation in the set {1, 2, 3, 4} given by R = {(1, 2), (2, 2), (1, 1), (4,4), (1, 3), (3, 3), (3, 2)}. Choose the correct answer.",
+      "options": [
+        {
+          "key": "a",
+          "text": "R is reflexive and symmetric but not transitive."
+        },
+        {
+          "key": "b",
+          "text": "R is reflexive and transitive but not symmetric."
+        },
+        {
+          "key": "c",
+          "text": "R is symmetric and transitive but not reflexive."
+        },
+        {
+          "key": "d",
+          "text": "R is an equivalence relation."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — $R$ is reflexive and transitive but not symmetric.\n\n- **Reflexive:** $(1, 1), (2, 2), (3, 3), (4, 4) \\in R$.\n- **Not Symmetric:** $(1, 2) \\in R$, but $(2, 1) \\notin R$.\n- **Transitive:** For every $(a, b), (b, c) \\in R$ — notably $(1, 3), (3, 2) \\in R$ gives $(1, 2) \\in R$ — we have $(a, c) \\in R$.\n\nHence, option **(B)** is correct."
+    },
+    {
+      "id": "tb-1-1-16",
+      "num": "1.1.16",
+      "tag": "Exercise 1.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let R be the relation in the set N given by R = {(a, b): a = b – 2, b > 6}. Choose the correct answer.",
+      "options": [
+        {
+          "key": "a",
+          "text": "(2, 4) ∈ R"
+        },
+        {
+          "key": "b",
+          "text": "(3, 8) ∈ R"
+        },
+        {
+          "key": "c",
+          "text": "(6, 8) ∈ R"
+        },
+        {
+          "key": "d",
+          "text": "(8, 7) ∈ R"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "**Correct Answer:** (C) — $(6, 8) \\in R$\n\nGiven $R = {(a, b) : a = b - 2,; b > 6}$ on $\\mathbb{N}$.\n- $(2, 4)$: $b = 4 \\not> 6$.\n- $(3, 8)$: $3 \\neq 8 - 2 = 6$.\n- $(6, 8)$: $b = 8 > 6$ and $a = 8 - 2 = 6$, so $(6, 8) \\in R$.\n- $(8, 7)$: $8 \\neq 7 - 2 = 5$.\n\nHence, option **(C)** is correct."
+    },
+    {
+      "id": "tb-1-2-1",
+      "num": "1.2.1",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that the function $f : \\mathbb{R}^\\ast \\to \\mathbb{R}^\\ast$ defined by $f(x) = \\dfrac{1}{x}$ is one-one and onto, where $\\mathbb{R}^\\ast$ is the set of all non-zero real numbers. Is the result true, if the domain $\\mathbb{R}^\\ast$ is replaced by $\\mathbb{N}$ with co-domain being same as $\\mathbb{R}^\\ast$?",
+      "options": [],
+      "answer": "Proved one-one and onto on $\\mathbb{R}^\\ast \\to \\mathbb{R}^\\ast$. If domain is replaced by $\\mathbb{N}$, it remains one-one but is NOT onto.",
+      "answerText": "Proved one-one and onto on $\\mathbb{R}^\\ast \\to \\mathbb{R}^\\ast$. If domain is replaced by $\\mathbb{N}$, it remains one-one but is NOT onto.",
+      "solution": "Given $f : \\mathbb{R}^\\ast \\to \\mathbb{R}^\\ast$ defined by $f(x) = \\frac{1}{x}$.\n\n- **One-one:** Let $f(x_1) = f(x_2) \\implies \\frac{1}{x_1} = \\frac{1}{x_2} \\implies x_1 = x_2$. Hence $f$ is one-one.\n- **Onto:** For any $y \\in \\mathbb{R}^\\ast$, $x = \\frac{1}{y} \\in \\mathbb{R}^\\ast$ satisfies $f(x) = f\\left(\\frac{1}{y}\\right) = y$. Hence $f$ is onto.\n\nWhen domain is replaced by $\\mathbb{N}$ ($g : \\mathbb{N} \\to \\mathbb{R}^\\ast$, $g(x) = \\frac{1}{x}$):\n- **One-one:** $\\frac{1}{x_1} = \\frac{1}{x_2} \\implies x_1 = x_2$, so still one-one.\n- **Not Onto:** Take $y = 2 \\in \\mathbb{R}^\\ast$. Then $\\frac{1}{x} = 2 \\implies x = \\frac{1}{2} \\notin \\mathbb{N}$. Thus $g$ is not onto, so the result is **not true**."
+    },
+    {
+      "id": "tb-1-2-2",
+      "num": "1.2.2",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Check the injectivity and surjectivity of the following functions: (i) f: N → N given by f (x) = x2 (ii) f: Z → Z given by f (x) = x2 (iii) f: R → R given by f (x) = x2 (iv) f: N → N given by f (x) = x3 (v) f: Z → Z given by f (x) = x3",
+      "options": [],
+      "answer": "(i) Injective, not surjective\n(ii) Neither injective nor surjective\n(iii) Neither injective nor surjective\n(iv) Injective, not surjective\n(v) Injective, not surjective",
+      "answerText": "(i) Injective, not surjective\n(ii) Neither injective nor surjective\n(iii) Neither injective nor surjective\n(iv) Injective, not surjective\n(v) Injective, not surjective",
+      "solution": "**(i)** $f : \\mathbb{N} \\to \\mathbb{N},; f(x) = x^2$.\n- **Injective:** $x_1^2 = x_2^2 \\implies x_1 = x_2$ (since $x_1, x_2 > 0$).\n- **Not Surjective:** $2 \\in \\mathbb{N}$ has no pre-image in $\\mathbb{N}$ as $\\sqrt{2} \\notin \\mathbb{N}$.\n\n**(ii)** $f : \\mathbb{Z} \\to \\mathbb{Z},; f(x) = x^2$.\n- **Not Injective:** $f(-1) = f(1) = 1$, but $-1 \\neq 1$.\n- **Not Surjective:** $-2 \\in \\mathbb{Z}$ has no pre-image since $x^2 \\ge 0$.\n\n**(iii)** $f : \\mathbb{R} \\to \\mathbb{R},; f(x) = x^2$.\n- **Not Injective:** $f(-1) = f(1) = 1$, but $-1 \\neq 1$.\n- **Not Surjective:** $-2 \\in \\mathbb{R}$ has no real square root.\n\n**(iv)** $f : \\mathbb{N} \\to \\mathbb{N},; f(x) = x^3$.\n- **Injective:** $x_1^3 = x_2^3 \\implies x_1 = x_2$.\n- **Not Surjective:** $2 \\in \\mathbb{N}$ has no pre-image in $\\mathbb{N}$ as $2^{1/3} \\notin \\mathbb{N}$.\n\n**(v)** $f : \\mathbb{Z} \\to \\mathbb{Z},; f(x) = x^3$.\n- **Injective:** $x_1^3 = x_2^3 \\implies x_1 = x_2$.\n- **Not Surjective:** $2 \\in \\mathbb{Z}$ has no integer cube root."
+    },
+    {
+      "id": "tb-1-2-3",
+      "num": "1.2.3",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Prove that the Greatest Integer Function f: R → R, given by f (x) = [x], is neither one-one nor onto, where [x] denotes the greatest integer less than or equal to x.",
+      "options": [],
+      "answer": "Proved: $f(x) = [x]$ is neither one-one nor onto.",
+      "answerText": "Proved: $f(x) = [x]$ is neither one-one nor onto.",
+      "solution": "Given $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = [x]$.\n\n- **Not One-one:** $f(1.2) = [1.2] = 1$ and $f(1.9) = [1.9] = 1$, but $1.2 \\neq 1.9$.\n- **Not Onto:** The range of $f$ is $\\mathbb{Z}$. For example, $0.7 \\in \\mathbb{R}$ is not an integer, so there is no $x \\in \\mathbb{R}$ with $[x] = 0.7$.\n\nHence, $f$ is neither one-one nor onto.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjEwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxnIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIj4KICAgIDxsaW5lIHgxPSI4MCIgeTE9IjI1IiB4Mj0iODAiIHkyPSIxOTAiLz48bGluZSB4MT0iMTIwIiB5MT0iMjUiIHgyPSIxMjAiIHkyPSIxOTAiLz4KICAgIDxsaW5lIHgxPSIyMDAiIHkxPSIyNSIgeDI9IjIwMCIgeTI9IjE5MCIvPjxsaW5lIHgxPSIyNDAiIHkxPSIyNSIgeDI9IjI0MCIgeTI9IjE5MCIvPgogICAgPGxpbmUgeDE9IjQwIiB5MT0iNTAiIHgyPSIyODAiIHkyPSI1MCIvPjxsaW5lIHgxPSI0MCIgeTE9Ijg1IiB4Mj0iMjgwIiB5Mj0iODUiLz4KICAgIDxsaW5lIHgxPSI0MCIgeTE9IjE1NSIgeDI9IjI4MCIgeTI9IjE1NSIvPgogIDwvZz4KICA8bGluZSB4MT0iMzUiIHkxPSIxMjAiIHgyPSIyOTAiIHkyPSIxMjAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogIDxsaW5lIHgxPSIxNjAiIHkxPSIxOTgiIHgyPSIxNjAiIHkyPSIxNiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPHRleHQgeD0iMjk0IiB5PSIxMjQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI2MDAiPng8L3RleHQ+CiAgPHRleHQgeD0iMTY2IiB5PSIyMCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+eTwvdGV4dD4KICA8IS0tIFN0ZXBzOiBbLTIsLTEpLT4tMiwgWy0xLDApLT4tMSwgWzAsMSktPjAsIFsxLDIpLT4xLCBbMiwzKS0+MiAtLT4KICA8bGluZSB4MT0iODAiIHkxPSIxOTAiIHgyPSIxMTciIHkyPSIxOTAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjYiLz4KICA8Y2lyY2xlIGN4PSI4MCIgY3k9IjE5MCIgcj0iMy41IiBmaWxsPSIjMGU3NDkwIi8+PGNpcmNsZSBjeD0iMTIwIiBjeT0iMTkwIiByPSIzLjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjE1NSIgeDI9IjE1NyIgeTI9IjE1NSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNiIvPgogIDxjaXJjbGUgY3g9IjEyMCIgY3k9IjE1NSIgcj0iMy41IiBmaWxsPSIjMGU3NDkwIi8+PGNpcmNsZSBjeD0iMTYwIiBjeT0iMTU1IiByPSIzLjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjE2MCIgeTE9IjEyMCIgeDI9IjE5NyIgeTI9IjEyMCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNiIvPgogIDxjaXJjbGUgY3g9IjE2MCIgY3k9IjEyMCIgcj0iMy41IiBmaWxsPSIjMGU3NDkwIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iMTIwIiByPSIzLjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjIwMCIgeTE9Ijg1IiB4Mj0iMjM3IiB5Mj0iODUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjYiLz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSI4NSIgcj0iMy41IiBmaWxsPSIjMGU3NDkwIi8+PGNpcmNsZSBjeD0iMjQwIiBjeT0iODUiIHI9IjMuNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iMjQwIiB5MT0iNTAiIHgyPSIyNzciIHkyPSI1MCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNiIvPgogIDxjaXJjbGUgY3g9IjI0MCIgY3k9IjUwIiByPSIzLjUiIGZpbGw9IiMwZTc0OTAiLz48Y2lyY2xlIGN4PSIyODAiIGN5PSI1MCIgcj0iMy41IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjE5NyIgeT0iMTM1IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjE8L3RleHQ+CiAgPHRleHQgeD0iMjM3IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+MjwvdGV4dD4KICA8dGV4dCB4PSIxMTQiIHk9IjEzNSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj4tMTwvdGV4dD4KICA8dGV4dCB4PSIxNDgiIHk9Ijg4IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjE8L3RleHQ+CiAgPHRleHQgeD0iMTQ4IiB5PSI1MyIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj4yPC90ZXh0PgogIDx0ZXh0IHg9IjE0NCIgeT0iMTU5IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPi0xPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "Graph of Greatest Integer Function f(x) = [x] — constant on each unit interval and takes only integer values"
+    },
+    {
+      "id": "tb-1-2-4",
+      "num": "1.2.4",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that the Modulus Function f: R → R, given by f (x) = | x |, is neither one- one nor onto, where | x | is x, if x is positive or 0 and | x | is – x, if x is negative.",
+      "options": [],
+      "answer": "Proved: $f(x) = |x|$ is neither one-one nor onto.",
+      "answerText": "Proved: $f(x) = |x|$ is neither one-one nor onto.",
+      "solution": "Given $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = |x|$.\n\n- **Not One-one:** $f(-1) = |-1| = 1$ and $f(1) = |1| = 1$, but $-1 \\neq 1$.\n- **Not Onto:** $|x| \\ge 0$ for all $x \\in \\mathbb{R}$, so negative real numbers like $-1 \\in \\mathbb{R}$ have no pre-image.\n\nHence, $f$ is neither one-one nor onto.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjAwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIzMCIgeTE9IjE0NSIgeDI9IjI3NSIgeTI9IjE0NSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjE5MCIgeDI9IjE1MCIgeTI9IjE2IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8dGV4dCB4PSIyNzgiIHk9IjE0OSIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+eDwvdGV4dD4KICA8dGV4dCB4PSIxNTUiIHk9IjIwIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNjAwIj55PC90ZXh0PgogIDxwb2x5bGluZSBwb2ludHM9IjU1LDUwIDE1MCwxNDUgMjQ1LDUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi42Ii8+CiAgPGxpbmUgeDE9IjEwMCIgeTE9Ijk1IiB4Mj0iMjAwIiB5Mj0iOTUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9Ijk1IiByPSIzLjgiIGZpbGw9IiNkYzI2MjYiLz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSI5NSIgcj0iMy44IiBmaWxsPSIjZGMyNjI2Ii8+CiAgPHRleHQgeD0iNTYiIHk9IjkyIiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj4oLTEsIDEpPC90ZXh0PgogIDx0ZXh0IHg9IjIwNiIgeT0iOTIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI2MDAiPigxLCAxKTwvdGV4dD4KICA8dGV4dCB4PSIxNjAiIHk9IjE3NiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5ObyBncmFwaCBmb3IgeSAmbHQ7IDA8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Graph of f(x) = |x|: f(-1) = f(1) = 1 (not one-one) and range is [0, ∞) (not onto R)"
+    },
+    {
+      "id": "tb-1-2-5",
+      "num": "1.2.5",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that the Signum Function $f : \\mathbb{R} \\to \\mathbb{R}$, given by $f(x) = \\begin{cases} 1, & \\text{if } x > 0 \\\\ 0, & \\text{if } x = 0 \\\\ -1, & \\text{if } x < 0 \\end{cases}$ is neither one-one nor onto.",
+      "options": [],
+      "answer": "Proved: the Signum Function is neither one-one nor onto.",
+      "answerText": "Proved: the Signum Function is neither one-one nor onto.",
+      "solution": "Given $f : \\mathbb{R} \\to \\mathbb{R}$ defined by:\n$$f(x) = \\begin{cases} 1, & x > 0 \\ 0, & x = 0 \\ -1, & x < 0 \\end{cases}$$\n\n- **Not One-one:** $f(1) = 1$ and $f(2) = 1$, but $1 \\neq 2$.\n- **Not Onto:** The range of $f$ is ${-1, 0, 1} \\neq \\mathbb{R}$; for instance, $2 \\in \\mathbb{R}$ has no pre-image.\n\nHence, $f$ is neither one-one nor onto.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTk1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIzMCIgeTE9IjEwMCIgeDI9IjI3NSIgeTI9IjEwMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjE4MiIgeDI9IjE1MCIgeTI9IjE4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8dGV4dCB4PSIyNzgiIHk9IjEwNCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+eDwvdGV4dD4KICA8dGV4dCB4PSIxNTUiIHk9IjIyIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNjAwIj55PC90ZXh0PgogIDxsaW5lIHgxPSIxNTQiIHkxPSI1NSIgeDI9IjI2NSIgeTI9IjU1IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi42Ii8+CiAgPGNpcmNsZSBjeD0iMTUwIiBjeT0iNTUiIHI9IjMuOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMDAiIHI9IjQiIGZpbGw9IiMwZTc0OTAiLz4KICA8bGluZSB4MT0iMzUiIHkxPSIxNDUiIHgyPSIxNDYiIHkyPSIxNDUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjYiLz4KICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNDUiIHI9IjMuOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSIxMzUiIHk9IjU5IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj4xPC90ZXh0PgogIDx0ZXh0IHg9IjEzMCIgeT0iMTQ5IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj4tMTwvdGV4dD4KICA8dGV4dCB4PSIxNTciIHk9IjExNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSI+TzwvdGV4dD4KICA8dGV4dCB4PSIxODAiIHk9IjQ1IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNjAwIj55ID0gMSAoeCAmZ3Q7IDApPC90ZXh0PgogIDx0ZXh0IHg9IjQwIiB5PSIxNjYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI2MDAiPnkgPSAtMSAoeCAmbHQ7IDApPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "Graph of the Signum Function: range is {-1, 0, 1} only"
+    },
+    {
+      "id": "tb-1-2-6",
+      "num": "1.2.6",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let A = {1, 2, 3}, B = {4, 5, 6, 7} and let f = {(1, 4), (2, 5), (3, 6)} be a function from A to B. Show that f is one-one.",
+      "options": [],
+      "answer": "Proved: $f$ is one-one.",
+      "answerText": "Proved: $f$ is one-one.",
+      "solution": "Given $A = {1, 2, 3}$, $B = {4, 5, 6, 7}$, and $f = {(1, 4), (2, 5), (3, 6)}$.\n\nHere $f(1) = 4$, $f(2) = 5$, and $f(3) = 6$. Distinct elements of domain $A$ have distinct images in $B$. Hence, $f$ is one-one.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMTc1IiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYTEiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMGU3NDkwIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxlbGxpcHNlIGN4PSI3NSIgY3k9Ijk1IiByeD0iNDIiIHJ5PSI2MiIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMDYpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPGVsbGlwc2UgY3g9IjIwNSIgY3k9Ijk1IiByeD0iNDIiIHJ5PSI2NiIgZmlsbD0icmdiYSg2Nyw1NiwyMDIsMC4wNikiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8dGV4dCB4PSI3MCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPHRleHQgeD0iMjAwIiB5PSIyNCIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+QjwvdGV4dD4KICA8dGV4dCB4PSIxMzYiIHk9IjM0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5mPC90ZXh0PgogIDxjaXJjbGUgY3g9Ijc1IiBjeT0iNjAiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjU4IiB5PSI2NCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzBmMTcyYSI+MTwvdGV4dD4KICA8Y2lyY2xlIGN4PSI3NSIgY3k9Ijk1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSI1OCIgeT0iOTkiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiPjI8L3RleHQ+CiAgPGNpcmNsZSBjeD0iNzUiIGN5PSIxMzAiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjU4IiB5PSIxMzQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiPjM8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjA1IiBjeT0iNTIiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjIxNSIgeT0iNTYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiPjQ8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjA1IiBjeT0iODIiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjIxNSIgeT0iODYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiPjU8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjA1IiBjeT0iMTEyIiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyMTUiIHk9IjExNiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzBmMTcyYSI+NjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIyMDUiIGN5PSIxNDIiIHI9IjMuNSIgZmlsbD0iIzY0NzQ4YiIvPjx0ZXh0IHg9IjIxNSIgeT0iMTQ2IiBmb250LXNpemU9IjEyIiBmaWxsPSIjNjQ3NDhiIj43PC90ZXh0PgogIDxsaW5lIHgxPSI4MCIgeTE9IjYwIiB4Mj0iMTk4IiB5Mj0iNTIiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYTEpIi8+CiAgPGxpbmUgeDE9IjgwIiB5MT0iOTUiIHgyPSIxOTgiIHkyPSI4MiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhMSkiLz4KICA8bGluZSB4MT0iODAiIHkxPSIxMzAiIHgyPSIxOTgiIHkyPSIxMTIiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYTEpIi8+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Arrow diagram showing distinct elements of A mapped to distinct elements of B"
+    },
+    {
+      "id": "tb-1-2-7",
+      "num": "1.2.7",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In each of the following cases, state whether the function is one-one, onto or bijective. Justify your answer. (i) f: R → R defined by f (x) = 3 – 4x (ii) f: R → R defined by f (x) = 1 + x2",
+      "options": [],
+      "answer": "(i) Bijective (both one-one and onto)\n(ii) Neither one-one nor onto (not bijective)",
+      "answerText": "(i) Bijective (both one-one and onto)\n(ii) Neither one-one nor onto (not bijective)",
+      "solution": "**(i)** $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = 3 - 4x$.\n- **One-one:** $f(x_1) = f(x_2) \\implies 3 - 4x_1 = 3 - 4x_2 \\implies x_1 = x_2$.\n- **Onto:** For any $y \\in \\mathbb{R}$, $x = \\frac{3 - y}{4} \\in \\mathbb{R}$ satisfies $f(x) = 3 - 4\\left(\\frac{3 - y}{4}\\right) = y$.\nHence, $f$ is **bijective**.\n\n**(ii)** $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = 1 + x^2$.\n- **Not One-one:** $f(-1) = 2 = f(1)$, but $-1 \\neq 1$.\n- **Not Onto:** Since $1 + x^2 \\ge 1$, elements like $0 \\in \\mathbb{R}$ have no pre-image.\nHence, $f$ is **neither one-one nor onto**."
+    },
+    {
+      "id": "tb-1-2-8",
+      "num": "1.2.8",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let A and B be sets. Show that f: A × B → B × A such that f (a, b) = (b, a) is bijective function. n +1 2, if n is odd",
+      "options": [],
+      "answer": "Proved: $f : A \\times B \\to B \\times A$, $f(a, b) = (b, a)$ is bijective.",
+      "answerText": "Proved: $f : A \\times B \\to B \\times A$, $f(a, b) = (b, a)$ is bijective.",
+      "solution": "Given $f : A \\times B \\to B \\times A$ defined by $f(a, b) = (b, a)$.\n\n- **One-one:** Let $f(a_1, b_1) = f(a_2, b_2) \\implies (b_1, a_1) = (b_2, a_2) \\implies b_1 = b_2$ and $a_1 = a_2 \\implies (a_1, b_1) = (a_2, b_2)$.\n- **Onto:** For any $(b, a) \\in B \\times A$, there exists $(a, b) \\in A \\times B$ such that $f(a, b) = (b, a)$.\n\nSince $f$ is both one-one and onto, it is bijective."
+    },
+    {
+      "id": "tb-1-2-9",
+      "num": "1.2.9",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $f : \\mathbb{N} \\to \\mathbb{N}$ be defined by $f(n) = \\begin{cases} \\dfrac{n+1}{2}, & \\text{if } n \\text{ is odd} \\\\ \\dfrac{n}{2}, & \\text{if } n \\text{ is even} \\end{cases}$ for all $n \\in \\mathbb{N}$. State whether the function $f$ is bijective. Justify your answer.",
+      "options": [],
+      "answer": "Not bijective ($f$ is onto, but not one-one).",
+      "answerText": "Not bijective ($f$ is onto, but not one-one).",
+      "solution": "Given $f : \\mathbb{N} \\to \\mathbb{N}$ defined by:\n$$f(n) = \\begin{cases} \\dfrac{n + 1}{2}, & \\text{if } n \\text{ is odd} \\\\[6pt] \\dfrac{n}{2}, & \\text{if } n \\text{ is even} \\end{cases}$$\n\n- **Not One-one:** $f(1) = \\frac{1 + 1}{2} = 1$ and $f(2) = \\frac{2}{2} = 1$, but $1 \\neq 2$.\n- **Onto:** For every $y \\in \\mathbb{N}$, $2y \\in \\mathbb{N}$ is even and satisfies $f(2y) = \\frac{2y}{2} = y$ (also $2y - 1$ is odd with $f(2y - 1) = y$).\n\nSince $f$ is onto but not one-one, it is **not bijective**.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTk1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYTIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMGU3NDkwIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxlbGxpcHNlIGN4PSI3NSIgY3k9IjEwNSIgcng9IjQ0IiByeT0iNzQiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjA2KSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDxlbGxpcHNlIGN4PSIyMjAiIGN5PSIxMDUiIHJ4PSI0NCIgcnk9Ijc0IiBmaWxsPSJyZ2JhKDY3LDU2LDIwMiwwLjA2KSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDx0ZXh0IHg9IjY5IiB5PSIyMiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+TjwvdGV4dD4KICA8dGV4dCB4PSIyMTQiIHk9IjIyIiBmb250LXNpemU9IjEzIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNzAwIj5OPC90ZXh0PgogIDx0ZXh0IHg9IjE0MyIgeT0iMzAiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPmY8L3RleHQ+CiAgPGNpcmNsZSBjeD0iNzUiIGN5PSI0OCIgcj0iMyIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjU4IiB5PSI1MiIgZm9udC1zaXplPSIxMS41IiBmaWxsPSIjMGYxNzJhIj4xPC90ZXh0PgogIDxjaXJjbGUgY3g9Ijc1IiBjeT0iNzAiIHI9IjMiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSI1OCIgeT0iNzQiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzBmMTcyYSI+MjwvdGV4dD4KICA8Y2lyY2xlIGN4PSI3NSIgY3k9Ijk0IiByPSIzIiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iNTgiIHk9Ijk4IiBmb250LXNpemU9IjExLjUiIGZpbGw9IiMwZjE3MmEiPjM8L3RleHQ+CiAgPGNpcmNsZSBjeD0iNzUiIGN5PSIxMTYiIHI9IjMiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSI1OCIgeT0iMTIwIiBmb250LXNpemU9IjExLjUiIGZpbGw9IiMwZjE3MmEiPjQ8L3RleHQ+CiAgPGNpcmNsZSBjeD0iNzUiIGN5PSIxNDAiIHI9IjMiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSI1OCIgeT0iMTQ0IiBmb250LXNpemU9IjExLjUiIGZpbGw9IiMwZjE3MmEiPjU8L3RleHQ+CiAgPGNpcmNsZSBjeD0iNzUiIGN5PSIxNjIiIHI9IjMiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSI1OCIgeT0iMTY2IiBmb250LXNpemU9IjExLjUiIGZpbGw9IiMwZjE3MmEiPjY8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjIwIiBjeT0iNTkiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjIzMCIgeT0iNjMiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiPjE8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjIwIiBjeT0iMTA1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyMzAiIHk9IjEwOSIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzBmMTcyYSI+MjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIyMjAiIGN5PSIxNTEiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjIzMCIgeT0iMTU1IiBmb250LXNpemU9IjEyIiBmaWxsPSIjMGYxNzJhIj4zPC90ZXh0PgogIDxsaW5lIHgxPSI4MCIgeTE9IjQ4IiB4Mj0iMjEzIiB5Mj0iNTkiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYTIpIi8+CiAgPGxpbmUgeDE9IjgwIiB5MT0iNzAiIHgyPSIyMTMiIHkyPSI1OSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCNhMikiLz4KICA8bGluZSB4MT0iODAiIHkxPSI5NCIgeDI9IjIxMyIgeTI9IjEwNSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCNhMikiLz4KICA8bGluZSB4MT0iODAiIHkxPSIxMTYiIHgyPSIyMTMiIHkyPSIxMDUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYTIpIi8+CiAgPGxpbmUgeDE9IjgwIiB5MT0iMTQwIiB4Mj0iMjEzIiB5Mj0iMTUxIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS42IiBtYXJrZXItZW5kPSJ1cmwoI2EyKSIvPgogIDxsaW5lIHgxPSI4MCIgeTE9IjE2MiIgeDI9IjIxMyIgeTI9IjE1MSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCNhMikiLz4KPC9zdmc+",
+      "solutionFigureCaption": "Arrow diagram for f(n): pairs (1,2) -> 1, (3,4) -> 2, (5,6) -> 3 (many-one and onto)"
+    },
+    {
+      "id": "tb-1-2-10",
+      "num": "1.2.10",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $A = \\mathbb{R} - \\{3\\}$ and $B = \\mathbb{R} - \\{1\\}$. Consider the function $f : A \\to B$ defined by $f(x) = \\dfrac{x - 2}{x - 3}$. Is $f$ one-one and onto? Justify your answer.",
+      "options": [],
+      "answer": "Yes",
+      "answerText": "Yes",
+      "solution": "Given $A = \\mathbb{R} - {3}$, $B = \\mathbb{R} - {1}$, and $f : A \\to B$ defined by $f(x) = \\dfrac{x - 2}{x - 3}$.\n\n- **One-one:** Let $f(x_1) = f(x_2)$:\n$$\\frac{x_1 - 2}{x_1 - 3} = \\frac{x_2 - 2}{x_2 - 3} \\implies (x_1 - 2)(x_2 - 3) = (x_2 - 2)(x_1 - 3)$$\n$$\\implies x_1 x_2 - 3x_1 - 2x_2 + 6 = x_1 x_2 - 3x_2 - 2x_1 + 6 \\implies x_1 = x_2$$\nHence, $f$ is one-one.\n\n- **Onto:** Let $y \\in B = \\mathbb{R} - {1}$. Solving $y = \\frac{x - 2}{x - 3}$:\n$$y(x - 3) = x - 2 \\implies x(y - 1) = 3y - 2 \\implies x = \\frac{3y - 2}{y - 1}$$\nSince $y \\neq 1$, $x$ is well-defined; also $x \\neq 3$ (otherwise $3y - 2 = 3y - 3$, impossible). Thus $x \\in A$ and $f(x) = y$.\n\nHence, $f$ is both one-one and onto."
+    },
+    {
+      "id": "tb-1-2-11",
+      "num": "1.2.11",
+      "tag": "Exercise 1.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let f: R → R be defined as f(x) = x4. Choose the correct answer.",
+      "options": [
+        {
+          "key": "a",
+          "text": "f is one-one onto"
+        },
+        {
+          "key": "b",
+          "text": "f is many-one onto"
+        },
+        {
+          "key": "c",
+          "text": "f is one-one but not onto"
+        },
+        {
+          "key": "d",
+          "text": "f is neither one-one nor onto."
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "**Correct Answer:** (D) — $f$ is neither one-one nor onto.\n\n- **Not One-one:** $f(-1) = (-1)^4 = 1 = f(1)$, while $-1 \\neq 1$.\n- **Not Onto:** $x^4 \\ge 0$ for all $x \\in \\mathbb{R}$, so negative real numbers (e.g., $-1$) have no pre-image.\n\nHence, option **(D)** is correct."
+    },
+    {
+      "id": "tb-1-2-12",
+      "num": "1.2.12",
+      "tag": "Exercise 1.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let f: R → R be defined as f (x) = 3x. Choose the correct answer.",
+      "options": [
+        {
+          "key": "a",
+          "text": "f is one-one onto"
+        },
+        {
+          "key": "b",
+          "text": "f is many-one onto"
+        },
+        {
+          "key": "c",
+          "text": "f is one-one but not onto"
+        },
+        {
+          "key": "d",
+          "text": "f is neither one-one nor onto."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A) — $f$ is one-one onto\n\n- **One-one:** $f(x_1) = f(x_2) \\implies 3x_1 = 3x_2 \\implies x_1 = x_2$.\n- **Onto:** For any $y \\in \\mathbb{R}$, $x = \\frac{y}{3} \\in \\mathbb{R}$ gives $f\\left(\\frac{y}{3}\\right) = y$.\n\nHence, option **(A)** is correct."
+    },
+    {
+      "id": "tb-1-M-1",
+      "num": "1.M.1",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the function $f : \\mathbb{R} \\to \\{x \\in \\mathbb{R} : -1 < x < 1\\}$ defined by $f(x) = \\dfrac{x}{1 + |x|}$, $x \\in \\mathbb{R}$ is one-one and onto function.",
+      "options": [],
+      "answer": "Proved: $f(x) = \\dfrac{x}{1 + |x|}$ is one-one and onto.",
+      "answerText": "Proved: $f(x) = \\dfrac{x}{1 + |x|}$ is one-one and onto.",
+      "solution": "Given $f : \\mathbb{R} \\to (-1, 1)$ defined by $f(x) = \\dfrac{x}{1 + |x|}$.\n\n- **One-one:** Note that $f(x)$ has the same sign as $x$ (positive for $x > 0$, $0$ at $x = 0$, negative for $x < 0$). Thus if $f(x_1) = f(x_2)$, both $x_1, x_2$ must have the same sign:\n  - If $x_1, x_2 \\ge 0$: $\\frac{x_1}{1 + x_1} = \\frac{x_2}{1 + x_2} \\implies x_1 + x_1 x_2 = x_2 + x_1 x_2 \\implies x_1 = x_2$.\n  - If $x_1, x_2 < 0$: $\\frac{x_1}{1 - x_1} = \\frac{x_2}{1 - x_2} \\implies x_1 - x_1 x_2 = x_2 - x_1 x_2 \\implies x_1 = x_2$.\nHence, $f$ is one-one.\n\n- **Onto:** Let $y \\in (-1, 1)$.\n  - If $0 \\le y < 1$, take $x = \\frac{y}{1 - y} \\ge 0$. Then $f(x) = \\frac{y/(1 - y)}{1 + y/(1 - y)} = y$.\n  - If $-1 < y < 0$, take $x = \\frac{y}{1 + y} < 0$. Then $|x| = -\\frac{y}{1 + y}$, so $f(x) = \\frac{y/(1 + y)}{1 - y/(1 + y)} = y$.\nHence, $f$ is onto."
+    },
+    {
+      "id": "tb-1-M-2",
+      "num": "1.M.2",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the function f: R → R given by f (x) = x3 is injective.",
+      "options": [],
+      "answer": "Proved: $f(x) = x^3$ is injective.",
+      "answerText": "Proved: $f(x) = x^3$ is injective.",
+      "solution": "Given $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = x^3$.\n\nLet $f(x_1) = f(x_2) \\implies x_1^3 = x_2^3 \\implies x_1^3 - x_2^3 = 0$:\n$$(x_1 - x_2)(x_1^2 + x_1 x_2 + x_2^2) = 0$$\nSince $x_1^2 + x_1 x_2 + x_2^2 = \\left(x_1 + \\frac{x_2}{2}\\right)^2 + \\frac{3}{4}x_2^2 > 0$ unless $x_1 = x_2 = 0$, we must have $x_1 = x_2$.\n\nHence, $f$ is injective."
+    },
+    {
+      "id": "tb-1-M-3",
+      "num": "1.M.3",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Given a non empty set X, consider P(X) which is the set of all subsets of X. Define the relation R in P(X) as follows: For subsets A, B in P(X), ARB if and only if A ⊂ B. Is R an equivalence relation on P(X)? Justify your answer.",
+      "options": [],
+      "answer": "No, $R$ is not an equivalence relation (it is reflexive and transitive, but not symmetric).",
+      "answerText": "No, $R$ is not an equivalence relation (it is reflexive and transitive, but not symmetric).",
+      "solution": "Given $A R B iff A \\subset B$ on $P(X)$, where $X \\neq \\emptyset$.\n\n- **Reflexive:** Every subset satisfies $A \\subset A \\implies (A, A) \\in R$.\n- **Not Symmetric:** Since $X \\neq \\emptyset$, $\\emptyset \\subset X$ so $(\\emptyset, X) \\in R$, but $X \\not\\subset \\emptyset$, so $(X, \\emptyset) \\notin R$.\n- **Transitive:** If $A \\subset B$ and $B \\subset C$, then $A \\subset C \\implies (A, C) \\in R$.\n\nSince $R$ is not symmetric, it is **not an equivalence relation**."
+    },
+    {
+      "id": "tb-1-M-4",
+      "num": "1.M.4",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the number of all onto functions from the set {1, 2, 3,......, n} to itself.",
+      "options": [],
+      "answer": "n!",
+      "answerText": "n!",
+      "solution": "An onto function from a finite set $A = {1, 2, \\dots, n}$ to itself must also be one-one (a bijection), i.e., a permutation of the $n$ elements.\n\n- $1$ can be mapped to any of $n$ elements,\n- $2$ to any of the remaining $n - 1$ elements,\n- $\\dots$, and $n$ to the last $1$ element.\n\nTotal number of onto functions $= n(n - 1)(n - 2)\\cdots 1 = n!$."
+    },
+    {
+      "id": "tb-1-M-5",
+      "num": "1.M.5",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $A = \\{-1, 0, 1, 2\\}$, $B = \\{-4, -2, 0, 2\\}$ and $f, g : A \\to B$ be functions defined by $f(x) = x^2 - x$, $x \\in A$ and $g(x) = 2\\left|x - \\dfrac{1}{2}\\right| - 1$, $x \\in A$. Are $f$ and $g$ equal? Justify your answer. (Hint: One may note that two functions $f : A \\to B$ and $g : A \\to B$ such that $f(a) = g(a)\\; \\forall\\, a \\in A$, are called equal functions).",
+      "options": [],
+      "answer": "Yes",
+      "answerText": "Yes",
+      "solution": "Given $A = {-1, 0, 1, 2}$, $f(x) = x^2 - x$, and $g(x) = 2\\left|x - \\frac{1}{2}\\right| - 1$.\n\nEvaluating both functions at each element of $A$:\n- $x = -1$: $f(-1) = 1 - (-1) = 2$; $; g(-1) = 2\\left|-\\frac{3}{2}\\right| - 1 = 3 - 1 = 2$.\n- $x = 0$: $f(0) = 0$; $; g(0) = 2\\left|-\\frac{1}{2}\\right| - 1 = 1 - 1 = 0$.\n- $x = 1$: $f(1) = 1 - 1 = 0$; $; g(1) = 2\\left|\\frac{1}{2}\\right| - 1 = 1 - 1 = 0$.\n- $x = 2$: $f(2) = 4 - 2 = 2$; $; g(2) = 2\\left|\\frac{3}{2}\\right| - 1 = 3 - 1 = 2$.\n\nSince $f(a) = g(a)$ for every $a \\in A$ (and both share the same domain $A$ and codomain $B$), $f$ and $g$ are equal."
+    },
+    {
+      "id": "tb-1-M-6",
+      "num": "1.M.6",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let A = {1, 2, 3}. Then number of relations containing (1, 2) and (1, 3) which are reflexive and symmetric but not transitive is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "3"
+        },
+        {
+          "key": "d",
+          "text": "4"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A) — $1$\n\nTo be reflexive and symmetric on $A = {1, 2, 3}$ and contain $(1, 2), (1, 3)$, $R$ must at least contain:\n$$R_1 = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (1, 3), (3, 1)}$$\nHere $(2, 1) \\in R_1$ and $(1, 3) \\in R_1$, but $(2, 3) \\notin R_1$, so $R_1$ is **not transitive**.\n\nThe only remaining pairs in $A \\times A$ are $(2, 3)$ and $(3, 2)$. By symmetry, adding either forces adding both, giving $A \\times A$, which IS transitive.\n\nHence, there is exactly $1$ such relation. Option **(A)** is correct."
+    },
+    {
+      "id": "tb-1-M-7",
+      "num": "1.M.7",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let A = {1, 2, 3}. Then number of equivalence relations containing (1, 2) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "3"
+        },
+        {
+          "key": "d",
+          "text": "4"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — $2$\n\nAn equivalence relation on $A = {1, 2, 3}$ containing $(1, 2)$ must contain $(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)$:\n1. $R_1 = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}$ (partition ${{1, 2}, {3}}$).\n2. If any pair involving $3$ (such as $(1, 3)$ or $(2, 3)$) is added, symmetry and transitivity force all pairs in $A \\times A$, giving $R_2 = A \\times A$ (partition ${{1, 2, 3}}$).\n\nHence, there are exactly $2$ such equivalence relations. Option **(B)** is correct."
+    }
+  ]
+}

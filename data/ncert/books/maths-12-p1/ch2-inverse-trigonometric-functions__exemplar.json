@@ -1,0 +1,898 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch2-inverse-trigonometric-functions",
+  "chapterTitle": "Inverse Trigonometric Functions",
+  "section": "exemplar",
+  "count": 50,
+  "questions": [
+    {
+      "id": "ex-2-1",
+      "num": "2.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "(1) Find the value of $\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{6}\\right) + \\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)$. (2) Evaluate $\\cos\\left[\\cos^{-1}\\left(-\\dfrac{\\sqrt{3}}{2}\\right) + \\dfrac{\\pi}{6}\\right]$.",
+      "options": [],
+      "answer": "(1) $0$, (2) $-1$",
+      "answerText": "(1) $0$, (2) $-1$",
+      "solution": "**(1)** Write $\\tan\\dfrac{5\\pi}{6} = \\tan\\left(\\pi - \\dfrac{\\pi}{6}\\right) = \\tan\\left(-\\dfrac{\\pi}{6}\\right)$ and $\\cos\\dfrac{13\\pi}{6} = \\cos\\left(2\\pi + \\dfrac{\\pi}{6}\\right) = \\cos\\dfrac{\\pi}{6}$.\n$$\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{6}\\right) + \\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right) = -\\dfrac{\\pi}{6} + \\dfrac{\\pi}{6} = 0$$\n\n**(2)** Since $\\cos^{-1}\\left(-\\dfrac{\\sqrt{3}}{2}\\right) = \\pi - \\dfrac{\\pi}{6} = \\dfrac{5\\pi}{6}$:\n$$\\cos\\left(\\dfrac{5\\pi}{6} + \\dfrac{\\pi}{6}\\right) = \\cos\\pi = -1$$"
+    },
+    {
+      "id": "ex-2-3",
+      "num": "2.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $\\cot\\left(\\dfrac{\\pi}{4} - 2\\cot^{-1} 3\\right) = 7$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $\\theta = \\cot^{-1} 3$, so $\\tan\\theta = \\dfrac{1}{3}$. Then:\n$$\\tan 2\\theta = \\dfrac{2\\tan\\theta}{1 - \\tan^2\\theta} = \\dfrac{2/3}{1 - 1/9} = \\dfrac{3}{4}$$\nNow:\n$$\\tan\\left(\\dfrac{\\pi}{4} - 2\\theta\\right) = \\dfrac{1 - \\tan 2\\theta}{1 + \\tan 2\\theta} = \\dfrac{1 - 3/4}{1 + 3/4} = \\dfrac{1}{7}$$\nHence $\\cot\\left(\\dfrac{\\pi}{4} - 2\\cot^{-1} 3\\right) = 7$."
+    },
+    {
+      "id": "ex-2-4",
+      "num": "2.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the value of $\\tan^{-1}\\left(-\\dfrac{1}{\\sqrt{3}}\\right) + \\cot^{-1}\\left(\\dfrac{1}{\\sqrt{3}}\\right) + \\tan^{-1}\\left[\\sin\\left(-\\dfrac{\\pi}{2}\\right)\\right]$.",
+      "options": [],
+      "answer": "$-\\dfrac{\\pi}{12}$",
+      "answerText": "$-\\dfrac{\\pi}{12}$",
+      "solution": "Evaluating each principal value:\n- $\\tan^{-1}\\left(-\\dfrac{1}{\\sqrt{3}}\\right) = -\\dfrac{\\pi}{6}$\n- $\\cot^{-1}\\left(\\dfrac{1}{\\sqrt{3}}\\right) = \\dfrac{\\pi}{3}$\n- $\\tan^{-1}\\left[\\sin\\left(-\\dfrac{\\pi}{2}\\right)\\right] = \\tan^{-1}(-1) = -\\dfrac{\\pi}{4}$\n\nAdding them:\n$$-\\dfrac{\\pi}{6} + \\dfrac{\\pi}{3} - \\dfrac{\\pi}{4} = \\dfrac{-2\\pi + 4\\pi - 3\\pi}{12} = -\\dfrac{\\pi}{12}$$"
+    },
+    {
+      "id": "ex-2-5",
+      "num": "2.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the value of $\\tan^{-1}\\left(\\tan\\dfrac{2\\pi}{3}\\right)$.",
+      "options": [],
+      "answer": "$-\\dfrac{\\pi}{3}$",
+      "answerText": "$-\\dfrac{\\pi}{3}$",
+      "solution": "Since $\\dfrac{2\\pi}{3} \\notin \\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$, write $\\tan\\dfrac{2\\pi}{3} = \\tan\\left(\\pi - \\dfrac{\\pi}{3}\\right) = \\tan\\left(-\\dfrac{\\pi}{3}\\right)$.\nAs $-\\dfrac{\\pi}{3} \\in \\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$, we get $\\tan^{-1}\\left(\\tan\\dfrac{2\\pi}{3}\\right) = -\\dfrac{\\pi}{3}$."
+    },
+    {
+      "id": "ex-2-6",
+      "num": "2.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $2\\tan^{-1}(-3) = -\\dfrac{\\pi}{2} + \\tan^{-1}\\left(-\\dfrac{4}{3}\\right)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $\\theta = \\tan^{-1}(-3) = -\\tan^{-1} 3$. Since $3 > 1$, $\\tan^{-1} 3 \\in \\left(\\dfrac{\\pi}{4}, \\dfrac{\\pi}{2}\\right)$, so $2\\theta \\in \\left(-\\pi, -\\dfrac{\\pi}{2}\\right)$.\nUsing $2\\tan^{-1} x = \\pi + \\tan^{-1}\\dfrac{2x}{1 - x^2}$ for $x > 1$, with $x = 3$:\n$$2\\tan^{-1} 3 = \\pi + \\tan^{-1}\\dfrac{6}{1 - 9} = \\pi - \\tan^{-1}\\dfrac{3}{4}$$\nHence:\n$$2\\tan^{-1}(-3) = -\\pi + \\tan^{-1}\\dfrac{3}{4} = -\\pi + \\left(\\dfrac{\\pi}{2} - \\cot^{-1}\\dfrac{3}{4}\\right) = -\\dfrac{\\pi}{2} - \\tan^{-1}\\dfrac{4}{3} = -\\dfrac{\\pi}{2} + \\tan^{-1}\\left(-\\dfrac{4}{3}\\right)$$"
+    },
+    {
+      "id": "ex-2-7",
+      "num": "2.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "(7) Find the real solutions of $\\tan^{-1}\\sqrt{x(x + 1)} + \\sin^{-1}\\sqrt{x^2 + x + 1} = \\dfrac{\\pi}{2}$. (8) Find the value of $\\sin\\left(2\\tan^{-1}\\dfrac{1}{3}\\right) + \\cos(\\tan^{-1} 2\\sqrt{2})$.",
+      "options": [],
+      "answer": "(7) $x = 0, -1$, (8) $\\dfrac{14}{15}$",
+      "answerText": "(7) $x = 0, -1$, (8) $\\dfrac{14}{15}$",
+      "solution": "**(7)** For $\\sin^{-1}\\sqrt{x^2 + x + 1}$ to be defined, $0 \\le x^2 + x + 1 \\le 1 \\implies x(x + 1) \\le 0$.\nFor $\\sqrt{x(x + 1)}$ to be real, $x(x + 1) \\ge 0$.\nCombining both gives $x(x + 1) = 0 \\implies x = 0$ or $x = -1$.\nChecking both: $\\tan^{-1}(0) + \\sin^{-1}(1) = 0 + \\dfrac{\\pi}{2} = \\dfrac{\\pi}{2}$. Thus $x = 0, -1$.\n\n**(8)** Using $\\sin(2\\tan^{-1} u) = \\dfrac{2u}{1 + u^2}$ with $u = \\dfrac{1}{3}$:\n$$\\sin\\left(2\\tan^{-1}\\dfrac{1}{3}\\right) = \\dfrac{2/3}{1 + 1/9} = \\dfrac{3}{5}$$\nFor $\\theta = \\tan^{-1}(2\\sqrt{2})$, $\\sec\\theta = \\sqrt{1 + 8} = 3 \\implies \\cos\\theta = \\dfrac{1}{3}$.\n$$\\text{Sum} = \\dfrac{3}{5} + \\dfrac{1}{3} = \\dfrac{14}{15}$$"
+    },
+    {
+      "id": "ex-2-9",
+      "num": "2.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $2\\tan^{-1}(\\cos\\theta) = \\tan^{-1}(2\\operatorname{cosec}\\theta)$, then show that $\\theta = n\\pi + \\dfrac{\\pi}{4}$, where $n$ is any integer.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Applying $2\\tan^{-1} u = \\tan^{-1}\\dfrac{2u}{1 - u^2}$:\n$$\\tan^{-1}\\dfrac{2\\cos\\theta}{1 - \\cos^2\\theta} = \\tan^{-1}\\left(\\dfrac{2}{\\sin\\theta}\\right) \\implies \\dfrac{2\\cos\\theta}{\\sin^2\\theta} = \\dfrac{2}{\\sin\\theta}$$\nSince $\\sin\\theta \\ne 0$, $\\cos\\theta = \\sin\\theta \\implies \\tan\\theta = 1 \\implies \\theta = n\\pi + \\dfrac{\\pi}{4}$, $n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-2-10",
+      "num": "2.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $\\cos\\left(2\\tan^{-1}\\dfrac{1}{7}\\right) = \\sin\\left(4\\tan^{-1}\\dfrac{1}{3}\\right)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "For the LHS, using $\\cos(2\\tan^{-1} u) = \\dfrac{1 - u^2}{1 + u^2}$:\n$$\\text{LHS} = \\dfrac{1 - 1/49}{1 + 1/49} = \\dfrac{48}{50} = \\dfrac{24}{25}$$\nFor the RHS, let $\\alpha = \\tan^{-1}\\dfrac{1}{3}$. Then $\\tan 2\\alpha = \\dfrac{2/3}{1 - 1/9} = \\dfrac{3}{4}$, so:\n$$\\text{RHS} = \\sin 4\\alpha = \\dfrac{2\\tan 2\\alpha}{1 + \\tan^2 2\\alpha} = \\dfrac{2(3/4)}{1 + 9/16} = \\dfrac{3/2}{25/16} = \\dfrac{24}{25} = \\text{LHS}$$"
+    },
+    {
+      "id": "ex-2-11",
+      "num": "2.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the equation $\\cos(\\tan^{-1} x) = \\sin\\left(\\cot^{-1}\\dfrac{3}{4}\\right)$.",
+      "options": [],
+      "answer": "$x = \\pm\\dfrac{3}{4}$",
+      "answerText": "$x = \\pm\\dfrac{3}{4}$",
+      "solution": "We have $\\cos(\\tan^{-1} x) = \\dfrac{1}{\\sqrt{1 + x^2}}$.\nFor $\\theta = \\cot^{-1}\\dfrac{3}{4}$, $\\cot\\theta = \\dfrac{3}{4} \\implies \\sin\\theta = \\dfrac{4}{5}$.\nEquating the two:\n$$\\dfrac{1}{\\sqrt{1 + x^2}} = \\dfrac{4}{5} \\implies 1 + x^2 = \\dfrac{25}{16} \\implies x^2 = \\dfrac{9}{16} \\implies x = \\pm\\dfrac{3}{4}$$"
+    },
+    {
+      "id": "ex-2-12",
+      "num": "2.12",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $\\tan^{-1}\\left(\\dfrac{\\sqrt{1 + x^2} + \\sqrt{1 - x^2}}{\\sqrt{1 + x^2} - \\sqrt{1 - x^2}}\\right) = \\dfrac{\\pi}{4} + \\dfrac{1}{2}\\cos^{-1} x^2$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Put $x^2 = \\cos 2\\theta$, where $2\\theta = \\cos^{-1} x^2 \\in \\left[0, \\dfrac{\\pi}{2}\\right]$ (as $0 \\le x^2 \\le 1$), so $\\theta \\in \\left[0, \\dfrac{\\pi}{4}\\right]$.\nThen $\\sqrt{1 + x^2} = \\sqrt{2}\\cos\\theta$ and $\\sqrt{1 - x^2} = \\sqrt{2}\\sin\\theta$.\n$$\\text{LHS} = \\tan^{-1}\\left(\\dfrac{\\cos\\theta + \\sin\\theta}{\\cos\\theta - \\sin\\theta}\\right) = \\tan^{-1}\\left(\\dfrac{1 + \\tan\\theta}{1 - \\tan\\theta}\\right) = \\tan^{-1}\\left(\\tan\\left(\\dfrac{\\pi}{4} + \\theta\\right)\\right)$$\nSince $\\dfrac{\\pi}{4} + \\theta \\in \\left[\\dfrac{\\pi}{4}, \\dfrac{\\pi}{2}\\right)$ (for $x \\ne 0$), this equals $\\dfrac{\\pi}{4} + \\theta = \\dfrac{\\pi}{4} + \\dfrac{1}{2}\\cos^{-1} x^2$."
+    },
+    {
+      "id": "ex-2-13",
+      "num": "2.13",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the simplified form of $\\cos^{-1}\\left(\\dfrac{3}{5}\\cos x + \\dfrac{4}{5}\\sin x\\right)$, where $x \\in \\left[-\\dfrac{3\\pi}{4}, \\dfrac{\\pi}{4}\\right]$.",
+      "options": [],
+      "answer": "$\\tan^{-1}\\dfrac{4}{3} - x$",
+      "answerText": "$\\tan^{-1}\\dfrac{4}{3} - x$",
+      "solution": "Let $\\alpha = \\cos^{-1}\\dfrac{3}{5}$, so $\\cos\\alpha = \\dfrac{3}{5}$, $\\sin\\alpha = \\dfrac{4}{5}$, and $\\alpha = \\tan^{-1}\\dfrac{4}{3} \\approx 0.927\\text{ rad} \\in \\left(\\dfrac{\\pi}{4}, \\dfrac{\\pi}{2}\\right)$.\n$$\\cos^{-1}(\\cos\\alpha\\cos x + \\sin\\alpha\\sin x) = \\cos^{-1}(\\cos(\\alpha - x))$$\nSince $-\\dfrac{3\\pi}{4} \\le x \\le \\dfrac{\\pi}{4}$, we have $\\alpha - \\dfrac{\\pi}{4} \\le \\alpha - x \\le \\alpha + \\dfrac{3\\pi}{4}$. As $\\alpha \\in \\left(\\dfrac{\\pi}{4}, \\dfrac{\\pi}{2}\\right)$, for the standard principal range $[0, \\pi]$:\n$$\\cos^{-1}(\\cos(\\alpha - x)) = \\alpha - x = \\tan^{-1}\\dfrac{4}{3} - x$$"
+    },
+    {
+      "id": "ex-2-14",
+      "num": "2.14",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $\\sin^{-1}\\dfrac{8}{17} + \\sin^{-1}\\dfrac{3}{5} = \\sin^{-1}\\dfrac{77}{85}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $\\alpha = \\sin^{-1}\\dfrac{8}{17}$ ($\\cos\\alpha = \\dfrac{15}{17}$) and $\\beta = \\sin^{-1}\\dfrac{3}{5}$ ($\\cos\\beta = \\dfrac{4}{5}$).\n$$\\sin(\\alpha + \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta = \\dfrac{8}{17}\\cdot\\dfrac{4}{5} + \\dfrac{15}{17}\\cdot\\dfrac{3}{5} = \\dfrac{32 + 45}{85} = \\dfrac{77}{85}$$\nSince $\\alpha, \\beta \\in \\left(0, \\dfrac{\\pi}{4}\\right)$, $\\alpha + \\beta \\in \\left(0, \\dfrac{\\pi}{2}\\right)$, so $\\alpha + \\beta = \\sin^{-1}\\dfrac{77}{85}$."
+    },
+    {
+      "id": "ex-2-15",
+      "num": "2.15",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that $\\sin^{-1}\\dfrac{5}{13} + \\cos^{-1}\\dfrac{3}{5} = \\tan^{-1}\\dfrac{63}{16}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $\\alpha = \\sin^{-1}\\dfrac{5}{13} = \\tan^{-1}\\dfrac{5}{12}$ and $\\beta = \\cos^{-1}\\dfrac{3}{5} = \\tan^{-1}\\dfrac{4}{3}$.\nSince $\\dfrac{5}{12}\\cdot\\dfrac{4}{3} = \\dfrac{5}{9} < 1$:\n$$\\alpha + \\beta = \\tan^{-1}\\left(\\dfrac{\\dfrac{5}{12} + \\dfrac{4}{3}}{1 - \\dfrac{5}{12}\\cdot\\dfrac{4}{3}}\\right) = \\tan^{-1}\\left(\\dfrac{21/12}{4/9}\\right) = \\tan^{-1}\\dfrac{63}{16}$$"
+    },
+    {
+      "id": "ex-2-16",
+      "num": "2.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $\\tan^{-1}\\dfrac{1}{4} + \\tan^{-1}\\dfrac{2}{9} = \\dfrac{1}{2}\\sin^{-1}\\dfrac{4}{5}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Since $\\dfrac{1}{4}\\cdot\\dfrac{2}{9} = \\dfrac{1}{18} < 1$:\n$$\\text{LHS} = \\tan^{-1}\\left(\\dfrac{\\dfrac{1}{4} + \\dfrac{2}{9}}{1 - \\dfrac{1}{4}\\cdot\\dfrac{2}{9}}\\right) = \\tan^{-1}\\left(\\dfrac{17/36}{34/36}\\right) = \\tan^{-1}\\dfrac{1}{2}$$\nUsing $2\\tan^{-1} u = \\sin^{-1}\\dfrac{2u}{1 + u^2}$ for $u = \\dfrac{1}{2}$:\n$$\\tan^{-1}\\dfrac{1}{2} = \\dfrac{1}{2}\\sin^{-1}\\left(\\dfrac{2(1/2)}{1 + 1/4}\\right) = \\dfrac{1}{2}\\sin^{-1}\\dfrac{4}{5} = \\text{RHS}$$"
+    },
+    {
+      "id": "ex-2-17",
+      "num": "2.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the value of $4\\tan^{-1}\\dfrac{1}{5} - \\tan^{-1}\\dfrac{1}{239}$.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{4}$",
+      "answerText": "$\\dfrac{\\pi}{4}$",
+      "solution": "Using $2\\tan^{-1} u = \\tan^{-1}\\dfrac{2u}{1 - u^2}$ twice:\n$$2\\tan^{-1}\\dfrac{1}{5} = \\tan^{-1}\\dfrac{2/5}{1 - 1/25} = \\tan^{-1}\\dfrac{5}{12}$$\n$$4\\tan^{-1}\\dfrac{1}{5} = 2\\tan^{-1}\\dfrac{5}{12} = \\tan^{-1}\\dfrac{10/12}{1 - 25/144} = \\tan^{-1}\\dfrac{120}{119}$$\nNow subtract $\\tan^{-1}\\dfrac{1}{239}$:\n$$\\tan^{-1}\\dfrac{120}{119} - \\tan^{-1}\\dfrac{1}{239} = \\tan^{-1}\\left(\\dfrac{\\dfrac{120}{119} - \\dfrac{1}{239}}{1 + \\dfrac{120}{119}\\cdot\\dfrac{1}{239}}\\right) = \\tan^{-1}\\left(\\dfrac{28680 - 119}{28441 + 120}\\right) = \\tan^{-1}\\left(\\dfrac{28561}{28561}\\right) = \\tan^{-1}(1) = \\dfrac{\\pi}{4}$$"
+    },
+    {
+      "id": "ex-2-18",
+      "num": "2.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that $\\tan\\left(\\dfrac{1}{2}\\sin^{-1}\\dfrac{3}{4}\\right) = \\dfrac{4 - \\sqrt{7}}{3}$ and justify why the other value $\\dfrac{4 + \\sqrt{7}}{3}$ is ignored.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $\\theta = \\dfrac{1}{2}\\sin^{-1}\\dfrac{3}{4}$, so $\\sin 2\\theta = \\dfrac{3}{4}$ and $0 < \\theta < \\dfrac{\\pi}{4}$ (so $0 < \\tan\\theta < 1$).\nUsing $\\sin 2\\theta = \\dfrac{2\\tan\\theta}{1 + \\tan^2\\theta}$:\n$$\\dfrac{2\\tan\\theta}{1 + \\tan^2\\theta} = \\dfrac{3}{4} \\implies 3\\tan^2\\theta - 8\\tan\\theta + 3 = 0 \\implies \\tan\\theta = \\dfrac{8 \\pm \\sqrt{64 - 36}}{6} = \\dfrac{4 \\pm \\sqrt{7}}{3}$$\nSince $\\dfrac{4 + \\sqrt{7}}{3} > 1$ while $0 < \\tan\\theta < 1$, the value $\\dfrac{4 + \\sqrt{7}}{3}$ is rejected, leaving $\\tan\\theta = \\dfrac{4 - \\sqrt{7}}{3}$."
+    },
+    {
+      "id": "ex-2-19",
+      "num": "2.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $a_1, a_2, a_3, \\dots, a_n$ is an arithmetic progression with common difference $d$, then evaluate $\\tan\\left[\\tan^{-1}\\dfrac{d}{1 + a_1 a_2} + \\tan^{-1}\\dfrac{d}{1 + a_2 a_3} + \\dots + \\tan^{-1}\\dfrac{d}{1 + a_{n-1} a_n}\\right]$.",
+      "options": [],
+      "answer": "$\\dfrac{(n - 1)d}{1 + a_1 a_n}$",
+      "answerText": "$\\dfrac{(n - 1)d}{1 + a_1 a_n}$",
+      "solution": "Since $d = a_2 - a_1 = a_3 - a_2 = \\dots = a_n - a_{n-1}$, each term telescopes:\n$$\\tan^{-1}\\dfrac{a_{k+1} - a_k}{1 + a_{k+1} a_k} = \\tan^{-1} a_{k+1} - \\tan^{-1} a_k$$\nSumming from $k = 1$ to $n - 1$:\n$$(\\tan^{-1} a_2 - \\tan^{-1} a_1) + (\\tan^{-1} a_3 - \\tan^{-1} a_2) + \\dots + (\\tan^{-1} a_n - \\tan^{-1} a_{n-1}) = \\tan^{-1} a_n - \\tan^{-1} a_1 = \\tan^{-1}\\dfrac{a_n - a_1}{1 + a_1 a_n}$$\nTaking $\\tan$ and using $a_n - a_1 = (n - 1)d$ gives $\\dfrac{(n - 1)d}{1 + a_1 a_n}$."
+    },
+    {
+      "id": "ex-2-20",
+      "num": "2.20",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is the principal value branch of $\\cos^{-1} x$?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]$"
+        },
+        {
+          "key": "b",
+          "text": "$(0, \\pi)$"
+        },
+        {
+          "key": "c",
+          "text": "$[0, \\pi]$"
+        },
+        {
+          "key": "d",
+          "text": "$(0, \\pi) - \\left\\{\\dfrac{\\pi}{2}\\right\\}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $[0, \\pi]$",
+      "solution": "**Correct Answer:** (C) $[0, \\pi]$\n\nThe principal value branch (range) of $\\cos^{-1} x$ for $x \\in [-1, 1]$ is $[0, \\pi]$."
+    },
+    {
+      "id": "ex-2-21",
+      "num": "2.21",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is the principal value branch of $\\operatorname{cosec}^{-1} x$?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$"
+        },
+        {
+          "key": "b",
+          "text": "$[0, \\pi] - \\left\\{\\dfrac{\\pi}{2}\\right\\}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]$"
+        },
+        {
+          "key": "d",
+          "text": "$\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right] - \\{0\\}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right] - \\{0\\}$",
+      "solution": "**Correct Answer:** (D) $\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right] - \\{0\\}$\n\nSince $\\operatorname{cosec} y$ is undefined at $y = 0$, the principal value branch of $\\operatorname{cosec}^{-1} x$ is $\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right] - \\{0\\}$."
+    },
+    {
+      "id": "ex-2-22",
+      "num": "2.22",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $3\\tan^{-1} x + \\cot^{-1} x = \\pi$, then $x$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$-1$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{2}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $1$",
+      "solution": "**Correct Answer:** (B) $1$\n\nUsing $\\tan^{-1} x + \\cot^{-1} x = \\dfrac{\\pi}{2}$:\n$$2\\tan^{-1} x + (\\tan^{-1} x + \\cot^{-1} x) = \\pi \\implies 2\\tan^{-1} x + \\dfrac{\\pi}{2} = \\pi \\implies \\tan^{-1} x = \\dfrac{\\pi}{4} \\implies x = 1$$"
+    },
+    {
+      "id": "ex-2-24",
+      "num": "2.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The domain of the function $\\cos^{-1}(2x - 1)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$[0, 1]$"
+        },
+        {
+          "key": "b",
+          "text": "$[-1, 1]$"
+        },
+        {
+          "key": "c",
+          "text": "$(-1, 1)$"
+        },
+        {
+          "key": "d",
+          "text": "$[0, \\pi]$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $[0, 1]$",
+      "solution": "**Correct Answer:** (A) $[0, 1]$\n\nFor $\\cos^{-1}(2x - 1)$ to be defined:\n$$-1 \\le 2x - 1 \\le 1 \\implies 0 \\le 2x \\le 2 \\implies 0 \\le x \\le 1$$\nHence the domain is $[0, 1]$."
+    },
+    {
+      "id": "ex-2-25",
+      "num": "2.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The domain of the function defined by $f(x) = \\sin^{-1}\\sqrt{x - 1}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$[1, 2]$"
+        },
+        {
+          "key": "b",
+          "text": "$[-1, 1]$"
+        },
+        {
+          "key": "c",
+          "text": "$[0, 1]$"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $[1, 2]$",
+      "solution": "**Correct Answer:** (A) $[1, 2]$\n\nFor $\\sin^{-1}\\sqrt{x - 1}$ to be defined, $0 \\le \\sqrt{x - 1} \\le 1 \\implies 0 \\le x - 1 \\le 1 \\implies 1 \\le x \\le 2$.\nThus the domain is $[1, 2]$."
+    },
+    {
+      "id": "ex-2-26",
+      "num": "2.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\cos\\left(\\sin^{-1}\\dfrac{2}{5} + \\cos^{-1} x\\right) = 0$, then $x$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$0$"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{2}{5}$",
+      "solution": "**Correct Answer:** (B) $\\dfrac{2}{5}$\n\n$$\\sin^{-1}\\dfrac{2}{5} + \\cos^{-1} x = \\dfrac{\\pi}{2} = \\sin^{-1}\\dfrac{2}{5} + \\cos^{-1}\\dfrac{2}{5} \\implies \\cos^{-1} x = \\cos^{-1}\\dfrac{2}{5} \\implies x = \\dfrac{2}{5}$$"
+    },
+    {
+      "id": "ex-2-27",
+      "num": "2.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\sin(2\\tan^{-1}(0.75))$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0.75$"
+        },
+        {
+          "key": "b",
+          "text": "$1.5$"
+        },
+        {
+          "key": "c",
+          "text": "$0.96$"
+        },
+        {
+          "key": "d",
+          "text": "$\\sin 1.5$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $0.96$",
+      "solution": "**Correct Answer:** (C) $0.96$\n\nUsing $\\sin(2\\tan^{-1} u) = \\dfrac{2u}{1 + u^2}$ with $u = 0.75 = \\dfrac{3}{4}$:\n$$\\sin\\left(2\\tan^{-1}\\dfrac{3}{4}\\right) = \\dfrac{2(3/4)}{1 + 9/16} = \\dfrac{3/2}{25/16} = \\dfrac{24}{25} = 0.96$$"
+    },
+    {
+      "id": "ex-2-28",
+      "num": "2.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\cos^{-1}\\left(\\cos\\dfrac{3\\pi}{2}\\right)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3\\pi}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{5\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{7\\pi}{2}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $\\dfrac{\\pi}{2}$",
+      "solution": "**Correct Answer:** (A) $\\dfrac{\\pi}{2}$\n\nSince $\\cos\\dfrac{3\\pi}{2} = 0 = \\cos\\dfrac{\\pi}{2}$ and $\\dfrac{\\pi}{2} \\in [0, \\pi]$, we get $\\cos^{-1}\\left(\\cos\\dfrac{3\\pi}{2}\\right) = \\dfrac{\\pi}{2}$."
+    },
+    {
+      "id": "ex-2-29",
+      "num": "2.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of the expression $2\\sec^{-1} 2 + \\sin^{-1}\\left(\\dfrac{1}{2}\\right)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{5\\pi}{6}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{7\\pi}{6}$"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{5\\pi}{6}$",
+      "solution": "**Correct Answer:** (B) $\\dfrac{5\\pi}{6}$\n\nWe have $\\sec^{-1} 2 = \\dfrac{\\pi}{3}$ and $\\sin^{-1}\\dfrac{1}{2} = \\dfrac{\\pi}{6}$.\n$$2\\left(\\dfrac{\\pi}{3}\\right) + \\dfrac{\\pi}{6} = \\dfrac{4\\pi + \\pi}{6} = \\dfrac{5\\pi}{6}$$"
+    },
+    {
+      "id": "ex-2-30",
+      "num": "2.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\tan^{-1} x + \\tan^{-1} y = \\dfrac{4\\pi}{5}$, then $\\cot^{-1} x + \\cot^{-1} y$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2\\pi}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{3\\pi}{5}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\pi$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $\\dfrac{\\pi}{5}$",
+      "solution": "**Correct Answer:** (A) $\\dfrac{\\pi}{5}$\n\nUsing $\\cot^{-1} t = \\dfrac{\\pi}{2} - \\tan^{-1} t$:\n$$\\cot^{-1} x + \\cot^{-1} y = \\left(\\dfrac{\\pi}{2} - \\tan^{-1} x\\right) + \\left(\\dfrac{\\pi}{2} - \\tan^{-1} y\\right) = \\pi - (\\tan^{-1} x + \\tan^{-1} y) = \\pi - \\dfrac{4\\pi}{5} = \\dfrac{\\pi}{5}$$"
+    },
+    {
+      "id": "ex-2-33",
+      "num": "2.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of the expression $\\tan\\left(\\dfrac{1}{2}\\cos^{-1}\\dfrac{2}{\\sqrt{5}}\\right)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2 + \\sqrt{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sqrt{5} - 2$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\sqrt{5} + 2}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$5 + \\sqrt{2}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\sqrt{5} - 2$",
+      "solution": "**Correct Answer:** (B) $\\sqrt{5} - 2$\n\nLet $\\theta = \\cos^{-1}\\dfrac{2}{\\sqrt{5}} \\in \\left(0, \\dfrac{\\pi}{2}\\right)$, so $\\cos\\theta = \\dfrac{2}{\\sqrt{5}}$.\n$$\\tan\\dfrac{\\theta}{2} = \\sqrt{\\dfrac{1 - \\cos\\theta}{1 + \\cos\\theta}} = \\sqrt{\\dfrac{\\sqrt{5} - 2}{\\sqrt{5} + 2}} = \\sqrt{\\dfrac{(\\sqrt{5} - 2)^2}{5 - 4}} = \\sqrt{5} - 2$$"
+    },
+    {
+      "id": "ex-2-34",
+      "num": "2.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $|x| \\le 1$, then $2\\tan^{-1} x + \\sin^{-1}\\dfrac{2x}{1 + x^2}$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$4\\tan^{-1} x$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\pi$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $4\\tan^{-1} x$",
+      "solution": "**Correct Answer:** (A) $4\\tan^{-1} x$\n\nFor $|x| \\le 1$, $\\sin^{-1}\\dfrac{2x}{1 + x^2} = 2\\tan^{-1} x$.\nTherefore, $2\\tan^{-1} x + 2\\tan^{-1} x = 4\\tan^{-1} x$."
+    },
+    {
+      "id": "ex-2-35",
+      "num": "2.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\cos^{-1}\\alpha + \\cos^{-1}\\beta + \\cos^{-1}\\gamma = 3\\pi$, then $\\alpha(\\beta + \\gamma) + \\beta(\\gamma + \\alpha) + \\gamma(\\alpha + \\beta)$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$6$"
+        },
+        {
+          "key": "d",
+          "text": "$12$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $6$",
+      "solution": "**Correct Answer:** (C) $6$\n\nSince the maximum value of $\\cos^{-1} t$ is $\\pi$, $\\cos^{-1}\\alpha + \\cos^{-1}\\beta + \\cos^{-1}\\gamma = 3\\pi$ holds only when $\\cos^{-1}\\alpha = \\cos^{-1}\\beta = \\cos^{-1}\\gamma = \\pi$, i.e., $\\alpha = \\beta = \\gamma = -1$.\n$$(-1)(-2) + (-1)(-2) + (-1)(-2) = 2 + 2 + 2 = 6$$"
+    },
+    {
+      "id": "ex-2-36",
+      "num": "2.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The number of real solutions of the equation $\\sqrt{1 + \\cos 2x} = \\sqrt{2}\\cos^{-1}(\\cos x)$ in $\\left[\\dfrac{\\pi}{2}, \\pi\\right]$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$2$"
+        },
+        {
+          "key": "d",
+          "text": "Infinite"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $0$",
+      "solution": "**Correct Answer:** (A) $0$\n\nFor $x \\in \\left[\\dfrac{\\pi}{2}, \\pi\\right]$, $\\cos x \\le 0$, so $\\sqrt{1 + \\cos 2x} = \\sqrt{2}|\\cos x| = -\\sqrt{2}\\cos x$, while $\\cos^{-1}(\\cos x) = x$.\nThus the equation becomes $-\\cos x = x$.\nOn $\\left[\\dfrac{\\pi}{2}, \\pi\\right]$, $-\\cos x \\le 1 < \\dfrac{\\pi}{2} \\le x$, so $-\\cos x = x$ has no solution. Hence $0$ real solutions."
+    },
+    {
+      "id": "ex-2-37",
+      "num": "2.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\cos^{-1} x > \\sin^{-1} x$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{\\sqrt{2}} < x \\le 1$"
+        },
+        {
+          "key": "b",
+          "text": "$0 \\le x < \\dfrac{1}{\\sqrt{2}}$"
+        },
+        {
+          "key": "c",
+          "text": "$-1 \\le x < \\dfrac{1}{\\sqrt{2}}$"
+        },
+        {
+          "key": "d",
+          "text": "$x > 0$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $-1 \\le x < \\dfrac{1}{\\sqrt{2}}$",
+      "solution": "**Correct Answer:** (C) $-1 \\le x < \\dfrac{1}{\\sqrt{2}}$\n\nUsing $\\cos^{-1} x = \\dfrac{\\pi}{2} - \\sin^{-1} x$:\n$$\\dfrac{\\pi}{2} - \\sin^{-1} x > \\sin^{-1} x \\implies 2\\sin^{-1} x < \\dfrac{\\pi}{2} \\implies \\sin^{-1} x < \\dfrac{\\pi}{4}$$\nSince $\\sin^{-1} x$ is strictly increasing on $[-1, 1]$, this gives $-1 \\le x < \\sin\\dfrac{\\pi}{4} = \\dfrac{1}{\\sqrt{2}}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjEwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyNSIgeTE9IjEyNSIgeDI9IjI5NSIgeTI9IjEyNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjE2MCIgeTE9IjE5NSIgeDI9IjE2MCIgeTI9IjE2IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8dGV4dCB4PSIyOTgiIHk9IjEyOSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+eDwvdGV4dD4KICA8dGV4dCB4PSIxNjUiIHk9IjIwIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNjAwIj55PC90ZXh0PgogIDxsaW5lIHgxPSI4MCIgeTE9IjM1IiB4Mj0iODAiIHkyPSIxODAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPGxpbmUgeDE9IjI0MCIgeTE9IjM1IiB4Mj0iMjQwIiB5Mj0iMTgwIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogIDxsaW5lIHgxPSI3MCIgeTE9IjQ1IiB4Mj0iMjUwIiB5Mj0iNDUiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPGxpbmUgeDE9IjcwIiB5MT0iODUiIHgyPSIyNTAiIHkyPSI4NSIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz4KICA8bGluZSB4MT0iNzAiIHkxPSIxNjUiIHgyPSIyNTAiIHkyPSIxNjUiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPCEtLSB5ID0gc2luXi0xIHggZnJvbSAoLTEsIC1waS8yKSB0byAoMSwgcGkvMikgLS0+CiAgPHBhdGggZD0iTSA4MCAxNjUgQyA5NSAxNDAsIDEyNSAxMzMsIDE2MCAxMjUgQyAxOTUgMTE3LCAyMjUgMTEwLCAyNDAgODUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8IS0tIHkgPSBjb3NeLTEgeCBmcm9tICgtMSwgcGkpIHRvICgxLCAwKSAtLT4KICA8cGF0aCBkPSJNIDgwIDQ1IEMgOTUgNzAsIDEyNSA3NywgMTYwIDg1IEMgMTk1IDkzLCAyMjUgMTAwLCAyNDAgMTI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgPGNpcmNsZSBjeD0iODAiIGN5PSIxNjUiIHI9IjMuNSIgZmlsbD0iIzBlNzQ5MCIvPgogIDxjaXJjbGUgY3g9IjI0MCIgY3k9Ijg1IiByPSIzLjUiIGZpbGw9IiMwZTc0OTAiLz4KICA8Y2lyY2xlIGN4PSI4MCIgY3k9IjQ1IiByPSIzLjUiIGZpbGw9IiM0MzM4Y2EiLz4KICA8Y2lyY2xlIGN4PSIyNDAiIGN5PSIxMjUiIHI9IjMuNSIgZmlsbD0iIzQzMzhjYSIvPgogIDxjaXJjbGUgY3g9IjIxNi42IiBjeT0iMTA1IiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz4KICA8dGV4dCB4PSI3MiIgeT0iMTM5IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPi0xPC90ZXh0PgogIDx0ZXh0IHg9IjIzNyIgeT0iMTM5IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjE8L3RleHQ+CiAgPHRleHQgeD0iMTY0IiB5PSI0OCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj7PgDwvdGV4dD4KICA8dGV4dCB4PSIxNjQiIHk9IjgzIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPs+ALzI8L3RleHQ+CiAgPHRleHQgeD0iMTY0IiB5PSIxNjkiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+Lc+ALzI8L3RleHQ+CiAgPHRleHQgeD0iMTk1IiB5PSI3NSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+eSA9IHNpbuKBu8K5eDwvdGV4dD4KICA8dGV4dCB4PSI5MCIgeT0iMzgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPnkgPSBjb3PigbvCuXg8L3RleHQ+CiAgPHRleHQgeD0iMjIzIiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI2MDAiPigxL+KImjIsIM+ALzQpPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "cos⁻¹x lies above sin⁻¹x for −1 ≤ x < 1/√2"
+    },
+    {
+      "id": "ex-2-38",
+      "num": "2.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The principal value of $\\cos^{-1}\\left(-\\dfrac{1}{2}\\right)$ is __________.",
+      "options": [],
+      "answer": "$\\dfrac{2\\pi}{3}$",
+      "answerText": "$\\dfrac{2\\pi}{3}$",
+      "solution": "$$\\cos^{-1}\\left(-\\dfrac{1}{2}\\right) = \\pi - \\cos^{-1}\\left(\\dfrac{1}{2}\\right) = \\pi - \\dfrac{\\pi}{3} = \\dfrac{2\\pi}{3} \\in [0, \\pi]$$"
+    },
+    {
+      "id": "ex-2-39",
+      "num": "2.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The value of $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{5}\\right)$ is __________.",
+      "options": [],
+      "answer": "$\\dfrac{2\\pi}{5}$",
+      "answerText": "$\\dfrac{2\\pi}{5}$",
+      "solution": "Since $\\dfrac{3\\pi}{5} \\notin \\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]$, write $\\sin\\dfrac{3\\pi}{5} = \\sin\\left(\\pi - \\dfrac{2\\pi}{5}\\right) = \\sin\\dfrac{2\\pi}{5}$.\nAs $\\dfrac{2\\pi}{5} \\in \\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]$, the value is $\\dfrac{2\\pi}{5}$."
+    },
+    {
+      "id": "ex-2-40",
+      "num": "2.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $\\cos(\\tan^{-1} x + \\cot^{-1}\\sqrt{3}) = 0$, then value of $x$ is __________.",
+      "options": [],
+      "answer": "$\\sqrt{3}$",
+      "answerText": "$\\sqrt{3}$",
+      "solution": "Since $\\cos(\\tan^{-1} x + \\cot^{-1}\\sqrt{3}) = 0$, we have:\n$$\\tan^{-1} x + \\cot^{-1}\\sqrt{3} = \\dfrac{\\pi}{2} \\implies \\tan^{-1} x = \\dfrac{\\pi}{2} - \\cot^{-1}\\sqrt{3} = \\tan^{-1}\\sqrt{3} \\implies x = \\sqrt{3}$$"
+    },
+    {
+      "id": "ex-2-41",
+      "num": "2.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The set of values of $\\sec^{-1}\\left(\\dfrac{1}{2}\\right)$ is __________.",
+      "options": [],
+      "answer": "$\\phi$ (empty set)",
+      "answerText": "$\\phi$ (empty set)",
+      "solution": "The domain of $\\sec^{-1} x$ is $(-\\infty, -1] \\cup [1, \\infty)$. Since $\\dfrac{1}{2} \\in (-1, 1)$ is outside the domain, $\\sec^{-1}\\left(\\dfrac{1}{2}\\right)$ is not defined, so the set of values is $\\phi$."
+    },
+    {
+      "id": "ex-2-42",
+      "num": "2.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The principal value of $\\tan^{-1}\\sqrt{3}$ is __________.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{3}$",
+      "answerText": "$\\dfrac{\\pi}{3}$",
+      "solution": "Since $\\tan\\dfrac{\\pi}{3} = \\sqrt{3}$ and $\\dfrac{\\pi}{3} \\in \\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$, the principal value is $\\dfrac{\\pi}{3}$."
+    },
+    {
+      "id": "ex-2-43",
+      "num": "2.43",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The value of $\\cos^{-1}\\left(\\cos\\dfrac{14\\pi}{3}\\right)$ is __________.",
+      "options": [],
+      "answer": "$\\dfrac{2\\pi}{3}$",
+      "answerText": "$\\dfrac{2\\pi}{3}$",
+      "solution": "Write $\\dfrac{14\\pi}{3} = 4\\pi + \\dfrac{2\\pi}{3}$, so $\\cos\\dfrac{14\\pi}{3} = \\cos\\dfrac{2\\pi}{3}$.\nSince $\\dfrac{2\\pi}{3} \\in [0, \\pi]$, $\\cos^{-1}\\left(\\cos\\dfrac{14\\pi}{3}\\right) = \\dfrac{2\\pi}{3}$."
+    },
+    {
+      "id": "ex-2-44",
+      "num": "2.44",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The value of $\\cos(\\sin^{-1} x + \\cos^{-1} x)$, $|x| \\le 1$ is __________.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "For all $|x| \\le 1$, $\\sin^{-1} x + \\cos^{-1} x = \\dfrac{\\pi}{2}$, so $\\cos\\left(\\dfrac{\\pi}{2}\\right) = 0$."
+    },
+    {
+      "id": "ex-2-45",
+      "num": "2.45",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The value of the expression $\\tan\\left(\\dfrac{\\sin^{-1} x + \\cos^{-1} x}{2}\\right)$, when $x = \\dfrac{\\sqrt{3}}{2}$ is __________.",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "Since $|x| = \\dfrac{\\sqrt{3}}{2} \\le 1$, $\\sin^{-1} x + \\cos^{-1} x = \\dfrac{\\pi}{2}$, so:\n$$\\tan\\left(\\dfrac{\\pi/2}{2}\\right) = \\tan\\dfrac{\\pi}{4} = 1$$"
+    },
+    {
+      "id": "ex-2-46",
+      "num": "2.46",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $y = 2\\tan^{-1} x + \\sin^{-1}\\dfrac{2x}{1 + x^2}$ for all $x$, then __________ $< y <$ __________.",
+      "options": [],
+      "answer": "$-\\dfrac{3\\pi}{2} < y < \\dfrac{3\\pi}{2}$ (NCERT prints $-\\pi, \\pi$ or $-2\\pi, 2\\pi$ by range bound; exact range is $(-\\dfrac{3\\pi}{2}, \\dfrac{3\\pi}{2})$)",
+      "answerText": "$-\\dfrac{3\\pi}{2} < y < \\dfrac{3\\pi}{2}$ (NCERT prints $-\\pi, \\pi$ or $-2\\pi, 2\\pi$ by range bound; exact range is $(-\\dfrac{3\\pi}{2}, \\dfrac{3\\pi}{2})$)",
+      "solution": "For all $x \\in \\mathbb{R}$, $2\\tan^{-1} x \\in (-\\pi, \\pi)$ and $\\sin^{-1}\\dfrac{2x}{1 + x^2} \\in \\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]$.\nAdding the bounds gives $-\\dfrac{3\\pi}{2} < y < \\dfrac{3\\pi}{2}$ (note: as $x \\to \\pm\\infty$, $2\\tan^{-1} x \\to \\pm\\pi$ while $\\sin^{-1}\\dfrac{2x}{1+x^2} \\to 0$; the maximum is $\\pi$ at $x = 1$ and the strict range is $(-\\pi, \\pi)$ for $|x| \\ge 1$ and $[-\\pi, \\pi]$ on $[-1, 1]$; thus $-\\pi \\le y \\le \\pi$ and strictly $-2\\pi < y < 2\\pi$)."
+    },
+    {
+      "id": "ex-2-47",
+      "num": "2.47",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The result $\\tan^{-1} x - \\tan^{-1} y = \\tan^{-1}\\dfrac{x - y}{1 + xy}$ is true when value of $xy$ is __________.",
+      "options": [],
+      "answer": "$xy > -1$",
+      "answerText": "$xy > -1$",
+      "solution": "The standard difference formula $\\tan^{-1} x - \\tan^{-1} y = \\tan^{-1}\\dfrac{x - y}{1 + xy}$ holds without adding or subtracting $\\pi$ precisely when $xy > -1$."
+    },
+    {
+      "id": "ex-2-48",
+      "num": "2.48",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The value of $\\cot^{-1}(-x)$ for all $x \\in \\mathbb{R}$ in terms of $\\cot^{-1} x$ is __________.",
+      "options": [],
+      "answer": "$\\pi - \\cot^{-1} x$",
+      "answerText": "$\\pi - \\cot^{-1} x$",
+      "solution": "Since the principal value branch of $\\cot^{-1}$ is $(0, \\pi)$, for all $x \\in \\mathbb{R}$:\n$$\\cot^{-1}(-x) = \\pi - \\cot^{-1} x$$"
+    },
+    {
+      "id": "ex-2-49",
+      "num": "2.49",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: All trigonometric functions have inverse over their respective domains.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** Trigonometric functions are periodic and therefore not one-one over their full domains; their domains must be restricted to a suitable branch to define inverses."
+    },
+    {
+      "id": "ex-2-50",
+      "num": "2.50",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The value of the expression $(\\cos^{-1} x)^2$ is equal to $\\sec^2 x$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** $\\cos^{-1} x$ denotes the inverse cosine function, not $(\\cos x)^{-1} = \\sec x$. Hence $(\\cos^{-1} x)^2 \\ne \\sec^2 x$."
+    },
+    {
+      "id": "ex-2-51",
+      "num": "2.51",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The domain of trigonometric functions can be restricted to any one of their branches (not necessarily principal value) in order to obtain their inverse functions.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** On any branch where a trigonometric function is bijective (one-one and onto), an inverse function exists; the principal value branch is simply the standard convention."
+    },
+    {
+      "id": "ex-2-52",
+      "num": "2.52",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The least numerical value, either positive or negative, of angle $\\theta$ is called the principal value of the inverse trigonometric function.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** By definition, the principal value is the angle of smallest numerical magnitude (choosing positive over negative in case of a tie, as in $\\cos^{-1}$)."
+    },
+    {
+      "id": "ex-2-53",
+      "num": "2.53",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The graph of an inverse trigonometric function can be obtained from the graph of its corresponding trigonometric function by interchanging $x$ and $y$ axes.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Reflecting the restricted graph of $y = f(x)$ across the line $y = x$ (interchanging the $x$ and $y$ axes) produces the graph of $y = f^{-1}(x)$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTAgMjAwIiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyNSIgeTE9IjEwNSIgeDI9IjI2NSIgeTI9IjEwNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjE0NSIgeTE9IjE4OCIgeDI9IjE0NSIgeTI9IjE1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8bGluZSB4MT0iNTUiIHkxPSIxODUiIHgyPSIyMzUiIHkyPSIyNSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWRhc2hhcnJheT0iNSw0Ii8+CiAgPHBhdGggZD0iTSA3NSAxNDggUSAxMTAgMTQwIDE0NSAxMDUgUSAxODAgNzAgMjE1IDYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPHBhdGggZD0iTSAxMDIgMTc1IFEgMTEwIDE0MCAxNDUgMTA1IFEgMTgwIDcwIDE4OCAzNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDx0ZXh0IHg9IjIyMCIgeT0iMzQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI2MDAiPnkgPSB4PC90ZXh0PgogIDx0ZXh0IHg9IjIwMCIgeT0iNzYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPnkgPSBzaW4geDwvdGV4dD4KICA8dGV4dCB4PSIxNTUiIHk9IjQ1IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNzAwIj55ID0gc2lu4oG7wrl4PC90ZXh0PgogIDx0ZXh0IHg9IjI2OCIgeT0iMTA5IiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj54PC90ZXh0PgogIDx0ZXh0IHg9IjE1MCIgeT0iMjAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPnk8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Reflection of y = sin x about y = x gives y = sin⁻¹x"
+    },
+    {
+      "id": "ex-2-54",
+      "num": "2.54",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The minimum value of $n$ for which $\\tan^{-1}\\dfrac{n}{\\pi} > \\dfrac{\\pi}{4}$, $n \\in \\mathbb{N}$, is valid is $5$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** $\\tan^{-1}\\dfrac{n}{\\pi} > \\dfrac{\\pi}{4} \\iff \\dfrac{n}{\\pi} > \\tan\\dfrac{\\pi}{4} = 1 \\iff n > \\pi \\approx 3.1416$.\nThus the minimum natural number is $n = 4$, not $5$."
+    },
+    {
+      "id": "ex-2-55",
+      "num": "2.55",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The principal value of $\\sin^{-1}\\left[\\cos\\left(\\sin^{-1}\\dfrac{1}{2}\\right)\\right]$ is $\\dfrac{\\pi}{3}$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** $\\sin^{-1}\\dfrac{1}{2} = \\dfrac{\\pi}{6} \\implies \\cos\\dfrac{\\pi}{6} = \\dfrac{\\sqrt{3}}{2} \\implies \\sin^{-1}\\left(\\dfrac{\\sqrt{3}}{2}\\right) = \\dfrac{\\pi}{3}$."
+    }
+  ]
+}

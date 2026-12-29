@@ -1,0 +1,57 @@
+{
+  "bookId": "maths-7-p2",
+  "chapterId": "ch6-constructions-and-tilings",
+  "chapterTitle": "Constructions and Tilings",
+  "section": "exercise",
+  "count": 4,
+  "questions": [
+    {
+      "id": "ex-6-1",
+      "num": "6.1",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Which regular polygons can tile the entire flat plane without any gaps or overlaps? Explain using their interior angles.",
+      "options": [],
+      "answer": "Only three regular polygons can tile the entire plane by themselves: equilateral triangles ($60^\\circ$), squares ($90^\\circ$), and regular hexagons ($120^\\circ$).",
+      "answerText": "Equilateral triangles ($60^\\circ$), squares ($90^\\circ$), and regular hexagons ($120^\\circ$).",
+      "solution": "To tile a plane without gaps or overlaps around every vertex, the interior angle $\\theta$ of the regular polygon must divide $360^\\circ$ exactly:\n- **Equilateral triangle:** $\\theta = 60^\\circ$, and $\\frac{360^\\circ}{60^\\circ} = 6$ triangles meet at each vertex.\n- **Square:** $\\theta = 90^\\circ$, and $\\frac{360^\\circ}{90^\\circ} = 4$ squares meet at each vertex.\n- **Regular pentagon:** $\\theta = 108^\\circ$, which does not divide $360^\\circ$ ($\\frac{360}{108} = 3.33\\dots$), leaving gaps.\n- **Regular hexagon:** $\\theta = 120^\\circ$, and $\\frac{360^\\circ}{120^\\circ} = 3$ hexagons meet at each vertex.\n\nFor $n \\ge 7$, $\\theta > 120^\\circ$, so $\\frac{360^\\circ}{\\theta}$ lies strictly between $2$ and $3$ and is never an integer."
+    },
+    {
+      "id": "ex-6-2",
+      "num": "6.2",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why do honeybees build hexagonal cells in their beehives instead of circular or pentagonal cells?",
+      "options": [],
+      "answer": "Regular hexagons tile the plane with zero wasted space between cells while enclosing the maximum area for the least perimeter (minimum wax).",
+      "answerText": "Regular hexagons tile the plane with zero wasted space and use the least wax (perimeter) per unit area.",
+      "solution": "Circles and regular pentagons leave unused gaps when packed together on a flat surface.\n\nAmong the three regular polygons that tile the plane without gaps (triangles, squares, hexagons), a **regular hexagon** has the smallest perimeter for a given area — meaning bees store the maximum honey using the minimum amount of beeswax."
+    },
+    {
+      "id": "ex-6-3",
+      "num": "6.3",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Describe how to construct a perpendicular bisector of a line segment AB of length 6 cm using only a compass and a straightedge.",
+      "options": [],
+      "answer": "Draw intersecting arcs of radius $> 3\\text{ cm}$ (e.g., $4\\text{ cm}$) from both endpoints $A$ and $B$ above and below $AB$, then join the two intersection points $P$ and $Q$.",
+      "answerText": "Draw intersecting arcs of radius $> 3\\text{ cm}$ from $A$ and $B$ above and below $AB$, and join their intersections $P$ and $Q$.",
+      "solution": "- Draw line segment $AB = 6\\text{ cm}$ with a ruler.\n- Open the compass to a radius strictly greater than half of $AB$ (for example, $4\\text{ cm}$).\n- With centre $A$, draw arcs above and below $AB$.\n- With the same radius and centre $B$, draw arcs intersecting the previous arcs at points $P$ (above) and $Q$ (below).\n- Join $PQ$ with a straightedge. Line $PQ$ meets $AB$ at its midpoint $M$ ($AM = MB = 3\\text{ cm}$) at a $90^\\circ$ angle."
+    },
+    {
+      "id": "ex-6-4",
+      "num": "6.4",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Explain how to construct an angle of 60° and bisect it to obtain an angle of 30° using a compass and straightedge.",
+      "options": [],
+      "answer": "Draw an arc from vertex $O$ cutting ray $OA$ at $P$; with the same radius from $P$, cut the arc at $Q$ ($\\angle QOA = 60^\\circ$). Then draw equal-radius arcs from $P$ and $Q$ intersecting at $R$; ray $OR$ gives $\\angle ROA = 30^\\circ$.",
+      "answerText": "Cut equal-radius arc from $P$ at $Q$ for $60^\\circ$, then intersect equal arcs from $P$ and $Q$ at $R$ to bisect into $30^\\circ$.",
+      "solution": "- Draw a ray $OA$. With centre $O$ and any convenient radius $r$, draw an arc cutting $OA$ at $P$.\n- With the same radius $r$ and centre $P$, draw an arc cutting the first arc at $Q$. Since $OP = OQ = PQ = r$, $\\triangle OPQ$ is equilateral, so $\\angle QOA = 60^\\circ$.\n- To bisect $60^\\circ$: with centres $P$ and $Q$ and equal radii, draw two arcs intersecting at $R$.\n- Join $OR$. Ray $OR$ bisects $\\angle QOA$, giving $\\angle ROA = 30^\\circ$."
+    }
+  ]
+}

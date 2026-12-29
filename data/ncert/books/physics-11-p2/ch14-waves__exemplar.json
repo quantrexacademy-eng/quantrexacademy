@@ -1,0 +1,787 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch14-waves",
+  "chapterTitle": "Waves",
+  "section": "exemplar",
+  "count": 36,
+  "questions": [
+    {
+      "id": "ex-15-1",
+      "num": "15.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Water waves produced by a motor boat sailing in water are",
+      "options": [
+        {
+          "key": "a",
+          "text": "neither longitudinal nor transverse"
+        },
+        {
+          "key": "b",
+          "text": "both longitudinal and transverse"
+        },
+        {
+          "key": "c",
+          "text": "only longitudinal"
+        },
+        {
+          "key": "d",
+          "text": "only transverse"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Surface water waves produced by a motor boat involve circular/elliptical motion of water particles—combining horizontal (longitudinal) and vertical (transverse) displacements. Hence they are **both longitudinal and transverse**. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-15-2",
+      "num": "15.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Sound waves of wavelength λ travelling in a medium with a speed of v m/s enter into another medium where its speed is 2v m/s. Wavelength of sound waves in the second medium is",
+      "options": [
+        {
+          "key": "a",
+          "text": "λ λ"
+        },
+        {
+          "key": "b",
+          "text": ""
+        },
+        {
+          "key": "c",
+          "text": "2λ"
+        },
+        {
+          "key": "d",
+          "text": "4 λ"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "When a wave enters another medium, its frequency $\\nu$ remains unchanged. Since $v = \\nu\\lambda$, doubling the speed to $2v$ doubles the wavelength to $2\\lambda$. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-15-3",
+      "num": "15.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Speed of sound wave in air",
+      "options": [
+        {
+          "key": "a",
+          "text": "is independent of temperature"
+        },
+        {
+          "key": "b",
+          "text": "increases with pressure"
+        },
+        {
+          "key": "c",
+          "text": "increases with increase in humidity"
+        },
+        {
+          "key": "d",
+          "text": "decreases with increase in humidity"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Water vapour has a lower molar mass than dry air, so humid air has a lower density $\\rho$ at the same pressure. Since $v = \\sqrt{\\gamma P / \\rho}$, the speed of sound **increases with increase in humidity**. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-15-4",
+      "num": "15.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Change in temperature of the medium changes",
+      "options": [
+        {
+          "key": "a",
+          "text": "frequency of sound waves"
+        },
+        {
+          "key": "b",
+          "text": "amplitude of sound waves"
+        },
+        {
+          "key": "c",
+          "text": "wavelength of sound waves"
+        },
+        {
+          "key": "d",
+          "text": "loudness of sound waves"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Changing the temperature changes the speed of sound $v \\propto \\sqrt{T}$ while the source frequency $\\nu$ remains unchanged. Hence the wavelength $\\lambda = v / \\nu$ changes. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-15-5",
+      "num": "15.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "With propagation of longitudinal waves through a medium, the quantity transmitted is",
+      "options": [
+        {
+          "key": "a",
+          "text": "matter"
+        },
+        {
+          "key": "b",
+          "text": "energy"
+        },
+        {
+          "key": "c",
+          "text": "energy and matter"
+        },
+        {
+          "key": "d",
+          "text": "energy, matter and momentum"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "In mechanical wave propagation, particles oscillate about their mean positions without any net transport of matter; only **energy** (and momentum) is transmitted. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-15-6",
+      "num": "15.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following statements are true for wave motion?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Mechanical transverse waves can propagate through all mediums"
+        },
+        {
+          "key": "b",
+          "text": "Longitudinal waves can propagate through solids only"
+        },
+        {
+          "key": "c",
+          "text": "Mechanical transverse waves can propagate through solids only"
+        },
+        {
+          "key": "d",
+          "text": "Longitudinal waves can propagate through vacuum"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Mechanical transverse waves require shear elasticity (rigidity), which only **solids** (and liquid surfaces) possess; they cannot propagate through the bulk of fluids or vacuum. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-15-7",
+      "num": "15.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A sound wave is passing through air column in the form of compression and rarefaction. In consecutive compressions and rarefactions,",
+      "options": [
+        {
+          "key": "a",
+          "text": "density remains constant"
+        },
+        {
+          "key": "b",
+          "text": "Boyle’s law is obeyed"
+        },
+        {
+          "key": "c",
+          "text": "bulk modulus of air oscillates"
+        },
+        {
+          "key": "d",
+          "text": "there is no transfer of heat"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Compressions and rarefactions in sound waves occur so rapidly (and air is a poor conductor) that **no heat transfer** takes place between them—making the process adiabatic. Correct option: **(d)**."
+    },
+    {
+      "id": "ex-15-8",
+      "num": "15.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equation of a plane progressive wave is given by $y = 0.6\\sin 2\\pi\\left(t - \\dfrac{x}{2}\\right)$. On reflection from a denser medium its amplitude becomes $2/3$ of the amplitude of the incident wave. The equation of the reflected wave is:",
+      "options": [
+        {
+          "key": "a",
+          "text": "y = 0.6 sin 2π  t +   2  x"
+        },
+        {
+          "key": "b",
+          "text": "y = – 0.4 sin 2π  t +   2  x"
+        },
+        {
+          "key": "c",
+          "text": "y = 0.4 sin 2π  t +   2  x"
+        },
+        {
+          "key": "d",
+          "text": "y = –0.4 sin 2π  t –  .  2"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "On reflection from a denser medium:\n- Direction reverses: $-x/2 \\to +x/2$.\n- Phase changes by $\\pi$ (sign flips to minus).\n- New amplitude: $\\dfrac{2}{3} \\times 0.6 = 0.4$.\n\nHence $y_r = -0.4\\sin 2\\pi\\left(t + \\dfrac{x}{2}\\right)$. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-15-9",
+      "num": "15.9",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A string of mass 2.5 kg is under a tension of 200 N. The length of the stretched string is 20.0 m. If the transverse jerk is struck at one end of the string, the disturbance will reach the other end in",
+      "options": [
+        {
+          "key": "a",
+          "text": "one second"
+        },
+        {
+          "key": "b",
+          "text": "0.5 second"
+        },
+        {
+          "key": "c",
+          "text": "2 seconds"
+        },
+        {
+          "key": "d",
+          "text": "data given is insufficient"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Linear mass density $\\mu = \\dfrac{2.5}{20.0} = 0.125\\ \\text{kg m}^{-1}$; wave speed $v = \\sqrt{\\dfrac{T}{\\mu}} = \\sqrt{\\dfrac{200}{0.125}} = 40\\ \\text{m s}^{-1}$. Time taken: $t = \\dfrac{L}{v} = \\dfrac{20.0}{40} = 0.5\\ \\text{s}$. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-15-10",
+      "num": "15.10",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A train whistling at constant frequency is moving towards a station at a constant speed $V$. The train goes past a stationary observer on the station. The frequency $n'$ of the sound as heard by the observer is plotted as a function of time $t$ (Fig. 15.1). Identify the expected curve.",
+      "options": [
+        {
+          "key": "a",
+          "text": ""
+        },
+        {
+          "key": "b",
+          "text": "n n t t"
+        },
+        {
+          "key": "c",
+          "text": ""
+        },
+        {
+          "key": "d",
+          "text": "Fig 15.1"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "While the train approaches at constant speed $V$, the observer hears a constant higher frequency $n_1 = n_0\\dfrac{v}{v - V}$. As the train passes and recedes at constant speed $V$, the observed frequency drops to a constant lower value $n_2 = n_0\\dfrac{v}{v + V}$. This step-down curve is shown in **(c)**. Correct option: **(c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE1LjE6IERvcHBsZXIgRnJlcXVlbmN5IHZzIFRpbWUgKEN1cnZlIGMpPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTc1IiB4Mj0iMzQwIiB5Mj0iMTc1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjE3NSIgeDI9IjU1IiB5Mj0iMzUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPHRleHQgeD0iMTk4IiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiPlRpbWUgdCAodHJhaW4gcGFzc2VzIG9ic2VydmVyIGF0IHTigoApPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwNSkiPk9ic2VydmVkIEZyZXEgzr3igLI8L3RleHQ+CiAgICA8IS0tIEFjdHVhbCBmcmVxdWVuY3kgZGFzaGVkIC0tPgogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTA4IiB4Mj0iMzMwIiB5Mj0iMTA4IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPgogICAgPHRleHQgeD0iNDgiIHk9IjExMiIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+zr3igoA8L3RleHQ+CiAgICA8IS0tIFN0ZXAgZG93biBjdXJ2ZSAoYykgLS0+CiAgICA8cGF0aCBkPSJNIDYwIDY2IEwgMTc4IDY2IFEgMTkyIDY2IDE5NiAxMDggUSAyMDAgMTQ4IDIxNCAxNDggTCAzMjggMTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi42Ii8+CiAgICA8bGluZSB4MT0iMTk2IiB5MT0iNDUiIHgyPSIxOTYiIHkyPSIxNzUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgICA8dGV4dCB4PSIxOTYiIHk9IjE4OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+dOKCgDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExOCIgeT0iNTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwNTk2NjkiPkFwcHJvYWNoaW5nICjOveKAsiAmZ3Q7IM694oKAKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI3MCIgeT0iMTM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjZGMyNjI2Ij5SZWNlZGluZyAozr3igLIgJmx0OyDOveKCgCk8L3RleHQ+CiAgICAKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE1LjE6IERvcHBsZXIgRnJlcXVlbmN5IHZzIFRpbWUgKEN1cnZlIGMpPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTc1IiB4Mj0iMzQwIiB5Mj0iMTc1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjE3NSIgeDI9IjU1IiB5Mj0iMzUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPHRleHQgeD0iMTk4IiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiPlRpbWUgdCAodHJhaW4gcGFzc2VzIG9ic2VydmVyIGF0IHTigoApPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwNSkiPk9ic2VydmVkIEZyZXEgzr3igLI8L3RleHQ+CiAgICA8IS0tIEFjdHVhbCBmcmVxdWVuY3kgZGFzaGVkIC0tPgogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTA4IiB4Mj0iMzMwIiB5Mj0iMTA4IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPgogICAgPHRleHQgeD0iNDgiIHk9IjExMiIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+zr3igoA8L3RleHQ+CiAgICA8IS0tIFN0ZXAgZG93biBjdXJ2ZSAoYykgLS0+CiAgICA8cGF0aCBkPSJNIDYwIDY2IEwgMTc4IDY2IFEgMTkyIDY2IDE5NiAxMDggUSAyMDAgMTQ4IDIxNCAxNDggTCAzMjggMTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi42Ii8+CiAgICA8bGluZSB4MT0iMTk2IiB5MT0iNDUiIHgyPSIxOTYiIHkyPSIxNzUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgICA8dGV4dCB4PSIxOTYiIHk9IjE4OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+dOKCgDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExOCIgeT0iNTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwNTk2NjkiPkFwcHJvYWNoaW5nICjOveKAsiAmZ3Q7IM694oKAKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI3MCIgeT0iMTM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjZGMyNjI2Ij5SZWNlZGluZyAozr3igLIgJmx0OyDOveKCgCk8L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-15-11",
+      "num": "15.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A transverse harmonic wave on a string is described by y (x,t) = 3.0 sin (36t + 0.018x + π/4) where x and y are in cm and t is in s. The positive direction of x is from left to right.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The wave is travelling from right to left"
+        },
+        {
+          "key": "b",
+          "text": "The speed of the wave is 20m/s"
+        },
+        {
+          "key": "c",
+          "text": "Frequency of the wave is 5.7 Hz"
+        },
+        {
+          "key": "d",
+          "text": "The least distance between two successive crests in the wave is 2.5 cm"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerText": "(a), (b), (c)",
+      "solution": "Comparing $y = 3.0\\sin(36t + 0.018x + \\pi/4)$ with $A\\sin(\\omega t + kx + \\phi)$:\n- Plus sign $\\implies$ travels right to left **(a)**.\n- Speed $v = \\omega/k = 36 / 0.018 = 2000\\ \\text{cm s}^{-1} = 20\\ \\text{m s}^{-1}$ **(b)**.\n- Frequency $\\nu = 36 / (2\\pi) \\approx 5.7\\ \\text{Hz}$ **(c)**.\n(Wavelength $\\lambda = 2\\pi / 0.018 = 3.49\\ \\text{m} \\neq 2.5\\ \\text{cm}$, so (d) is false.) Correct options: **(a), (b), (c)**."
+    },
+    {
+      "id": "ex-15-12",
+      "num": "15.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The displacement of a string is given by y (x,t) = 0.06 sin (2πx/3) cos (120πt) where x and y are in m and t in s. The length of the string is 1.5m and its mass is $3.0 \\times 10^{-2}$ kg .",
+      "options": [
+        {
+          "key": "a",
+          "text": "It represents a progressive wave of frequency 60Hz"
+        },
+        {
+          "key": "b",
+          "text": "It represents a stationary wave of frequency 60Hz"
+        },
+        {
+          "key": "c",
+          "text": "It is the result of superposition of two waves of wavelength 3 m, frequency 60Hz each travelling with a speed of 180 m/s in opposite direction"
+        },
+        {
+          "key": "d",
+          "text": "Amplitude of this wave is constant"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "Because $x$ and $t$ appear separately, it is a **stationary wave** with $\\omega = 120\\pi \\implies \\nu = 60\\ \\text{Hz}$ **(b)**, formed by superposing two oppositely travelling waves of $\\lambda = 2\\pi / (2\\pi/3) = 3\\ \\text{m}$, $\\nu = 60\\ \\text{Hz}$, and $v = \\nu\\lambda = 180\\ \\text{m s}^{-1}$ **(c)**. Correct options: **(b), (c)**."
+    },
+    {
+      "id": "ex-15-13",
+      "num": "15.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Speed of sound waves in a fluid depends upon",
+      "options": [
+        {
+          "key": "a",
+          "text": "directty on density of the medium"
+        },
+        {
+          "key": "b",
+          "text": "square of Bulk modulus of the medium"
+        },
+        {
+          "key": "c",
+          "text": "inversly on the square root of density"
+        },
+        {
+          "key": "d",
+          "text": "directly on the square root of bulk modulus of the medium"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "Speed of sound in a fluid is $v = \\sqrt{\\dfrac{B}{\\rho}}$, so $v$ is inversely proportional to $\\sqrt{\\rho}$ **(c)** and directly proportional to $\\sqrt{B}$ **(d)**. Correct options: **(c), (d)**."
+    },
+    {
+      "id": "ex-15-14",
+      "num": "15.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "During propagation of a plane progressive mechanical wave",
+      "options": [
+        {
+          "key": "a",
+          "text": "all the particles are vibrating in the same phase"
+        },
+        {
+          "key": "b",
+          "text": "amplitude of all the particles is equal"
+        },
+        {
+          "key": "c",
+          "text": "particles of the medium executes S.H.M"
+        },
+        {
+          "key": "d",
+          "text": "wave velocity depends upon the nature of the medium"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "answerText": "(b), (c), (d)",
+      "solution": "In a plane progressive harmonic wave, every particle executes SHM **(c)** with the **same amplitude** **(b)** (though with different phases), and the wave velocity depends on the elastic and inertial properties of the medium **(d)**. Correct options: **(b), (c), (d)**."
+    },
+    {
+      "id": "ex-15-15",
+      "num": "15.15",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The transverse displacement of a string (clamped at its both ends) is given by y (x,t) = 0.06 sin (2πx/3) cos (120πt). All the points on the string between two consecutive nodes vibrate with",
+      "options": [
+        {
+          "key": "a",
+          "text": "same frequency"
+        },
+        {
+          "key": "b",
+          "text": "same phase"
+        },
+        {
+          "key": "c",
+          "text": "same energy"
+        },
+        {
+          "key": "d",
+          "text": "different amplitude"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "answerText": "(a), (b), (d)",
+      "solution": "Between two consecutive nodes of a stationary wave, all particles vibrate with the **same frequency** **(a)** and **same phase** **(b)**, but with **different amplitudes** $A(x) = 0.06|\\sin(2\\pi x/3)|$ **(d)** (and hence different energies). Correct options: **(a), (b), (d)**."
+    },
+    {
+      "id": "ex-15-16",
+      "num": "15.16",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A train, standing in a station yard, blows a whistle of frequency 400 Hz in still air. The wind starts blowing in the direction from the yard to the station with a speed of 10m/s. Given that the speed of sound in still air is 340m/s,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the frequency of sound as heard by an observer standing on the platform is 400Hz"
+        },
+        {
+          "key": "b",
+          "text": "the speed of sound for the observer standing on the platform is 350m/s"
+        },
+        {
+          "key": "c",
+          "text": "the frequency of sound as heard by the observer standing on the platform will increase"
+        },
+        {
+          "key": "d",
+          "text": "the frequency of sound as heard by the observer standing on the platform will decrease"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(a), (b)",
+      "solution": "Since there is **no relative motion** between the stationary train (source) and the stationary observer on the platform, there is no Doppler shift, so the heard frequency remains $400\\ \\text{Hz}$ **(a)**. The wind carries the medium toward the observer at $10\\ \\text{m s}^{-1}$, so the effective speed of sound relative to the observer is $340 + 10 = 350\\ \\text{m s}^{-1}$ **(b)**. Correct options: **(a), (b)**."
+    },
+    {
+      "id": "ex-15-17",
+      "num": "15.17",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Which of the following statements are true for a stationary wave?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Every particle has a fixed amplitude which is different from the amplitude of its nearest particle"
+        },
+        {
+          "key": "b",
+          "text": "All the particles cross their mean position at the same time"
+        },
+        {
+          "key": "c",
+          "text": "All the particles are oscillating with same amplitude"
+        },
+        {
+          "key": "d",
+          "text": "There is no net transfer of energy across any plane"
+        },
+        {
+          "key": "e",
+          "text": "There are some particles which are always at rest"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "answerText": "(a), (b), (d), (e)",
+      "solution": "In a stationary wave: each particle has a fixed position-dependent amplitude **(a)**, all particles cross their mean position simultaneously **(b)**, there is no net energy transport across any plane **(d)**, and nodes remain permanently at rest **(e)**. Correct options: **(a), (b), (d), (e)**."
+    },
+    {
+      "id": "ex-15-18",
+      "num": "15.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A sonometer wire is vibrating in resonance with a tuning fork. Keeping the tension applied same, the length of the wire is doubled. Under what conditions would the tuning fork still be is resonance with the wire?",
+      "options": [],
+      "answer": "Wire of twice the length vibrates in its second harmonic. Thus if the tuning fork resonaters at L, it will resonate at 2L.",
+      "answerText": "Wire of twice the length vibrates in its second harmonic. Thus if the tuning fork resonaters at L, it will resonate at 2L.",
+      "solution": "For a stretched string of length $L$ at constant tension $T$, harmonic frequencies are $\\nu_n = \\dfrac{n}{2L}\\sqrt{\\dfrac{T}{\\mu}}$. When the length is doubled to $2L$, the wire will still resonate with the same tuning fork if it vibrates in its second harmonic ($n = 2$, i.e., 2 loops), since $\\dfrac{2}{2(2L)} = \\dfrac{1}{2L}$."
+    },
+    {
+      "id": "ex-15-19",
+      "num": "15.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An organ pipe of length L open at both ends is found to vibrate in its first harmonic when sounded with a tuning fork of 480 Hz. What should be the length of a pipe closed at one end, so that it also vibrates in its first harmonic with the same tuning fork?",
+      "options": [],
+      "answer": "$L / 2$",
+      "answerText": "$L / 2$",
+      "solution": "Fundamental frequency of an open pipe of length $L$ is $\\nu = \\dfrac{v}{2L}$. Fundamental frequency of a closed pipe of length $L'$ is $\\nu' = \\dfrac{v}{4L'}$.\n\nEquating $\\nu' = \\nu$ gives $\\dfrac{v}{4L'} = \\dfrac{v}{2L} \\implies L' = \\dfrac{L}{2}$."
+    },
+    {
+      "id": "ex-15-20",
+      "num": "15.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A tuning fork A, marked 512 Hz, produces 5 beats per second, where sounded with another unmarked tuning fork B. If B is loaded with wax the number of beats is again 5 per second. What is the frequency of the tuning fork B when not loaded?",
+      "options": [],
+      "answer": "517 Hz.",
+      "answerText": "517 Hz.",
+      "solution": "Initially, $|512 - \\nu_B| = 5 \\implies \\nu_B = 517\\ \\text{Hz}$ or $507\\ \\text{Hz}$.\n\nLoading B with wax **decreases** its frequency $\\nu_B$. If $\\nu_B$ were $507\\ \\text{Hz}$, decreasing it would increase the beat frequency above $5\\ \\text{Hz}$. Only if $\\nu_B = 517\\ \\text{Hz}$ can loading lower it across $512\\ \\text{Hz}$ to $507\\ \\text{Hz}$, again producing $5\\ \\text{beats s}^{-1}$. Hence $\\nu_B = 517\\ \\text{Hz}$."
+    },
+    {
+      "id": "ex-15-21",
+      "num": "15.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The displacement of an elastic wave is given by the function y = 3 sin ωt + 4 cos ωt. where y is in cm and t is in second. Calculate the resultant amplitude.",
+      "options": [],
+      "answer": "5cm",
+      "answerText": "5cm",
+      "solution": "Since $\\sin\\omega t$ and $\\cos\\omega t$ have a phase difference of $\\pi/2$, the resultant amplitude is:\n$$A = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = 5\\ \\text{cm}$$"
+    },
+    {
+      "id": "ex-15-22",
+      "num": "15.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A sitar wire is replaced by another wire of same length and material but of three times the earlier radius. If the tension in the wire remains the same, by what factor will the frequency change?",
+      "options": [],
+      "answer": "Decreases by a factor of $\\dfrac{1}{3}$",
+      "answerText": "$1/3$",
+      "solution": "Frequency of a stretched wire is $\\nu = \\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\mu}} = \\dfrac{1}{2L}\\sqrt{\\dfrac{T}{\\pi r^2 \\rho}} \\propto \\dfrac{1}{r}$.\n\nWhen the radius is tripled ($r' = 3r$) with $L, T, \\rho$ unchanged, the frequency becomes $\\dfrac{1}{3}$ of its original value."
+    },
+    {
+      "id": "ex-15-23",
+      "num": "15.23",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "At what temperatures (in oC) will the speed of sound in air be 3 times its value at OoC?",
+      "options": [],
+      "answer": "$2184^\\circ\\text{C}$ (or $2185^\\circ\\text{C}$)",
+      "answerText": "$2184^\\circ\\text{C}$",
+      "solution": "Since $v \\propto \\sqrt{T}$ (in Kelvin), for $v_2 = 3v_1$ starting from $T_1 = 0^\\circ\\text{C} = 273\\ \\text{K}$:\n$$\\dfrac{T_2}{T_1} = \\left(\\dfrac{v_2}{v_1}\\right)^2 = 3^2 = 9 \\implies T_2 = 9 \\times 273 = 2457\\ \\text{K}$$\nIn Celsius: $t_2 = 2457 - 273 = 2184^\\circ\\text{C}$."
+    },
+    {
+      "id": "ex-15-24",
+      "num": "15.24",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "When two waves of almost equal frequencies n 1 and n 2 reach at a point simultaneously, what is the time interval between successive maxima?",
+      "options": [],
+      "answer": "$T_{\\text{beat}} = \\dfrac{1}{|n_1 - n_2|}$",
+      "answerText": "$\\dfrac{1}{|n_1 - n_2|}$",
+      "solution": "When two waves of nearly equal frequencies $n_1$ and $n_2$ interfere, they produce beats with beat frequency $\\nu_{\\text{beat}} = |n_1 - n_2|$. Hence, the time interval between two successive maxima (beats) is:\n$$T_{\\text{beat}} = \\dfrac{1}{|n_1 - n_2|}$$"
+    },
+    {
+      "id": "ex-15-25",
+      "num": "15.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A steel wire has a length of 12 m and a mass of 2.10 kg. What will be the speed of a transverse wave on this wire when a tension of $2.06 \\times 10^{4}$N is applied?",
+      "options": [],
+      "answer": "$343\\ \\text{m s}^{-1}$",
+      "answerText": "$343\\ \\text{m s}^{-1}$",
+      "solution": "Linear mass density: $\\mu = \\dfrac{2.10}{12.0} = 0.175\\ \\text{kg m}^{-1}$.\nWave speed:\n$$v = \\sqrt{\\dfrac{T}{\\mu}} = \\sqrt{\\dfrac{2.06 \\times 10^{4}}{0.175}} = \\sqrt{117{,}714} \\approx 343\\ \\text{m s}^{-1}$$"
+    },
+    {
+      "id": "ex-15-26",
+      "num": "15.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A pipe 20 cm long is closed at one end. Which harmonic mode of the pipe is resonantly excited by a source of 1237.5 Hz ?(sound velocity in air = 330 m $\\text{s}^{-1}$)",
+      "options": [],
+      "answer": "3rd harmonic",
+      "answerText": "3rd harmonic",
+      "solution": "Fundamental frequency of the closed pipe ($L = 0.20\\ \\text{m}$, $v = 330\\ \\text{m s}^{-1}$):\n$$\\nu_1 = \\dfrac{v}{4L} = \\dfrac{330}{4 \\times 0.20} = 412.5\\ \\text{Hz}$$\n\nRatio: $\\dfrac{\\nu}{\\nu_1} = \\dfrac{1237.5}{412.5} = 3$. Since a closed pipe supports odd harmonics, the **3rd harmonic** is resonantly excited."
+    },
+    {
+      "id": "ex-15-27",
+      "num": "15.27",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A train standing at the outer signal of a railway station blows a whistle of frequency 400 Hz still air. The train begins to move with a speed of 10 m $\\text{s}^{-1}$ towards the platform. What is the frequency of the sound for an observer standing on the platform? (sound velocity in air = 330 m $\\text{s}^{-1}$)",
+      "options": [],
+      "answer": "$412.5\\ \\text{Hz}$",
+      "answerText": "$412.5\\ \\text{Hz}$",
+      "solution": "By the Doppler formula for a source approaching a stationary observer at $v_s = 10\\ \\text{m s}^{-1}$ ($v = 330\\ \\text{m s}^{-1}$, $\\nu = 400\\ \\text{Hz}$):\n$$\\nu' = \\nu\\left(\\dfrac{v}{v - v_s}\\right) = 400\\left(\\dfrac{330}{330 - 10}\\right) = 400 \\times \\dfrac{330}{320} = 412.5\\ \\text{Hz}$$"
+    },
+    {
+      "id": "ex-15-28",
+      "num": "15.28",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The wave pattern on a stretched string is shown in Fig. 15.2. Interpret what kind of wave this is and find its wavelength. Fig. 15.2",
+      "options": [],
+      "answer": "Stationary waves; 20cm",
+      "answerText": "Stationary waves; 20cm",
+      "solution": "The pattern shows fixed nodes and antinodes on a stretched string, which represents a **stationary (standing) wave**. In Fig. 15.2, the distance between two consecutive nodes (one loop) is $\\lambda/2 = 10\\ \\text{cm}$, so the wavelength is $\\lambda = 20\\ \\text{cm}$."
+    },
+    {
+      "id": "ex-15-29",
+      "num": "15.29",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The pattern of standing waves formed on a stretched string at two instants of time are shown in Fig. 15.3. The velocity of two waves superimposing to form stationary waves is 360 ms–1 and their frequencies are 256 Hz. Fig. 15.3 (a) Calculate the time at which the second curve is plotted. (b) Mark nodes and antinodes on the curve. (c) Calculate the distance between A ′ and C ′ .",
+      "options": [],
+      "answer": "(a) $9.8 \\times 10^{-4}$s. (b) Nodes-A, B, C, D, E. Antinodes-A1, C1. (c) 1.41m.",
+      "answerText": "(a) $9.8 \\times 10^{-4}$s. (b) Nodes-A, B, C, D, E. Antinodes-A1, C1. (c) 1.41m.",
+      "solution": "Given: $v = 360\\ \\text{m s}^{-1}$, $\\nu = 256\\ \\text{Hz}$.\n\n(a) Time period $T = \\dfrac{1}{\\nu} = \\dfrac{1}{256}\\ \\text{s} = 3.91 \\times 10^{-3}\\ \\text{s}$. The second curve is the straight-line mean position reached from maximum displacement in a quarter period:\n$$t = \\dfrac{T}{4} = \\dfrac{1}{4 \\times 256} = 9.77 \\times 10^{-4}\\ \\text{s} \\approx 9.8 \\times 10^{-4}\\ \\text{s}$$\n\n(b) **Nodes:** A, B, C, D, E (points of zero displacement). **Antinodes:** $A'$ and $C'$ (peaks of maximum displacement).\n\n(c) $A'$ and $C'$ are two successive crests separated by one full wavelength:\n$$\\lambda = \\dfrac{v}{\\nu} = \\dfrac{360}{256} \\approx 1.41\\ \\text{m}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTg1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxODMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE1LjM6IFN0YW5kaW5nIFdhdmUgYXQgdCA9IDAgYW5kIHQgPSBULzQ8L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iNDUiIHkxPSIxMTUiIHgyPSIzMzUiIHkyPSIxMTUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDwhLS0gdCA9IDAgc29saWQgc2luZSAoMiBmdWxsIHdhdmVsZW5ndGhzID0gNCBsb29wczogQSxCLEMsRCxFIG5vZGVzKSAtLT4KICAgIDxwYXRoIGQ9Ik0gNTUgMTE1IFEgODguNzUgNTUgMTIyLjUgMTE1IFQgMTkwIDExNSBUIDI1Ny41IDExNSBUIDMyNSAxMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgIDwhLS0gdCA9IFQvNCBmbGF0IGxpbmUgZGFzaGVkIC0tPgogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTE1IiB4Mj0iMzI1IiB5Mj0iMTE1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtZGFzaGFycmF5PSI2LDQiLz4KICAgIDwhLS0gTm9kZXMgQSwgQiwgQywgRCwgRSAtLT4KICAgIDxjaXJjbGUgY3g9IjU1IiBjeT0iMTE1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSI1NSIgeT0iMTMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIxMjIuNSIgY3k9IjExNSIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTIyLjUiIHk9IjEzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iMTE1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxOTAiIHk9IjEzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIj5DPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMjU3LjUiIGN5PSIxMTUiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjI1Ny41IiB5PSIxMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCI+RDwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjMyNSIgY3k9IjExNSIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMzI1IiB5PSIxMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCI+RTwvdGV4dD4KICAgIDwhLS0gQW50aW5vZGVzIEEnIGFuZCBDJyAtLT4KICAgIDxjaXJjbGUgY3g9Ijg4Ljc1IiBjeT0iODUiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9Ijg4Ljc1IiB5PSI3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5B4oCyPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMjIzLjc1IiBjeT0iODUiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjIyMy43NSIgeT0iNzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+Q+KAsjwvdGV4dD4KICAgIDxsaW5lIHgxPSI4OC43NSIgeTE9IjU0IiB4Mj0iMjIzLjc1IiB5Mj0iNTQiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1zdGFydD0idXJsKCNhcnItZ3JlZW4pIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1ncmVlbikiLz4KICAgIDx0ZXh0IHg9IjE1NiIgeT0iNDciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+zrsgPSAxLjQxIG08L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+U29saWQ6IHQgPSAwIChtYXggZGlzcGxhY2VtZW50KSAgIHwgICBEYXNoZWQ6IHQgPSBULzQgKG1lYW4gcG9zaXRpb24pPC90ZXh0PgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTg1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxODMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE1LjM6IFN0YW5kaW5nIFdhdmUgYXQgdCA9IDAgYW5kIHQgPSBULzQ8L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iNDUiIHkxPSIxMTUiIHgyPSIzMzUiIHkyPSIxMTUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDwhLS0gdCA9IDAgc29saWQgc2luZSAoMiBmdWxsIHdhdmVsZW5ndGhzID0gNCBsb29wczogQSxCLEMsRCxFIG5vZGVzKSAtLT4KICAgIDxwYXRoIGQ9Ik0gNTUgMTE1IFEgODguNzUgNTUgMTIyLjUgMTE1IFQgMTkwIDExNSBUIDI1Ny41IDExNSBUIDMyNSAxMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgIDwhLS0gdCA9IFQvNCBmbGF0IGxpbmUgZGFzaGVkIC0tPgogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTE1IiB4Mj0iMzI1IiB5Mj0iMTE1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtZGFzaGFycmF5PSI2LDQiLz4KICAgIDwhLS0gTm9kZXMgQSwgQiwgQywgRCwgRSAtLT4KICAgIDxjaXJjbGUgY3g9IjU1IiBjeT0iMTE1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSI1NSIgeT0iMTMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIxMjIuNSIgY3k9IjExNSIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTIyLjUiIHk9IjEzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iMTE1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxOTAiIHk9IjEzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIj5DPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMjU3LjUiIGN5PSIxMTUiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjI1Ny41IiB5PSIxMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCI+RDwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjMyNSIgY3k9IjExNSIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMzI1IiB5PSIxMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCI+RTwvdGV4dD4KICAgIDwhLS0gQW50aW5vZGVzIEEnIGFuZCBDJyAtLT4KICAgIDxjaXJjbGUgY3g9Ijg4Ljc1IiBjeT0iODUiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9Ijg4Ljc1IiB5PSI3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5B4oCyPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMjIzLjc1IiBjeT0iODUiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjIyMy43NSIgeT0iNzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+Q+KAsjwvdGV4dD4KICAgIDxsaW5lIHgxPSI4OC43NSIgeTE9IjU0IiB4Mj0iMjIzLjc1IiB5Mj0iNTQiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1zdGFydD0idXJsKCNhcnItZ3JlZW4pIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1ncmVlbikiLz4KICAgIDx0ZXh0IHg9IjE1NiIgeT0iNDciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+zrsgPSAxLjQxIG08L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+U29saWQ6IHQgPSAwIChtYXggZGlzcGxhY2VtZW50KSAgIHwgICBEYXNoZWQ6IHQgPSBULzQgKG1lYW4gcG9zaXRpb24pPC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-15-30",
+      "num": "15.30",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A tuning fork vibrating with a frequency of 512Hz is kept close to the open end of a tube filled with water (Fig. 15.4). The water level in the tube is gradually lowered. When the water level is 17cm below the open end, maximum intensity of sound is heard. If the room temperature is 20°C, calculate (a) speed of sound in air at room temperature (b) speed of sound in air at 0°C (c) if the water in the tube is replaced with mercury, will there be any difference in your observations? Fig. 15.4",
+      "options": [],
+      "answer": "(a) 348.16 ms-1 (b) 336 m/s (c) Resonance will be observed at 17cm length of air column, only intensity of sound heard may be greater due to more complete reflection of the sound waves at the mercury surface. nv",
+      "answerText": "(a) 348.16 ms-1 (b) 336 m/s (c) Resonance will be observed at 17cm length of air column, only intensity of sound heard may be greater due to more complete reflection of the sound waves at the mercury surface. nv",
+      "solution": "Given: $\\nu = 512\\ \\text{Hz}$, $L = 17\\ \\text{cm} = 0.17\\ \\text{m}$ (first resonance $\\implies L = \\lambda / 4$), $T = 20^\\circ\\text{C} = 293\\ \\text{K}$.\n\n(a) Wavelength $\\lambda = 4L = 4 \\times 0.17 = 0.68\\ \\text{m}$. Speed of sound at $20^\\circ\\text{C}$:\n$$v_{20} = \\nu\\lambda = 512 \\times 0.68 = 348.16\\ \\text{m s}^{-1}$$\n\n(b) Speed of sound at $0^\\circ\\text{C}$ ($273\\ \\text{K}$), using $v \\propto \\sqrt{T}$:\n$$v_0 = v_{20}\\sqrt{\\dfrac{273}{293}} = 348.16 \\times 0.9653 \\approx 336\\ \\text{m s}^{-1}$$\n\n(c) Replacing water with mercury does **not** change the resonating air-column length ($17\\ \\text{cm}$), because the resonance occurs in the **air column**. However, since mercury is denser and reflects sound better than water, the sound heard at resonance may be slightly louder.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE1LjQ6IFJlc29uYW5jZSBBaXIgQ29sdW1uIEFwcGFyYXR1czwvdGV4dD4KICAKICAgIDwhLS0gVmVydGljYWwgcmVzb25hbmNlIHR1YmUgcGFydGlhbGx5IGZpbGxlZCB3aXRoIHdhdGVyIC0tPgogICAgPHJlY3QgeD0iMTU1IiB5PSI2NSIgd2lkdGg9IjcwIiBoZWlnaHQ9IjEzMCIgZmlsbD0iI2VmZjZmZiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPHJlY3QgeD0iMTU3IiB5PSIxMzUiIHdpZHRoPSI2NiIgaGVpZ2h0PSI1OCIgZmlsbD0iIzYwYTVmYSIgb3BhY2l0eT0iMC42NSIvPgogICAgPGxpbmUgeDE9IjE1NSIgeTE9IjEzNSIgeDI9IjIyNSIgeTI9IjEzNSIgc3Ryb2tlPSIjMWU0MGFmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTY4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUzYThhIj5XYXRlcjwvdGV4dD4KICAgIDwhLS0gU3RhbmRpbmcgd2F2ZSDOuy80IGluIGFpciBjb2x1bW4gLS0+CiAgICA8cGF0aCBkPSJNIDE5MCAxMzUgUSAxOTAgMTAwIDE2NCA2NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPHBhdGggZD0iTSAxOTAgMTM1IFEgMTkwIDEwMCAyMTYgNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPCEtLSBUdW5pbmcgZm9yayBhYm92ZSAtLT4KICAgIDxwYXRoIGQ9Ik0gMTc4IDM2IEwgMTc4IDUyIFEgMTkwIDU4IDIwMiA1MiBMIDIwMiAzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPHRleHQgeD0iMjYwIiB5PSI0OCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5UdW5pbmcgZm9yayAoNTEyIEh6KTwvdGV4dD4KICAgIDwhLS0gRGltZW5zaW9uIEwgPSAxNyBjbSAtLT4KICAgIDxsaW5lIHgxPSIxMzIiIHkxPSI2NSIgeDI9IjEzMiIgeTI9IjEzNSIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLXN0YXJ0PSJ1cmwoI2Fyci1ncmVlbikiIG1hcmtlci1lbmQ9InVybCgjYXJyLWdyZWVuKSIvPgogICAgPHRleHQgeD0iMTI0IiB5PSIxMDQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+MTcgY20gPSDOuy80PC90ZXh0PgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE1LjQ6IFJlc29uYW5jZSBBaXIgQ29sdW1uIEFwcGFyYXR1czwvdGV4dD4KICAKICAgIDwhLS0gVmVydGljYWwgcmVzb25hbmNlIHR1YmUgcGFydGlhbGx5IGZpbGxlZCB3aXRoIHdhdGVyIC0tPgogICAgPHJlY3QgeD0iMTU1IiB5PSI2NSIgd2lkdGg9IjcwIiBoZWlnaHQ9IjEzMCIgZmlsbD0iI2VmZjZmZiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPHJlY3QgeD0iMTU3IiB5PSIxMzUiIHdpZHRoPSI2NiIgaGVpZ2h0PSI1OCIgZmlsbD0iIzYwYTVmYSIgb3BhY2l0eT0iMC42NSIvPgogICAgPGxpbmUgeDE9IjE1NSIgeTE9IjEzNSIgeDI9IjIyNSIgeTI9IjEzNSIgc3Ryb2tlPSIjMWU0MGFmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTY4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUzYThhIj5XYXRlcjwvdGV4dD4KICAgIDwhLS0gU3RhbmRpbmcgd2F2ZSDOuy80IGluIGFpciBjb2x1bW4gLS0+CiAgICA8cGF0aCBkPSJNIDE5MCAxMzUgUSAxOTAgMTAwIDE2NCA2NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPHBhdGggZD0iTSAxOTAgMTM1IFEgMTkwIDEwMCAyMTYgNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPCEtLSBUdW5pbmcgZm9yayBhYm92ZSAtLT4KICAgIDxwYXRoIGQ9Ik0gMTc4IDM2IEwgMTc4IDUyIFEgMTkwIDU4IDIwMiA1MiBMIDIwMiAzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPHRleHQgeD0iMjYwIiB5PSI0OCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5UdW5pbmcgZm9yayAoNTEyIEh6KTwvdGV4dD4KICAgIDwhLS0gRGltZW5zaW9uIEwgPSAxNyBjbSAtLT4KICAgIDxsaW5lIHgxPSIxMzIiIHkxPSI2NSIgeDI9IjEzMiIgeTI9IjEzNSIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLXN0YXJ0PSJ1cmwoI2Fyci1ncmVlbikiIG1hcmtlci1lbmQ9InVybCgjYXJyLWdyZWVuKSIvPgogICAgPHRleHQgeD0iMTI0IiB5PSIxMDQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+MTcgY20gPSDOuy80PC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-15-31",
+      "num": "15.31",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that when a string fixed at its two ends vibrates in 1 loop, 2 loops, 3 loops and 4 loops, the frequencies are in the ratio 1:2:3:4.",
+      "options": [],
+      "answer": "$\\nu_1 : \\nu_2 : \\nu_3 : \\nu_4 = 1 : 2 : 3 : 4$",
+      "answerText": "$1 : 2 : 3 : 4$",
+      "solution": "For a string of length $L$ fixed at both ends, both ends must be nodes. When it vibrates in $p$ loops ($p = 1, 2, 3, 4$), the length equals $p$ half-wavelengths:\n$$L = p\\dfrac{\\lambda_p}{2} \\implies \\lambda_p = \\dfrac{2L}{p}$$\n\nSince wave speed $v = \\sqrt{T/\\mu}$ is fixed, the frequency of the $p$-th mode is:\n$$\\nu_p = \\dfrac{v}{\\lambda_p} = p\\left(\\dfrac{v}{2L}\\right) = p\\,\\nu_1$$\n\nFor $p = 1, 2, 3, 4$, the frequencies are $\\nu_1, 2\\nu_1, 3\\nu_1, 4\\nu_1$, which are in the ratio $1 : 2 : 3 : 4$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyOCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TdGFuZGluZyBXYXZlIEhhcm1vbmljcyBvbiBhIEZpeGVkIFN0cmluZyAoMToyOjM6NCk8L3RleHQ+CiAgCiAgICA8IS0tIDEgbG9vcCAtLT4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjU1IiB4Mj0iMzI1IiB5Mj0iNTUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgICA8cGF0aCBkPSJNIDU1IDU1IFEgMTkwIDIyIDMyNSA1NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPHBhdGggZD0iTSA1NSA1NSBRIDE5MCA4OCAzMjUgNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPHRleHQgeD0iMzQyIiB5PSI1OSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj7OveKCgTwvdGV4dD4KICAgIDwhLS0gMiBsb29wcyAtLT4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjEwMiIgeDI9IjMyNSIgeTI9IjEwMiIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICAgIDxwYXRoIGQ9Ik0gNTUgMTAyIFEgMTIyLjUgNzYgMTkwIDEwMiBUIDMyNSAxMDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxwYXRoIGQ9Ik0gNTUgMTAyIFEgMTIyLjUgMTI4IDE5MCAxMDIgVCAzMjUgMTAyIiBmaWxsPSJub25lIiBzdHJva2U9IiMwNTk2NjkiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICAgIDx0ZXh0IHg9IjM0MiIgeT0iMTA2IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPjLOveKCgTwvdGV4dD4KICAgIDwhLS0gMyBsb29wcyAtLT4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjE0OSIgeDI9IjMyNSIgeTI9IjE0OSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICAgIDxwYXRoIGQ9Ik0gNTUgMTQ5IFEgMTAwIDEyNiAxNDUgMTQ5IFQgMjM1IDE0OSBUIDMyNSAxNDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxwYXRoIGQ9Ik0gNTUgMTQ5IFEgMTAwIDE3MiAxNDUgMTQ5IFQgMjM1IDE0OSBUIDMyNSAxNDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPHRleHQgeD0iMzQyIiB5PSIxNTMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzdjM2FlZCI+M8694oKBPC90ZXh0PgogICAgPCEtLSA0IGxvb3BzIC0tPgogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTk0IiB4Mj0iMzI1IiB5Mj0iMTk0IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPHBhdGggZD0iTSA1NSAxOTQgUSA4OC43NSAxNzQgMTIyLjUgMTk0IFQgMTkwIDE5NCBUIDI1Ny41IDE5NCBUIDMyNSAxOTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxwYXRoIGQ9Ik0gNTUgMTk0IFEgODguNzUgMjE0IDEyMi41IDE5NCBUIDE5MCAxOTQgVCAyNTcuNSAxOTQgVCAzMjUgMTk0IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICAgIDx0ZXh0IHg9IjM0MiIgeT0iMTk4IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPjTOveKCgTwvdGV4dD4KICAgIDwhLS0gRW5kIGNsYW1wcyAtLT4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjM2IiB4Mj0iNTUiIHkyPSIyMTIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8bGluZSB4MT0iMzI1IiB5MT0iMzYiIHgyPSIzMjUiIHkyPSIyMTIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-15-32",
+      "num": "15.32",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The earth has a radius of 6400 km. The inner core of 1000 km radius is solid. Outside it, there is a region from 1000 km to a radius of 3500 km which is in molten state. Then again from 3500 km to 6400 km the earth is solid. Only longitudinal (P) waves can travel inside a liquid. Assume that the P wave has a speed of 8 km $\\text{s}^{-1}$ in solid parts and of 5 km $\\text{s}^{-1}$ in liquid parts of the earth. An earthquake occurs at some place close to the surface of the earth. Calculate the time after which it will be recorded in a seismometer at a diametrically opposite point on the earth if wave travels along diameter?",
+      "options": [],
+      "answer": "$1975\\ \\text{s}$ ($32\\ \\text{min}\\ 55\\ \\text{s}$)",
+      "answerText": "$1975\\ \\text{s}$ ($32\\ \\text{min}\\ 55\\ \\text{s}$)",
+      "solution": "Along a diameter, the P-wave travels symmetrically from surface to centre and from centre to the diametrically opposite surface. Along one radius ($6400\\ \\text{km}$):\n- Outer solid mantle ($6400 - 3500 = 2900\\ \\text{km}$) at $8\\ \\text{km s}^{-1}$: $t_1 = \\dfrac{2900}{8} = 362.5\\ \\text{s}$.\n- Molten outer core ($3500 - 1000 = 2500\\ \\text{km}$) at $5\\ \\text{km s}^{-1}$: $t_2 = \\dfrac{2500}{5} = 500\\ \\text{s}$.\n- Solid inner core ($1000\\ \\text{km}$) at $8\\ \\text{km s}^{-1}$: $t_3 = \\dfrac{1000}{8} = 125\\ \\text{s}$.\n\nTotal travel time across the full diameter:\n$$t = 2(t_1 + t_2 + t_3) = 2(362.5 + 500 + 125) = 2(987.5) = 1975\\ \\text{s} = 32\\ \\text{min}\\ 55\\ \\text{s}$$"
+    },
+    {
+      "id": "ex-15-33",
+      "num": "15.33",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If c is r.m.s. speed of molecules in a gas and v is the speed of sound waves in the gas, show that c/v is constant and independent of temperature for all diatomic gases.",
+      "options": [],
+      "answer": "$\\dfrac{c}{v} = \\sqrt{\\dfrac{3}{\\gamma}} = \\sqrt{\\dfrac{15}{7}} \\approx 1.464$ (constant, independent of $T$).",
+      "answerText": "$\\dfrac{c}{v} = \\sqrt{\\dfrac{15}{7}} \\approx 1.464$",
+      "solution": "Root mean square speed of gas molecules: $c = \\sqrt{\\dfrac{3RT}{M}}$.\nSpeed of sound in the gas: $v = \\sqrt{\\dfrac{\\gamma RT}{M}}$.\n\nTaking their ratio:\n$$\\dfrac{c}{v} = \\sqrt{\\dfrac{3}{\\gamma}}$$\n\nFor all diatomic gases (at ordinary temperatures), $\\gamma = \\dfrac{7}{5} = 1.4$, so $\\dfrac{c}{v} = \\sqrt{\\dfrac{15}{7}} \\approx 1.464$, which is a constant completely independent of temperature $T$."
+    },
+    {
+      "id": "ex-15-34",
+      "num": "15.34",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Given below are some functions of x and t to represent the displacement of an elastic wave. (a) y = 5 cos (4x ) sin (20t ) (b) y = 4 sin (5x – t/2) + 3 cos (5x – t/2) (c) y = 10 cos [(252 – 250) πt ] cos [(252+250)πt ] (d) y = 100 cos (100πt + 0.5x ) State which of these represent (a) a travelling wave along –x direction (b) a stationary wave (c) beats (d) a travelling wave along +x direction. Given reasons for your answers.",
+      "options": [],
+      "answer": "(a) $y = 100\\cos(100\\pi t + 0.5x)$ (travelling along $-x$); (b) $y = 5\\cos(4x)\\sin(20t)$ (stationary); (c) $y = 10\\cos[(252-250)\\pi t]\\cos[(252+250)\\pi t]$ (beats); (d) $y = 4\\sin(5x - t/2) + 3\\cos(5x - t/2)$ (travelling along $+x$).",
+      "answerText": "(a) (d); (b) (a); (c) (c); (d) (b).",
+      "solution": "- Travelling wave along $-x$: $y = 100\\cos(100\\pi t + 0.5x)$ — contains $(\\omega t + kx)$ with a plus sign.\n- **Stationary wave:** $y = 5\\cos(4x)\\sin(20t)$ — product of separate spatial and temporal harmonic functions.\n- **Beats:** $y = 10\\cos[(252 - 250)\\pi t]\\cos[(252 + 250)\\pi t]$ — product of a slow amplitude-modulation envelope ($\\Delta f = 2\\ \\text{Hz}$) and a fast carrier wave, representing superposition of $252\\ \\text{Hz}$ and $250\\ \\text{Hz}$.\n- Travelling wave along $+x$: $y = 4\\sin(5x - t/2) + 3\\cos(5x - t/2) = 5\\sin(5x - t/2 + \\phi)$ — harmonic function of $(kx - \\omega t)$."
+    },
+    {
+      "id": "ex-15-35",
+      "num": "15.35",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the given progressive wave y = 5 sin (100πt – 0.4πx ) where y and x are in m, t is in s. What is the (a) amplitude (b) wave length (c) frequency (d) wave velocity (e) particle velocity amplitude.",
+      "options": [],
+      "answer": "(a) 5m, (b) 5m, (c) 50Hz, (d) 250ms-1, (e) 500π ms-1.",
+      "answerText": "(a) 5m, (b) 5m, (c) 50Hz, (d) 250ms-1, (e) 500π ms-1.",
+      "solution": "Compare $y = 5\\sin(100\\pi t - 0.4\\pi x)$ with $y = A\\sin(\\omega t - kx)$:\n- (a) Amplitude: $A = 5\\ \\text{m}$.\n- (b) Wavelength: $k = 0.4\\pi\\ \\text{m}^{-1} \\implies \\lambda = \\dfrac{2\\pi}{0.4\\pi} = 5\\ \\text{m}$.\n- (c) Frequency: $\\omega = 100\\pi\\ \\text{rad s}^{-1} \\implies \\nu = \\dfrac{100\\pi}{2\\pi} = 50\\ \\text{Hz}$.\n- (d) Wave velocity: $v = \\nu\\lambda = 50 \\times 5 = 250\\ \\text{m s}^{-1}$.\n- (e) Particle velocity amplitude: $v_{\\max} = \\omega A = 100\\pi \\times 5 = 500\\pi\\ \\text{m s}^{-1}$."
+    },
+    {
+      "id": "ex-15-36",
+      "num": "15.36",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "For the harmonic travelling wave $y = 2\\cos 2\\pi(10t - 0.0080x + 3.5)$, where $x$ and $y$ are in $\\text{cm}$ and $t$ is in $\\text{s}$, what is the phase difference between the oscillatory motion at two points separated by a distance of (a) $4\\ \\text{m}$ (b) $0.5\\ \\text{m}$ (c) $\\lambda / 2$ (d) $3\\lambda / 4$ (at a given instant of time)? (e) What is the phase difference between the oscillation of a particle located at $x = 100\\ \\text{cm}$, at $t = T\\ \\text{s}$ and $t = 5\\ \\text{s}$?",
+      "options": [],
+      "answer": "(a) 6.4π radian, (b) 0.8π radian, (c) π radian, (d) 3π /2 radian, (e) 80π radian.",
+      "answerText": "(a) 6.4π radian, (b) 0.8π radian, (c) π radian, (d) 3π /2 radian, (e) 80π radian.",
+      "solution": "Here $\\omega = 20\\pi\\ \\text{rad s}^{-1}$ ($\\nu = 10\\ \\text{Hz}$, $T = 0.1\\ \\text{s}$) and $k = 2\\pi(0.0080) = 0.016\\pi\\ \\text{rad cm}^{-1}$.\n\n- (a) $\\Delta x = 400\\ \\text{cm}$: $\\Delta\\phi = 0.016\\pi \\times 400 = 6.4\\pi\\ \\text{rad}$.\n- (b) $\\Delta x = 50\\ \\text{cm}$: $\\Delta\\phi = 0.016\\pi \\times 50 = 0.8\\pi\\ \\text{rad}$.\n- (c) $\\Delta x = \\lambda / 2$: $\\Delta\\phi = \\dfrac{2\\pi}{\\lambda}\\cdot\\dfrac{\\lambda}{2} = \\pi\\ \\text{rad}$.\n- (d) $\\Delta x = 3\\lambda / 4$: $\\Delta\\phi = \\dfrac{2\\pi}{\\lambda}\\cdot\\dfrac{3\\lambda}{4} = \\dfrac{3\\pi}{2}\\ \\text{rad}$.\n- (e) At fixed $x = 100\\ \\text{cm}$, between $t_1 = T = 0.1\\ \\text{s}$ and $t_2 = 5\\ \\text{s}$ ($\\Delta t = 4.9\\ \\text{s}$):\n$$\\Delta\\phi = \\omega\\,\\Delta t = 20\\pi(5 - 0.1) = 98\\pi\\ \\text{rad}$$\n(Note: Taking $T = 1\\ \\text{s}$ gives $20\\pi(5 - 1) = 80\\pi\\ \\text{rad}$, as printed in the NCERT Exemplar key.)"
+    }
+  ]
+}

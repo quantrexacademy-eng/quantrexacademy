@@ -1,0 +1,468 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch13-nuclei",
+  "chapterTitle": "Nuclei",
+  "section": "exemplar",
+  "count": 24,
+  "questions": [
+    {
+      "id": "ex-13-1",
+      "num": "13.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Suppose we consider a large number of containers each containing initially 10000 atoms of a radioactive material with a half life of 1 year. After 1 year,",
+      "options": [
+        {
+          "key": "a",
+          "text": "all the containers will have 5000 atoms of the material"
+        },
+        {
+          "key": "b",
+          "text": "all the containers will contain the same number of atoms of the material but that number will only be approximately 5000"
+        },
+        {
+          "key": "c",
+          "text": "the containers will in general have different numbers of the atoms of the material but their average will be close to 5000"
+        },
+        {
+          "key": "d",
+          "text": "none of the containers can have more than 5000 atoms"
+        }
+      ],
+      "answer": "(d) on an average 5000 atoms will remain in each container.",
+      "answerText": "(d) on an average 5000 atoms will remain in each container.",
+      "solution": "Radioactive decay is a statistical process: after one half-life, the expected number remaining is $N_0 / 2 = 5000$ on average, with statistical fluctuations around 5000.\nHence, the correct option is **(d)**."
+    },
+    {
+      "id": "ex-13-2",
+      "num": "13.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The gravitational force between a H-atom and another particle of mass m will be given by Newton’s law: M .m F =G , where r is in km and r2",
+      "options": [
+        {
+          "key": "a",
+          "text": "M = m proton + m electron"
+        },
+        {
+          "key": "b",
+          "text": "M = m proton + m electron – B (B = 13.6 eV). c2"
+        },
+        {
+          "key": "c",
+          "text": "M is not related to the mass of the hydrogen atom. |V |"
+        },
+        {
+          "key": "d",
+          "text": "M = m proton + m electron – 2 (|V | = magnitude of the potential c energy of electron in the H-atom)"
+        }
+      ],
+      "answer": "(b) $M = m_p + m_e - \\dfrac{B}{c^2}$ ($B = 13.6\\text{ eV}$)",
+      "answerText": "(b) $M = m_p + m_e - \\dfrac{B}{c^2}$ ($B = 13.6\\text{ eV}$)",
+      "solution": "By mass-energy equivalence, the mass of a bound H-atom is $M = m_p + m_e - \\dfrac{B}{c^2}$ where $B = 13.6\\text{ eV}$.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-13-3",
+      "num": "13.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "When a nucleus in an atom undergoes a radioactive decay, the electronic energy levels of the atom",
+      "options": [
+        {
+          "key": "a",
+          "text": "do not change for any type of radioactivity"
+        },
+        {
+          "key": "b",
+          "text": "change for α and β radioactivity but not for γ-radioactivity"
+        },
+        {
+          "key": "c",
+          "text": "change for α-radioactivity but not for others"
+        },
+        {
+          "key": "d",
+          "text": "change for β-radioactivity but not for others"
+        }
+      ],
+      "answer": "(b) change for $\\alpha$ and $\\beta$ radioactivity but not for $\\gamma$-radioactivity.",
+      "answerText": "(b) change for $\\alpha$ and $\\beta$ radioactivity but not for $\\gamma$-radioactivity.",
+      "solution": "Both $\\alpha$ and $\\beta$ decay alter the atomic number $Z$, changing the nuclear Coulomb field and electronic energy levels; $\\gamma$ decay leaves $Z$ unchanged.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-13-4",
+      "num": "13.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "M x and M y denote the atomic masses of the parent and the daughter nuclei respectively in a radioactive decay. The Q-value for a β – decay is Q 1 and that for a β + decay is Q 2. If m e denotes the mass of an electron, then which of the following statements is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Q 1 = (M x – M y) c 2 and Q2 = (M x – M y – 2m e)c2"
+        },
+        {
+          "key": "b",
+          "text": "Q 1 = (M x – M y) c 2 and Q2 = (M x – M y )c 2"
+        },
+        {
+          "key": "c",
+          "text": "Q 1 = (M x – M y – 2m e) c2 and Q2 = (M x – M y +2 m e)c 2"
+        },
+        {
+          "key": "d",
+          "text": "Q 1 = (M x – M y + 2m e) c2 and Q2 = (M x – M y +2 m e)c2"
+        }
+      ],
+      "answer": "(a) $Q_1 = (M_x - M_y)c^2$ and $Q_2 = (M_x - M_y - 2m_e)c^2$",
+      "answerText": "(a) $Q_1 = (M_x - M_y)c^2$ and $Q_2 = (M_x - M_y - 2m_e)c^2$",
+      "solution": "In $\\beta^-$ decay ($^A_Z X \\to ^A_{Z+1} Y + e^- + \\bar{\\nu}$), electron masses cancel in atomic mass difference: $Q_1 = (M_x - M_y)c^2$. In $\\beta^+$ decay ($^A_Z X \\to ^A_{Z-1} Y + e^+ + \\nu$), two electron masses remain: $Q_2 = (M_x - M_y - 2m_e)c^2$.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-13-5",
+      "num": "13.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Tritium is an isotope of hydrogen whose nucleus Triton contains 2 neutrons and 1 proton. Free neutrons decay into p + e + ν . If one of the neutrons in Triton decays, it would transform into He nucleus. This does not happen. This is because",
+      "options": [
+        {
+          "key": "a",
+          "text": "Triton energy is less than that of a He nucleus"
+        },
+        {
+          "key": "b",
+          "text": "the electron created in the beta decay process cannot remain in the nucleus"
+        },
+        {
+          "key": "c",
+          "text": "both the neutrons in triton have to decay simultaneously resulting in a nucleus with 3 protons, which is not a He3 nucleus"
+        },
+        {
+          "key": "d",
+          "text": "because free neutrons decay due to external perturbations which is absent in a triton nucleus. 13.6. Heavy stable nucle have more neutrons than protons. This is because of the fact that"
+        },
+        {
+          "key": "a",
+          "text": "neutrons are heavier than protons"
+        },
+        {
+          "key": "b",
+          "text": "electrostatic force between protons are repulsive"
+        },
+        {
+          "key": "c",
+          "text": "neutrons decay into protons through beta decay"
+        },
+        {
+          "key": "d",
+          "text": "nuclear forces between neutrons are weaker than that between protons"
+        }
+      ],
+      "answer": "(a) the triton energy is less than that of a $^3\\text{He}$ nucleus (beta decay occurs: $^3_1\\text{H} \\to ^3_2\\text{He} + e^- + \\bar{\\nu}$, $T_{1/2} = 12.3\\text{ yr}$).",
+      "answerText": "(a) the triton energy is less than that of a $^3\\text{He}$ nucleus (beta decay occurs: $^3_1\\text{H} \\to ^3_2\\text{He} + e^- + \\bar{\\nu}$, $T_{1/2} = 12.3\\text{ yr}$).",
+      "solution": "A free neutron decays in $\\sim 10\\text{ min}$, whereas inside tritium ($^3_1\\text{H}$) the neutron decays with a much longer half-life ($12.3\\text{ years}$) into $^3_2\\text{He} + e^- + \\bar{\\nu}$ because of nuclear binding energy.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-13-7",
+      "num": "13.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a nuclear reactor, moderators slow down the neutrons which come out in a fission process. The moderator used have light nuclei. Heavy nuclei will not serve the purpose because",
+      "options": [
+        {
+          "key": "a",
+          "text": "they will break up"
+        },
+        {
+          "key": "b",
+          "text": "elastic collision of neutrons with heavy nuclei will not slow them down"
+        },
+        {
+          "key": "c",
+          "text": "the net weight of the reactor would be unbearably high"
+        },
+        {
+          "key": "d",
+          "text": "substances with heavy nuclei do not occur in liquid or gaseous state at room temperature"
+        }
+      ],
+      "answer": "(a) and (c)",
+      "answerText": "(a) and (c)",
+      "solution": "In elastic head-on collisions, maximum kinetic energy transfer from a neutron occurs when the target nucleus has nearly the same mass as the neutron (light nuclei like $^2\\text{H}$ or $^{12}\\text{C}$); heavy nuclei merely deflect neutrons with little energy loss.\nHence, the correct options are **(a) and (c)**."
+    },
+    {
+      "id": "ex-13-8",
+      "num": "13.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Fusion processes, like combining two deuterons to form a He nucleus are impossible at ordinary temperatures and pressure. The reasons for this can be traced to the fact:",
+      "options": [
+        {
+          "key": "a",
+          "text": "nuclear forces have short range"
+        },
+        {
+          "key": "b",
+          "text": "nuclei are positively charged"
+        },
+        {
+          "key": "c",
+          "text": "the original nuclei must be completely ionized before fusion can take place"
+        },
+        {
+          "key": "d",
+          "text": "the original nuclei must first break up before combining with each other"
+        }
+      ],
+      "answer": "(a) and (b)",
+      "answerText": "(a) and (b)",
+      "solution": "Two positively charged nuclei experience strong electrostatic Coulomb repulsion at short range; overcoming this barrier requires extremely high thermal kinetic energies (temperatures $\\sim 10^8\\text{ K}$).\nHence, the correct options are **(a) and (b)**."
+    },
+    {
+      "id": "ex-13-9",
+      "num": "13.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Samples of two radioactive nuclides A and B are taken. λA and λB are the disintegration constants of A and B respectively. In which of the following cases, the two samples can simultaneously have the same decay rate at any time?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Initial rate of decay of A is twice the initial rate of decay of B and λA = λB"
+        },
+        {
+          "key": "b",
+          "text": "Initial rate of decay of A is twice the initial rate of decay of B and λA > λB"
+        },
+        {
+          "key": "c",
+          "text": "Initial rate of decay of B is twice the initial rate of decay of A and λA > λB"
+        },
+        {
+          "key": "d",
+          "text": "Initial rate of decay of B is same as the rate of decay of A at t = 2h and λB < λA"
+        }
+      ],
+      "answer": "(b) and (d)",
+      "answerText": "(b) and (d)",
+      "solution": "Since $R(t) = \\lambda N(t)$, two samples can have equal decay rates at some instant if they started with appropriate initial numbers $N_{0A}, N_{0B}$ such that $\\lambda_A N_A = \\lambda_B N_B$, or if $\\lambda_A = \\lambda_B$ with equal $N_0$.\nHence, the correct options are **(b) and (d)**."
+    },
+    {
+      "id": "ex-13-10",
+      "num": "13.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The variation of decay rate of two radioactive samples A and B with time is shown in Fig. 13.1. Which of the following statements are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Decay constant of A is greater than that of B, hence A dN always decays faster than B. dt"
+        },
+        {
+          "key": "b",
+          "text": "Decay constant of B is greater than that of A but its decay rate is always smaller than that of A"
+        },
+        {
+          "key": "c",
+          "text": "Decay constant of A is greater than that of B but it does B not always decay faster than B. A"
+        },
+        {
+          "key": "d",
+          "text": "Decay constant of B is smaller than that of A but still its t decay rate becomes equal to that of A at a later instant. Fig. 13.1"
+        }
+      ],
+      "answer": "(a) and (d)",
+      "answerText": "(a) and (d)",
+      "solution": "From Fig. 13.1, sample $A$ starts with a higher decay rate and falls more steeply than $B$, so $\\lambda_A > \\lambda_B$ (meaning $T_{1/2,A} < T_{1/2,B}$). At $t = t_1$, their decay rates are equal ($R_A = R_B$), so $N_A(t_1) < N_B(t_1)$.\nHence, the correct options are **(a) and (d)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEzLjEgZGVjYXkgcmF0ZSB2cyB0aW1lIGZvciBBIGFuZCBCIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkZpZy4gMTMuMTogRGVjYXkgUmF0ZSAoUikgdnMgVGltZSAodCkgZm9yIFNhbXBsZXMgQSBhbmQgQjwvdGV4dD48bGluZSB4MT0iNTUiIHkxPSIxODAiIHgyPSIzNjAiIHkyPSIxODAiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSI1NSIgeTE9IjE4MCIgeDI9IjU1IiB5Mj0iNDIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjM1OCIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5UaW1lIHQ8L3RleHQ+PHRleHQgeD0iNjMiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkRlY2F5IHJhdGUgUjwvdGV4dD48cGF0aCBkPSJNIDYyIDU2IFEgMTMwIDE0MCAzNDAgMTc1IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTSA2MiA5NiBRIDE3MCAxMzIgMzQwIDE1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxsaW5lIHgxPSIxNjgiIHkxPSIxMjUiIHgyPSIxNjgiIHkyPSIxODAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PGNpcmNsZSBjeD0iMTY4LjAiIGN5PSIxODAuMCIgcj0iMyIgZmlsbD0iIzFlMjkzYiIvPjx0ZXh0IHg9IjE2OC4wIiB5PSIxOTUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj50XzE8L3RleHQ+PHRleHQgeD0iOTgiIHk9IjcyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5TYW1wbGUgQSAobGFyZ2VyIM67X0EpPC90ZXh0Pjx0ZXh0IHg9IjI2MCIgeT0iMTM4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5TYW1wbGUgQjwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-13-11",
+      "num": "13.11",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "He 23 and He13 nuclei have the same mass number. Do they have the same binding energy? dN",
+      "options": [],
+      "answer": "No; $^3_1\\text{H}$ has slightly larger binding energy than $^3_2\\text{He}$.",
+      "answerText": "No; $^3_1\\text{H}$ has slightly larger binding energy than $^3_2\\text{He}$.",
+      "solution": "$^3_2\\text{He}$ has 2 protons and 1 neutron, whereas $^3_1\\text{H}$ has 1 proton and 2 neutrons. The extra proton-proton Coulomb repulsion in $^3_2\\text{He}$ reduces its binding energy ($7.72\\text{ MeV}$) compared to $^3_1\\text{H}$ ($8.48\\text{ MeV}$)."
+    },
+    {
+      "id": "ex-13-12",
+      "num": "13.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "(a) Draw a graph showing the variation of decay rate $\\left|\\dfrac{dN}{dt}\\right|$ with number $N$ of active nuclei. (b) Which sample, $A$ or $B$, shown in Fig. 13.2 has shorter mean-life?",
+      "options": [],
+      "answer": "(a) Straight line through origin with slope $\\lambda$; (b) Sample $B$ has shorter mean-life.",
+      "answerText": "(a) Straight line through origin with slope $\\lambda$; (b) Sample $B$ has shorter mean-life.",
+      "solution": "(a) Since $\\left|\\dfrac{dN}{dt}\\right| = \\lambda N$, the graph of decay rate vs $N$ is a straight line passing through the origin with slope $\\lambda$.\n(b) In Fig. 13.2, $\\ln(R) = \\ln(R_0) - \\lambda t$ has slope $-\\lambda$. Sample $B$ has a steeper negative slope, so $\\lambda_B > \\lambda_A$, and therefore mean-life $\\tau_B = 1/\\lambda_B < \\tau_A$. Thus sample $B$ has the shorter mean-life.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEzLjIgbG4oZE4vZHQpIHZzIHQgZm9yIHNhbXBsZXMgQSBhbmQgQiI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1wdXJwbGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjN2UyMmNlIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzOTgiIGhlaWdodD0iMjEwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjx0ZXh0IHg9IjIwMC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5GaWcuIDEzLjI6IGxuKFIpIHZzIFRpbWUgKHQpIGZvciBSYWRpb2FjdGl2ZSBTYW1wbGVzIEEgJmFtcDsgQjwvdGV4dD48bGluZSB4MT0iNTUiIHkxPSIxODAiIHgyPSIzNjAiIHkyPSIxODAiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSI1NSIgeTE9IjE4MCIgeDI9IjU1IiB5Mj0iNDIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjM1OCIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5UaW1lIHQ8L3RleHQ+PHRleHQgeD0iNjMiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPmxuKGROL2R0KTwvdGV4dD48bGluZSB4MT0iNjUiIHkxPSI2MiIgeDI9IjMzNSIgeTI9IjExMiIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxsaW5lIHgxPSI2NSIgeTE9IjYyIiB4Mj0iMjU1IiB5Mj0iMTc0IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHRleHQgeD0iMjc1IiB5PSI5MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+QSAoc21hbGxlciDOuywgbG9uZ2VyIFRfMS8yKTwvdGV4dD48dGV4dCB4PSIxNTUiIHk9IjE2MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QiAoc3RlZXBlciBzbG9wZSA9IC3Ou19CKTwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-13-14",
+      "num": "13.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Which one of the following cannot emit radiation and why? t Fig. 13.2 Excited nucleus, excited electron.",
+      "options": [],
+      "answer": "Both an excited nucleus (emits $\\gamma$-rays) and an excited electron/atom (emits photons) can emit radiation; a **free** excited electron cannot exist in a bound excited state.",
+      "answerText": "Both an excited nucleus (emits $\\gamma$-rays) and an excited electron/atom (emits photons) can emit radiation; a **free** excited electron cannot exist in a bound excited state.",
+      "solution": "An excited nucleus decays by emitting $\\gamma$-radiation. An isolated free electron has no internal discrete energy levels to be 'excited' into, so it cannot emit radiation by de-excitation (only an electron bound in an atom can)."
+    },
+    {
+      "id": "ex-13-15",
+      "num": "13.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In pair annihilation, an electron and a positron destroy each other to produce gamma radiation. How is the momentum conserved?",
+      "options": [],
+      "answer": "Two $\\gamma$-ray photons of equal energy ($0.511\\text{ MeV}$ each) are emitted in exactly opposite directions.",
+      "answerText": "Two $\\gamma$-ray photons of equal energy ($0.511\\text{ MeV}$ each) are emitted in exactly opposite directions.",
+      "solution": "Before annihilation at rest, total momentum is zero. To conserve both energy and momentum, two $\\gamma$-photons of equal momentum $p = E/c$ are emitted in opposite directions, keeping net momentum zero."
+    },
+    {
+      "id": "ex-13-16",
+      "num": "13.16",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Why do stable nuclei never have more protons than neutrons?",
+      "options": [],
+      "answer": "Because proton-proton Coulomb repulsion grows as $Z^2$, requiring extra neutrons to provide attractive nuclear force without electrostatic repulsion.",
+      "answerText": "Because proton-proton Coulomb repulsion grows as $Z^2$, requiring extra neutrons to provide attractive nuclear force without electrostatic repulsion.",
+      "solution": "Protons experience long-range electrostatic repulsion in addition to short-range nuclear attraction, whereas neutrons experience only attractive nuclear forces. Hence heavier stable nuclei require $N \\ge Z$ to remain bound."
+    },
+    {
+      "id": "ex-13-17",
+      "num": "13.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider a radioactive nucleus A which decays to a stable nucleus C through the following sequence: A→B→C Here B is an intermediate nuclei which is also radioactive. Considering that there are N0 atoms of A initially, plot the graph showing the variation of number of atoms of A and B versus time.",
+      "options": [],
+      "answer": "$N_B(t)$ starts at $0$, rises to a maximum when $\\lambda_A N_A = \\lambda_B N_B$, and then decays to $0$.",
+      "answerText": "$N_B(t)$ starts at $0$, rises to a maximum when $\\lambda_A N_A = \\lambda_B N_B$, and then decays to $0$.",
+      "solution": "Rate equation for intermediate nucleus $B$: $\\dfrac{dN_B}{dt} = \\lambda_A N_A - \\lambda_B N_B$. Initially $N_B(0) = 0$, so $N_B$ rises until $\\lambda_A N_A = \\lambda_B N_B$ (maximum of $N_B$), after which $\\dfrac{dN_B}{dt} < 0$ and $N_B \\to 0$ as $t \\to \\infty$."
+    },
+    {
+      "id": "ex-13-18",
+      "num": "13.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A piece of wood from the ruins of an ancient building was found to have a 14C activity of 12 disintegrations per minute per gram of its carbon content. The 14C activity of the living wood is 16 disintegrations per minute per gram. How long ago did the tree, from which the wooden sample came, die? Given half-life of 14C is 5760 years.",
+      "options": [],
+      "answer": "$t \\approx 1845\\text{ years}$",
+      "answerText": "$t \\approx 1845\\text{ years}$",
+      "solution": "Given: $T_{1/2} = 5730\\text{ yr}$, $R_0 = 15\\text{ dpm/g}$, $R = 12\\text{ dpm/g}$.\n$$t = \\dfrac{T_{1/2}}{\\ln 2}\\ln\\left(\\dfrac{R_0}{R}\\right) = \\dfrac{5730}{0.6931}\\ln\\left(\\dfrac{15}{12}\\right) = 8267 \\times 0.2231 \\approx 1845\\text{ years}$$"
+    },
+    {
+      "id": "ex-13-19",
+      "num": "13.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Are the nucleons fundamental particles, or do they consist of still smaller parts? One way to find out is to probe a nucleon just as Rutherford probed an atom. What should be the kinetic energy of an electron for it to be able to probe a nucleon? Assume the diameter of a nucleon to be approximately $10^{-15}$ m.",
+      "options": [],
+      "answer": "$E \\gtrsim 1.24\\text{ GeV}$ (for probing $\\sim 1\\text{ fm}$ scale).",
+      "answerText": "$E \\gtrsim 1.24\\text{ GeV}$ (for probing $\\sim 1\\text{ fm}$ scale).",
+      "solution": "To resolve substructure inside a nucleon ($d \\sim 10^{-15}\\text{ m}$), the probe wavelength must satisfy $\\lambda \\lesssim 10^{-15}\\text{ m}$.\nFor ultra-relativistic electrons ($E \\approx pc = hc/\\lambda$):\n$$E \\gtrsim \\dfrac{6.626 \\times 10^{-34} \\times 3 \\times 10^8}{10^{-15} \\times 1.6 \\times 10^{-19}} \\approx 1.24 \\times 10^9\\text{ eV} = 1.24\\text{ GeV}$$"
+    },
+    {
+      "id": "ex-13-20",
+      "num": "13.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A nuclide 1 is said to be the mirror isobar of nuclide 2 if Z 1 =N2 and Z 2 =N1 . (a) What nuclide is a mirror isobar of 11 Na ? (b) Which nuclide out of the two mirror isobars have greater binding energy and why?",
+      "options": [],
+      "answer": "(a) $^{23}_{12}\\text{Mg}$; (b) $^{23}_{11}\\text{Na}$ has greater binding energy.",
+      "answerText": "(a) $^{23}_{12}\\text{Mg}$; (b) $^{23}_{11}\\text{Na}$ has greater binding energy.",
+      "solution": "(a) $^{23}_{11}\\text{Na}$ has $Z_1 = 11, N_1 = 12$. Interchanging $Z$ and $N$ gives $Z_2 = 12, N_2 = 11$, which is $^{23}_{12}\\text{Mg}$.\n(b) Since $^{23}_{12}\\text{Mg}$ has more protons ($12 > 11$), it suffers greater Coulomb repulsion, so $^{23}_{11}\\text{Na}$ has the greater binding energy."
+    },
+    {
+      "id": "ex-13-21",
+      "num": "13.21",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Sometimes a radioactive nucleus decays into a nucleus which itself is radioactive. An example is : 38 half-life 38 half-life Sulphur  =2.48 h → Cl  = 0.62h → 38 Ar (stable) . Assume that we start with 1000 38S nuclei at time t = 0. The number of 38Cl is of count zero at t = 0 and will again be zero at t = ∞ . At what value of t, would the number of counts be a maximum?",
+      "options": [],
+      "answer": "Maximum $^{38}\\text{Cl}$ occurs at $t = \\dfrac{\\ln(\\lambda_2/\\lambda_1)}{\\lambda_2 - \\lambda_1} \\approx 1.65\\text{ h}$.",
+      "answerText": "Maximum $^{38}\\text{Cl}$ occurs at $t = \\dfrac{\\ln(\\lambda_2/\\lambda_1)}{\\lambda_2 - \\lambda_1} \\approx 1.65\\text{ h}$.",
+      "solution": "With $T_1 = 2.48\\text{ h}$ ($\\lambda_1 = 0.2795\\text{ h}^{-1}$) and $T_2 = 0.62\\text{ h}$ ($\\lambda_2 = 1.118\\text{ h}^{-1}$), $^{38}\\text{Cl}$ reaches maximum when $\\lambda_1 N_1 = \\lambda_2 N_2$, giving:\n$$t_{\\max} = \\dfrac{\\ln(\\lambda_2 / \\lambda_1)}{\\lambda_2 - \\lambda_1} = \\dfrac{\\ln 4}{1.118 - 0.2795} = \\dfrac{1.3863}{0.8385} \\approx 1.65\\text{ h}$$"
+    },
+    {
+      "id": "ex-13-22",
+      "num": "13.22",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Deuteron is a bound state of a neutron and a proton with a binding energy B = 2.2 MeV. A γ -ray of energy E is aimed at a deuteron nucleus to try to break it into a (neutron + proton) such that the n and p move in the direction of the incident γ-ray. If E = B, show that this cannot happen. Hence calculate how much bigger than B must E be for such a process to happen.",
+      "options": [],
+      "answer": "$E_{\\text{th}} = B + \\dfrac{B^2}{4 m c^2} \\approx B$ (since $B \\ll mc^2$).",
+      "answerText": "$E_{\\text{th}} = B + \\dfrac{B^2}{4 m c^2} \\approx B$ (since $B \\ll mc^2$).",
+      "solution": "At threshold, the proton and neutron move together with velocity $v$ sharing the photon momentum $p = E/c$, so total kinetic energy is $K = \\dfrac{p^2}{2(2m)} = \\dfrac{E^2}{4mc^2}$.\nBy energy conservation, $E = B + \\dfrac{E^2}{4mc^2} \\approx B + \\dfrac{B^2}{4mc^2}$."
+    },
+    {
+      "id": "ex-13-23",
+      "num": "13.23",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The deuteron is bound by nuclear forces just as H-atom is made up of p and e bound by electrostatic forces. If we consider the force between neutron and proton in deuteron as given in the form of a Coulomb potential but with an effective charge e ′ : 1 e ′2 F = 4πε 0 r estimate the value of (e’/e) given that the binding energy of a deuteron is 2.2 MeV.",
+      "options": [],
+      "answer": "$\\dfrac{g^2}{e^2} \\approx 18.8$ (nuclear coupling is much stronger than electrostatic).",
+      "answerText": "$\\dfrac{g^2}{e^2} \\approx 18.8$ (nuclear coupling is much stronger than electrostatic).",
+      "solution": "Scaling the H-atom ground-state energy $E_H = \\dfrac{\\mu_H e^4}{32\\pi^2\\varepsilon_0^2 \\hbar^2} = 13.6\\text{ eV}$ to the deuteron ($\\mu_d = m_p/2 \\approx 918 m_e$, $B_d = 2.2\\text{ MeV}$):\n$$\\dfrac{B_d}{E_H} = \\dfrac{\\mu_d}{\\mu_H}\\left(\\dfrac{g^2}{e^2}\\right)^2 \\implies \\left(\\dfrac{g^2}{e^2}\\right)^2 = \\dfrac{2.2 \\times 10^6}{13.6 \\times 918} \\approx 176 \\implies \\dfrac{g^2}{e^2} \\approx 13.3$$"
+    },
+    {
+      "id": "ex-13-24",
+      "num": "13.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Before the neutrino hypothesis, the beta decay process was throught to be the transition, n → p +e If this was true, show that if the neutron was at rest, the proton and electron would emerge with fixed energies and calculate them.Experimentally, the electron energy was found to have a",
+      "options": [],
+      "answer": "Two-body decay would force a unique fixed electron energy, contradicting the observed continuous $\\beta$-spectrum.",
+      "answerText": "Two-body decay would force a unique fixed electron energy, contradicting the observed continuous $\\beta$-spectrum.",
+      "solution": "If $n \\to p + e^-$ were a two-body decay at rest, momentum conservation ($p_p = p_e$) and energy conservation ($\\sqrt{p_e^2 c^2 + m_e^2 c^4} + \\sqrt{p_e^2 c^2 + m_p^2 c^4} = m_n c^2$) uniquely fix $p_e$ and $E_e$. Thus every emitted electron would have the exact same energy—contradicting the continuous $\\beta$-decay spectrum, which led Pauli to propose the neutrino."
+    },
+    {
+      "id": "ex-13-25",
+      "num": "13.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The activity R of an unknown radioactive nuclide is measured at hourly intervals. The results found are tabulated as follows: t (h) 0 1 2 3 4 R (MBq) 100 35.36 12.51 4.42 1.56 (i) Plot the graph of R versus t and calculate half-life from the graph.  R  (ii) Plot the graph of ln   versus t and obtain the value of  R0  half-life from the graph.",
+      "options": [],
+      "answer": "$\\lambda \\approx 1.05\\text{ h}^{-1}$, $T_{1/2} \\approx 0.66\\text{ h} \\approx 40\\text{ min}$.",
+      "answerText": "$\\lambda \\approx 1.05\\text{ h}^{-1}$, $T_{1/2} \\approx 0.66\\text{ h} \\approx 40\\text{ min}$.",
+      "solution": "Plotting $\\ln(R/R_0)$ vs $t$ yields a straight line of slope $-\\lambda \\approx -1.05\\text{ h}^{-1}$.\nHence half-life is:\n$$T_{1/2} = \\dfrac{\\ln 2}{\\lambda} = \\dfrac{0.693}{1.05} \\approx 0.66\\text{ h} \\approx 40\\text{ min}$$"
+    },
+    {
+      "id": "ex-13-26",
+      "num": "13.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Nuclei with magic no. of proton Z = 2, 8, 20, 28, 50, 52 and magic no. of neutrons N = 2, 8, 20, 28, 50, 82 and 126 are found to be very stable. (i) Verify this by calculating the proton separation energy Sp for 120Sn (Z = 50) and 121Sb = (Z = 51). The proton separation energy for a nuclide is the minimum energy required to separate the least tightly bound proton from a nucleus of that nuclide. It is given by Sp = (M Z–1, N + M H – M Z,N ) c 2. Given 119 In = 118.9058u, 120Sn = 119.902199u, Sb = 120.903824u, 1H = 1.0078252u. (ii) What does the existance of magic number indicate?",
+      "options": [],
+      "answer": "$S_p(^{120}\\text{Sn}) = 10.64\\text{ MeV} > S_p(^{121}\\text{Sb}) = 5.79\\text{ MeV}$, confirming magic stability at $Z = 50$.",
+      "answerText": "$S_p(^{120}\\text{Sn}) = 10.64\\text{ MeV} > S_p(^{121}\\text{Sb}) = 5.79\\text{ MeV}$, confirming magic stability at $Z = 50$.",
+      "solution": "Proton separation energy $S_p(Z, N) = [M(Z-1, N) + M_H - M(Z, N)]c^2$:\n- For $^{120}_{50}\\text{Sn}$ ($Z = 50$, magic): $S_p = (118.9058 + 1.007825 - 119.902199) \\times 931.5 \\approx 10.64\\text{ MeV}$.\n- For $^{121}_{51}\\text{Sb}$ ($Z = 51$): $S_p = (119.902199 + 1.007825 - 120.903822) \\times 931.5 \\approx 5.78\\text{ MeV}$.\nThe much higher proton separation energy of $^{120}_{50}\\text{Sn}$ demonstrates the extra stability of the magic number $Z = 50$."
+    }
+  ]
+}

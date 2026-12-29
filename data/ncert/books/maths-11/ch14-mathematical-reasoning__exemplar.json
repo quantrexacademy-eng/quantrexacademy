@@ -1,0 +1,777 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch14-mathematical-reasoning",
+  "chapterTitle": "Mathematical Reasoning",
+  "section": "exemplar",
+  "count": 37,
+  "questions": [
+    {
+      "id": "ex-14-1",
+      "num": "14.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which of the following sentences are statements? Justify (i) A triangle has three sides. (ii) 0 is a complex number. (iii) Sky is red. (iv) Every set is an infinite set. (v) 15 + 8 > 23. (vi) y + 9 = 7. (vii) Where is your bag? (viii) Every square is a rectangle. (ix) Sum of opposite angles of a cyclic quadrilateral is 180°. (x) sin2x + cos2x = 0",
+      "options": [],
+      "answer": "Statements: (i), (ii), (iii), (iv), (v), (viii), (ix), (x); Not statements: (vi), (vii)",
+      "answerText": "Statements: (i), (ii), (iii), (iv), (v), (viii), (ix), (x); Not statements: (vi), (vii)",
+      "solution": "- Statements: (i) T, (ii) T, (iii) F, (iv) F, (v) F ($23 > 23$ is false), (viii) T, (ix) T, (x) F ($\\sin^2 x + \\cos^2 x = 1 \\neq 0$).\n- Not statements: (vi) $y + 9 = 7$ (open sentence depending on $y$), (vii) interrogative question."
+    },
+    {
+      "id": "ex-14-2",
+      "num": "14.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the component statements of the following compound statements. (i) Number 7 is prime and odd. (ii) Chennai is in India and is the capital of Tamil Nadu. (iii) The number 100 is divisible by 3, 11 and 5. (iv) Chandigarh is the capital of Haryana and U.P. (v) 7 is a rational number or an irrational number. (vi) 0 is less than every positive integer and every negative integer. (vii) Plants use sunlight, water and carbon dioxide for photosynthesis. (viii) Two lines in a plane either intersect at one point or they are parallel. (ix) A rectangle is a quadrilateral or a 5 - sided polygon.",
+      "options": [],
+      "answer": "Each compound statement splits into simple statements joined by 'and' or 'or'",
+      "answerText": "Each compound statement splits into simple statements joined by 'and' or 'or'",
+      "solution": "- (i) $7$ is prime; $7$ is odd.\n- (ii) Chennai is in India; Chennai is the capital of Tamil Nadu.\n- (iii) $100$ is divisible by $3$; by $11$; by $5$.\n- (iv) Chandigarh is the capital of Haryana; Chandigarh is the capital of U.P.\n- (v) $\\sqrt{7}$ is rational; $\\sqrt{7}$ is irrational.\n- (vi) $0$ is less than every positive integer; $0$ is less than every negative integer.\n- (vii) Plants use sunlight; water; carbon dioxide for photosynthesis.\n- (viii) Two lines in a plane intersect at one point; Two lines in a plane are parallel.\n- (ix) A rectangle is a quadrilateral; A rectangle is a $5$-sided polygon."
+    },
+    {
+      "id": "ex-14-3",
+      "num": "14.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write the component statements of the following compound statements and check whether the compound statement is true or false. (i) 57 is divisible by 2 or 3. (ii) 24 is a multiple of 4 and 6. (iii) All living things have two eyes and two legs. (iv) 2 is an even number and a prime number.",
+      "options": [],
+      "answer": "(i) True; (ii) True; (iii) False; (iv) True",
+      "answerText": "(i) True; (ii) True; (iii) False; (iv) True",
+      "solution": "- (i) $p$: $57$ div. by $2$ (F), $q$: $57$ div. by $3$ (T). Connected by 'or' $\\implies$ True.\n- (ii) $p$: $24$ multiple of $4$ (T), $q$: multiple of $6$ (T). Connected by 'and' $\\implies$ True.\n- (iii) $p$: all living things have two eyes (F), $q$: two legs (F). Connected by 'and' $\\implies$ False.\n- (iv) $p$: $2$ is even (T), $q$: $2$ is prime (T). Connected by 'and' $\\implies$ True."
+    },
+    {
+      "id": "ex-14-4",
+      "num": "14.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write the negation of the following simple statements (i) The number 17 is prime. (ii) 2 + 7 = 6. (iii) Violets are blue. (iv) 5 is a rational number. (v) 2 is not a prime number. (vi) Every real number is an irrational number. (vii) Cow has four legs. (viii) A leap year has 366 days. (ix) All similar triangles are congruent. (x) Area of a circle is same as the perimeter of the circle.",
+      "options": [],
+      "answer": "Standard negations for (i)–(x)",
+      "answerText": "Standard negations for (i)–(x)",
+      "solution": "(i) $17$ is not prime. (ii) $2 + 7 \\neq 6$. (iii) Violets are not blue. (iv) $\\sqrt{5}$ is not a rational number. (v) $2$ is a prime number. (vi) There exists a real number which is not irrational. (vii) A cow does not have four legs. (viii) A leap year does not have $366$ days. (ix) There exist similar triangles which are not congruent. (x) Area of a circle is not the same as its perimeter."
+    },
+    {
+      "id": "ex-14-5",
+      "num": "14.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Translate the following statements into symbolic form (i) Rahul passed in Hindi and English. (ii) x and y are even integers. (iii) 2, 3 and 6 are factors of 12. (iv) Either x or x + 1 is an odd integer. (v) A number is either divisible by 2 or 3. (vi) Either x = 2 or x = 3 is a root of 3x2 – x – 10 = 0 (vii) Students can take Hindi or English as an optional paper.",
+      "options": [],
+      "answer": "(i)–(iii) conjunctions ($\\wedge$); (iv)–(vii) disjunctions ($\\vee$)",
+      "answerText": "(i)–(iii) conjunctions ($\\wedge$); (iv)–(vii) disjunctions ($\\vee$)",
+      "solution": "(i) $p \\wedge q$; (ii) $p \\wedge q$; (iii) $p \\wedge q \\wedge r$; (iv) $p \\vee q$; (v) $p \\vee q$; (vi) $p \\vee q$; (vii) $p \\vee q$, where $p, q, r$ are the respective atomic component statements."
+    },
+    {
+      "id": "ex-14-6",
+      "num": "14.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write down the negation of following compound statements (i) All rational numbers are real and complex. (ii) All real numbers are rationals or irrationals. (iii) x = 2 and x = 3 are roots of the Quadratic equation x2 – 5x + 6 = 0. (iv) A triangle has either 3-sides or 4-sides. (v) 35 is a prime number or a composite number. (vi) All prime integers are either even or odd. (vii) x is equal to either x or – x. (viii) 6 is divisible by 2 and 3.",
+      "options": [],
+      "answer": "Negations using De Morgan's laws $\\sim(p \\wedge q) \\equiv \\sim p \\vee \\sim q$ and $\\sim(p \\vee q) \\equiv \\sim p \\wedge \\sim q$",
+      "answerText": "Negations using De Morgan's laws $\\sim(p \\wedge q) \\equiv \\sim p \\vee \\sim q$ and $\\sim(p \\vee q) \\equiv \\sim p \\wedge \\sim q$",
+      "solution": "(i) It is false that all rational numbers are real and complex.\n(ii) It is false that all real numbers are rational or irrational.\n(iii) $x = 2$ is not a root of $x^2 - 5x + 6 = 0$ or $x = 3$ is not a root.\n(iv) A triangle has neither $3$ sides nor $4$ sides.\n(v) $35$ is neither prime nor composite.\n(vi) It is false that all prime integers are either even or odd.\n(vii) $|x| \\neq x$ and $|x| \\neq -x$.\n(viii) $6$ is not divisible by $2$ or not divisible by $3$."
+    },
+    {
+      "id": "ex-14-7",
+      "num": "14.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Rewrite each of the following statements in the form of conditional statements (i) The square of an odd number is odd. (ii) You will get a sweet dish after the dinner. (iii) You will fail, if you will not study. (iv) The unit digit of an integer is 0 or 5 if it is divisible by 5. (v) The square of a prime number is not prime. (vi) 2b = a + c, if a, b and c are in A.P.",
+      "options": [],
+      "answer": "Conditional 'If $p$, then $q$' forms",
+      "answerText": "Conditional 'If $p$, then $q$' forms",
+      "solution": "(i) If a number is odd, then its square is odd.\n(ii) If you take dinner, then you will get a sweet dish.\n(iii) If you do not study, then you will fail.\n(iv) If an integer is divisible by $5$, then its unit digit is $0$ or $5$.\n(v) If a number is prime, then its square is not prime.\n(vi) If $a, b, c$ are in A.P., then $2b = a + c$."
+    },
+    {
+      "id": "ex-14-8",
+      "num": "14.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Form the biconditional statement p ↔ q, where (i) p: The unit digit of an integer is zero. q: It is divisible by 5. (ii) p: A natural number n is odd. q: Natural number n is not divisible by 2. (iii) p: A triangle is an equilateral triangle. q: All three sides of a triangle are equal.",
+      "options": [],
+      "answer": "Biconditional '$p$ if and only if $q$' forms",
+      "answerText": "Biconditional '$p$ if and only if $q$' forms",
+      "solution": "(i) The unit digit of an integer is zero if and only if it is divisible by $5$.\n(ii) A natural number $n$ is odd if and only if $n$ is not divisible by $2$.\n(iii) A triangle is equilateral if and only if all three of its sides are equal."
+    },
+    {
+      "id": "ex-14-9",
+      "num": "14.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write down the contrapositive of the following statements: (i) If x = y and y = 3, then x = 3. (ii) If n is a natural number, then n is an integer. (iii) If all three sides of a triangle are equal, then the triangle is equilateral. (iv) If x and y are negative integers, then xy is positive. (v) If natural number n is divisible by 6, then n is divisible by 2 and 3. (vi) If it snows, then the weather will be cold. (vii) If x is a real number such that 0 < x < 1, then x2 < 1.",
+      "options": [],
+      "answer": "Contrapositive ($\\sim q \\to \\sim p$) forms",
+      "answerText": "Contrapositive ($\\sim q \\to \\sim p$) forms",
+      "solution": "(i) If $x \\neq 3$, then $x \\neq y$ or $y \\neq 3$.\n(ii) If $n$ is not an integer, then $n$ is not a natural number.\n(iii) If a triangle is not equilateral, then all three sides are not equal.\n(iv) If $xy$ is not positive, then $x$ is not negative or $y$ is not negative.\n(v) If $n$ is not divisible by $2$ or not divisible by $3$, then $n$ is not divisible by $6$.\n(vi) If the weather is not cold, then it does not snow.\n(vii) If $x^2 \\ge 1$, then $x \\le 0$ or $x \\ge 1$."
+    },
+    {
+      "id": "ex-14-10",
+      "num": "14.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write down the converse of following statements: (i) If a rectangle ‘R’ is a square, then R is a rhombus. (ii) If today is Monday, then tomorrow is Tuesday. (iii) If you go to Agra, then you must visit Taj Mahal. (iv) If the sum of squares of two sides of a triangle is equal to the square of third side of a triangle, then the triangle is right angled. (v) If all three angles of a triangle are equal, then the triangle is equilateral. (vi) If x: y = 3: 2, then 2x = 3y. (vii) If S is a cyclic quadrilateral, then the opposite angles of S are supplementary. (viii) If x is zero, then x is neither positive nor negative. (ix) If two triangles are similar, then the ratio of their corresponding sides are equal.",
+      "options": [],
+      "answer": "Converse ($q \\to p$) forms",
+      "answerText": "Converse ($q \\to p$) forms",
+      "solution": "(i) If rectangle $R$ is a rhombus, then $R$ is a square.\n(ii) If tomorrow is Tuesday, then today is Monday.\n(iii) If you visit Taj Mahal, then you go to Agra.\n(iv) If a triangle is right-angled, then the sum of squares of two sides equals the square of the third side.\n(v) If a triangle is equilateral, then all three angles are equal.\n(vi) If $2x = 3y$, then $x : y = 3 : 2$.\n(vii) If opposite angles of quadrilateral $S$ are supplementary, then $S$ is cyclic.\n(viii) If $x$ is neither positive nor negative, then $x = 0$.\n(ix) If the ratios of corresponding sides of two triangles are equal, then the triangles are similar."
+    },
+    {
+      "id": "ex-14-11",
+      "num": "14.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Identify the Quantifiers in the following statements. (i) There exists a triangle which is not equilateral. (ii) For all real numbers x and y, xy = yx. (iii) There exists a real number which is not a rational number. (iv) For every natural number x, x + 1 is also a natural number. (v) For all real numbers x with x > 3, x2 is greater than 9. (vi) There exists a triangle which is not an isosceles triangle. (vii) For all negative integers x, x3 is also a negative integers. (viii) There exists a statement in above statements which is not true. (ix) There exists a even prime number other than 2. (x) There exists a real number x such that x2 + 1 = 0.",
+      "options": [],
+      "answer": "(i) There exists; (ii) For all; (iii) There exists; (iv) For every; (v) For all; (vi) There exists; (vii) For all; (viii)–(x) There exists",
+      "answerText": "(i) There exists; (ii) For all; (iii) There exists; (iv) For every; (v) For all; (vi) There exists; (vii) For all; (viii)–(x) There exists",
+      "solution": "Existential quantifier ('There exists'): (i), (iii), (vi), (viii), (ix), (x).\nUniversal quantifier ('For all' / 'For every'): (ii), (iv), (v), (vii)."
+    },
+    {
+      "id": "ex-14-12",
+      "num": "14.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by direct method that for any integer $n$, $n^3 - n$ is always even.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Factoring: $n^3 - n = n(n - 1)(n + 1)$.\n- Case 1 ($n = 2k$ is even): $n(n^2 - 1) = 2k(4k^2 - 1)$ is even.\n- Case 2 ($n = 2k + 1$ is odd): $n - 1 = 2k$ is even, so $n(n - 1)(n + 1)$ is even.\nHence $n^3 - n$ is always even."
+    },
+    {
+      "id": "ex-14-13",
+      "num": "14.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Check the validity of the following statement. (i) p: 125 is divisible by 5 and 7. (ii) q: 131 is a multiple of 3 or 11.",
+      "options": [],
+      "answer": "(i) False; (ii) False",
+      "answerText": "(i) False; (ii) False",
+      "solution": "(i) $125$ is divisible by $5$ (T) but not by $7$ (F); connected by 'and' $\\implies$ False.\n(ii) $131$ is neither a multiple of $3$ (F) nor of $11$ (F); connected by 'or' $\\implies$ False."
+    },
+    {
+      "id": "ex-14-14",
+      "num": "14.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove the following statement by contradication method. p: The sum of an irrational number and a rational number is irrational.",
+      "options": [],
+      "answer": "Proved by contradiction",
+      "answerText": "Proved by contradiction",
+      "solution": "Suppose $r$ (rational) $+ s$ (irrational) $= t$ (rational). Then $s = t - r$ is rational, contradicting that $s$ is irrational. Hence $p$ is true."
+    },
+    {
+      "id": "ex-14-15",
+      "num": "14.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by direct method that for any real numbers x, y if x = y, then x2 = y2.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Given $x = y$, squaring both sides directly gives $x^2 = y^2$."
+    },
+    {
+      "id": "ex-14-16",
+      "num": "14.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using contrapositive method prove that if $n^2$ is an even integer, then $n$ is also an even integer.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Contrapositive: If $n$ is odd ($n = 2k + 1$), then $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$ is odd. Since the contrapositive is true, the original statement is true."
+    },
+    {
+      "id": "ex-14-17",
+      "num": "14.17",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Which of the following is a statement. (A) x is a real number. (B) Switch off the fan. (C) 6 is a natural number. (D) Let me go.",
+      "options": [],
+      "answer": "(C) $6$ is a natural number.",
+      "answerText": "(C) $6$ is a natural number.",
+      "solution": "(A) is an open sentence; (B) and (D) are imperatives; (C) '$6$ is a natural number' is definitely true, hence a statement. Correct choice: (C)."
+    },
+    {
+      "id": "ex-14-18",
+      "num": "14.18",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is not a statement",
+      "options": [
+        {
+          "key": "a",
+          "text": "Smoking is injurious to health."
+        },
+        {
+          "key": "b",
+          "text": "2 + 2 = 4"
+        },
+        {
+          "key": "c",
+          "text": "2 is the only even prime number."
+        },
+        {
+          "key": "d",
+          "text": "Come here."
+        }
+      ],
+      "answer": "d",
+      "answerText": "Come here.",
+      "solution": "'Come here.' is an imperative command, not a statement. Correct option: (d)."
+    },
+    {
+      "id": "ex-14-19",
+      "num": "14.19",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The connective in the statement “2 + 7 > 9 or 2 + 7 < 9” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "and"
+        },
+        {
+          "key": "b",
+          "text": "or"
+        },
+        {
+          "key": "c",
+          "text": ">"
+        },
+        {
+          "key": "d",
+          "text": "<"
+        }
+      ],
+      "answer": "b",
+      "answerText": "or",
+      "solution": "The two component statements are joined by the logical connective 'or'. Correct option: (b)."
+    },
+    {
+      "id": "ex-14-20",
+      "num": "14.20",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The connective in the statement “Earth revolves round the Sun and Moon is a satellite of earth” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "or"
+        },
+        {
+          "key": "b",
+          "text": "Earth"
+        },
+        {
+          "key": "c",
+          "text": "Sun"
+        },
+        {
+          "key": "d",
+          "text": "and"
+        }
+      ],
+      "answer": "d",
+      "answerText": "and",
+      "solution": "The two statements are joined by 'and'. Correct option: (d)."
+    },
+    {
+      "id": "ex-14-21",
+      "num": "14.21",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The negation of the statement “A circle is an ellipse” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "An ellipse is a circle."
+        },
+        {
+          "key": "b",
+          "text": "An ellipse is not a circle."
+        },
+        {
+          "key": "c",
+          "text": "A circle is not an ellipse."
+        },
+        {
+          "key": "d",
+          "text": "A circle is an ellipse."
+        }
+      ],
+      "answer": "c",
+      "answerText": "A circle is not an ellipse.",
+      "solution": "Negating 'is' gives 'A circle is not an ellipse.' Correct option: (c)."
+    },
+    {
+      "id": "ex-14-22",
+      "num": "14.22",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The negation of the statement “7 is greater than 8” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "7 is equal to 8."
+        },
+        {
+          "key": "b",
+          "text": "7 is not greater than 8."
+        },
+        {
+          "key": "c",
+          "text": "8 is less than 7."
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$7$ is not greater than $8$.",
+      "solution": "The negation of '$7 > 8$' is '$7$ is not greater than $8$'. Correct option: (b)."
+    },
+    {
+      "id": "ex-14-23",
+      "num": "14.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The negation of the statement “72 is divisible by 2 and 3” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "72 is not divisible by 2 or 72 is not divisible by 3."
+        },
+        {
+          "key": "b",
+          "text": "72 is not divisible by 2 and 72 is not divisible by 3."
+        },
+        {
+          "key": "c",
+          "text": "72 is divisible by 2 and 72 is not divisible by 3."
+        },
+        {
+          "key": "d",
+          "text": "72 is not divisible by 2 and 72 is divisible by 3."
+        }
+      ],
+      "answer": "a",
+      "answerText": "$72$ is not divisible by $2$ or $72$ is not divisible by $3$.",
+      "solution": "By De Morgan's law, $\\sim(p \\wedge q) \\equiv \\sim p \\vee \\sim q$. Correct option: (a)."
+    },
+    {
+      "id": "ex-14-24",
+      "num": "14.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The negation of the statement “Plants take in CO2 and give out O2” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "Plants do not take in CO2 and do not give out O2."
+        },
+        {
+          "key": "b",
+          "text": "Plants do not take in CO2 or do not give out O2."
+        },
+        {
+          "key": "c",
+          "text": "Plants take in CO2 and do not give out O2."
+        },
+        {
+          "key": "d",
+          "text": "Plants take in CO2 or do not give out O2."
+        }
+      ],
+      "answer": "b",
+      "answerText": "Plants do not take in $\\text{CO}_2$ or do not give out $\\text{O}_2$.",
+      "solution": "By De Morgan's law, negation of 'and' becomes 'or' with each component negated. Correct option: (b)."
+    },
+    {
+      "id": "ex-14-25",
+      "num": "14.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The negation of the statement “Rajesh or Rajni lived in Bangalore” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "Rajesh did not live in Bangalore or Rajni lives in Bangalore."
+        },
+        {
+          "key": "b",
+          "text": "Rajesh lives in Bangalore and Rajni did not live in Bangalore."
+        },
+        {
+          "key": "c",
+          "text": "Rajesh did not live in Bangalore and Rajni did not live in Bangalore."
+        },
+        {
+          "key": "d",
+          "text": "Rajesh did not live in Bangalore or Rajni did not live in Bangalore."
+        }
+      ],
+      "answer": "c",
+      "answerText": "Rajesh did not live in Bangalore and Rajni did not live in Bangalore.",
+      "solution": "By De Morgan's law, $\\sim(p \\vee q) \\equiv \\sim p \\wedge \\sim q$. Correct option: (c)."
+    },
+    {
+      "id": "ex-14-26",
+      "num": "14.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The negation of the statement “101 is not a multiple of 3” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "101 is a multiple of 3."
+        },
+        {
+          "key": "b",
+          "text": "101 is a multiple of 2."
+        },
+        {
+          "key": "c",
+          "text": "101 is an odd number."
+        },
+        {
+          "key": "d",
+          "text": "101 is an even number."
+        }
+      ],
+      "answer": "a",
+      "answerText": "$101$ is a multiple of $3$.",
+      "solution": "Negating 'is not a multiple of $3$' gives '$101$ is a multiple of $3$'. Correct option: (a)."
+    },
+    {
+      "id": "ex-14-27",
+      "num": "14.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The contrapositive of the statement “If 7 is greater than 5, then 8 is greater than 6” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "If 8 is greater than 6, then 7 is greater than 5."
+        },
+        {
+          "key": "b",
+          "text": "If 8 is not greater than 6, then 7 is greater than 5."
+        },
+        {
+          "key": "c",
+          "text": "If 8 is not greater than 6, then 7 is not greater than 5."
+        },
+        {
+          "key": "d",
+          "text": "If 8 is greater than 6, then 7 is not greater than 5."
+        }
+      ],
+      "answer": "c",
+      "answerText": "If $8$ is not greater than $6$, then $7$ is not greater than $5$.",
+      "solution": "Contrapositive of $p \\to q$ is $\\sim q \\to \\sim p$. Correct option: (c)."
+    },
+    {
+      "id": "ex-14-28",
+      "num": "14.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The converse of the statement “If x > y, then x + a > y + a” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "If x < y, then x + a < y + a."
+        },
+        {
+          "key": "b",
+          "text": "If x + a > y + a, then x > y."
+        },
+        {
+          "key": "c",
+          "text": "If x < y, then x + a > y + a."
+        },
+        {
+          "key": "d",
+          "text": "If x > y, then x + a < y + a."
+        }
+      ],
+      "answer": "b",
+      "answerText": "If $x + a > y + a$, then $x > y$.",
+      "solution": "Converse of $p \\to q$ is $q \\to p$. Correct option: (b)."
+    },
+    {
+      "id": "ex-14-29",
+      "num": "14.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The converse of the statement “If sun is not shining, then sky is filled with clouds” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "If sky is filled with clouds, then the sun is not shining."
+        },
+        {
+          "key": "b",
+          "text": "If sun is shining, then sky is filled with clouds."
+        },
+        {
+          "key": "c",
+          "text": "If sky is clear, then sun is shining."
+        },
+        {
+          "key": "d",
+          "text": "If sun is not shining, then sky is not filled with clouds."
+        }
+      ],
+      "answer": "a",
+      "answerText": "If sky is filled with clouds, then the sun is not shining.",
+      "solution": "Converse swaps hypothesis and conclusion: $q \\to p$. Correct option: (a)."
+    },
+    {
+      "id": "ex-14-30",
+      "num": "14.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The contrapositive of the statement “If p, then q”, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "If q, then p."
+        },
+        {
+          "key": "b",
+          "text": "If p, then ~ q."
+        },
+        {
+          "key": "c",
+          "text": "If ~ q, then ~ p."
+        },
+        {
+          "key": "d",
+          "text": "If ~ p, then ~ q."
+        }
+      ],
+      "answer": "c",
+      "answerText": "If $\\sim q$, then $\\sim p$.",
+      "solution": "By definition, contrapositive of $p \\to q$ is $\\sim q \\to \\sim p$. Correct option: (c).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMTc1IiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHJlY3QgeD0iMjAiIHk9IjIwIiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjQ0IiByeD0iOCIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMTApIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHRleHQgeD0iNzciIHk9IjM5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNzAwIj5Db25kaXRpb25hbDwvdGV4dD4KICA8dGV4dCB4PSI3NyIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiPnAg4oaSIHE8L3RleHQ+CiAgPHJlY3QgeD0iMTc1IiB5PSIyMCIgd2lkdGg9IjExNSIgaGVpZ2h0PSI0NCIgcng9IjgiIGZpbGw9InJnYmEoNjcsNTYsMjAyLDAuMTApIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHRleHQgeD0iMjMyIiB5PSIzOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+Q29udmVyc2U8L3RleHQ+CiAgPHRleHQgeD0iMjMyIiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSI+cSDihpIgcDwvdGV4dD4KICA8cmVjdCB4PSIyMCIgeT0iMTEwIiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjQ0IiByeD0iOCIgZmlsbD0icmdiYSgxODAsODMsOSwwLjA5KSIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDx0ZXh0IHg9Ijc3IiB5PSIxMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNiNDUzMDkiIGZvbnQtd2VpZ2h0PSI3MDAiPkludmVyc2U8L3RleHQ+CiAgPHRleHQgeD0iNzciIHk9IjE0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSI+fnAg4oaSIH5xPC90ZXh0PgogIDxyZWN0IHg9IjE3NSIgeT0iMTEwIiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjQ0IiByeD0iOCIgZmlsbD0icmdiYSgyMSwxMjgsNjEsMC4xMCkiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8dGV4dCB4PSIyMzIiIHk9IjEyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzE1ODAzZCIgZm9udC13ZWlnaHQ9IjcwMCI+Q29udHJhcG9zaXRpdmU8L3RleHQ+CiAgPHRleHQgeD0iMjMyIiB5PSIxNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiPn5xIOKGkiB+cDwvdGV4dD4KICA8bGluZSB4MT0iMTM1IiB5MT0iNjQiIHgyPSIxNzUiIHkyPSIxMTAiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPgogIDxsaW5lIHgxPSIxNzUiIHkxPSI2NCIgeDI9IjEzNSIgeTI9IjExMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgc3Ryb2tlLWRhc2hhcnJheT0iMywyIi8+CiAgPHRleHQgeD0iMTU1IiB5PSI5MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiMxNTgwM2QiIGZvbnQtd2VpZ2h0PSI3MDAiPuKJoTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-14-31",
+      "num": "14.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The statement “If x2 is not even, then x is not even” is converse of the statement",
+      "options": [
+        {
+          "key": "a",
+          "text": "If x2 is odd, then x is even."
+        },
+        {
+          "key": "b",
+          "text": "If x is not even, then x2 is not even."
+        },
+        {
+          "key": "c",
+          "text": "If x is even, then x2 is even."
+        },
+        {
+          "key": "d",
+          "text": "If x is odd, then x2 is even."
+        }
+      ],
+      "answer": "b",
+      "answerText": "If $x$ is not even, then $x^2$ is not even.",
+      "solution": "Swapping hypothesis and conclusion gives 'If $x$ is not even, then $x^2$ is not even'. Correct option: (b)."
+    },
+    {
+      "id": "ex-14-32",
+      "num": "14.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The contrapositive of statement ‘If Chandigarh is capital of Punjab, then Chandigarh is in India’ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "If Chandigarh is not in India, then Chandigarh is not the capital of Punjab."
+        },
+        {
+          "key": "b",
+          "text": "If Chandigarh is in India, then Chandigarh is Capital of Punjab."
+        },
+        {
+          "key": "c",
+          "text": "If Chandigarh is not capital of Punjab, then Chandigarh is not capital of India."
+        },
+        {
+          "key": "d",
+          "text": "If Chandigarh is capital of Punjab, then Chandigarh is not in India."
+        }
+      ],
+      "answer": "a",
+      "answerText": "If Chandigarh is not in India, then Chandigarh is not the capital of Punjab.",
+      "solution": "Contrapositive of $p \\to q$ is $\\sim q \\to \\sim p$. Correct option: (a)."
+    },
+    {
+      "id": "ex-14-33",
+      "num": "14.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is the conditional p → q?",
+      "options": [
+        {
+          "key": "a",
+          "text": "q is sufficient for p."
+        },
+        {
+          "key": "b",
+          "text": "p is necessary for q."
+        },
+        {
+          "key": "c",
+          "text": "p only if q."
+        },
+        {
+          "key": "d",
+          "text": "if q, then p."
+        }
+      ],
+      "answer": "c",
+      "answerText": "$p$ only if $q$.",
+      "solution": "The conditional $p \\to q$ is equivalent to '$p$ only if $q$'. Correct option: (c)."
+    },
+    {
+      "id": "ex-14-34",
+      "num": "14.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The negation of the statement “The product of 3 and 4 is 9” is",
+      "options": [
+        {
+          "key": "a",
+          "text": "It is false that the product of 3 and 4 is 9."
+        },
+        {
+          "key": "b",
+          "text": "The product of 3 and 4 is 12."
+        },
+        {
+          "key": "c",
+          "text": "The product of 3 and 4 is not 12."
+        },
+        {
+          "key": "d",
+          "text": "It is false that the product of 3 and 4 is not 9."
+        }
+      ],
+      "answer": "a",
+      "answerText": "It is false that the product of $3$ and $4$ is $9$.",
+      "solution": "Prefixing 'It is false that' directly negates the statement. Correct option: (a)."
+    },
+    {
+      "id": "ex-14-35",
+      "num": "14.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is not a negation of “A natural number is greater than zero”",
+      "options": [
+        {
+          "key": "a",
+          "text": "A natural number is not greater than zero."
+        },
+        {
+          "key": "b",
+          "text": "It is false that a natural number is greater than zero."
+        },
+        {
+          "key": "c",
+          "text": "It is false that a natural number is not greater than zero."
+        },
+        {
+          "key": "d",
+          "text": "None of the above"
+        }
+      ],
+      "answer": "c",
+      "answerText": "It is false that a natural number is not greater than zero.",
+      "solution": "Double negation returns the original statement, not its negation. Correct option: (c)."
+    },
+    {
+      "id": "ex-14-36",
+      "num": "14.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following statement is a conjunction?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Ram and Shyam are friends."
+        },
+        {
+          "key": "b",
+          "text": "Both Ram and Shyam are tall."
+        },
+        {
+          "key": "c",
+          "text": "Both Ram and Shyam are enemies."
+        },
+        {
+          "key": "d",
+          "text": "None of the above."
+        }
+      ],
+      "answer": "b",
+      "answerText": "Both Ram and Shyam are tall.",
+      "solution": "'Both Ram and Shyam are tall' is the conjunction 'Ram is tall AND Shyam is tall', whereas (a) and (c) describe a mutual relation that cannot be split into two independent statements. Correct option: (b)."
+    },
+    {
+      "id": "ex-14-37",
+      "num": "14.37",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "State whether the following sentences are statements are not: (i) The angles opposite to equal sides of a triangle are equal. (ii) The moon is a satellite of earth. (iii) May God bless you! (iv) Asia is a continent. (v) How are you?",
+      "options": [],
+      "answer": "(i), (ii), (iv) are statements; (iii) and (v) are not statements.",
+      "answerText": "(i), (ii), (iv) are statements; (iii) and (v) are not statements.",
+      "solution": "(i), (ii), (iv) have definite truth values (True), hence are statements. (iii) is an exclamation/wish and (v) is a question, so neither is a statement."
+    }
+  ]
+}

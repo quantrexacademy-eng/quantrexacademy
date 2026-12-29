@@ -1,0 +1,660 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch9-ray-optics-and-optical-instruments",
+  "chapterTitle": "Ray Optics and Optical Instruments",
+  "section": "exemplar",
+  "count": 31,
+  "questions": [
+    {
+      "id": "ex-9-1",
+      "num": "9.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A ray of light incident at an angle θ on a refracting face of a prism emerges from the other face normally. If the angle of the prism is 5° and the prism is made of a material of refractive index 1.5, the angle of incidence is",
+      "options": [
+        {
+          "key": "a",
+          "text": "7.5°"
+        },
+        {
+          "key": "b",
+          "text": "5°"
+        },
+        {
+          "key": "c",
+          "text": "15°"
+        },
+        {
+          "key": "d",
+          "text": "2.5°"
+        }
+      ],
+      "answer": "(a) $7.5^\\circ$",
+      "answerText": "(a) $7.5^\\circ$",
+      "solution": "Since the ray emerges normally from the second face, $r_2 = 0 \\implies r_1 = A = 5^\\circ$.\nFor small angles, Snell's law at the first face gives $\\theta \\approx n r_1 = 1.5 \\times 5^\\circ = 7.5^\\circ$.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-9-2",
+      "num": "9.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A short pulse of white light is incident from air to a glass slab at normal incidence. After travelling through the slab, the first colour to emerge is",
+      "options": [
+        {
+          "key": "a",
+          "text": "blue"
+        },
+        {
+          "key": "b",
+          "text": "green"
+        },
+        {
+          "key": "c",
+          "text": "violet"
+        },
+        {
+          "key": "d",
+          "text": "red."
+        }
+      ],
+      "answer": "(d) red.",
+      "answerText": "(d) red.",
+      "solution": "Speed of light in glass is $v = c/n$. Since red light has the longest wavelength and smallest refractive index $n$, it travels fastest in glass and emerges first.\nHence, the correct option is **(d)**."
+    },
+    {
+      "id": "ex-9-3",
+      "num": "9.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An object approaches a convergent lens from the left of the lens with a uniform speed 5 m/s and stops at the focus. The image",
+      "options": [
+        {
+          "key": "a",
+          "text": "moves away from the lens with an uniform speed 5 m/s"
+        },
+        {
+          "key": "b",
+          "text": "moves away from the lens with an uniform accleration"
+        },
+        {
+          "key": "c",
+          "text": "moves away from the lens with a non-uniform acceleration"
+        },
+        {
+          "key": "d",
+          "text": "moves towards the lens with a non-uniform acceleration"
+        }
+      ],
+      "answer": "(c) moves away from the lens with a non-uniform acceleration.",
+      "answerText": "(c) moves away from the lens with a non-uniform acceleration.",
+      "solution": "From $\\dfrac{1}{v} - \\dfrac{1}{u} = \\dfrac{1}{f}$, differentiating with respect to time gives $v_{\\text{img}} = \\left(\\dfrac{v}{u}\\right)^2 v_{\\text{obj}} = \\left(\\dfrac{f}{u+f}\\right)^2 v_{\\text{obj}}$.\nAs $u$ approaches $-f$, the image moves away from the lens with a rapidly increasing (non-uniform) acceleration.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-9-4",
+      "num": "9.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A passenger in an aeroplane shall",
+      "options": [
+        {
+          "key": "a",
+          "text": "never see a rainbow"
+        },
+        {
+          "key": "b",
+          "text": "may see a primary and a secondary rainbow as concentric circles"
+        },
+        {
+          "key": "c",
+          "text": "may see a primary and a secondary rainbow as concentric arcs"
+        },
+        {
+          "key": "d",
+          "text": "shall never see a secondary rainbow"
+        }
+      ],
+      "answer": "(b) may see a primary and a secondary rainbow as concentric circles.",
+      "answerText": "(b) may see a primary and a secondary rainbow as concentric circles.",
+      "solution": "From an aeroplane at high altitude, the ground does not cut off the lower half of the rainbow cones, so a passenger can see both primary and secondary rainbows as complete concentric circles.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-9-5",
+      "num": "9.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "You are given four sources of light each one providing a light of a single colour – red, blue, green and yellow. Suppose the angle of refraction for a beam of yellow light corresponding to a particular angle of incidence at the interface of two media is 90°. Which of the following statements is correct if the source of yellow light is replaced with that of other lights without changing the angle of incidence?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The beam of red light would undergo total internal reflection"
+        },
+        {
+          "key": "b",
+          "text": "The beam of red light would bend towards normal while it gets refracted through the second medium"
+        },
+        {
+          "key": "c",
+          "text": "The beam of blue light would undergo total internal reflection"
+        },
+        {
+          "key": "d",
+          "text": "The beam of green light would bend away from the normal as it gets refracted through the second medium"
+        }
+      ],
+      "answer": "(c) The beam of blue light would undergo total internal reflection.",
+      "answerText": "(c) The beam of blue light would undergo total internal reflection.",
+      "solution": "Yellow light emerges at $90^\\circ$, so the angle of incidence equals $i_c$ for yellow ($\\sin i_c = 1/n_Y$). Since $n_{\\text{blue}} > n_{\\text{yellow}}$, the critical angle for blue is smaller than for yellow, so blue light undergoes total internal reflection.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-9-6",
+      "num": "9.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The radius of curvature of the curved surface of a plano-convex lens is 20 cm. If the refractive index of the material of the lens be 1.5, it will",
+      "options": [
+        {
+          "key": "a",
+          "text": "act as a convex lens only for the objects that lie on its curved side"
+        },
+        {
+          "key": "b",
+          "text": "act as a concave lens for the objects that lie on its curved side"
+        },
+        {
+          "key": "c",
+          "text": "act as a convex lens irrespective of the side on which the object lies"
+        },
+        {
+          "key": "d",
+          "text": "act as a concave lens irrespective of side on which the object lies"
+        }
+      ],
+      "answer": "(c) act as a convex lens irrespective of the side on which the object lies.",
+      "answerText": "(c) act as a convex lens irrespective of the side on which the object lies.",
+      "solution": "By the lens maker's formula, $\\dfrac{1}{f} = (n - 1)\\left(\\dfrac{1}{R_1} - \\dfrac{1}{R_2}\\right) = (1.5 - 1)\\dfrac{1}{20} = +\\dfrac{1}{40}\\text{ cm}^{-1}$ regardless of whether light enters the curved face ($R_1 = +20, R_2 = \\infty$) or the flat face ($R_1 = \\infty, R_2 = -20$).\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-9-7",
+      "num": "9.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The phenomena involved in the reflection of radiowaves by ionosphere is similar to",
+      "options": [
+        {
+          "key": "a",
+          "text": "reflection of light by a plane mirror"
+        },
+        {
+          "key": "b",
+          "text": "total internal reflection of light in air during a mirage"
+        },
+        {
+          "key": "c",
+          "text": "dispersion of light by water molecules during the formation of a rainbow"
+        },
+        {
+          "key": "d",
+          "text": "scattering of light by the particles of air."
+        }
+      ],
+      "answer": "(b) total internal reflection of light in air during a mirage.",
+      "answerText": "(b) total internal reflection of light in air during a mirage.",
+      "solution": "The refractive index of the ionosphere decreases with height due to free electrons, causing radio waves to bend continuously away from the normal until they undergo total internal reflection—analogous to a mirage.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-9-8",
+      "num": "9.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The direction of ray of light incident on a concave mirror is shown by $PQ$ while directions in which the ray would travel after reflection are shown by four rays marked $1, 2, 3$ and $4$ (Fig. 9.1). Which of the four rays correctly shows the direction of the reflected ray?",
+      "options": [
+        {
+          "label": "a",
+          "text": "1"
+        },
+        {
+          "label": "b",
+          "text": "2"
+        },
+        {
+          "label": "c",
+          "text": "3"
+        },
+        {
+          "label": "d",
+          "text": "4"
+        }
+      ],
+      "answer": "(b) 2",
+      "answerText": "(b) 2",
+      "solution": "Ray $PQ$ is incident parallel to the principal axis of the concave mirror, so after reflection it must pass through the principal focus $F$, which corresponds to ray **2**.\nHence, the correct option is **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDkuMSByYXkgUFEgb24gY29uY2F2ZSBtaXJyb3IiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIxNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiA5LjE6IFJheSBQUSBJbmNpZGVudCBQYXJhbGxlbCB0byBBeGlzIG9uIENvbmNhdmUgTWlycm9yPC90ZXh0PjxsaW5lIHgxPSIyMCIgeTE9IjEzNSIgeDI9IjM4MCIgeTI9IjEzNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWRhc2hhcnJheT0iNSw0Ii8+PHBhdGggZD0iTSAzMTAgNzMgUSAzMzIgMTM1IDMxMCAxOTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjMxNC43IiB5MT0iODEiIHgyPSIzMjEuNyIgeTI9Ijc2IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIzMTguMCIgeTE9IjkzIiB4Mj0iMzI1LjAiIHkyPSI4OCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzIwLjQiIHkxPSIxMDUiIHgyPSIzMjcuNCIgeTI9IjEwMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzIyLjEiIHkxPSIxMTciIHgyPSIzMjkuMSIgeTI9IjExMiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzIyLjkiIHkxPSIxMjkiIHgyPSIzMjkuOSIgeTI9IjEyNCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzIyLjkiIHkxPSIxNDEiIHgyPSIzMjkuOSIgeTI9IjEzNiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzIyLjEiIHkxPSIxNTMiIHgyPSIzMjkuMSIgeTI9IjE0OCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzIwLjQiIHkxPSIxNjUiIHgyPSIzMjcuNCIgeTI9IjE2MCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzE4LjAiIHkxPSIxNzciIHgyPSIzMjUuMCIgeTI9IjE3MiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzE0LjciIHkxPSIxODkiIHgyPSIzMjEuNyIgeTI9IjE4NCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIzMjQiIHk9IjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj5NPC90ZXh0PjxjaXJjbGUgY3g9IjI1MC4wIiBjeT0iMTM1LjAiIHI9IjMiIGZpbGw9IiM0MzM4Y2EiLz48dGV4dCB4PSIyNTAuMCIgeT0iMTUxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzQzMzhjYSI+RjwvdGV4dD48Y2lyY2xlIGN4PSIxODAuMCIgY3k9IjEzNS4wIiByPSIzIiBmaWxsPSIjNDMzOGNhIi8+PHRleHQgeD0iMTgwLjAiIHk9IjE1MS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiM0MzM4Y2EiPkM8L3RleHQ+PGNpcmNsZSBjeD0iMzIwLjAiIGN5PSIxMzUuMCIgcj0iMyIgZmlsbD0iIzFlMjkzYiIvPjx0ZXh0IHg9IjMyMC4wIiB5PSIxNTEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5QPC90ZXh0PjxsaW5lIHgxPSI4MC4wIiB5MT0iOTIuMCIgeDI9IjMxNS4wIiB5Mj0iOTIuMCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjx0ZXh0IHg9IjkwIiB5PSI4NCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+UCDihpIgUTwvdGV4dD48bGluZSB4MT0iMzE1LjAiIHkxPSI5Mi4wIiB4Mj0iMTc1LjAiIHkyPSIxODUuMCIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz48dGV4dCB4PSIxNjUiIHk9IjE5MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+MiAodGhyb3VnaCBGKTwvdGV4dD48bGluZSB4MT0iMzE1LjAiIHkxPSI5Mi4wIiB4Mj0iMTIwLjAiIHkyPSIxNDguMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1hbWJlcikiLz48dGV4dCB4PSIxMTAiIHk9IjE1MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+MTwvdGV4dD48bGluZSB4MT0iMzE1LjAiIHkxPSI5Mi4wIiB4Mj0iMjI1LjAiIHkyPSIxOTUuMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1hbWJlcikiLz48dGV4dCB4PSIyMzUiIHk9IjE5OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+MzwvdGV4dD48bGluZSB4MT0iMzE1LjAiIHkxPSI5Mi4wIiB4Mj0iMjY1LjAiIHkyPSI1MC4wIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiIG1hcmtlci1lbmQ9InVybCgjYXJyLWFtYmVyKSIvPjx0ZXh0IHg9IjI1NSIgeT0iNTIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPjQ8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-9-9",
+      "num": "9.9",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The optical density of turpentine is higher than that of water while its mass density is lower. Fig. 9.2 shows a layer of turpentine floating over water in a container. For which one of the four rays incident on turpentine in Fig. 9.2 is the path shown correct?",
+      "options": [
+        {
+          "label": "a",
+          "text": "1"
+        },
+        {
+          "label": "b",
+          "text": "2"
+        },
+        {
+          "label": "c",
+          "text": "3"
+        },
+        {
+          "label": "d",
+          "text": "4"
+        }
+      ],
+      "answer": "(b) 2",
+      "answerText": "(b) 2",
+      "solution": "Since $n_{\\text{turpentine}} > n_{\\text{water}} > n_{\\text{air}}$, the ray bends **towards** the normal on entering turpentine from air, and bends **away** from the normal on entering water from turpentine. This matches ray **2**.\nHence, the correct option is **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDkuMiBBaXItVHVycGVudGluZS1XYXRlciByZWZyYWN0aW9uIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkZpZy4gOS4yOiBSZWZyYWN0aW9uIFRocm91Z2ggQWlyIOKGkiBUdXJwZW50aW5lIOKGkiBXYXRlcjwvdGV4dD48cmVjdCB4PSI1MCIgeT0iODIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNTIiIGZpbGw9IiNmZWYzYzciIGZpbGwtb3BhY2l0eT0iMC42NSIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjEuMiIvPjxyZWN0IHg9IjUwIiB5PSIxMzQiIHdpZHRoPSIzMDAiIGhlaWdodD0iNjIiIGZpbGw9IiNkYmVhZmUiIGZpbGwtb3BhY2l0eT0iMC41NSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjEuMiIvPjx0ZXh0IHg9IjMzNiIgeT0iNzAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+QWlyIChuID0gMS4wMCk8L3RleHQ+PHRleHQgeD0iMzM2IiB5PSIxMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+VHVycGVudGluZSAobiDiiYggMS40Nyk8L3RleHQ+PHRleHQgeD0iMzM2IiB5PSIxNjgiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+V2F0ZXIgKG4gPSAxLjMzKTwvdGV4dD48bGluZSB4MT0iMTMwLjAiIHkxPSI0Mi4wIiB4Mj0iMTcwLjAiIHkyPSI4Mi4wIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+PGxpbmUgeDE9IjE3MC4wIiB5MT0iODIuMCIgeDI9IjE5Mi4wIiB5Mj0iMTM0LjAiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLWJsdWUpIi8+PGxpbmUgeDE9IjE5Mi4wIiB5MT0iMTM0LjAiIHgyPSIyMjQuMCIgeTI9IjE5Mi4wIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1ncmVlbikiLz48dGV4dCB4PSIxMjIiIHk9IjU0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5SYXkgMjwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMWUyOTNiIj5CZW5kcyB0b3dhcmRzIG5vcm1hbCAoQWly4oaSVHVycGVudGluZSksIHRoZW4gYXdheSAoVHVycGVudGluZeKGkldhdGVyKTwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-9-10",
+      "num": "9.10",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A car is moving with at a constant speed of 60 km h–1 on a straight road. Looking at the rear view mirror, the driver finds that the car following him is at a distance of 100 m and is approaching with a speed of 5 km h –1. In order to keep track of the car in the rear, the driver begins to glance alternatively at the rear and side mirror of his car after every 2 s till the other car overtakes. If the two cars were maintaining their speeds, which of the following statement (s) is/are correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The speed of the car in the rear is 65 km h –1"
+        },
+        {
+          "key": "b",
+          "text": "In the side mirror the car in the rear would appear to approach with a speed of 5 km h–1 to the driver of the leading car"
+        },
+        {
+          "key": "c",
+          "text": "In the rear view mirror the speed of the approaching car would appear to decrease as the distance between the cars decreases"
+        },
+        {
+          "key": "d",
+          "text": "In the side mirror, the speed of the approaching car would appear to increase as the distance between the cars decreases."
+        }
+      ],
+      "answer": "(d) In the side mirror, the speed of the approaching car would appear to increase as the distance between the cars decreases.",
+      "answerText": "(d) In the side mirror, the speed of the approaching car would appear to increase as the distance between the cars decreases.",
+      "solution": "A rear-view side mirror is convex. Differentiating $\\dfrac{1}{v} + \\dfrac{1}{u} = \\dfrac{1}{f}$ gives $v_{\\text{img}} = -\\left(\\dfrac{f}{u - f}\\right)^2 v_{\\text{obj}}$. As $|u|$ decreases, $|v_{\\text{img}}|$ increases.\nHence, the correct option is **(d)**."
+    },
+    {
+      "id": "ex-9-11",
+      "num": "9.11",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "There are certain materials developed in laboratories which have a negative refractive index (Fig. 9.3). A ray incident from air (medium 1) into such a medium (medium 2) shall follow a path given by:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Refracted ray on the same side of the normal as the incident ray"
+        },
+        {
+          "label": "b",
+          "text": "Refracted ray on the opposite side of the normal"
+        },
+        {
+          "label": "c",
+          "text": "Ray passes undeviated"
+        },
+        {
+          "label": "d",
+          "text": "Ray reflects back into air"
+        }
+      ],
+      "answer": "(a) Refracted ray on the same side of the normal as the incident ray",
+      "answerText": "(a) Refracted ray on the same side of the normal as the incident ray",
+      "solution": "By Snell's law, $\\dfrac{\\sin i}{\\sin r} = n < 0 \\implies r$ is negative, meaning the refracted ray lies on the **same side of the normal** as the incident ray.\nHence, the correct option is **(a)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDkuMyBuZWdhdGl2ZSByZWZyYWN0aXZlIGluZGV4IHJlZnJhY3Rpb24iPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIxMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiA5LjM6IFJlZnJhY3Rpb24gaW50byBOZWdhdGl2ZSBSZWZyYWN0aXZlIEluZGV4IE1lZGl1bSAobiAmbHQ7IDApPC90ZXh0PjxyZWN0IHg9IjUwIiB5PSIxMTUiIHdpZHRoPSIzMDAiIGhlaWdodD0iODIiIGZpbGw9IiNmM2U4ZmYiIGZpbGwtb3BhY2l0eT0iMC41NSIgc3Ryb2tlPSIjN2UyMmNlIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxsaW5lIHgxPSI1MCIgeTE9IjExNSIgeDI9IjM1MCIgeTI9IjExNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAwIiB5MT0iNDUiIHgyPSIyMDAiIHkyPSIxOTUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PGxpbmUgeDE9IjEyNS4wIiB5MT0iNTUuMCIgeDI9IjIwMC4wIiB5Mj0iMTE1LjAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXJlZCkiLz48bGluZSB4MT0iMjAwLjAiIHkxPSIxMTUuMCIgeDI9IjE0NS4wIiB5Mj0iMTg1LjAiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLWJsdWUpIi8+PHRleHQgeD0iMTcyIiB5PSI4MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+aTwvdGV4dD48dGV4dCB4PSIxNzYiIHk9IjE1NiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+ciAoc2FtZSBzaWRlKTwvdGV4dD48dGV4dCB4PSIzMzUiIHk9Ijc1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMxZTI5M2IiPkFpciAobl8xID0gKzEpPC90ZXh0Pjx0ZXh0IHg9IjMzNSIgeT0iMTc1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM3ZTIyY2UiPk1lZGl1bSAyIChuXzIgJmx0OyAwKTwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-9-12",
+      "num": "9.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider an extended object immersed in water contained in a plane trough. When seen from close to the edge of the trough the object looks distorted because",
+      "options": [
+        {
+          "key": "a",
+          "text": "the apparent depth of the points close to the edge are nearer the surface of the water compared to the points away from the edge"
+        },
+        {
+          "key": "b",
+          "text": "the angle subtended by the image of the object at the eye is smaller than the actual angle subtended by the object in air"
+        },
+        {
+          "key": "c",
+          "text": "some of the points of the object far away from the edge may not be visible because of total internal reflection"
+        },
+        {
+          "key": "d",
+          "text": "water in a trough acts as a lens and magnifies the object. A B"
+        }
+      ],
+      "answer": "(a), (b), (c)",
+      "answerText": "(a), (b), (c)",
+      "solution": "For an extended object immersed in water and viewed obliquely near the edge:\n- Points closer to the edge are viewed at larger angles, so their apparent depth differs from points further away — **(a)**.\n- The angle subtended by the image at the eye is smaller than the actual angle subtended by the object in air — **(b)**.\n- Rays from points far away may exceed the critical angle and suffer total internal reflection, making them invisible — **(c)**.\nHence, the correct options are **(a), (b), and (c)**."
+    },
+    {
+      "id": "ex-9-13",
+      "num": "9.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A rectangular block of glass $ABCD$ has a refractive index $1.6$. A pin is placed midway on the face $AB$ (Fig. 9.4). When observed from the face $AD$, the pin shall:",
+      "options": [
+        {
+          "label": "a",
+          "text": "appear to be near $A$"
+        },
+        {
+          "label": "b",
+          "text": "appear to be near $D$"
+        },
+        {
+          "label": "c",
+          "text": "appear to be at the centre of $AD$"
+        },
+        {
+          "label": "d",
+          "text": "not be seen at all."
+        }
+      ],
+      "answer": "(d) not be seen at all.",
+      "answerText": "(d) not be seen at all.",
+      "solution": "Critical angle for glass ($n = 1.6$): $\\sin i_c = \\dfrac{1}{1.6} = 0.625 \\implies i_c \\approx 38.7^\\circ$.\nRays from the pin at the midpoint of $AB$ entering glass can refract at most up to $r_{\\max} = i_c = 38.7^\\circ$, so they strike the perpendicular face $AD$ at angle $90^\\circ - r \\ge 51.3^\\circ > i_c$. Hence all such rays undergo total internal reflection and the pin **cannot be seen at all** from $AD$.\nHence, the correct option is **(d)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDkuNCByZWN0YW5ndWxhciBnbGFzcyBibG9jayBUSVIiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIxNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiA5LjQ6IFJlY3Rhbmd1bGFyIEdsYXNzIEJsb2NrIEFCQ0QgKG4gPSAxLjYsIGlfYyA9IDM4LjfCsCk8L3RleHQ+PHJlY3QgeD0iMTEwIiB5PSI1NSIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIxMjAiIGZpbGw9IiNkYmVhZmUiIGZpbGwtb3BhY2l0eT0iMC40NSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMDAiIHk9IjU4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5BPC90ZXh0Pjx0ZXh0IHg9IjI5OCIgeT0iNTgiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkI8L3RleHQ+PHRleHQgeD0iMjk4IiB5PSIxODIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkM8L3RleHQ+PHRleHQgeD0iMTAwIiB5PSIxODIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkQ8L3RleHQ+PGNpcmNsZSBjeD0iMjAwLjAiIGN5PSI1NS4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMjAwLjAiIHk9IjQ1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+UGluIFA8L3RleHQ+PGxpbmUgeDE9IjIwMC4wIiB5MT0iNTUuMCIgeDI9IjExMC4wIiB5Mj0iMTE1LjAiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLWFtYmVyKSIvPjxsaW5lIHgxPSIxMTAuMCIgeTE9IjExNS4wIiB4Mj0iMjAwLjAiIHkyPSIxNzUuMCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjx0ZXh0IHg9IjIwMCIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMxZTI5M2IiPkFsbCByYXlzIHJlYWNoaW5nIGZhY2UgQUQgaGF2ZSBhbmdsZSBvZiBpbmNpZGVuY2UgJmd0OyAzOC43wrAg4oaSIFRJUiE8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-9-14",
+      "num": "9.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Between the primary and secondary rainbows, there is a dark band known as Alexandar’s dark band. This is because",
+      "options": [
+        {
+          "key": "a",
+          "text": "light scattered into this region interfere destructively"
+        },
+        {
+          "key": "b",
+          "text": "there is no light scattered into this region."
+        },
+        {
+          "key": "c",
+          "text": "light is absorbed in this region"
+        },
+        {
+          "key": "d",
+          "text": "angle made at the eye by the scattered rays with respect to the incident light of the sun lies between approximately 42° and 50°"
+        }
+      ],
+      "answer": "(a) and (d)",
+      "answerText": "(a) and (d)",
+      "solution": "Between the primary rainbow ($40^\\circ\\text{--}42^\\circ$) and the secondary rainbow ($50^\\circ\\text{--}53^\\circ$), no rays of minimum deviation emerge from raindrops, and scattered light into this region interferes destructively, producing Alexander's dark band.\nHence, the correct options are **(a) and (d)**."
+    },
+    {
+      "id": "ex-9-15",
+      "num": "9.15",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A magnifying glass is used, as the object to be viewed can be brought closer to the eye than the normal near point. This results in",
+      "options": [
+        {
+          "key": "a",
+          "text": "a larger angle to be subtended by the object at the eye and hence viewed in greater detail"
+        },
+        {
+          "key": "b",
+          "text": "the formation of a virtual erect image"
+        },
+        {
+          "key": "c",
+          "text": "increase in the field of view"
+        },
+        {
+          "key": "d",
+          "text": "infinite magnification at the near point"
+        }
+      ],
+      "answer": "(a) and (b)",
+      "answerText": "(a) and (b)",
+      "solution": "Bringing the object closer than the normal near point using a magnifying glass allows a **larger angle to be subtended at the eye** while forming a **virtual, erect image** at or beyond $25\\text{ cm}$.\nHence, the correct options are **(a) and (b)**."
+    },
+    {
+      "id": "ex-9-16",
+      "num": "9.16",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "An astronomical refractive telescope has an objective of focal length 20m and an eyepiece of focal length 2cm.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The length of the telescope tube is 20.02m"
+        },
+        {
+          "key": "b",
+          "text": "The magnification is 1000"
+        },
+        {
+          "key": "c",
+          "text": "The image formed is inverted"
+        },
+        {
+          "key": "d",
+          "text": "An objective of a larger aperture will increase the brightness and reduce chromatic aberration of the image"
+        }
+      ],
+      "answer": "(a), (b), (c)",
+      "answerText": "(a), (b), (c)",
+      "solution": "Given $f_o = 20\\text{ m}$ and $f_e = 2\\text{ cm} = 0.02\\text{ m}$:\n- Tube length $L = f_o + f_e = 20.02\\text{ m}$ — **(a)**.\n- Magnifying power $M = \\dfrac{f_o}{f_e} = \\dfrac{20}{0.02} = 1000$ — **(b)**.\n- Final image in an astronomical refracting telescope is inverted — **(c)**.\n(A larger aperture increases brightness and resolving power, not chromatic aberration.)"
+    },
+    {
+      "id": "ex-9-17",
+      "num": "9.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Will the focal length of a lens for red light be more, same or less than that for blue light?",
+      "options": [],
+      "answer": "More for red light than for blue light ($f_R > f_B$).",
+      "answerText": "More for red light than for blue light ($f_R > f_B$).",
+      "solution": "From the lens maker's formula, $\\dfrac{1}{f} = (n - 1)\\left(\\dfrac{1}{R_1} - \\dfrac{1}{R_2}\\right)$.\nSince $\\lambda_R > \\lambda_B$, the refractive index satisfies $n_R < n_B$. Therefore, $\\dfrac{1}{f_R} < \\dfrac{1}{f_B}$, which gives $f_R > f_B$."
+    },
+    {
+      "id": "ex-9-18",
+      "num": "9.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The near vision of an average person is 25cm. To view an object with an angular magnification of 10, what should be the power of the microscope?",
+      "options": [],
+      "answer": "$P = 40\\text{ D}$ (relaxed eye) or $36\\text{ D}$ (near point).",
+      "answerText": "$P = 40\\text{ D}$ (relaxed eye) or $36\\text{ D}$ (near point).",
+      "solution": "For a simple microscope with relaxed eye, $M = \\dfrac{D}{f} \\implies 10 = \\dfrac{0.25\\text{ m}}{f} \\implies f = 0.025\\text{ m}$.\nPower of the lens: $P = \\dfrac{1}{f} = \\dfrac{1}{0.025} = 40\\text{ D}$.\n(If focused at the near point, $M = 1 + D/f = 10 \\implies f = 0.25/9\\text{ m} \\implies P = 36\\text{ D}$.)"
+    },
+    {
+      "id": "ex-9-19",
+      "num": "9.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An unsymmetrical double convex thin lens forms the image of a point object on its axis. Will the position of the image change if the lens is reversed?",
+      "options": [],
+      "answer": "No, the image position does not change.",
+      "answerText": "No, the image position does not change.",
+      "solution": "For a thin lens, $\\dfrac{1}{f} = (n - 1)\\left(\\dfrac{1}{R_1} - \\dfrac{1}{R_2}\\right)$. Reversing the lens interchanges $R_1 \\to -R_2$ and $R_2 \\to -R_1$, leaving $\\dfrac{1}{R_1} - \\dfrac{1}{R_2}$ and hence $f$ unchanged. Thus the image position does **not** change."
+    },
+    {
+      "id": "ex-9-20",
+      "num": "9.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Three immiscible liquids of densities d1 > d2 > d3 and refractive indices µ1 > µ2 > µ3 are put in a beaker. The height of each liquid h column is . A dot is made at the bottom of the beaker. For near normal vision, find the apparent depth of the dot.",
+      "options": [],
+      "answer": "$h_{\\text{app}} = \\dfrac{h}{3}\\left(\\dfrac{1}{\\mu_1} + \\dfrac{1}{\\mu_2} + \\dfrac{1}{\\mu_3}\\right)$",
+      "answerText": "$h_{\\text{app}} = \\dfrac{h}{3}\\left(\\dfrac{1}{\\mu_1} + \\dfrac{1}{\\mu_2} + \\dfrac{1}{\\mu_3}\\right)$",
+      "solution": "For near-normal vision, the apparent depth of an object beneath multiple immiscible plane layers is the sum of the apparent depths of each layer:\n$$h_{\\text{app}} = \\dfrac{h/3}{\\mu_1} + \\dfrac{h/3}{\\mu_2} + \\dfrac{h/3}{\\mu_3} = \\dfrac{h}{3}\\left(\\dfrac{1}{\\mu_1} + \\dfrac{1}{\\mu_2} + \\dfrac{1}{\\mu_3}\\right)$$"
+    },
+    {
+      "id": "ex-9-21",
+      "num": "9.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "For a glass prism ($\\mu = \\sqrt{3}$), the angle of minimum deviation is equal to the angle of the prism. Find the angle of the prism.",
+      "options": [],
+      "answer": "$A = 60^\\circ$",
+      "answerText": "$A = 60^\\circ$",
+      "solution": "Using $\\mu = \\dfrac{\\sin[(A + D_m)/2]}{\\sin(A/2)}$ with $D_m = A$ and $\\mu = \\sqrt{3}$:\n$$\\sqrt{3} = \\dfrac{\\sin A}{\\sin(A/2)} = \\dfrac{2\\sin(A/2)\\cos(A/2)}{\\sin(A/2)} = 2\\cos\\left(\\dfrac{A}{2}\\right)$$\n$$\\cos\\left(\\dfrac{A}{2}\\right) = \\dfrac{\\sqrt{3}}{2} \\implies \\dfrac{A}{2} = 30^\\circ \\implies A = 60^\\circ$$"
+    },
+    {
+      "id": "ex-9-22",
+      "num": "9.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A short object of length L is placed along the principal axis of a concave mirror away from focus. The object distance is u. If the mirror has a focal length f, what will be the length of the image? You may take L <<|v - f|.  a O a M",
+      "options": [],
+      "answer": "$L' = L\\left(\\dfrac{f}{u - f}\\right)^2$",
+      "answerText": "$L' = L\\left(\\dfrac{f}{u - f}\\right)^2$",
+      "solution": "Differentiating the mirror equation $\\dfrac{1}{v} + \\dfrac{1}{u} = \\dfrac{1}{f}$:\n$$-\\dfrac{dv}{v^2} - \\dfrac{du}{u^2} = 0 \\implies |dv| = \\left(\\dfrac{v}{u}\\right)^2 |du|$$\nSince $\\dfrac{v}{u} = \\dfrac{f}{u - f}$ and $|du| = L$, the length of the image is:\n$$L' = L\\left(\\dfrac{f}{u - f}\\right)^2$$"
+    },
+    {
+      "id": "ex-9-23",
+      "num": "9.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A circular disc of radius $R$ is placed co-axially and horizontally inside an opaque hemispherical bowl of radius $a$ (Fig. 9.5). The far edge of the disc is just visible when viewed from the edge of the bowl. The bowl is filled with transparent liquid of refractive index $\\mu$ and the near edge of the disc becomes just visible. How far below the top of the bowl is the disc placed?",
+      "options": [],
+      "answer": "$d = \\dfrac{\\mu(a^2 - R^2)}{\\sqrt{(a + R)^2 - \\mu^2(a - R)^2}}$",
+      "answerText": "$d = \\dfrac{\\mu(a^2 - R^2)}{\\sqrt{(a + R)^2 - \\mu^2(a - R)^2}}$",
+      "solution": "Let the disc lie at depth $d$ below the rim. Before filling liquid, the ray from the far edge reaches the rim at angle $i$ to the vertical:\n$$\\sin i = \\dfrac{a + R}{\\sqrt{d^2 + (a + R)^2}}$$\nAfter filling with liquid of refractive index $\\mu$, the ray from the near edge refracts at the rim along the same viewing direction ($i$), with angle of incidence $r$ inside the liquid:\n$$\\sin r = \\dfrac{a - R}{\\sqrt{d^2 + (a - R)^2}}$$\nBy Snell's law, $\\sin i = \\mu \\sin r$:\n$$\\dfrac{(a + R)^2}{d^2 + (a + R)^2} = \\dfrac{\\mu^2(a - R)^2}{d^2 + (a - R)^2}$$\nSolving for $d^2$ gives:\n$$d^2\\left[(a + R)^2 - \\mu^2(a - R)^2\\right] = (\\mu^2 - 1)(a^2 - R^2)^2 \\implies d = \\dfrac{(a^2 - R^2)\\sqrt{\\mu^2 - 1}}{\\sqrt{(a + R)^2 - \\mu^2(a - R)^2}}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE1IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxNSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDkuNSBoZW1pc3BoZXJpY2FsIGJvd2wgYW5kIGRpc2MiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIxMyIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiA5LjU6IERpc2Mgb2YgUmFkaXVzIFIgaW4gSGVtaXNwaGVyaWNhbCBCb3dsIG9mIFJhZGl1cyBhPC90ZXh0PjxwYXRoIGQ9Ik0gOTAgOTUgQSAxMTAgMTEwIDAgMCAwIDMxMCA5NSIgZmlsbD0iI2RiZWFmZSIgZmlsbC1vcGFjaXR5PSIwLjQ1IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSI5MCIgeTE9Ijk1IiB4Mj0iMzEwIiB5Mj0iOTUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iMTUwIiB5MT0iMTg1IiB4Mj0iMjUwIiB5Mj0iMTg1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iNCIvPjx0ZXh0IHg9IjIwMCIgeT0iMjAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkRpc2MgKHJhZGl1cyBSKTwvdGV4dD48bGluZSB4MT0iMjUwLjAiIHkxPSIxODUuMCIgeDI9IjkwLjAiIHkyPSI5NS4wIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1hbWJlcikiLz48bGluZSB4MT0iMTUwLjAiIHkxPSIxODUuMCIgeDI9IjE3NS4wIiB5Mj0iOTUuMCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMTc1LjAiIHkxPSI5NS4wIiB4Mj0iOTAuMCIgeTI9Ijk1LjAiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PHRleHQgeD0iODAiIHk9Ijg4IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkV5ZTwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-9-24",
+      "num": "9.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A thin convex lens of focal length 25 cm is cut into two pieces 0.5 cm above the principal axis. The top part is placed at (0,0) and an object placed at (–50 cm, 0). Find the coordinates of the image.",
+      "options": [],
+      "answer": "$(50\\text{ cm}, -1\\text{ cm})$",
+      "answerText": "$(50\\text{ cm}, -1\\text{ cm})$",
+      "solution": "The optical centre of the original lens lies at $(0, -0.5\\text{ cm})$ because the top piece was cut $0.5\\text{ cm}$ above the principal axis and placed at $(0, 0)$.\n\nThus, relative to the original principal axis, the object at $(-50\\text{ cm}, 0)$ has:\n- $u = -50\\text{ cm} = -2f$ (since $f = 25\\text{ cm}$),\n- height $h = +0.5\\text{ cm}$ above the original principal axis.\n\nHence the image forms at $v = +50\\text{ cm}$ with $m = -1$, i.e., $0.5\\text{ cm}$ below the original principal axis: $y = -0.5 - 0.5 = -1.0\\text{ cm}$.\nCoordinates of the image: $(50\\text{ cm}, -1\\text{ cm})$."
+    },
+    {
+      "id": "ex-9-25",
+      "num": "9.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In many experimental set-ups the source and screen are fixed at a distance say D and the lens is movable. Show that there are two positions for the lens for which an image is formed on the screen. Find the distance between these points and the ratio of the image sizes for these two points.",
+      "options": [],
+      "answer": "$d = \\sqrt{D(D - 4f)}$; ratio of image sizes $= \\left(\\dfrac{D + d}{D - d}\\right)^2$.",
+      "answerText": "$d = \\sqrt{D(D - 4f)}$; ratio of image sizes $= \\left(\\dfrac{D + d}{D - d}\\right)^2$.",
+      "solution": "For object-screen distance $D$, substituting $v = D - u$ into $\\dfrac{1}{v} + \\dfrac{1}{u} = \\dfrac{1}{f}$ yields $u^2 - Du + Df = 0$, with two real roots when $D > 4f$:\n$$u_{1,2} = \\dfrac{D \\pm \\sqrt{D^2 - 4Df}}{2}$$\nThe separation between the two lens positions is $d = u_1 - u_2 = \\sqrt{D(D - 4f)}$.\n\nFor the two positions, the magnifications are $m_1 = \\dfrac{D + d}{D - d}$ and $m_2 = \\dfrac{D - d}{D + d}$.\nHence the ratio of the two image sizes is:\n$$\\dfrac{h_1}{h_2} = \\dfrac{m_1}{m_2} = \\left(\\dfrac{D + d}{D - d}\\right)^2$$"
+    },
+    {
+      "id": "ex-9-26",
+      "num": "9.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A jar of height h is filled with a transparent liquid of refractive index µ (Fig. 9.6). At the centre of the jar on the bottom surface is a dot. Find the minimum diameter of a disc, such that when placed on the top surface symmetrically about the centre, the dot is invisible. d h i i O Fig. 9.6",
+      "options": [],
+      "answer": "$d = \\dfrac{2h}{\\sqrt{\\mu^2 - 1}}$",
+      "answerText": "$d = \\dfrac{2h}{\\sqrt{\\mu^2 - 1}}$",
+      "solution": "The dot becomes invisible from above if the opaque disc blocks all rays emerging within the critical cone of semi-vertical angle $i_c$, where $\\sin i_c = \\dfrac{1}{\\mu}$.\n\nThe minimum radius of the disc is $r = h \\tan i_c = \\dfrac{h}{\\sqrt{\\mu^2 - 1}}$.\nTherefore, the minimum diameter is:\n$$d = 2r = \\dfrac{2h}{\\sqrt{\\mu^2 - 1}}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE1IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxNSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDkuNiBvcGFxdWUgZGlzYyBvbiBqYXIiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIxMyIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiA5LjY6IE1pbmltdW0gT3BhcXVlIERpc2MgRGlhbWV0ZXIgZCA9IDJoIC8g4oiaKM68wrIgLSAxKTwvdGV4dD48cmVjdCB4PSI5MCIgeT0iNzAiIHdpZHRoPSIyMjAiIGhlaWdodD0iMTIwIiBmaWxsPSIjZGJlYWZlIiBmaWxsLW9wYWNpdHk9IjAuNDUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMTM4IiB5MT0iNzAiIHgyPSIyNjIiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSIyMDAiIHk9IjU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5PcGFxdWUgRGlzYyAoZGlhbWV0ZXIgZCk8L3RleHQ+PGNpcmNsZSBjeD0iMjAwLjAiIGN5PSIxOTAuMCIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjIwMC4wIiB5PSIyMDUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjZGMyNjI2Ij5Eb3QgTzwvdGV4dD48bGluZSB4MT0iMjAwLjAiIHkxPSIxOTAuMCIgeDI9IjEzOC4wIiB5Mj0iNzAuMCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjxsaW5lIHgxPSIyMDAuMCIgeTE9IjE5MC4wIiB4Mj0iMjYyLjAiIHkyPSI3MC4wIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+PGxpbmUgeDE9IjIwMCIgeTE9IjcwIiB4Mj0iMjAwIiB5Mj0iMTkwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPjx0ZXh0IHg9IjIxMCIgeT0iMTM4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5oPC90ZXh0Pjx0ZXh0IHg9IjE3OCIgeT0iMTE4IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPmlfYzwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-9-27",
+      "num": "9.27",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A myopic adult has a far point at 0.1 m. His power of accomodation is 4 diopters. (i) What power lenses are required to see distant objects? (ii) What is his near point without glasses? (iii) What is his near point with glasses? (Take the image distance from the lens of the eye to the retina to be 2 cm.)",
+      "options": [],
+      "answer": "(i) $-10\\text{ D}$; (ii) $\\dfrac{1}{14}\\text{ m} \\approx 7.1\\text{ cm}$; (iii) $25\\text{ cm}$.",
+      "answerText": "(i) $-10\\text{ D}$; (ii) $\\dfrac{1}{14}\\text{ m} \\approx 7.1\\text{ cm}$; (iii) $25\\text{ cm}$.",
+      "solution": "Given: far point $= 0.1\\text{ m}$, eye-to-retina distance $= 0.02\\text{ m}$, power of accommodation $= 4\\text{ D}$.\n\n(i) To see distant objects ($u = -\\infty$) clearly at the far point ($v = -0.1\\text{ m}$), the corrective lens focal length is $f = -0.1\\text{ m}$, so:\n$$P = \\dfrac{1}{-0.1} = -10\\text{ D}$$\n\n(ii) Relaxed eye power: $P_f = \\dfrac{1}{0.1} + \\dfrac{1}{0.02} = 10 + 50 = 60\\text{ D}$.\nMaximum accommodated power without glasses: $P_{\\max} = 60 + 4 = 64\\text{ D}$.\nNear point $d_n$ satisfies $\\dfrac{1}{d_n} + \\dfrac{1}{0.02} = 64 \\implies \\dfrac{1}{d_n} = 14 \\implies d_n = \\dfrac{1}{14}\\text{ m} \\approx 7.14\\text{ cm}$.\n\n(iii) With $-10\\text{ D}$ glasses, maximum power is $64 - 10 = 54\\text{ D}$:\n$$\\dfrac{1}{d'_n} + 50 = 54 \\implies d'_n = \\dfrac{1}{4}\\text{ m} = 25\\text{ cm}$$"
+    },
+    {
+      "id": "ex-9-28",
+      "num": "9.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that for a material with refractive index $\\mu \\ge \\sqrt{2}$, light incident at any angle shall be guided along a length perpendicular to the incident face.",
+      "options": [],
+      "answer": "Proof using Snell's law and TIR condition $\\mu \\ge \\sqrt{2}$.",
+      "answerText": "Proof using Snell's law and TIR condition $\\mu \\ge \\sqrt{2}$.",
+      "solution": "Let a ray enter the front face at angle of incidence $i$ and refract at angle $r$, so $\\sin r = \\dfrac{\\sin i}{\\mu}$.\n\nIt strikes the perpendicular side face at angle $\\phi = 90^\\circ - r$. For total internal reflection to occur at the side face:\n$$\\sin\\phi \\ge \\dfrac{1}{\\mu} \\implies \\cos r \\ge \\dfrac{1}{\\mu} \\implies \\sqrt{1 - \\dfrac{\\sin^2 i}{\\mu^2}} \\ge \\dfrac{1}{\\mu}$$\nSquaring both sides gives $\\mu^2 - \\sin^2 i \\ge 1 \\implies \\mu^2 \\ge 1 + \\sin^2 i$.\n\nSince the maximum value of $\\sin^2 i$ is $1$ (at $i = 90^\\circ$), all incident rays are guided provided $\\mu^2 \\ge 2$, i.e., $\\mu \\ge \\sqrt{2}$."
+    },
+    {
+      "id": "ex-9-29",
+      "num": "9.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The mixture a pure liquid and a solution in a long vertical column (i.e, horizontal dimensions << vertical dimensions) produces diffusion of solute particles and hence a refractive index gradient along the vertical dimension. A ray of light entering the column at right angles to the vertical is deviated from its original path. Find the deviation in travelling a horizontal distance d << h, the height of the column.",
+      "options": [],
+      "answer": "$\\Delta\\theta = \\dfrac{d}{\\mu}\\left(-\\dfrac{d\\mu}{dy}\\right)$",
+      "answerText": "$\\Delta\\theta = \\dfrac{d}{\\mu}\\left(-\\dfrac{d\\mu}{dy}\\right)$",
+      "solution": "Consider a thin horizontal slice of thickness $dx$ where the ray enters at angle $\\theta$ to the vertical ($y$-axis) and the refractive index varies with $y$.\n\nOver horizontal travel $dx$, the wavefront advances by $\\dfrac{c\\,dt}{\\mu(y)}$ at height $y$ and $\\dfrac{c\\,dt}{\\mu(y + dy)}$ at height $y + dy$. The angular bending of the ray per unit horizontal distance is:\n$$\\dfrac{d\\theta}{dx} = -\\dfrac{1}{\\mu}\\dfrac{d\\mu}{dy}$$\n\nFor a column of small width $d$, integrating across $x \\in [0, d]$ gives the total deviation:\n$$\\Delta\\theta = -\\dfrac{d}{\\mu}\\left(\\dfrac{d\\mu}{dy}\\right)$$"
+    },
+    {
+      "id": "ex-9-30",
+      "num": "9.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If light passes near a massive object, the gravitational interaction causes a bending of the ray. This can be thought of as happening due to a change in the effective refrative index of the medium given by n(r) = 1 + 2 GM/rc2 where r is the distance of the point of consideration from the centre of the mass of the massive body, G is the universal gravitational constant, M the mass of the body and c the speed of light in vacuum. Considering a spherical object find the deviation of the ray from the original path as it grazes the object. y",
+      "options": [],
+      "answer": "$\\Delta\\theta = \\dfrac{4GM}{R c^2}$",
+      "answerText": "$\\Delta\\theta = \\dfrac{4GM}{R c^2}$",
+      "solution": "Given $n(r) = 1 + \\dfrac{2GM}{rc^2}$ with $n \\approx 1$, the bending rate of a ray travelling nearly along the $x$-axis at impact parameter $R$ ($r = \\sqrt{x^2 + R^2}$) is:\n$$\\dfrac{d\\theta}{dx} = -\\dfrac{1}{n}\\dfrac{\\partial n}{\\partial y}\\bigg|_{y=R} \\approx \\dfrac{2GM}{c^2}\\cdot\\dfrac{R}{(x^2 + R^2)^{3/2}}$$\n\nIntegrating from $x = -\\infty$ to $+\\infty$ (using $\\int_{-\\infty}^{\\infty} \\dfrac{dx}{(x^2 + R^2)^{3/2}} = \\dfrac{2}{R^2}$):\n$$\\Delta\\theta = \\dfrac{2GMR}{c^2}\\cdot\\dfrac{2}{R^2} = \\dfrac{4GM}{Rc^2}$$"
+    },
+    {
+      "id": "ex-9-31",
+      "num": "9.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An infinitely long cylinder of radius $R$ is made of an unusual exotic material with refractive index $-1$ (Fig. 9.7). The cylinder is placed between two planes whose normals are along the $y$ direction. The center of the cylinder $O$ lies along the $y$-axis. A narrow laser beam is directed along the $y$ direction from the lower plate at a horizontal distance $x$ from the diameter. Find the range of $x$ such that light emitted from the lower plane does not reach the upper plane.",
+      "options": [],
+      "answer": "$\\dfrac{R\\sqrt{2 - \\sqrt{2}}}{2} \\le x \\le \\dfrac{R\\sqrt{2 + \\sqrt{2}}}{2}$ (i.e., $R\\sin\\dfrac{\\pi}{8} \\le x \\le R\\sin\\dfrac{3\\pi}{8}$).",
+      "answerText": "$\\dfrac{R\\sqrt{2 - \\sqrt{2}}}{2} \\le x \\le \\dfrac{R\\sqrt{2 + \\sqrt{2}}}{2}$ (i.e., $R\\sin\\dfrac{\\pi}{8} \\le x \\le R\\sin\\dfrac{3\\pi}{8}$).",
+      "solution": "At the entry point on the cylinder, $\\sin\\theta_i = \\dfrac{x}{R}$. Because $n = -1$, Snell's law gives $\\theta_r = -\\theta_i$ (the ray bends to the same side of the normal, deviating by $2\\theta_i$).\n\nBy symmetry, at the exit point on the cylinder the ray deviates by another $2\\theta_i$ in the same sense, so the total deviation from the $+y$ direction is $\\delta = 4\\theta_i$.\n\nThe emerging ray fails to reach the upper plate if its $y$-component is directed downwards, i.e., $\\dfrac{\\pi}{2} \\le 4\\theta_i \\le \\dfrac{3\\pi}{2}$, which gives:\n$$\\dfrac{\\pi}{8} \\le \\theta_i \\le \\dfrac{3\\pi}{8} \\implies R\\sin\\dfrac{\\pi}{8} \\le x \\le R\\sin\\dfrac{3\\pi}{8}$$\nNumerically, $0.383R \\le x \\le 0.924R$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDkuNyBjeWxpbmRlciBvZiByZWZyYWN0aXZlIGluZGV4IC0xIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkZpZy4gOS43OiBDeWxpbmRlciBvZiBFeG90aWMgTWF0ZXJpYWwgKG4gPSAtMSkgQmV0d2VlbiBUd28gUGxhdGVzPC90ZXh0PjxsaW5lIHgxPSI2MCIgeTE9IjQ1IiB4Mj0iMzQwIiB5Mj0iNDUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjYwIiB5MT0iMTk1IiB4Mj0iMzQwIiB5Mj0iMTk1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjIwMCIgY3k9IjEyMCIgcj0iNTUiIGZpbGw9IiNmM2U4ZmYiIGZpbGwtb3BhY2l0eT0iMC41NSIgc3Ryb2tlPSIjN2UyMmNlIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIyMDAuMCIgY3k9IjEyMC4wIiByPSIzIiBmaWxsPSIjN2UyMmNlIi8+PHRleHQgeD0iMjAwLjAiIHk9IjEzNC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiM3ZTIyY2UiPk8gKFIpPC90ZXh0PjxsaW5lIHgxPSIyMzUuMCIgeTE9IjE5NS4wIiB4Mj0iMjM1LjAiIHkyPSIxNjIuMCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjxsaW5lIHgxPSIyMzUuMCIgeTE9IjE2Mi4wIiB4Mj0iMjUwLjAiIHkyPSI5Ni4wIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1ibHVlKSIvPjxsaW5lIHgxPSIyNTAuMCIgeTE9Ijk2LjAiIHgyPSIzMjUuMCIgeTI9IjEyMC4wIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+PHRleHQgeD0iMjE4IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+eDwvdGV4dD48dGV4dCB4PSIzMzAiIHk9IjQwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMWUyOTNiIj5VcHBlciBwbGF0ZTwvdGV4dD48dGV4dCB4PSIzMzAiIHk9IjIxMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzFlMjkzYiI+TG93ZXIgcGxhdGUgKHRvdGFsIGRldmlhdGlvbiA9IDTOuF9pKTwvdGV4dD48L2c+PC9zdmc+"
+    }
+  ]
+}

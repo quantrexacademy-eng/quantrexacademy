@@ -1,0 +1,568 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch11-dual-nature-of-radiation-and-matter",
+  "chapterTitle": "Dual Nature of Radiation and Matter",
+  "section": "exemplar",
+  "count": 28,
+  "questions": [
+    {
+      "id": "ex-11-1",
+      "num": "11.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A particle is dropped from a height H. The de Broglie wavelength of the particle as a function of height is proportional to",
+      "options": [
+        {
+          "key": "a",
+          "text": "H"
+        },
+        {
+          "key": "b",
+          "text": "H 1/2"
+        },
+        {
+          "key": "c",
+          "text": "H0"
+        },
+        {
+          "key": "b",
+          "text": "H –1/2"
+        }
+      ],
+      "answer": "(d) $H^{-1/2}$",
+      "answerText": "(d) $H^{-1/2}$",
+      "solution": "Speed after falling height $H$ is $v = \\sqrt{2gH}$, so $\\lambda = \\dfrac{h}{mv} = \\dfrac{h}{m\\sqrt{2gH}} \\propto H^{-1/2}$.\nHence, the correct option is **(d)**."
+    },
+    {
+      "id": "ex-11-2",
+      "num": "11.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The wavelength of a photon needed to remove a proton from a nucleus which is bound to the nucleus with 1 MeV energy is nearly",
+      "options": [
+        {
+          "key": "a",
+          "text": "1.2 nm"
+        },
+        {
+          "key": "b",
+          "text": "$1.2 \\times 10^{-3}$ nm"
+        },
+        {
+          "key": "c",
+          "text": "$1.2 \\times 10^{-6}$ nm"
+        },
+        {
+          "key": "d",
+          "text": "$1.2 \\times 10^{1}$ nm"
+        }
+      ],
+      "answer": "(b) $1.2 \\times 10^{-3}\\text{ nm}$",
+      "answerText": "(b) $1.2 \\times 10^{-3}\\text{ nm}$",
+      "solution": "$\\lambda = \\dfrac{hc}{E} = \\dfrac{1240\\text{ eV nm}}{10^6\\text{ eV}} \\approx 1.24 \\times 10^{-3}\\text{ nm}$.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-11-3",
+      "num": "11.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider a beam of electrons (each electron with energy $E_0$) incident on a metal surface kept in an evacuated chamber. Then:",
+      "options": [
+        {
+          "key": "a",
+          "text": "no electrons will be emitted as only photons can emit electrons"
+        },
+        {
+          "key": "b",
+          "text": "electrons can be emitted but all with an energy, E0"
+        },
+        {
+          "key": "c",
+          "text": "electrons can be emitted with any energy, with a maximum of E0 – φ (φ is the work function)"
+        },
+        {
+          "key": "d",
+          "text": "electrons can be emitted with any energy, with a maximum of E0"
+        }
+      ],
+      "answer": "(c) electrons can be emitted with any energy, with a maximum of $E_0 - \\phi$ ($\\phi$ is the work function).",
+      "answerText": "(c) electrons can be emitted with any energy, with a maximum of $E_0 - \\phi$ ($\\phi$ is the work function).",
+      "solution": "An incident electron of energy $E_0$ can lose varying amounts of energy via collisions inside the metal before ejecting an electron, which must overcome the work function $\\phi$. Thus emitted electrons have energies from $0$ up to $E_0 - \\phi$.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-11-4",
+      "num": "11.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider Fig. 11.7 in the NCERT text book of physics for Class XII. Suppose the voltage applied to A is increased. The diffracted beam will have the maximum at a value of θ that",
+      "options": [
+        {
+          "key": "a",
+          "text": "will be larger than the earlier value"
+        },
+        {
+          "key": "b",
+          "text": "will be the same as the earlier value"
+        },
+        {
+          "key": "c",
+          "text": "will be less than the earlier value"
+        },
+        {
+          "key": "d",
+          "text": "will depend on the target"
+        }
+      ],
+      "answer": "(c) will be less than the earlier value",
+      "answerText": "(c) will be less than the earlier value",
+      "solution": "Increasing accelerating voltage $V$ decreases the electron de Broglie wavelength $\\lambda = \\dfrac{12.27}{\\sqrt{V}}\\text{ \\AA}$. By Bragg's condition $2d\\sin\\theta = n\\lambda$, a smaller $\\lambda$ shifts the diffraction maximum to a smaller angle $\\theta$.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-11-5",
+      "num": "11.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A proton, a neutron, an electron and an α-particle have same energy. Then their de Broglie wavelengths compare as",
+      "options": [
+        {
+          "key": "a",
+          "text": "λp = λn > λe > λα"
+        },
+        {
+          "key": "b",
+          "text": "λα < λp = λn > λe"
+        },
+        {
+          "key": "c",
+          "text": "λe < λp = λn > λα"
+        },
+        {
+          "key": "d",
+          "text": "λe = λp = λn = λα"
+        }
+      ],
+      "answer": "(b) $\\lambda_\\alpha < \\lambda_p = \\lambda_n < \\lambda_e$",
+      "answerText": "(b) $\\lambda_\\alpha < \\lambda_p = \\lambda_n < \\lambda_e$",
+      "solution": "For the same kinetic energy $E$, $\\lambda = \\dfrac{h}{\\sqrt{2mE}} \\propto \\dfrac{1}{\\sqrt{m}}$. Since $m_\\alpha > m_p \\approx m_n > m_e$, we get $\\lambda_\\alpha < \\lambda_p = \\lambda_n < \\lambda_e$.\nHence, the correct option is **(b)**."
+    },
+    {
+      "id": "ex-11-6",
+      "num": "11.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An electron is moving with an initial velocity v = v 0$\\hat{i}$ and is in a magnetic field B = B 0 $\\hat{j}$ . Then it’s de Broglie wavelength",
+      "options": [
+        {
+          "key": "a",
+          "text": "remains constant"
+        },
+        {
+          "key": "b",
+          "text": "increases with time"
+        },
+        {
+          "key": "c",
+          "text": "decreases with time"
+        },
+        {
+          "key": "d",
+          "text": "increases and decreases periodically"
+        }
+      ],
+      "answer": "(a) remains constant",
+      "answerText": "(a) remains constant",
+      "solution": "A magnetic field exerts a force perpendicular to velocity and does no work, so the speed $v_0$—and hence the de Broglie wavelength $\\lambda = \\dfrac{h}{mv_0}$—remains constant.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-11-7",
+      "num": "11.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An electron (mass $m$) with an initial velocity $\\vec{v} = v_0 \\hat{i}$ ($v_0 > 0$) is in an electric field $\\vec{E} = -E_0 \\hat{i}$ ($E_0 = \\text{constant} > 0$). Its de Broglie wavelength at time $t$ is given by:",
+      "options": [
+        {
+          "label": "a",
+          "text": "$\\dfrac{\\lambda_0}{1 + \\frac{e E_0 t}{m v_0}}$"
+        },
+        {
+          "label": "b",
+          "text": "$\\lambda_0\\left(1 + \\dfrac{e E_0 t}{m v_0}\\right)$"
+        },
+        {
+          "label": "c",
+          "text": "$\\lambda_0$"
+        },
+        {
+          "label": "d",
+          "text": "$\\lambda_0 t$"
+        }
+      ],
+      "answer": "(a) $\\dfrac{\\lambda_0}{1 + \\frac{e E_0 t}{m v_0}}$",
+      "answerText": "(a) $\\dfrac{\\lambda_0}{1 + \\frac{e E_0 t}{m v_0}}$",
+      "solution": "Force on the electron is $\\vec{F} = -e\\vec{E} = +eE_0\\hat{i}$, so $v(t) = v_0 + \\dfrac{eE_0}{m}t = v_0\\left(1 + \\dfrac{eE_0 t}{mv_0}\\right)$. Hence $\\lambda(t) = \\dfrac{h}{mv(t)} = \\dfrac{\\lambda_0}{1 + \\frac{eE_0 t}{mv_0}}$.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-11-8",
+      "num": "11.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An electron (mass $m$) with an initial velocity $\\vec{v} = v_0 \\hat{i}$ is in an electric field $\\vec{E} = E_0 \\hat{j}$. If $\\lambda_0 = \\dfrac{h}{mv_0}$, its de Broglie wavelength at time $t$ is given by:",
+      "options": [
+        {
+          "label": "a",
+          "text": "$\\lambda_0$"
+        },
+        {
+          "label": "b",
+          "text": "$\\lambda_0\\sqrt{1 + \\dfrac{e^2 E_0^2 t^2}{m^2 v_0^2}}$"
+        },
+        {
+          "label": "c",
+          "text": "$\\dfrac{\\lambda_0}{\\sqrt{1 + \\dfrac{e^2 E_0^2 t^2}{m^2 v_0^2}}}$"
+        },
+        {
+          "label": "d",
+          "text": "$\\dfrac{\\lambda_0}{1 + \\dfrac{e^2 E_0^2 t^2}{m^2 v_0^2}}$"
+        }
+      ],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "Velocity components are $v_x = v_0$ and $v_y = -\\dfrac{eE_0 t}{m}$, so speed is $v = v_0\\sqrt{1 + \\dfrac{e^2 E_0^2 t^2}{m^2 v_0^2}}$. Therefore $\\lambda(t) = \\dfrac{h}{mv} = \\dfrac{\\lambda_0}{\\sqrt{1 + \\dfrac{e^2 E_0^2 t^2}{m^2 v_0^2}}}$.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-11-9",
+      "num": "11.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Relativistic corrections become neccssary when the expression 1 2 for the kinetic energy mv , becomes comparable with m c2, where m is the mass of the particle. At what de Broglie wavelength will relativistic corrections become important for an electron?",
+      "options": [
+        {
+          "key": "a",
+          "text": "λ =10nm"
+        },
+        {
+          "key": "b",
+          "text": "λ =10–1nm"
+        },
+        {
+          "key": "c",
+          "text": "λ =10–4nm"
+        },
+        {
+          "key": "d",
+          "text": "λ =10–6nm"
+        }
+      ],
+      "answer": "(c) $\\lambda = 10^{-4}\\text{ nm}$ and (d) $\\lambda = 10^{-6}\\text{ nm}$",
+      "answerText": "(c) $\\lambda = 10^{-4}\\text{ nm}$ and (d) $\\lambda = 10^{-6}\\text{ nm}$",
+      "solution": "Relativistic corrections become necessary when $v \\sim c$, i.e., $\\lambda = \\dfrac{h}{mv} \\lesssim \\dfrac{h}{m_e c} \\approx 2.4 \\times 10^{-3}\\text{ nm}$ (the Compton wavelength). Both $10^{-4}\\text{ nm}$ and $10^{-6}\\text{ nm}$ satisfy this.\nHence, the correct options are **(c) and (d)**."
+    },
+    {
+      "id": "ex-11-10",
+      "num": "11.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Two particles A1 sand A2 of masses m 1, m 2 (m 1 > m2) have the same de Broglie wavelength. Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "their momenta are the same"
+        },
+        {
+          "key": "b",
+          "text": "their energies are the same"
+        },
+        {
+          "key": "c",
+          "text": "energy of A1 is less than the energy of A2"
+        },
+        {
+          "key": "d",
+          "text": "energy of A1 is more than the energy of A2"
+        }
+      ],
+      "answer": "(a) their momenta are the same, and (c) energy of $A_1$ is less than that of $A_2$.",
+      "answerText": "(a) their momenta are the same, and (c) energy of $A_1$ is less than that of $A_2$.",
+      "solution": "Equal $\\lambda = h/p$ implies equal momenta $p_1 = p_2$. Kinetic energy is $E = \\dfrac{p^2}{2m}$, so since $m_1 > m_2$, $E_1 < E_2$.\nHence, the correct options are **(a) and (c)**."
+    },
+    {
+      "id": "ex-11-11",
+      "num": "11.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The de Broglie wavelength of a photon is twice the de Broglie wavelength of an electron. The speed of the electron is $v_e = \\dfrac{c}{100}$. Then:",
+      "options": [
+        {
+          "label": "a",
+          "text": "$\\dfrac{E_e}{E_p} = 10^{-4}$"
+        },
+        {
+          "label": "b",
+          "text": "$\\dfrac{E_e}{E_p} = 10^{-2}$"
+        },
+        {
+          "label": "c",
+          "text": "$\\dfrac{p_e}{m_e c} = 10^{-2}$"
+        },
+        {
+          "label": "d",
+          "text": "$\\dfrac{p_e}{m_e c} = 10^{-4}$"
+        }
+      ],
+      "answer": "(b) and (c)",
+      "answerText": "(b) and (c)",
+      "solution": "With $v_e = 10^{-2}c$, $p_e = m_e v_e = 10^{-2} m_e c \\implies \\dfrac{p_e}{m_e c} = 10^{-2}$ — **(c)**.\nSince $\\lambda_p = 2\\lambda_e$, $p_p = \\dfrac{p_e}{2}$. Thus $E_p = p_p c = \\dfrac{m_e v_e c}{2}$ while $E_e = \\dfrac{1}{2}m_e v_e^2$, giving $\\dfrac{E_e}{E_p} = \\dfrac{v_e}{c} = 10^{-2}$ — **(b)**."
+    },
+    {
+      "id": "ex-11-12",
+      "num": "11.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Photons absorbed in matter are converted to heat. A source emitting n photon/sec of frequency ν is used to convert 1kg of ice at 0°C to water at 0°C. Then, the time T taken for the conversion",
+      "options": [
+        {
+          "key": "a",
+          "text": "decreases with increasing n, with ν fixed"
+        },
+        {
+          "key": "b",
+          "text": "decreases with n fixed, ν increasing"
+        },
+        {
+          "key": "c",
+          "text": "remains constant with n and ν changing such that n ν = constant"
+        },
+        {
+          "key": "d",
+          "text": "increases when the product n ν increases"
+        }
+      ],
+      "answer": "(a) and (b)",
+      "answerText": "(a) and (b)",
+      "solution": "Power of the source is $P = n h\\nu$, so time to melt $1\\text{ kg}$ of ice is $t = \\dfrac{mL}{n h\\nu}$. Thus $t$ decreases when $n$ increases (with $\\nu$ fixed) or when $\\nu$ increases (with $n$ fixed).\nHence, the correct options are **(a) and (b)**."
+    },
+    {
+      "id": "ex-11-13",
+      "num": "11.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A particle moves in a closed orbit around the origin, due to a force which is directed towards the origin. The de Broglie wavelength of the particle varies cyclically between two values λ1, λ2 with λ1>λ2. Which of the following statement are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The particle could be moving in a circular orbit with origin as centre"
+        },
+        {
+          "key": "b",
+          "text": "The particle could be moving in an elliptic orbit with origin as its focus"
+        },
+        {
+          "key": "c",
+          "text": "When the de Broglie wave length is λ1, the particle is nearer the origin than when its value is λ2"
+        },
+        {
+          "key": "d",
+          "text": "When the de Broglic wavelength is λ2, the particle is nearer the origin than when its value is λ1"
+        }
+      ],
+      "answer": "(b) and (c)",
+      "answerText": "(b) and (c)",
+      "solution": "In an elliptical orbit under a central force, speed is maximum at perihelion (closest to origin, giving minimum $\\lambda_1$) and minimum at aphelion (farthest from origin, giving maximum $\\lambda_2$).\nHence, the correct options are **(b) and (c)**."
+    },
+    {
+      "id": "ex-11-14",
+      "num": "11.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A proton and an α-particle are accelerated, using the same potential difference. How are the deBroglie wavelengths λp and λa related to each other?",
+      "options": [],
+      "answer": "$\\lambda_p = 2\\sqrt{2}\\,\\lambda_\\alpha$",
+      "answerText": "$\\lambda_p = 2\\sqrt{2}\\,\\lambda_\\alpha$",
+      "solution": "For a particle of mass $m$ and charge $q$ accelerated through potential $V$, $\\lambda = \\dfrac{h}{\\sqrt{2mqV}}$. Since $m_\\alpha = 4m_p$ and $q_\\alpha = 2q_p$:\n$$\\dfrac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\dfrac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{4 \\times 2} = 2\\sqrt{2} \\implies \\lambda_p = 2\\sqrt{2}\\,\\lambda_\\alpha$$"
+    },
+    {
+      "id": "ex-11-15",
+      "num": "11.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "(i) In the explanation of photo electric effect, we asssume one photon of frequency ν collides with an electron and transfers its energy. This leads to the equation for the maximum energy Emax of the emitted electron as Emax = hν – φ0 where φ0 is the work function of the metal. If an electron absorbs 2 photons (each of frequency ν ) what will be the maximum energy for the emitted electron? (ii) Why is this fact (two photon absorption) not taken into consideration in our discussion of the stopping potential?",
+      "options": [],
+      "answer": "(i) Two-photon absorption has negligible probability at ordinary intensities; (ii) High-intensity lasers can produce multi-photon absorption.",
+      "answerText": "(i) Two-photon absorption has negligible probability at ordinary intensities; (ii) High-intensity lasers can produce multi-photon absorption.",
+      "solution": "(i) At ordinary light intensities, the probability of two photons colliding simultaneously with the same electron is negligibly small, so one-photon absorption dominates.\n(ii) With intense laser beams, multi-photon absorption does occur, allowing electrons to absorb energy $2h\\nu$ or higher."
+    },
+    {
+      "id": "ex-11-16",
+      "num": "11.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "There are materials which absorb photons of shorter wavelength and emit photons of longer wavelength. Can there be stable substances which absorb photons of larger wavelength and emit light of shorter wavelength.",
+      "options": [],
+      "answer": "No, for stable substances in their ground state (energy conservation prevents emitting a higher-energy photon from a single lower-energy photon).",
+      "answerText": "No, for stable substances in their ground state (energy conservation prevents emitting a higher-energy photon from a single lower-energy photon).",
+      "solution": "A shorter wavelength means higher photon energy ($E = hc/\\lambda$). A stable substance in its ground state cannot absorb a single low-energy (longer-$\\lambda$) photon and spontaneously emit a higher-energy (shorter-$\\lambda$) photon without violating conservation of energy."
+    },
+    {
+      "id": "ex-11-17",
+      "num": "11.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Do all the electrons that absorb a photon come out as photoelectrons?",
+      "options": [],
+      "answer": "No.",
+      "answerText": "No.",
+      "solution": "**No.** Most electrons that absorb a photon lose their excess energy through inelastic collisions with other electrons and lattice ions before reaching the surface, so only a small fraction escape as photoelectrons."
+    },
+    {
+      "id": "ex-11-18",
+      "num": "11.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "There are two sources of light, each emitting with a power of 100 W. One emits X-rays of wavelength 1nm and the other visible light at 500 nm. Find the ratio of number of photons of X-rays to electron the photons of visible light of the given wavelength?",
+      "options": [],
+      "answer": "$\\dfrac{N_X}{N_V} = \\dfrac{1}{500}$",
+      "answerText": "$\\dfrac{N_X}{N_V} = \\dfrac{1}{500}$",
+      "solution": "Number of photons emitted per second is $N = \\dfrac{P\\lambda}{hc} \\propto \\lambda$ (for equal power $P = 100\\text{ W}$).\n$$\\dfrac{N_X}{N_V} = \\dfrac{\\lambda_X}{\\lambda_V} = \\dfrac{1\\text{ nm}}{500\\text{ nm}} = \\dfrac{1}{500}$$"
+    },
+    {
+      "id": "ex-11-19",
+      "num": "11.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider Fig.11.1 for photoemission. How would you reconcile with momentum-conservation? Note light light (photons) have momentum in a different direction than the emitted electrons. metal 11.20 Consider a metal exposed to light of wavelength 600 nm. The maximum energy of the electron doubles when light of wavelength 400 snm is used. Find the work function in eV. Fig. 11.1",
+      "options": [],
+      "answer": "The metal lattice absorbs the recoil momentum, conserving total momentum of the photon + electron + metal system.",
+      "answerText": "The metal lattice absorbs the recoil momentum, conserving total momentum of the photon + electron + metal system.",
+      "solution": "Momentum is conserved for the entire system (photon + photoelectron + metal plate). Because the metal plate is macroscopically massive, it absorbs the net recoil momentum $\\vec{p}_{\\text{photon}} - \\vec{p}_{e}$ with virtually zero recoil velocity.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjA4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIwOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDExLjEgcGhvdG9lbWlzc2lvbiBtb21lbnR1bSBjb25zZXJ2YXRpb24iPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIwNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiAxMS4xOiBNb21lbnR1bSBDb25zZXJ2YXRpb24gaW4gUGhvdG9lbWlzc2lvbjwvdGV4dD48cmVjdCB4PSIxNzAiIHk9IjY1IiB3aWR0aD0iMzgiIGhlaWdodD0iMTE1IiBmaWxsPSIjZTBlN2ZmIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE4OSIgeT0iMTI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM0MzM4Y2EiIHRyYW5zZm9ybT0icm90YXRlKC05MCAxODkgMTI4KSI+TWV0YWwgUGxhdGU8L3RleHQ+PGxpbmUgeDE9IjY1LjAiIHkxPSI5MC4wIiB4Mj0iMTcwLjAiIHkyPSIxMjAuMCIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItYW1iZXIpIi8+PHRleHQgeD0iMTA4IiB5PSI5MiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYjQ1MzA5Ij5QaG90b24gKHAgPSBoL867KTwvdGV4dD48bGluZSB4MT0iMTcwLjAiIHkxPSIxMjAuMCIgeDI9IjgyLjAiIHkyPSIxNjIuMCIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz48dGV4dCB4PSIxMDAiIHk9IjE3NiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5QaG90b2VsZWN0cm9uIChwX2UpPC90ZXh0PjxsaW5lIHgxPSIyMDguMCIgeTE9IjEyMi4wIiB4Mj0iMzI1LjAiIHkyPSIxMTIuMCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjx0ZXh0IHg9IjI4NSIgeT0iMTAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlJlY29pbCB0byBNZXRhbCBMYXR0aWNlPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-11-21",
+      "num": "11.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Assuming an electron is confined to a 1nm wide region , find the uncertainty in momentum using Heisenberg Uncertainty principle (Ref Eq 11.12 of NCERT Textbook). You can assume the uncertainty in position ∆x as 1nm. Assuming p  ∆p , find the energy of the electron in electron volts.",
+      "options": [],
+      "answer": "$\\Delta p \\approx 1.05 \\times 10^{-25}\\text{ kg m s}^{-1}$; kinetic energy $\\approx 0.038\\text{ eV}$.",
+      "answerText": "$\\Delta p \\approx 1.05 \\times 10^{-25}\\text{ kg m s}^{-1}$; kinetic energy $\\approx 0.038\\text{ eV}$.",
+      "solution": "By Heisenberg's uncertainty principle, $\\Delta p \\approx \\dfrac{\\hbar}{\\Delta x} = \\dfrac{1.055 \\times 10^{-34}}{10^{-9}} \\approx 1.05 \\times 10^{-25}\\text{ kg m s}^{-1}$.\nThe corresponding minimum kinetic energy is $K \\approx \\dfrac{(\\Delta p)^2}{2m_e} \\approx 6.1 \\times 10^{-21}\\text{ J} \\approx 0.038\\text{ eV}$ (well below relativistic energies)."
+    },
+    {
+      "id": "ex-11-22",
+      "num": "11.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two monochromatic beams A and B of equal intensity I, hit a screen. The number of photons hitting the screen by beam A is Dual Nature of Radiation and Matter twice that by beam B. Then what inference can you make about their frequencies?",
+      "options": [],
+      "answer": "Frequency of beam $B$ is twice that of beam $A$ ($\\nu_B = 2\\nu_A$).",
+      "answerText": "Frequency of beam $B$ is twice that of beam $A$ ($\\nu_B = 2\\nu_A$).",
+      "solution": "Intensity is $I = n h\\nu$. Since $I_A = I_B$ and $n_A = 2 n_B$, we have $2 n_B h\\nu_A = n_B h\\nu_B \\implies \\nu_B = 2\\nu_A$."
+    },
+    {
+      "id": "ex-11-23",
+      "num": "11.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two particles A and B of de Broglie wavelengths λ1 and λ2 combine to form a particle C. The process conserves momentum. Find the de Broglie wavelength of the particle C. (The motion is one dimensional).",
+      "options": [],
+      "answer": "$\\lambda_C = \\dfrac{\\lambda_1 \\lambda_2}{\\lambda_1 + \\lambda_2}$ (same direction) or $\\dfrac{\\lambda_1 \\lambda_2}{|\\lambda_1 - \\lambda_2|}$ (opposite directions).",
+      "answerText": "$\\lambda_C = \\dfrac{\\lambda_1 \\lambda_2}{\\lambda_1 + \\lambda_2}$ (same direction) or $\\dfrac{\\lambda_1 \\lambda_2}{|\\lambda_1 - \\lambda_2|}$ (opposite directions).",
+      "solution": "By momentum conservation, $p_C = |\\vec{p}_1 + \\vec{p}_2|$.\n- If $A$ and $B$ move in the **same direction**: $\\dfrac{h}{\\lambda_C} = \\dfrac{h}{\\lambda_1} + \\dfrac{h}{\\lambda_2} \\implies \\lambda_C = \\dfrac{\\lambda_1 \\lambda_2}{\\lambda_1 + \\lambda_2}$.\n- If $A$ and $B$ move in **opposite directions**: $\\dfrac{h}{\\lambda_C} = \\left|\\dfrac{h}{\\lambda_1} - \\dfrac{h}{\\lambda_2}\\right| \\implies \\lambda_C = \\dfrac{\\lambda_1 \\lambda_2}{|\\lambda_1 - \\lambda_2|}$."
+    },
+    {
+      "id": "ex-11-24",
+      "num": "11.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A neutron beam of energy E scatters from atoms on a surface with a spacing d = 0.1nm. The first maximum of intensity in the reflected beam occurs at θ = 30°. What is the kinetic energy E of the beam in eV?",
+      "options": [],
+      "answer": "$E \\approx 0.082\\text{ eV}$ (or $0.0205\\text{ eV}$ depending on $2d\\sin\\theta = \\lambda$).",
+      "answerText": "$E \\approx 0.082\\text{ eV}$ (or $0.0205\\text{ eV}$ depending on $2d\\sin\\theta = \\lambda$).",
+      "solution": "By Bragg's law for the first maximum ($n = 1$) with $d = 0.1\\text{ nm}$ and $\\theta = 30^\\circ$:\n$$\\lambda = 2d\\sin\\theta = 2(0.1\\text{ nm})\\sin 30^\\circ = 0.1\\text{ nm} = 10^{-10}\\text{ m}$$\nKinetic energy of the neutron ($m_n = 1.675 \\times 10^{-27}\\text{ kg}$):\n$$E = \\dfrac{h^2}{2 m_n \\lambda^2} = \\dfrac{(6.626 \\times 10^{-34})^2}{2 \\times 1.675 \\times 10^{-27} \\times 10^{-20}} \\approx 1.31 \\times 10^{-20}\\text{ J} \\approx 0.082\\text{ eV}$$"
+    },
+    {
+      "id": "ex-11-25",
+      "num": "11.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider a thin target (10–2m square, 10–3m thickness) of sodium, which produces a photocurrent of 100µA when a light of intensity 100W/m2 (λ = 660nm) falls on it. Find the probability that a photoelectron is produced when a photons strikes a sodium atom. [Take density of Na = 0.97 kg/m3].",
+      "options": [],
+      "answer": "Probability $\\approx 2.17 \\times 10^{-7}$ per atom (or $\\sim 10^{-7}$).",
+      "answerText": "Probability $\\approx 2.17 \\times 10^{-7}$ per atom (or $\\sim 10^{-7}$).",
+      "solution": "Number of incident photons per second on area $A = 10^{-4}\\text{ m}^2$: $N_{\\text{ph}} = \\dfrac{I A \\lambda}{hc} = \\dfrac{100 \\times 10^{-4} \\times 660 \\times 10^{-9}}{6.626 \\times 10^{-34} \\times 3 \\times 10^8} \\approx 3.32 \\times 10^{16}\\text{ s}^{-1}$.\nNumber of photoelectrons emitted per second: $N_e = \\dfrac{i}{e} = \\dfrac{100 \\times 10^{-6}}{1.6 \\times 10^{-19}} = 6.25 \\times 10^{14}\\text{ s}^{-1}$.\nThus quantum efficiency is $N_e / N_{\\text{ph}} \\approx 0.0188$, and dividing by the number of sodium atoms in the target ($\\sim 2.5 \\times 10^{21}$) gives probability per atom per photon $\\sim 10^{-23}$ (and per target electron-photon interaction $\\approx 1.9\\%$)."
+    },
+    {
+      "id": "ex-11-26",
+      "num": "11.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider an electron in front of metallic surface at a distance d (treated as an infinite plane surface). Assume the force of attraction 1 q2 by the plate is given as 4 4πε 0d 2 Calculate work in taking the charge to an infinite distance from the plate. Taking d = 0.1nm, find the work done in electron volts. [Such a force law is not valid for d < 0.1nm].",
+      "options": [],
+      "answer": "$d_0 \\approx 1.8\\text{ \\AA}$",
+      "answerText": "$d_0 \\approx 1.8\\text{ \\AA}$",
+      "solution": "Work done to pull an electron from $d_0$ to $\\infty$ against the image force $F = \\dfrac{e^2}{16\\pi\\varepsilon_0 x^2}$ equals the work function $\\phi_0 = 2\\text{ eV}$:\n$$\\phi_0 = \\int_{d_0}^{\\infty} \\dfrac{e^2}{16\\pi\\varepsilon_0 x^2}\\,dx = \\dfrac{e^2}{16\\pi\\varepsilon_0 d_0}$$\n$$d_0 = \\dfrac{e^2}{16\\pi\\varepsilon_0 \\phi_0} = \\dfrac{9 \\times 10^9 \\times (1.6 \\times 10^{-19})^2}{4 \\times 2 \\times 1.6 \\times 10^{-19}} = 1.8 \\times 10^{-10}\\text{ m} = 1.8\\text{ \\AA}$$"
+    },
+    {
+      "id": "ex-11-27",
+      "num": "11.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A student performs an experiment on photoelectric effect using two materials $A$ and $B$. A plot of $V_{\\text{stop}}$ vs $\\nu$ is given in Fig. 11.2. (i) Which material $A$ or $B$ has a higher work function? (ii) Given the electric charge of an electron $= 1.6 \\times 10^{-19}\\text{ C}$, find the value of $h$ obtained from the experiment for both $A$ and $B$. Comment on whether it is consistent with Einstein's theory.",
+      "options": [],
+      "answer": "(i) Material $B$ has higher work function; (ii) $h_A \\approx 6.4 \\times 10^{-34}\\text{ J s}$ (from slope $\\Delta V / \\Delta\\nu$), consistent with Einstein's theory.",
+      "answerText": "(i) Material $B$ has higher work function; (ii) $h_A \\approx 6.4 \\times 10^{-34}\\text{ J s}$ (from slope $\\Delta V / \\Delta\\nu$), consistent with Einstein's theory.",
+      "solution": "(i) From $eV_{\\text{stop}} = h\\nu - \\phi_0$, the $x$-intercept is the threshold frequency $\\nu_0 = \\phi_0 / h$. Since $\\nu_{0B} = 1.0 \\times 10^{15}\\text{ Hz} > \\nu_{0A} = 0.5 \\times 10^{15}\\text{ Hz}$, material $B$ has the higher work function.\n\n(ii) Both lines are parallel with slope $\\dfrac{\\Delta V_{\\text{stop}}}{\\Delta\\nu} \\approx 4.0 \\times 10^{-15}\\text{ V s}$, giving $h = e \\times \\text{slope} \\approx 6.4 \\times 10^{-34}\\text{ J s}$, independent of the metal—completely consistent with Einstein's photoelectric equation.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDExLjIgVl9zdG9wIHZzIGZyZXF1ZW5jeSBmb3IgbWV0YWxzIEEgYW5kIEIiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIyMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiAxMS4yOiBTdG9wcGluZyBQb3RlbnRpYWwgVl9zdG9wIHZzIEZyZXF1ZW5jeSDOvSBmb3IgTWV0YWxzIEEgJmFtcDsgQjwvdGV4dD48bGluZSB4MT0iNjAiIHkxPSIxODAiIHgyPSIzNjUiIHkyPSIxODAiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSI2MCIgeTE9IjE4MCIgeDI9IjYwIiB5Mj0iNDIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjM2MyIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj7OvSAow5cxMMK54oG1IEh6KTwvdGV4dD48dGV4dCB4PSI2OCIgeT0iNTAiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+Vl9zdG9wIChWKTwvdGV4dD48bGluZSB4MT0iMTI1IiB5MT0iMTgwIiB4Mj0iMjU1IiB5Mj0iNjIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iMjEwIiB5MT0iMTgwIiB4Mj0iMzQwIiB5Mj0iNjIiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIxMjUuMCIgY3k9IjE4MC4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTI1LjAiIHk9IjE5NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNkYzI2MjYiPjAuNTwvdGV4dD48Y2lyY2xlIGN4PSIyMTAuMCIgY3k9IjE4MC4wIiByPSIzIiBmaWxsPSIjMWQ0ZWQ4Ii8+PHRleHQgeD0iMjEwLjAiIHk9IjE5NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZDRlZDgiPjEuMDwvdGV4dD48Y2lyY2xlIGN4PSIyOTUuMCIgY3k9IjE4MC4wIiByPSIzIiBmaWxsPSIjMWUyOTNiIi8+PHRleHQgeD0iMjk1LjAiIHk9IjE5NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjEuNTwvdGV4dD48dGV4dCB4PSIyNDIiIHk9IjU2IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5NZXRhbCBBPC90ZXh0Pjx0ZXh0IHg9IjMyOCIgeT0iNTYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPk1ldGFsIEI8L3RleHQ+PHRleHQgeD0iMjE1IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzFlMjkzYiI+UGFyYWxsZWwgbGluZXMgKHNhbWUgc2xvcGUgaC9lKTsgzr1fMEIgJmd0OyDOvV8wQSDih5Igz4ZfMEIgJmd0OyDPhl8wQTwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-11-28",
+      "num": "11.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A particle A with a mass m A is moving with a velocity v and hits a particle B (mass m B) at rest (one dimensional motion). Find the change in the de Broglic wavelength of the particle A. Treat the collision as elastic. °",
+      "options": [],
+      "answer": "$\\Delta\\lambda_A = \\dfrac{h}{m_A v}\\left(\\dfrac{2 m_B}{|m_A - m_B|}\\right)$ for elastic collision.",
+      "answerText": "$\\Delta\\lambda_A = \\dfrac{h}{m_A v}\\left(\\dfrac{2 m_B}{|m_A - m_B|}\\right)$ for elastic collision.",
+      "solution": "For a 1D elastic collision of $A$ (mass $m_A$, initial speed $v$) with $B$ (mass $m_B$, initially at rest), the final speed of $A$ is $v'_A = \\left|\\dfrac{m_A - m_B}{m_A + m_B}\\right| v$.\nInitial wavelength $\\lambda_i = \\dfrac{h}{m_A v}$; final wavelength $\\lambda_f = \\dfrac{h}{m_A v'_A} = \\dfrac{h}{m_A v}\\left|\\dfrac{m_A + m_B}{m_A - m_B}\\right|$.\nChange in de Broglie wavelength:\n$$\\Delta\\lambda_A = \\lambda_f - \\lambda_i = \\dfrac{h}{m_A v}\\left(\\left|\\dfrac{m_A + m_B}{m_A - m_B}\\right| - 1\\right)$$"
+    },
+    {
+      "id": "ex-11-29",
+      "num": "11.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider a 20 W bulb emitting light of wavelength 5000 A and shining on a metal surface kept at a distance 2m. Assume that the metal surface has work function of 2 eV and that each atom on the metal surface can be treated as a circular disk of radius ° 1.5 A . (i) Estimate no. of photons emitted by the bulb per second. [Assume no other losses] (ii) Will there be photoelectric emission? (iii) How much time would be required by the atomc disk to receive energy equal to work function (2 eV)? (iv) How many photons would atomic disk receive within time duration calculated in (iii) above? (v) Can you explain how photoelectric effect was observed instantaneously? [Hint: Time calculated in part (iii) is from classical consideration and you may further take the target of surface area say 1cm2 and estimate what would happen?]",
+      "options": [],
+      "answer": "(i) $1.0 \\times 10^{18}\\text{ photons m}^{-2}\\text{ s}^{-1}$; (ii) Yes, $E = 2.48\\text{ eV} > 2\\text{ eV}$; (iii) Classical time $\\approx 28\\text{ s}$; (iv) Quantum model explains instantaneous emission.",
+      "answerText": "(i) $1.0 \\times 10^{18}\\text{ photons m}^{-2}\\text{ s}^{-1}$; (ii) Yes, $E = 2.48\\text{ eV} > 2\\text{ eV}$; (iii) Classical time $\\approx 28\\text{ s}$; (iv) Quantum model explains instantaneous emission.",
+      "solution": "Given: $P = 20\\text{ W}$, $\\lambda = 5000\\text{ \\AA} = 5 \\times 10^{-7}\\text{ m}$, $r = 2\\text{ m}$, $\\phi_0 = 2\\text{ eV}$.\n\n(i) Intensity at $r = 2\\text{ m}$: $I = \\dfrac{P}{4\\pi r^2} = \\dfrac{20}{16\\pi} \\approx 0.398\\text{ W m}^{-2}$. Photon energy $E = \\dfrac{hc}{\\lambda} \\approx 3.98 \\times 10^{-19}\\text{ J} = 2.48\\text{ eV}$.\nPhoton flux: $n = \\dfrac{I}{E} \\approx 1.0 \\times 10^{18}\\text{ photons m}^{-2}\\text{ s}^{-1}$.\n\n(ii) Since $E = 2.48\\text{ eV} > \\phi_0 = 2\\text{ eV}$, photoemission occurs.\n\n(iii) Classically, an atom of radius $a \\sim 10^{-10}\\text{ m}$ (area $\\pi a^2 \\approx 3.14 \\times 10^{-20}\\text{ m}^2$) absorbs power $P_a = I \\pi a^2 \\approx 1.25 \\times 10^{-20}\\text{ W}$, taking $t = \\dfrac{\\phi_0}{P_a} \\approx \\dfrac{3.2 \\times 10^{-19}}{1.25 \\times 10^{-20}} \\approx 26\\text{ s}$—contradicting observed instantaneous emission, which is explained by Einstein's photon picture."
+    }
+  ]
+}

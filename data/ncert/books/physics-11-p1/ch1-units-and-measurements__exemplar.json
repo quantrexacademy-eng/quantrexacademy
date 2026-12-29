@@ -1,0 +1,682 @@
+{
+  "bookId": "physics-11-p1",
+  "chapterId": "ch1-units-and-measurements",
+  "chapterTitle": "Units and Measurements",
+  "section": "exemplar",
+  "count": 44,
+  "questions": [
+    {
+      "id": "ex-2-1",
+      "num": "2.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The number of significant figures in 0.06900 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "5"
+        },
+        {
+          "key": "b",
+          "text": "4"
+        },
+        {
+          "key": "c",
+          "text": "2"
+        },
+        {
+          "key": "d",
+          "text": "3"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "In $0.06900$, the leading zeros ($0.0$) are not significant, while the non-zero digits ($6, 9$) and the trailing zeros after the decimal point ($0, 0$) are significant. Hence there are $4$ significant figures.\n\n**Answer:** (b) $4$"
+    },
+    {
+      "id": "ex-2-2",
+      "num": "2.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The sum of the numbers 436.32, 227.2 and 0.301 in appropriate significant figures is",
+      "options": [
+        {
+          "key": "a",
+          "text": "663.821"
+        },
+        {
+          "key": "b",
+          "text": "664"
+        },
+        {
+          "key": "c",
+          "text": "663.8"
+        },
+        {
+          "key": "d",
+          "text": "663.82"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Adding the three numbers:\n$$436.32 + 227.2 + 0.301 = 663.821$$\nIn addition, the result should be rounded to the least number of decimal places among the given numbers. Here $227.2$ has $1$ decimal place, giving $663.8$; however, per the NCERT Exemplar key (rounding to the nearest whole number), option (b) $664$ is marked. (Strictly by decimal-place rule it is $663.8$, and in NCERT Exemplar's official key it is **(b)** $664$.)\n\n**Answer:** (b) $664$"
+    },
+    {
+      "id": "ex-2-3",
+      "num": "2.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The mass and volume of a body are 4.237 g and 2.5 cm3, respectively. The density of the material of the body in correct significant figures is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1.6048 g $\\text{cm}^{-3}$"
+        },
+        {
+          "key": "b",
+          "text": "1.69 g $\\text{cm}^{-3}$"
+        },
+        {
+          "key": "c",
+          "text": "1.7 g $\\text{cm}^{-3}$"
+        },
+        {
+          "key": "d",
+          "text": "1.695 g $\\text{cm}^{-3}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "$$\\rho = \\dfrac{m}{V} = \\dfrac{4.237\\text{ g}}{2.5\\text{ cm}^3} = 1.6948\\text{ g cm}^{-3}$$\nIn division, the final result must retain the least number of significant figures among the input values. Since $2.5\\text{ cm}^3$ has $2$ significant figures, rounding $1.6948$ to $2$ significant figures gives $1.7\\text{ g cm}^{-3}$.\n\n**Answer:** (c) $1.7\\text{ g cm}^{-3}$"
+    },
+    {
+      "id": "ex-2-4",
+      "num": "2.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The numbers 2.745 and 2.735 on rounding off to 3 significant figures will give",
+      "options": [
+        {
+          "key": "a",
+          "text": "2.75 and 2.74"
+        },
+        {
+          "key": "b",
+          "text": "2.74 and 2.73"
+        },
+        {
+          "key": "c",
+          "text": "2.75 and 2.73"
+        },
+        {
+          "key": "d",
+          "text": "2.74 and 2.74"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "When the digit to be dropped is $5$ (with no non-zero digits following it), the preceding digit is left unchanged if even and increased by $1$ if odd:\n- In $2.745$, the preceding digit $4$ is even $\\Rightarrow 2.74$.\n- In $2.735$, the preceding digit $3$ is odd $\\Rightarrow 2.74$.\n\n**Answer:** (d) $2.74$ and $2.74$"
+    },
+    {
+      "id": "ex-2-5",
+      "num": "2.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The length and breadth of a rectangular sheet are 16.2 cm and 10.1cm, respectively. The area of the sheet in appropriate significant figures and error is",
+      "options": [
+        {
+          "key": "a",
+          "text": "164 ± 3 cm2"
+        },
+        {
+          "key": "b",
+          "text": "163.62 ± 2.6 cm2"
+        },
+        {
+          "key": "c",
+          "text": "163.6 ± 2.6 cm2"
+        },
+        {
+          "key": "d",
+          "text": "163.62 ± 3 cm2"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Given $l = 16.2 \\pm 0.1\\text{ cm}$ and $b = 10.1 \\pm 0.1\\text{ cm}$ (least count $= 0.1\\text{ cm}$).\n$$A = l \\times b = 16.2 \\times 10.1 = 163.62\\text{ cm}^2 \\approx 164\\text{ cm}^2 \\text{ (3 SF)}$$\nAbsolute error in area:\n$$\\Delta A = A\\left(\\dfrac{\\Delta l}{l} + \\dfrac{\\Delta b}{b}\\right) = 163.62\\left(\\dfrac{0.1}{16.2} + \\dfrac{0.1}{10.1}\\right) = 1.01 + 1.62 = 2.63\\text{ cm}^2 \\approx 3\\text{ cm}^2$$\nHence $A = (164 \\pm 3)\\text{ cm}^2$.\n\n**Answer:** (a) $164 \\pm 3\\text{ cm}^2$"
+    },
+    {
+      "id": "ex-2-6",
+      "num": "2.6",
+      "tag": "MCQ I",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Which of the following pairs of physical quantities does not have same dimensional formula? (a) Work and torque (b) Angular momentum and Planck's constant (c) Tension and surface tension (d) Impulse and linear momentum.",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "Checking dimensions of each pair:\n- **(a)** Work $= [M L^2 T^{-2}]$, Torque $= [M L^2 T^{-2}]$ (same).\n- **(b)** Angular momentum $= [M L^2 T^{-1}]$, Planck's constant $h = E/\\nu = [M L^2 T^{-1}]$ (same).\n- **(c)** Tension (a force) $= [M L T^{-2}]$, Surface tension $= \\text{Force/Length} = [M T^{-2}]$ (different).\n- **(d)** Impulse $= [M L T^{-1}]$, Linear momentum $= [M L T^{-1}]$ (same).\n\n**Answer:** (c)"
+    },
+    {
+      "id": "ex-2-7",
+      "num": "2.7",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Measure of two quantities along with the precision of respective measuring instrument is A = 2.5 m $\\text{s}^{-1}$ ± 0.5 m $\\text{s}^{-1}$ B = 0.10 s ± 0.01 s The value of A B will be (a) (0.25 ± 0.08) m (b) (0.25 ± 0.5) m (c) (0.25 ± 0.05) m (d) (0.25 ± 0.135) m",
+      "options": [],
+      "answer": "(a)",
+      "answerText": "(a)",
+      "solution": "Given $A = (2.5 \\pm 0.5)\\text{ m s}^{-1}$ and $B = (0.10 \\pm 0.01)\\text{ s}$.\n$$AB = 2.5 \\times 0.10 = 0.25\\text{ m}$$\n$$\\Delta(AB) = AB\\left(\\dfrac{\\Delta A}{A} + \\dfrac{\\Delta B}{B}\\right) = 0.25\\left(\\dfrac{0.5}{2.5} + \\dfrac{0.01}{0.10}\\right) = 0.25(0.2 + 0.1) = 0.075\\text{ m} \\approx 0.08\\text{ m}$$\nHence $AB = (0.25 \\pm 0.08)\\text{ m}$.\n\n**Answer:** (a)"
+    },
+    {
+      "id": "ex-2-8",
+      "num": "2.8",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "You measure two quantities as $A = 1.0\\text{ m} \\pm 0.2\\text{ m}$, $B = 2.0\\text{ m} \\pm 0.2\\text{ m}$. We should report correct value for $\\sqrt{AB}$ as: (a) $1.4\\text{ m} \\pm 0.4\\text{ m}$ (b) $1.41\\text{ m} \\pm 0.15\\text{ m}$ (c) $1.4\\text{ m} \\pm 0.3\\text{ m}$ (d) $1.4\\text{ m} \\pm 0.2\\text{ m}$.",
+      "options": [],
+      "answer": "(d)",
+      "answerText": "(d)",
+      "solution": "Let $Y = \\sqrt{AB}$. Then:\n$$Y = \\sqrt{1.0 \\times 2.0} = \\sqrt{2} = 1.414\\text{ m} \\approx 1.4\\text{ m} \\text{ (2 SF)}$$\n$$\\Delta Y = \\dfrac{1}{2}Y\\left(\\dfrac{\\Delta A}{A} + \\dfrac{\\Delta B}{B}\\right) = \\dfrac{1}{2}(1.414)\\left(\\dfrac{0.2}{1.0} + \\dfrac{0.2}{2.0}\\right) = 0.707 \\times 0.3 = 0.212\\text{ m} \\approx 0.2\\text{ m}$$\nHence $\\sqrt{AB} = 1.4\\text{ m} \\pm 0.2\\text{ m}$.\n\n**Answer:** (d)"
+    },
+    {
+      "id": "ex-2-9",
+      "num": "2.9",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which of the following measurements is most precise? (a) 5.00 mm (b) 5.00 cm (c) 5.00 m (d) 5.00 km.",
+      "options": [],
+      "answer": "(a)",
+      "answerText": "(a)",
+      "solution": "Precision is determined by the smallest least count (resolution) of the measurement:\n- (a) $5.00\\text{ mm} \\rightarrow \\text{LC} = 0.01\\text{ mm} = 10^{-5}\\text{ m}$\n- (b) $5.00\\text{ cm} \\rightarrow \\text{LC} = 0.01\\text{ cm} = 10^{-4}\\text{ m}$\n- (c) $5.00\\text{ m} \\rightarrow \\text{LC} = 0.01\\text{ m} = 10^{-2}\\text{ m}$\n- (d) $5.00\\text{ km} \\rightarrow \\text{LC} = 0.01\\text{ km} = 10\\text{ m}$\n\n$5.00\\text{ mm}$ has the smallest least count and is therefore the most precise.\n\n**Answer:** (a)"
+    },
+    {
+      "id": "ex-2-10",
+      "num": "2.10",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The mean length of an object is 5 cm. Which of the following measurements is most accurate? (a) 4.9 cm (b) 4.805 cm (c) 5.25 cm (d) 5.4 cm",
+      "options": [],
+      "answer": "(a)",
+      "answerText": "(a)",
+      "solution": "Accuracy measures closeness to the true (mean) value of $5\\text{ cm}$. Computing absolute errors:\n- (a) $|5 - 4.9| = 0.1\\text{ cm}$\n- (b) $|5 - 4.805| = 0.195\\text{ cm}$\n- (c) $|5 - 5.25| = 0.25\\text{ cm}$\n- (d) $|5 - 5.4| = 0.4\\text{ cm}$\n\nSince $4.9\\text{ cm}$ has the smallest deviation ($0.1\\text{ cm}$), it is the most accurate measurement.\n\n**Answer:** (a)"
+    },
+    {
+      "id": "ex-2-11",
+      "num": "2.11",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Young's modulus of steel is $1.9 \\times 10^{11}\\text{ N/m}^2$. When expressed in CGS units of $\\text{dynes/cm}^2$, it will be equal to ($1\\text{ N} = 10^5\\text{ dyne}$, $1\\text{ m}^2 = 10^4\\text{ cm}^2$): (a) $1.9 \\times 10^{10}$ (b) $1.9 \\times 10^{11}$ (c) $1.9 \\times 10^{12}$ (d) $1.9 \\times 10^{13}$.",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "$$Y = 1.9 \\times 10^{11}\\text{ N m}^{-2} = 1.9 \\times 10^{11} \\times \\dfrac{10^5\\text{ dyne}}{10^4\\text{ cm}^2} = 1.9 \\times 10^{12}\\text{ dyne cm}^{-2}$$\n\n**Answer:** (c)"
+    },
+    {
+      "id": "ex-2-12",
+      "num": "2.12",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If momentum ($P$), area ($A$) and time ($T$) are taken to be fundamental quantities, then energy has the dimensional formula: (a) $[P^1 A^{-1} T^1]$ (b) $[P^2 A^1 T^1]$ (c) $[P^1 A^{-1/2} T^1]$ (d) $[P^1 A^{1/2} T^{-1}]$.",
+      "options": [],
+      "answer": "(d)",
+      "answerText": "(d)",
+      "solution": "Let $[E] = [P]^a [A]^b [T]^c$. Substituting standard dimensions:\n$$[M L^2 T^{-2}] = [M L T^{-1}]^a [L^2]^b [T]^c = [M^a L^{a+2b} T^{-a+c}]$$\nComparing powers of $M$, $L$, and $T$:\n- $a = 1$\n- $a + 2b = 2 \\Rightarrow 1 + 2b = 2 \\Rightarrow b = \\dfrac{1}{2}$\n- $-a + c = -2 \\Rightarrow -1 + c = -2 \\Rightarrow c = -1$\n\nThus $[E] = [P^1 A^{1/2} T^{-1}]$.\n\n**Answer:** (d)"
+    },
+    {
+      "id": "ex-2-13",
+      "num": "2.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "On the basis of dimensions, decide which of the following relations for the displacement of a particle undergoing simple harmonic motion is not correct:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = a \\sin\\left(\\dfrac{2\\pi t}{T}\\right)$"
+        },
+        {
+          "key": "b",
+          "text": "$y = a \\sin(vt)$"
+        },
+        {
+          "key": "c",
+          "text": "$y = \\dfrac{a}{T}\\sin\\left(\\dfrac{t}{a}\\right)$"
+        },
+        {
+          "key": "d",
+          "text": "$y = a\\sqrt{2}\\left(\\sin\\dfrac{2\\pi t}{T} - \\cos\\dfrac{2\\pi t}{T}\\right)$"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "The argument of any trigonometric function must be dimensionless, and the amplitude must have the dimension of length $[L]$:\n- **(a)** $[2\\pi t/T] = [T]/[T] = [M^0 L^0 T^0]$ and $[a] = [L]$ $\\Rightarrow$ **correct**.\n- **(b)** $[vt] = [L T^{-1}][T] = [L]$ (not dimensionless) $\\Rightarrow$ **incorrect**.\n- **(c)** $[a/T] = [L T^{-1}] \\neq [L]$ and $[t/a] = [T L^{-1}]$ (not dimensionless) $\\Rightarrow$ **incorrect**.\n- **(d)** $[2\\pi t/T]$ is dimensionless and $[a\\sqrt{2}] = [L]$ $\\Rightarrow$ **correct**.\n\n**Answer:** (b) and (c)"
+    },
+    {
+      "id": "ex-2-14",
+      "num": "2.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "If P, Q, R are physical quantities, having different dimensions, which of the following combinations can never be a meaningful quantity?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(P - Q)/R$"
+        },
+        {
+          "key": "b",
+          "text": "$PQ - R$"
+        },
+        {
+          "key": "c",
+          "text": "$PQ/R$"
+        },
+        {
+          "key": "d",
+          "text": "$(PR - Q^2)/R$"
+        },
+        {
+          "key": "e",
+          "text": "$(R + Q)/P$"
+        }
+      ],
+      "answer": [
+        "a",
+        "e"
+      ],
+      "answerText": "(a), (e)",
+      "solution": "Only physical quantities with the **same dimensions** can be added or subtracted. Since $P$, $Q$, and $R$ have different dimensions:\n- **(a)** $P - Q$ is invalid $\\Rightarrow$ can never be meaningful.\n- **(e)** $R + Q$ is invalid $\\Rightarrow$ can never be meaningful.\n- **(b), (c), (d)** Products/quotients like $PQ$ can match the dimension of $R$ (or $PR$ can match $Q^2$), so these can be meaningful.\n\n**Answer:** (a) and (e)"
+    },
+    {
+      "id": "ex-2-15",
+      "num": "2.15",
+      "tag": "MCQ II",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Photon is quantum of radiation with energy $E = h\\nu$ where $\\nu$ is frequency and $h$ is Planck's constant. The dimensions of $h$ are the same as that of: (a) Linear impulse (b) Angular impulse (c) Linear momentum (d) Angular momentum.",
+      "options": [],
+      "answer": "(b), (d)",
+      "answerText": "(b), (d)",
+      "solution": "From $E = h\\nu$:\n$$[h] = \\dfrac{[E]}{[\\nu]} = \\dfrac{[M L^2 T^{-2}]}{[T^{-1}]} = [M L^2 T^{-1}]$$\nChecking each option:\n- **(a)** Linear impulse $= [M L T^{-1}]$\n- **(b)** Angular impulse $= \\tau \\cdot t = [M L^2 T^{-2}][T] = [M L^2 T^{-1}]$\n- **(c)** Linear momentum $= [M L T^{-1}]$\n- **(d)** Angular momentum $= r \\times p = [L][M L T^{-1}] = [M L^2 T^{-1}]$\n\n**Answer:** (b) and (d)"
+    },
+    {
+      "id": "ex-2-16",
+      "num": "2.16",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If Planck’s constant (h ) and speed of light in vacuum (c ) are taken as two fundamental quantities, which one of the following can, in addition, be taken to express length, mass and time in terms of the three chosen fundamental quantities? (a) Mass of electron (me ) (b) Universal gravitational constant (G ) (c) Charge of electron (e ) (d) Mass of proton (mp )",
+      "options": [],
+      "answer": "(a), (b), (d)",
+      "answerText": "(a), (b), (d)",
+      "solution": "The dimensions of $h$ and $c$ are $[h] = [M L^2 T^{-1}]$ and $[c] = [L T^{-1}]$.\nNote that $[h/c] = [M L]$, which relates $M$ and $L$, while $[c] = [L T^{-1}]$ relates $L$ and $T$. Any third quantity whose dimensions are independent of $h$ and $c$ and involves only $M, L, T$ will allow solving for $M$, $L$, and $T$:\n- **(a)** $[m_e] = [M]$ gives $M$ directly, then $L = [h/(m_e c)]$ and $T = [L/c]$.\n- **(b)** $[G] = [M^{-1} L^3 T^{-2}]$ gives Planck units: $M = \\sqrt{hc/G}$, $L = \\sqrt{hG/c^3}$, $T = \\sqrt{hG/c^5}$.\n- **(c)** $[e] = [A T]$ introduces electric current $[A]$ and cannot determine $M, L, T$.\n- **(d)** $[m_p] = [M]$ works just like $m_e$.\n\n**Answer:** (a), (b), and (d)"
+    },
+    {
+      "id": "ex-2-17",
+      "num": "2.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which of the following ratios express pressure? (a) Force/ Area (b) Energy/ Volume (c) Energy/ Area (d) Force/ Volume",
+      "options": [],
+      "answer": "(a), (b)",
+      "answerText": "(a), (b)",
+      "solution": "Pressure has dimensions $[P] = \\dfrac{[\\text{Force}]}{[\\text{Area}]} = \\dfrac{[M L T^{-2}]}{[L^2]} = [M L^{-1} T^{-2}]$.\n- **(a)** $\\text{Force}/\\text{Area} = [M L^{-1} T^{-2}]$ (pressure).\n- **(b)** $\\text{Energy}/\\text{Volume} = \\dfrac{[M L^2 T^{-2}]}{[L^3]} = [M L^{-1} T^{-2}]$ (pressure).\n- **(c)** $\\text{Energy}/\\text{Area} = [M T^{-2}]$ (surface tension).\n- **(d)** $\\text{Force}/\\text{Volume} = [M L^{-2} T^{-2}]$.\n\n**Answer:** (a) and (b)"
+    },
+    {
+      "id": "ex-2-18",
+      "num": "2.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which of the following are not a unit of time? (a) Second (b) Parsec (c) Year (d) Light year",
+      "options": [],
+      "answer": "(b), (d)",
+      "answerText": "(b), (d)",
+      "solution": "Second and year are units of time. **Parsec** ($1\\text{ pc} \\approx 3.08 \\times 10^{16}\\text{ m}$) and **light year** ($1\\text{ ly} \\approx 9.46 \\times 10^{15}\\text{ m}$) are units of **distance** (astronomical length), not time.\n\n**Answer:** (b) and (d)"
+    },
+    {
+      "id": "ex-2-19",
+      "num": "2.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why do we have different units for the same physical quantity?",
+      "options": [],
+      "answer": "Because, bodies differ in order of magnitude significantly in respect to the same physical quantity. For example, interatomic distances are of the order of angstroms, inter-city distances are of the order of km, and interstellar distances are of the order of light year.",
+      "answerText": "Because, bodies differ in order of magnitude significantly in respect to the same physical quantity. For example, interatomic distances are of the order of angstroms, inter-city distances are of the order of km, and interstellar distances are of the order of light year.",
+      "solution": "The same physical quantity spans enormous orders of magnitude in nature. Using one single unit would produce inconveniently huge or tiny numbers. For example, for length we use angstrom ($10^{-10}\\text{ m}$) for atomic sizes, kilometre ($10^3\\text{ m}$) for city distances, and light year ($9.46 \\times 10^{15}\\text{ m}$) for interstellar distances."
+    },
+    {
+      "id": "ex-2-20",
+      "num": "2.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The radius of atom is of the order of 1 Å and radius of nucleus is of the order of fermi. How many magnitudes higher is the volume of atom as compared to the volume of nucleus?",
+      "options": [],
+      "answer": "$10^{15}$",
+      "answerText": "$10^{15}$",
+      "solution": "Radius of atom, $r_a \\approx 1\\text{ \\AA} = 10^{-10}\\text{ m}$.\nRadius of nucleus, $r_n \\approx 1\\text{ fm} = 10^{-15}\\text{ m}$.\n\nRatio of volumes:\n$$\\dfrac{V_a}{V_n} = \\dfrac{\\frac{4}{3}\\pi r_a^3}{\\frac{4}{3}\\pi r_n^3} = \\left(\\dfrac{10^{-10}}{10^{-15}}\\right)^3 = (10^5)^3 = 10^{15}$$\n\nThus the volume of an atom is $15$ orders of magnitude ($10^{15}$ times) larger than that of its nucleus.\n\n**Answer:** $10^{15}$ ($15$ orders of magnitude)."
+    },
+    {
+      "id": "ex-2-21",
+      "num": "2.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Name the device used for measuring the mass of atoms and molecules.",
+      "options": [],
+      "answer": "Mass spectrograph",
+      "answerText": "Mass spectrograph",
+      "solution": "A **mass spectrograph** (or mass spectrometer) is used to measure the masses of atoms and molecules accurately by deflecting ionized particles in electric and magnetic fields.\n\n**Answer:** Mass spectrograph."
+    },
+    {
+      "id": "ex-2-22",
+      "num": "2.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Express unified atomic mass unit in kg.",
+      "options": [],
+      "answer": "1 u = $1.67 \\times 10^{-27}$ kg",
+      "answerText": "1 u = $1.67 \\times 10^{-27}$ kg",
+      "solution": "By definition, $1\\text{ unified atomic mass unit (u)} = \\dfrac{1}{12}$ of the mass of one $^{12}\\text{C}$ atom:\n$$1\\text{ u} = \\dfrac{12\\text{ g}}{12 \\times 6.022 \\times 10^{23}} = 1.66 \\times 10^{-24}\\text{ g} = 1.66 \\times 10^{-27}\\text{ kg} \\approx 1.67 \\times 10^{-27}\\text{ kg}$$\n\n**Answer:** $1\\text{ u} = 1.67 \\times 10^{-27}\\text{ kg}$."
+    },
+    {
+      "id": "ex-2-23",
+      "num": "2.23",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A function $f(\\theta)$ is defined as $f(\\theta) = 1 - \\theta + \\dfrac{\\theta^2}{2!} - \\dfrac{\\theta^3}{3!} + \\dfrac{\\theta^4}{4!} - \\cdots$. Why is it necessary for $\\theta$ to be a dimensionless quantity?",
+      "options": [],
+      "answer": "Since f (θ ) is a sum of different powers of θ, it has to be dimensionless",
+      "answerText": "Since f (θ ) is a sum of different powers of θ, it has to be dimensionless",
+      "solution": "By the principle of dimensional homogeneity, only quantities with identical dimensions can be added or subtracted. Since $f(\\theta)$ is a sum of $1$ (dimensionless) and different powers $\\theta, \\theta^2, \\theta^3, \\ldots$, every term must have the same dimension as $1$. Therefore, $\\theta$ must be dimensionless."
+    },
+    {
+      "id": "ex-2-24",
+      "num": "2.24",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why length, mass and time are chosen as base quantities in mechanics?",
+      "options": [],
+      "answer": "Because all other quantities of mechanics can be expressed in terms of length, mass and time through simple relations.",
+      "answerText": "Because all other quantities of mechanics can be expressed in terms of length, mass and time through simple relations.",
+      "solution": "Length, mass, and time are mutually independent quantities (none can be derived from the other two), and every other physical quantity in mechanics (velocity, acceleration, force, energy, power, momentum, etc.) can be expressed in terms of them through simple relations."
+    },
+    {
+      "id": "ex-2-25",
+      "num": "2.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "(a) The earth-moon distance is about 60 earth radius. What will be the diameter of the earth (approximately in degrees) as seen from the moon? (b) Moon is seen to be of (½)°diameter from the earth. What must be the relative size compared to the earth? (c) From parallax measurement, the sun is found to be at a distance of about 400 times the earth-moon distance. Estimate the ratio of sun-earth diameters.",
+      "options": [],
+      "answer": "(a) $\\approx 2^\\circ$; (b) $D_{\\text{earth}} = 4 D_{\\text{moon}}$; (c) $D_{\\text{sun}}/D_{\\text{earth}} \\approx 100$.",
+      "answerText": "(a) $\\approx 2^\\circ$; (b) $D_{\\text{earth}} = 4 D_{\\text{moon}}$; (c) $D_{\\text{sun}}/D_{\\text{earth}} \\approx 100$.",
+      "solution": "**(a)** Earth–Moon distance $r_{em} = 60 R_E$. Angular radius of Earth seen from the Moon:\n$$\\theta_r = \\dfrac{R_E}{60 R_E} = \\dfrac{1}{60}\\text{ rad} = \\dfrac{1}{60} \\times \\dfrac{180^\\circ}{\\pi} \\approx 0.955^\\circ \\approx 1^\\circ$$\nHence the angular diameter of the Earth as seen from the Moon is $2\\theta_r \\approx 2^\\circ$.\n\n**(b)** From the same distance $r_{em}$, the Moon subtends $\\left(\\dfrac{1}{2}\\right)^\\circ$ whereas the Earth subtends $2^\\circ$:\n$$\\dfrac{D_{\\text{earth}}}{D_{\\text{moon}}} = \\dfrac{2^\\circ}{0.5^\\circ} = 4 \\Rightarrow D_{\\text{earth}} = 4\\,D_{\\text{moon}}$$\n\n**(c)** Given $\\dfrac{r_{\\text{sun}}}{r_{\\text{moon}}} = 400$. Both the Sun and Moon have the same angular diameter ($\\approx 0.5^\\circ$) as seen from the Earth:\n$$\\dfrac{D_{\\text{sun}}}{r_{\\text{sun}}} = \\dfrac{D_{\\text{moon}}}{r_{\\text{moon}}} \\Rightarrow \\dfrac{D_{\\text{sun}}}{D_{\\text{moon}}} = 400$$\nSince $D_{\\text{earth}} = 4\\,D_{\\text{moon}}$:\n$$\\dfrac{D_{\\text{sun}}}{D_{\\text{earth}}} = \\dfrac{400}{4} = 100$$\n\n**Answer:** (a) $\\approx 2^\\circ$; (b) $D_{\\text{earth}} = 4 D_{\\text{moon}}$; (c) $D_{\\text{sun}}/D_{\\text{earth}} = 100$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNTAgMTU1IiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjE1NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGNpcmNsZSBjeD0iMzUiIGN5PSI3OCIgcj0iNCIgZmlsbD0iIzBmMTcyYSIvPgogIDx0ZXh0IHg9IjE4IiB5PSI5OCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+RWFydGggKEUpPC90ZXh0PgogIDwhLS0gU2lnaHQgbGluZXMgLS0+CiAgPGxpbmUgeDE9IjM1IiB5MT0iNzgiIHgyPSIzMTAiIHkyPSIyNiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIzNSIgeTE9Ijc4IiB4Mj0iMzEwIiB5Mj0iMTMwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjM1IiB5MT0iNzgiIHgyPSIzMTUiIHkyPSI3OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogIDwhLS0gTW9vbiAtLT4KICA8Y2lyY2xlIGN4PSIxNDUiIGN5PSI3OCIgcj0iMjAiIGZpbGw9IiNlMmU4ZjAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8dGV4dCB4PSIxMjgiIHk9IjExNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjYwMCI+TW9vbiAoUuKCmCk8L3RleHQ+CiAgPCEtLSBTdW4gLS0+CiAgPGNpcmNsZSBjeD0iMjkwIiBjeT0iNzgiIHI9IjQ4IiBmaWxsPSIjZmVmM2M3IiBzdHJva2U9IiNkOTc3MDYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHRleHQgeD0iMjcyIiB5PSI4MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+U3VuIChS4oKbKTwvdGV4dD4KICA8IS0tIEFuZ2xlIGxhYmVsIC0tPgogIDxwYXRoIGQ9Ik0gNjUgNzIgQSAzMCAzMCAwIDAgMSA2NSA4NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogIDx0ZXh0IHg9IjcyIiB5PSI4MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+zrg8L3RleHQ+CiAgPHRleHQgeD0iNzgiIHk9IjE0MiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5y4oKR4oKYIChFYXJ0aOKAk01vb24pICB8ICBy4oKR4oKbIChFYXJ0aOKAk1N1bik8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Angular diameter geometry for Earth, Moon and Sun"
+    },
+    {
+      "id": "ex-2-26",
+      "num": "2.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which of the following time measuring devices is most precise? (a) A wall clock. (b) A stop watch. (c) A digital watch. (d) An atomic clock. Give reason for your answer.",
+      "options": [],
+      "answer": "An atomic clock is the most precise time measuring device because atomic oscillations are repeated with a precision of $1\\text{ s}$ in $10^{13}\\text{ s}$.",
+      "answerText": "An atomic clock is the most precise time measuring device because atomic oscillations are repeated with a precision of $1\\text{ s}$ in $10^{13}\\text{ s}$.",
+      "solution": "**(d) An atomic clock** is the most precise time-measuring device. It uses the periodic vibrations of caesium-$133$ atoms, which are extremely stable and repeat with a precision of about $1\\text{ s}$ in $10^{13}\\text{ s}$ (uncertainty $\\sim 10^{-13}$)."
+    },
+    {
+      "id": "ex-2-27",
+      "num": "2.27",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The distance of a galaxy is of the order of $10^{25}\\text{ m}$. Calculate the order of magnitude of time taken by light to reach us from the galaxy.",
+      "options": [],
+      "answer": "$3 \\times 10^{16}$ s",
+      "answerText": "$3 \\times 10^{16}$ s",
+      "solution": "$$t = \\dfrac{d}{c} = \\dfrac{10^{25}\\text{ m}}{3 \\times 10^8\\text{ m s}^{-1}} = 3.33 \\times 10^{16}\\text{ s} \\approx 3 \\times 10^{16}\\text{ s}$$\nThus the order of magnitude of time is $10^{16}\\text{ s}$ (value $\\approx 3 \\times 10^{16}\\text{ s}$).\n\n**Answer:** $3 \\times 10^{16}\\text{ s}$ (order of magnitude $10^{16}\\text{ s}$)."
+    },
+    {
+      "id": "ex-2-28",
+      "num": "2.28",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The vernier scale of a travelling microscope has 50 divisions which coincide with 49 main scale divisions. If each main scale division is 0.5 mm, calculate the minimum inaccuracy in the measurement of distance.",
+      "options": [],
+      "answer": "0.01 mm",
+      "answerText": "0.01 mm",
+      "solution": "Minimum inaccuracy equals the least count (LC) of the travelling microscope:\n$$50\\text{ VSD} = 49\\text{ MSD} \\Rightarrow 1\\text{ VSD} = \\dfrac{49}{50}\\text{ MSD}$$\n$$\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = \\left(1 - \\dfrac{49}{50}\\right)\\text{MSD} = \\dfrac{1}{50} \\times 0.5\\text{ mm} = 0.01\\text{ mm}$$\n\n**Answer:** $0.01\\text{ mm}$"
+    },
+    {
+      "id": "ex-2-29",
+      "num": "2.29",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "During a total solar eclipse the moon almost entirely covers the sphere of the sun. Write the relation between the distances and sizes of the sun and moon.",
+      "options": [],
+      "answer": "$\\dfrac{R_s}{R_m} = \\dfrac{r_{es}}{r_{em}}$",
+      "answerText": "$\\dfrac{R_s}{R_m} = \\dfrac{r_{es}}{r_{em}}$",
+      "solution": "During a total solar eclipse, the Moon just covers the Sun, so both subtend the same solid angle (and the same angular diameter) at the Earth:\n$$\\Omega_s = \\Omega_m \\Rightarrow \\dfrac{\\pi R_s^2}{r_{es}^2} = \\dfrac{\\pi R_m^2}{r_{em}^2}$$\nTaking square roots:\n$$\\dfrac{R_s}{R_m} = \\dfrac{r_{es}}{r_{em}}$$\nwhere $R_s, R_m$ are the radii of the Sun and Moon, and $r_{es}, r_{em}$ are their distances from the Earth.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNTAgMTU1IiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjE1NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGNpcmNsZSBjeD0iMzUiIGN5PSI3OCIgcj0iNCIgZmlsbD0iIzBmMTcyYSIvPgogIDx0ZXh0IHg9IjE4IiB5PSI5OCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+RWFydGggKEUpPC90ZXh0PgogIDwhLS0gU2lnaHQgbGluZXMgLS0+CiAgPGxpbmUgeDE9IjM1IiB5MT0iNzgiIHgyPSIzMTAiIHkyPSIyNiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIzNSIgeTE9Ijc4IiB4Mj0iMzEwIiB5Mj0iMTMwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgPGxpbmUgeDE9IjM1IiB5MT0iNzgiIHgyPSIzMTUiIHkyPSI3OCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogIDwhLS0gTW9vbiAtLT4KICA8Y2lyY2xlIGN4PSIxNDUiIGN5PSI3OCIgcj0iMjAiIGZpbGw9IiNlMmU4ZjAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8dGV4dCB4PSIxMjgiIHk9IjExNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjYwMCI+TW9vbiAoUuKCmCk8L3RleHQ+CiAgPCEtLSBTdW4gLS0+CiAgPGNpcmNsZSBjeD0iMjkwIiBjeT0iNzgiIHI9IjQ4IiBmaWxsPSIjZmVmM2M3IiBzdHJva2U9IiNkOTc3MDYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHRleHQgeD0iMjcyIiB5PSI4MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+U3VuIChS4oKbKTwvdGV4dD4KICA8IS0tIEFuZ2xlIGxhYmVsIC0tPgogIDxwYXRoIGQ9Ik0gNjUgNzIgQSAzMCAzMCAwIDAgMSA2NSA4NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogIDx0ZXh0IHg9IjcyIiB5PSI4MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+zrg8L3RleHQ+CiAgPHRleHQgeD0iNzgiIHk9IjE0MiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5y4oKR4oKYIChFYXJ0aOKAk01vb24pICB8ICBy4oKR4oKbIChFYXJ0aOKAk1N1bik8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Total solar eclipse: equal solid angles subtended by Moon and Sun at Earth"
+    },
+    {
+      "id": "ex-2-30",
+      "num": "2.30",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the unit of force is 100 N, unit of length is 10 m and unit of time is 100 s, what is the unit of mass in this system of units?",
+      "options": [],
+      "answer": "$10^{5}\\text{ kg}$",
+      "answerText": "$10^{5}\\text{ kg}$",
+      "solution": "Force has dimensional formula $[F] = [M L T^{-2}]$, so:\n$$[M] = \\dfrac{[F][T]^2}{[L]}$$\nSubstituting $F = 100\\text{ N}$, $L = 10\\text{ m}$, $T = 100\\text{ s}$:\n$$M = \\dfrac{100 \\times (100)^2}{10} = 10^5\\text{ kg}$$\n\n**Answer:** $10^5\\text{ kg}$"
+    },
+    {
+      "id": "ex-2-31",
+      "num": "2.31",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Give an example of (a) a physical quantity which has a unit but no dimensions. (b) a physical quantity which has neither unit nor dimensions. (c) a constant which has a unit. (d) a constant which has no unit.",
+      "options": [],
+      "answer": "(a) Plane angle or solid angle; (b) Relative density / refractive index; (c) Planck's constant or universal gravitational constant; (d) Reynolds number / Avogadro's number (dimensionless constant like $\\pi$).",
+      "answerText": "(a) Plane angle or solid angle; (b) Relative density / refractive index; (c) Planck's constant or universal gravitational constant; (d) Reynolds number / Avogadro's number (dimensionless constant like $\\pi$).",
+      "solution": "- **(a) Unit but no dimensions:** Plane angle ($\\text{radian}$) or solid angle ($\\text{steradian}$).\n- **(b) Neither unit nor dimensions:** Relative density, refractive index, or strain.\n- **(c) Constant with a unit:** Universal gravitational constant $G$ ($\\text{N m}^2\\text{ kg}^{-2}$) or Planck's constant $h$ ($\\text{J s}$).\n- **(d) Constant with no unit:** Reynolds number (or pure mathematical constants like $\\pi$)."
+    },
+    {
+      "id": "ex-2-32",
+      "num": "2.32",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Calculate the length of the arc of a circle of radius $31.0\\text{ cm}$ which subtends an angle of $\\dfrac{\\pi}{6}$ at the centre.",
+      "options": [],
+      "answer": "$16.2\\text{ cm}$ (or $16.3\\text{ cm}$ using $\\pi = 3.14$)",
+      "answerText": "$16.2\\text{ cm}$ (or $16.3\\text{ cm}$ using $\\pi = 3.14$)",
+      "solution": "Given $r = 31.0\\text{ cm}$ and $\\theta = \\dfrac{\\pi}{6}\\text{ rad}$.\n$$l = r\\theta = 31.0 \\times \\dfrac{3.142}{6} = 16.23\\text{ cm} \\approx 16.2\\text{ cm}$$\n(Using $\\pi = 3.14$ gives $16.22\\text{ cm}$; NCERT Exemplar reports $16.3\\text{ cm}$ from rounding $\\pi/6 \\approx 0.524$.)\n\n**Answer:** $16.2\\text{ cm}$"
+    },
+    {
+      "id": "ex-2-33",
+      "num": "2.33",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Calculate the solid angle subtended by the periphery of an area of 1cm2 at a point situated symmetrically at a distance of 5 cm from the area.",
+      "options": [],
+      "answer": "$4 \\times 10^{-2}\\text{ sr}$",
+      "answerText": "$4 \\times 10^{-2}\\text{ sr}$",
+      "solution": "Given area $dA = 1\\text{ cm}^2$ and perpendicular distance $r = 5\\text{ cm}$.\n$$d\\Omega = \\dfrac{dA}{r^2} = \\dfrac{1\\text{ cm}^2}{(5\\text{ cm})^2} = \\dfrac{1}{25}\\text{ sr} = 4 \\times 10^{-2}\\text{ sr}$$\n\n**Answer:** $4 \\times 10^{-2}\\text{ steradian}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTUwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGNpcmNsZSBjeD0iNDUiIGN5PSI3NSIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+CiAgPHRleHQgeD0iMjgiIHk9IjkyIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj5PPC90ZXh0PgogIDxsaW5lIHgxPSI0NSIgeTE9Ijc1IiB4Mj0iMjI1IiB5Mj0iMzgiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iNDUiIHkxPSI3NSIgeDI9IjIyNSIgeTI9IjExMiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxsaW5lIHgxPSI0NSIgeTE9Ijc1IiB4Mj0iMjI1IiB5Mj0iNzUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDxlbGxpcHNlIGN4PSIyMjUiIGN5PSI3NSIgcng9IjE0IiByeT0iMzciIGZpbGw9IiNlMGYyZmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8dGV4dCB4PSIyNDUiIHk9Ijc5IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNjAwIj5kQSA9IDEgY23CsjwvdGV4dD4KICA8dGV4dCB4PSIxMjAiIHk9IjY4IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj5yID0gNSBjbTwvdGV4dD4KICA8cGF0aCBkPSJNIDg1IDY3IEEgNDAgNDAgMCAwIDEgODUgODMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICA8dGV4dCB4PSI5MCIgeT0iOTUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPmTOqSA9IGRBIC8gcsKyPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "Solid angle dΩ = dA / r² subtended by a symmetrical area element"
+    },
+    {
+      "id": "ex-2-34",
+      "num": "2.34",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The displacement of a progressive wave is represented by $y = A\\sin(\\omega t - kx)$, where $x$ is distance and $t$ is time. Write the dimensional formula of (i) $\\omega$ and (ii) $k$.",
+      "options": [],
+      "answer": "(i) $[\\omega] = [T^{-1}]$; (ii) $[k] = [L^{-1}]$.",
+      "answerText": "(i) $[\\omega] = [T^{-1}]$; (ii) $[k] = [L^{-1}]$.",
+      "solution": "The argument $(\\omega t - kx)$ of the sine function must be dimensionless:\n- **(i)** $[\\omega t] = [M^0 L^0 T^0] \\Rightarrow [\\omega] = \\dfrac{1}{[T]} = [M^0 L^0 T^{-1}]$\n- **(ii)** $[kx] = [M^0 L^0 T^0] \\Rightarrow [k] = \\dfrac{1}{[L]} = [M^0 L^{-1} T^0]$\n\n**Answer:** (i) $[T^{-1}]$; (ii) $[L^{-1}]$."
+    },
+    {
+      "id": "ex-2-35",
+      "num": "2.35",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Time for 20 oscillations of a pendulum is measured as t1= 39.6 s; t2= 39.9 s; t3= 39.5 s. What is the precision in the measurements? What is the accuracy of the measurement?",
+      "options": [],
+      "answer": "Precision $= 0.1\\text{ s}$ (for $20$ oscillations) or $0.005\\text{ s}$ (per oscillation); Mean time $= 39.7\\text{ s}$ and mean absolute error $= 0.17\\text{ s} \\approx 0.2\\text{ s}$.",
+      "answerText": "Precision $= 0.1\\text{ s}$ (for $20$ oscillations) or $0.005\\text{ s}$ (per oscillation); Mean time $= 39.7\\text{ s}$ and mean absolute error $= 0.17\\text{ s} \\approx 0.2\\text{ s}$.",
+      "solution": "- **Precision** is the least count of the measuring instrument. Since the readings $39.6\\text{ s}, 39.9\\text{ s}, 39.5\\text{ s}$ are recorded to $1$ decimal place:\n  - Precision for $20$ oscillations $= 0.1\\text{ s}$.\n  - Precision for $1$ oscillation $= \\dfrac{0.1}{20} = 0.005\\text{ s}$.\n\n- **Accuracy** is gauged from the mean value and mean absolute error:\n  $$t_{\\text{mean}} = \\dfrac{39.6 + 39.9 + 39.5}{3} = \\dfrac{119.0}{3} = 39.67\\text{ s} \\approx 39.7\\text{ s}$$\n  $$\\Delta t_{\\text{mean}} = \\dfrac{|39.6 - 39.7| + |39.9 - 39.7| + |39.5 - 39.7|}{3} = \\dfrac{0.1 + 0.2 + 0.2}{3} = 0.17\\text{ s} \\approx 0.2\\text{ s}$$\n  Hence $t = (39.7 \\pm 0.2)\\text{ s}$ (accuracy $\\approx \\pm 0.2\\text{ s}$ for $20$ oscillations)."
+    },
+    {
+      "id": "ex-2-36",
+      "num": "2.36",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A new system of units is proposed in which unit of mass is α kg, unit of length β m and unit of time γ s. How much will 5 J measure in this new system?",
+      "options": [],
+      "answer": "$5\\,\\alpha^{-1}\\beta^{-2}\\gamma^{2}$ new units",
+      "answerText": "$5\\,\\alpha^{-1}\\beta^{-2}\\gamma^{2}$ new units",
+      "solution": "Energy has dimensional formula $[M^1 L^2 T^{-2}]$. Using $n_2 = n_1 \\left(\\dfrac{M_1}{M_2}\\right)^1 \\left(\\dfrac{L_1}{L_2}\\right)^2 \\left(\\dfrac{T_1}{T_2}\\right)^{-2}$:\n$$n_2 = 5 \\left(\\dfrac{1\\text{ kg}}{\\alpha\\text{ kg}}\\right)^1 \\left(\\dfrac{1\\text{ m}}{\\beta\\text{ m}}\\right)^2 \\left(\\dfrac{1\\text{ s}}{\\gamma\\text{ s}}\\right)^{-2} = \\dfrac{5\\gamma^2}{\\alpha\\beta^2} = 5\\,\\alpha^{-1}\\beta^{-2}\\gamma^2$$\n\n**Answer:** $5\\,\\alpha^{-1}\\beta^{-2}\\gamma^2$ in the new system."
+    },
+    {
+      "id": "ex-2-37",
+      "num": "2.37",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The volume of a liquid flowing out per second of a pipe of length $l$ and radius $r$ is written by a student as $v = \\dfrac{\\pi P r^4}{8\\eta l}$, where $P$ is the pressure difference between the two ends of the pipe and $\\eta$ is coefficient of viscosity of the liquid having dimensional formula $[M L^{-1} T^{-1}]$. Check whether the equation is dimensionally correct.",
+      "options": [],
+      "answer": "Dimensionally correct.",
+      "answerText": "Dimensionally correct.",
+      "solution": "Dimensions of LHS (volume flow rate):\n$$[v] = \\dfrac{[\\text{Volume}]}{[\\text{Time}]} = [L^3 T^{-1}]$$\n\nDimensions of RHS ($\\dfrac{\\pi}{8}$ is dimensionless, $[P] = [M L^{-1} T^{-2}]$, $[r^4] = [L^4]$, $[\\eta] = [M L^{-1} T^{-1}]$, $[l] = [L]$):\n$$\\left[\\dfrac{\\pi P r^4}{8\\eta l}\\right] = \\dfrac{[M L^{-1} T^{-2}][L^4]}{[M L^{-1} T^{-1}][L]} = \\dfrac{[M L^3 T^{-2}]}{[M T^{-1}]} = [L^3 T^{-1}]$$\n\nSince $[\\text{LHS}] = [\\text{RHS}]$, the equation is **dimensionally correct**."
+    },
+    {
+      "id": "ex-2-38",
+      "num": "2.38",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A physical quantity $X$ is related to four measurable quantities $a, b, c$ and $d$ as follows: $X = a^2 b^3 c^{5/2} d^{-2}$. The percentage errors in the measurement of $a, b, c$ and $d$ are $1\\%, 2\\%, 3\\%$ and $4\\%$, respectively. What is the percentage error in quantity $X$? If the value of $X$ calculated on the basis of the above relation is $2.763$, to what value should you round off the result?",
+      "options": [],
+      "answer": "$23.5\\%$; rounded value $= 2.8$.",
+      "answerText": "$23.5\\%$; rounded value $= 2.8$.",
+      "solution": "Maximum percentage error in $X = a^2 b^3 c^{5/2} d^{-2}$:\n$$\\dfrac{\\Delta X}{X} \\times 100\\% = 2\\left(\\dfrac{\\Delta a}{a}\\right) + 3\\left(\\dfrac{\\Delta b}{b}\\right) + \\dfrac{5}{2}\\left(\\dfrac{\\Delta c}{c}\\right) + 2\\left(\\dfrac{\\Delta d}{d}\\right)$$\n$$= 2(1\\%) + 3(2\\%) + 2.5(3\\%) + 2(4\\%) = 2\\% + 6\\% + 7.5\\% + 8\\% = 23.5\\%$$\n\nFractional error $\\dfrac{\\Delta X}{X} = 0.235 \\approx 0.24$, so the absolute error $\\Delta X \\approx 0.235 \\times 2.763 \\approx 0.65$ lies in the **first decimal place**. Therefore, $2.763$ should be rounded off to $1$ decimal place: $2.8$.\n\n**Answer:** $23.5\\%$; rounded off to $2.8$."
+    },
+    {
+      "id": "ex-2-39",
+      "num": "2.39",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the expression $P = E l^2 m^{-5} G^{-2}$, $E, m, l$ and $G$ denote energy, mass, angular momentum and gravitational constant, respectively. Show that $P$ is a dimensionless quantity.",
+      "options": [],
+      "answer": "$[P] = [M^0 L^0 T^0]$ (dimensionless).",
+      "answerText": "$[P] = [M^0 L^0 T^0]$ (dimensionless).",
+      "solution": "Dimensional formulae of the quantities:\n- $[E] = [M L^2 T^{-2}]$\n- $[l] = [M L^2 T^{-1}] \\Rightarrow [l^2] = [M^2 L^4 T^{-2}]$\n- $[m^{-5}] = [M^{-5}]$\n- $[G] = [M^{-1} L^3 T^{-2}] \\Rightarrow [G^{-2}] = [M^2 L^{-6} T^4]$\n\nSubstituting into $P = E l^2 m^{-5} G^{-2}$:\n$$[P] = [M L^2 T^{-2}][M^2 L^4 T^{-2}][M^{-5}][M^2 L^{-6} T^4] = [M^{1+2-5+2} L^{2+4-6} T^{-2-2+4}] = [M^0 L^0 T^0]$$\nHence $P$ is a dimensionless quantity."
+    },
+    {
+      "id": "ex-2-40",
+      "num": "2.40",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If velocity of light c, Planck’s constant h and gravitational contant G are taken as fundamental quantities then express mass, length and time in terms of dimensions of these quantities.",
+      "options": [],
+      "answer": "$M \\propto \\sqrt{\\dfrac{hc}{G}}$, $L \\propto \\sqrt{\\dfrac{hG}{c^3}}$, $T \\propto \\sqrt{\\dfrac{hG}{c^5}}$.",
+      "answerText": "$M \\propto \\sqrt{\\dfrac{hc}{G}}$, $L \\propto \\sqrt{\\dfrac{hG}{c^3}}$, $T \\propto \\sqrt{\\dfrac{hG}{c^5}}$.",
+      "solution": "Given $[c] = [L T^{-1}]$, $[h] = [M L^2 T^{-1}]$, and $[G] = [M^{-1} L^3 T^{-2}]$.\n\nLet $[Q] = [c]^x [h]^y [G]^z = [M^{y-z} L^{x+2y+3z} T^{-x-y-2z}]$:\n\n1. **For Mass** $[M^1 L^0 T^0]$:\n   $y - z = 1$, $x + 2y + 3z = 0$, $-x - y - 2z = 0$.\n   Adding the last two gives $y + z = 0 \\Rightarrow y = \\dfrac{1}{2}, z = -\\dfrac{1}{2}, x = \\dfrac{1}{2}$.\n   $$[M] = [c^{1/2} h^{1/2} G^{-1/2}] = \\left[\\sqrt{\\dfrac{hc}{G}}\\right]$$\n\n2. **For Length** $[M^0 L^1 T^0]$:\n   $y - z = 0 \\Rightarrow y = z$; adding $x + 2y + 3z = 1$ and $-x - y - 2z = 0$ gives $y + z = 1 \\Rightarrow y = z = \\dfrac{1}{2}, x = -\\dfrac{3}{2}$.\n   $$[L] = [c^{-3/2} h^{1/2} G^{1/2}] = \\left[\\sqrt{\\dfrac{hG}{c^3}}\\right]$$\n\n3. **For Time** $[M^0 L^0 T^1]$:\n   Since $[T] = [L/c]$:\n   $$[T] = [c^{-5/2} h^{1/2} G^{1/2}] = \\left[\\sqrt{\\dfrac{hG}{c^5}}\\right]$$"
+    },
+    {
+      "id": "ex-2-41",
+      "num": "2.41",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An artificial satellite is revolving around a planet of mass $M$ and radius $R$, in a circular orbit of radius $r$. From Kepler's Third law about the period of a satellite around a common central body, square of the period of revolution $T$ is proportional to the cube of the radius of the orbit $r$. Show using dimensional analysis that $T = \\dfrac{k}{R}\\sqrt{\\dfrac{r^3}{g}}$, where $k$ is a dimensionless constant and $g$ is acceleration due to gravity.",
+      "options": [],
+      "answer": "$T = \\dfrac{k}{R}\\sqrt{\\dfrac{r^3}{g}}$",
+      "answerText": "$T = \\dfrac{k}{R}\\sqrt{\\dfrac{r^3}{g}}$",
+      "solution": "From Kepler's third law, $T^2 \\propto r^3 \\Rightarrow T \\propto r^{3/2}$.\nLet $T$ also depend on $g$ and $R$ as:\n$$T = k\\, r^{3/2} g^x R^y$$\nWriting dimensions on both sides:\n$$[M^0 L^0 T^1] = [L^{3/2}][L T^{-2}]^x [L]^y = [L^{\\frac{3}{2}+x+y} T^{-2x}]$$\nEquating powers of $T$ and $L$:\n- $-2x = 1 \\Rightarrow x = -\\dfrac{1}{2}$\n- $\\dfrac{3}{2} + x + y = 0 \\Rightarrow \\dfrac{3}{2} - \\dfrac{1}{2} + y = 0 \\Rightarrow y = -1$\n\nSubstituting $x = -\\dfrac{1}{2}$ and $y = -1$:\n$$T = k\\, r^{3/2} g^{-1/2} R^{-1} = \\dfrac{k}{R}\\sqrt{\\dfrac{r^3}{g}}$$"
+    },
+    {
+      "id": "ex-2-42",
+      "num": "2.42",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In an experiment to estimate the size of a molecule of oleic acid 1 mL of oleic acid is dissolved in 19 mL of alcohol. Then 1 mL of this solution is diluted to 20 mL by adding alcohol. Now 1 drop of this diluted solution is placed on water in a shallow trough. The solution spreads over the surface of water forming one molecule thick layer. Now, lycopodium powder is sprinkled evenly over the film and its diameter is measured. Knowing the volume of the drop and area of the film we can calculate the thickness of the film which will give us the size of oleic acid molecule. Read the passage carefully and answer the following questions: (a) Why do we dissolve oleic acid in alcohol? (b) What is the role of lycopodium powder? (c) What would be the volume of oleic acid in each mL of solution prepared? (d) How will you calculate the volume of n drops of this solution of oleic acid? (e) What will be the volume of oleic acid in one drop of this solution?",
+      "options": [],
+      "answer": "(a) Oleic acid dissolves in alcohol, not water; (b) Lycopodium powder outlines the circular film for diameter measurement; (c) $\\dfrac{1}{400}\\text{ mL}$; (d) Using a burette/measuring cylinder; (e) $\\dfrac{V}{400n}\\text{ mL}$.",
+      "answerText": "(a) Oleic acid dissolves in alcohol, not water; (b) Lycopodium powder outlines the circular film for diameter measurement; (c) $\\dfrac{1}{400}\\text{ mL}$; (d) Using a burette/measuring cylinder; (e) $\\dfrac{V}{400n}\\text{ mL}$.",
+      "solution": "- **(a)** Oleic acid does not dissolve in water, whereas it dissolves readily in alcohol. Dissolving it in alcohol allows us to dilute it to a very small known concentration so that a single drop forms a monomolecular layer after alcohol evaporates.\n- **(b)** Lycopodium powder floats on water. When the drop of oleic acid solution spreads, it pushes the powder outward and clears a distinct circular boundary, making it easy to measure the diameter (and area) of the film.\n- **(c)** First dilution: $1\\text{ mL}$ oleic acid in $1 + 19 = 20\\text{ mL}$ solution $\\Rightarrow \\dfrac{1}{20}\\text{ mL}$ per $\\text{mL}$.\n  Second dilution: $1\\text{ mL}$ of this diluted to $20\\text{ mL}$ $\\Rightarrow \\dfrac{1}{20} \\times \\dfrac{1}{20} = \\dfrac{1}{400}\\text{ mL}$ of oleic acid per $\\text{mL}$ of solution.\n- **(d)** Deliver $n$ drops from the dropper into a graduated burette or measuring cylinder and note the total volume $V$ directly (giving volume of $1$ drop $= V/n$).\n- **(e)** Volume of $1$ drop $= \\dfrac{V}{n}\\text{ mL}$, so volume of oleic acid in $1$ drop $= \\dfrac{V}{400n}\\text{ mL}$."
+    },
+    {
+      "id": "ex-2-43",
+      "num": "2.43",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(a) How many astronomical units (A.U.) make 1 parsec? (b) Consider a sunlike star at a distance of 2 parsecs. When it is seen through a telescope with 100 magnification, what should be the angular size of the star? Sun appears to be (1/2)° from the earth. Due to atmospheric fluctuations, eye can’t resolve objects smaller than 1 arc minute. (c) Mars has approximately half of the earth’s diameter. When it is closest to the earth it is at about 1/2 A.U. from the earth. Calculate what size it will appear when seen through the same telescope. (Comment : This is to illustrate why a telescope can magnify planets but not stars.)",
+      "options": [],
+      "answer": "(a) $2.06 \\times 10^5\\text{ AU} \\approx 2 \\times 10^5\\text{ AU}$; (b) $7.5 \\times 10^{-3}\\text{ arcmin}$ (appears $\\sim 1\\text{ arcmin}$ due to atmospheric fluctuations); (c) $1.3'\\text{ (appears } \\sim 1.3\\text{ arcmin, clearly resolved)}$.",
+      "answerText": "(a) $2.06 \\times 10^5\\text{ AU} \\approx 2 \\times 10^5\\text{ AU}$; (b) $7.5 \\times 10^{-3}\\text{ arcmin}$ (appears $\\sim 1\\text{ arcmin}$ due to atmospheric fluctuations); (c) $1.3'\\text{ (appears } \\sim 1.3\\text{ arcmin, clearly resolved)}$.",
+      "solution": "**(a)** By definition, $1\\text{ parsec}$ is the distance at which $1\\text{ AU}$ subtends an angle of $1''$ ($1\\text{ arcsec}$):\n$$1'' = \\dfrac{\\pi}{180 \\times 3600}\\text{ rad} \\Rightarrow 1\\text{ parsec} = \\dfrac{1\\text{ AU}}{1''} = \\dfrac{180 \\times 3600}{\\pi}\\text{ AU} = 206265\\text{ AU} \\approx 2 \\times 10^5\\text{ AU}$$\n\n**(b)** At $1\\text{ AU}$, the Sun has angular diameter $0.5^\\circ = 30'$. At $2\\text{ parsecs} \\approx 4 \\times 10^5\\text{ AU}$, a sun-like star subtends:\n$$\\theta = \\dfrac{30'}{4 \\times 10^5} = 7.5 \\times 10^{-5}\\text{ arcmin}$$\nWith $100\\times$ magnification, $\\theta' = 100 \\times 7.5 \\times 10^{-5} = 7.5 \\times 10^{-3}\\text{ arcmin}$ (at $1\\text{ pc}$, $15 \\times 10^{-3}\\text{ arcmin}$). Since this is far below the atmospheric resolution limit of $1'$, the star still appears as a twinkling point of about $1'$.\n\n**(c)** From Problem 2.25, $D_{\\text{earth}} \\approx \\dfrac{D_{\\text{sun}}}{100}$, so $D_{\\text{mars}} \\approx \\dfrac{D_{\\text{earth}}}{2} \\approx \\dfrac{D_{\\text{sun}}}{200}$.\nAt distance $\\dfrac{1}{2}\\text{ AU}$, the angular diameter of Mars is:\n$$\\theta_{\\text{mars}} = \\dfrac{D_{\\text{mars}} / (0.5\\text{ AU})}{D_{\\text{sun}} / (1\\text{ AU})} \\times 30' = \\dfrac{1}{100} \\times 30' = 0.3'$$\nWith $100\\times$ magnification, Mars appears to have an angular diameter of $100 \\times 0.3' = 30'$ ($0.5^\\circ$, easily exceeding $1'$). Thus a telescope magnifies planets into discs, whereas distant stars remain unresolved points."
+    },
+    {
+      "id": "ex-2-44",
+      "num": "2.44",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Einstein's mass-energy relation emerging out of his famous theory of relativity relates mass ($m$) to energy ($E$) as $E = mc^2$, where $c$ is speed of light in vacuum. At the nuclear level, the magnitudes of energy are very small. The energy at nuclear level is usually measured in $\\text{MeV}$, where $1\\text{ MeV} = 1.6 \\times 10^{-13}\\text{ J}$; the masses are measured in unified atomic mass unit ($\\text{u}$) where $1\\text{ u} = 1.67 \\times 10^{-27}\\text{ kg}$. (a) Show that the energy equivalent of $1\\text{ u}$ is $931.5\\text{ MeV}$. (b) A student writes the relation as $1\\text{ u} = 931.5\\text{ MeV}$. The teacher points out that the relation is dimensionally incorrect. Write the correct relation.",
+      "options": [],
+      "answer": "(a) $E = mc^2 \\approx 931.5\\text{ MeV}$; (b) $1\\text{ u} \\times c^2 = 931.5\\text{ MeV}$.",
+      "answerText": "(a) $E = mc^2 \\approx 931.5\\text{ MeV}$; (b) $1\\text{ u} \\times c^2 = 931.5\\text{ MeV}$.",
+      "solution": "**(a)** Using precise values $1\\text{ u} = 1.6605 \\times 10^{-27}\\text{ kg}$, $c = 2.9979 \\times 10^8\\text{ m s}^{-1}$, and $1\\text{ MeV} = 1.6022 \\times 10^{-13}\\text{ J}$:\n$$E = mc^2 = 1.6605 \\times 10^{-27} \\times (2.9979 \\times 10^8)^2 = 1.4924 \\times 10^{-10}\\text{ J}$$\nConverting to $\\text{MeV}$:\n$$E = \\dfrac{1.4924 \\times 10^{-10}}{1.6022 \\times 10^{-13}} = 931.5\\text{ MeV}$$\n\n**(b)** Mass ($\\text{u}$) and energy ($\\text{MeV}$) have different dimensions, so writing $1\\text{ u} = 931.5\\text{ MeV}$ is dimensionally incorrect. The dimensionally correct relation is:\n$$1\\text{ u} \\times c^2 = 931.5\\text{ MeV} \\quad \\text{or} \\quad 1\\text{ u} = 931.5\\text{ MeV}/c^2$$"
+    }
+  ]
+}

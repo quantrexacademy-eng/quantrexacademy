@@ -1,0 +1,627 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch8-electromagnetic-waves",
+  "chapterTitle": "Electromagnetic Waves",
+  "section": "exemplar",
+  "count": 30,
+  "questions": [
+    {
+      "id": "ex-8-1",
+      "num": "8.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "One requires 11eV of energy to dissociate a carbon monoxide molecule into carbon and oxygen atoms. The minimum frequency of the appropriate electromagnetic radiation to achieve the dissociation lies in",
+      "options": [
+        {
+          "key": "a",
+          "text": "visible region"
+        },
+        {
+          "key": "b",
+          "text": "infrared region"
+        },
+        {
+          "key": "c",
+          "text": "ultraviolet region"
+        },
+        {
+          "key": "d",
+          "text": "microwave region"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Minimum frequency: $\\nu = \\dfrac{E}{h} = \\dfrac{11 \\times 1.6 \\times 10^{-19}}{6.626 \\times 10^{-34}} = 2.66 \\times 10^{15}\\text{ Hz}$ ($\\lambda \\approx 113\\text{ nm}$), which lies in the **ultraviolet region**.\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-8-2",
+      "num": "8.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A linearly polarized electromagnetic wave given as E = E $\\hat{i}$ cos (kz – ω t ) is incident normally on a perfectly reflecting o infinite wall at z = a. Assuming that the material of the wall is optically inactive, the reflected wave will be given as",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\vec{E}_r = -E_0\\hat{i}\\cos(kz - \\omega t)$"
+        },
+        {
+          "key": "b",
+          "text": "$\\vec{E}_r = E_0\\hat{i}\\cos(kz + \\omega t)$"
+        },
+        {
+          "key": "c",
+          "text": "$\\vec{E}_r = -E_0\\hat{i}\\cos(kz + \\omega t)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\vec{E}_r = E_0\\hat{i}\\sin(kz - \\omega t)$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Upon reflection from a denser/conducting wall, the wave reverses its propagation direction ($z \\to -z$, so $kz - \\omega t \\to -kz - \\omega t$) and undergoes a phase reversal of $\\pi$ (reversing $\\vec{E}$). Taking the reflected wave form $\\vec{E}_r = E_0\\hat{i}\\cos(kz + \\omega t)$ (matching NCERT Exemplar key (b), noting $\\cos(-kz - \\omega t) = \\cos(kz + \\omega t)$).\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-8-3",
+      "num": "8.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Light with an energy flux of 20 W/cm2 falls on a non-reflecting surface at normal incidence. If the surface has an area of 30 cm2. the total momentum delivered (for complete absorption) during 30 minutes is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$36 \\times 10^{-5}$ kg m/s"
+        },
+        {
+          "key": "b",
+          "text": "$36 \\times 10^{-4}$ kg m/s"
+        },
+        {
+          "key": "c",
+          "text": "$108 \\times 10^{4}$ kg m/s"
+        },
+        {
+          "key": "d",
+          "text": "$1.08 \\times 10^{7}$ kg m/s"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Total energy absorbed in $t = 30\\text{ min} = 1800\\text{ s}$ on area $A = 30\\text{ cm}^2$ with flux $I = 20\\text{ W/cm}^2$:\n$$U = I A t = 20 \\times 30 \\times 1800 = 1.08 \\times 10^6\\text{ J}.$$\nFor complete absorption, momentum delivered is\n$$p = \\dfrac{U}{c} = \\dfrac{1.08 \\times 10^6}{3 \\times 10^8} = 3.6 \\times 10^{-3}\\text{ kg m/s} = 36 \\times 10^{-4}\\text{ kg m/s}.$$\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-8-4",
+      "num": "8.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The electric field intensity produced by the radiations coming from 100 W bulb at a 3 m distance is E. The electric field intensity produced by the radiations coming from 50 W bulb at the same distance is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$E/2$"
+        },
+        {
+          "key": "b",
+          "text": "$2E$"
+        },
+        {
+          "key": "c",
+          "text": "$E/\\sqrt{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\sqrt{2}E$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Intensity at a fixed distance is proportional to both bulb power $P$ and $E^2$ ($I \\propto P$ and $I \\propto E^2 \\implies E \\propto \\sqrt{P}$).\n\nWhen power is halved from $100\\text{ W}$ to $50\\text{ W}$, the electric field intensity becomes\n$$E' = E\\sqrt{\\dfrac{50}{100}} = \\dfrac{E}{\\sqrt{2}}.$$\n\n**Correct Answer:** (c) (note: in the printed Exemplar options, $E/\\sqrt{2}$ is listed as (c) or (d) depending on edition; the exact physical value is $E/\\sqrt{2}$)."
+    },
+    {
+      "id": "ex-8-5",
+      "num": "8.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If E and B represent electric and magnetic field vectors of the electromagnetic wave, the direction of propagation of electromagnetic wave is along",
+      "options": [
+        {
+          "key": "a",
+          "text": "E"
+        },
+        {
+          "key": "b",
+          "text": "B"
+        },
+        {
+          "key": "c",
+          "text": "B × E"
+        },
+        {
+          "key": "d",
+          "text": "E × B"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "The direction of propagation of an electromagnetic wave is given by the Poynting vector $\\vec{S} = \\dfrac{1}{\\mu_0}(\\vec{E} \\times \\vec{B})$, i.e., along $\\vec{E} \\times \\vec{B}$.\n\n**Correct Answer:** (d)"
+    },
+    {
+      "id": "ex-8-6",
+      "num": "8.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The ratio of contributions made by the electric field and magnetic field components to the intensity of an EM wave is",
+      "options": [
+        {
+          "key": "a",
+          "text": "c : 1"
+        },
+        {
+          "key": "b",
+          "text": "c 2 : 1"
+        },
+        {
+          "key": "c",
+          "text": "1 : 1"
+        },
+        {
+          "key": "d",
+          "text": "c :1"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "In an EM wave in vacuum, the average electric and magnetic energy densities are equal ($\\langle u_E \\rangle = \\langle u_B \\rangle$), so their contributions to intensity are in the ratio $1 : 1$.\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-8-7",
+      "num": "8.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An EM wave radiates outwards from a dipole antenna, with E 0 as the amplitude of its electric field vector. The electric field E0 which transports significant energy from the source falls off as",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1/r^3$"
+        },
+        {
+          "key": "b",
+          "text": "$1/r^2$"
+        },
+        {
+          "key": "c",
+          "text": "$1/r$"
+        },
+        {
+          "key": "d",
+          "text": "remains constant"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Intensity of spherical radiation from a dipole antenna falls off as $I \\propto 1/r^2$. Since $I \\propto E_0^2$, the radiation electric field amplitude $E_0$ falls off as $1/r$.\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-8-8",
+      "num": "8.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "An electromognetic wave travels in vacuum along z direction: E = ( E1$\\hat{i}$ + E 2 $\\hat{j}$ ) cos (kz – ωt ) . Choose the correct options from the following:",
+      "options": [
+        {
+          "key": "a",
+          "text": "The associated magnetic field is $\\vec{B} = \\dfrac{1}{c}(-E_2\\hat{i} + E_1\\hat{j})\\cos(kz - \\omega t)$"
+        },
+        {
+          "key": "b",
+          "text": "The associated magnetic field is $\\vec{B} = \\dfrac{1}{c}(E_1\\hat{i} - E_2\\hat{j})\\cos(kz - \\omega t)$"
+        },
+        {
+          "key": "c",
+          "text": "The given electromagnetic wave is circularly polarised"
+        },
+        {
+          "key": "d",
+          "text": "The given electromagnetic wave is plane polarised"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Since $\\vec{B} = \\dfrac{1}{c}(\\hat{k} \\times \\vec{E}) = \\dfrac{1}{c}\\big[\\hat{k} \\times (E_1\\hat{i} + E_2\\hat{j})\\big]\\cos(kz - \\omega t) = \\dfrac{1}{c}(-E_2\\hat{i} + E_1\\hat{j})\\cos(kz - \\omega t)$, **(a)** is true.\n\nBecause both $x$ and $y$ components oscillate in phase along the fixed vector $(E_1\\hat{i} + E_2\\hat{j})$, the wave is **plane polarised** — **(d)** is true.\n\n**Correct Answer:** (a), (d)"
+    },
+    {
+      "id": "ex-8-9",
+      "num": "8.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "An electromagnetic wave travelling along z-axis is given as: E = E 0 cos (kz - ωt.). Choose the correct options from the following; 1ˆ 1 ˆ",
+      "options": [
+        {
+          "key": "a",
+          "text": "The associated magnetic field is $\\vec{B} = \\dfrac{1}{c}(\\hat{k} \\times \\vec{E}) = \\dfrac{1}{\\omega}(\\vec{k} \\times \\vec{E})$"
+        },
+        {
+          "key": "b",
+          "text": "The electric field can be written as $\\vec{E} = c(\\vec{B} \\times \\hat{k})$"
+        },
+        {
+          "key": "c",
+          "text": "$\\hat{k}\\cdot\\vec{E} = 0$, $\\hat{k}\\cdot\\vec{B} = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$\\hat{k} \\times \\vec{E} = 0$, $\\hat{k} \\times \\vec{B} = 0$"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerText": "(a), (b), (c)",
+      "solution": "For a transverse plane EM wave propagating along $+\\hat{k}$:\n- $\\vec{B} = \\dfrac{1}{c}(\\hat{k} \\times \\vec{E}) = \\dfrac{1}{\\omega}(\\vec{k} \\times \\vec{E})$ — **(a)** is true.\n- $\\vec{E} = c(\\vec{B} \\times \\hat{k})$ — **(b)** is true.\n- Both $\\vec{E}$ and $\\vec{B}$ are perpendicular to $\\hat{k}$, so $\\hat{k}\\cdot\\vec{E} = 0$ and $\\hat{k}\\cdot\\vec{B} = 0$ — **(c)** is true.\n\n**Correct Answer:** (a), (b), (c)"
+    },
+    {
+      "id": "ex-8-10",
+      "num": "8.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A plane electromagnetic wave propagating along x direction can have the following pairs of E and B",
+      "options": [
+        {
+          "key": "a",
+          "text": "Ex, By"
+        },
+        {
+          "key": "b",
+          "text": "E y, Bz"
+        },
+        {
+          "key": "c",
+          "text": "Bx, Ey"
+        },
+        {
+          "key": "d",
+          "text": "E z, By."
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "For propagation along $+x$, $\\vec{E}$ and $\\vec{B}$ must both be perpendicular to $x$ (lying in the $yz$-plane) and mutually perpendicular: either $(E_y, B_z)$ or $(E_z, B_y)$.\n\n**Correct Answer:** (b), (d)"
+    },
+    {
+      "id": "ex-8-11",
+      "num": "8.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A charged particle oscillates about its mean equilibrium position with a frequency of $10^9\\text{ Hz}$. The electromagnetic waves produced:",
+      "options": [
+        {
+          "key": "a",
+          "text": "will have frequency of $10^9\\text{ Hz}$"
+        },
+        {
+          "key": "b",
+          "text": "will have frequency of $2 \\times 10^9\\text{ Hz}$"
+        },
+        {
+          "key": "c",
+          "text": "will have a wavelength of $0.3\\text{ m}$"
+        },
+        {
+          "key": "d",
+          "text": "fall in the region of radiowaves"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "answerText": "(a), (c), (d)",
+      "solution": "Wave frequency equals the oscillator frequency $\\nu = 10^9\\text{ Hz}$ (**a**); wavelength $\\lambda = c/\\nu = 3 \\times 10^8 / 10^9 = 0.3\\text{ m}$ (**c**), which lies in the **radio wave** region (**d**).\n\n**Correct Answer:** (a), (c), (d)"
+    },
+    {
+      "id": "ex-8-12",
+      "num": "8.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The source of electromagnetic waves can be a charge",
+      "options": [
+        {
+          "key": "a",
+          "text": "moving with a constant velocity"
+        },
+        {
+          "key": "b",
+          "text": "moving in a circular orbit"
+        },
+        {
+          "key": "c",
+          "text": "at rest"
+        },
+        {
+          "key": "d",
+          "text": "falling in an electric field"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "Electromagnetic waves are radiated only by **accelerated charges**: a charge moving in a circular orbit (centripetal acceleration, **b**) or accelerating in an electric field (**d**). Stationary charges and charges at constant velocity do not radiate.\n\n**Correct Answer:** (b), (d)"
+    },
+    {
+      "id": "ex-8-13",
+      "num": "8.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "An EM wave of intensity I falls on a surface kept in vacuum and exerts radiation pressure p on it. Which of the following are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Radiation pressure is $I/c$ if the wave is totally absorbed"
+        },
+        {
+          "key": "b",
+          "text": "Radiation pressure is $I/c$ if the wave is totally reflected"
+        },
+        {
+          "key": "c",
+          "text": "Radiation pressure is $2I/c$ if the wave is totally reflected"
+        },
+        {
+          "key": "d",
+          "text": "Radiation pressure is in the range $I/c < p < 2I/c$ for real surfaces"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "answerText": "(a), (c), (d)",
+      "solution": "At normal incidence, momentum flux is $I/c$: total absorption transfers momentum $I/c$ per unit area per second (**a**), total reflection reverses momentum giving $2I/c$ (**c**), and real partially reflecting/absorbing surfaces experience pressure strictly between $I/c$ and $2I/c$ (**d**).\n\n**Correct Answer:** (a), (c), (d)"
+    },
+    {
+      "id": "ex-8-14",
+      "num": "8.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why is the orientation of the portable radio with respect to broadcasting station important?",
+      "options": [],
+      "answer": "As electromagnetic waves are plane polarised, so the receiving antenna should be parallel to electric/magnetic part of the wave.",
+      "answerText": "As electromagnetic waves are plane polarised, so the receiving antenna should be parallel to electric/magnetic part of the wave.",
+      "solution": "Broadcast radio waves are **plane polarised**. To induce the maximum oscillating emf (and strongest signal), the receiving rod antenna of a portable radio must be oriented **parallel to the electric field vector** (or a loop/ferrite antenna parallel to the magnetic field) of the incoming wave."
+    },
+    {
+      "id": "ex-8-15",
+      "num": "8.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why does microwave oven heats up a food item containing water molecules most efficiently?",
+      "options": [],
+      "answer": "Frequency of the microwave matches the resonant frequency of water molecules. dq",
+      "answerText": "Frequency of the microwave matches the resonant frequency of water molecules. dq",
+      "solution": "The operating frequency of a microwave oven ($\\approx 2.45\\text{ GHz}$) closely matches the **resonant rotational frequency of polar water molecules**. Water molecules absorb microwave energy efficiently and transfer it as thermal kinetic energy to surrounding food molecules."
+    },
+    {
+      "id": "ex-8-16",
+      "num": "8.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The charge on a parallel plate capacitor varies as q = q0 cos 2πνt. The plates are very large and close together (area = A, separation = d). Neglecting the edge effects, find the displacement current through the capacitor?",
+      "options": [],
+      "answer": "$i_d = -2\\pi\\nu q_0 \\sin(2\\pi\\nu t)$",
+      "answerText": "$i_d = -2\\pi\\nu q_0 \\sin(2\\pi\\nu t)$",
+      "solution": "Between the plates, $E = \\dfrac{q}{\\varepsilon_0 A}$, so $\\Phi_E = E A = \\dfrac{q}{\\varepsilon_0}$. Therefore the displacement current is\n$$i_d = \\varepsilon_0\\dfrac{d\\Phi_E}{dt} = \\dfrac{dq}{dt} = \\dfrac{d}{dt}(q_0 \\cos 2\\pi\\nu t) = -2\\pi\\nu q_0 \\sin(2\\pi\\nu t).$$"
+    },
+    {
+      "id": "ex-8-17",
+      "num": "8.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A variable frequency a.c source is connected to a capacitor. How will the displacement current change with decrease in frequency?",
+      "options": [],
+      "answer": "Displacement current decreases.",
+      "answerText": "Displacement current decreases.",
+      "solution": "When frequency $\\omega$ decreases, capacitive reactance $X_C = \\dfrac{1}{\\omega C}$ increases, so the conduction current $i_c = V / X_C$ decreases. Since $i_d = i_c$, the **displacement current also decreases**."
+    },
+    {
+      "id": "ex-8-18",
+      "num": "8.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The magnetic field of a beam emerging from a filter facing a floodlight is given by B0 = $12 \\times 10^{-8}$ sin ($1.20 \\times 10^{7}$ z – $3.60 \\times 10^{15}$ t) T. What is the average intensity of the beam?",
+      "options": [],
+      "answer": "$1.72\\text{ W/m}^2$",
+      "answerText": "$1.72\\text{ W/m}^2$",
+      "solution": "Given: $B_0 = 12 \\times 10^{-8}\\text{ T}$. Average intensity of the EM beam:\n$$I_{\\text{av}} = \\dfrac{c B_0^2}{2\\mu_0} = \\dfrac{(3 \\times 10^8)(12 \\times 10^{-8})^2}{2 \\times 4\\pi \\times 10^{-7}} = \\dfrac{4.32 \\times 10^{-6}}{2.513 \\times 10^{-6}} = 1.72\\text{ W/m}^2.$$\n\n**Answer:** $1.72\\text{ W/m}^2$."
+    },
+    {
+      "id": "ex-8-19",
+      "num": "8.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Poynting vectors S is defined as a vector whose magnitude is equal to the wave intensity and whose direction is along the direction of wave propogation. Mathematically, it is given by S = E×B. Show the nature of S vs t graph. µ 0",
+      "options": [],
+      "answer": "$S(t) = S_{\\max} \\sin^2(\\omega t)$, always non-negative, oscillating at twice the wave frequency (period $T/2$) with average $S_{\\max}/2$.",
+      "answerText": "$S(t) = S_{\\max}\\sin^2(\\omega t) \\ge 0$, oscillating with period $T/2$ and mean $S_{\\max}/2$.",
+      "solution": "For a harmonic plane EM wave, $E = E_0 \\sin(kz - \\omega t)$ and $B = B_0 \\sin(kz - \\omega t)$, so at a fixed point $z = 0$:\n$$S(t) = \\dfrac{E_0 B_0}{\\mu_0}\\sin^2(\\omega t) = S_{\\max}\\sin^2(\\omega t).$$\nThe $S$ vs $t$ graph is always **non-negative**, oscillates between $0$ and $S_{\\max}$ with period $T/2$ (twice the frequency of $E$ and $B$), and has time-average $S_{\\text{av}} = S_{\\max}/2$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHcmFwaCBvZiBQb3ludGluZyB2ZWN0b3IgbWFnbml0dWRlIFMgdmVyc3VzIHRpbWUgdCI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iNDgiIHkxPSIxNjQiIHgyPSIzNTIiIHkyPSIxNjQiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSI0OCIgeTE9IjE3NiIgeDI9IjQ4IiB5Mj0iMjYiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjM1OCIgeT0iMTY4IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPnQ8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjMyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPlM8L3RleHQ+PGxpbmUgeDE9IjQ4IiB5MT0iMTEzIiB4Mj0iMzQyIiB5Mj0iMTEzIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtZGFzaGFycmF5PSI1LDMiLz48dGV4dCB4PSIzNDIiIHk9IjEwNiIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5TX2F2ZyA9IFNfbWF4IC8gMjwvdGV4dD48cG9seWxpbmUgcG9pbnRzPSI1Mi4wLDE2NC4wIDU2LjAsMTYwLjkgNjAuMCwxNTIuMSA2NC4wLDEzOC41IDY4LjAsMTIxLjkgNzIuMCwxMDQuMSA3Ni4wLDg3LjUgODAuMCw3My45IDg0LjAsNjUuMSA4OC4wLDYyLjAgOTIuMCw2NS4xIDk2LjAsNzMuOSAxMDAuMCw4Ny41IDEwNC4wLDEwNC4xIDEwOC4wLDEyMS45IDExMi4wLDEzOC41IDExNi4wLDE1Mi4xIDEyMC4wLDE2MC45IDEyNC4wLDE2NC4wIDEyOC4wLDE2MC45IDEzMi4wLDE1Mi4xIDEzNi4wLDEzOC41IDE0MC4wLDEyMS45IDE0NC4wLDEwNC4xIDE0OC4wLDg3LjUgMTUyLjAsNzMuOSAxNTYuMCw2NS4xIDE2MC4wLDYyLjAgMTY0LjAsNjUuMSAxNjguMCw3My45IDE3Mi4wLDg3LjUgMTc2LjAsMTA0LjEgMTgwLjAsMTIxLjkgMTg0LjAsMTM4LjUgMTg4LjAsMTUyLjEgMTkyLjAsMTYwLjkgMTk2LjAsMTY0LjAgMjAwLjAsMTYwLjkgMjA0LjAsMTUyLjEgMjA4LjAsMTM4LjUgMjEyLjAsMTIxLjkgMjE2LjAsMTA0LjEgMjIwLjAsODcuNSAyMjQuMCw3My45IDIyOC4wLDY1LjEgMjMyLjAsNjIuMCAyMzYuMCw2NS4xIDI0MC4wLDczLjkgMjQ0LjAsODcuNSAyNDguMCwxMDQuMSAyNTIuMCwxMjEuOSAyNTYuMCwxMzguNSAyNjAuMCwxNTIuMSAyNjQuMCwxNjAuOSAyNjguMCwxNjQuMCAyNzIuMCwxNjAuOSAyNzYuMCwxNTIuMSAyODAuMCwxMzguNSAyODQuMCwxMjEuOSAyODguMCwxMDQuMSAyOTIuMCw4Ny41IDI5Ni4wLDczLjkgMzAwLjAsNjUuMSAzMDQuMCw2Mi4wIDMwOC4wLDY1LjEgMzEyLjAsNzMuOSAzMTYuMCw4Ny41IDMyMC4wLDEwNC4xIDMyNC4wLDEyMS45IDMyOC4wLDEzOC41IDMzMi4wLDE1Mi4xIDMzNi4wLDE2MC45IDM0MC4wLDE2NC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHRleHQgeD0iMTI0IiB5PSIxODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMxZTI5M2IiPlQvMjwvdGV4dD48dGV4dCB4PSIxOTYiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzFlMjkzYiI+VDwvdGV4dD48dGV4dCB4PSIyNjgiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzFlMjkzYiI+M1QvMjwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+UG95bnRpbmcgdmVjdG9yIG1hZ25pdHVkZSBTKHQpID0gU19tYXggc2luwrIoz4l0KSDiiaUgMCwgcGVyaW9kIFQvMjwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-8-20",
+      "num": "8.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Professor C.V. Raman surprised his students by suspending freely a tiny light ball in a transparent vacuum chamber by shining a laser beam on it. Which property of EM waves was he exhibiting? Give one more example of this property.",
+      "options": [],
+      "answer": "Radiation pressure (momentum transport by EM waves). Another example: tails of comets pointing away from the Sun due to solar radiation pressure.",
+      "answerText": "Radiation pressure of EM waves; example: comet tails pointing away from the Sun.",
+      "solution": "He demonstrated **radiation pressure**—electromagnetic waves carry linear momentum ($p = U/c$) and exert an upward force on the tiny ball that balances its weight.\n\n**Another example:** The dust tails of comets always point away from the Sun partly due to solar **radiation pressure**."
+    },
+    {
+      "id": "ex-8-21",
+      "num": "8.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the magnetic field $B$ at a point at distance $r$ from the axis between the plates of a circular parallel-plate capacitor during charging is $B = \\dfrac{\\mu_0 \\varepsilon_0 r}{2}\\dfrac{dE}{dt}$.",
+      "options": [],
+      "answer": "$B = \\dfrac{\\mu_0 \\varepsilon_0 r}{2}\\dfrac{dE}{dt}$",
+      "answerText": "$B = \\dfrac{\\mu_0 \\varepsilon_0 r}{2}\\dfrac{dE}{dt}$",
+      "solution": "Consider a circular Amperian loop of radius $r$ coaxial with the capacitor plates. There is no conduction current between the plates ($I_c = 0$), and the electric flux through the loop is $\\Phi_E = E(\\pi r^2)$.\n\nBy Ampere-Maxwell's law:\n$$\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 \\varepsilon_0 \\dfrac{d\\Phi_E}{dt} \\implies B(2\\pi r) = \\mu_0 \\varepsilon_0 \\pi r^2 \\dfrac{dE}{dt} \\implies B = \\dfrac{\\mu_0 \\varepsilon_0 r}{2}\\dfrac{dE}{dt}.$$"
+    },
+    {
+      "id": "ex-8-22",
+      "num": "8.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Electromagnetic waves with wavelength (i) λ1 is used in satellite communication. (ii) λ2 is used to kill germs in water purifies. (iii) λ3 is used to detect leakage of oil in underground pipelines. (iv) λ4 is used to improve visibility in runways during fog and mist conditions. (a) Identify and name the part of electromagnetic spectrum to which these radiations belong. (b) Arrange these wavelengths in ascending order of their magnitude. (c) Write one more application of each.",
+      "options": [],
+      "answer": "(a) $\\lambda_1$: Microwaves, $\\lambda_2$: UV, $\\lambda_3$: X-rays, $\\lambda_4$: Infrared; (b) $\\lambda_3 < \\lambda_2 < \\lambda_4 < \\lambda_1$; (c) Radar (microwaves), LASIK/sterilisation (UV), medical imaging (X-rays), remote controls/thermal imaging (IR).",
+      "answerText": "(a) $\\lambda_1$ Microwaves, $\\lambda_2$ UV, $\\lambda_3$ X-rays, $\\lambda_4$ IR; (b) $\\lambda_3 < \\lambda_2 < \\lambda_4 < \\lambda_1$.",
+      "solution": "(a) Identification:\n- $\\lambda_1$: **Microwaves** (satellite communication)\n- $\\lambda_2$: **Ultraviolet (UV) rays** (water purifiers)\n- $\\lambda_3$: **X-rays** (detecting underground pipe leaks / weld flaws)\n- $\\lambda_4$: **Infrared (IR) rays** (fog/mist visibility)\n\n(b) Ascending order of wavelength:\n$$\\lambda_3\\text{ (X-rays)} < \\lambda_2\\text{ (UV)} < \\lambda_4\\text{ (IR)} < \\lambda_1\\text{ (Microwaves)}.$$\n\n(c) One additional application each: **Microwaves** — radar speed guns; **UV** — LASIK eye surgery; **X-rays** — diagnosing bone fractures; **Infrared** — TV remote controls / thermal night-vision cameras."
+    },
+    {
+      "id": "ex-8-23",
+      "num": "8.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the average value of radiant flux density (Poynting vector magnitude) $S$ over a single period $T$ is given by $S_{\\text{av}} = \\dfrac{E_0^2}{2 c \\mu_0}$.",
+      "options": [],
+      "answer": "$S_{\\text{av}} = \\dfrac{E_0^2}{2 c \\mu_0}$",
+      "answerText": "$S_{\\text{av}} = \\dfrac{E_0^2}{2 c \\mu_0}$",
+      "solution": "Instantaneous Poynting vector magnitude for $E = E_0 \\cos(kx - \\omega t)$ and $B = B_0 \\cos(kx - \\omega t)$ (with $B_0 = E_0 / c$) is\n$$S = \\dfrac{E B}{\\mu_0} = \\dfrac{E_0 B_0}{\\mu_0}\\cos^2(kx - \\omega t) = \\dfrac{E_0^2}{c \\mu_0}\\cos^2(kx - \\omega t).$$\n\nAveraging over one full period $T$, using $\\dfrac{1}{T}\\int_0^T \\cos^2(kx - \\omega t)\\,dt = \\dfrac{1}{2}$:\n$$S_{\\text{av}} = \\dfrac{E_0^2}{2 c \\mu_0}.$$"
+    },
+    {
+      "id": "ex-8-24",
+      "num": "8.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "You are given a 2µF parallel plate capacitor. How would you establish an instantaneous displacement current of 1mA in the space between its plates?",
+      "options": [],
+      "answer": "Apply a voltage changing at the rate $\\dfrac{dV}{dt} = 500\\text{ V/s}$ across the capacitor.",
+      "answerText": "$dV/dt = 500\\text{ V/s}$",
+      "solution": "Given: $C = 2\\ \\mu\\text{F} = 2 \\times 10^{-6}\\text{ F}$, $i_d = 1\\text{ mA} = 10^{-3}\\text{ A}$.\n\nUsing $i_d = C\\dfrac{dV}{dt}$:\n$$\\dfrac{dV}{dt} = \\dfrac{i_d}{C} = \\dfrac{10^{-3}}{2 \\times 10^{-6}} = 500\\text{ V/s}.$$\n\nThus, applying a time-varying potential difference changing at $500\\text{ V/s}$ establishes an instantaneous displacement current of $1\\text{ mA}$."
+    },
+    {
+      "id": "ex-8-25",
+      "num": "8.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the radiation pressure exerted by an EM wave of intensity I on a surface kept in vacuum is I/c.",
+      "options": [],
+      "answer": "$P_{\\text{rad}} = \\dfrac{I}{c}$ (for complete absorption).",
+      "answerText": "$P_{\\text{rad}} = I/c$",
+      "solution": "Consider an EM wave of intensity $I$ falling normally on an absorbing surface of area $A$ for time $\\Delta t$. Energy absorbed is $\\Delta U = I A \\Delta t$, and momentum transferred to the surface is $\\Delta p = \\dfrac{\\Delta U}{c} = \\dfrac{I A \\Delta t}{c}$.\n\nForce exerted is $F = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{I A}{c}$, so the radiation pressure is\n$$P_{\\text{rad}} = \\dfrac{F}{A} = \\dfrac{I}{c}.$$"
+    },
+    {
+      "id": "ex-8-26",
+      "num": "8.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What happens to the intensity of light from a bulb if the distance from the bulb is doubled? As a laser beam travels across the length of a room, its intensity essentially remains constant. What geomatrical characteristic of LASER beam is responsible for the constant intensity which is missing in the case of light from the bulb?",
+      "options": [],
+      "answer": "Intensity drops to one-fourth ($I \\propto 1/r^2$); a LASER beam is highly collimated (unidirectional with negligible divergence), unlike a bulb's spherical spreading.",
+      "answerText": "Reduced to 1/4; LASER is highly collimated (negligible angular divergence).",
+      "solution": "Light from a bulb spreads isotropically over spherical surfaces of area $4\\pi r^2$, so $I = \\dfrac{P}{4\\pi r^2} \\propto \\dfrac{1}{r^2}$. Doubling the distance reduces the intensity to **one-fourth**.\n\nA **LASER beam** is highly **collimated (unidirectional)** with negligible angular divergence, so its cross-sectional area stays virtually constant across a room, keeping its intensity nearly constant."
+    },
+    {
+      "id": "ex-8-27",
+      "num": "8.27",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Even though an electric field E exerts a force qE on a charged particle yet the electric field of an EM wave does not contribute to the radiation pressure (but transfers energy). Explain.",
+      "options": [],
+      "answer": "The oscillating electric force $q\\vec{E}$ is transverse and averages to zero over a cycle (transferring energy via $q\\vec{E}\\cdot\\vec{v}$), whereas the Lorentz magnetic force $q(\\vec{v} \\times \\vec{B})$ points along the propagation direction with a non-zero average, producing radiation pressure.",
+      "answerText": "Transverse $q\\vec{E}$ averages to zero (does work $q\\vec{E}\\cdot\\vec{v}$), while $q(\\vec{v} \\times \\vec{B})$ gives net forward momentum (radiation pressure).",
+      "solution": "In a plane EM wave, $\\vec{E}$ is purely **transverse** and oscillates sinusoidally, so the time-average of the electric force $q\\vec{E}$ over a full cycle is **zero**—it cannot push charges forward along the wave direction. However, $\\vec{E}$ accelerates charges transversely with velocity $\\vec{v}$ in phase with $\\vec{E}$, doing work ($q\\vec{E}\\cdot\\vec{v} > 0$) and transferring energy.\n\nSimultaneously, the wave's magnetic field $\\vec{B}$ acts on this induced transverse velocity via $q(\\vec{v} \\times \\vec{B})$, which points **along the direction of wave propagation** and has a non-zero cycle average—giving rise to **radiation pressure**."
+    },
+    {
+      "id": "ex-8-29",
+      "num": "8.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Sea water at frequency $\\nu = 4 \\times 10^8\\text{ Hz}$ has permittivity $\\varepsilon \\approx 80\\varepsilon_0$, permeability $\\mu \\approx \\mu_0$ and resistivity $\\rho = 0.25\\ \\Omega\\text{ m}$. Imagine a parallel plate capacitor immersed in sea water and driven by an alternating voltage $V(t) = V_0 \\sin(2\\pi\\nu t)$. What fraction of the conduction current density is the displacement current density?",
+      "options": [],
+      "answer": "$\\dfrac{J_d^0}{J_c^0} = 2\\pi\\nu \\varepsilon \\rho \\approx 0.445$ (about $4/9$ or $44.5\\%$)",
+      "answerText": "$0.445$ ($\\approx 44.5\\%$)",
+      "solution": "Electric field between the plates is $E(t) = \\dfrac{V_0}{d}\\sin(2\\pi\\nu t)$.\n\n- Conduction current density: $J_c = \\dfrac{E}{\\rho} = \\dfrac{V_0}{\\rho d}\\sin(2\\pi\\nu t) \\implies J_c^0 = \\dfrac{V_0}{\\rho d}$.\n- Displacement current density: $J_d = \\varepsilon\\dfrac{\\partial E}{\\partial t} = \\dfrac{2\\pi\\nu \\varepsilon V_0}{d}\\cos(2\\pi\\nu t) \\implies J_d^0 = \\dfrac{2\\pi\\nu \\varepsilon V_0}{d}$.\n\nRatio of amplitudes:\n$$\\dfrac{J_d^0}{J_c^0} = 2\\pi\\nu \\varepsilon \\rho = 2\\pi(4 \\times 10^8)(80 \\times 8.854 \\times 10^{-12})(0.25) = 0.445 \\approx \\dfrac{4}{9}.$$\n\n**Answer:** $0.445$ (approx. $44.5\\%$)."
+    },
+    {
+      "id": "ex-8-31",
+      "num": "8.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A plane EM wave travelling in vacuum along the $z$-direction is given by $\\vec{E} = E_0 \\sin(kz - \\omega t)\\hat{i}$ and $\\vec{B} = B_0 \\sin(kz - \\omega t)\\hat{j}$. (i) Evaluate $\\oint \\vec{E}\\cdot d\\vec{l}$ over the rectangular loop $1234$ of height $h$ in the $xz$-plane (Fig. 8.2). (ii) Evaluate $\\int \\vec{B}\\cdot d\\vec{S}$ over the surface bounded by $1234$. (iii) Use Faraday's law $\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt$ to prove $E_0 / B_0 = c$. (iv) Similarly use Ampere-Maxwell's law to prove $c = \\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$.",
+      "options": [],
+      "answer": "(i) $h E_0[\\sin(kz_2 - \\omega t) - \\sin(kz_1 - \\omega t)]$; (ii) $\\dfrac{h B_0}{k}[\\cos(kz_1 - \\omega t) - \\cos(kz_2 - \\omega t)]$; (iii) $E_0/B_0 = \\omega/k = c$; (iv) $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$.",
+      "answerText": "(i) $h E_0[\\sin(kz_2 - \\omega t) - \\sin(kz_1 - \\omega t)]$; (iii) $E_0/B_0 = c$; (iv) $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$.",
+      "solution": "(i) Along edges $12$ and $34$ (parallel to $z$), $\\vec{E} \\perp d\\vec{l}$ gives $0$. Along $23$ ($+x$, length $h$ at $z_2$) and $41$ ($-x$, length $h$ at $z_1$):\n$$\\oint \\vec{E}\\cdot d\\vec{l} = h E_0\\big[\\sin(kz_2 - \\omega t) - \\sin(kz_1 - \\omega t)\\big].$$\n\n(ii) Magnetic flux through $1234$ (normal along $+\\hat{j}$):\n$$\\Phi_B = \\int_{z_1}^{z_2} B_0 \\sin(kz - \\omega t)\\,h\\,dz = \\dfrac{h B_0}{k}\\big[\\cos(kz_1 - \\omega t) - \\cos(kz_2 - \\omega t)\\big].$$\n\n(iii) Differentiating $\\Phi_B$ with respect to $t$:\n$$-\\dfrac{d\\Phi_B}{dt} = \\dfrac{h B_0 \\omega}{k}\\big[\\sin(kz_2 - \\omega t) - \\sin(kz_1 - \\omega t)\\big].$$\nEquating to $\\oint \\vec{E}\\cdot d\\vec{l}$ gives $E_0 = \\dfrac{\\omega}{k} B_0 \\implies \\dfrac{E_0}{B_0} = \\dfrac{\\omega}{k} = c$.\n\n(iv) Applying $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 \\varepsilon_0 \\dfrac{d\\Phi_E}{dt}$ to a similar rectangle in the $yz$-plane yields $B_0 = \\mu_0\\varepsilon_0 \\dfrac{\\omega}{k} E_0 = \\mu_0\\varepsilon_0 c E_0$. Multiplying with $E_0 = c B_0$ gives $1 = \\mu_0\\varepsilon_0 c^2 \\implies c = \\dfrac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDguMiBSZWN0YW5ndWxhciBGYXJhZGF5IGxvb3AgMTIzNCBpbiB4ei1wbGFuZSBmb3IgcGxhbmUgRU0gd2F2ZSI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iNTUiIHkxPSIxNjIiIHgyPSIzNDAiIHkyPSIxNjIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSI1NSIgeTE9IjE2MiIgeDI9IjU1IiB5Mj0iMjgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjM0NiIgeT0iMTY2IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj56PC90ZXh0Pjx0ZXh0IHg9IjQ2IiB5PSIzNCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+eDwvdGV4dD48cmVjdCB4PSIxMzUiIHk9IjU1IiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjkwIiBmaWxsPSIjZTBlN2ZmIiBmaWxsLW9wYWNpdHk9IjAuMzUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48dGV4dCB4PSIxMjYiIHk9IjE1MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+MTwvdGV4dD48dGV4dCB4PSIyNTYiIHk9IjE1MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+MjwvdGV4dD48dGV4dCB4PSIyNTYiIHk9IjU0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4zPC90ZXh0Pjx0ZXh0IHg9IjEyNiIgeT0iNTQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjQ8L3RleHQ+PHRleHQgeD0iMTIyIiB5PSIxMDQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPmg8L3RleHQ+PHRleHQgeD0iMTkyIiB5PSIxMDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPkIgPSBCX3koeix0KSDiipc8L3RleHQ+PHRleHQgeD0iMTM1IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzFlMjkzYiI+euKCgTwvdGV4dD48dGV4dCB4PSIyNTAiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMWUyOTNiIj564oKCPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDguMjogRmFyYWRheSBsb29wIDEyMzQgaW4geHotcGxhbmUg4oeSIEXigoAvQuKCgCA9IGM8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-8-32",
+      "num": "8.32",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A plane EM wave travelling along the $z$-direction is described by $\\vec{E} = E_0 \\sin(kz - \\omega t)\\hat{i}$ and $\\vec{B} = B_0 \\sin(kz - \\omega t)\\hat{j}$. Show that (i) the average energy density is $u_{\\text{av}} = \\dfrac{1}{4}\\varepsilon_0 E_0^2 + \\dfrac{B_0^2}{4\\mu_0} = \\dfrac{1}{2}\\varepsilon_0 E_0^2$, and (ii) the time-averaged intensity is $I_{\\text{av}} = \\dfrac{1}{2} c \\varepsilon_0 E_0^2$.",
+      "options": [],
+      "answer": "(i) $u_{\\text{av}} = \\dfrac{1}{4}\\varepsilon_0 E_0^2 + \\dfrac{B_0^2}{4\\mu_0} = \\dfrac{1}{2}\\varepsilon_0 E_0^2$; (ii) $I_{\\text{av}} = u_{\\text{av}} c = \\dfrac{1}{2} c \\varepsilon_0 E_0^2$.",
+      "answerText": "(i) $u_{\\text{av}} = \\dfrac{1}{4}\\varepsilon_0 E_0^2 + \\dfrac{B_0^2}{4\\mu_0}$; (ii) $I_{\\text{av}} = \\dfrac{1}{2} c \\varepsilon_0 E_0^2$.",
+      "solution": "(i) Instantaneous energy density is $u = u_E + u_B = \\dfrac{1}{2}\\varepsilon_0 E^2 + \\dfrac{B^2}{2\\mu_0} = \\left(\\dfrac{1}{2}\\varepsilon_0 E_0^2 + \\dfrac{B_0^2}{2\\mu_0}\\right)\\sin^2(kz - \\omega t)$.\n\nSince the time-average of $\\sin^2(kz - \\omega t)$ over a full period is $\\dfrac{1}{2}$:\n$$u_{\\text{av}} = \\dfrac{1}{4}\\varepsilon_0 E_0^2 + \\dfrac{B_0^2}{4\\mu_0}.$$\nUsing $B_0 = E_0/c$ and $\\mu_0 c^2 = 1/\\varepsilon_0$, we have $\\dfrac{B_0^2}{4\\mu_0} = \\dfrac{1}{4}\\varepsilon_0 E_0^2$, so $u_{\\text{av}} = \\dfrac{1}{2}\\varepsilon_0 E_0^2$.\n\n(ii) Energy crossing unit area perpendicular to propagation per unit time (average intensity) is the energy contained in a cylinder of unit cross-section and length $c$:\n$$I_{\\text{av}} = u_{\\text{av}}\\,c = \\dfrac{1}{2} c \\varepsilon_0 E_0^2.$$"
+    }
+  ]
+}

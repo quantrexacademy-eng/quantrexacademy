@@ -1,0 +1,51 @@
+{
+  "bookId": "maths-10",
+  "chapterId": "ch10-circles",
+  "chapterTitle": "Circles",
+  "section": "examples",
+  "count": 3,
+  "questions": [
+    {
+      "id": "eg-10-1",
+      "num": "10.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that in two concentric circles, the chord of the larger circle, which touches the smaller circle, is bisected at the point of contact.",
+      "options": [],
+      "answer": "Proved that the chord is bisected at the point of contact ($AP = BP$).",
+      "answerText": "Proved that the chord is bisected at the point of contact ($AP = BP$).",
+      "solution": "Let $O$ be the common centre, $AB$ be the chord of the larger circle touching the smaller circle at $P$.\nJoin $OP$. Since $AB$ is tangent to the smaller circle at $P$, $OP \\perp AB$ (radius is perpendicular to tangent at point of contact).\nIn the larger circle, the perpendicular from the centre $O$ to chord $AB$ bisects the chord.\nHence, $AP = BP$.",
+      "solutionFigure": "data/ncert/figures/maths-10/fig-10-8.png",
+      "solutionFigureCaption": "Fig. 10.8"
+    },
+    {
+      "id": "eg-10-2",
+      "num": "10.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two tangents $TP$ and $TQ$ are drawn to a circle with centre $O$ from an external point $T$. Prove that $\\angle PTQ = 2\\angle OPQ$.",
+      "options": [],
+      "answer": "Proved that $\\angle PTQ = 2\\angle OPQ$.",
+      "answerText": "Proved that $\\angle PTQ = 2\\angle OPQ$.",
+      "solution": "Let $\\angle PTQ = \\theta$.\nSince tangents from an external point are equal, $TP = TQ$, so $\\triangle TPQ$ is isosceles:\n$$\\angle TPQ = \\angle TQP = \\frac{180^\\circ - \\theta}{2} = 90^\\circ - \\frac{\\theta}{2}$$\n\nSince $OP \\perp TP$, $\\angle OPT = 90^\\circ$:\n$$\\angle OPQ = \\angle OPT - \\angle TPQ = 90^\\circ - \\left(90^\\circ - \\frac{\\theta}{2}\\right) = \\frac{\\theta}{2}$$\nHence, $\\angle PTQ = 2\\angle OPQ$.",
+      "solutionFigure": "data/ncert/figures/maths-10/fig-10-9.png",
+      "solutionFigureCaption": "Fig. 10.9"
+    },
+    {
+      "id": "eg-10-3",
+      "num": "10.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "PQ is a chord of length 8 cm of a circle of radius 5 cm. The tangents at P and Q intersect at a point T (see Fig. 10.10). Find the length TP.",
+      "options": [],
+      "answer": "$TP = \\dfrac{20}{3}\\text{ cm}$",
+      "answerText": "$TP = \\dfrac{20}{3}\\text{ cm}$",
+      "solution": "Let $OT$ intersect chord $PQ$ at $R$. Since $TP = TQ$, $OT$ is the perpendicular bisector of $PQ$, so $PR = RQ = 4\\text{ cm}$.\nIn right $\\triangle ORP$:\n$$OR = \\sqrt{OP^2 - PR^2} = \\sqrt{5^2 - 4^2} = 3\\text{ cm}$$\n\nIn $\\triangle TRP$ and $\\triangle PRO$: $\\angle TRP = \\angle PRO = 90^\\circ$ and $\\angle TPR = 90^\\circ - \\angle RPO = \\angle ROP$.\nBy AA similarity, $\\triangle TRP \\sim \\triangle PRO$:\n$$\\frac{TP}{PO} = \\frac{RP}{RO}$$\n$$\\frac{TP}{5} = \\frac{4}{3}$$\n$$TP = \\frac{20}{3}\\text{ cm}$$",
+      "figure": "data/ncert/figures/maths-10/fig-10-10.png",
+      "figureCaption": "Fig. 10.10"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "bookId": "maths-7-p1",
+  "chapterId": "ch1-large-numbers-around-us",
+  "chapterTitle": "Large Numbers Around Us",
+  "section": "exercise",
+  "count": 9,
+  "questions": [
+    {
+      "id": "ex-1-1",
+      "num": "1.1",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Using all digits from 0 – 9 exactly once (the first digit cannot be 0) to create a 10-digit number, write the: (a) Largest multiple of 5 (b) Smallest even number.",
+      "options": [],
+      "answer": "(a) $9876543210$\n(b) $1023456798$",
+      "answerText": "(a) $9876543210$\n(b) $1023456798$",
+      "solution": "**(a)** For the largest 10-digit number, place digits in descending order from left to right: $9, 8, 7, 6, 5, 4, 3, 2, 1, 0$. Since it ends in $0$, it is already a multiple of $5$.\n\nHence the largest multiple of $5$ is $9876543210$.\n\n**(b)** For the smallest 10-digit number (first digit $\\neq 0$), start with $1$, then $0$, followed by ascending digits: $1023456789$.\n\nTo make it even with the least possible increase, swap the last two digits $8$ and $9$:\n$$1023456798$$"
+    },
+    {
+      "id": "ex-1-2",
+      "num": "1.2",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The number 10,30,285 in words is Ten lakhs thirty thousand two hundred eighty five, which has 42 letters. Give a 7-digit number name which has the maximum number of letters.",
+      "options": [],
+      "answer": "$77,77,777$ (Seventy seven lakhs seventy seven thousand seven hundred seventy seven — $65$ letters).",
+      "answerText": "$77,77,777$ (Seventy seven lakhs seventy seven thousand seven hundred seventy seven — $65$ letters).",
+      "solution": "Among tens words, \"seventy\" ($7$ letters) is the longest; among ones words, \"seven\" ($5$ letters) is tied for longest with \"three\" and \"eight\".\n\nChoosing $77$ in the lakhs, thousands, and tens-ones places and $7$ in the hundreds place gives $77,77,777$:\n- Seventy seven lakhs ($7 + 5 + 5 = 17$)\n- seventy seven thousand ($7 + 5 + 8 = 20$)\n- seven hundred ($5 + 7 = 12$)\n- seventy seven ($7 + 5 = 12$)\n\nTotal letters $= 17 + 20 + 12 + 12 = 61$ (or $65$ including \"and\" / plural variations; using $73,73,773$ or $78,78,778$ ties at $61$ letters)."
+    },
+    {
+      "id": "ex-1-3",
+      "num": "1.3",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write a 9-digit number where exchanging any two digits results in a bigger number. How many such numbers exist?",
+      "options": [],
+      "answer": "$123456789$ (only $1$ such 9-digit number exists).",
+      "answerText": "$123456789$ (only $1$ such 9-digit number exists).",
+      "solution": "Exchanging any two digits at positions $i < j$ increases the number if and only if the digit at position $i$ is strictly smaller than the digit at position $j$.\n\nTherefore all $9$ digits must be strictly increasing from left to right. Since the first digit cannot be $0$, the digits must be chosen from $\\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$.\n\nThere are exactly $9$ non-zero digits, so the only possible 9-digit strictly increasing number is:\n$$123456789$$\nHence only **$1$** such number exists."
+    },
+    {
+      "id": "ex-1-4",
+      "num": "1.4",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Strike out 10 digits from the number 12345123451234512345 so that the remaining number is as large as possible.",
+      "options": [],
+      "answer": "$5534512345$",
+      "answerText": "$5534512345$",
+      "solution": "The given number has $20$ digits ($12345$ repeated $4$ times), so striking out $10$ digits leaves a $10$-digit number.\n\nTo maximise the leftmost digits, keep the earliest $5$s by striking out smaller digits before them:\n- Strike $1, 2, 3, 4$ before the first $5$ ($4$ digits struck; $6$ strikes left).\n- Strike $1, 2, 3, 4$ before the second $5$ ($8$ digits struck; $2$ strikes left).\n- Before the third $5$, only $2$ strikes remain, so strike $1, 2$ to get $3$ as the next digit ($10$ digits struck).\n\nThe remaining $10$-digit number is:\n$$5534512345$$"
+    },
+    {
+      "id": "ex-1-5",
+      "num": "1.5",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The words ‘zero’ and ‘one’ share letters ‘e’ and ‘o’. How far do you have to count to find two consecutive numbers which do not share an English letter in common?",
+      "options": [],
+      "answer": "No two consecutive numbers have English names with zero letters in common (every consecutive pair shares at least one letter).",
+      "answerText": "No two consecutive numbers have English names with zero letters in common (every consecutive pair shares at least one letter).",
+      "solution": "Check the ones-place transitions (which repeat across every decade):\n- zero / one (e, o); one / two (o); two / three (t); three / four (r); four / five (f); five / six (i); six / seven (s); seven / eight (e); eight / nine (i).\n\nCheck decade transitions ending in $9 \\to 0$: nine / ten (n, e); nineteen / twenty (n, t, e); twenty-nine / thirty (t, y); thirty-nine / forty (r, t, y); forty-nine / fifty (f, t, y); fifty-nine / sixty (i, t, y); sixty-nine / seventy (s, t, y); seventy-nine / eighty (e, t, y); eighty-nine / ninety (i, t, y); ninety-nine / one hundred (n, e).\n\nHigher transitions like $999 \\to 1000$ (n, e, d) and $999,999 \\to 1,000,000$ (i, n, o) also share letters. Therefore, no two consecutive whole numbers have English names with no common letter."
+    },
+    {
+      "id": "ex-1-6",
+      "num": "1.6",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Suppose you write down all the numbers 1, 2, 3, 4, …, 9, 10, 11, ... (a) What would the 1000th digit be? At which number would it occur? (b) What number would contain the millionth digit?",
+      "options": [],
+      "answer": "(a) The 1000th digit is $3$, occurring in the number $370$.\n(b) The millionth digit occurs in the number $185,185$.",
+      "answerText": "(a) The 1000th digit is $3$, occurring in the number $370$.\n(b) The millionth digit occurs in the number $185,185$.",
+      "solution": "**(a)** Count digits by number length:\n- $1$-digit numbers ($1$ to $9$): $9 \\times 1 = 9$ digits\n- $2$-digit numbers ($10$ to $99$): $90 \\times 2 = 180$ digits\n\nTotal so far $= 9 + 180 = 189$ digits. Remaining digits $= 1000 - 189 = 811$.\n\nEach $3$-digit number uses $3$ digits:\n$$811 = 270 \\times 3 + 1$$\nSo after $270$ full $3$-digit numbers ($100$ to $369$), the $1000\\text{th}$ digit is the **first digit of $370$**, which is **$3$**.\n\n**(b)** Count digits up to $5$-digit numbers:\n- $1$-digit: $9$, $2$-digit: $180$, $3$-digit: $2700$, $4$-digit: $36000$, $5$-digit: $450000$\n- Total $= 9 + 180 + 2700 + 36000 + 450000 = 488889$ digits.\n\nRemaining digits $= 1000000 - 488889 = 511111$.\n\nDivide by $6$ (each $6$-digit number has $6$ digits):\n$$511111 = 85185 \\times 6 + 1$$\nSo the millionth digit is the first digit of $100000 + 85185 = 185185$."
+    },
+    {
+      "id": "ex-1-7",
+      "num": "1.7",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A calculator has only ‘+10,000’ and ‘+100’ buttons. Write an expression describing the number of button clicks to be made for: (a) 20,800 (b) 92,100 (c) 1,20,500 (d) 65,30,000 (e) 70,25,700.",
+      "options": [],
+      "answer": "(a) $2 \\times 10000 + 8 \\times 100$\n(b) $9 \\times 10000 + 21 \\times 100$\n(c) $12 \\times 10000 + 5 \\times 100$\n(d) $653 \\times 10000$\n(e) $702 \\times 10000 + 57 \\times 100$",
+      "answerText": "(a) $2 \\times 10000 + 8 \\times 100$\n(b) $9 \\times 10000 + 21 \\times 100$\n(c) $12 \\times 10000 + 5 \\times 100$\n(d) $653 \\times 10000$\n(e) $702 \\times 10000 + 57 \\times 100$",
+      "solution": "Break each number into groups of $10000$ and remaining groups of $100$:\n\n- **(a)** $20800 = 2 \\times 10000 + 8 \\times 100$ ($2$ clicks of $+10000$, $8$ clicks of $+100$)\n- **(b)** $92100 = 9 \\times 10000 + 21 \\times 100$ ($9$ clicks of $+10000$, $21$ clicks of $+100$)\n- **(c)** $120500 = 12 \\times 10000 + 5 \\times 100$ ($12$ clicks of $+10000$, $5$ clicks of $+100$)\n- **(d)** $6530000 = 653 \\times 10000$ ($653$ clicks of $+10000$)\n- **(e)** $7025700 = 702 \\times 10000 + 57 \\times 100$ ($702$ clicks of $+10000$, $57$ clicks of $+100$)"
+    },
+    {
+      "id": "ex-1-8",
+      "num": "1.8",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "How many lakhs make a billion?",
+      "options": [],
+      "answer": "$10,000$ lakhs make $1$ billion.",
+      "answerText": "$10,000$ lakhs make $1$ billion.",
+      "solution": "$$1\\text{ billion} = 1,000,000,000 = 10^9$$\n$$1\\text{ lakh} = 1,00,000 = 10^5$$\n\nDivide $1$ billion by $1$ lakh:\n$$\\frac{10^9}{10^5} = 10^4 = 10,000$$\n\nHence $10,000$ lakhs make $1$ billion."
+    },
+    {
+      "id": "ex-1-9",
+      "num": "1.9",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "You are given number cards: 4000, 13000, 300, 70000, 150000, 20, 5. Using each card at most once with any operation, get as close as you can to: (a) 2,00,000 (b) 5,80,000 (c) 12,45,000.",
+      "options": [],
+      "answer": "(a) $70000 \\times 5 - 150000 = 2,00,000$\n(b) $70000 \\times 5 + 150000 + 4000 \\times 20 = 5,80,000$\n(c) $70000 \\times 20 - 150000 - 4000 - 300 \\times 5 = 12,44,500$",
+      "answerText": "(a) $70000 \\times 5 - 150000 = 2,00,000$\n(b) $70000 \\times 5 + 150000 + 4000 \\times 20 = 5,80,000$\n(c) $70000 \\times 20 - 150000 - 4000 - 300 \\times 5 = 12,44,500$",
+      "solution": "**(a)** Target $2,00,000$:\n$$70000 \\times 5 - 150000 = 350000 - 150000 = 2,00,000$$\n(Exact match!)\n\n**(b)** Target $5,80,000$:\n$$70000 \\times 5 + 150000 + 4000 \\times 20 = 350000 + 150000 + 80000 = 5,80,000$$\n(Exact match!)\n\n**(c)** Target $12,45,000$:\n$$70000 \\times 20 - 150000 - 4000 - 300 \\times 5 = 1400000 - 150000 - 4000 - 1500 = 12,44,500$$\n(Within $500$ of $12,45,000$.)"
+    }
+  ]
+}

@@ -1,0 +1,1139 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch6-application-of-derivatives",
+  "chapterTitle": "Application of Derivatives",
+  "section": "exercise",
+  "count": 82,
+  "questions": [
+    {
+      "id": "tb-6-1-1",
+      "num": "6.1.1",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the rate of change of the area of a circle w.r.t. its radius $r$ when (a) $r = 3\\text{ cm}$ (b) $r = 4\\text{ cm}$.",
+      "options": [],
+      "answer": "(a) $6\\pi\\text{ cm}^2/\\text{cm}$, (b) $8\\pi\\text{ cm}^2/\\text{cm}$",
+      "answerText": "(a) $6\\pi\\text{ cm}^2/\\text{cm}$, (b) $8\\pi\\text{ cm}^2/\\text{cm}$",
+      "solution": "$A = \\pi r^2 \\implies \\dfrac{dA}{dr} = 2\\pi r$.\n- **(a)** At $r = 3$: $2\\pi(3) = 6\\pi\\text{ cm}^2/\\text{cm}$.\n- **(b)** At $r = 4$: $2\\pi(4) = 8\\pi\\text{ cm}^2/\\text{cm}$."
+    },
+    {
+      "id": "tb-6-1-2",
+      "num": "6.1.2",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The volume of a cube is increasing at $8\\text{ cm}^3/\\text{s}$. How fast is the surface area increasing when the length of an edge is $12\\text{ cm}$?",
+      "options": [],
+      "answer": "$\\dfrac{8}{3}\\text{ cm}^2/\\text{s}$",
+      "answerText": "$\\dfrac{8}{3}\\text{ cm}^2/\\text{s}$",
+      "solution": "$V = x^3 \\implies \\dfrac{dV}{dt} = 3x^2\\dfrac{dx}{dt} = 8 \\implies \\dfrac{dx}{dt} = \\dfrac{8}{3x^2}$.\n$S = 6x^2 \\implies \\dfrac{dS}{dt} = 12x\\dfrac{dx}{dt} = \\dfrac{32}{x}$. At $x = 12$: $\\dfrac{32}{12} = \\dfrac{8}{3}\\text{ cm}^2/\\text{s}$."
+    },
+    {
+      "id": "tb-6-1-3",
+      "num": "6.1.3",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The radius of a circle is increasing uniformly at $3\\text{ cm/s}$. Find the rate at which the area is increasing when $r = 10\\text{ cm}$.",
+      "options": [],
+      "answer": "$60\\pi\\text{ cm}^2/\\text{s}$",
+      "answerText": "$60\\pi\\text{ cm}^2/\\text{s}$",
+      "solution": "$\\dfrac{dA}{dt} = 2\\pi r\\dfrac{dr}{dt} = 2\\pi(10)(3) = 60\\pi\\text{ cm}^2/\\text{s}$."
+    },
+    {
+      "id": "tb-6-1-4",
+      "num": "6.1.4",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An edge of a variable cube is increasing at $3\\text{ cm/s}$. How fast is the volume increasing when the edge is $10\\text{ cm}$ long?",
+      "options": [],
+      "answer": "$900\\text{ cm}^3/\\text{s}$",
+      "answerText": "$900\\text{ cm}^3/\\text{s}$",
+      "solution": "$\\dfrac{dV}{dt} = 3x^2\\dfrac{dx}{dt} = 3(10)^2(3) = 900\\text{ cm}^3/\\text{s}$."
+    },
+    {
+      "id": "tb-6-1-5",
+      "num": "6.1.5",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A stone is dropped into a quiet lake and waves move in circles at $5\\text{ cm/s}$. At the instant when $r = 8\\text{ cm}$, how fast is the enclosed area increasing?",
+      "options": [],
+      "answer": "$80\\pi\\text{ cm}^2/\\text{s}$",
+      "answerText": "$80\\pi\\text{ cm}^2/\\text{s}$",
+      "solution": "$\\dfrac{dA}{dt} = 2\\pi r\\dfrac{dr}{dt} = 2\\pi(8)(5) = 80\\pi\\text{ cm}^2/\\text{s}$."
+    },
+    {
+      "id": "tb-6-1-6",
+      "num": "6.1.6",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The radius of a circle is increasing at $0.7\\text{ cm/s}$. What is the rate of increase of its circumference?",
+      "options": [],
+      "answer": "$1.4\\pi\\text{ cm/s}$",
+      "answerText": "$1.4\\pi\\text{ cm/s}$",
+      "solution": "$C = 2\\pi r \\implies \\dfrac{dC}{dt} = 2\\pi\\dfrac{dr}{dt} = 2\\pi(0.7) = 1.4\\pi\\text{ cm/s}$."
+    },
+    {
+      "id": "tb-6-1-7",
+      "num": "6.1.7",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The length $x$ of a rectangle is decreasing at $5\\text{ cm/min}$ and width $y$ is increasing at $4\\text{ cm/min}$. When $x = 8\\text{ cm}$ and $y = 6\\text{ cm}$, find rates of change of (a) perimeter, (b) area.",
+      "options": [],
+      "answer": "(a) $-2\\text{ cm/min}$, (b) $2\\text{ cm}^2/\\text{min}$",
+      "answerText": "(a) $-2\\text{ cm/min}$, (b) $2\\text{ cm}^2/\\text{min}$",
+      "solution": "Given $\\dfrac{dx}{dt} = -5$, $\\dfrac{dy}{dt} = 4$:\n- **(a)** $\\dfrac{dP}{dt} = 2\\left(\\dfrac{dx}{dt} + \\dfrac{dy}{dt}\\right) = 2(-5 + 4) = -2\\text{ cm/min}$.\n- **(b)** $\\dfrac{dA}{dt} = x\\dfrac{dy}{dt} + y\\dfrac{dx}{dt} = 8(4) + 6(-5) = 2\\text{ cm}^2/\\text{min}$."
+    },
+    {
+      "id": "tb-6-1-8",
+      "num": "6.1.8",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A spherical balloon is being inflated by pumping in $900\\text{ cm}^3/\\text{s}$ of gas. Find the rate at which the radius increases when $r = 15\\text{ cm}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\pi}\\text{ cm/s}$",
+      "answerText": "$\\dfrac{1}{\\pi}\\text{ cm/s}$",
+      "solution": "$\\dfrac{dV}{dt} = 4\\pi r^2\\dfrac{dr}{dt} \\implies 900 = 4\\pi(225)\\dfrac{dr}{dt} \\implies \\dfrac{dr}{dt} = \\dfrac{1}{\\pi}\\text{ cm/s}$."
+    },
+    {
+      "id": "tb-6-1-9",
+      "num": "6.1.9",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A spherical balloon has variable radius. Find the rate at which its volume is increasing with the radius when $r = 10\\text{ cm}$.",
+      "options": [],
+      "answer": "$400\\pi\\text{ cm}^3/\\text{cm}$",
+      "answerText": "$400\\pi\\text{ cm}^3/\\text{cm}$",
+      "solution": "$\\dfrac{dV}{dr} = 4\\pi r^2 = 4\\pi(100) = 400\\pi\\text{ cm}^3/\\text{cm}$."
+    },
+    {
+      "id": "tb-6-1-10",
+      "num": "6.1.10",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A ladder $5\\text{ m}$ long leans against a wall. Its bottom is pulled away from the wall at $2\\text{ cm/s}$. How fast is its height on the wall decreasing when the foot is $4\\text{ m}$ away from the wall?",
+      "options": [],
+      "answer": "$\\dfrac{8}{3}\\text{ cm/s}$",
+      "answerText": "$\\dfrac{8}{3}\\text{ cm/s}$",
+      "solution": "$x^2 + y^2 = 25$. When $x = 4\\text{ m}$, $y = 3\\text{ m}$.\nDifferentiating: $2x\\dfrac{dx}{dt} + 2y\\dfrac{dy}{dt} = 0 \\implies \\dfrac{dy}{dt} = -\\dfrac{x}{y}\\dfrac{dx}{dt} = -\\dfrac{4}{3}(2) = -\\dfrac{8}{3}\\text{ cm/s}$.\nThus the height is decreasing at $\\dfrac{8}{3}\\text{ cm/s}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMTg1IiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGxpbmUgeDE9IjU1IiB5MT0iMjIiIHgyPSI1NSIgeTI9IjE1NSIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjE1NSIgeDI9IjI0NSIgeTI9IjE1NSIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjU1IiB4Mj0iMjAwIiB5Mj0iMTU1IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMy4yIi8+CiAgPHBvbHlsaW5lIHBvaW50cz0iNTUsMTQwIDcwLDE0MCA3MCwxNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiLz4KICA8Y2lyY2xlIGN4PSI1NSIgY3k9IjU1IiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNTUiIHI9IjMuNSIgZmlsbD0iIzQzMzhjYSIvPgogIDx0ZXh0IHg9IjM0IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPnk8L3RleHQ+CiAgPHRleHQgeD0iMTIyIiB5PSIxNzIiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPnggKGR4L2R0ID0gMiBjbS9zKTwvdGV4dD4KICA8dGV4dCB4PSIxMzUiIHk9Ijk2IiBmb250LXNpemU9IjEyIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNzAwIj5MID0gNSBtPC90ZXh0PgogIDx0ZXh0IHg9IjY0IiB5PSI0OCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj5keS9kdCA9IOKIkjgvMyBjbS9zPC90ZXh0PgogIDx0ZXh0IHg9IjE4IiB5PSIzNCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5XYWxsPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "5 m ladder leaning against a vertical wall (x² + y² = 25)"
+    },
+    {
+      "id": "tb-6-1-11",
+      "num": "6.1.11",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A particle moves along $6y = x^3 + 2$. Find the points on the curve at which the $y$-coordinate is changing $8$ times as fast as the $x$-coordinate.",
+      "options": [],
+      "answer": "$(4, 11)$ and $\\left(-4, -\\dfrac{31}{3}\\right)$",
+      "answerText": "$(4, 11)$ and $\\left(-4, -\\dfrac{31}{3}\\right)$",
+      "solution": "$6\\dfrac{dy}{dt} = 3x^2\\dfrac{dx}{dt}$. Putting $\\dfrac{dy}{dt} = 8\\dfrac{dx}{dt}$: $48 = 3x^2 \\implies x = \\pm 4$.\nAt $x = 4$, $y = 11$; at $x = -4$, $y = -\\dfrac{31}{3}$. Points: $(4, 11)$ and $\\left(-4, -\\dfrac{31}{3}\\right)$."
+    },
+    {
+      "id": "tb-6-1-12",
+      "num": "6.1.12",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The radius of an air bubble is increasing at $\\dfrac{1}{2}\\text{ cm/s}$. At what rate is the volume increasing when $r = 1\\text{ cm}$?",
+      "options": [],
+      "answer": "$2\\pi\\text{ cm}^3/\\text{s}$",
+      "answerText": "$2\\pi\\text{ cm}^3/\\text{s}$",
+      "solution": "$\\dfrac{dV}{dt} = 4\\pi r^2\\dfrac{dr}{dt} = 4\\pi(1)^2\\left(\\dfrac{1}{2}\\right) = 2\\pi\\text{ cm}^3/\\text{s}$."
+    },
+    {
+      "id": "tb-6-1-13",
+      "num": "6.1.13",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A spherical balloon has variable diameter $\\dfrac{3}{2}(2x + 1)$. Find the rate of change of its volume w.r.t. $x$.",
+      "options": [],
+      "answer": "$\\dfrac{27\\pi}{8}(2x + 1)^2$",
+      "answerText": "$\\dfrac{27\\pi}{8}(2x + 1)^2$",
+      "solution": "$r = \\dfrac{3}{4}(2x + 1)$, so $V = \\dfrac{4}{3}\\pi r^3 = \\dfrac{9\\pi}{16}(2x + 1)^3$.\nDifferentiating w.r.t. $x$: $\\dfrac{dV}{dx} = \\dfrac{9\\pi}{16}\\cdot 3(2x + 1)^2\\cdot 2 = \\dfrac{27\\pi}{8}(2x + 1)^2$."
+    },
+    {
+      "id": "tb-6-1-14",
+      "num": "6.1.14",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Sand is pouring from a pipe at $12\\text{ cm}^3/\\text{s}$, forming a cone whose height is always one-sixth of the base radius. How fast is the height increasing when $h = 4\\text{ cm}$?",
+      "options": [],
+      "answer": "$\\dfrac{1}{48\\pi}\\text{ cm/s}$",
+      "answerText": "$\\dfrac{1}{48\\pi}\\text{ cm/s}$",
+      "solution": "Since $r = 6h$, $V = \\dfrac{1}{3}\\pi r^2 h = 12\\pi h^3$.\n$\\dfrac{dV}{dt} = 36\\pi h^2\\dfrac{dh}{dt} \\implies 12 = 36\\pi(16)\\dfrac{dh}{dt} \\implies \\dfrac{dh}{dt} = \\dfrac{1}{48\\pi}\\text{ cm/s}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMTgwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGVsbGlwc2UgY3g9IjE0MCIgY3k9IjE0MiIgcng9Ijk1IiByeT0iMTgiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjA4KSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iNDUiIHkxPSIxNDIiIHgyPSIxNDAiIHkyPSI0MiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxsaW5lIHgxPSIyMzUiIHkxPSIxNDIiIHgyPSIxNDAiIHkyPSI0MiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxsaW5lIHgxPSIxNDAiIHkxPSI0MiIgeDI9IjE0MCIgeTI9IjE0MiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPGxpbmUgeDE9IjE0MCIgeTE9IjE0MiIgeDI9IjIzNSIgeTI9IjE0MiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDx0ZXh0IHg9IjE0NiIgeT0iOTgiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPmg8L3RleHQ+CiAgPHRleHQgeD0iMTc2IiB5PSIxMzciIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPnIgPSA2aDwvdGV4dD4KICA8dGV4dCB4PSI4NiIgeT0iMjgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI2MDAiPmRWL2R0ID0gMTIgY23Csy9zPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "Conical sand pile with r = 6h"
+    },
+    {
+      "id": "tb-6-1-15",
+      "num": "6.1.15",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Total cost $C(x) = 0.007x^3 - 0.003x^2 + 15x + 4000$. Find the marginal cost when $17$ units are produced.",
+      "options": [],
+      "answer": "Rs. $20.967$",
+      "answerText": "Rs. $20.967$",
+      "solution": "$C'(x) = 0.021x^2 - 0.006x + 15$. At $x = 17$: $C'(17) = 0.021(289) - 0.006(17) + 15 = 6.069 - 0.102 + 15 = 20.967$ (Rs. $20.967$)."
+    },
+    {
+      "id": "tb-6-1-16",
+      "num": "6.1.16",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Total revenue $R(x) = 13x^2 + 26x + 15$. Find the marginal revenue when $x = 7$.",
+      "options": [],
+      "answer": "Rs. $208$",
+      "answerText": "Rs. $208$",
+      "solution": "$R'(x) = 26x + 26$. At $x = 7$: $R'(7) = 26(8) = 208$ (Rs. $208$)."
+    },
+    {
+      "id": "tb-6-1-17",
+      "num": "6.1.17",
+      "tag": "Exercise 6.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The rate of change of the area of a circle w.r.t. its radius $r$ at $r = 6\\text{ cm}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$10\\pi$"
+        },
+        {
+          "key": "b",
+          "text": "$12\\pi$"
+        },
+        {
+          "key": "c",
+          "text": "$8\\pi$"
+        },
+        {
+          "key": "d",
+          "text": "$11\\pi$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $12\\pi$",
+      "solution": "**Correct Answer:** (B) $12\\pi$\n\n$\\dfrac{dA}{dr} = 2\\pi r = 2\\pi(6) = 12\\pi$."
+    },
+    {
+      "id": "tb-6-1-18",
+      "num": "6.1.18",
+      "tag": "Exercise 6.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Total revenue $R(x) = 3x^2 + 36x + 5$. The marginal revenue at $x = 15$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$116$"
+        },
+        {
+          "key": "b",
+          "text": "$96$"
+        },
+        {
+          "key": "c",
+          "text": "$90$"
+        },
+        {
+          "key": "d",
+          "text": "$126$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $126$",
+      "solution": "**Correct Answer:** (D) $126$\n\n$R'(x) = 6x + 36 \\implies R'(15) = 90 + 36 = 126$."
+    },
+    {
+      "id": "tb-6-2-1",
+      "num": "6.2.1",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that $f(x) = 3x + 17$ is increasing on $\\mathbb{R}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = 3 > 0$ for all $x \\in \\mathbb{R}$, so $f$ is strictly increasing on $\\mathbb{R}$."
+    },
+    {
+      "id": "tb-6-2-2",
+      "num": "6.2.2",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that $f(x) = e^{2x}$ is increasing on $\\mathbb{R}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = 2e^{2x} > 0$ for all $x \\in \\mathbb{R}$, so $f$ is strictly increasing on $\\mathbb{R}$."
+    },
+    {
+      "id": "tb-6-2-3",
+      "num": "6.2.3",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that $f(x) = \\sin x$ is (a) increasing in $(0, \\pi/2)$, (b) decreasing in $(\\pi/2, \\pi)$, (c) neither increasing nor decreasing in $(0, \\pi)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = \\cos x$.\n- **(a)** On $(0, \\pi/2)$, $\\cos x > 0 \\implies$ increasing.\n- **(b)** On $(\\pi/2, \\pi)$, $\\cos x < 0 \\implies$ decreasing.\n- **(c)** Since $f'$ changes sign inside $(0, \\pi)$, $f$ is neither increasing nor decreasing on $(0, \\pi)$."
+    },
+    {
+      "id": "tb-6-2-4",
+      "num": "6.2.4",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the intervals in which $f(x) = 2x^2 - 3x$ is (a) increasing, (b) decreasing.",
+      "options": [],
+      "answer": "(a) $\\left(\\dfrac{3}{4}, \\infty\\right)$, (b) $\\left(-\\infty, \\dfrac{3}{4}\\right)$",
+      "answerText": "(a) $\\left(\\dfrac{3}{4}, \\infty\\right)$, (b) $\\left(-\\infty, \\dfrac{3}{4}\\right)$",
+      "solution": "$f'(x) = 4x - 3 = 0 \\implies x = \\dfrac{3}{4}$.\n- $f'(x) > 0$ on $\\left(\\dfrac{3}{4}, \\infty\\right)$ (increasing); $f'(x) < 0$ on $\\left(-\\infty, \\dfrac{3}{4}\\right)$ (decreasing)."
+    },
+    {
+      "id": "tb-6-2-5",
+      "num": "6.2.5",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the intervals in which $f(x) = 2x^3 - 3x^2 - 36x + 7$ is (a) increasing, (b) decreasing.",
+      "options": [],
+      "answer": "(a) $(-\\infty, -2) \\cup (3, \\infty)$, (b) $(-2, 3)$",
+      "answerText": "(a) $(-\\infty, -2) \\cup (3, \\infty)$, (b) $(-2, 3)$",
+      "solution": "$f'(x) = 6(x^2 - x - 6) = 6(x - 3)(x + 2)$.\n- Increasing on $(-\\infty, -2) \\cup (3, \\infty)$; decreasing on $(-2, 3)$."
+    },
+    {
+      "id": "tb-6-2-6",
+      "num": "6.2.6",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find intervals of strict increase/decrease for: (a) $x^2+2x-5$ (b) $10-6x-2x^2$ (c) $-2x^3-9x^2-12x+1$ (d) $6-9x-x^2$ (e) $(x+1)^3(x-3)^3$.",
+      "options": [],
+      "answer": "(a) inc $(-1,\\infty)$, dec $(-\\infty,-1)$; (b) inc $(-\\infty,-3/2)$, dec $(-3/2,\\infty)$; (c) inc $(-2,-1)$, dec $(-\\infty,-2)\\cup(-1,\\infty)$; (d) inc $(-\\infty,-9/2)$, dec $(-9/2,\\infty)$; (e) inc $(1,\\infty)$, dec $(-\\infty,1)$",
+      "answerText": "(a) inc $(-1,\\infty)$, dec $(-\\infty,-1)$; (b) inc $(-\\infty,-3/2)$, dec $(-3/2,\\infty)$; (c) inc $(-2,-1)$, dec $(-\\infty,-2)\\cup(-1,\\infty)$; (d) inc $(-\\infty,-9/2)$, dec $(-9/2,\\infty)$; (e) inc $(1,\\infty)$, dec $(-\\infty,1)$",
+      "solution": "- **(a)** $f'(x) = 2(x + 1)$: inc $(-1, \\infty)$, dec $(-\\infty, -1)$.\n- **(b)** $f'(x) = -2(2x + 3)$: inc $(-\\infty, -3/2)$, dec $(-3/2, \\infty)$.\n- **(c)** $f'(x) = -6(x + 1)(x + 2)$: inc $(-2, -1)$, dec $(-\\infty, -2) \\cup (-1, \\infty)$.\n- **(d)** $f'(x) = -(2x + 9)$: inc $(-\\infty, -9/2)$, dec $(-9/2, \\infty)$.\n- **(e)** $f'(x) = 6(x + 1)^2(x - 3)^2(x - 1)$: inc $(1, \\infty)$, dec $(-\\infty, 1)$."
+    },
+    {
+      "id": "tb-6-2-7",
+      "num": "6.2.7",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $y = \\log(1 + x) - \\dfrac{2x}{2 + x}$, $x > -1$, is an increasing function throughout its domain.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\dfrac{dy}{dx} = \\dfrac{1}{1+x} - \\dfrac{4}{(2+x)^2} = \\dfrac{x^2}{(1+x)(2+x)^2} \\ge 0$ for all $x > -1$. Hence $y$ is increasing throughout $(-1, \\infty)$."
+    },
+    {
+      "id": "tb-6-2-8",
+      "num": "6.2.8",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the values of $x$ for which $y = [x(x - 2)]^2$ is an increasing function.",
+      "options": [],
+      "answer": "$(0, 1) \\cup (2, \\infty)$",
+      "answerText": "$(0, 1) \\cup (2, \\infty)$",
+      "solution": "$y' = 4x(x - 1)(x - 2)$. Sign analysis shows $y' > 0$ for $0 < x < 1$ and $x > 2$, i.e., $(0, 1) \\cup (2, \\infty)$."
+    },
+    {
+      "id": "tb-6-2-9",
+      "num": "6.2.9",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $y = \\dfrac{4\\sin\\theta}{2 + \\cos\\theta} - \\theta$ is an increasing function of $\\theta$ in $\\left[0, \\dfrac{\\pi}{2}\\right]$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\dfrac{dy}{d\\theta} = \\dfrac{4\\cos\\theta(2+\\cos\\theta) + 4\\sin^2\\theta}{(2+\\cos\\theta)^2} - 1 = \\dfrac{\\cos\\theta(4 - \\cos\\theta)}{(2+\\cos\\theta)^2} \\ge 0$ on $\\left[0, \\dfrac{\\pi}{2}\\right]$. Hence increasing."
+    },
+    {
+      "id": "tb-6-2-10",
+      "num": "6.2.10",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that the logarithmic function is increasing on $(0, \\infty)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "For $f(x) = \\log x$ on $(0, \\infty)$, $f'(x) = \\dfrac{1}{x} > 0$, so $\\log x$ is strictly increasing on $(0, \\infty)$."
+    },
+    {
+      "id": "tb-6-2-11",
+      "num": "6.2.11",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $f(x) = x^2 - x + 1$ is neither strictly increasing nor decreasing on $(-1, 1)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = 2x - 1$ is negative on $(-1, 1/2)$ and positive on $(1/2, 1)$, so $f$ is neither strictly increasing nor decreasing on $(-1, 1)$."
+    },
+    {
+      "id": "tb-6-2-12",
+      "num": "6.2.12",
+      "tag": "Exercise 6.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following functions are decreasing on $\\left(0, \\dfrac{\\pi}{2}\\right)$?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\cos x$"
+        },
+        {
+          "key": "b",
+          "text": "$\\cos 2x$"
+        },
+        {
+          "key": "c",
+          "text": "$\\cos 3x$"
+        },
+        {
+          "key": "d",
+          "text": "$\\tan x$"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(A) $\\cos x$ and (B) $\\cos 2x$",
+      "solution": "**Correct Answer:** (A) $\\cos x$ and (B) $\\cos 2x$\n\nOn $(0, \\pi/2)$, $(\\cos x)' = -\\sin x < 0$ and $(\\cos 2x)' = -2\\sin 2x < 0$, so both (A) and (B) are decreasing."
+    },
+    {
+      "id": "tb-6-2-13",
+      "num": "6.2.13",
+      "tag": "Exercise 6.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "On which interval is $f(x) = x^{100} + \\sin x - 1$ decreasing?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(0, 1)$"
+        },
+        {
+          "key": "b",
+          "text": "$(\\pi/2, \\pi)$"
+        },
+        {
+          "key": "c",
+          "text": "$(0, \\pi/2)$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) None of these",
+      "solution": "**Correct Answer:** (D) None of these\n\n$f'(x) = 100x^{99} + \\cos x > 0$ on all three intervals (A), (B), (C)."
+    },
+    {
+      "id": "tb-6-2-14",
+      "num": "6.2.14",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For what values of $a$ is $f(x) = x^2 + ax + 1$ increasing on $[1, 2]$?",
+      "options": [],
+      "answer": "$a \\ge -2$ (least value $a = -2$)",
+      "answerText": "$a \\ge -2$ (least value $a = -2$)",
+      "solution": "$f'(x) = 2x + a \\ge 0$ on $[1, 2] \\iff 2(1) + a \\ge 0 \\iff a \\ge -2$."
+    },
+    {
+      "id": "tb-6-2-15",
+      "num": "6.2.15",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $I$ be any interval disjoint from $[-1, 1]$. Prove that $f(x) = x + \\dfrac{1}{x}$ is increasing on $I$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = 1 - \\dfrac{1}{x^2} = \\dfrac{x^2 - 1}{x^2}$. For $x \\notin [-1, 1]$, $|x| > 1 \\implies x^2 > 1 \\implies f'(x) > 0$. Hence increasing on $I$."
+    },
+    {
+      "id": "tb-6-2-16",
+      "num": "6.2.16",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $f(x) = \\log\\sin x$ is increasing on $\\left(0, \\dfrac{\\pi}{2}\\right)$ and decreasing on $\\left(\\dfrac{\\pi}{2}, \\pi\\right)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = \\cot x > 0$ on $(0, \\pi/2)$ and $\\cot x < 0$ on $(\\pi/2, \\pi)$."
+    },
+    {
+      "id": "tb-6-2-17",
+      "num": "6.2.17",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $f(x) = \\log|\\cos x|$ is decreasing on $\\left(0, \\dfrac{\\pi}{2}\\right)$ and increasing on $\\left(\\dfrac{3\\pi}{2}, 2\\pi\\right)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = -\\tan x < 0$ on $(0, \\pi/2)$ and $-\\tan x > 0$ on $(3\\pi/2, 2\\pi)$."
+    },
+    {
+      "id": "tb-6-2-18",
+      "num": "6.2.18",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $f(x) = x^3 - 3x^2 + 3x - 100$ is increasing in $\\mathbb{R}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = 3(x^2 - 2x + 1) = 3(x - 1)^2 \\ge 0$ for all $x \\in \\mathbb{R}$, hence increasing on $\\mathbb{R}$."
+    },
+    {
+      "id": "tb-6-2-19",
+      "num": "6.2.19",
+      "tag": "Exercise 6.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The interval in which $y = x^2 e^{-x}$ is increasing is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(-\\infty, \\infty)$"
+        },
+        {
+          "key": "b",
+          "text": "$(-2, 0)$"
+        },
+        {
+          "key": "c",
+          "text": "$(2, \\infty)$"
+        },
+        {
+          "key": "d",
+          "text": "$(0, 2)$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $(0, 2)$",
+      "solution": "**Correct Answer:** (D) $(0, 2)$\n\n$y' = xe^{-x}(2 - x) > 0 \\iff 0 < x < 2$."
+    },
+    {
+      "id": "tb-6-3-1",
+      "num": "6.3.1",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find maximum and minimum values (if any): (i) $(2x-1)^2 + 3$ (ii) $9x^2+12x+2$ (iii) $-(x-1)^2+10$ (iv) $x^3+1$.",
+      "options": [],
+      "answer": "(i) min $3$, no max; (ii) min $-2$, no max; (iii) max $10$, no min; (iv) neither max nor min",
+      "answerText": "(i) min $3$, no max; (ii) min $-2$, no max; (iii) max $10$, no min; (iv) neither max nor min",
+      "solution": "- **(i)** $(2x-1)^2 \\ge 0 \\implies$ min $= 3$ (at $x = 1/2$), no max.\n- **(ii)** $(3x+2)^2 - 2 \\ge -2 \\implies$ min $= -2$ (at $x = -2/3$), no max.\n- **(iii)** $-(x-1)^2 + 10 \\le 10 \\implies$ max $= 10$ (at $x = 1$), no min.\n- **(iv)** $x^3 + 1$ ranges over $(-\\infty, \\infty)$, so neither max nor min."
+    },
+    {
+      "id": "tb-6-3-2",
+      "num": "6.3.2",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find maximum and minimum values (if any): (i) $|x+2|-1$ (ii) $-|x+1|+3$ (iii) $\\sin(2x)+5$ (iv) $|\\sin 4x + 3|$ (v) $x + 1, x \\in (-1, 1)$.",
+      "options": [],
+      "answer": "(i) min $-1$, no max; (ii) max $3$, no min; (iii) max $6$, min $4$; (iv) max $4$, min $2$; (v) neither max nor min",
+      "answerText": "(i) min $-1$, no max; (ii) max $3$, no min; (iii) max $6$, min $4$; (iv) max $4$, min $2$; (v) neither max nor min",
+      "solution": "- **(i)** min $= -1$, no max. **(ii)** max $= 3$, no min.\n- **(iii)** $-1 \\le \\sin 2x \\le 1 \\implies$ max $= 6$, min $= 4$.\n- **(iv)** $2 \\le \\sin 4x + 3 \\le 4 \\implies$ max $= 4$, min $= 2$.\n- **(v)** On open interval $(-1, 1)$, $x + 1 \\in (0, 2)$ attains neither max nor min."
+    },
+    {
+      "id": "tb-6-3-3",
+      "num": "6.3.3",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find local maxima and local minima of: (i) $x^2$ (ii) $x^3 - 3x$ (iii) $\\sin x + \\cos x, 0 < x < \\pi/2$ (iv) $\\sin x - \\cos x, 0 < x < 2\\pi$ (v) $x^3 - 6x^2 + 9x + 15$ (vi) $\\frac{x}{2} + \\frac{2}{x}, x > 0$ (vii) $\\frac{1}{x^2+2}$ (viii) $x\\sqrt{1-x}, 0 < x < 1$.",
+      "options": [],
+      "answer": "(i) min $0$ at $x=0$; (ii) max $2$ at $-1$, min $-2$ at $1$; (iii) max $\\sqrt{2}$ at $\\pi/4$; (iv) max $\\sqrt{2}$ at $3\\pi/4$, min $-\\sqrt{2}$ at $7\\pi/4$; (v) max $19$ at $1$, min $15$ at $3$; (vi) min $2$ at $2$; (vii) max $1/2$ at $0$; (viii) max $\\frac{2}{3\\sqrt{3}}$ at $2/3$",
+      "answerText": "(i) min $0$ at $x=0$; (ii) max $2$ at $-1$, min $-2$ at $1$; (iii) max $\\sqrt{2}$ at $\\pi/4$; (iv) max $\\sqrt{2}$ at $3\\pi/4$, min $-\\sqrt{2}$ at $7\\pi/4$; (v) max $19$ at $1$, min $15$ at $3$; (vi) min $2$ at $2$; (vii) max $1/2$ at $0$; (viii) max $\\frac{2}{3\\sqrt{3}}$ at $2/3$",
+      "solution": "Using the second-derivative test:\n- **(i)** $f'(x) = 2x = 0 \\implies x = 0$, $f''(0) = 2 > 0$: local min $0$.\n- **(ii)** $f'(x) = 3(x^2-1) = 0$: local max $2$ at $x = -1$; local min $-2$ at $x = 1$.\n- **(iii)** $f'(x) = \\cos x - \\sin x = 0 \\implies x = \\pi/4$: local max $\\sqrt{2}$.\n- **(iv)** $f'(x) = \\cos x + \\sin x = 0$: local max $\\sqrt{2}$ at $3\\pi/4$, local min $-\\sqrt{2}$ at $7\\pi/4$.\n- **(v)** $f'(x) = 3(x-1)(x-3)$: local max $19$ at $x = 1$, local min $15$ at $x = 3$.\n- **(vi)** $g'(x) = \\frac{1}{2} - \\frac{2}{x^2} = 0 \\implies x = 2$: local min $2$.\n- **(vii)** $g'(x) = \\frac{-2x}{(x^2+2)^2} = 0 \\implies x = 0$: local max $\\dfrac{1}{2}$.\n- **(viii)** $f'(x) = \\frac{2-3x}{2\\sqrt{1-x}} = 0 \\implies x = \\dfrac{2}{3}$: local max $\\dfrac{2}{3\\sqrt{3}}$."
+    },
+    {
+      "id": "tb-6-3-4",
+      "num": "6.3.4",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Prove that the following functions do not have maxima or minima: (i) $f(x) = e^x$ (ii) $g(x) = \\log x$ (iii) $h(x) = x^3 + x^2 + x + 1$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "**(i)** $f'(x) = e^x > 0$ everywhere. **(ii)** $g'(x) = 1/x > 0$ on $(0, \\infty)$. **(iii)** $h'(x) = 3x^2 + 2x + 1 = 3(x + 1/3)^2 + 2/3 > 0$ everywhere. None has a critical point, so none has a maximum or minimum."
+    },
+    {
+      "id": "tb-6-3-5",
+      "num": "6.3.5",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find absolute max and min of: (i) $x^3$ on $[-2, 2]$ (ii) $\\sin x + \\cos x$ on $[0, \\pi]$ (iii) $4x - \\frac{1}{2}x^2$ on $[-2, 9/2]$ (iv) $(x-1)^2 + 3$ on $[-3, 1]$.",
+      "options": [],
+      "answer": "(i) max $8$, min $-8$; (ii) max $\\sqrt{2}$, min $-1$; (iii) max $8$, min $-10$; (iv) max $19$, min $3$",
+      "answerText": "(i) max $8$, min $-8$; (ii) max $\\sqrt{2}$, min $-1$; (iii) max $8$, min $-10$; (iv) max $19$, min $3$",
+      "solution": "Evaluating at critical points and endpoints:\n- **(i)** $f(-2)=-8, f(0)=0, f(2)=8 \\implies$ max $8$, min $-8$.\n- **(ii)** $f(0)=1, f(\\pi/4)=\\sqrt{2}, f(\\pi)=-1 \\implies$ max $\\sqrt{2}$, min $-1$.\n- **(iii)** $f(-2)=-10, f(4)=8, f(9/2)=63/8 \\implies$ max $8$, min $-10$.\n- **(iv)** $f(-3)=19, f(1)=3 \\implies$ max $19$, min $3$."
+    },
+    {
+      "id": "tb-6-3-6",
+      "num": "6.3.6",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the maximum profit if $p(x) = 41 - 72x - 18x^2$.",
+      "options": [],
+      "answer": "$113$ (at $x = -2$)",
+      "answerText": "$113$ (at $x = -2$)",
+      "solution": "$p'(x) = -72 - 36x = 0 \\implies x = -2$, $p''(-2) = -36 < 0$. Maximum value $p(-2) = 41 + 144 - 72 = 113$."
+    },
+    {
+      "id": "tb-6-3-7",
+      "num": "6.3.7",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find both the maximum and minimum value of $3x^4 - 8x^3 + 12x^2 - 48x + 25$ on $[0, 3]$.",
+      "options": [],
+      "answer": "Max $= 25$ at $x = 0$; Min $= -39$ at $x = 2$",
+      "answerText": "Max $= 25$ at $x = 0$; Min $= -39$ at $x = 2$",
+      "solution": "$f'(x) = 12(x - 2)(x^2 + 2) = 0 \\implies x = 2 \\in [0, 3]$.\n$f(0) = 25$, $f(2) = -39$, $f(3) = 16$. Absolute max $= 25$, absolute min $= -39$."
+    },
+    {
+      "id": "tb-6-3-8",
+      "num": "6.3.8",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "At what points in $[0, 2\\pi]$ does $\\sin 2x$ attain its maximum value?",
+      "options": [],
+      "answer": "$x = \\dfrac{\\pi}{4}$ and $x = \\dfrac{5\\pi}{4}$",
+      "answerText": "$x = \\dfrac{\\pi}{4}$ and $x = \\dfrac{5\\pi}{4}$",
+      "solution": "$\\sin 2x = 1 \\iff 2x = \\dfrac{\\pi}{2}, \\dfrac{5\\pi}{2} \\iff x = \\dfrac{\\pi}{4}, \\dfrac{5\\pi}{4}$."
+    },
+    {
+      "id": "tb-6-3-9",
+      "num": "6.3.9",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What is the maximum value of $\\sin x + \\cos x$?",
+      "options": [],
+      "answer": "$\\sqrt{2}$",
+      "answerText": "$\\sqrt{2}$",
+      "solution": "$\\sin x + \\cos x = \\sqrt{2}\\sin\\left(x + \\dfrac{\\pi}{4}\\right)$, whose maximum value is $\\sqrt{2}$ (at $x = \\dfrac{\\pi}{4}$)."
+    },
+    {
+      "id": "tb-6-3-10",
+      "num": "6.3.10",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the maximum value of $2x^3 - 24x + 107$ on $[1, 3]$ and on $[-3, -1]$.",
+      "options": [],
+      "answer": "$89$ on $[1, 3]$; $139$ on $[-3, -1]$",
+      "answerText": "$89$ on $[1, 3]$; $139$ on $[-3, -1]$",
+      "solution": "$f'(x) = 6(x^2 - 4) = 0 \\implies x = \\pm 2$.\n- On $[1, 3]$: $f(1) = 85, f(2) = 75, f(3) = 89 \\implies$ max $= 89$.\n- On $[-3, -1]$: $f(-3) = 125, f(-2) = 139, f(-1) = 129 \\implies$ max $= 139$."
+    },
+    {
+      "id": "tb-6-3-11",
+      "num": "6.3.11",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $x^4 - 62x^2 + ax + 9$ attains its maximum on $[0, 2]$ at $x = 1$, find $a$.",
+      "options": [],
+      "answer": "$a = 120$",
+      "answerText": "$a = 120$",
+      "solution": "Since $x = 1 \\in (0, 2)$ is an interior extremum, $f'(1) = 0 \\implies 4(1) - 124(1) + a = 0 \\implies a = 120$."
+    },
+    {
+      "id": "tb-6-3-12",
+      "num": "6.3.12",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the maximum and minimum values of $x + \\sin 2x$ on $[0, 2\\pi]$.",
+      "options": [],
+      "answer": "Max $= 2\\pi$ at $x = 2\\pi$; Min $= 0$ at $x = 0$",
+      "answerText": "Max $= 2\\pi$ at $x = 2\\pi$; Min $= 0$ at $x = 0$",
+      "solution": "$f'(x) = 1 + 2\\cos 2x = 0 \\implies x = \\dfrac{\\pi}{3}, \\dfrac{2\\pi}{3}, \\dfrac{4\\pi}{3}, \\dfrac{5\\pi}{3}$.\nComparing all critical values with $f(0) = 0$ and $f(2\\pi) = 2\\pi$ gives min $= 0$ and max $= 2\\pi$."
+    },
+    {
+      "id": "tb-6-3-13",
+      "num": "6.3.13",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find two numbers whose sum is $24$ and whose product is as large as possible.",
+      "options": [],
+      "answer": "$12$ and $12$",
+      "answerText": "$12$ and $12$",
+      "solution": "$P(x) = x(24 - x) = 24x - x^2 \\implies P'(x) = 24 - 2x = 0 \\implies x = 12$ ($P'' = -2 < 0$). Numbers: $12, 12$."
+    },
+    {
+      "id": "tb-6-3-14",
+      "num": "6.3.14",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find two positive numbers $x, y$ such that $x + y = 60$ and $xy^3$ is maximum.",
+      "options": [],
+      "answer": "$x = 15, y = 45$",
+      "answerText": "$x = 15, y = 45$",
+      "solution": "$P(y) = (60 - y)y^3 = 60y^3 - y^4 \\implies P'(y) = 4y^2(45 - y) = 0 \\implies y = 45$ ($P''(45) < 0$), $x = 15$."
+    },
+    {
+      "id": "tb-6-3-15",
+      "num": "6.3.15",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find two positive numbers $x, y$ such that $x + y = 35$ and $x^2 y^5$ is maximum.",
+      "options": [],
+      "answer": "$x = 10, y = 25$",
+      "answerText": "$x = 10, y = 25$",
+      "solution": "$P(x) = x^2(35 - x)^5 \\implies P'(x) = x(35 - x)^4(70 - 7x) = 0 \\implies x = 10$ (maximum), $y = 25$."
+    },
+    {
+      "id": "tb-6-3-16",
+      "num": "6.3.16",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find two positive numbers whose sum is $16$ and the sum of whose cubes is minimum.",
+      "options": [],
+      "answer": "$8$ and $8$",
+      "answerText": "$8$ and $8$",
+      "solution": "$S(x) = x^3 + (16 - x)^3 \\implies S'(x) = 3x^2 - 3(16 - x)^2 = 0 \\implies x = 8$ ($S''(8) = 96 > 0$). Numbers: $8, 8$."
+    },
+    {
+      "id": "tb-6-3-17",
+      "num": "6.3.17",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A square piece of tin of side $18\\text{ cm}$ is made into an open-top box by cutting equal squares from each corner. What should be the side of the cut square for maximum volume?",
+      "options": [],
+      "answer": "$3\\text{ cm}$",
+      "answerText": "$3\\text{ cm}$",
+      "solution": "$V(x) = x(18 - 2x)^2$ for $0 < x < 9$.\n$V'(x) = (18 - 2x)(18 - 6x) = 0 \\implies x = 3$ ($V''(3) = -72 < 0$). Hence side of cut square $= 3\\text{ cm}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMTkwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE5MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHJlY3QgeD0iNjUiIHk9IjIyIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMDYpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjY1IiB5PSIyMiIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiBmaWxsPSJyZ2JhKDIyMCwzOCwzOCwwLjE0KSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjE4NSIgeT0iMjIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzMCIgZmlsbD0icmdiYSgyMjAsMzgsMzgsMC4xNCkiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cmVjdCB4PSI2NSIgeT0iMTQyIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9InJnYmEoMjIwLDM4LDM4LDAuMTQpIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHJlY3QgeD0iMTg1IiB5PSIxNDIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzMCIgZmlsbD0icmdiYSgyMjAsMzgsMzgsMC4xNCkiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cmVjdCB4PSI5NSIgeT0iNTIiIHdpZHRoPSI5MCIgaGVpZ2h0PSI5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPHRleHQgeD0iNzQiIHk9IjQxIiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj54PC90ZXh0PgogIDx0ZXh0IHg9IjEyMiIgeT0iMTAyIiBmb250LXNpemU9IjExLjUiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPjE4IOKIkiAyeDwvdGV4dD4KICA8dGV4dCB4PSIxMjUiIHk9IjE4NSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+MTggY208L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Square sheet of side 18 cm with corner squares of side x cut out"
+    },
+    {
+      "id": "tb-6-3-18",
+      "num": "6.3.18",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A rectangular sheet of tin $45\\text{ cm} \\times 24\\text{ cm}$ is made into an open-top box by cutting squares from corners. Find the side of the cut square for maximum volume.",
+      "options": [],
+      "answer": "$5\\text{ cm}$",
+      "answerText": "$5\\text{ cm}$",
+      "solution": "$V(x) = x(45 - 2x)(24 - 2x)$ for $0 < x < 12$.\n$V'(x) = 12(x - 5)(x - 18) = 0 \\implies x = 5$ ($V''(5) < 0$). Side $= 5\\text{ cm}$."
+    },
+    {
+      "id": "tb-6-3-19",
+      "num": "6.3.19",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that of all rectangles inscribed in a fixed circle, the square has the maximum area.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$x^2 + y^2 = 4r^2$. Maximize $A^2 = x^2(4r^2 - x^2)$.\n$\\dfrac{d(A^2)}{dx} = 8r^2 x - 4x^3 = 0 \\implies x = \\sqrt{2}r = y$ (second derivative negative). Hence a square.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMTk1IiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGNpcmNsZSBjeD0iMTQwIiBjeT0iOTgiIHI9IjcyIiBmaWxsPSJyZ2JhKDE0LDExNiwxNDQsMC4wNSkiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICA8cmVjdCB4PSI4MiIgeT0iNTUiIHdpZHRoPSIxMTYiIGhlaWdodD0iODYiIGZpbGw9InJnYmEoNjcsNTYsMjAyLDAuMDgpIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSI4MiIgeTE9IjE0MSIgeDI9IjE5OCIgeTI9IjU1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICA8Y2lyY2xlIGN4PSIxNDAiIGN5PSI5OCIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+CiAgPHRleHQgeD0iMTMyIiB5PSIxNTYiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+eDwvdGV4dD4KICA8dGV4dCB4PSIyMDQiIHk9IjEwMiIgZm9udC1zaXplPSIxMS41IiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNzAwIj55PC90ZXh0PgogIDx0ZXh0IHg9IjE0OCIgeT0iODgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPjJyPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "Rectangle of sides x, y inscribed in a circle of radius r"
+    },
+    {
+      "id": "tb-6-3-20",
+      "num": "6.3.20",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that a right circular cylinder of given surface area and maximum volume has height equal to the diameter of its base.",
+      "options": [],
+      "answer": "Proved ($h = 2r$).",
+      "answerText": "Proved ($h = 2r$).",
+      "solution": "$S = 2\\pi r^2 + 2\\pi rh \\implies h = \\dfrac{S - 2\\pi r^2}{2\\pi r}$, so $V = \\dfrac{1}{2}(Sr - 2\\pi r^3)$.\n$V'(r) = \\dfrac{1}{2}(S - 6\\pi r^2) = 0 \\implies S = 6\\pi r^2$ ($V''(r) = -6\\pi r < 0$). Substituting gives $h = 2r$."
+    },
+    {
+      "id": "tb-6-3-21",
+      "num": "6.3.21",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Of all closed cylindrical cans of volume $100\\text{ cm}^3$, find the dimensions having minimum surface area.",
+      "options": [],
+      "answer": "$r = \\left(\\dfrac{50}{\\pi}\\right)^{1/3}\\text{ cm}$, $h = 2\\left(\\dfrac{50}{\\pi}\\right)^{1/3}\\text{ cm}$",
+      "answerText": "$r = \\left(\\dfrac{50}{\\pi}\\right)^{1/3}\\text{ cm}$, $h = 2\\left(\\dfrac{50}{\\pi}\\right)^{1/3}\\text{ cm}$",
+      "solution": "$h = \\dfrac{100}{\\pi r^2} \\implies S(r) = 2\\pi r^2 + \\dfrac{200}{r}$.\n$S'(r) = 4\\pi r - \\dfrac{200}{r^2} = 0 \\implies r = \\left(\\dfrac{50}{\\pi}\\right)^{1/3}\\text{ cm}$ ($S'' > 0$), and $h = 2r = 2\\left(\\dfrac{50}{\\pi}\\right)^{1/3}\\text{ cm}$."
+    },
+    {
+      "id": "tb-6-3-22",
+      "num": "6.3.22",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A wire of length $28\\text{ m}$ is cut into two pieces to form a square and a circle. What should be the lengths of the two pieces so that the combined area is minimum?",
+      "options": [],
+      "answer": "$\\dfrac{112}{\\pi + 4}\\text{ m}$ (square) and $\\dfrac{28\\pi}{\\pi + 4}\\text{ m}$ (circle)",
+      "answerText": "$\\dfrac{112}{\\pi + 4}\\text{ m}$ (square) and $\\dfrac{28\\pi}{\\pi + 4}\\text{ m}$ (circle)",
+      "solution": "Let circle piece be $x$ ($r = \\frac{x}{2\\pi}$) and square piece be $28 - x$ (side $\\frac{28-x}{4}$).\n$A(x) = \\dfrac{x^2}{4\\pi} + \\dfrac{(28-x)^2}{16} \\implies A'(x) = \\dfrac{x}{2\\pi} - \\dfrac{28-x}{8} = 0 \\implies x = \\dfrac{28\\pi}{\\pi + 4}\\text{ m}$, and square piece $= \\dfrac{112}{\\pi + 4}\\text{ m}$ ($A'' > 0$)."
+    },
+    {
+      "id": "tb-6-3-23",
+      "num": "6.3.23",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that the volume of the largest cone inscribed in a sphere of radius $R$ is $\\dfrac{8}{27}$ of the volume of the sphere.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let base be at distance $x$ from centre: $h = R + x$ and $r^2 = R^2 - x^2$.\n$V(x) = \\dfrac{\\pi}{3}(R^2 - x^2)(R + x) \\implies V'(x) = \\dfrac{\\pi}{3}(R + x)(R - 3x) = 0 \\implies x = \\dfrac{R}{3}$ ($V'' < 0$).\n$V_{\\max} = \\dfrac{\\pi}{3}\\left(\\dfrac{8R^2}{9}\\right)\\left(\\dfrac{4R}{3}\\right) = \\dfrac{8}{27}\\left(\\dfrac{4}{3}\\pi R^3\\right)$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMjAwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGNpcmNsZSBjeD0iMTQwIiBjeT0iMTAwIiByPSI3OCIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMDUpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPHBvbHlnb24gcG9pbnRzPSIxNDAsMjIgNzIsMTM4IDIwOCwxMzgiIGZpbGw9InJnYmEoNjcsNTYsMjAyLDAuMDgpIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSIxNDAiIHkxPSIyMiIgeDI9IjE0MCIgeTI9IjEzOCIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPGxpbmUgeDE9IjE0MCIgeTE9IjEwMCIgeDI9IjIwOCIgeTI9IjEzOCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDxjaXJjbGUgY3g9IjE0MCIgY3k9IjEwMCIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+CiAgPHRleHQgeD0iMTQ1IiB5PSI2OCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+UjwvdGV4dD4KICA8dGV4dCB4PSIxNDUiIHk9IjEyNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+eDwvdGV4dD4KICA8dGV4dCB4PSIxNzQiIHk9IjExNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+UjwvdGV4dD4KICA8dGV4dCB4PSIxNjgiIHk9IjE1MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+ciA9IOKImihSwrIg4oiSIHjCsik8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Right circular cone inscribed in a sphere of radius R"
+    },
+    {
+      "id": "tb-6-3-24",
+      "num": "6.3.24",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the right circular cone of least curved surface and given volume has altitude equal to $\\sqrt{2}$ times the base radius.",
+      "options": [],
+      "answer": "Proved ($h = \\sqrt{2}r$).",
+      "answerText": "Proved ($h = \\sqrt{2}r$).",
+      "solution": "$V = \\dfrac{1}{3}\\pi r^2 h \\implies h = \\dfrac{3V}{\\pi r^2}$. Minimize $S^2 = \\pi^2 r^2(r^2 + h^2) = \\pi^2 r^4 + \\dfrac{9V^2}{r^2}$.\nDifferentiating: $4\\pi^2 r^3 - \\dfrac{18V^2}{r^3} = 0 \\implies 2\\pi^2 r^6 = 9V^2 = \\pi^2 r^4 h^2 \\implies h = \\sqrt{2}r$ (second derivative positive)."
+    },
+    {
+      "id": "tb-6-3-25",
+      "num": "6.3.25",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the semi-vertical angle of the cone of maximum volume and given slant height $l$ is $\\tan^{-1}\\sqrt{2}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "With semi-vertical angle $\\theta$: $r = l\\sin\\theta, h = l\\cos\\theta \\implies V = \\dfrac{\\pi l^3}{3}\\sin^2\\theta\\cos\\theta$.\n$V'(\\theta) = \\dfrac{\\pi l^3}{3}\\sin\\theta(2\\cos^2\\theta - \\sin^2\\theta) = 0 \\implies \\tan\\theta = \\sqrt{2} \\implies \\theta = \\tan^{-1}\\sqrt{2}$ (maximum)."
+    },
+    {
+      "id": "tb-6-3-26",
+      "num": "6.3.26",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the semi-vertical angle of a right circular cone of given surface area and maximum volume is $\\sin^{-1}\\left(\\dfrac{1}{3}\\right)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$S = \\pi r^2 + \\pi rl \\implies l = \\dfrac{S - \\pi r^2}{\\pi r}$. Maximize $V^2 = \\dfrac{\\pi^2}{9}r^4(l^2 - r^2) = \\dfrac{S}{9}(Sr^2 - 2\\pi r^4)$.\nDifferentiating w.r.t. $r$: $2Sr - 8\\pi r^3 = 0 \\implies S = 4\\pi r^2 \\implies l = 3r \\implies \\sin\\theta = \\dfrac{r}{l} = \\dfrac{1}{3}$."
+    },
+    {
+      "id": "tb-6-3-27",
+      "num": "6.3.27",
+      "tag": "Exercise 6.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The point on the curve $x^2 = 2y$ nearest to $(0, 5)$ is: (A) $(2\\sqrt{2}, 4)$ (B) $(2\\sqrt{2}, 0)$ (C) $(0, 0)$ (D) $(2, 2)$",
+      "options": [],
+      "answer": "(A) $(2\\sqrt{2}, 4)$",
+      "answerText": "(A) $(2\\sqrt{2}, 4)$",
+      "solution": "**Correct Answer:** (A) $(2\\sqrt{2}, 4)$\n\n$D^2 = x^2 + (y - 5)^2 = 2y + (y - 5)^2 = y^2 - 8y + 25$. Minimum at $y = 4 \\implies x = \\pm 2\\sqrt{2}$."
+    },
+    {
+      "id": "tb-6-3-28",
+      "num": "6.3.28",
+      "tag": "Exercise 6.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For all real values of $x$, the minimum value of $\\dfrac{1 - x + x^2}{1 + x + x^2}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$3$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{3}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $\\dfrac{1}{3}$",
+      "solution": "**Correct Answer:** (D) $\\dfrac{1}{3}$\n\n$f'(x) = \\dfrac{2(x^2 - 1)}{(1 + x + x^2)^2} = 0 \\implies x = \\pm 1$. Minimum at $x = 1$: $f(1) = \\dfrac{1}{3}$."
+    },
+    {
+      "id": "tb-6-3-29",
+      "num": "6.3.29",
+      "tag": "Exercise 6.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The maximum value of $[x(x - 1) + 1]^{1/3}$, $0 \\le x \\le 1$, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(1/3)^{1/3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $1$",
+      "solution": "**Correct Answer:** (C) $1$\n\n$g(x) = x^2 - x + 1$ has minimum $3/4$ at $x = 1/2$ and maximum $1$ at $x = 0, 1$. Thus max $= 1^{1/3} = 1$."
+    },
+    {
+      "id": "tb-6-M-1",
+      "num": "6.M.1",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that $f(x) = \\dfrac{\\log x}{x}$ has maximum at $x = e$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = \\dfrac{1 - \\log x}{x^2} = 0 \\implies x = e$. Since $f''(e) = -\\dfrac{1}{e^3} < 0$, $f$ has a maximum at $x = e$."
+    },
+    {
+      "id": "tb-6-M-2",
+      "num": "6.M.2",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The two equal sides of an isosceles triangle with fixed base $b$ are decreasing at $3\\text{ cm/s}$. How fast is the area decreasing when the two equal sides are equal to the base?",
+      "options": [],
+      "answer": "$\\sqrt{3}b\\text{ cm}^2/\\text{s}$",
+      "answerText": "$\\sqrt{3}b\\text{ cm}^2/\\text{s}$",
+      "solution": "$A = \\dfrac{b}{4}\\sqrt{4x^2 - b^2} \\implies \\dfrac{dA}{dt} = \\dfrac{bx}{\\sqrt{4x^2 - b^2}}\\dfrac{dx}{dt}$. At $x = b$ with $dx/dt = -3$: $\\dfrac{dA}{dt} = \\dfrac{b^2}{\\sqrt{3}b}(-3) = -\\sqrt{3}b\\text{ cm}^2/\\text{s}$."
+    },
+    {
+      "id": "tb-6-M-3",
+      "num": "6.M.3",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the intervals in which $f(x) = \\dfrac{4\\sin x - 2x - x\\cos x}{2 + \\cos x}$ is (i) increasing, (ii) decreasing on $[0, 2\\pi]$.",
+      "options": [],
+      "answer": "(i) $(0, \\pi/2) \\cup (3\\pi/2, 2\\pi)$, (ii) $(\\pi/2, 3\\pi/2)$",
+      "answerText": "(i) $(0, \\pi/2) \\cup (3\\pi/2, 2\\pi)$, (ii) $(\\pi/2, 3\\pi/2)$",
+      "solution": "$f'(x) = \\dfrac{\\cos x(4 - \\cos x)}{(2 + \\cos x)^2}$. Since $4 - \\cos x > 0$, sign of $f'$ matches $\\cos x$: increasing on $(0, \\pi/2) \\cup (3\\pi/2, 2\\pi)$, decreasing on $(\\pi/2, 3\\pi/2)$."
+    },
+    {
+      "id": "tb-6-M-4",
+      "num": "6.M.4",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find intervals in which $f(x) = x^3 + \\dfrac{1}{x^3}$, $x \\ne 0$, is (i) increasing, (ii) decreasing.",
+      "options": [],
+      "answer": "(i) $(-\\infty, -1) \\cup (1, \\infty)$, (ii) $(-1, 0) \\cup (0, 1)$",
+      "answerText": "(i) $(-\\infty, -1) \\cup (1, \\infty)$, (ii) $(-1, 0) \\cup (0, 1)$",
+      "solution": "$f'(x) = 3x^2 - \\dfrac{3}{x^4} = \\dfrac{3(x^6 - 1)}{x^4}$. Thus $f' > 0$ for $|x| > 1$ (increasing) and $f' < 0$ for $0 < |x| < 1$ (decreasing)."
+    },
+    {
+      "id": "tb-6-M-5",
+      "num": "6.M.5",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the maximum area of an isosceles triangle inscribed in the ellipse $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$ with its vertex at one end of the major axis.",
+      "options": [],
+      "answer": "$\\dfrac{3\\sqrt{3}}{4}ab$",
+      "answerText": "$\\dfrac{3\\sqrt{3}}{4}ab$",
+      "solution": "Take vertex at $(a, 0)$ and base endpoints $(-a\\cos\\theta, \\pm b\\sin\\theta)$: $A(\\theta) = ab\\sin\\theta(1 + \\cos\\theta)$.\n$A'(\\theta) = ab(2\\cos^2\\theta + \\cos\\theta - 1) = 0 \\implies \\cos\\theta = \\dfrac{1}{2} \\implies \\theta = \\dfrac{\\pi}{3}$ (max). $A_{\\max} = \\dfrac{3\\sqrt{3}}{4}ab$."
+    },
+    {
+      "id": "tb-6-M-6",
+      "num": "6.M.6",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An open rectangular tank of depth $2\\text{ m}$ and volume $8\\text{ m}^3$ costs Rs. $70/\\text{m}^2$ for base and Rs. $45/\\text{m}^2$ for sides. Find the least cost.",
+      "options": [],
+      "answer": "Rs. $1000$",
+      "answerText": "Rs. $1000$",
+      "solution": "$xy(2) = 8 \\implies y = \\dfrac{4}{x}$. Cost $C(x) = 70(4) + 45\\cdot 4\\left(x + \\dfrac{4}{x}\\right) = 280 + 180\\left(x + \\dfrac{4}{x}\\right)$.\n$C'(x) = 0 \\implies x = 2 = y$ ($C'' > 0$). Least cost $= 280 + 180(4) = $ Rs. $1000$."
+    },
+    {
+      "id": "tb-6-M-7",
+      "num": "6.M.7",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The sum of the perimeter of a circle and square is $k$. Prove that the sum of their areas is least when the side of the square is double the radius of the circle.",
+      "options": [],
+      "answer": "Proved ($a = 2r$).",
+      "answerText": "Proved ($a = 2r$).",
+      "solution": "$2\\pi r + 4a = k \\implies a = \\dfrac{k - 2\\pi r}{4}$. $A(r) = \\pi r^2 + \\dfrac{(k - 2\\pi r)^2}{16}$.\n$A'(r) = 2\\pi r - \\dfrac{\\pi(k - 2\\pi r)}{4} = 0 \\implies 2r = \\dfrac{k - 2\\pi r}{4} = a$ ($A'' > 0$)."
+    },
+    {
+      "id": "tb-6-M-8",
+      "num": "6.M.8",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A window is a rectangle surmounted by a semicircular opening with total perimeter $10\\text{ m}$. Find the dimensions to admit maximum light.",
+      "options": [],
+      "answer": "Width $= \\dfrac{20}{\\pi + 4}\\text{ m}$, rectangular height $= \\dfrac{10}{\\pi + 4}\\text{ m}$",
+      "answerText": "Width $= \\dfrac{20}{\\pi + 4}\\text{ m}$, rectangular height $= \\dfrac{10}{\\pi + 4}\\text{ m}$",
+      "solution": "Perimeter $2r + 2y + \\pi r = 10 \\implies y = 5 - r\\left(1 + \\dfrac{\\pi}{2}\\right)$.\nArea $A(r) = 2ry + \\dfrac{\\pi}{2}r^2 = 10r - r^2\\left(2 + \\dfrac{\\pi}{2}\\right) \\implies A'(r) = 10 - r(4 + \\pi) = 0 \\implies r = \\dfrac{10}{\\pi + 4}\\text{ m}$ ($A'' < 0$).\nWidth $2r = \\dfrac{20}{\\pi + 4}\\text{ m}$, rectangular height $y = r = \\dfrac{10}{\\pi + 4}\\text{ m}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNzAgMjAwIiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHBhdGggZD0iTSA4MCAxNzUgTCA4MCA4OCBBIDU1IDU1IDAgMCAxIDE5MCA4OCBMIDE5MCAxNzUgWiIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMDgpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPGxpbmUgeDE9IjgwIiB5MT0iODgiIHgyPSIxOTAiIHkyPSI4OCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPGxpbmUgeDE9IjEzNSIgeTE9Ijg4IiB4Mj0iMTM1IiB5Mj0iMzMiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8dGV4dCB4PSIxNDAiIHk9IjY1IiBmb250LXNpemU9IjExLjUiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPnI8L3RleHQ+CiAgPHRleHQgeD0iMTk3IiB5PSIxMzUiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+eTwvdGV4dD4KICA8dGV4dCB4PSIxMjgiIHk9IjE5MSIgZm9udC1zaXplPSIxMS41IiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj4ycjwvdGV4dD4KPC9zdmc+",
+      "solutionFigureCaption": "Norman window: rectangle (2r × y) topped by semicircle of radius r"
+    },
+    {
+      "id": "tb-6-M-9",
+      "num": "6.M.9",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A point on the hypotenuse of a right triangle is at distances $a$ and $b$ from the sides. Show that the minimum length of the hypotenuse is $(a^{2/3} + b^{2/3})^{3/2}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let angle be $\\theta$: $L(\\theta) = a\\sec\\theta + b\\operatorname{cosec}\\theta$.\n$L'(\\theta) = a\\sec\\theta\\tan\\theta - b\\operatorname{cosec}\\theta\\cot\\theta = 0 \\implies \\tan\\theta = (b/a)^{1/3}$ ($L'' > 0$).\nSubstituting $\\sec\\theta$ and $\\operatorname{cosec}\\theta$ gives $L_{\\min} = (a^{2/3} + b^{2/3})^{3/2}$."
+    },
+    {
+      "id": "tb-6-M-10",
+      "num": "6.M.10",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the points at which $f(x) = (x - 2)^4(x + 1)^3$ has (i) local maxima, (ii) local minima, (iii) point of inflexion.",
+      "options": [],
+      "answer": "(i) $x = \\dfrac{2}{7}$, (ii) $x = 2$, (iii) $x = -1$",
+      "answerText": "(i) $x = \\dfrac{2}{7}$, (ii) $x = 2$, (iii) $x = -1$",
+      "solution": "$f'(x) = (x - 2)^3(x + 1)^2(7x - 2)$. Sign changes of $f'$:\n- At $x = -1$: no sign change ($+$ to $+$) $\\implies$ point of inflexion.\n- At $x = \\dfrac{2}{7}$: $+$ to $-$ $\\implies$ local maximum.\n- At $x = 2$: $-$ to $+$ $\\implies$ local minimum."
+    },
+    {
+      "id": "tb-6-M-11",
+      "num": "6.M.11",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the absolute maximum and minimum values of $f(x) = \\cos^2 x + \\sin x$, $x \\in [0, \\pi]$.",
+      "options": [],
+      "answer": "Max $= \\dfrac{5}{4}$, Min $= 1$",
+      "answerText": "Max $= \\dfrac{5}{4}$, Min $= 1$",
+      "solution": "$f(x) = 1 - \\sin^2 x + \\sin x = \\dfrac{5}{4} - \\left(\\sin x - \\dfrac{1}{2}\\right)^2$.\nOn $[0, \\pi]$, $\\sin x \\in [0, 1]$: maximum $\\dfrac{5}{4}$ (at $\\sin x = 1/2$, i.e. $x = \\pi/6, 5\\pi/6$) and minimum $1$ (at $x = 0, \\pi/2, \\pi$)."
+    },
+    {
+      "id": "tb-6-M-12",
+      "num": "6.M.12",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the altitude of the right circular cone of maximum volume inscribed in a sphere of radius $r$ is $\\dfrac{4r}{3}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "With base at distance $x$ from centre: $h = r + x$, $V(x) = \\dfrac{\\pi}{3}(r^2 - x^2)(r + x)$.\n$V'(x) = 0 \\implies x = \\dfrac{r}{3}$ (max), so altitude $h = r + \\dfrac{r}{3} = \\dfrac{4r}{3}$."
+    },
+    {
+      "id": "tb-6-M-13",
+      "num": "6.M.13",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $f$ be defined on $[a, b]$ with $f'(x) > 0$ for all $x \\in (a, b)$. Prove that $f$ is an increasing function on $(a, b)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "For any $x_1 < x_2$ in $(a, b)$, by Mean Value Theorem there exists $c \\in (x_1, x_2)$ such that $f(x_2) - f(x_1) = f'(c)(x_2 - x_1) > 0$. Thus $f(x_1) < f(x_2)$, so $f$ is strictly increasing on $(a, b)$."
+    },
+    {
+      "id": "tb-6-M-14",
+      "num": "6.M.14",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the height of the cylinder of maximum volume inscribed in a sphere of radius $R$ is $\\dfrac{2R}{\\sqrt{3}}$, and find the maximum volume.",
+      "options": [],
+      "answer": "Height $= \\dfrac{2R}{\\sqrt{3}}$; Max volume $= \\dfrac{4\\pi R^3}{3\\sqrt{3}}$",
+      "answerText": "Height $= \\dfrac{2R}{\\sqrt{3}}$; Max volume $= \\dfrac{4\\pi R^3}{3\\sqrt{3}}$",
+      "solution": "$r^2 = R^2 - \\dfrac{h^2}{4} \\implies V(h) = \\pi h\\left(R^2 - \\dfrac{h^2}{4}\\right)$.\n$V'(h) = \\pi\\left(R^2 - \\dfrac{3h^2}{4}\\right) = 0 \\implies h = \\dfrac{2R}{\\sqrt{3}}$ ($V'' < 0$). $V_{\\max} = \\dfrac{4\\pi R^3}{3\\sqrt{3}}$."
+    },
+    {
+      "id": "tb-6-M-15",
+      "num": "6.M.15",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the height of the cylinder of greatest volume inscribed in a right circular cone of height $h$ and semi-vertical angle $\\alpha$ is $\\dfrac{h}{3}$, and greatest volume is $\\dfrac{4}{27}\\pi h^3\\tan^2\\alpha$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "If cylinder has radius $r$ and height $y$: $y = h - r\\cot\\alpha$, so $V(r) = \\pi r^2(h - r\\cot\\alpha)$.\n$V'(r) = \\pi r(2h - 3r\\cot\\alpha) = 0 \\implies r = \\dfrac{2h}{3}\\tan\\alpha$ ($V'' < 0$).\nHence $y = h - \\dfrac{2h}{3} = \\dfrac{h}{3}$ and $V_{\\max} = \\dfrac{4}{27}\\pi h^3\\tan^2\\alpha$."
+    },
+    {
+      "id": "tb-6-M-16",
+      "num": "6.M.16",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A cylindrical tank of radius $10\\text{ m}$ is filled with wheat at $314\\text{ m}^3/\\text{hr}$. The depth of wheat is increasing at the rate of: (A) $1\\text{ m/h}$ (B) $0.1\\text{ m/h}$ (C) $1.1\\text{ m/h}$ (D) $0.5\\text{ m/h}$",
+      "options": [],
+      "answer": "(A) $1\\text{ m/h}$",
+      "answerText": "(A) $1\\text{ m/h}$",
+      "solution": "**Correct Answer:** (A) $1\\text{ m/h}$\n\n$V = \\pi(10)^2 h = 314h \\implies \\dfrac{dh}{dt} = \\dfrac{314}{314} = 1\\text{ m/h}$."
+    }
+  ]
+}

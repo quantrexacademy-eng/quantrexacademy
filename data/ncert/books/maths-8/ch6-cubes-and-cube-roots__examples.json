@@ -1,0 +1,93 @@
+{
+  "bookId": "maths-8",
+  "chapterId": "ch6-cubes-and-cube-roots",
+  "chapterTitle": "Cubes and Cube Roots",
+  "section": "examples",
+  "count": 7,
+  "questions": [
+    {
+      "id": "eg-6-1",
+      "num": "6.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is 243 a perfect cube?",
+      "options": [],
+      "answer": "No",
+      "answerText": "No",
+      "solution": "$$243 = 3 \\times 3 \\times 3 \\times 3 \\times 3 = 3^3 \\times 3^2$$\nThe last two $3$'s do not form a triplet, so $243$ is **not** a perfect cube."
+    },
+    {
+      "id": "eg-6-2",
+      "num": "6.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Is 392 a perfect cube? If not, find the smallest natural number by which 392 must be multiplied so that the product is a perfect cube.",
+      "options": [],
+      "answer": "No; smallest natural number to multiply by is $7$",
+      "answerText": "No; smallest natural number to multiply by is $7$",
+      "solution": "$$392 = 2^3 \\times 7^2$$\nPrime factor $7$ appears only twice (needs one more $7$ to form a triplet).\nMultiply by **$7$**:\n$$392 \\times 7 = 2744 = 14^3$$"
+    },
+    {
+      "id": "eg-6-3",
+      "num": "6.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Is 53240 a perfect cube? If not, then by which smallest natural number should 53240 be divided so that the quotient is a perfect cube?",
+      "options": [],
+      "answer": "No; smallest natural number to divide by is $5$",
+      "answerText": "No; smallest natural number to divide by is $5$",
+      "solution": "$$53240 = 2^3 \\times 11^3 \\times 5$$\nPrime factor $5$ does not form a triplet. Divide by **$5$**:\n$$\\frac{53240}{5} = 10648 = 22^3$$"
+    },
+    {
+      "id": "eg-6-4",
+      "num": "6.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Is 1188 a perfect cube? If not, by which smallest natural number should 1188 be divided so that the quotient is a perfect cube?",
+      "options": [],
+      "answer": "No; smallest natural number to divide by is $44$",
+      "answerText": "No; smallest natural number to divide by is $44$",
+      "solution": "$$1188 = 2^2 \\times 3^3 \\times 11$$\nFactors $2^2$ and $11$ do not form triplets. Divide by $2^2 \\times 11 = 44$:\n$$\\frac{1188}{44} = 27 = 3^3$$"
+    },
+    {
+      "id": "eg-6-5",
+      "num": "6.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Is 68600 a perfect cube? If not, find the smallest number by which 68600 must be multiplied to get a perfect cube.",
+      "options": [],
+      "answer": "No; smallest natural number to multiply by is $5$",
+      "answerText": "No; smallest natural number to multiply by is $5$",
+      "solution": "$$68600 = 2^3 \\times 5^2 \\times 7^3$$\nPrime factor $5$ appears twice, so multiply by **$5$**:\n$$68600 \\times 5 = 343000 = 70^3$$"
+    },
+    {
+      "id": "eg-6-6",
+      "num": "6.6",
+      "tag": "Example 6",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the cube root of 8000.",
+      "options": [],
+      "answer": "$20$",
+      "answerText": "$20$",
+      "solution": "$$8000 = 2^6 \\times 5^3 = (2^2 \\times 5)^3$$\n$$\\sqrt[3]{8000} = 2^2 \\times 5 = 20$$"
+    },
+    {
+      "id": "eg-6-7",
+      "num": "6.7",
+      "tag": "Example 7",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the cube root of 13824 by prime factorisation method.",
+      "options": [],
+      "answer": "$24$",
+      "answerText": "$24$",
+      "solution": "$$13824 = 2^9 \\times 3^3$$\n$$\\sqrt[3]{13824} = 2^3 \\times 3 = 8 \\times 3 = 24$$"
+    }
+  ]
+}

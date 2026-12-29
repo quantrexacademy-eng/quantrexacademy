@@ -1,0 +1,560 @@
+{
+  "bookId": "physics-11-p1",
+  "chapterId": "ch2-motion-in-a-straight-line",
+  "chapterTitle": "Motion in a Straight Line",
+  "section": "exemplar",
+  "count": 26,
+  "questions": [
+    {
+      "id": "ex-3-1",
+      "num": "3.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Among the four graphs (Fig. 3.1), there is only one graph for which average velocity over the time intervel (0, T ) can vanish for a suitably chosen T. Which one is it?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Graph (a)"
+        },
+        {
+          "key": "b",
+          "text": "Graph (b)"
+        },
+        {
+          "key": "c",
+          "text": "Graph (c)"
+        },
+        {
+          "key": "d",
+          "text": "Graph (d)"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Average velocity over $(0, T)$ is $v_{\\text{avg}} = \\dfrac{x(T) - x(0)}{T}$, which vanishes when $x(T) = x(0)$ for some $T > 0$ (i.e., a horizontal line from $x(0)$ intersects the curve again). Only **Graph (b)** returns to its initial position $x(0)$ at a later time $T$.\n\n**Answer:** (b)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjAwIiB3aWR0aD0iMzYwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPCEtLSAoYSkgc3RhcnRzIGF0IHg+MCwgZGlwcyBiZWxvdyAwLCByaXNlcyAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMCw1KSI+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI2MiIgeDI9IjE1MiIgeTI9IjYyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI4OCIgeDI9IjIyIiB5Mj0iMTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxwYXRoIGQ9Ik0gMjIgNDUgUSA2OCA4NSAxMTAgNTUgVCAxNDggMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSIxNDgiIHk9Ijc0IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzY0NzQ4YiI+dDwvdGV4dD48dGV4dCB4PSIyNiIgeT0iMTUiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj54PC90ZXh0PgogICAgPHRleHQgeD0iOCIgeT0iMTYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPihhKTwvdGV4dD4KICA8L2c+CiAgPCEtLSAoYikgc3RhcnRzIGF0IHg+MCwgcmlzZXMgdG8gcGVhaywgZmFsbHMgYmFjayB0byBzYW1lIHggLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTkwLDUpIj4KICAgIDxsaW5lIHgxPSIyMiIgeTE9IjgyIiB4Mj0iMTUyIiB5Mj0iODIiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxsaW5lIHgxPSIyMiIgeTE9Ijg4IiB4Mj0iMjIiIHkyPSIxMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPHBhdGggZD0iTSAyMiA1MiBRIDcwIDEyIDEwOCA1MiBRIDEzMCA3NCAxNDggNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI1MiIgeDI9IjExMiIgeTI9IjUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogICAgPHRleHQgeD0iMTQ4IiB5PSI5MiIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiM2NDc0OGIiPnQ8L3RleHQ+PHRleHQgeD0iMjYiIHk9IjE1IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzY0NzQ4YiI+eDwvdGV4dD4KICAgIDx0ZXh0IHg9IjgiIHk9IjE2IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj4oYik8L3RleHQ+CiAgPC9nPgogIDwhLS0gKGMpIHY8MCwgYT4wIGRlY3JlYXNpbmcgY29uY2F2ZSB1cCAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMCwxMDQpIj4KICAgIDxsaW5lIHgxPSIyMiIgeTE9IjgyIiB4Mj0iMTUyIiB5Mj0iODIiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxsaW5lIHgxPSIyMiIgeTE9Ijg4IiB4Mj0iMjIiIHkyPSIxMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPHBhdGggZD0iTSAyNiAyMCBRIDU1IDcyIDE0NSA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjE0OCIgeT0iOTIiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj50PC90ZXh0Pjx0ZXh0IHg9IjI2IiB5PSIxNSIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiM2NDc0OGIiPng8L3RleHQ+CiAgICA8dGV4dCB4PSI4IiB5PSIxNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+KGMpPC90ZXh0PgogIDwvZz4KICA8IS0tIChkKSB2PjAsIGE8MCBpbmNyZWFzaW5nIGNvbmNhdmUgZG93biAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOTAsMTA0KSI+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI4MiIgeDI9IjE1MiIgeTI9IjgyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI4OCIgeDI9IjIyIiB5Mj0iMTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxwYXRoIGQ9Ik0gMjYgNzggUSA1NSAyNCAxNDUgMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5NzcwNiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSIxNDgiIHk9IjkyIiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzY0NzQ4YiI+dDwvdGV4dD48dGV4dCB4PSIyNiIgeT0iMTUiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj54PC90ZXh0PgogICAgPHRleHQgeD0iOCIgeT0iMTYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPihkKTwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==",
+      "figureCaption": "Fig. 3.1: Four position–time (x–t) graphs"
+    },
+    {
+      "id": "ex-3-2",
+      "num": "3.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A lift is coming from 8 th floor and is just about to reach 4 th floor. T aking gr ound floor as origin and positive direction upwards for all quantities, which one of the following is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "x < 0, v < 0, a > 0"
+        },
+        {
+          "key": "b",
+          "text": "x > 0, v < 0, a < 0"
+        },
+        {
+          "key": "c",
+          "text": "x > 0, v < 0, a > 0"
+        },
+        {
+          "key": "d",
+          "text": "x > 0, v > 0, a < 0"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "The lift is moving downwards (so velocity $v < 0$) and slowing down to come to rest at the 4th floor (so acceleration opposes velocity, i.e., $a > 0$ upwards). Taking the starting 8th floor as the reference origin gives $x < 0$, matching NCERT Exemplar's official key **(a)** $x < 0, v < 0, a > 0$ (note: if the ground floor is strictly taken as $x = 0$, the 4th floor has $x > 0$ with $v < 0, a > 0$).\n\n**Answer:** (a)"
+    },
+    {
+      "id": "ex-3-3",
+      "num": "3.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In one dimensional motion, instantaneous speed v satisfies 0 ≤ v < v0.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The displacement in time T must always take non-negative values"
+        },
+        {
+          "key": "b",
+          "text": "The displacement x in time T satisfies – vo T < x < vo T"
+        },
+        {
+          "key": "c",
+          "text": "The acceleration is always a non-negative number"
+        },
+        {
+          "key": "d",
+          "text": "The motion has no turning points"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Since the instantaneous speed satisfies $0 \\le |v(t)| < v_0$ at every instant in $(0, T)$, the total distance covered is strictly less than $v_0 T$. Because the displacement $x$ satisfies $|x| \\le \\text{distance} < v_0 T$, we always have:\n$$-v_0 T < x < v_0 T$$\n\n**Answer:** (b)"
+    },
+    {
+      "id": "ex-3-4",
+      "num": "3.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A vehicle travels half the distance $L$ with speed $V_1$ and the other half with speed $V_2$, then its average speed is:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{V_1 + V_2}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2V_1 + V_2}{V_1 + V_2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2V_1 V_2}{V_1 + V_2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{L(V_1 + V_2)}{V_1 V_2}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Time for first half: $t_1 = \\dfrac{L/2}{V_1}$. Time for second half: $t_2 = \\dfrac{L/2}{V_2}$.\n$$v_{\\text{avg}} = \\dfrac{L}{t_1 + t_2} = \\dfrac{L}{\\frac{L}{2V_1} + \\frac{L}{2V_2}} = \\dfrac{2V_1 V_2}{V_1 + V_2}$$\n\n**Answer:** (c)"
+    },
+    {
+      "id": "ex-3-5",
+      "num": "3.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The displacement of a particle is given by x = (t – 2)2 where x is in metres and t in seconds. The distance covered by the particle in first 4 seconds is",
+      "options": [
+        {
+          "key": "a",
+          "text": "4 m"
+        },
+        {
+          "key": "b",
+          "text": "8 m"
+        },
+        {
+          "key": "c",
+          "text": "12 m"
+        },
+        {
+          "key": "d",
+          "text": "16 m"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Given $x = (t - 2)^2$, so velocity is $v = \\dfrac{dx}{dt} = 2(t - 2)$.\n- Velocity becomes zero (turning point) at $t = 2\\text{ s}$.\n- Positions: $x(0) = 4\\text{ m}$, $x(2) = 0\\text{ m}$, $x(4) = 4\\text{ m}$.\n- Total distance covered in $0 \\le t \\le 4\\text{ s}$:\n  $$d = |x(2) - x(0)| + |x(4) - x(2)| = 4 + 4 = 8\\text{ m}$$\n\n**Answer:** (b) $8\\text{ m}$"
+    },
+    {
+      "id": "ex-3-6",
+      "num": "3.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "At a metro station, a girl walks up a stationary escalator in time t1. If she remains stationary on the escalator, then the escalator take her up in time t2. The time taken by her to walk up on the moving escalator will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "(t1 + t2)/2"
+        },
+        {
+          "key": "b",
+          "text": "t1t2/(t2–t1)"
+        },
+        {
+          "key": "c",
+          "text": "t1t2/(t2+t1)"
+        },
+        {
+          "key": "d",
+          "text": "t1–t2"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Let the length of the escalator be $L$.\n- Girl's walking speed: $v_g = \\dfrac{L}{t_1}$.\n- Escalator's speed: $v_e = \\dfrac{L}{t_2}$.\n- Combined speed when walking up the moving escalator: $v = v_g + v_e = L\\left(\\dfrac{1}{t_1} + \\dfrac{1}{t_2}\\right)$.\n\nTime taken:\n$$t = \\dfrac{L}{v} = \\dfrac{t_1 t_2}{t_1 + t_2}$$\n\n**Answer:** (c)"
+    },
+    {
+      "id": "ex-3-7",
+      "num": "3.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The variation of quantity A with quantity B, plotted in Fig. 3.2 describes the motion of a particle in a straight A line.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Quantity B may represent time"
+        },
+        {
+          "key": "b",
+          "text": "Quantity A is velocity if motion is uniform"
+        },
+        {
+          "key": "c",
+          "text": "Quantity A is displacement if motion is uniform"
+        },
+        {
+          "key": "d",
+          "text": "Quantity A is velocity if motion is uniformly accelerated"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "answerText": "(a), (c), (d)",
+      "solution": "The graph shows $A$ varying linearly with $B$ ($A \\propto B$):\n- **(a)** $B$ may represent time $t$.\n- **(b)** For uniform motion, velocity is constant (horizontal line), not linearly increasing — false.\n- **(c)** For uniform motion, displacement $x = vt$ increases linearly with time — true.\n- **(d)** For uniformly accelerated motion from rest, velocity $v = at$ increases linearly with time — true.\n\n**Answer:** (a), (c), and (d).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMzAgMTU1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjE1NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzY0NzQ4YiIvPjwvbWFya2VyPjwvZGVmcz4KICA8bGluZSB4MT0iMzUiIHkxPSIxMzAiIHgyPSIyMDUiIHkyPSIxMzAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KICA8bGluZSB4MT0iMzUiIHkxPSIxMzAiIHgyPSIzNSIgeTI9IjE4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CiAgPGxpbmUgeDE9IjM1IiB5MT0iMTMwIiB4Mj0iMTg1IiB5Mj0iMzAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICA8dGV4dCB4PSIxOTgiIHk9IjE0NiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+QjwvdGV4dD4KICA8dGV4dCB4PSIyMCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+Cjwvc3ZnPg==",
+      "figureCaption": "Fig. 3.2: Linear variation of quantity A with quantity B"
+    },
+    {
+      "id": "ex-3-8",
+      "num": "3.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A graph of x versus t is shown in Fig. 3.3. Choose x correct alternatives from below. B A",
+      "options": [
+        {
+          "key": "a",
+          "text": "The particle was released from rest at $t = 0$"
+        },
+        {
+          "key": "b",
+          "text": "At B, the acceleration $a > 0$"
+        },
+        {
+          "key": "c",
+          "text": "At C, the velocity and the acceleration vanish"
+        },
+        {
+          "key": "d",
+          "text": "Average velocity for the motion between A and D is positive"
+        },
+        {
+          "key": "e",
+          "text": "The speed at D exceeds that at E"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "e"
+      ],
+      "answerText": "(a), (c), (e)",
+      "solution": "From Fig. 3.3:\n- **(a) True:** At $A$ ($t = 0$), the tangent is horizontal, so initial velocity $v = 0$.\n- **(b) False:** Near $B$ the curve is concave down (or straight), not concave up, so $a \\not> 0$.\n- **(c) True:** Around $C$ the curve is a horizontal straight segment, so both $v = 0$ and $a = 0$.\n- **(d) False:** $x_D < x_A$, so average velocity between $A$ and $D$ is negative.\n- **(e) True:** The magnitude of slope $|dx/dt|$ at $D$ is greater than at $E$, so speed at $D$ exceeds that at $E$.\n\n**Answer:** (a), (c), and (e).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTc1IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzY0NzQ4YiIvPjwvbWFya2VyPjwvZGVmcz4KICA8bGluZSB4MT0iMzIiIHkxPSIxNDgiIHgyPSIyOTgiIHkyPSIxNDgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KICA8bGluZSB4MT0iMzIiIHkxPSIxNDgiIHgyPSIzMiIgeTI9IjE4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CiAgPHBhdGggZD0iTSAzMiA0NSBDIDYyIDQ1LCA3OCA5MiwgMTEyIDkyIEwgMTU4IDkyIEMgMTkyIDkyLCAyMDggMTM2LCAyMzIgMTM2IEMgMjU0IDEzNiwgMjY4IDc4LCAyODYgNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjQ1IiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMzgiIHk9IjQyIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPGNpcmNsZSBjeD0iNzIiIGN5PSI3MiIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9Ijc4IiB5PSI3MCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0PgogIDxjaXJjbGUgY3g9IjEzNSIgY3k9IjkyIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTMxIiB5PSI4NCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5DPC90ZXh0PgogIDxjaXJjbGUgY3g9IjIxMiIgY3k9IjEyNCIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjIwNCIgeT0iMTM5IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkQ8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjcyIiBjeT0iNzQiIHI9IjMiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSIyNzgiIHk9Ijc2IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkU8L3RleHQ+CiAgPHRleHQgeD0iMjkyIiB5PSIxNjIiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+dDwvdGV4dD4KICA8dGV4dCB4PSIxOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+eDwvdGV4dD4KPC9zdmc+",
+      "figureCaption": "Fig. 3.3: Position–time (x–t) graph showing points A, B, C, D, and E"
+    },
+    {
+      "id": "ex-3-9",
+      "num": "3.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "For the one-dimensional motion, described by x = t–sint",
+      "options": [
+        {
+          "key": "a",
+          "text": "x (t) > 0 for all t > 0"
+        },
+        {
+          "key": "b",
+          "text": "v (t) > 0 for all t > 0"
+        },
+        {
+          "key": "c",
+          "text": "a (t) > 0 for all t > 0"
+        },
+        {
+          "key": "d",
+          "text": "v (t) lies between 0 and 2"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Given $x(t) = t - \\sin t$:\n- Velocity: $v(t) = \\dfrac{dx}{dt} = 1 - \\cos t$. Since $-1 \\le \\cos t \\le 1$, we have $0 \\le v(t) \\le 2$ $\\Rightarrow$ **(d) is true**.\n- Since $v(t) = 0$ at $t = 2n\\pi$, $v(t)$ is not strictly $> 0$ for all $t > 0$ $\\Rightarrow$ (b) is false.\n- Since $\\sin t < t$ for all $t > 0$, $x(t) = t - \\sin t > 0$ for all $t > 0$ $\\Rightarrow$ **(a) is true**.\n- Acceleration: $a(t) = \\sin t$, which changes sign periodically $\\Rightarrow$ (c) is false.\n\n**Answer:** (a) and (d)."
+    },
+    {
+      "id": "ex-3-10",
+      "num": "3.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A spring with one end attached to a mass and the other to a rigid support is stretched and released.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Magnitude of acceleration, when just released is maximum"
+        },
+        {
+          "key": "b",
+          "text": "Magnitude of acceleration, when at equilibrium position, is maximum"
+        },
+        {
+          "key": "c",
+          "text": "Speed is maximum when mass is at equilibrium position"
+        },
+        {
+          "key": "d",
+          "text": "Magnitude of displacement is always maximum whenever speed is minimum"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "For a mass–spring system executing SHM, $a = -\\omega^2 x$ and $v = \\omega\\sqrt{A^2 - x^2}$:\n- **(a) True:** When just released, $|x| = A$ (maximum), so $|a| = \\omega^2 A$ is maximum.\n- **(b) False:** At equilibrium ($x = 0$), $a = 0$.\n- **(c) True:** At equilibrium ($x = 0$), speed $v = \\omega A$ is maximum.\n- **(d) False (per NCERT Exemplar key):** While $|x|$ is maximum when $v = 0$ in ideal SHM, NCERT Exemplar marks **(a) and (c)** as the correct options.\n\n**Answer:** (a) and (c)."
+    },
+    {
+      "id": "ex-3-11",
+      "num": "3.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A ball is bouncing elastically with a speed 1 m/s between walls of a railway compartment of size 10 m in a direction perpendicular to walls. The train is moving at a constant velocity of 10 m/s parallel to the direction of motion of the ball. As seen from the ground,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the direction of motion of the ball changes every 10 seconds"
+        },
+        {
+          "key": "b",
+          "text": "speed of ball changes every 10 seconds"
+        },
+        {
+          "key": "c",
+          "text": "average speed of ball over any 20 second interval is fixed"
+        },
+        {
+          "key": "d",
+          "text": "the acceleration of ball is the same as from the train"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "answerText": "(b), (c), (d)",
+      "solution": "In the train frame, the ball travels $10\\text{ m}$ at $1\\text{ m s}^{-1}$, hitting a wall every $t = \\dfrac{10}{1} = 10\\text{ s}$.\nIn the ground frame (train moving at $+10\\text{ m s}^{-1}$):\n- Moving forward: $v_1 = 10 + 1 = 11\\text{ m s}^{-1}$ for $10\\text{ s}$ (displacement $= 110\\text{ m}$).\n- Moving backward relative to train: $v_2 = 10 - 1 = 9\\text{ m s}^{-1}$ for $10\\text{ s}$ (displacement $= 90\\text{ m}$).\n- **(a) False:** Both $11\\text{ m s}^{-1}$ and $9\\text{ m s}^{-1}$ are in the same (forward) direction!\n- **(b) True:** Speed alternates between $11\\text{ m s}^{-1}$ and $9\\text{ m s}^{-1}$ every $10\\text{ s}$.\n- **(c) True:** Over any $20\\text{ s}$ interval, total distance $= 110 + 90 = 200\\text{ m}$, so average speed $= 10\\text{ m s}^{-1}$ (fixed).\n- **(d) True:** Since the train moves at constant velocity (inertial frame), acceleration is identical in both frames.\n\n**Answer:** (b), (c), and (d)."
+    },
+    {
+      "id": "ex-3-12",
+      "num": "3.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Refer to the graphs in Fig 3.1. Match the following. Graph Characteristic (a) (i) has v > 0 and a < 0 throughout. (b) (ii) has x > 0 throughout and has a point with v = 0 and a point with a = 0. (c) (iii) has a point with zero displacement for t > 0. (d) (iv) has v < 0 and a > 0.",
+      "options": [],
+      "answer": "(a) (iii), (b) (ii), (c) iv, (d) (i)",
+      "answerText": "(a) (iii), (b) (ii), (c) iv, (d) (i)",
+      "solution": "Matching each graph in Fig. 3.1 with its characteristic:\n- **(a)** $\\rightarrow$ **(iii):** The curve crosses $x = 0$ for $t > 0$, so it has a point with zero displacement for $t > 0$.\n- **(b)** $\\rightarrow$ **(ii):** Lies entirely above $x = 0$, has a horizontal tangent ($v = 0$) at the peak, and an inflection point ($a = 0$).\n- **(c)** $\\rightarrow$ **(iv):** Slopes downwards ($v < 0$) and is concave upwards ($a > 0$).\n- **(d)** $\\rightarrow$ **(i):** Slopes upwards ($v > 0$) and is concave downwards ($a < 0$) throughout.\n\n**Answer:** (a)–(iii), (b)–(ii), (c)–(iv), (d)–(i).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjAwIiB3aWR0aD0iMzYwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPCEtLSAoYSkgc3RhcnRzIGF0IHg+MCwgZGlwcyBiZWxvdyAwLCByaXNlcyAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMCw1KSI+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI2MiIgeDI9IjE1MiIgeTI9IjYyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI4OCIgeDI9IjIyIiB5Mj0iMTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxwYXRoIGQ9Ik0gMjIgNDUgUSA2OCA4NSAxMTAgNTUgVCAxNDggMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSIxNDgiIHk9Ijc0IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzY0NzQ4YiI+dDwvdGV4dD48dGV4dCB4PSIyNiIgeT0iMTUiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj54PC90ZXh0PgogICAgPHRleHQgeD0iOCIgeT0iMTYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPihhKTwvdGV4dD4KICA8L2c+CiAgPCEtLSAoYikgc3RhcnRzIGF0IHg+MCwgcmlzZXMgdG8gcGVhaywgZmFsbHMgYmFjayB0byBzYW1lIHggLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTkwLDUpIj4KICAgIDxsaW5lIHgxPSIyMiIgeTE9IjgyIiB4Mj0iMTUyIiB5Mj0iODIiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxsaW5lIHgxPSIyMiIgeTE9Ijg4IiB4Mj0iMjIiIHkyPSIxMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPHBhdGggZD0iTSAyMiA1MiBRIDcwIDEyIDEwOCA1MiBRIDEzMCA3NCAxNDggNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI1MiIgeDI9IjExMiIgeTI9IjUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogICAgPHRleHQgeD0iMTQ4IiB5PSI5MiIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiM2NDc0OGIiPnQ8L3RleHQ+PHRleHQgeD0iMjYiIHk9IjE1IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzY0NzQ4YiI+eDwvdGV4dD4KICAgIDx0ZXh0IHg9IjgiIHk9IjE2IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj4oYik8L3RleHQ+CiAgPC9nPgogIDwhLS0gKGMpIHY8MCwgYT4wIGRlY3JlYXNpbmcgY29uY2F2ZSB1cCAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMCwxMDQpIj4KICAgIDxsaW5lIHgxPSIyMiIgeTE9IjgyIiB4Mj0iMTUyIiB5Mj0iODIiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxsaW5lIHgxPSIyMiIgeTE9Ijg4IiB4Mj0iMjIiIHkyPSIxMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPHBhdGggZD0iTSAyNiAyMCBRIDU1IDcyIDE0NSA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjE0OCIgeT0iOTIiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj50PC90ZXh0Pjx0ZXh0IHg9IjI2IiB5PSIxNSIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiM2NDc0OGIiPng8L3RleHQ+CiAgICA8dGV4dCB4PSI4IiB5PSIxNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+KGMpPC90ZXh0PgogIDwvZz4KICA8IS0tIChkKSB2PjAsIGE8MCBpbmNyZWFzaW5nIGNvbmNhdmUgZG93biAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOTAsMTA0KSI+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI4MiIgeDI9IjE1MiIgeTI9IjgyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8bGluZSB4MT0iMjIiIHkxPSI4OCIgeDI9IjIyIiB5Mj0iMTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxwYXRoIGQ9Ik0gMjYgNzggUSA1NSAyNCAxNDUgMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5NzcwNiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSIxNDgiIHk9IjkyIiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzY0NzQ4YiI+dDwvdGV4dD48dGV4dCB4PSIyNiIgeT0iMTUiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj54PC90ZXh0PgogICAgPHRleHQgeD0iOCIgeT0iMTYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPihkKTwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==",
+      "figureCaption": "Fig. 3.1: Four x–t graphs for matching"
+    },
+    {
+      "id": "ex-3-13",
+      "num": "3.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A uniformly moving cricket ball is turned back by hitting it with a bat for a very short time interval. Show the variation of its acceleration with time. (Take acceleration in the backward direction as positive).",
+      "options": [],
+      "answer": "",
+      "answerText": "",
+      "solution": "Before impact, the ball moves with uniform velocity, so $a = 0$. During the very short contact time $\\Delta t$ with the bat, a large impulsive force acts in the backward (positive) direction, producing a sharp positive spike in the $a\\text{–}t$ graph. After leaving the bat, the ball again moves with uniform velocity ($a = 0$), as shown in graph (c) above.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMTMwIiB3aWR0aD0iMzYwIiBoZWlnaHQ9IjEzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNSw1KSI+CiAgICA8bGluZSB4MT0iMTgiIHkxPSI5NSIgeDI9IjEwOCIgeTI9Ijk1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8bGluZSB4MT0iMTgiIHkxPSIxMDgiIHgyPSIxOCIgeTI9IjEyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8cG9seWxpbmUgcG9pbnRzPSIxOCw5NSAzMiw5NSA1NSwyOCA4NSwxMDUgMTAyLDEwNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjEwMiIgeT0iMTA4IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzY0NzQ4YiI+dDwvdGV4dD48dGV4dCB4PSIyMiIgeT0iMTYiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj54PC90ZXh0PgogICAgPHRleHQgeD0iNTAiIHk9IjEyMCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj4oYSk8L3RleHQ+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyNSw1KSI+CiAgICA8bGluZSB4MT0iMTgiIHkxPSI2MiIgeDI9IjEwOCIgeTI9IjYyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8bGluZSB4MT0iMTgiIHkxPSIxMDUiIHgyPSIxOCIgeTI9IjEyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8cG9seWxpbmUgcG9pbnRzPSIxOCwyMiA0NSw5OCA0NSwzMCA3MCw5MiA3MCw0MCA5MCw4NCA5MCw0OCAxMDQsNzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDx0ZXh0IHg9IjEwMiIgeT0iNzQiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj50PC90ZXh0Pjx0ZXh0IHg9IjIyIiB5PSIxNiIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiM2NDc0OGIiPnY8L3RleHQ+CiAgICA8dGV4dCB4PSI1MCIgeT0iMTIwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPihiKTwvdGV4dD4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQ1LDUpIj4KICAgIDxsaW5lIHgxPSIxOCIgeTE9Ijk1IiB4Mj0iMTA4IiB5Mj0iOTUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxsaW5lIHgxPSIxOCIgeTE9IjEwNSIgeDI9IjE4IiB5Mj0iMTIiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxwb2x5bGluZSBwb2ludHM9IjE4LDk1IDUyLDk1IDYwLDIyIDY4LDk1IDEwNCw5NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjEwMiIgeT0iMTA4IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzY0NzQ4YiI+dDwvdGV4dD48dGV4dCB4PSIyMiIgeT0iMTYiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNjQ3NDhiIj5hPC90ZXh0PgogICAgPHRleHQgeD0iNTAiIHk9IjEyMCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj4oYyk8L3RleHQ+CiAgPC9nPgo8L3N2Zz4=",
+      "solutionFigureCaption": "Graph (c) shows the sharp positive acceleration impulse during bat–ball contact"
+    },
+    {
+      "id": "ex-3-14",
+      "num": "3.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Give examples of a one-dimensional motion where (a) the particle moving along positive x-direction comes to rest periodically and moves forward. (b) the particle moving along positive x-direction comes to rest periodically and moves backward.",
+      "options": [],
+      "answer": "(i) x (t) = t - sin t (ii) x (t) = sin t",
+      "answerText": "(i) x (t) = t - sin t (ii) x (t) = sin t",
+      "solution": "- **(a)** $x(t) = t - \\sin t$ (for $t \\ge 0$). Here $v(t) = 1 - \\cos t \\ge 0$, which becomes zero periodically at $t = 0, 2\\pi, 4\\pi, \\ldots$ and then moves forward again.\n- **(b)** $x(t) = \\sin t$ (SHM). Here $v(t) = \\cos t$ becomes zero periodically at $t = \\dfrac{\\pi}{2}, \\dfrac{3\\pi}{2}, \\ldots$, reversing direction and moving backward after $t = \\dfrac{\\pi}{2}$."
+    },
+    {
+      "id": "ex-3-15",
+      "num": "3.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Give example of a motion where x > 0, v < 0, a > 0 at a particular instant.",
+      "options": [],
+      "answer": "x(t) = A + B e –γt ; A > B, γ > 0 are suitably chosen positive constants.",
+      "answerText": "x(t) = A + B e –γt ; A > B, γ > 0 are suitably chosen positive constants.",
+      "solution": "Consider $x(t) = A + B e^{-\\gamma t}$ where $A > 0$, $B > 0$, and $\\gamma > 0$:\n- Position: $x(t) = A + B e^{-\\gamma t} > 0$.\n- Velocity: $v(t) = \\dfrac{dx}{dt} = -\\gamma B e^{-\\gamma t} < 0$.\n- Acceleration: $a(t) = \\dfrac{dv}{dt} = +\\gamma^2 B e^{-\\gamma t} > 0$.\n\nThus $x > 0$, $v < 0$, and $a > 0$ at every instant (e.g., an object slowing down while moving towards the origin along the positive $x$-axis)."
+    },
+    {
+      "id": "ex-3-16",
+      "num": "3.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An object falling through a fluid is observed to have acceleration given by a = g – bv where g = gravitational acceleration and b is constant. After a long time of release, it is observed to fall with constant speed. What must be the value of constant speed?",
+      "options": [],
+      "answer": "v = g/b",
+      "answerText": "v = g/b",
+      "solution": "When the object attains constant (terminal) speed, its acceleration becomes zero ($a = 0$):\n$$0 = g - bv \\Rightarrow v = \\dfrac{g}{b}$$\n\n**Answer:** $v = \\dfrac{g}{b}$"
+    },
+    {
+      "id": "ex-3-17",
+      "num": "3.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A ball is dropped and its displacement vs time graph is as shown Fig. 3.4 (displacement x is from ground and all quantities are +ve upwards). (a) Plot qualitatively velocity vs time graph. Fig. 3.4 (b) Plot qualitatively acceleration vs time graph.",
+      "options": [],
+      "answer": "The ball is released and is falling under gravity. Acceleration is –g , except for the short time intervals in which the ball collides with a 0 t -g ground, and when the impulsive force acts and produces a large acceleration.",
+      "answerText": "The ball is released and is falling under gravity. Acceleration is –g , except for the short time intervals in which the ball collides with a 0 t -g ground, and when the impulsive force acts and produces a large acceleration.",
+      "solution": "Taking upward as positive:\n- **(a)** $v\\text{–}t$ **graph:** During each fall, $v$ decreases linearly from $0$ to a negative value (slope $-g$). At each bounce on the ground, $v$ jumps rapidly to a slightly smaller positive value and then decreases linearly with slope $-g$ to $0$ and becomes negative again.\n- **(b)** $a\\text{–}t$ **graph:** Throughout free fall, $a = -g$ (constant horizontal line below the $t$-axis). During each brief collision with the ground, an upward normal impulse produces a sharp positive spike in acceleration.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMTU1IiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE1NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzY0NzQ4YiIvPjwvbWFya2VyPjwvZGVmcz4KICA8bGluZSB4MT0iMzIiIHkxPSIxMzIiIHgyPSIyNjIiIHkyPSIxMzIiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KICA8bGluZSB4MT0iMzIiIHkxPSIxMzIiIHgyPSIzMiIgeTI9IjE2IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CiAgPHBhdGggZD0iTSAzMiAyOCBRIDc1IDI4IDk2IDEzMiBRIDEyNCA0NCAxNTIgMTMyIFEgMTc0IDY2IDE5NiAxMzIgUSAyMTIgODYgMjI4IDEzMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDx0ZXh0IHg9IjI1NSIgeT0iMTQ2IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPnQ8L3RleHQ+CiAgPHRleHQgeD0iMTgiIHk9IjIyIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPng8L3RleHQ+Cjwvc3ZnPg==",
+      "figureCaption": "Fig. 3.4: Displacement–time (x–t) graph of a dropped bouncing ball",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNTUgMTQ1IiB3aWR0aD0iMzU1IiBoZWlnaHQ9IjE0NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNSw1KSI+CiAgICA8bGluZSB4MT0iMjUiIHkxPSI2MiIgeDI9IjE2MCIgeTI9IjYyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8bGluZSB4MT0iMjUiIHkxPSIxMTUiIHgyPSIyNSIgeTI9IjEyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8cG9seWxpbmUgcG9pbnRzPSIyNSw2MiA2NSwxMDggNjUsMjAgMTA1LDEwMiAxMDUsMjggMTM4LDk2IDEzOCwzOCAxNTYsODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSIxNTQiIHk9Ijc0IiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjQ3NDhiIj50PC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxOCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+djwvdGV4dD4KICAgIDx0ZXh0IHg9IjU4IiB5PSIxMzAiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+KGEpIHbigJN0IGdyYXBoPC90ZXh0PgogIDwvZz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxODIsNSkiPgogICAgPGxpbmUgeDE9IjI1IiB5MT0iNjIiIHgyPSIxNjAiIHkyPSI2MiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPGxpbmUgeDE9IjI1IiB5MT0iMTE1IiB4Mj0iMjUiIHkyPSIxMiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPHBvbHlsaW5lIHBvaW50cz0iMjUsOTIgNjMsOTIgNjUsMTYgNjcsOTIgMTAzLDkyIDEwNSwyMiAxMDcsOTIgMTM2LDkyIDEzOCwyOCAxNDAsOTIgMTU4LDkyIiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS45Ii8+CiAgICA8dGV4dCB4PSI4IiB5PSI5NiIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiNkYzI2MjYiPi1nPC90ZXh0PgogICAgPHRleHQgeD0iMTU0IiB5PSI3NCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+dDwvdGV4dD48dGV4dCB4PSIzMCIgeT0iMTgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPmE8L3RleHQ+CiAgICA8dGV4dCB4PSI1OCIgeT0iMTMwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPihiKSBh4oCTdCBncmFwaDwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Qualitative (a) velocity–time and (b) acceleration–time graphs of the bouncing ball"
+    },
+    {
+      "id": "ex-3-18",
+      "num": "3.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A particle executes the motion described by $x(t) = x_0(1 - e^{-\\gamma t})$; $t \\ge 0$, $x_0 > 0$, $\\gamma > 0$. (a) Where does the particle start and with what velocity? (b) Find maximum and minimum values of $x(t)$, $v(t)$, $a(t)$. Show that $x(t)$ and $a(t)$ increase with time and $v(t)$ decreases with time.",
+      "options": [],
+      "answer": "(a) x = 0, v = γ x o",
+      "answerText": "(a) x = 0, v = γ x o",
+      "solution": "Given $x(t) = x_0(1 - e^{-\\gamma t})$:\n$$v(t) = \\dfrac{dx}{dt} = \\gamma x_0 e^{-\\gamma t}, \\qquad a(t) = \\dfrac{dv}{dt} = -\\gamma^2 x_0 e^{-\\gamma t}$$\n\n**(a)** At $t = 0$: $x(0) = x_0(1 - 1) = 0$ and $v(0) = \\gamma x_0$. Thus the particle starts from the origin with initial velocity $\\gamma x_0$.\n\n**(b)** As $t$ increases from $0$ to $\\infty$, $e^{-\\gamma t}$ decreases monotonically from $1$ to $0$:\n- $x(t)$: Increases from $x_{\\min} = 0$ (at $t = 0$) to $x_{\\max} = x_0$ (as $t \\to \\infty$).\n- $v(t)$: Decreases from $v_{\\max} = \\gamma x_0$ (at $t = 0$) to $v_{\\min} = 0$ (as $t \\to \\infty$).\n- $a(t)$: Increases (becomes less negative) from $a_{\\min} = -\\gamma^2 x_0$ (at $t = 0$) to $a_{\\max} = 0$ (as $t \\to \\infty$)."
+    },
+    {
+      "id": "ex-3-19",
+      "num": "3.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A bird is tossing (flying to and fro) between two cars moving towards each other on a straight road. One car has a speed of $18\\text{ km h}^{-1}$ while the other has the speed of $27\\text{ km h}^{-1}$. The bird starts moving from first car towards the other and is moving with the speed of $36\\text{ km h}^{-1}$ when the two cars were separated by $36\\text{ km}$. What is the total distance covered by the bird? What is the total displacement of the bird?",
+      "options": [],
+      "answer": "Total distance $= 28.8\\text{ km}$; total displacement $= 14.4\\text{ km}$ (from the starting position of the first car to the meeting point).",
+      "answerText": "Total distance $= 28.8\\text{ km}$; total displacement $= 14.4\\text{ km}$ (from the starting position of the first car to the meeting point).",
+      "solution": "Relative speed of approach of the two cars:\n$$v_{\\text{rel}} = 18 + 27 = 45\\text{ km h}^{-1}$$\n\nTime taken by the two cars to meet:\n$$t = \\dfrac{36\\text{ km}}{45\\text{ km h}^{-1}} = 0.8\\text{ h}$$\n\nTotal distance covered by the bird in $0.8\\text{ h}$:\n$$d = v_{\\text{bird}} \\times t = 36 \\times 0.8 = 28.8\\text{ km}$$\n\nTotal displacement of the bird equals the distance travelled by the first car before the cars meet:\n$$\\Delta x = 18 \\times 0.8 = 14.4\\text{ km}$$\n\n**Answer:** Distance $= 28.8\\text{ km}$; displacement $= 14.4\\text{ km}$."
+    },
+    {
+      "id": "ex-3-20",
+      "num": "3.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A man runs across the roof-top of a tall building and jumps horizontally with the hope of landing on the roof of the next building which is of a lower height than the first. If his speed is 9 m/s, the (horizontal) distance between the two buildings is 10 m and the height difference is 9 m, will he be able to land on the next building ? (take g = 10 m/s2)",
+      "options": [],
+      "answer": "Yes, he will land (horizontal distance covered $= 12.07\\text{ m} > 10\\text{ m}$).",
+      "answerText": "Yes, he will land (horizontal distance covered $= 12.07\\text{ m} > 10\\text{ m}$).",
+      "solution": "Vertical motion ($v_{0y} = 0$, drop $h = 9\\text{ m}$, $g = 10\\text{ m s}^{-2}$):\n$$h = \\dfrac{1}{2}gt^2 \\Rightarrow t = \\sqrt{\\dfrac{2h}{g}} = \\sqrt{\\dfrac{2 \\times 9}{10}} = \\sqrt{1.8} \\approx 1.34\\text{ s}$$\n\nHorizontal distance covered in time $t$ at $v_{0x} = 9\\text{ m s}^{-1}$:\n$$x = v_{0x} t = 9 \\times 1.34 = 12.07\\text{ m}$$\n\nSince $12.07\\text{ m} > 10\\text{ m}$ (gap between the buildings), **yes, he will be able to land on the next building**."
+    },
+    {
+      "id": "ex-3-21",
+      "num": "3.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A ball is dropped from a building of height $45\\text{ m}$. Simultaneously another ball is thrown up with a speed $40\\text{ m s}^{-1}$. Calculate the relative speed of the balls as a function of time.",
+      "options": [],
+      "answer": "$40\\text{ m s}^{-1}$ (constant, independent of time until either ball hits the ground).",
+      "answerText": "$40\\text{ m s}^{-1}$ (constant, independent of time until either ball hits the ground).",
+      "solution": "Taking vertically upward as positive:\n- Velocity of dropped ball (ball 1): $v_1(t) = -gt$.\n- Velocity of thrown ball (ball 2): $v_2(t) = 40 - gt$.\n\nRelative velocity of ball 2 with respect to ball 1:\n$$v_{21}(t) = v_2(t) - v_1(t) = (40 - gt) - (-gt) = 40\\text{ m s}^{-1}$$\n\nBecause both balls share the same downward acceleration $-g$, their relative acceleration is zero and their relative speed remains constant at $40\\text{ m s}^{-1}$ (for as long as both are in the air)."
+    },
+    {
+      "id": "ex-3-22",
+      "num": "3.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The velocity-displacement graph of a particle is shown in Fig. 3.5. (a) Write the relation between v and x. xo x O (b) Obtain the relation between acceleration and displacement and plot it. Fig. 3.5",
+      "options": [],
+      "answer": "(a) $v = -\\dfrac{v_0}{x_0}x + v_0$; (b) $a = \\left(\\dfrac{v_0}{x_0}\\right)^2 x - \\dfrac{v_0^2}{x_0}$.",
+      "answerText": "(a) $v = -\\dfrac{v_0}{x_0}x + v_0$; (b) $a = \\left(\\dfrac{v_0}{x_0}\\right)^2 x - \\dfrac{v_0^2}{x_0}$.",
+      "solution": "**(a)** From Fig. 3.5, the straight line has $v$-intercept $v_0$ and slope $-\\dfrac{v_0}{x_0}$:\n$$v = -\\dfrac{v_0}{x_0}x + v_0$$\n\n**(b)** Using $a = v\\dfrac{dv}{dx}$ with $\\dfrac{dv}{dx} = -\\dfrac{v_0}{x_0}$:\n$$a = \\left(-\\dfrac{v_0}{x_0}x + v_0\\right)\\left(-\\dfrac{v_0}{x_0}\\right) = \\left(\\dfrac{v_0}{x_0}\\right)^2 x - \\dfrac{v_0^2}{x_0}$$\n\nThis is a straight line with positive slope $\\left(\\dfrac{v_0}{x_0}\\right)^2$, $a$-intercept $-\\dfrac{v_0^2}{x_0}$ at $x = 0$, and $a = 0$ at $x = x_0$, as plotted above.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMTU1IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE1NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzY0NzQ4YiIvPjwvbWFya2VyPjwvZGVmcz4KICA8bGluZSB4MT0iMzgiIHkxPSIxMjgiIHgyPSIyMTUiIHkyPSIxMjgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KICA8bGluZSB4MT0iMzgiIHkxPSIxMjgiIHgyPSIzOCIgeTI9IjE4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CiAgPGxpbmUgeDE9IjM4IiB5MT0iMzUiIHgyPSIxODIiIHkyPSIxMjgiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICA8dGV4dCB4PSIxOCIgeT0iMzkiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPnbigoA8L3RleHQ+CiAgPHRleHQgeD0iMTc2IiB5PSIxNDMiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPnjigoA8L3RleHQ+CiAgPHRleHQgeD0iMjA4IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+eDwvdGV4dD4KICA8dGV4dCB4PSI0NCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+djwvdGV4dD4KPC9zdmc+",
+      "figureCaption": "Fig. 3.5: Velocity–displacement (v–x) graph of a particle",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDUgMTY1IiB3aWR0aD0iMjQ1IiBoZWlnaHQ9IjE2NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzY0NzQ4YiIvPjwvbWFya2VyPjwvZGVmcz4KICA8bGluZSB4MT0iMzgiIHkxPSI1NSIgeDI9IjIyMCIgeTI9IjU1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CiAgPGxpbmUgeDE9IjM4IiB5MT0iMTUwIiB4Mj0iMzgiIHkyPSIxNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhKSIvPgogIDxsaW5lIHgxPSIzOCIgeTE9IjEzOCIgeDI9IjE4NSIgeTI9IjU1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgPHRleHQgeD0iNDQiIHk9IjE0MyIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj4tduKCgMKyL3jigoA8L3RleHQ+CiAgPHRleHQgeD0iMTgwIiB5PSI0OCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj544oKAPC90ZXh0PgogIDx0ZXh0IHg9IjIxMiIgeT0iNjgiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+eDwvdGV4dD4KICA8dGV4dCB4PSI0NCIgeT0iMjAiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+YTwvdGV4dD4KPC9zdmc+",
+      "solutionFigureCaption": "Acceleration–displacement (a–x) graph: straight line with positive slope and negative intercept"
+    },
+    {
+      "id": "ex-3-23",
+      "num": "3.23",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "It is a common observation that rain clouds can be at about a kilometre altitude above the ground. (a) If a rain drop falls from such a height freely under gravity, what will be its speed? Also calculate in $\\text{km h}^{-1}$ ($g = 10\\text{ m s}^{-2}$). (b) A typical rain drop is about $4\\text{ mm}$ diameter. Momentum is mass $\\times$ speed in magnitude. Estimate its momentum when it hits ground. (c) Estimate the time required to flatten the drop. (d) Rate of change of momentum is force. Estimate how much force such a drop would exert on you. (e) Estimate the order of magnitude force on an umbrella (typical lateral separation between two rain drops is $5\\text{ cm}$ and umbrella diameter $\\approx 1\\text{ m}$).",
+      "options": [],
+      "answer": "(a) $141\\text{ m s}^{-1}$ ($510\\text{ km h}^{-1}$); (b) $4.7 \\times 10^{-3}\\text{ kg m s}^{-1}$; (c) $28\\text{ }\\mu\\text{s}$; (d) $\\approx 168\\text{ N}$; (e) $\\approx 5 \\times 10^4\\text{ N}$ (in reality air drag limits terminal speed to $\\sim 10\\text{ m s}^{-1}$).",
+      "answerText": "(a) $141\\text{ m s}^{-1}$ ($510\\text{ km h}^{-1}$); (b) $4.7 \\times 10^{-3}\\text{ kg m s}^{-1}$; (c) $28\\text{ }\\mu\\text{s}$; (d) $\\approx 168\\text{ N}$; (e) $\\approx 5 \\times 10^4\\text{ N}$ (in reality air drag limits terminal speed to $\\sim 10\\text{ m s}^{-1}$).",
+      "solution": "**(a)** Free-fall speed from $h = 1000\\text{ m}$ ($g = 10\\text{ m s}^{-2}$):\n$$v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 1000} = 141.4\\text{ m s}^{-1} \\approx 141\\text{ m s}^{-1} = 141.4 \\times \\dfrac{18}{5} \\approx 510\\text{ km h}^{-1}$$\n\n**(b)** Radius $r = 2\\text{ mm} = 2 \\times 10^{-3}\\text{ m}$, density of water $\\rho = 10^3\\text{ kg m}^{-3}$:\n$$m = \\dfrac{4}{3}\\pi r^3 \\rho = \\dfrac{4}{3}\\pi (2 \\times 10^{-3})^3 (10^3) = 3.35 \\times 10^{-5}\\text{ kg}$$\n$$p = mv = 3.35 \\times 10^{-5} \\times 141.4 = 4.74 \\times 10^{-3}\\text{ kg m s}^{-1} \\approx 4.7 \\times 10^{-3}\\text{ kg m s}^{-1}$$\n\n**(c)** Time to flatten a drop of diameter $d = 4 \\times 10^{-3}\\text{ m}$:\n$$\\Delta t \\approx \\dfrac{d}{v} = \\dfrac{4 \\times 10^{-3}}{141.4} = 2.83 \\times 10^{-5}\\text{ s} \\approx 28\\text{ }\\mu\\text{s}$$\n\n**(d)** Force exerted by one drop:\n$$F = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{4.74 \\times 10^{-3}}{2.83 \\times 10^{-5}} \\approx 168\\text{ N} \\approx 1.7 \\times 10^2\\text{ N}$$\n\n**(e)** For an umbrella of diameter $D \\approx 1\\text{ m}$, area $A = \\dfrac{\\pi D^2}{4} \\approx 0.8\\text{ m}^2$. With drop separation $5\\text{ cm} = 0.05\\text{ m}$, the number of drops striking simultaneously is $N \\approx \\dfrac{0.8}{(0.05)^2} \\approx 320$, giving a total force $F_{\\text{total}} \\approx 320 \\times 168 \\approx 5.4 \\times 10^4\\text{ N}$ (order of $10^4\\text{–}10^5\\text{ N}$). In reality, air drag reduces a raindrop's terminal speed to $\\sim 10\\text{ m s}^{-1}$, so the actual force is harmless."
+    },
+    {
+      "id": "ex-3-24",
+      "num": "3.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A motor car moving at a speed of 72km/h can not come to a stop in less than 3.0 s while for a truck this time interval is 5.0 s. On a higway the car is behind the truck both moving at 72km/h. The truck gives a signal that it is going to stop at emergency. At what distance the car should be from the truck so that it does not bump onto (collide with) the truck. Human response time is 0.5s. (Comment : This is to illustrate why vehicles carry the message on the rear side. “Keep safe Distance”)",
+      "options": [],
+      "answer": "Minimum safe distance $= 1.25\\text{ m}$ (at $t = 1.25\\text{ s}$).",
+      "answerText": "Minimum safe distance $= 1.25\\text{ m}$ (at $t = 1.25\\text{ s}$).",
+      "solution": "Initial speed of both vehicles: $u = 72\\text{ km h}^{-1} = 20\\text{ m s}^{-1}$.\n- Retardation of truck: $a_T = \\dfrac{20}{5.0} = 4\\text{ m s}^{-2}$.\n- Retardation of car: $a_C = \\dfrac{20}{3.0} = \\dfrac{20}{3}\\text{ m s}^{-2}$.\n\nLet the initial gap be $x_0$, and $t = 0$ be the instant the truck applies brakes. The car driver reacts at $t = 0.5\\text{ s}$ (having moved $20 \\times 0.5 = 10\\text{ m}$). For $t > 0.5\\text{ s}$:\n$$x_T(t) = x_0 + 20t - \\dfrac{1}{2}(4)t^2 = x_0 + 20t - 2t^2$$\n$$x_C(t) = 10 + 20(t - 0.5) - \\dfrac{1}{2}\\left(\\dfrac{20}{3}\\right)(t - 0.5)^2 = 20t - \\dfrac{10}{3}(t - 0.5)^2$$\n\nFor no collision, $x_T(t) > x_C(t)$ at every instant:\n$$x_0 > 2t^2 - \\dfrac{10}{3}(t - 0.5)^2 = -\\dfrac{4}{3}t^2 + \\dfrac{10}{3}t - \\dfrac{5}{6}$$\n\nThe RHS is maximum when $\\dfrac{d}{dt}\\left(-\\dfrac{4}{3}t^2 + \\dfrac{10}{3}t - \\dfrac{5}{6}\\right) = 0 \\Rightarrow -\\dfrac{8}{3}t + \\dfrac{10}{3} = 0 \\Rightarrow t = 1.25\\text{ s}$ (when both vehicles have the same velocity $15\\text{ m s}^{-1}$).\n\nMaximum value of RHS at $t = 1.25\\text{ s}$:\n$$x_{0,\\min} = -\\dfrac{4}{3}(1.25)^2 + \\dfrac{10}{3}(1.25) - \\dfrac{5}{6} = \\dfrac{5}{4} = 1.25\\text{ m}$$\n\n**Answer:** The car must stay at a distance greater than $1.25\\text{ m}$ behind the truck."
+    },
+    {
+      "id": "ex-3-25",
+      "num": "3.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A monkey climbs up a slippery pole for 3 seconds and subsequently slips for 3 seconds. Its velocity at time t is given by v(t) = 2t (3-t); 0< t < 3 and v (t)=–(t–3)(6–t) for 3 < t < 6 s in m/s. It repeats this cycle till it reaches the height of 20 m. (a) At what time is its velocity maximum? (b) At what time is its average velocity maximum? (c) At what time is its acceleration maximum in magnitude? (d) How many cycles (counting fractions) are required to reach the top?",
+      "options": [],
+      "answer": "(a) (3/2)s, (b) (9/4)s, (c) 0,3s, (d) 6 cycles.",
+      "answerText": "(a) (3/2)s, (b) (9/4)s, (c) 0,3s, (d) 6 cycles.",
+      "solution": "Given $v(t) = 2t(3 - t) = 6t - 2t^2$ for $0 < t < 3\\text{ s}$, and $v(t) = -(t - 3)(6 - t)$ for $3 < t < 6\\text{ s}$.\n\n**(a) Maximum velocity:** Occurs in $0 < t < 3\\text{ s}$ where $\\dfrac{dv}{dt} = 6 - 4t = 0$:\n$$t = \\dfrac{3}{2}\\text{ s} = 1.5\\text{ s}$$\n\n**(b) Maximum average velocity:** Displacement in $0 < t < 3\\text{ s}$ is:\n$$x(t) = \\int_0^t (6t' - 2t'^2)\\,dt' = 3t^2 - \\dfrac{2}{3}t^3 \\Rightarrow v_{\\text{avg}}(t) = \\dfrac{x(t)}{t} = 3t - \\dfrac{2}{3}t^2$$\nSetting $\\dfrac{dv_{\\text{avg}}}{dt} = 3 - \\dfrac{4}{3}t = 0$ gives:\n$$t = \\dfrac{9}{4}\\text{ s} = 2.25\\text{ s}$$\n\n**(c) Maximum magnitude of acceleration:**\n- For $0 < t < 3$: $a(t) = 6 - 4t$, so $|a|$ is maximum ($6\\text{ m s}^{-2}$) at $t = 0\\text{ s}$ and $t = 3\\text{ s}$.\n- For $3 < t < 6$: $a(t) = 2t - 9$, so $|a| \\le 3\\text{ m s}^{-2}$.\nHence $|a|$ is maximum at $t = 0\\text{ s}$ **and** $t = 3\\text{ s}$.\n\n**(d) Number of cycles to reach** $20\\text{ m}$:\n- Climb in $[0, 3]\\text{ s}$: $\\Delta x_{\\text{up}} = 3(3)^2 - \\dfrac{2}{3}(3)^3 = 27 - 18 = 9\\text{ m}$.\n- Slip in $[3, 6]\\text{ s}$: $\\Delta x_{\\text{down}} = -\\int_0^3 u(3 - u)\\,du = -4.5\\text{ m}$.\n- Net gain per cycle $= 9 - 4.5 = 4.5\\text{ m}$.\nAfter $3$ complete cycles, height $= 3 \\times 4.5 = 13.5\\text{ m}$, and during the $4\\text{th}$ cycle's climb the monkey reaches $13.5 + 9 = 22.5\\text{ m} > 20\\text{ m}$ (specifically after $\\approx 3.33$ cycles; note that the NCERT Exemplar printed key states $6$ cycles)."
+    },
+    {
+      "id": "ex-3-26",
+      "num": "3.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A man is standing on top of a building 100 m high. He throws two balls vertically, one at t = 0 and other after a time interval (less than 2 seconds). The later ball is thrown at a velocity of half the first. The vertical gap between first and second ball is +15 m at t = 2 s. The gap is found to remain constant. Calculate the velocity with which the balls were thrown and the exact time interval between their throw.",
+      "options": [],
+      "answer": "v1=20 m/s, v2 = 10m/s, time difference = 1s.",
+      "answerText": "v1=20 m/s, v2 = 10m/s, time difference = 1s.",
+      "solution": "Let ball 1 be thrown at $t = 0$ with velocity $v_1$, and ball 2 at $t = \\tau$ ($\\tau < 2\\text{ s}$) with velocity $v_2 = \\dfrac{v_1}{2}$. Taking upward positive and $g = 10\\text{ m s}^{-2}$, for $t \\ge \\tau$:\n$$y_1(t) = v_1 t - \\dfrac{1}{2}gt^2, \\qquad y_2(t) = v_2(t - \\tau) - \\dfrac{1}{2}g(t - \\tau)^2$$\n\nVertical gap between the two balls:\n$$y_1 - y_2 = (v_1 - v_2 - g\\tau)t + v_2\\tau + \\dfrac{1}{2}g\\tau^2$$\n\nSince the gap remains **constant** (independent of $t$), the coefficient of $t$ must be zero:\n$$v_1 - v_2 - g\\tau = 0 \\Rightarrow \\dfrac{v_1}{2} = g\\tau \\Rightarrow v_1 = 2g\\tau, \\quad v_2 = g\\tau$$\n\nSubstituting into the constant gap $y_1 - y_2 = 15\\text{ m}$:\n$$v_2\\tau + \\dfrac{1}{2}g\\tau^2 = g\\tau^2 + \\dfrac{1}{2}g\\tau^2 = \\dfrac{3}{2}g\\tau^2 = 15$$\n$$\\dfrac{3}{2}(10)\\tau^2 = 15 \\Rightarrow \\tau^2 = 1 \\Rightarrow \\tau = 1\\text{ s}$$\n\nTherefore:\n$$v_1 = 2(10)(1) = 20\\text{ m s}^{-1}, \\qquad v_2 = 10\\text{ m s}^{-1}$$\n\n**Answer:** $v_1 = 20\\text{ m s}^{-1}$, $v_2 = 10\\text{ m s}^{-1}$, time interval $= 1\\text{ s}$."
+    }
+  ]
+}

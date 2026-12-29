@@ -1,0 +1,57 @@
+{
+  "bookId": "maths-7-p2",
+  "chapterId": "ch5-connecting-the-dots",
+  "chapterTitle": "Connecting the Dots...",
+  "section": "exercise",
+  "count": 4,
+  "questions": [
+    {
+      "id": "ex-5-1",
+      "num": "5.1",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Points scored by players A, B, and C in four games are: A: 14, 16, 10, 10; B: 0, 8, 6, 4; C: 8, 11, (Did not play), 13. (a) Find the average points scored per game by A. (b) To find C’s mean points per game, would you divide by 3 or 4? Why? What about B? (c) Who is the best performer?",
+      "options": [],
+      "answer": "(a) $12.5$ points\n(b) Divide C’s total by $3$ (played only $3$ games); divide B’s total by $4$ (played all $4$ games, scoring $0$ in Game 1).\n(c) Player A is the best performer ($12.5 > 10.67 > 4.5$).",
+      "answerText": "(a) $12.5$\n(b) Divide C by $3$ (played $3$ games); divide B by $4$ (played $4$ games).\n(c) Player A.",
+      "solution": "**(a)** Mean of A:\n$$\\text{Mean}_A = \\frac{14 + 16 + 10 + 10}{4} = \\frac{50}{4} = 12.5$$\n\n**(b)** Player C played only $3$ games, so divide by $3$:\n$$\\text{Mean}_C = \\frac{8 + 11 + 13}{3} = \\frac{32}{3} \\approx 10.67$$\nPlayer B played all $4$ games (scoring $0$ in Game 1 counts as a game played), so divide by $4$:\n$$\\text{Mean}_B = \\frac{0 + 8 + 6 + 4}{4} = \\frac{18}{4} = 4.5$$\n\n**(c)** Comparing means: $12.5 > 10.67 > 4.5$, so **Player A** is the best performer."
+    },
+    {
+      "id": "ex-5-2",
+      "num": "5.2",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Group 1 quiz marks (10 students): 85, 76, 90, 85, 39, 48, 56, 95, 81, 75. Group 2 quiz marks (9 students): 68, 59, 73, 86, 47, 79, 90, 93, 86. Compare both groups using mean and median.",
+      "options": [],
+      "answer": "Group 1: Mean $= 73$, Median $= 78.5$\nGroup 2: Mean $\\approx 75.67$, Median $= 79$\nGroup 2 performed slightly better overall on both mean and median.",
+      "answerText": "Group 1: Mean $= 73$, Median $= 78.5$\nGroup 2: Mean $\\approx 75.67$, Median $= 79$\nGroup 2 performed slightly better.",
+      "solution": "**Group 1** sorted ($10$ values): $39, 48, 56, 75, 76, 81, 85, 85, 90, 95$.\n$$\\text{Mean}_1 = \\frac{730}{10} = 73$$\n$$\\text{Median}_1 = \\frac{76 + 81}{2} = 78.5$$\n\n**Group 2** sorted ($9$ values): $47, 59, 68, 73, 79, 86, 86, 90, 93$.\n$$\\text{Mean}_2 = \\frac{681}{9} = 75.67$$\n$$\\text{Median}_2 = 5\\text{th value} = 79$$\n\nBoth the mean ($75.67 > 73$) and median ($79 > 78.5$) of Group 2 are higher, showing slightly stronger and more consistent performance."
+    },
+    {
+      "id": "ex-5-3",
+      "num": "5.3",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A colony survey recorded Watching vs Participating for 5 sports: Cricket (1240, 620), Basketball (470, 320), Swimming (510, 320), Hockey (430, 250), Athletics (250, 105). Choose an appropriate scale for a double-bar graph and state key observations.",
+      "options": [],
+      "answer": "Scale: $1\\text{ unit} = 100$ people. Cricket is the most popular sport (both watching and participating); Athletics is the least popular; in every sport, more people watch than participate.",
+      "answerText": "Scale: $1\\text{ unit} = 100$ people. Cricket is most popular, Athletics least popular, and watching exceeds participating in all 5 sports.",
+      "solution": "Values range from $105$ to $1240$, so a vertical scale of **$1\\text{ cm} = 100\\text{ people}$** (or $1\\text{ unit} = 200\\text{ people}$) displays all bars clearly.\n\nKey observations:\n- **Cricket** has the highest watching ($1240$) and participating ($620$) counts.\n- **Athletics** has the lowest watching ($250$) and participating ($105$) counts.\n- Across all five sports, watching consistently outnumbers active participation (roughly double for Cricket and Athletics)."
+    },
+    {
+      "id": "ex-5-4",
+      "num": "5.4",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Heights (in cm) of 17 students are: 106, 110, 123, 125, 117, 120, 112, 115, 110, 120, 115, 102, 115, 115, 109, 115, 101. How can the sports teacher divide them into two equal groups using a cut-off height?",
+      "options": [],
+      "answer": "Sort the heights and find the median $= 115\\text{ cm}$ (9th value). Note $5$ students have height exactly $115\\text{ cm}$, so using strictly $< 115$ and $> 115$ leaves $6$ shorter and $6$ taller students, with the $5$ students of height $115\\text{ cm}$ split between the two groups (e.g., $2$ in one, $3$ in the other).",
+      "answerText": "Median $= 115\\text{ cm}$ ($6$ students $< 115\\text{ cm}$, $5$ students $= 115\\text{ cm}$, $6$ students $> 115\\text{ cm}$).",
+      "solution": "Arrange the $17$ heights in ascending order:\n$$101, 102, 106, 109, 110, 110, 112, 115, 115, 115, 115, 115, 117, 120, 120, 123, 125$$\n\nThe middle ($9\\text{th}$) value (median) is **$115\\text{ cm}$**.\n\nWait: there are $7$ students strictly below $115\\text{ cm}$ ($101$ to $112$), $5$ students equal to $115\\text{ cm}$, and $5$ students strictly above $115\\text{ cm}$ ($117$ to $125$). To divide into two nearly equal groups of $8$ and $9$, place the $7$ students $< 115\\text{ cm}$ plus $1$ student of $115\\text{ cm}$ in Group 1 ($8$), and the remaining $4$ students of $115\\text{ cm}$ plus $5$ students $> 115\\text{ cm}$ in Group 2 ($9$)."
+    }
+  ]
+}

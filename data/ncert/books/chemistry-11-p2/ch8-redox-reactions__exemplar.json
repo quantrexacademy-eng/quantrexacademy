@@ -1,0 +1,851 @@
+{
+  "bookId": "chemistry-11-p2",
+  "chapterId": "ch8-redox-reactions",
+  "chapterTitle": "Redox Reactions",
+  "section": "exemplar",
+  "count": 38,
+  "questions": [
+    {
+      "id": "ex-8-1",
+      "num": "8.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is not an example of redox reaction?",
+      "options": [
+        {
+          "key": "a",
+          "text": "CuO + H2 →→ Cu + H2O"
+        },
+        {
+          "key": "b",
+          "text": "Fe2O3 + 3CO →→ 2Fe + 3CO2"
+        },
+        {
+          "key": "c",
+          "text": "2K + F2 →→ 2KF"
+        },
+        {
+          "key": "d",
+          "text": "BaCl2 + H2SO4 →→ BaSO4 + 2HCl V"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(iv)",
+      "solution": "In $\\text{BaCl}_2 + \\text{H}_2\\text{SO}_4 \\to \\text{BaSO}_4 + 2\\text{HCl}$, the oxidation numbers of all elements remain unchanged ($\\text{Ba} = +2$, $\\text{Cl} = -1$, $\\text{H} = +1$, $\\text{S} = +6$, $\\text{O} = -2$). It is a double-displacement (precipitation) reaction, not a redox reaction. Hence **(d)** is correct."
+    },
+    {
+      "id": "ex-8-2",
+      "num": "8.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The more positive the value of E , the greater is the tendency of the species to get reduced. Using the standard electrode potential of redox couples given below find out which of the following is the strongest oxidising agent. V – E values: Fe3+/Fe2+ = + 0.77; I2(s)/I = + 0.54; Cu2+/Cu = + 0.34; Ag+/Ag = + 0.80V",
+      "options": [
+        {
+          "key": "a",
+          "text": "Fe3+"
+        },
+        {
+          "key": "b",
+          "text": "I2(s)"
+        },
+        {
+          "key": "c",
+          "text": "Cu2+"
+        },
+        {
+          "key": "d",
+          "text": "Ag + V"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(iv)",
+      "solution": "A higher positive $E^\\circ$ indicates a stronger tendency to be reduced and therefore a stronger oxidising agent. Among the given couples, $E^\\circ(\\text{Ag}^+/\\text{Ag}) = +0.80\\text{ V}$ is the highest, so $\\text{Ag}^+$ is the strongest oxidising agent. Hence **(d)** is correct."
+    },
+    {
+      "id": "ex-8-3",
+      "num": "8.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "E values of some redox couples are given below. On the basis of these values choose the correct option. V – E values : Br2/Br = + 1.90; Ag+ /Ag(s) = + 0.80 – Cu2+/Cu(s) = + 0.34; I2(s)/I = + 0.54 –",
+      "options": [
+        {
+          "key": "a",
+          "text": "Cu will reduce Br"
+        },
+        {
+          "key": "b",
+          "text": "Cu will reduce Ag –"
+        },
+        {
+          "key": "c",
+          "text": "Cu will reduce I"
+        },
+        {
+          "key": "d",
+          "text": "Cu will reduce Br2"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(iv)",
+      "solution": "Since $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0.34\\text{ V}$ is lower than $E^\\circ(\\text{Br}_2/\\text{Br}^-) = +1.09\\text{ V}$ (printed as $+1.90\\text{ V}$), $\\text{Cu}$ can donate electrons to $\\text{Br}_2$ and reduce $\\text{Br}_2$ to $\\text{Br}^-$ ($\\text{Cu} + \\text{Br}_2 \\to \\text{Cu}^{2+} + 2\\text{Br}^-$). Note that $\\text{Br}^-$, $\\text{I}^-$, and $\\text{Ag}$ are already in their reduced forms. Hence **(d)** is correct."
+    },
+    {
+      "id": "ex-8-4",
+      "num": "8.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Using the standard electrode potential, find out the pair between which redox reaction is not feasible. V 3+ 2+ – E values : Fe /Fe = + 0.77; I2/I = + 0.54; 2+ + Cu /Cu = + 0.34; Ag /Ag = + 0.80 V 3+ –",
+      "options": [
+        {
+          "key": "a",
+          "text": "Fe and I +"
+        },
+        {
+          "key": "b",
+          "text": "Ag and Cu 3+"
+        },
+        {
+          "key": "c",
+          "text": "Fe and Cu 3+"
+        },
+        {
+          "key": "d",
+          "text": "Ag and Fe"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(iv)",
+      "solution": "For $\\text{Ag} + \\text{Fe}^{3+} \\to \\text{Ag}^+ + \\text{Fe}^{2+}$, $E^\\circ_{\\text{cell}} = E^\\circ(\\text{Fe}^{3+}/\\text{Fe}^{2+}) - E^\\circ(\\text{Ag}^+/\\text{Ag}) = 0.77 - 0.80 = -0.03\\text{ V} < 0$. Thus, the redox reaction between $\\text{Ag}$ and $\\text{Fe}^{3+}$ is not feasible, whereas all other three pairs have $E^\\circ_{\\text{cell}} > 0$. Hence **(d)** is correct."
+    },
+    {
+      "id": "ex-8-5",
+      "num": "8.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Thiosulphate reacts differently with iodine and bromine in the reactions given below: 2– 2– – 2S2O3 + I2 → S4O6 + 2I 2– 2– – + S2O3 + 2Br2 + 5H2O → 2SO4 + 2Br + 10 H Which of the following statements justifies the above dual behaviour of thiosulphate?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Bromine is a stronger oxidant than iodine"
+        },
+        {
+          "key": "b",
+          "text": "Bromine is a weaker oxidant than iodine"
+        },
+        {
+          "key": "c",
+          "text": "Thiosulphate undergoes oxidation by bromine and reduction by iodine in these reactions"
+        },
+        {
+          "key": "d",
+          "text": "Bromine undergoes oxidation and iodine undergoes reduction in these reactions"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(i)",
+      "solution": "Bromine oxidises sulphur in $\\text{S}_2\\text{O}_3^{2-}$ from $+2$ to $+6$ (in $\\text{SO}_4^{2-}$), whereas iodine oxidises it only from $+2$ to $+2.5$ (in $\\text{S}_4\\text{O}_6^{2-}$). This occurs because $\\text{Br}_2$ is a stronger oxidising agent than $\\text{I}_2$. Hence **(a)** is correct."
+    },
+    {
+      "id": "ex-8-6",
+      "num": "8.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The oxidation number of an element in a compound is evaluated on the basis of certain rules. Which of the following rules is not correct in this respect?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The oxidation number of hydrogen is always +1"
+        },
+        {
+          "key": "b",
+          "text": "The algebraic sum of all the oxidation numbers in a compound is zero"
+        },
+        {
+          "key": "c",
+          "text": "An element in the free or the uncombined state bears oxidation number zero"
+        },
+        {
+          "key": "d",
+          "text": "In all its compounds, the oxidation number of fluorine is – 1"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(i)",
+      "solution": "The oxidation number of hydrogen is $+1$ in most compounds, **except in metallic hydrides** (such as $\\text{NaH}, \\text{CaH}_2, \\text{LiAlH}_4$) where it is $-1$. Therefore, statement **(a)** is not correct."
+    },
+    {
+      "id": "ex-8-7",
+      "num": "8.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In which of the following compounds, an element exhibits two different oxidation states.",
+      "options": [
+        {
+          "key": "a",
+          "text": "NH2OH"
+        },
+        {
+          "key": "b",
+          "text": "NH4NO3"
+        },
+        {
+          "key": "c",
+          "text": "N2H4"
+        },
+        {
+          "key": "d",
+          "text": "N3H"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(ii)",
+      "solution": "Ammonium nitrate ($\\text{NH}_4\\text{NO}_3$) is an ionic compound made of $\\text{NH}_4^+$ (where $\\text{N} = -3$) and $\\text{NO}_3^-$ (where $\\text{N} = +5$). Thus nitrogen exhibits two different oxidation states ($-3$ and $+5$) in $\\text{NH}_4\\text{NO}_3$. Hence **(b)** is correct."
+    },
+    {
+      "id": "ex-8-8",
+      "num": "8.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following arrangements represent increasing oxidation number of the central atom? 2– –",
+      "options": [
+        {
+          "key": "a",
+          "text": "CrO–2 , ClO3– , CrO4 , MnO4 – 2– – –"
+        },
+        {
+          "key": "b",
+          "text": "ClO3 , CrO4 , MnO4 , CrO2 – – – 2–"
+        },
+        {
+          "key": "c",
+          "text": "CrO2 , ClO3 , MnO4 , CrO4 2– – – –"
+        },
+        {
+          "key": "d",
+          "text": "CrO4 , MnO4 , CrO2 , ClO3"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(i)",
+      "solution": "Calculate the oxidation number of each central atom:\n- $\\text{CrO}_2^-$: $\\text{Cr} = +3$\n- $\\text{ClO}_3^-$: $\\text{Cl} = +5$\n- $\\text{CrO}_4^{2-}$: $\\text{Cr} = +6$\n- $\\text{MnO}_4^-$: $\\text{Mn} = +7$\n\nIncreasing order: $+3 < +5 < +6 < +7$, i.e., $\\text{CrO}_2^- < \\text{ClO}_3^- < \\text{CrO}_4^{2-} < \\text{MnO}_4^-$. Hence **(a)** is correct."
+    },
+    {
+      "id": "ex-8-9",
+      "num": "8.9",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The largest oxidation number exhibited by an element depends on its outer electronic configuration. With which of the following outer electronic configurations the element will exhibit largest oxidation number? 1 2",
+      "options": [
+        {
+          "key": "a",
+          "text": "3d 4s 3 2"
+        },
+        {
+          "key": "b",
+          "text": "3d 4s 5 1"
+        },
+        {
+          "key": "c",
+          "text": "3d 4s 5 2"
+        },
+        {
+          "key": "d",
+          "text": "3d 4s"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(iv)",
+      "solution": "For first-row transition metals, the maximum oxidation state equals the sum of $4s$ and unpaired $3d$ electrons:\n- $3d^1 4s^2 \\to +3$; $3d^3 4s^2 \\to +5$; $3d^5 4s^1 \\to +6$; $3d^5 4s^2 \\to +7$ (e.g., $\\text{Mn}$ in $\\text{MnO}_4^-$).\nHence **(d)** exhibits the largest oxidation number ($+7$)."
+    },
+    {
+      "id": "ex-8-10",
+      "num": "8.10",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Identify disproportionation reaction",
+      "options": [
+        {
+          "key": "a",
+          "text": "CH4 + 2O2 →→ CO2 + 2H2O"
+        },
+        {
+          "key": "b",
+          "text": "CH4 + 4Cl2 →→ CCl4 + 4HCl – –"
+        },
+        {
+          "key": "c",
+          "text": "2F2 + 2OH →→ 2F + OF2 + H2O – – –"
+        },
+        {
+          "key": "d",
+          "text": "2NO2 + 2OH →→ NO2 + NO3 + H2O"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(iv)",
+      "solution": "In $2\\text{NO}_2 + 2\\text{OH}^- \\to \\text{NO}_2^- + \\text{NO}_3^- + \\text{H}_2\\text{O}$, nitrogen in $\\text{NO}_2$ ($+4$) is simultaneously reduced to $+3$ (in $\\text{NO}_2^-$) and oxidised to $+5$ (in $\\text{NO}_3^-$). This is a disproportionation reaction. Hence **(d)** is correct."
+    },
+    {
+      "id": "ex-8-11",
+      "num": "8.11",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following elements does not show disproportionation tendency?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Cl"
+        },
+        {
+          "key": "b",
+          "text": "Br"
+        },
+        {
+          "key": "c",
+          "text": "F"
+        },
+        {
+          "key": "d",
+          "text": "I"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "Fluorine ($\\text{F}$) is the most electronegative element and can only exhibit $0$ and $-1$ oxidation states (never a positive state). Since disproportionation requires at least three oxidation states, $\\text{F}$ never disproportionates. Hence **(c)** is correct."
+    },
+    {
+      "id": "ex-8-12",
+      "num": "8.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Which of the following statement(s) is/are not true about the following decomposition reaction. 2KClO3 → 2KCl + 3O2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Potassium is undergoing oxidation"
+        },
+        {
+          "key": "b",
+          "text": "Chlorine is undergoing oxidation"
+        },
+        {
+          "key": "c",
+          "text": "Oxygen is reduced"
+        },
+        {
+          "key": "d",
+          "text": "None of the species are undergoing oxidation or reduction"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(i), (iv)",
+      "solution": "In $2\\text{KClO}_3 \\to 2\\text{KCl} + 3\\text{O}_2$: $\\text{K}$ remains $+1$ (neither oxidised nor reduced), $\\text{Cl}$ decreases from $+5$ to $-1$ (reduced), and $\\text{O}$ increases from $-2$ to $0$ (oxidised). Thus statement **(a)** (potassium is oxidised) and statement **(d)** (none undergoes redox) are false, matching the NCERT Exemplar key **(a), (d)** (note that in the printed text, (b) and (c) also reverse oxidation/reduction)."
+    },
+    {
+      "id": "ex-8-13",
+      "num": "8.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Identify the correct statement (s) in relation to the following reaction: Zn + 2HCl → ZnCl2 + H2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Zinc is acting as an oxidant"
+        },
+        {
+          "key": "b",
+          "text": "Chlorine is acting as a reductant"
+        },
+        {
+          "key": "c",
+          "text": "Hydrogen ion is acting as an oxidant"
+        },
+        {
+          "key": "d",
+          "text": "Zinc is acting as a reductant"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(iii), (iv)",
+      "solution": "In $\\text{Zn} + 2\\text{HCl} \\to \\text{ZnCl}_2 + \\text{H}_2$: $\\text{Zn}$ is oxidised from $0$ to $+2$, so $\\text{Zn}$ acts as a **reductant**; $\\text{H}^+$ is reduced from $+1$ to $0$, so $\\text{H}^+$ acts as an **oxidant** ($\\text{Cl}^-$ stays $-1$). Hence **(c)** and **(d)** are correct."
+    },
+    {
+      "id": "ex-8-14",
+      "num": "8.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The exhibition of various oxidation states by an element is also related to the outer orbital electronic configuration of its atom. Atom(s) having which of the following outermost electronic configurations will exhibit more than one oxidation state in its compounds.",
+      "options": [
+        {
+          "key": "a",
+          "text": "3s 1 2"
+        },
+        {
+          "key": "b",
+          "text": "3d 4s 2 2"
+        },
+        {
+          "key": "c",
+          "text": "3d 4s 2 3"
+        },
+        {
+          "key": "d",
+          "text": "3s 3p"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(iii), (iv)",
+      "solution": "- $3s^1$ ($\\text{Na}$) shows only $+1$; $3d^1 4s^2$ ($\\text{Sc}$) shows only $+3$.\n- $3d^2 4s^2$ ($\\text{Ti}$) shows $+2, +3, +4$; $3s^2 3p^3$ ($\\text{P}$) shows $-3, +3, +5$.\nHence **(c)** and **(d)** exhibit more than one oxidation state."
+    },
+    {
+      "id": "ex-8-15",
+      "num": "8.15",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Identify the correct statements with reference to the given reaction – – P4 + 3OH + 3H2O → PH3 + 3H2PO2",
+      "options": [
+        {
+          "key": "a",
+          "text": "Phosphorus is undergoing reduction only"
+        },
+        {
+          "key": "b",
+          "text": "Phosphorus is undergoing oxidation only"
+        },
+        {
+          "key": "c",
+          "text": "Phosphorus is undergoing oxidation as well as reduction"
+        },
+        {
+          "key": "d",
+          "text": "Hydrogen is undergoing neither oxidation nor reduction"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(iii), (iv)",
+      "solution": "In $\\text{P}_4 + 3\\text{OH}^- + 3\\text{H}_2\\text{O} \\to \\text{PH}_3 + 3\\text{H}_2\\text{PO}_2^-$: phosphorus changes from $0$ to $-3$ in $\\text{PH}_3$ (reduction) and from $0$ to $+1$ in $\\text{H}_2\\text{PO}_2^-$ (oxidation), while hydrogen remains $+1$ throughout. Hence **(c)** and **(d)** are correct."
+    },
+    {
+      "id": "ex-8-16",
+      "num": "8.16",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Which of the following electrodes will act as anodes, when connected to Standard Hydrogen Electrode? 3+ V",
+      "options": [
+        {
+          "key": "a",
+          "text": "Al/Al E = –1.66 2+ V"
+        },
+        {
+          "key": "b",
+          "text": "Fe/Fe E = – 0.44 2+ V"
+        },
+        {
+          "key": "c",
+          "text": "Cu/Cu E = + 0.34 – V"
+        },
+        {
+          "key": "d",
+          "text": "F2 (g)/2F (aq) E = + 2.87"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(i), (ii)",
+      "solution": "An electrode acts as the anode (site of oxidation) when coupled with the Standard Hydrogen Electrode ($E^\\circ = 0.00\\text{ V}$) if its standard reduction potential is negative ($E^\\circ < 0$). Here $\\text{Al}^{3+}/\\text{Al}$ ($-1.66\\text{ V}$) and $\\text{Fe}^{2+}/\\text{Fe}$ ($-0.44\\text{ V}$) have negative $E^\\circ$. Hence **(a)** and **(b)** are correct."
+    },
+    {
+      "id": "ex-8-17",
+      "num": "8.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The reaction Cl2 (g) + 2OH (aq) → ClO (aq) + Cl (aq) + H2O (l ) – – – represents the process of bleaching. Identify and name the species that bleaches the substances due to its oxidising action. –",
+      "options": [],
+      "answer": "Hypochlorite ion",
+      "answerText": "Hypochlorite ion",
+      "solution": "In $\\text{Cl}_2 + 2\\text{OH}^- \\to \\text{ClO}^- + \\text{Cl}^- + \\text{H}_2\\text{O}$, the hypochlorite ion ($\\text{ClO}^-$) contains chlorine in the $+1$ oxidation state and readily oxidises coloured organic matter to colourless substances while getting reduced to $\\text{Cl}^-$ ($-1$). Thus $\\text{ClO}^-$ is the bleaching species."
+    },
+    {
+      "id": "ex-8-18",
+      "num": "8.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "MnO 24 – undergoes disproportionation reaction in acidic medium but MnO4 does not. Give reason.",
+      "options": [],
+      "answer": "In MnO 4– , Mn is in the highest oxidation state i.e. +7. Therefore, it does 2– not undergo disproportionation. MnO4 undergoes disproportionation as follows : 3MnO4 + 4H → 2MnO4 + MnO2 + 2H2O 2– + –",
+      "answerText": "In MnO 4– , Mn is in the highest oxidation state i.e. +7. Therefore, it does 2– not undergo disproportionation. MnO4 undergoes disproportionation as follows : 3MnO4 + 4H → 2MnO4 + MnO2 + 2H2O 2– + –",
+      "solution": "In $\\text{MnO}_4^-$ (permanganate), $\\text{Mn}$ is in its highest possible oxidation state ($+7$), so it can only be reduced and cannot disproportionate.\n\nIn $\\text{MnO}_4^{2-}$ (manganate), $\\text{Mn}$ is in the intermediate $+6$ state, so in acidic medium it undergoes disproportionation to $+7$ and $+4$:\n$$3\\text{MnO}_4^{2-}(aq) + 4\\text{H}^+(aq) \\to 2\\text{MnO}_4^-(aq) + \\text{MnO}_2(s) + 2\\text{H}_2\\text{O}(l)$$"
+    },
+    {
+      "id": "ex-8-19",
+      "num": "8.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "PbO and PbO2 react with HCl according to following chemical equations : 2PbO + 4HCl → 2PbCl2 + 2H2O PbO2 + 4HCl → PbCl2 + Cl2 + 2H2O Why do these compounds differ in their reactivity?",
+      "options": [],
+      "answer": "2PbO + 4HCl → 2PbCl2 + 2H2O (Acid base reaction) PbO2 + 4HCl → PbCl2 + Cl2 + 2H2O (Redox reaction) (Hint : Note the oxidation number of lead in the oxides)",
+      "answerText": "2PbO + 4HCl → 2PbCl2 + 2H2O (Acid base reaction) PbO2 + 4HCl → PbCl2 + Cl2 + 2H2O (Redox reaction) (Hint : Note the oxidation number of lead in the oxides)",
+      "solution": "- In $\\text{PbO}$, lead is in its stable $+2$ oxidation state; it reacts with $\\text{HCl}$ in a simple acid-base (non-redox) neutralisation:\n$$\\text{PbO} + 2\\text{HCl} \\to \\text{PbCl}_2 + \\text{H}_2\\text{O}$$\n- In $\\text{PbO}_2$, lead is in the less stable $+4$ state (inert pair effect makes $+2$ much more stable). Hence $\\text{PbO}_2$ acts as a strong oxidising agent, oxidising $\\text{Cl}^-$ ($-1$) to $\\text{Cl}_2$ ($0$) while itself being reduced to $\\text{Pb}^{2+}$:\n$$\\text{PbO}_2 + 4\\text{HCl} \\to \\text{PbCl}_2 + \\text{Cl}_2 + 2\\text{H}_2\\text{O}$$"
+    },
+    {
+      "id": "ex-8-20",
+      "num": "8.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Nitric acid is an oxidising agent and reacts with PbO but it does not react with PbO2. Explain why?",
+      "options": [],
+      "answer": "PbO is a basic oxide and simple acid base reaction takes place between PbO and HNO3. On the other hand in PbO2 lead is in + 4 oxidation state and cannot be oxidised further. Therefore no reaction takes place. Thus, PbO2 is passive, only PbO reacts with HNO3. 2PbO + 4HNO3 → 2Pb (NO3)2 + 2H2O (Acid base reaction)",
+      "answerText": "PbO is a basic oxide and simple acid base reaction takes place between PbO and HNO3. On the other hand in PbO2 lead is in + 4 oxidation state and cannot be oxidised further. Therefore no reaction takes place. Thus, PbO2 is passive, only PbO reacts with HNO3. 2PbO + 4HNO3 → 2Pb (NO3)2 + 2H2O (Acid base reaction)",
+      "solution": "$\\text{PbO}$ is a basic oxide, so it undergoes a simple acid-base reaction with $\\text{HNO}_3$:\n$$\\text{PbO} + 2\\text{HNO}_3 \\to \\text{Pb}(\\text{NO}_3)_2 + \\text{H}_2\\text{O}$$\nIn $\\text{PbO}_2$, lead is already in its maximum oxidation state ($+4$) and cannot be oxidised further by $\\text{HNO}_3$; moreover, $\\text{PbO}_2$ is not basic enough to dissolve in $\\text{HNO}_3$. Thus $\\text{PbO}_2$ remains passive toward $\\text{HNO}_3$."
+    },
+    {
+      "id": "ex-8-21",
+      "num": "8.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write balanced chemical equation for the following reactions: – (i) Permanganate ion (MnO4 ) reacts with sulphur dioxide gas in acidic medium to produce Mn2+ and hydrogensulphate ion. (Balance by ion electron method) – (ii) Reaction of liquid hydrazine (N2H4) with chlorate ion (ClO3 ) in basic medium produces nitric oxide gas and chloride ion in gaseous state. (Balance by oxidation number method) (iii) Dichlorine heptaoxide (Cl2O7) in gaseous state combines with an aqueous solution of hydrogen peroxide in acidic medium to give chlorite ion – (ClO2 ) and oxygen gas. (Balance by ion electron method)",
+      "options": [],
+      "answer": "",
+      "answerText": "Balanced equations for (i), (ii), and (iii).",
+      "solution": "- (i) **Ion-electron method (acidic):**\n  Reduction ($\\times 2$): $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\to \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$\n  Oxidation ($\\times 5$): $\\text{SO}_2 + 2\\text{H}_2\\text{O} \\to \\text{HSO}_4^- + 3\\text{H}^+ + 2e^-$\n$$2\\text{MnO}_4^-(aq) + 5\\text{SO}_2(g) + 2\\text{H}_2\\text{O}(l) + \\text{H}^+(aq) \\to 2\\text{Mn}^{2+}(aq) + 5\\text{HSO}_4^-(aq)$$\n- (ii) **Oxidation number method (basic):**\n  $\\text{N}$: $-2 \\to +2$ ($\\Delta = +8$ per $\\text{N}_2\\text{H}_4$); $\\text{Cl}$: $+5 \\to -1$ ($\\Delta = -6$ per $\\text{ClO}_3^-$). Ratio $= 3:4$:\n$$3\\text{N}_2\\text{H}_4(l) + 4\\text{ClO}_3^-(aq) \\to 6\\text{NO}(g) + 4\\text{Cl}^-(g) + 6\\text{H}_2\\text{O}(l)$$\n- (iii) **Ion-electron method (acidic):**\n  Reduction: $\\text{Cl}_2\\text{O}_7 + 6\\text{H}^+ + 8e^- \\to 2\\text{ClO}_2^- + 3\\text{H}_2\\text{O}$\n  Oxidation ($\\times 4$): $\\text{H}_2\\text{O}_2 \\to \\text{O}_2 + 2\\text{H}^+ + 2e^-$\n$$\\text{Cl}_2\\text{O}_7(g) + 4\\text{H}_2\\text{O}_2(aq) \\to 2\\text{ClO}_2^-(aq) + 4\\text{O}_2(g) + 2\\text{H}^+(aq) + 3\\text{H}_2\\text{O}(l)$$"
+    },
+    {
+      "id": "ex-8-22",
+      "num": "8.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Calculate the oxidation number of phosphorus in the following species. 2– 3– (a) HPO 3 and (b) PO 4",
+      "options": [],
+      "answer": "(a) +3, (b) +5",
+      "answerText": "(a) $+3$, (b) $+5$",
+      "solution": "Let the oxidation number of phosphorus be $x$:\n- (a) $\\text{HPO}_3^{2-}$: $(+1) + x + 3(-2) = -2 \\implies x - 5 = -2 \\implies x = +3$.\n- (b) $\\text{PO}_4^{3-}$: $x + 4(-2) = -3 \\implies x - 8 = -3 \\implies x = +5$."
+    },
+    {
+      "id": "ex-8-23",
+      "num": "8.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Calculate the oxidation number of each sulphur atom in the following compounds: (a) Na2S2O3 (b) Na2S4O6 (c) Na2SO3 (d) Na2SO4",
+      "options": [],
+      "answer": "(a) +2 (b) +5, 0, 0, +5 (c) +4 (d) +6 Justification : Write Lewis structure of each ion then assign electron pair shared between atoms of different electronegativity to more electronegative atom and distribute the electron pair shared between atoms of same element equally. Now count the number of electrons possessed by each atom. Find out the difference in number of electrons possessed by neutral atom and that possessed by atom in the compound. This difference is the oxidation number. If atom present in the",
+      "answerText": "(a) $+2$ (average; structurally $+6$ and $-2$), (b) $+5, 0, 0, +5$, (c) $+4$, (d) $+6$",
+      "solution": "Assigning shared electron pairs to the more electronegative atom (and splitting $\\text{S}-\\text{S}$ pairs equally) in each Lewis structure:\n\n- (a) $\\text{Na}_2\\text{S}_2\\text{O}_3$: Average O.N. is $2(+1) + 2x + 3(-2) = 0 \\implies x = +2$. Structurally ($[\\text{S}=\\text{SO}_3]^{2-}$), the central $\\text{S}$ is $+6$ (or $+5$ with single coordinate $\\text{S}-\\text{S}$) and the terminal $\\text{S}$ is $-2$ (or $-1$), averaging $+2$.\n- (b) $\\text{Na}_2\\text{S}_4\\text{O}_6$: In $\\text{O}_3\\text{S}-\\text{S}-\\text{S}-\\text{SO}_3^{2-}$, the two terminal $\\text{S}$ atoms are $+5$ each and the two central $\\text{S}$ atoms are $0$ each (average $= +2.5$).\n- (c) $\\text{Na}_2\\text{SO}_3$: $2(+1) + x + 3(-2) = 0 \\implies x = +4$.\n- (d) $\\text{Na}_2\\text{SO}_4$: $2(+1) + x + 4(-2) = 0 \\implies x = +6$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjAgMjE0IiB3aWR0aD0iNTYwIiBoZWlnaHQ9IjIxNCI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIyMTQiIHJ4PSIxMiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjI4MC4wIiB5PSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLHN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPlRldHJhdGhpb25hdGUgSW9uIChT4oKET+KChsKy4oG7KTogSW5kaXZpZHVhbCB2cyBBdmVyYWdlIE94aWRhdGlvbiBOdW1iZXJzPC90ZXh0PgogIAogICAgPHJlY3QgeD0iMjAiIHk9IjM4IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjE2MiIgcng9IjgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2NiZDVlMSIvPgogICAgPCEtLSA0IFMgYXRvbXMgYXQgeCA9IDEzNSwgMjI1LCAzMzUsIDQyNSwgeSA9IDExNSAtLT4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIxMTUiIHgyPSIyMTAiIHkyPSIxMTUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDxsaW5lIHgxPSIyNDAiIHkxPSIxMTUiIHgyPSIzMjAiIHkyPSIxMTUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDxsaW5lIHgxPSIzNTAiIHkxPSIxMTUiIHgyPSI0MTAiIHkyPSIxMTUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDwhLS0gTGVmdCBTPU8gdG9wL2JvdHRvbSBhbmQgTy0gLS0+CiAgICA8bGluZSB4MT0iMTMyIiB5MT0iNzgiIHgyPSIxMzIiIHkyPSIxMDIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8bGluZSB4MT0iMTM4IiB5MT0iNzgiIHgyPSIxMzgiIHkyPSIxMDIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8bGluZSB4MT0iMTMyIiB5MT0iMTI4IiB4Mj0iMTMyIiB5Mj0iMTUyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGxpbmUgeDE9IjEzOCIgeTE9IjEyOCIgeDI9IjEzOCIgeTI9IjE1MiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSI4OCIgeTE9IjExNSIgeDI9IjEyMiIgeTI9IjExNSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDwhLS0gUmlnaHQgUz1PIHRvcC9ib3R0b20gYW5kIE8tIC0tPgogICAgPGxpbmUgeDE9IjQyMiIgeTE9Ijc4IiB4Mj0iNDIyIiB5Mj0iMTAyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGxpbmUgeDE9IjQyOCIgeTE9Ijc4IiB4Mj0iNDI4IiB5Mj0iMTAyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGxpbmUgeDE9IjQyMiIgeTE9IjEyOCIgeDI9IjQyMiIgeTI9IjE1MiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSI0MjgiIHkxPSIxMjgiIHgyPSI0MjgiIHkyPSIxNTIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8bGluZSB4MT0iNDM4IiB5MT0iMTE1IiB4Mj0iNDcyIiB5Mj0iMTE1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPCEtLSBBdG9tcyAtLT4KICAgIDx0ZXh0IHg9IjcyIiB5PSIxMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij7igbtPPC90ZXh0PgogICAgPHRleHQgeD0iNDg4IiB5PSIxMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5P4oG7PC90ZXh0PgogICAgPHRleHQgeD0iMTM1IiB5PSI3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPk88L3RleHQ+CiAgICA8dGV4dCB4PSIxMzUiIHk9IjE2NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPk88L3RleHQ+CiAgICA8dGV4dCB4PSI0MjUiIHk9IjcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+TzwvdGV4dD4KICAgIDx0ZXh0IHg9IjQyNSIgeT0iMTY3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+TzwvdGV4dD4KICAgIDx0ZXh0IHg9IjEzNSIgeT0iMTIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+UzwvdGV4dD4KICAgIDx0ZXh0IHg9IjIyNSIgeT0iMTIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+UzwvdGV4dD4KICAgIDx0ZXh0IHg9IjMzNSIgeT0iMTIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+UzwvdGV4dD4KICAgIDx0ZXh0IHg9IjQyNSIgeT0iMTIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+UzwvdGV4dD4KICAgIDwhLS0gT3hpZGF0aW9uIHN0YXRlIGJhZGdlcyAtLT4KICAgIDxyZWN0IHg9IjExNSIgeT0iMTc1IiB3aWR0aD0iNDAiIGhlaWdodD0iMTkiIHJ4PSI0IiBmaWxsPSIjY2NmYmYxIiBzdHJva2U9IiM1ZWVhZDQiLz4KICAgIDx0ZXh0IHg9IjEzNSIgeT0iMTg5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+KzU8L3RleHQ+CiAgICA8cmVjdCB4PSIyMDUiIHk9IjEzNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjE5IiByeD0iNCIgZmlsbD0iI2UwZTdmZiIgc3Ryb2tlPSIjYTViNGZjIi8+CiAgICA8dGV4dCB4PSIyMjUiIHk9IjE0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMzNzMwYTMiPjA8L3RleHQ+CiAgICA8cmVjdCB4PSIzMTUiIHk9IjEzNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjE5IiByeD0iNCIgZmlsbD0iI2UwZTdmZiIgc3Ryb2tlPSIjYTViNGZjIi8+CiAgICA8dGV4dCB4PSIzMzUiIHk9IjE0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMzNzMwYTMiPjA8L3RleHQ+CiAgICA8cmVjdCB4PSI0MDUiIHk9IjE3NSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjE5IiByeD0iNCIgZmlsbD0iI2NjZmJmMSIgc3Ryb2tlPSIjNWVlYWQ0Ii8+CiAgICA8dGV4dCB4PSI0MjUiIHk9IjE4OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPis1PC90ZXh0PgogICAgPHRleHQgeD0iMjgwIiB5PSIxODkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjNDc1NTY5Ij5BdmVyYWdlIE8uTi4gPSAoKzUgKyAwICsgMCArIDUpLzQgPSArMi41PC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-8-24",
+      "num": "8.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Balance the following equations by the oxidation number method. Fe2+ + H+ + Cr2 O7 → Cr + Fe + H2O 2– 3+ 3+ (i) I2 + N O3 → NO2 + I O 3 – – (ii) I2 + S2 O3 → I + S4 O6 2– – 2– (iii) MnO2 + C2 O 4 → Mn + CO2 2– 2+ (iv)",
+      "options": [],
+      "answer": "",
+      "answerText": "Balanced equations (i)–(iv) by oxidation number method.",
+      "solution": "- (i) $\\text{Fe}$: $+2 \\to +3$ ($+1$); $\\text{Cr}$: $+6 \\to +3$ ($-6$ per $\\text{Cr}_2\\text{O}_7^{2-}$). Multiply $\\text{Fe}^{2+}$ by $6$:\n$$6\\text{Fe}^{2+} + \\text{Cr}_2\\text{O}_7^{2-} + 14\\text{H}^+ \\to 2\\text{Cr}^{3+} + 6\\text{Fe}^{3+} + 7\\text{H}_2\\text{O}$$\n- (ii) $\\text{I}$: $0 \\to +5$ ($+10$ per $\\text{I}_2$); $\\text{N}$: $+5 \\to +4$ ($-1$ per $\\text{NO}_3^-$). Multiply $\\text{NO}_3^-$ by $10$:\n$$\\text{I}_2 + 10\\text{NO}_3^- + 8\\text{H}^+ \\to 10\\text{NO}_2 + 2\\text{IO}_3^- + 4\\text{H}_2\\text{O}$$\n- (iii) $\\text{I}$: $0 \\to -1$ ($-2$ per $\\text{I}_2$); $\\text{S}$: $+2 \\to +2.5$ ($+2$ per $2\\text{S}_2\\text{O}_3^{2-}$):\n$$\\text{I}_2 + 2\\text{S}_2\\text{O}_3^{2-} \\to 2\\text{I}^- + \\text{S}_4\\text{O}_6^{2-}$$\n- (iv) $\\text{Mn}$: $+4 \\to +2$ ($-2$); $\\text{C}$: $+3 \\to +4$ ($+2$ per $\\text{C}_2\\text{O}_4^{2-}$):\n$$\\text{MnO}_2 + \\text{C}_2\\text{O}_4^{2-} + 4\\text{H}^+ \\to \\text{Mn}^{2+} + 2\\text{CO}_2 + 2\\text{H}_2\\text{O}$$"
+    },
+    {
+      "id": "ex-8-25",
+      "num": "8.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Identify the redox reactions out of the following reactions and identify the oxidising and reducing agents in them. (i) 3HCl(aq) + HNO3 (aq) → Cl2 (g) + NOCl (g) + 2H2O (l ) (ii) HgCl2 (aq) + 2KI (aq) → HgI2 (s) + 2KCl (aq) (iii) Δ → 2Fe (s) + 3CO (g) Fe2O3 (s) + 3CO (g) ⎯⎯⎯ 2 (iv) PCl3 (l) + 3H2O (l) → 3HCl (aq) + H3 PO3 (aq) (v) 4NH3 + 3O2 (g) → 2N2 (g) + 6H2O (g)",
+      "options": [],
+      "answer": "",
+      "answerText": "Redox reactions: (i), (iii), (v); Non-redox: (ii), (iv).",
+      "solution": "- (i) $3\\text{HCl} + \\text{HNO}_3 \\to \\text{Cl}_2 + \\text{NOCl} + 2\\text{H}_2\\text{O}$: **Redox**. $\\text{Cl}$ is oxidised ($-1 \\to 0$), so $\\text{HCl}$ is the reducing agent; $\\text{N}$ is reduced ($+5 \\to +3$), so $\\text{HNO}_3$ is the oxidising agent.\n- (ii) $\\text{HgCl}_2 + 2\\text{KI} \\to \\text{HgI}_2 + 2\\text{KCl}$: **Not redox** (no change in oxidation numbers).\n- (iii) $\\text{Fe}_2\\text{O}_3 + 3\\text{CO} \\to 2\\text{Fe} + 3\\text{CO}_2$: **Redox**. $\\text{Fe}_2\\text{O}_3$ ($+3 \\to 0$) is the oxidising agent; $\\text{CO}$ ($+2 \\to +4$) is the reducing agent.\n- (iv) $\\text{PCl}_3 + 3\\text{H}_2\\text{O} \\to 3\\text{HCl} + \\text{H}_3\\text{PO}_3$: **Not redox** ($\\text{P} = +3$, $\\text{Cl} = -1$, $\\text{H} = +1$, $\\text{O} = -2$ unchanged).\n- (v) $4\\text{NH}_3 + 3\\text{O}_2 \\to 2\\text{N}_2 + 6\\text{H}_2\\text{O}$: **Redox**. $\\text{NH}_3$ ($-3 \\to 0$) is the reducing agent; $\\text{O}_2$ ($0 \\to -2$) is the oxidising agent."
+    },
+    {
+      "id": "ex-8-26",
+      "num": "8.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Balance the following ionic equations Cr2 O7 + H + I → Cr + I2 + H2O 2– + – 3+ (i) Cr2 O7 + Fe + H → Cr + Fe + H2O 2– 2+ + 3+ 3+ (ii) Mn O 4 + S O 3 + H → Mn + S O 4 + H2O – 2– + 2+ 2– (iii) Mn O 4 + H + Br → Mn + Br2 + H2O – + – 2+ (iv)",
+      "options": [],
+      "answer": "",
+      "answerText": "Balanced ionic equations (i)–(iv).",
+      "solution": "- (i) $\\text{Cr}_2\\text{O}_7^{2-} + 14\\text{H}^+ + 6\\text{I}^- \\to 2\\text{Cr}^{3+} + 3\\text{I}_2 + 7\\text{H}_2\\text{O}$\n- (ii) $\\text{Cr}_2\\text{O}_7^{2-} + 6\\text{Fe}^{2+} + 14\\text{H}^+ \\to 2\\text{Cr}^{3+} + 6\\text{Fe}^{3+} + 7\\text{H}_2\\text{O}$\n- (iii) $2\\text{MnO}_4^- + 5\\text{SO}_3^{2-} + 6\\text{H}^+ \\to 2\\text{Mn}^{2+} + 5\\text{SO}_4^{2-} + 3\\text{H}_2\\text{O}$\n- (iv) $2\\text{MnO}_4^- + 16\\text{H}^+ + 10\\text{Br}^- \\to 2\\text{Mn}^{2+} + 5\\text{Br}_2 + 8\\text{H}_2\\text{O}$\n\nEach equation is balanced for both atoms and total ionic charge."
+    },
+    {
+      "id": "ex-8-27",
+      "num": "8.27",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match Column I with Column II for the oxidation states of the central atoms. Column I Column II 2– (i) Cr2O 7 (a) +3 – (ii) MnO 4 (b) +4 – (iii) VO3 (c) +5 3– (iv) FeF6 (d) +6 (e) +7",
+      "options": [],
+      "answer": "(i)→ (d) (ii)→ (e) (iii) → (c) (iv)→(a)",
+      "answerText": "(i)→ (d) (ii)→ (e) (iii) → (c) (iv)→(a)",
+      "solution": "Compute the oxidation state of each central atom:\n- (i) $\\text{Cr}_2\\text{O}_7^{2-}$: $2x + 7(-2) = -2 \\implies x = +6 \\to$ **(d)**\n- (ii) $\\text{MnO}_4^-$: $x + 4(-2) = -1 \\implies x = +7 \\to$ **(e)**\n- (iii) $\\text{VO}_3^-$: $x + 3(-2) = -1 \\implies x = +5 \\to$ **(c)**\n- (iv) $\\text{FeF}_6^{3-}$: $x + 6(-1) = -3 \\implies x = +3 \\to$ **(a)**"
+    },
+    {
+      "id": "ex-8-28",
+      "num": "8.28",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match the items in Column I with relevant items in Column II. Column I Column II (i) Ions having positive charge (a) +7 (ii) The sum of oxidation number (b) –1 of all atoms in a neutral molecule (c) +1 + (iii) Oxidation number of hydrogen ion (H ) (d) 0 (iv) Oxidation number of fluorine in NaF (e) Cation (v) Ions having negative charge (f) Anion",
+      "options": [],
+      "answer": "(i)→ (e) (ii) → (d) (iii) → (c) (iv) → (b) (v) → (f)",
+      "answerText": "(i)→ (e) (ii) → (d) (iii) → (c) (iv) → (b) (v) → (f)",
+      "solution": "- (i) Ions having positive charge $\\to$ **Cation (e)**\n- (ii) Sum of oxidation numbers of all atoms in a neutral molecule $\\to$ $0$ (d)\n- (iii) Oxidation number of hydrogen ion ($\\text{H}^+$) $\\to$ $+1$ (c)\n- (iv) Oxidation number of fluorine in $\\text{NaF}$ $\\to$ $-1$ (b)\n- (v) Ions having negative charge $\\to$ **Anion (f)**"
+    },
+    {
+      "id": "ex-8-29",
+      "num": "8.29",
+      "tag": "Assertion-Reason",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Assertion (A) : Among halogens fluorine is the best oxidant. Reason (R) : Fluorine is the most electronegative atom.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "b",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "key": "c",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "d",
+          "text": "Both A and R are false"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(ii)",
+      "solution": "Both Assertion and Reason are true: $\\text{F}_2$ is the strongest halogen oxidant ($E^\\circ = +2.87\\text{ V}$) and $\\text{F}$ is the most electronegative element. However, $\\text{F}_2$'s exceptional oxidising power is primarily due to its low $\\text{F}-\\text{F}$ bond dissociation enthalpy and very high hydration enthalpy of $\\text{F}^-$, not electronegativity alone. Hence **(b)** is correct."
+    },
+    {
+      "id": "ex-8-30",
+      "num": "8.30",
+      "tag": "Assertion-Reason",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Assertion (A): In the reaction between potassium permanganate and potassium iodide, permanganate ions act as oxidising agent. Reason (R) : Oxidation state of manganese changes from +2 to +7 during the reaction.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "b",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "key": "c",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "d",
+          "text": "Both A and R are false."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "Permanganate ion ($\\text{MnO}_4^-$) oxidises $\\text{I}^-$ to $\\text{I}_2$, so Assertion (A) is true. During the reaction, manganese is **reduced** from $+7$ to $+2$ (in acidic medium) or $+4$ (in neutral/alkaline medium), not oxidised from $+2$ to $+7$. Thus Reason (R) is false. Hence **(c)** is correct."
+    },
+    {
+      "id": "ex-8-31",
+      "num": "8.31",
+      "tag": "Assertion-Reason",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Assertion (A) : The decomposition of hydrogen peroxide to form water and oxygen is an example of disproportionation reaction. Reason (R) : The oxygen of peroxide is in –1 oxidation state and it is converted to zero oxidation state in O2 and –2 oxidation state in H2O.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "b",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "key": "c",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "d",
+          "text": "Both A and R are false"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(i)",
+      "solution": "In $2\\text{H}_2\\text{O}_2 \\to 2\\text{H}_2\\text{O} + \\text{O}_2$, oxygen in $\\text{H}_2\\text{O}_2$ ($-1$) is simultaneously reduced to $-2$ in $\\text{H}_2\\text{O}$ and oxidised to $0$ in $\\text{O}_2$. Thus both (A) and (R) are true and (R) correctly explains (A). Hence **(a)** is correct."
+    },
+    {
+      "id": "ex-8-32",
+      "num": "8.32",
+      "tag": "Assertion-Reason",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Assertion (A) : Redox couple is the combination of oxidised and reduced form of a substance involved in an oxidation or reduction half cell. V V Reason (R) : In the representation E Fe3+ /Fe2+ and ECu2+ /Cu , Fe3+/ Fe2+ and Cu2+ / Cu are redox couples.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "b",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "key": "c",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "d",
+          "text": "Both A and R are false"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(ii)",
+      "solution": "A redox couple consists of the oxidised and reduced forms of the same species in a half-cell, so (A) is true. In $E^\\circ(\\text{Fe}^{3+}/\\text{Fe}^{2+})$ and $E^\\circ(\\text{Cu}^{2+}/\\text{Cu})$, $\\text{Fe}^{3+}/\\text{Fe}^{2+}$ and $\\text{Cu}^{2+}/\\text{Cu}$ are indeed examples of redox couples, so (R) is true, but giving examples does not explain the definition in (A). Hence **(b)** is correct."
+    },
+    {
+      "id": "ex-8-33",
+      "num": "8.33",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Explain redox reactions on the basis of electron transfer. Give suitable examples.",
+      "options": [],
+      "answer": "",
+      "answerText": "Oxidation is loss of electrons; reduction is gain of electrons; both occur simultaneously.",
+      "solution": "In terms of electron transfer:\n- **Oxidation** is the loss of one or more electrons by a species (reducing agent).\n- **Reduction** is the gain of one or more electrons by a species (oxidising agent).\n\n**Example 1:** $2\\text{Na}(s) + \\text{Cl}_2(g) \\to 2\\text{NaCl}(s)$\n  Oxidation half: $2\\text{Na} \\to 2\\text{Na}^+ + 2e^-$; Reduction half: $\\text{Cl}_2 + 2e^- \\to 2\\text{Cl}^-$.\n**Example 2:** $\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\to \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$\n  Oxidation half: $\\text{Zn} \\to \\text{Zn}^{2+} + 2e^-$; Reduction half: $\\text{Cu}^{2+} + 2e^- \\to \\text{Cu}$."
+    },
+    {
+      "id": "ex-8-34",
+      "num": "8.34",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "On the basis of standard electrode potential values, suggest which of the V following reactions would take place? (Consult the book for E value). Cu + Zn → Cu + Zn 2+ 2+ (i) → Mg 2+ 2+ (ii) Mg + Fe + Fe Br2 + 2Cl → Cl2 + 2Br – – (iii) Fe + Cd → Cd + Fe 2+ 2+ (iv)",
+      "options": [],
+      "answer": "",
+      "answerText": "(ii) and (iv) are feasible; (i) and (iii) are not feasible.",
+      "solution": "A reaction is feasible when $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} > 0$:\n\n- (i) $\\text{Cu} + \\text{Zn}^{2+} \\to \\text{Cu}^{2+} + \\text{Zn}$: $E^\\circ = (-0.76) - (+0.34) = -1.10\\text{ V} < 0 \\implies$ **Does not occur**.\n- (ii) $\\text{Mg} + \\text{Fe}^{2+} \\to \\text{Mg}^{2+} + \\text{Fe}$: $E^\\circ = (-0.44) - (-2.36) = +1.92\\text{ V} > 0 \\implies$ **Takes place**.\n- (iii) $\\text{Br}_2 + 2\\text{Cl}^- \\to \\text{Cl}_2 + 2\\text{Br}^-$: $E^\\circ = (+1.09) - (+1.36) = -0.27\\text{ V} < 0 \\implies$ **Does not occur**.\n- (iv) $\\text{Fe} + \\text{Cd}^{2+} \\to \\text{Cd} + \\text{Fe}^{2+}$: $E^\\circ = (-0.40) - (-0.44) = +0.04\\text{ V} > 0 \\implies$ **Takes place**."
+    },
+    {
+      "id": "ex-8-35",
+      "num": "8.35",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Why does fluorine not show disporportionation reaction?",
+      "options": [],
+      "answer": "",
+      "answerText": "Fluorine is the most electronegative element and cannot exhibit any positive oxidation state.",
+      "solution": "For an element to undergo disproportionation, it must be capable of both increasing and decreasing its oxidation state (i.e., it must exhibit at least three oxidation states).\n\nFluorine is the most electronegative element in the periodic table, so in compounds it exhibits only the $-1$ oxidation state (never a positive state). Starting from $\\text{F}_2$ ($0$), it can only be reduced to $-1$ and cannot be oxidised further; hence it never shows disproportionation."
+    },
+    {
+      "id": "ex-8-36",
+      "num": "8.36",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Write redox couples involved in the reactions (i) to (iv) given in question 34.",
+      "options": [],
+      "answer": "",
+      "answerText": "(i) $\\text{Cu}^{2+}/\\text{Cu}$, $\\text{Zn}^{2+}/\\text{Zn}$; (ii) $\\text{Mg}^{2+}/\\text{Mg}$, $\\text{Fe}^{2+}/\\text{Fe}$; (iii) $\\text{Br}_2/\\text{Br}^-$, $\\text{Cl}_2/\\text{Cl}^-$; (iv) $\\text{Fe}^{2+}/\\text{Fe}$, $\\text{Cd}^{2+}/\\text{Cd}$.",
+      "solution": "Writing each redox couple as $(\\text{oxidised form}/\\text{reduced form})$:\n- (i) $\\text{Cu}^{2+}/\\text{Cu}$ and $\\text{Zn}^{2+}/\\text{Zn}$\n- (ii) $\\text{Mg}^{2+}/\\text{Mg}$ and $\\text{Fe}^{2+}/\\text{Fe}$\n- (iii) $\\text{Br}_2/\\text{Br}^-$ and $\\text{Cl}_2/\\text{Cl}^-$\n- (iv) $\\text{Fe}^{2+}/\\text{Fe}$ and $\\text{Cd}^{2+}/\\text{Cd}$"
+    },
+    {
+      "id": "ex-8-37",
+      "num": "8.37",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find out the oxidation number of chlorine in the following compounds and arrange them in increasing order of oxidation number of chlorine. NaClO4, NaClO3, NaClO, KClO2, Cl2O7, ClO3, Cl2O, NaCl, Cl2, ClO2. Which oxidation state is not present in any of the above compounds?",
+      "options": [],
+      "answer": "",
+      "answerText": "$\\text{NaCl}(-1) < \\text{Cl}_2(0) < \\text{NaClO}, \\text{Cl}_2\\text{O}(+1) < \\text{KClO}_2(+3) < \\text{ClO}_2(+4) < \\text{NaClO}_3(+5) < \\text{ClO}_3(+6) < \\text{NaClO}_4, \\text{Cl}_2\\text{O}_7(+7)$; $+2$ is absent.",
+      "solution": "Oxidation number of $\\text{Cl}$ in each species:\n- $\\text{NaCl}: -1$; $\\text{Cl}_2: 0$; $\\text{NaClO}: +1$; $\\text{Cl}_2\\text{O}: +1$; $\\text{KClO}_2: +3$; $\\text{ClO}_2: +4$; $\\text{NaClO}_3: +5$; $\\text{ClO}_3: +6$; $\\text{NaClO}_4: +7$; $\\text{Cl}_2\\text{O}_7: +7$.\n\n**Increasing order:**\n$$\\text{NaCl} (-1) < \\text{Cl}_2 (0) < \\text{NaClO},\\ \\text{Cl}_2\\text{O} (+1) < \\text{KClO}_2 (+3) < \\text{ClO}_2 (+4) < \\text{NaClO}_3 (+5) < \\text{ClO}_3 (+6) < \\text{NaClO}_4,\\ \\text{Cl}_2\\text{O}_7 (+7)$$\nThe $+2$ oxidation state of chlorine is not present in any of the listed compounds."
+    },
+    {
+      "id": "ex-8-38",
+      "num": "8.38",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Which method can be used to find out strength of reductant/oxidant in a solution? Explain with an example.",
+      "options": [],
+      "answer": "",
+      "answerText": "Redox titration (using self-indicator $\\text{KMnO}_4$, diphenylamine, or starch-$\\text{I}_2$).",
+      "solution": "The strength of an unknown reductant or oxidant in solution is determined by **redox titration** against a standard solution of an oxidant or reductant using a suitable indicator to detect the equivalence point.\n\n**Example (Permanganometry):** To find the strength of an $\\text{Fe}^{2+}$ (Mohr's salt) solution, titrate a measured volume in dilute $\\text{H}_2\\text{SO}_4$ against standard $\\text{KMnO}_4$:\n$$\\text{MnO}_4^- + 5\\text{Fe}^{2+} + 8\\text{H}^+ \\to \\text{Mn}^{2+} + 5\\text{Fe}^{3+} + 4\\text{H}_2\\text{O}$$\n$\\text{KMnO}_4$ acts as a **self-indicator**: at the end point, a single excess drop imparts a permanent pale pink tint. Using $M_1 V_1 / 1 = M_2 V_2 / 5$, the molarity and strength ($\\text{g L}^{-1}$) of $\\text{Fe}^{2+}$ are calculated."
+    }
+  ]
+}

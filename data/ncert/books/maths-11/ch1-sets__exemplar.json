@@ -1,0 +1,974 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch1-sets",
+  "chapterTitle": "Sets",
+  "section": "exemplar",
+  "count": 58,
+  "questions": [
+    {
+      "id": "ex-1-1",
+      "num": "1.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write the following sets in roster form: (i) $A = \\{x : x \\in \\mathbb{R},\\ 2x + 11 = 15\\}$ (ii) $B = \\{x \\mid x^2 = x,\\ x \\in \\mathbb{R}\\}$ (iii) $C = \\{x \\mid x \\text{ is a positive factor of a prime number } p\\}$",
+      "options": [],
+      "answer": "(i) $\\{2\\}$ (ii) $\\{0, 1\\}$ (iii) $\\{1, p\\}$",
+      "answerText": "(i) $\\{2\\}$ (ii) $\\{0, 1\\}$ (iii) $\\{1, p\\}$",
+      "solution": "- (i) $2x + 11 = 15 \\implies x = 2$, so $A = \\{2\\}$.\n- (ii) $x^2 - x = x(x - 1) = 0 \\implies x = 0, 1$, so $B = \\{0, 1\\}$.\n- (iii) Positive factors of prime $p$ are $1$ and $p$, so $C = \\{1, p\\}$."
+    },
+    {
+      "id": "ex-1-2",
+      "num": "1.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Write the following sets in roster form: (i) $D = \\{t \\mid t^3 = t,\\ t \\in \\mathbb{R}\\}$ (ii) $E = \\left\\{w \\mid \\dfrac{w - 2}{w + 3} = 3,\\ w \\in \\mathbb{R}\\right\\}$ (iii) $F = \\{x \\mid x^4 - 5x^2 + 6 = 0,\\ x \\in \\mathbb{R}\\}$",
+      "options": [],
+      "answer": "(i) $\\{-1, 0, 1\\}$ (ii) $\\left\\{-\\dfrac{11}{2}\\right\\}$ (iii) $\\{-\\sqrt{3}, -\\sqrt{2}, \\sqrt{2}, \\sqrt{3}\\}$",
+      "answerText": "(i) $\\{-1, 0, 1\\}$ (ii) $\\left\\{-\\dfrac{11}{2}\\right\\}$ (iii) $\\{-\\sqrt{3}, -\\sqrt{2}, \\sqrt{2}, \\sqrt{3}\\}$",
+      "solution": "- (i) $t(t^2 - 1) = 0 \\implies D = \\{-1, 0, 1\\}$.\n- (ii) $w - 2 = 3(w + 3) \\implies 2w = -11 \\implies E = \\left\\{-\\dfrac{11}{2}\\right\\}$.\n- (iii) $(x^2 - 2)(x^2 - 3) = 0 \\implies F = \\{-\\sqrt{3}, -\\sqrt{2}, \\sqrt{2}, \\sqrt{3}\\}$."
+    },
+    {
+      "id": "ex-1-3",
+      "num": "1.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $Y = \\{x \\mid x \\text{ is a positive factor of the number } 2^{p-1}(2^p - 1), \\text{ where } 2^p - 1 \\text{ is a prime number}\\}$, write $Y$ in roster form.",
+      "options": [],
+      "answer": "$\\{1, 2, 2^2, \\dots, 2^{p-1}, 2^p - 1, 2(2^p - 1), \\dots, 2^{p-1}(2^p - 1)\\}$",
+      "answerText": "$\\{1, 2, 2^2, \\dots, 2^{p-1}, 2^p - 1, 2(2^p - 1), \\dots, 2^{p-1}(2^p - 1)\\}$",
+      "solution": "Since $2^p - 1$ is an odd prime, the positive factors of $2^{p-1}(2^p - 1)$ are $2^k$ and $2^k(2^p - 1)$ for $k = 0, 1, \\dots, p - 1$.\n\nHence $Y = \\{1, 2, 2^2, \\dots, 2^{p-1}, (2^p - 1), 2(2^p - 1), \\dots, 2^{p-1}(2^p - 1)\\}$."
+    },
+    {
+      "id": "ex-1-4",
+      "num": "1.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "State which of the following statements are true and which are false. Justify your answer. (i) $35 \\in \\{x \\mid x \\text{ has exactly four positive factors}\\}$. (ii) $128 \\in \\{y \\mid \\text{the sum of all the positive factors of } y \\text{ is } 2y\\}$. (iii) $3 \\notin \\{x \\mid x^4 - 5x^3 + 2x^2 - 112x + 6 = 0\\}$. (iv) $496 \\notin \\{y \\mid \\text{the sum of all the positive factors of } y \\text{ is } 2y\\}$.",
+      "options": [],
+      "answer": "(i) True (ii) False (iii) True (iv) False",
+      "answerText": "(i) True (ii) False (iii) True (iv) False",
+      "solution": "- (i) True — positive factors of $35$ are $1, 5, 7, 35$ (four factors).\n- (ii) False — sum of positive factors of $128 = 2^7$ is $2^8 - 1 = 255 \\ne 256$.\n- (iii) True — at $x = 3$, $81 - 135 + 18 - 336 + 6 = -366 \\ne 0$.\n- (iv) False — $496 = 2^4 \\times 31$; sum of positive factors is $(2^5 - 1)(1 + 31) = 31 \\times 32 = 992 = 2(496)$, so $496$ belongs to the set."
+    },
+    {
+      "id": "ex-1-5",
+      "num": "1.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given L = {1, 2, 3, 4}, M = {3, 4, 5, 6} and N = {1, 3, 5} Verify that L – (M ∪ N) = (L – M) ∩ (L – N)",
+      "options": [],
+      "answer": "Verified: $L - (M \\cup N) = (L - M) \\cap (L - N) = \\{2\\}$.",
+      "answerText": "Verified: $L - (M \\cup N) = (L - M) \\cap (L - N) = \\{2\\}$.",
+      "solution": "$M \\cup N = \\{1, 3, 4, 5, 6\\} \\implies L - (M \\cup N) = \\{2\\}$.\n\nAlso $L - M = \\{1, 2\\}$ and $L - N = \\{2, 4\\} \\implies (L - M) \\cap (L - N) = \\{2\\}$. Verified."
+    },
+    {
+      "id": "ex-1-6",
+      "num": "1.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If A and B are subsets of the universal set U, then show that (i) A ⊂ A ∪ B (ii) A ⊂ B ⇔ A ∪ B = B (iii) (A ∩ B) ⊂ A",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "- (i) $x \\in A \\implies x \\in A \\cup B$, so $A \\subset A \\cup B$.\n- (ii) If $A \\subset B$, every element of $A \\cup B$ lies in $B$ (and $B \\subset A \\cup B$), so $A \\cup B = B$. Conversely, $A \\cup B = B \\implies A \\subset A \\cup B = B$.\n- (iii) $x \\in A \\cap B \\implies x \\in A$, so $A \\cap B \\subset A$."
+    },
+    {
+      "id": "ex-1-7",
+      "num": "1.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given that N = {1, 2, 3,..., 100}. Then write (i) the subset of N whose elements are even numbers. (ii) the subset of N whose element are perfect square numbers.",
+      "options": [],
+      "answer": "(i) $\\{2, 4, 6, \\dots, 100\\}$ (ii) $\\{1, 4, 9, 16, 25, 36, 49, 64, 81, 100\\}$",
+      "answerText": "(i) $\\{2, 4, 6, \\dots, 100\\}$ (ii) $\\{1, 4, 9, 16, 25, 36, 49, 64, 81, 100\\}$",
+      "solution": "- (i) Even numbers in $\\{1, \\dots, 100\\}$: $\\{2, 4, 6, 8, \\dots, 100\\}$.\n- (ii) Perfect squares in $\\{1, \\dots, 100\\}$: $\\{1, 4, 9, 16, 25, 36, 49, 64, 81, 100\\}$."
+    },
+    {
+      "id": "ex-1-8",
+      "num": "1.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $X = \\{1, 2, 3\\}$ and $n$ represents any member of $X$, write the following sets containing all numbers represented by (i) $4n$ (ii) $n + 6$ (iii) $\\dfrac{n}{2}$ (iv) $n - 1$.",
+      "options": [],
+      "answer": "(i) $\\{4, 8, 12\\}$ (ii) $\\{7, 8, 9\\}$ (iii) $\\left\\{\\dfrac{1}{2}, 1, \\dfrac{3}{2}\\right\\}$ (iv) $\\{0, 1, 2\\}$",
+      "answerText": "(i) $\\{4, 8, 12\\}$ (ii) $\\{7, 8, 9\\}$ (iii) $\\left\\{\\dfrac{1}{2}, 1, \\dfrac{3}{2}\\right\\}$ (iv) $\\{0, 1, 2\\}$",
+      "solution": "Substituting $n = 1, 2, 3$:\n\n- (i) $\\{4, 8, 12\\}$\n- (ii) $\\{7, 8, 9\\}$\n- (iii) $\\left\\{\\dfrac{1}{2}, 1, \\dfrac{3}{2}\\right\\}$\n- (iv) $\\{0, 1, 2\\}$"
+    },
+    {
+      "id": "ex-1-9",
+      "num": "1.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $Y = \\{1, 2, 3, \\dots, 10\\}$, and $a$ represents any element of $Y$, write the following sets containing all elements satisfying: (i) $a \\in Y$ but $a^2 \\notin Y$ (ii) $a + 1 = 6,\\ a \\in Y$ (iii) $a$ is less than $6$ and $a \\in Y$.",
+      "options": [],
+      "answer": "(i) $\\{4, 5, 6, 7, 8, 9, 10\\}$ (ii) $\\{5\\}$ (iii) $\\{1, 2, 3, 4, 5\\}$",
+      "answerText": "(i) $\\{4, 5, 6, 7, 8, 9, 10\\}$ (ii) $\\{5\\}$ (iii) $\\{1, 2, 3, 4, 5\\}$",
+      "solution": "- (i) $a^2 \\in Y$ only for $a = 1, 2, 3$, so required set is $\\{4, 5, 6, 7, 8, 9, 10\\}$.\n- (ii) $a + 1 = 6 \\implies a = 5$, giving $\\{5\\}$.\n- (iii) Elements of $Y$ less than $6$ give $\\{1, 2, 3, 4, 5\\}$."
+    },
+    {
+      "id": "ex-1-10",
+      "num": "1.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A, B and C are subsets of Universal Set U. If A = {2, 4, 6, 8, 12, 20} B = {3, 6, 9, 12, 15}, C = {5, 10, 15, 20} and U is the set of all whole numbers, draw a Venn diagram showing the relation of U, A, B and C.",
+      "options": [],
+      "answer": "Venn diagram showing $A \\cap B = \\{6, 12\\}$, $B \\cap C = \\{15\\}$, $A \\cap C = \\{20\\}$, and $A \\cap B \\cap C = \\emptyset$.",
+      "answerText": "Venn diagram showing $A \\cap B = \\{6, 12\\}$, $B \\cap C = \\{15\\}$, $A \\cap C = \\{20\\}$, and $A \\cap B \\cap C = \\emptyset$.",
+      "solution": "Pairwise intersections: $A \\cap B = \\{6, 12\\}$, $B \\cap C = \\{15\\}$, $A \\cap C = \\{20\\}$, $A \\cap B \\cap C = \\emptyset$. Exclusive elements: $A$ only $\\{2, 4, 8\\}$, $B$ only $\\{3, 9\\}$, $C$ only $\\{5, 10\\}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWZW5uIGRpYWdyYW0gb2Ygc2V0cyBBLCBCLCBDIGluIFUiPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjI2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPgogICAgPHRleHQgeD0iMTkwIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+VmVubiBEaWFncmFtIG9mIFUsIEEsIEIgYW5kIEM8L3RleHQ+CiAgICA8cmVjdCB4PSIyMCIgeT0iMzAiIHdpZHRoPSIzNDAiIGhlaWdodD0iMTg2IiByeD0iOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuMyIvPgogICAgPHRleHQgeD0iMzAiIHk9IjQ3IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5VIChXaG9sZSBudW1iZXJzKTwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjE0OCIgY3k9IjEwNiIgcj0iNTQiIGZpbGw9IiNjY2ZiZjEiIGZpbGwtb3BhY2l0eT0iMC41NSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGNpcmNsZSBjeD0iMjMyIiBjeT0iMTA2IiByPSI1NCIgZmlsbD0iI2UwZTdmZiIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8Y2lyY2xlIGN4PSIxOTAiIGN5PSIxNTQiIHI9IjUwIiBmaWxsPSIjZmVmM2M3IiBmaWxsLW9wYWNpdHk9IjAuNTUiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDx0ZXh0IHg9IjEwOCIgeT0iNzIiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPkE8L3RleHQ+CiAgICA8dGV4dCB4PSIyNjYiIHk9IjcyIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj5CPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPkM8L3RleHQ+CiAgICA8dGV4dCB4PSIxMjYiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzFlMjkzYiI+MiwgNCwgODwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1MiIgeT0iMTA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMWUyOTNiIj4zLCA5PC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMxZTI5M2IiPjUsIDEwPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSI5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+NiwgMTI8L3RleHQ+CiAgICA8dGV4dCB4PSIxNTUiIHk9IjE0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+MjA8L3RleHQ+CiAgICA8dGV4dCB4PSIyMjUiIHk9IjE0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+MTU8L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-1-11",
+      "num": "1.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let U be the set of all boys and girls in a school, G be the set of all girls in the school, B be the set of all boys in the school, and S be the set of all students in the school who take swimming. Some, but not all, students in the school take swimming. Draw a Venn diagram showing one of the possible interrelationship among sets U, G, B and S.",
+      "options": [],
+      "answer": "Venn diagram with $B \\cap G = \\emptyset$, $B \\cup G = U$, and $S \\subset U$ intersecting $B$ and/or $G$ properly.",
+      "answerText": "Venn diagram with $B \\cap G = \\emptyset$, $B \\cup G = U$, and $S \\subset U$ intersecting $B$ and/or $G$ properly.",
+      "solution": "$B$ (boys) and $G$ (girls) partition $U$ ($B \\cap G = \\emptyset$, $B \\cup G = U$). Since some, but not all, students take swimming, $S$ is a proper non-empty subset of $U$ overlapping $B$ and $G$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWZW5uIGRpYWdyYW0gb2YgQm95cywgR2lybHMgYW5kIFN3aW1taW5nIj48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIwOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkludGVycmVsYXRpb25zaGlwIG9mIFUsIEIgKEJveXMpLCBHIChHaXJscykgYW5kIFMgKFN3aW1taW5nKTwvdGV4dD4KICAgIDxyZWN0IHg9IjI0IiB5PSIzNCIgd2lkdGg9IjMzMiIgaGVpZ2h0PSIxNjIiIHJ4PSI4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iMzQiIHgyPSIxOTAiIHkyPSIxOTYiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPgogICAgPHRleHQgeD0iMzYiIHk9IjU0IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5VPC90ZXh0PgogICAgPHRleHQgeD0iMTA2IiB5PSI2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+QiAoQm95cyk8L3RleHQ+CiAgICA8dGV4dCB4PSIyNzQiIHk9IjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj5HIChHaXJscyk8L3RleHQ+CiAgICA8ZWxsaXBzZSBjeD0iMTkwIiBjeT0iMTIyIiByeD0iODgiIHJ5PSI0NCIgZmlsbD0iI2ZlZjNjNyIgZmlsbC1vcGFjaXR5PSIwLjciIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjEyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+UyAoU3dpbW1pbmcpPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+QiDiiKkgRyA9IOKIhSwgQiDiiKogRyA9IFUsIFMg4oqCIFUgKG92ZXJsYXBwaW5nIGJvdGggQiBhbmQgRyk8L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-1-12",
+      "num": "1.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A, B and C, show that (A – B) ∩ (C – B) = A – (B ∪ C) Justify your answer.",
+      "options": [],
+      "answer": "False in general (e.g., $A = \\{1, 2\\}, B = \\{2\\}, C = \\{3\\}$); $(A - B) \\cap (C - B) = (A \\cap C) - B$, while $A - (B \\cup C) = (A - B) \\cap (A - C)$.",
+      "answerText": "False in general (e.g., $A = \\{1, 2\\}, B = \\{2\\}, C = \\{3\\}$); $(A - B) \\cap (C - B) = (A \\cap C) - B$, while $A - (B \\cup C) = (A - B) \\cap (A - C)$.",
+      "solution": "This equality is false in general. Take $A = \\{1, 2\\}$, $B = \\{2\\}$, $C = \\{3\\}$: LHS $= \\{1\\} \\cap \\{3\\} = \\emptyset$, whereas RHS $= \\{1, 2\\} - \\{2, 3\\} = \\{1\\}$.\n\nIndeed, $(A - B) \\cap (C - B) = (A \\cap C) - B$, whereas $A - (B \\cup C) = (A - B) \\cap (A - C)$."
+    },
+    {
+      "id": "ex-1-13",
+      "num": "1.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A and B, (A – B) ∪ (A ∩ B) = A",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. $(A - B) \\cup (A \\cap B) = (A \\cap B') \\cup (A \\cap B) = A \\cap (B' \\cup B) = A \\cap U = A$."
+    },
+    {
+      "id": "ex-1-14",
+      "num": "1.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A, B and C, A – (B – C) = (A – B) – C",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Take $A = \\{1, 2, 3\\}, B = \\{2, 3\\}, C = \\{3\\}$: $A - (B - C) = \\{1, 3\\}$, whereas $(A - B) - C = \\{1\\}$."
+    },
+    {
+      "id": "ex-1-15",
+      "num": "1.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A, B and C, if A ⊂ B, then A ∩ C ⊂ B ∩ C",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. $x \\in A \\cap C \\implies x \\in A \\text{ and } x \\in C \\implies x \\in B \\text{ and } x \\in C$ (as $A \\subset B$) $\\implies x \\in B \\cap C$."
+    },
+    {
+      "id": "ex-1-16",
+      "num": "1.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A, B and C, if A ⊂ B, then A ∪ C ⊂ B ∪ C",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. $x \\in A \\cup C \\implies x \\in A \\text{ or } x \\in C \\implies x \\in B \\text{ or } x \\in C$ (as $A \\subset B$) $\\implies x \\in B \\cup C$."
+    },
+    {
+      "id": "ex-1-17",
+      "num": "1.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A, B and C, if A ⊂ C and B ⊂ C, then A ∪ B ⊂ C.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. $x \\in A \\cup B \\implies x \\in A \\text{ or } x \\in B$; since both $A \\subset C$ and $B \\subset C$, $x \\in C$."
+    },
+    {
+      "id": "ex-1-18",
+      "num": "1.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A and B, A ∪ (B – A) = A ∪ B",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$A \\cup (B - A) = A \\cup (B \\cap A') = (A \\cup B) \\cap (A \\cup A') = (A \\cup B) \\cap U = A \\cup B$."
+    },
+    {
+      "id": "ex-1-19",
+      "num": "1.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A and B, A – (A – B) = A ∩ B",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$A - (A - B) = A \\cap (A \\cap B')' = A \\cap (A' \\cup B) = (A \\cap A') \\cup (A \\cap B) = A \\cap B$."
+    },
+    {
+      "id": "ex-1-20",
+      "num": "1.20",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets A and B, A – (A ∩ B) = A – B",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$A - (A \\cap B) = A \\cap (A \\cap B)' = A \\cap (A' \\cup B') = (A \\cap A') \\cup (A \\cap B') = A - B$."
+    },
+    {
+      "id": "ex-1-21",
+      "num": "1.21",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For all sets $A$ and $B$, show that $(A \\cup B) - B = A - B$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$(A \\cup B) - B = (A \\cup B) \\cap B' = (A \\cap B') \\cup (B \\cap B') = A \\cap B' = A - B$."
+    },
+    {
+      "id": "ex-1-22",
+      "num": "1.22",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $T = \\left\\{x \\mid \\dfrac{x + 5}{x - 7} - 5 = \\dfrac{4x - 40}{13 - x}\\right\\}$. Is $T$ an empty set? Justify your answer.",
+      "options": [],
+      "answer": "No, $T = \\{10\\}$ is not an empty set.",
+      "answerText": "No, $T = \\{10\\}$ is not an empty set.",
+      "solution": "For $x \\ne 7, 13$:\n$$\\dfrac{x + 5 - 5(x - 7)}{x - 7} = \\dfrac{4x - 40}{13 - x} \\implies \\dfrac{40 - 4x}{x - 7} = \\dfrac{4x - 40}{13 - x}$$\n$$(4x - 40)\\cdot \\dfrac{6}{(13 - x)(x - 7)} = 0 \\implies x = 10$$\nThus $T = \\{10\\}$, which is non-empty."
+    },
+    {
+      "id": "ex-1-23",
+      "num": "1.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let A, B and C be sets. Then show that A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$x \\in A \\cap (B \\cup C) \\iff x \\in A \\text{ and } (x \\in B \\text{ or } x \\in C) \\iff (x \\in A \\text{ and } x \\in B) \\text{ or } (x \\in A \\text{ and } x \\in C) \\iff x \\in (A \\cap B) \\cup (A \\cap C)$."
+    },
+    {
+      "id": "ex-1-24",
+      "num": "1.24",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Out of 100 students; 15 passed in English, 12 passed in Mathematics, 8 in Science, 6 in English and Mathematics, 7 in Mathematics and Science; 4 in English and Science; 4 in all the three. Find how many passed (i) in English and Mathematics but not in Science (ii) in Mathematics and Science but not in English (iii) in Mathematics only (iv) in more than one subject only",
+      "options": [],
+      "answer": "(i) 2 (ii) 3 (iii) 3 (iv) 9",
+      "answerText": "(i) 2 (ii) 3 (iii) 3 (iv) 9",
+      "solution": "Let $E, M, S$ be the sets of students passing English, Maths, Science. Given $n(E)=15, n(M)=12, n(S)=8, n(E\\cap M)=6, n(M\\cap S)=7, n(E\\cap S)=4, n(E\\cap M\\cap S)=4$.\n\n- (i) $E \\cap M$ only $= 6 - 4 = 2$.\n- (ii) $M \\cap S$ only $= 7 - 4 = 3$.\n- (iii) $M$ only $= 12 - (2 + 3 + 4) = 3$.\n- (iv) $E \\cap S$ only $= 4 - 4 = 0$; more than one subject $= 2 + 3 + 0 + 4 = 9$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTdHVkZW50cyBQYXNzaW5nIEUsIE0sIFMgKFRvdGFsID0gMTAwKSI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5TdHVkZW50cyBQYXNzaW5nIEUsIE0sIFMgKFRvdGFsID0gMTAwKTwvdGV4dD4KICAgIDxyZWN0IHg9IjIwIiB5PSIzMCIgd2lkdGg9IjM0MCIgaGVpZ2h0PSIxODQiIHJ4PSI4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS4zIi8+CiAgICA8dGV4dCB4PSIzMCIgeT0iNDciIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPlU8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIxNDgiIGN5PSIxMDQiIHI9IjUyIiBmaWxsPSIjY2NmYmYxIiBmaWxsLW9wYWNpdHk9IjAuNTUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxjaXJjbGUgY3g9IjIzMiIgY3k9IjEwNCIgcj0iNTIiIGZpbGw9IiNlMGU3ZmYiIGZpbGwtb3BhY2l0eT0iMC41NSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iMTUyIiByPSI1MCIgZmlsbD0iI2ZlZjNjNyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8dGV4dCB4PSIxMDQiIHk9IjY4IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPkUgKDE1KTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI3NiIgeT0iNjgiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+TSAoMTIpPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+UyAoOCk8L3RleHQ+CiAgICA8dGV4dCB4PSIxMjgiIHk9IjEwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+OTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1MiIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4zPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjE8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4yPC90ZXh0PgogICAgPHRleHQgeD0iMTU4IiB5PSIxMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjA8L3RleHQ+CiAgICA8dGV4dCB4PSIyMjIiIHk9IjEzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+MzwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij40PC90ZXh0PgogICAgPHRleHQgeD0iMzQ4IiB5PSIyMDQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPk91dHNpZGU6IDc4PC90ZXh0PgogIDwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-1-25",
+      "num": "1.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In a class of 60 students, 25 students play cricket and 20 students play tennis, and 10 students play both the games. Find the number of students who play neither?",
+      "options": [],
+      "answer": "25",
+      "answerText": "25",
+      "solution": "$n(C \\cup T) = n(C) + n(T) - n(C \\cap T) = 25 + 20 - 10 = 35$.\n\nStudents playing neither $= 60 - 35 = 25$."
+    },
+    {
+      "id": "ex-1-26",
+      "num": "1.26",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In a survey of 200 students of a school, it was found that 120 study Mathematics, 90 study Physics and 70 study Chemistry, 40 study Mathematics and Physics, 30 study Physics and Chemistry, 50 study Chemistry and Mathematics and 20 none of these subjects. Find the number of students who study all the three subjects.",
+      "options": [],
+      "answer": "20",
+      "answerText": "20",
+      "solution": "Since $20$ study none, $n(M \\cup P \\cup C) = 200 - 20 = 180$. By inclusion-exclusion:\n$$180 = 120 + 90 + 70 - 40 - 30 - 50 + n(M \\cap P \\cap C) \\implies n(M \\cap P \\cap C) = 20$$",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTdXJ2ZXkgb2YgMjAwIFN0dWRlbnRzIChNLCBQLCBDKSI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5TdXJ2ZXkgb2YgMjAwIFN0dWRlbnRzIChNLCBQLCBDKTwvdGV4dD4KICAgIDxyZWN0IHg9IjIwIiB5PSIzMCIgd2lkdGg9IjM0MCIgaGVpZ2h0PSIxODQiIHJ4PSI4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS4zIi8+CiAgICA8dGV4dCB4PSIzMCIgeT0iNDciIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPlU8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIxNDgiIGN5PSIxMDQiIHI9IjUyIiBmaWxsPSIjY2NmYmYxIiBmaWxsLW9wYWNpdHk9IjAuNTUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxjaXJjbGUgY3g9IjIzMiIgY3k9IjEwNCIgcj0iNTIiIGZpbGw9IiNlMGU3ZmYiIGZpbGwtb3BhY2l0eT0iMC41NSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iMTUyIiByPSI1MCIgZmlsbD0iI2ZlZjNjNyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8dGV4dCB4PSIxMDQiIHk9IjY4IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPk0gKDEyMCk8L3RleHQ+CiAgICA8dGV4dCB4PSIyNzYiIHk9IjY4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM0MzM4Y2EiPlAgKDkwKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPkMgKDcwKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEyOCIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj41MDwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1MiIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj40MDwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjIwPC90ZXh0PgogICAgPHRleHQgeD0iMTU4IiB5PSIxMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjMwPC90ZXh0PgogICAgPHRleHQgeD0iMjIyIiB5PSIxMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjEwPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPjIwPC90ZXh0PgogICAgPHRleHQgeD0iMzQ4IiB5PSIyMDQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPk91dHNpZGU6IDIwPC90ZXh0PgogIDwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-1-27",
+      "num": "1.27",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In a town of 10,000 families it was found that 40% families buy newspaper A, 20% families buy newspaper B, 10% families buy newspaper C, 5% families buy A and B, 3% buy B and C and 4% buy A and C. If 2% families buy all the three newspapers. Find (a) The number of families which buy newspaper A only. (b) The number of families which buy none of A, B and C",
+      "options": [],
+      "answer": "(a) 3300 (b) 4000",
+      "answerText": "(a) 3300 (b) 4000",
+      "solution": "- (a) Percentage buying $A$ only $= 40 - 5 - 4 + 2 = 33\\% \\implies 33\\% \\text{ of } 10{,}000 = 3300$.\n- (b) Percentage buying at least one $= 40 + 20 + 10 - 5 - 3 - 4 + 2 = 60\\%$. None $= 40\\% \\implies 4000$ families."
+    },
+    {
+      "id": "ex-1-28",
+      "num": "1.28",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In a group of $50$ students, the number of students studying French, English, Sanskrit were found to be as follows: French $= 17$, English $= 13$, Sanskrit $= 15$, French and English $= 9$, English and Sanskrit $= 4$, French and Sanskrit $= 5$, English, French and Sanskrit $= 3$. Find the number of students who study (i) French only (ii) English only (iii) Sanskrit only (iv) English and Sanskrit but not French (v) French and Sanskrit but not English (vi) French and English but not Sanskrit (vii) at least one of the three languages (viii) none of the three languages.",
+      "options": [],
+      "answer": "(i) $6$ (ii) $3$ (iii) $9$ (iv) $1$ (v) $2$ (vi) $6$ (vii) $30$ (viii) $20$",
+      "answerText": "(i) $6$ (ii) $3$ (iii) $9$ (iv) $1$ (v) $2$ (vi) $6$ (vii) $30$ (viii) $20$",
+      "solution": "With $n(F \\cap E \\cap S) = 3$:\n\n- (vi) $F \\cap E$ only $= 9 - 3 = 6$\n- (v) $F \\cap S$ only $= 5 - 3 = 2$\n- (iv) $E \\cap S$ only $= 4 - 3 = 1$\n- (i) $F$ only $= 17 - 6 - 2 - 3 = 6$\n- (ii) $E$ only $= 13 - 6 - 1 - 3 = 3$\n- (iii) $S$ only $= 15 - 2 - 1 - 3 = 9$\n- (vii) At least one $= 6 + 3 + 9 + 6 + 2 + 1 + 3 = 30$\n- (viii) None $= 50 - 30 = 20$",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSI1MCBTdHVkZW50cyBTdHVkeWluZyBGLCBFLCBTIj48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjUwIFN0dWRlbnRzIFN0dWR5aW5nIEYsIEUsIFM8L3RleHQ+CiAgICA8cmVjdCB4PSIyMCIgeT0iMzAiIHdpZHRoPSIzNDAiIGhlaWdodD0iMTg0IiByeD0iOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuMyIvPgogICAgPHRleHQgeD0iMzAiIHk9IjQ3IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5VPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMTQ4IiBjeT0iMTA0IiByPSI1MiIgZmlsbD0iI2NjZmJmMSIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMzIiIGN5PSIxMDQiIHI9IjUyIiBmaWxsPSIjZTBlN2ZmIiBmaWxsLW9wYWNpdHk9IjAuNTUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxjaXJjbGUgY3g9IjE5MCIgY3k9IjE1MiIgcj0iNTAiIGZpbGw9IiNmZWYzYzciIGZpbGwtb3BhY2l0eT0iMC41NSIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPHRleHQgeD0iMTA0IiB5PSI2OCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5GICgxNyk8L3RleHQ+CiAgICA8dGV4dCB4PSIyNzYiIHk9IjY4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM0MzM4Y2EiPkUgKDEzKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPlMgKDE1KTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEyOCIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj42PC90ZXh0PgogICAgPHRleHQgeD0iMjUyIiB5PSIxMDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjM8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+OTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjY8L3RleHQ+CiAgICA8dGV4dCB4PSIxNTgiIHk9IjEzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+MjwvdGV4dD4KICAgIDx0ZXh0IHg9IjIyMiIgeT0iMTM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPjM8L3RleHQ+CiAgICA8dGV4dCB4PSIzNDgiIHk9IjIwNCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+T3V0c2lkZTogMjA8L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-1-29",
+      "num": "1.29",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Suppose $A_1, A_2, \\dots, A_{30}$ are thirty sets each having $5$ elements and $B_1, B_2, \\dots, B_n$ are $n$ sets each with $3$ elements. Let $\\bigcup_{i=1}^{30} A_i = \\bigcup_{j=1}^{n} B_j = S$ and each element of $S$ belongs to exactly $10$ of the $A_i$'s and exactly $9$ of the $B_j$'s. Then $n$ is equal to: (A) $15$ (B) $3$ (C) $45$ (D) $35$",
+      "options": [],
+      "answer": "(C) $45$",
+      "answerText": "(C) $45$",
+      "solution": "Counting memberships in $A_i$: $10\\,n(S) = 30 \\times 5 = 150 \\implies n(S) = 15$.\n\nCounting memberships in $B_j$: $9\\,n(S) = 3n \\implies 9 \\times 15 = 3n \\implies n = 45$. Option (C)."
+    },
+    {
+      "id": "ex-1-30",
+      "num": "1.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two finite sets have m and n elements. The number of subsets of the first set is 112 more than that of the second set. The values of m and n are, respectively,",
+      "options": [
+        {
+          "key": "a",
+          "text": "4, 7"
+        },
+        {
+          "key": "b",
+          "text": "7, 4"
+        },
+        {
+          "key": "c",
+          "text": "4, 4"
+        },
+        {
+          "key": "d",
+          "text": "7, 7"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$2^m - 2^n = 112 \\implies 2^n(2^{m-n} - 1) = 2^4(2^3 - 1) \\implies n = 4,\\ m = 7$. Option (b)."
+    },
+    {
+      "id": "ex-1-31",
+      "num": "1.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The set (A ∩ B′)′ ∪ (B ∩ C) is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "A′ ∪ B ∪ C"
+        },
+        {
+          "key": "b",
+          "text": "A′ ∪ B"
+        },
+        {
+          "key": "c",
+          "text": "A′ ∪ C′"
+        },
+        {
+          "key": "d",
+          "text": "A′ ∩ B"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$(A \\cap B')' \\cup (B \\cap C) = A' \\cup B \\cup (B \\cap C) = A' \\cup B$ since $B \\cap C \\subset B$. Option (b)."
+    },
+    {
+      "id": "ex-1-32",
+      "num": "1.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let F1 be the set of parallelograms, F2 the set of rectangles, F3 the set of rhombuses, F4 the set of squares and F5 the set of trapeziums in a plane. Then F1 may be equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "F2 ∩ F3"
+        },
+        {
+          "key": "b",
+          "text": "F3 ∩ F4"
+        },
+        {
+          "key": "c",
+          "text": "F2 ∪ F5"
+        },
+        {
+          "key": "d",
+          "text": "F2 ∪ F3 ∪ F4 ∪ F1"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "Every rectangle ($F_2$), rhombus ($F_3$), and square ($F_4$) is a parallelogram ($F_1$), so $F_2 \\cup F_3 \\cup F_4 \\cup F_1 = F_1$. Option (d)."
+    },
+    {
+      "id": "ex-1-33",
+      "num": "1.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let S = set of points inside the square, T = the set of points inside the triangle and C = the set of points inside the circle. If the triangle and circle intersect each other and are contained in a square. Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "S ∩ T ∩ C = φ"
+        },
+        {
+          "key": "b",
+          "text": "S ∪ T ∪ C = C"
+        },
+        {
+          "key": "c",
+          "text": "S ∪ T ∪ C = S"
+        },
+        {
+          "key": "d",
+          "text": "S ∪ T = S ∩ C"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Since $T \\subset S$ and $C \\subset S$, we have $S \\cup T \\cup C = S$. Option (c)."
+    },
+    {
+      "id": "ex-1-34",
+      "num": "1.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let R be set of points inside a rectangle of sides a and b (a, b > 1) with two sides along the positive direction of x-axis and y-axis. Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "R = {(x, y): 0 ≤ x ≤ a, 0 ≤ y ≤ b}"
+        },
+        {
+          "key": "b",
+          "text": "R = {(x, y): 0 ≤ x < a, 0 ≤ y ≤ b}"
+        },
+        {
+          "key": "c",
+          "text": "R = {(x, y): 0 ≤ x ≤ a, 0 < y < b}"
+        },
+        {
+          "key": "d",
+          "text": "R = {(x, y): 0 < x < a, 0 < y < b}"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "Points strictly inside the rectangle satisfy $0 < x < a$ and $0 < y < b$. Option (d)."
+    },
+    {
+      "id": "ex-1-35",
+      "num": "1.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a class of 60 students, 25 students play cricket and 20 students play tennis, and 10 students play both the games. Then, the number of students who play neither is",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "25"
+        },
+        {
+          "key": "c",
+          "text": "35"
+        },
+        {
+          "key": "d",
+          "text": "45"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$n(C \\cup T) = 25 + 20 - 10 = 35$, so neither $= 60 - 35 = 25$. Option (b)."
+    },
+    {
+      "id": "ex-1-36",
+      "num": "1.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a town of 840 persons, 450 persons read Hindi, 300 read English and 200 read both. Then the number of persons who read neither is",
+      "options": [
+        {
+          "key": "a",
+          "text": "210"
+        },
+        {
+          "key": "b",
+          "text": "290"
+        },
+        {
+          "key": "c",
+          "text": "180"
+        },
+        {
+          "key": "d",
+          "text": "260"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$n(H \\cup E) = 450 + 300 - 200 = 550$, so neither $= 840 - 550 = 290$. Option (b)."
+    },
+    {
+      "id": "ex-1-37",
+      "num": "1.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $X = \\{8^n - 7n - 1 \\mid n \\in \\mathbb{N}\\}$ and $Y = \\{49n - 49 \\mid n \\in \\mathbb{N}\\}$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "X ⊂ Y"
+        },
+        {
+          "key": "b",
+          "text": "Y ⊂ X"
+        },
+        {
+          "key": "c",
+          "text": "X = Y"
+        },
+        {
+          "key": "d",
+          "text": "X ∩ Y = φ"
+        }
+      ],
+      "answer": "a",
+      "answerText": "a",
+      "solution": "$8^n - 7n - 1 = (1 + 7)^n - 7n - 1 = 49\\left(\\binom{n}{2} + 7\\binom{n}{3} + \\dots\\right)$, so every element of $X$ is a non-negative multiple of $49$, hence $X \\subset Y$. Since $98 \\in Y$ but $98 \\notin X$, $X \\ne Y$. Option (a)."
+    },
+    {
+      "id": "ex-1-38",
+      "num": "1.38",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A survey shows that 63% of the people watch a News Channel whereas 76% watch another channel. If x% of the people watch both channel, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "x = 35"
+        },
+        {
+          "key": "b",
+          "text": "x = 63"
+        },
+        {
+          "key": "c",
+          "text": "39 ≤ x ≤ 63"
+        },
+        {
+          "key": "d",
+          "text": "x = 39"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$n(A \\cup B) = 63 + 76 - x \\le 100 \\implies x \\ge 39$, and $x \\le \\min(63, 76) = 63$. Hence $39 \\le x \\le 63$, option (c)."
+    },
+    {
+      "id": "ex-1-39",
+      "num": "1.39",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If sets $A$ and $B$ are defined as $A = \\left\\{(x, y) \\mid y = \\dfrac{1}{x},\\ 0 \\ne x \\in \\mathbb{R}\\right\\}$ and $B = \\{(x, y) \\mid y = -x,\\ x \\in \\mathbb{R}\\}$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "A ∩ B = A"
+        },
+        {
+          "key": "b",
+          "text": "A ∩ B = B"
+        },
+        {
+          "key": "c",
+          "text": "A ∩ B = φ"
+        },
+        {
+          "key": "d",
+          "text": "A ∪ B = A"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$\\dfrac{1}{x} = -x \\implies x^2 = -1$ has no real solution, so $A \\cap B = \\emptyset$. Option (c)."
+    },
+    {
+      "id": "ex-1-40",
+      "num": "1.40",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If A and B are two sets, then A ∩ (A ∪ B) equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "A"
+        },
+        {
+          "key": "b",
+          "text": "B"
+        },
+        {
+          "key": "c",
+          "text": "φ"
+        },
+        {
+          "key": "d",
+          "text": "A ∩ B"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "Since $A \\subset A \\cup B$, $A \\cap (A \\cup B) = A$. Option (a)."
+    },
+    {
+      "id": "ex-1-41",
+      "num": "1.41",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A = \\{1, 3, 5, 7, 9, 11, 13, 15, 17\\}$, $B = \\{2, 4, \\dots, 18\\}$ and $\\mathbb{N}$ (the set of natural numbers) is the universal set, then $A' \\cup ((A \\cup B) \\cap B')$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "φ"
+        },
+        {
+          "key": "b",
+          "text": "N"
+        },
+        {
+          "key": "c",
+          "text": "A"
+        },
+        {
+          "key": "d",
+          "text": "B"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "Since $A \\cap B = \\emptyset$, $(A \\cup B) \\cap B' = A$. Thus $A' \\cup A = \\mathbb{N}$. Option (b)."
+    },
+    {
+      "id": "ex-1-42",
+      "num": "1.42",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let S = {x | x is a positive multiple of 3 less than 100} P = {x | x is a prime number less than 20}. Then n(S) + n(P) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "34"
+        },
+        {
+          "key": "b",
+          "text": "41"
+        },
+        {
+          "key": "c",
+          "text": "33"
+        },
+        {
+          "key": "d",
+          "text": "30"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$S = \\{3, 6, \\dots, 99\\} \\implies n(S) = 33$; $P = \\{2, 3, 5, 7, 11, 13, 17, 19\\} \\implies n(P) = 8$. Hence $n(S) + n(P) = 41$. Option (b)."
+    },
+    {
+      "id": "ex-1-43",
+      "num": "1.43",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If X and Y are two sets and X′ denotes the complement of X, then X ∩ (X ∪ Y)′ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "X"
+        },
+        {
+          "key": "b",
+          "text": "Y"
+        },
+        {
+          "key": "c",
+          "text": "φ"
+        },
+        {
+          "key": "d",
+          "text": "X ∩ Y"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$X \\cap (X \\cup Y)' = X \\cap (X' \\cap Y') = (X \\cap X') \\cap Y' = \\emptyset$. Option (c)."
+    },
+    {
+      "id": "ex-1-44",
+      "num": "1.44",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The set {x ∈ R: 1 ≤ x < 2} can be written as ______________.",
+      "options": [],
+      "answer": "$[1, 2)$",
+      "answerText": "$[1, 2)$",
+      "solution": "$1$ is included ($\\le$) and $2$ is excluded ($<$), giving $[1, 2)$."
+    },
+    {
+      "id": "ex-1-45",
+      "num": "1.45",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "When A = φ, then number of elements in P(A) is ______________.",
+      "options": [],
+      "answer": "1",
+      "answerText": "1",
+      "solution": "Since $n(\\emptyset) = 0$, $n(P(\\emptyset)) = 2^0 = 1$ (namely $\\{\\emptyset\\}$)."
+    },
+    {
+      "id": "ex-1-46",
+      "num": "1.46",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If A and B are finite sets such that A ⊂ B, then n (A ∪ B) = ______________.",
+      "options": [],
+      "answer": "n (B)",
+      "answerText": "n (B)",
+      "solution": "Since $A \\subset B$, $A \\cup B = B$, so $n(A \\cup B) = n(B)$."
+    },
+    {
+      "id": "ex-1-47",
+      "num": "1.47",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If A and B are any two sets, then A – B is equal to ______________.",
+      "options": [],
+      "answer": "A ∩ B′",
+      "answerText": "A ∩ B′",
+      "solution": "$x \\in A - B \\iff x \\in A \\text{ and } x \\notin B \\iff x \\in A \\cap B'$. Hence $A - B = A \\cap B'$."
+    },
+    {
+      "id": "ex-1-48",
+      "num": "1.48",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Power set of the set A = {1, 2} is ______________.",
+      "options": [],
+      "answer": "$\\{\\emptyset, \\{1\\}, \\{2\\}, \\{1, 2\\}\\}$",
+      "answerText": "$\\{\\emptyset, \\{1\\}, \\{2\\}, \\{1, 2\\}\\}$",
+      "solution": "All $2^2 = 4$ subsets of $A = \\{1, 2\\}$ form $P(A) = \\{\\emptyset, \\{1\\}, \\{2\\}, \\{1, 2\\}\\}$."
+    },
+    {
+      "id": "ex-1-49",
+      "num": "1.49",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Given the sets A = {1, 3, 5}. B = {2, 4, 6} and C = {0, 2, 4, 6, 8}. Then the universal set of all the three sets A, B and C can be ______________.",
+      "options": [],
+      "answer": "$\\{0, 1, 2, 3, 4, 5, 6, 8\\}$",
+      "answerText": "$\\{0, 1, 2, 3, 4, 5, 6, 8\\}$",
+      "solution": "The smallest universal set is $A \\cup B \\cup C = \\{0, 1, 2, 3, 4, 5, 6, 8\\}$."
+    },
+    {
+      "id": "ex-1-50",
+      "num": "1.50",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, A = {1, 2, 3, 5}, B = {2, 4, 6, 7} and C = {2, 3, 4, 8}. Then (i) (B ∪ C)′ is ______________. (ii)(C – A)′ is ______________.",
+      "options": [],
+      "answer": "(i) $\\{1, 5, 9, 10\\}$ (ii) $\\{1, 2, 3, 5, 6, 7, 9, 10\\}$",
+      "answerText": "(i) $\\{1, 5, 9, 10\\}$ (ii) $\\{1, 2, 3, 5, 6, 7, 9, 10\\}$",
+      "solution": "- (i) $B \\cup C = \\{2, 3, 4, 6, 7, 8\\} \\implies (B \\cup C)' = \\{1, 5, 9, 10\\}$.\n- (ii) $C - A = \\{4, 8\\} \\implies (C - A)' = \\{1, 2, 3, 5, 6, 7, 9, 10\\}$."
+    },
+    {
+      "id": "ex-1-51",
+      "num": "1.51",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "For all sets A and B, A – (A ∩ B) is equal to ______________.",
+      "options": [],
+      "answer": "$A \\cap B'$ (or $A - B$)",
+      "answerText": "$A \\cap B'$ (or $A - B$)",
+      "solution": "$A - (A \\cap B) = A \\cap (A' \\cup B') = A \\cap B' = A - B$."
+    },
+    {
+      "id": "ex-1-52",
+      "num": "1.52",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Match the following sets for all sets $A, B$ and $C$: (i) $((A' \\cup B') - A)'$ (a) $A - B$; (ii) $[B' \\cup (B' - A)]'$ (b) $A$; (iii) $(A - B) - (B - C)$ (c) $B$; (iv) $(A - B) \\cap (C - B)$ (d) $(A \\times B) \\cap (A \\times C)$; (v) $A \\times (B \\cap C)$ (e) $(A \\times B) \\cup (A \\times C)$; (vi) $A \\times (B \\cup C)$ (f) $(A \\cap C) - B$.",
+      "options": [],
+      "answer": "(i) ↔(b) (ii) ↔(c) (iii) ↔ (a) (iv) ↔(f) (v) ↔(d) (vi) ↔ (e)",
+      "answerText": "(i) ↔(b) (ii) ↔(c) (iii) ↔ (a) (iv) ↔(f) (v) ↔(d) (vi) ↔ (e)",
+      "solution": "- (i) $((A' \\cup B') \\cap A')' = (A')' = A$ $\\leftrightarrow$ (b).\n- (ii) $[B' \\cup (B' \\cap A')]' = (B')' = B$ $\\leftrightarrow$ (c).\n- (iii) $(A \\cap B') \\cap (B' \\cup C) = A \\cap B' = A - B$ $\\leftrightarrow$ (a).\n- (iv) $(A \\cap B') \\cap (C \\cap B') = (A \\cap C) - B$ $\\leftrightarrow$ (f).\n- (v) $A \\times (B \\cap C) = (A \\times B) \\cap (A \\times C)$ $\\leftrightarrow$ (d).\n- (vi) $A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)$ $\\leftrightarrow$ (e)."
+    },
+    {
+      "id": "ex-1-53",
+      "num": "1.53",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If A is any set, then A ⊂ A",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Every element of $A$ is in $A$, so $A \\subset A$."
+    },
+    {
+      "id": "ex-1-54",
+      "num": "1.54",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Given that M = {1, 2, 3, 4, 5, 6, 7, 8, 9} and if B = {1, 2, 3, 4, 5, 6, 7, 8, 9}, then B ⊄ M",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Since $B = M$, every element of $B$ lies in $M$, so $B \\subset M$."
+    },
+    {
+      "id": "ex-1-55",
+      "num": "1.55",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The sets {1, 2, 3, 4} and {3, 4, 5, 6} are equal.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. $1, 2$ belong only to the first set while $5, 6$ belong only to the second."
+    },
+    {
+      "id": "ex-1-56",
+      "num": "1.56",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Q ∪ Z = Q, where Q is the set of rational numbers and Z is the set of integers.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Every integer is rational ($\\mathbb{Z} \\subset \\mathbb{Q}$), so $\\mathbb{Q} \\cup \\mathbb{Z} = \\mathbb{Q}$."
+    },
+    {
+      "id": "ex-1-57",
+      "num": "1.57",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let sets R and T be defined as R = {x ∈ Z | x is divisible by 2} T = {x ∈ Z | x is divisible by 6}. Then T ⊂ R",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Every multiple of $6$ is a multiple of $2$, so $T \\subset R$."
+    },
+    {
+      "id": "ex-1-58",
+      "num": "1.58",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Given A = {0, 1, 2}, B = {x ∈ R | 0 ≤ x ≤ 2}. Then A = B.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. $A = \\{0, 1, 2\\}$ is finite, whereas $B = [0, 2]$ contains infinitely many real numbers (e.g., $0.5 \\in B$, $0.5 \\notin A$)."
+    }
+  ]
+}

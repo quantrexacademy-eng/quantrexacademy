@@ -1,0 +1,131 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch8-electromagnetic-waves",
+  "chapterTitle": "Electromagnetic Waves",
+  "section": "exercise",
+  "count": 10,
+  "questions": [
+    {
+      "id": "tb-8-1",
+      "num": "8.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Figure 8.5 shows a capacitor made of two circular plates each of radius $12\\text{ cm}$, and separated by $5.0\\text{ cm}$. The capacitor is being charged by an external source. The charging current is constant and equal to $0.15\\text{ A}$. (a) Calculate the capacitance and the rate of change of potential difference between the plates. (b) Obtain the displacement current across the plates. (c) Is Kirchhoff's first rule (junction rule) valid at each plate of the capacitor? Explain.",
+      "options": [],
+      "answer": "(a) $C = 8.01\\text{ pF}$, $dV/dt = 1.87 \\times 10^{10}\\text{ V s}^{-1}$; (b) $i_d = 0.15\\text{ A}$; (c) Yes, when displacement current is included.",
+      "answerText": "(a) $8.0\\text{ pF}$, $1.87 \\times 10^{10}\\text{ V s}^{-1}$; (b) $0.15\\text{ A}$; (c) Yes, including displacement current.",
+      "solution": "Given: $R = 12\\text{ cm} = 0.12\\text{ m}$, $d = 5.0\\text{ cm} = 0.05\\text{ m}$, $I = 0.15\\text{ A}$.\n\n(a) Plate area $A = \\pi R^2 = \\pi(0.12)^2 = 4.524 \\times 10^{-2}\\text{ m}^2$. Capacitance:\n$$C = \\dfrac{\\varepsilon_0 A}{d} = \\dfrac{(8.854 \\times 10^{-12})(4.524 \\times 10^{-2})}{0.05} = 8.01 \\times 10^{-12}\\text{ F} \\approx 8.0\\text{ pF}.$$\nFrom $I = \\dfrac{dQ}{dt} = C\\dfrac{dV}{dt}$:\n$$\\dfrac{dV}{dt} = \\dfrac{I}{C} = \\dfrac{0.15}{8.01 \\times 10^{-12}} = 1.87 \\times 10^{10}\\text{ V s}^{-1}.$$\n\n(b) Displacement current across the plates:\n$$i_d = \\varepsilon_0 \\dfrac{d\\Phi_E}{dt} = \\varepsilon_0 A \\dfrac{d}{dt}\\left(\\dfrac{V}{d}\\right) = C\\dfrac{dV}{dt} = I = 0.15\\text{ A}.$$\n\n(c) **Yes**, Kirchhoff's first rule (junction rule) holds at each plate provided the total current is taken as the sum of conduction current and displacement current ($i_c + i_d$), since $i_c$ entering a plate equals $i_d$ leaving it.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDguNSBDaXJjdWxhciBwYXJhbGxlbCBwbGF0ZSBjYXBhY2l0b3Igd2l0aCBjb25kdWN0aW9uIGFuZCBkaXNwbGFjZW1lbnQgY3VycmVudCI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iMzUiIHkxPSIxMDUiIHgyPSIxNDUiIHkyPSIxMDUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyLXJlZCkiLz48dGV4dCB4PSI4OCIgeT0iOTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPklfYyA9IDAuMTUgQTwvdGV4dD48ZWxsaXBzZSBjeD0iMTUyIiBjeT0iMTA1IiByeD0iMTQiIHJ5PSI1MiIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuMiIvPjxlbGxpcHNlIGN4PSIyMjgiIGN5PSIxMDUiIHJ4PSIxNCIgcnk9IjUyIiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9IjE2OCIgeTE9Ijc1IiB4Mj0iMjEyIiB5Mj0iNzUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMiIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMTY4IiB5MT0iMTA1IiB4Mj0iMjEyIiB5Mj0iMTA1IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtZGFzaGFycmF5PSI0LDIiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PGxpbmUgeDE9IjE2OCIgeTE9IjEzNSIgeDI9IjIxMiIgeTI9IjEzNSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iNCwyIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjx0ZXh0IHg9IjE5MCIgeT0iNjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+SV9kID0gzrXigoAgZM6mX0UvZHQgPSAwLjE1IEE8L3RleHQ+PGxpbmUgeDE9IjI0MiIgeTE9IjEwNSIgeDI9IjM0NSIgeTI9IjEwNSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjx0ZXh0IHg9IjI5NSIgeT0iOTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPklfYyA9IDAuMTUgQTwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMWUyOTNiIj5SID0gMTIgY20sIGQgPSA1LjAgY20g4oeSIEMgPSA4LjAgcEY8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gOC41OiBDb25kdWN0aW9uIGN1cnJlbnQgSV9jID0gZGlzcGxhY2VtZW50IGN1cnJlbnQgSV9kPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "tb-8-2",
+      "num": "8.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A parallel plate capacitor (Fig. 8.6) made of circular plates each of radius $R = 6.0\\text{ cm}$ has a capacitance $C = 100\\text{ pF}$. The capacitor is connected to a $230\\text{ V}$ ac supply with an angular frequency of $300\\text{ rad s}^{-1}$. (a) What is the rms value of the conduction current? (b) Is the conduction current equal to the displacement current? (c) Determine the amplitude of $\\vec{B}$ at a point $3.0\\text{ cm}$ from the axis between the plates.",
+      "options": [],
+      "answer": "(a) $6.9\\ \\mu\\text{A}$, (b) Yes, (c) $1.63 \\times 10^{-11}\\text{ T}$",
+      "answerText": "(a) $6.9\\ \\mu\\text{A}$, (b) Yes, (c) $1.63 \\times 10^{-11}\\text{ T}$",
+      "solution": "Given: $R = 6.0\\text{ cm} = 0.06\\text{ m}$, $C = 100\\text{ pF} = 10^{-10}\\text{ F}$, $V_{\\text{rms}} = 230\\text{ V}$, $\\omega = 300\\text{ rad s}^{-1}$, $r = 3.0\\text{ cm} = 0.03\\text{ m}$.\n\n(a) RMS conduction current:\n$$I_{\\text{rms}} = \\dfrac{V_{\\text{rms}}}{X_C} = V_{\\text{rms}} \\omega C = 230 \\times 300 \\times 10^{-10} = 6.9 \\times 10^{-6}\\text{ A} = 6.9\\ \\mu\\text{A}.$$\n\n(b) **Yes**, $i_d = i_c$ at every instant, even for an oscillating AC current.\n\n(c) Amplitude of displacement current: $I_0 = \\sqrt{2}\\,I_{\\text{rms}} = \\sqrt{2}(6.9 \\times 10^{-6}) = 9.758 \\times 10^{-6}\\text{ A}$. By Ampere-Maxwell law at radius $r < R$, $B_0(2\\pi r) = \\mu_0 I_0 (r^2/R^2)$:\n$$B_0 = \\dfrac{\\mu_0 r I_0}{2\\pi R^2} = \\dfrac{(2 \\times 10^{-7})(0.03)(9.758 \\times 10^{-6})}{(0.06)^2} = 1.63 \\times 10^{-11}\\text{ T}.$$\n\n**Answer:** (a) $6.9\\ \\mu\\text{A}$, (b) Yes, (c) $1.63 \\times 10^{-11}\\text{ T}$."
+    },
+    {
+      "id": "tb-8-3",
+      "num": "8.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What physical quantity is the same for X-rays of wavelength $10^{-10}$ m, red light of wavelength 6800 Å and radiowaves of wavelength 500m?",
+      "options": [],
+      "answer": "The speed in vacuum is the same for all: c = $3 \\times 10^{8}$ m $\\text{s}^{-1}$.",
+      "answerText": "The speed in vacuum is the same for all: c = $3 \\times 10^{8}$ m $\\text{s}^{-1}$.",
+      "solution": "All electromagnetic waves—X-rays, red visible light, and radio waves—travel with the **same speed in vacuum**: $c = 3 \\times 10^8\\text{ m s}^{-1}$."
+    },
+    {
+      "id": "tb-8-4",
+      "num": "8.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A plane electromagnetic wave travels in vacuum along z-direction. What can you say about the directions of its electric and magnetic field vectors? If the frequency of the wave is 30 MHz, what is its wavelength?",
+      "options": [],
+      "answer": "E and B in x-y plane and are mutually perpendicular, 10 m.",
+      "answerText": "E and B in x-y plane and are mutually perpendicular, 10 m.",
+      "solution": "An electromagnetic wave is transverse: $\\vec{E}$ and $\\vec{B}$ are mutually perpendicular to each other and to the direction of propagation ($z$-axis). Thus $\\vec{E}$ and $\\vec{B}$ lie in the $xy$-plane and are mutually perpendicular (with $\\vec{E} \\times \\vec{B}$ along $+\\hat{k}$).\n\nWavelength for $\\nu = 30\\text{ MHz} = 30 \\times 10^6\\text{ Hz}$:\n$$\\lambda = \\dfrac{c}{\\nu} = \\dfrac{3 \\times 10^8}{30 \\times 10^6} = 10\\text{ m}.$$\n\n**Answer:** $\\vec{E}$ and $\\vec{B}$ lie in the $xy$-plane, mutually perpendicular; $\\lambda = 10\\text{ m}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUcmFuc3ZlcnNlIGVsZWN0cm9tYWduZXRpYyB3YXZlIHByb3BhZ2F0aW5nIGFsb25nIHogd2l0aCBFIGFsb25nIHggYW5kIEIgYWxvbmcgeSI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIwOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iNDAiIHkxPSIxMDgiIHgyPSIzNTIiIHkyPSIxMDgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSI1MCIgeTE9IjE3MiIgeDI9IjUwIiB5Mj0iMzAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyLXJlZCkiLz48bGluZSB4MT0iNTAiIHkxPSIxMDgiIHgyPSIxOCIgeTI9IjE0OCIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz48dGV4dCB4PSIzNTgiIHk9IjExMiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj56IChjKTwvdGV4dD48dGV4dCB4PSI1OCIgeT0iMzQiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+RSAoeCk8L3RleHQ+PHRleHQgeD0iMTYiIHk9IjE2MiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5CICh5KTwvdGV4dD48cG9seWxpbmUgcG9pbnRzPSI1MC4wLDEwOC4wIDU0LjAsMTAwLjAgNTguMCw5Mi4zIDYyLjAsODUuMCA2Ni4wLDc4LjQgNzAuMCw3Mi44IDc0LjAsNjguMiA3OC4wLDY0LjggODIuMCw2Mi43IDg2LjAsNjIuMCA5MC4wLDYyLjcgOTQuMCw2NC44IDk4LjAsNjguMiAxMDIuMCw3Mi44IDEwNi4wLDc4LjQgMTEwLjAsODUuMCAxMTQuMCw5Mi4zIDExOC4wLDEwMC4wIDEyMi4wLDEwOC4wIDEyNi4wLDExNi4wIDEzMC4wLDEyMy43IDEzNC4wLDEzMS4wIDEzOC4wLDEzNy42IDE0Mi4wLDE0My4yIDE0Ni4wLDE0Ny44IDE1MC4wLDE1MS4yIDE1NC4wLDE1My4zIDE1OC4wLDE1NC4wIDE2Mi4wLDE1My4zIDE2Ni4wLDE1MS4yIDE3MC4wLDE0Ny44IDE3NC4wLDE0My4yIDE3OC4wLDEzNy42IDE4Mi4wLDEzMS4wIDE4Ni4wLDEyMy43IDE5MC4wLDExNi4wIDE5NC4wLDEwOC4wIDE5OC4wLDEwMC4wIDIwMi4wLDkyLjMgMjA2LjAsODUuMCAyMTAuMCw3OC40IDIxNC4wLDcyLjggMjE4LjAsNjguMiAyMjIuMCw2NC44IDIyNi4wLDYyLjcgMjMwLjAsNjIuMCAyMzQuMCw2Mi43IDIzOC4wLDY0LjggMjQyLjAsNjguMiAyNDYuMCw3Mi44IDI1MC4wLDc4LjQgMjU0LjAsODUuMCAyNTguMCw5Mi4zIDI2Mi4wLDEwMC4wIDI2Ni4wLDEwOC4wIDI3MC4wLDExNi4wIDI3NC4wLDEyMy43IDI3OC4wLDEzMS4wIDI4Mi4wLDEzNy42IDI4Ni4wLDE0My4yIDI5MC4wLDE0Ny44IDI5NC4wLDE1MS4yIDI5OC4wLDE1My4zIDMwMi4wLDE1NC4wIDMwNi4wLDE1My4zIDMxMC4wLDE1MS4yIDMxNC4wLDE0Ny44IDMxOC4wLDE0My4yIDMyMi4wLDEzNy42IDMyNi4wLDEzMS4wIDMzMC4wLDEyMy43IDMzNC4wLDExNi4wIDMzOC4wLDEwOC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBvbHlsaW5lIHBvaW50cz0iNTAuMCwxMDguMCA1MS4yLDExMS41IDUyLjUsMTE0LjggNTQuMCwxMTguMCA1NS43LDEyMC45IDU3LjcsMTIzLjMgNjAuMSwxMjUuMyA2My4wLDEyNi44IDY2LjIsMTI3LjcgNzAuMCwxMjguMCA3NC4yLDEyNy43IDc5LjAsMTI2LjggODQuMSwxMjUuMyA4OS43LDEyMy4zIDk1LjcsMTIwLjkgMTAyLjAsMTE4LjAgMTA4LjUsMTE0LjggMTE1LjIsMTExLjUgMTIyLjAsMTA4LjAgMTI4LjgsMTA0LjUgMTM1LjUsMTAxLjIgMTQyLjAsOTguMCAxNDguMyw5NS4xIDE1NC4zLDkyLjcgMTU5LjksOTAuNyAxNjUuMCw4OS4yIDE2OS44LDg4LjMgMTc0LjAsODguMCAxNzcuOCw4OC4zIDE4MS4wLDg5LjIgMTgzLjksOTAuNyAxODYuMyw5Mi43IDE4OC4zLDk1LjEgMTkwLjAsOTguMCAxOTEuNSwxMDEuMiAxOTIuOCwxMDQuNSAxOTQuMCwxMDguMCAxOTUuMiwxMTEuNSAxOTYuNSwxMTQuOCAxOTguMCwxMTguMCAxOTkuNywxMjAuOSAyMDEuNywxMjMuMyAyMDQuMSwxMjUuMyAyMDcuMCwxMjYuOCAyMTAuMiwxMjcuNyAyMTQuMCwxMjguMCAyMTguMiwxMjcuNyAyMjMuMCwxMjYuOCAyMjguMSwxMjUuMyAyMzMuNywxMjMuMyAyMzkuNywxMjAuOSAyNDYuMCwxMTguMCAyNTIuNSwxMTQuOCAyNTkuMiwxMTEuNSAyNjYuMCwxMDguMCAyNzIuOCwxMDQuNSAyNzkuNSwxMDEuMiAyODYuMCw5OC4wIDI5Mi4zLDk1LjEgMjk4LjMsOTIuNyAzMDMuOSw5MC43IDMwOS4wLDg5LjIgMzEzLjgsODguMyAzMTguMCw4OC4wIDMyMS44LDg4LjMgMzI1LjAsODkuMiAzMjcuOSw5MC43IDMzMC4zLDkyLjcgMzMyLjMsOTUuMSAzMzQuMCw5OC4wIDMzNS41LDEwMS4yIDMzNi44LDEwNC41IDMzOC4wLDEwOC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtZGFzaGFycmF5PSI1LDIiLz48dGV4dCB4PSIxOTAiIHk9IjE5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+VHJhbnN2ZXJzZSBFTSB3YXZlOiBFIOKKpSBCIOKKpSBkaXJlY3Rpb24gb2YgcHJvcGFnYXRpb24gKHopOyDOuyA9IGMvzr0gPSAxMCBtPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "tb-8-5",
+      "num": "8.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A radio can tune in to any station in the 7.5 MHz to 12 MHz band. What is the corresponding wavelength band?",
+      "options": [],
+      "answer": "Wavelength band: 40 m – 25 m.",
+      "answerText": "Wavelength band: 40 m – 25 m.",
+      "solution": "Using $\\lambda = \\dfrac{c}{\\nu}$ with $c = 3 \\times 10^8\\text{ m s}^{-1}$:\n- For $\\nu_1 = 7.5\\text{ MHz}$: $\\lambda_1 = \\dfrac{3 \\times 10^8}{7.5 \\times 10^6} = 40\\text{ m}$.\n- For $\\nu_2 = 12\\text{ MHz}$: $\\lambda_2 = \\dfrac{3 \\times 10^8}{12 \\times 10^6} = 25\\text{ m}$.\n\n**Answer:** Wavelength band is $25\\text{ m}$ to $40\\text{ m}$."
+    },
+    {
+      "id": "tb-8-6",
+      "num": "8.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A charged particle oscillates about its mean equilibrium position with a frequency of $10^9\\text{ Hz}$. What is the frequency of the electromagnetic waves produced by the oscillator?",
+      "options": [],
+      "answer": "$10^9\\text{ Hz}$",
+      "answerText": "$10^9\\text{ Hz}$",
+      "solution": "The frequency of an electromagnetic wave radiated by an oscillating charge is always equal to the frequency of oscillation of the source charge.\n\n**Answer:** $10^9\\text{ Hz}$."
+    },
+    {
+      "id": "tb-8-7",
+      "num": "8.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The amplitude of the magnetic field part of a harmonic electromagnetic wave in vacuum is B 0 = 510 nT. What is the amplitude of the electric field part of the wave?",
+      "options": [],
+      "answer": "153 N/C",
+      "answerText": "153 N/C",
+      "solution": "Given: $B_0 = 510\\text{ nT} = 510 \\times 10^{-9}\\text{ T}$, $c = 3 \\times 10^8\\text{ m s}^{-1}$.\n\nIn vacuum, $E_0 = c B_0$:\n$$E_0 = (3 \\times 10^8)(510 \\times 10^{-9}) = 153\\text{ N/C}.$$\n\n**Answer:** $153\\text{ N/C}$."
+    },
+    {
+      "id": "tb-8-8",
+      "num": "8.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose that the electric field amplitude of an electromagnetic wave is $E_0 = 120\\text{ N/C}$ and that its frequency is $\\nu = 50.0\\text{ MHz}$. (a) Determine $B_0$, $\\omega$, $k$, and $\\lambda$. (b) Find expressions for $\\vec{E}$ and $\\vec{B}$.",
+      "options": [],
+      "answer": "(a) $B_0 = 400\\text{ nT}$, $\\omega = 3.14 \\times 10^8\\text{ rad/s}$, $k = 1.05\\text{ rad/m}$, $\\lambda = 6.00\\text{ m}$; (b) $\\vec{E} = 120\\sin(1.05x - 3.14\\times 10^8 t)\\hat{j}\\text{ N/C}$, $\\vec{B} = 400\\times 10^{-9}\\sin(1.05x - 3.14\\times 10^8 t)\\hat{k}\\text{ T}$.",
+      "answerText": "(a) $400\\text{ nT}$, $3.14 \\times 10^8\\text{ rad/s}$, $1.05\\text{ rad/m}$, $6.00\\text{ m}$; (b) $\\vec{E} = 120\\sin(kx - \\omega t)\\hat{j}$, $\\vec{B} = 400\\text{ nT}\\sin(kx - \\omega t)\\hat{k}$.",
+      "solution": "Given: $E_0 = 120\\text{ N/C}$, $\\nu = 50.0\\text{ MHz} = 5.0 \\times 10^7\\text{ Hz}$.\n\n(a)\n- $B_0 = \\dfrac{E_0}{c} = \\dfrac{120}{3 \\times 10^8} = 4.0 \\times 10^{-7}\\text{ T} = 400\\text{ nT}$\n- $\\omega = 2\\pi\\nu = 2\\pi(5.0 \\times 10^7) = 3.14 \\times 10^8\\text{ rad s}^{-1}$\n- $k = \\dfrac{\\omega}{c} = \\dfrac{3.14 \\times 10^8}{3 \\times 10^8} = 1.05\\text{ rad m}^{-1}$\n- $\\lambda = \\dfrac{c}{\\nu} = \\dfrac{3 \\times 10^8}{5.0 \\times 10^7} = 6.00\\text{ m}$\n\n(b) Assuming propagation along $+x$ with $\\vec{E}$ along $+y$ and $\\vec{B}$ along $+z$:\n$$\\vec{E} = (120\\text{ N/C})\\sin\\big[(1.05\\text{ rad m}^{-1})x - (3.14 \\times 10^8\\text{ rad s}^{-1})t\\big]\\hat{j}$$\n$$\\vec{B} = (400\\text{ nT})\\sin\\big[(1.05\\text{ rad m}^{-1})x - (3.14 \\times 10^8\\text{ rad s}^{-1})t\\big]\\hat{k}.$$"
+    },
+    {
+      "id": "tb-8-9",
+      "num": "8.9",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Use the formula $E = h\\nu$ (for energy of a photon) and obtain the photon energy in units of $\\text{eV}$ for different parts of the electromagnetic spectrum. In what way are the different scales of photon energies related to the sources of electromagnetic radiation?",
+      "options": [],
+      "answer": "Radio: $\\sim 10^{-10}$–$10^{-6}\\text{ eV}$; Microwaves: $\\sim 10^{-5}$–$10^{-3}\\text{ eV}$; IR: $\\sim 10^{-3}$–$1.6\\text{ eV}$; Visible: $\\sim 1.6$–$3.1\\text{ eV}$; UV: $\\sim 3$–$10^2\\text{ eV}$; X-rays: $\\sim 10^2$–$10^5\\text{ eV}$; $\\gamma$-rays: $> 10^5\\text{ eV}$.",
+      "answerText": "From $\\sim 10^{-10}\\text{ eV}$ (radio) to $> 10^5\\text{ eV}$ ($\\gamma$-rays); each scale matches the energy-level spacing of its emitting source.",
+      "solution": "Using $E(\\text{eV}) = \\dfrac{h c}{e \\lambda} \\approx \\dfrac{1.24 \\times 10^{-6}\\text{ eV m}}{\\lambda}$:\n- **Radio waves** ($\\lambda \\sim 10^3\\text{ m}$ to $0.1\\text{ m}$): $E \\sim 10^{-9}$ to $10^{-5}\\text{ eV}$ (macroscopic LC/antenna oscillations).\n- **Microwaves** ($\\lambda \\sim 0.1\\text{ m}$ to $1\\text{ mm}$): $E \\sim 10^{-5}$ to $10^{-3}\\text{ eV}$ (molecular rotational transitions, klystron/magnetron).\n- **Infrared** ($\\lambda \\sim 1\\text{ mm}$ to $700\\text{ nm}$): $E \\sim 10^{-3}$ to $1.8\\text{ eV}$ (molecular vibrational transitions).\n- **Visible light** ($700\\text{ nm}$ to $400\\text{ nm}$): $E \\sim 1.8$ to $3.1\\text{ eV}$ (outer-shell valence electron transitions).\n- **Ultraviolet** ($400\\text{ nm}$ to $1\\text{ nm}$): $E \\sim 3.1$ to $10^3\\text{ eV}$ (inner/outer atomic electron transitions).\n- **X-rays** ($1\\text{ nm}$ to $10^{-3}\\text{ nm}$): $E \\sim 10^3$ to $10^6\\text{ eV}$ (inner-shell atomic transitions / fast electron deceleration).\n- **Gamma rays** ($< 10^{-3}\\text{ nm}$): $E > 10^6\\text{ eV}$ (nuclear transitions).\n\nThus each photon energy scale directly reflects the **characteristic energy-level spacing of its physical source**."
+    },
+    {
+      "id": "tb-8-10",
+      "num": "8.10",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a plane electromagnetic wave, the electric field oscillates sinusoidally at a frequency of $2.0 \\times 10^{10}$ Hz and amplitude 48 V $\\text{m}^{-1}$. (a) What is the wavelength of the wave? (b) What is the amplitude of the oscillating magnetic field? (c) Show that the average energy density of the E field equals the average energy density of the B field. [c = $3 \\times 10^{8}$ m $\\text{s}^{-1}$.]",
+      "options": [],
+      "answer": "(a) $1.5 \\times 10^{-2}\\text{ m}$, (b) $1.6 \\times 10^{-7}\\text{ T}$, (c) $\\langle u_E \\rangle = \\langle u_B \\rangle = \\dfrac{1}{4}\\varepsilon_0 E_0^2$.",
+      "answerText": "(a) $1.5 \\times 10^{-2}\\text{ m}$, (b) $1.6 \\times 10^{-7}\\text{ T}$, (c) $\\langle u_E \\rangle = \\langle u_B \\rangle$.",
+      "solution": "Given: $\\nu = 2.0 \\times 10^{10}\\text{ Hz}$, $E_0 = 48\\text{ V m}^{-1}$, $c = 3 \\times 10^8\\text{ m s}^{-1}$.\n\n(a) Wavelength:\n$$\\lambda = \\dfrac{c}{\\nu} = \\dfrac{3 \\times 10^8}{2.0 \\times 10^{10}} = 1.5 \\times 10^{-2}\\text{ m} = 1.5\\text{ cm}.$$\n\n(b) Magnetic field amplitude:\n$$B_0 = \\dfrac{E_0}{c} = \\dfrac{48}{3 \\times 10^8} = 1.6 \\times 10^{-7}\\text{ T}.$$\n\n(c) Average electric energy density: $\\langle u_E \\rangle = \\dfrac{1}{2}\\varepsilon_0 E_{\\text{rms}}^2 = \\dfrac{1}{4}\\varepsilon_0 E_0^2$.\nAverage magnetic energy density (using $B_0 = E_0/c$ and $c^2 = 1/(\\mu_0\\varepsilon_0)$):\n$$\\langle u_B \\rangle = \\dfrac{B_{\\text{rms}}^2}{2\\mu_0} = \\dfrac{B_0^2}{4\\mu_0} = \\dfrac{E_0^2}{4\\mu_0 c^2} = \\dfrac{1}{4}\\varepsilon_0 E_0^2 = \\langle u_E \\rangle.$$"
+    }
+  ]
+}

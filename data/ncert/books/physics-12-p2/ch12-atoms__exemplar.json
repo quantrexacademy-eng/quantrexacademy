@@ -1,0 +1,578 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch12-atoms",
+  "chapterTitle": "Atoms",
+  "section": "exemplar",
+  "count": 29,
+  "questions": [
+    {
+      "id": "ex-12-1",
+      "num": "12.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Taking the Bohr radius as a0 = 53pm, the radius of Li++ ion in its ground state, on the basis of Bohr’s model, will be about",
+      "options": [
+        {
+          "key": "a",
+          "text": "53 pm"
+        },
+        {
+          "key": "b",
+          "text": "27 pm"
+        },
+        {
+          "key": "c",
+          "text": "18 pm"
+        },
+        {
+          "key": "d",
+          "text": "13 pm"
+        }
+      ],
+      "answer": "(c) $18\\text{ pm}$",
+      "answerText": "(c) $18\\text{ pm}$",
+      "solution": "For a hydrogen-like ion ($Z = 3$ for $\\text{Li}^{2+}$), $r_1 = \\dfrac{a_0}{Z} = \\dfrac{53}{3} \\approx 17.7\\text{ pm} \\approx 18\\text{ pm}$.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-12-2",
+      "num": "12.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The binding energy of a H-atom, considering an electron moving me 4 around a fixed nuclei (proton), is B = – . (m = electron 8n 2ε 02h 2 mass). If one decides to work in a frame of reference where the electron is at rest, the proton would be moving arround it. By similar arguments, the binding energy would be Me 4 B=– (M = proton mass) 8n 2ε 02h 2 This last expression is not correct because",
+      "options": [
+        {
+          "key": "a",
+          "text": "n would not be integral"
+        },
+        {
+          "key": "b",
+          "text": "Bohr-quantisation applies only to electron"
+        },
+        {
+          "key": "c",
+          "text": "the frame in which the electron is at rest is not inertial"
+        },
+        {
+          "key": "d",
+          "text": "the motion of the proton would not be in circular orbits, even approximately"
+        }
+      ],
+      "answer": "(c) the frame in which the electron is at rest is not inertial.",
+      "answerText": "(c) the frame in which the electron is at rest is not inertial.",
+      "solution": "The electron undergoes centripetal acceleration, so its rest frame is non-inertial; applying Bohr's theory naively in that frame fails.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-12-3",
+      "num": "12.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The simple Bohr model cannot be directly applied to calculate the energy levels of an atom with many electrons. This is because",
+      "options": [
+        {
+          "key": "a",
+          "text": "of the electrons not being subject to a central force"
+        },
+        {
+          "key": "b",
+          "text": "of the electrons colliding with each other"
+        },
+        {
+          "key": "c",
+          "text": "of screening effects"
+        },
+        {
+          "key": "d",
+          "text": "the force between the nucleus and an electron will no longer be given by Coulomb’s law"
+        }
+      ],
+      "answer": "(a) of the electrons not being subject to a central force",
+      "answerText": "(a) of the electrons not being subject to a central force",
+      "solution": "In multi-electron atoms, electron-electron repulsion means each electron does not experience a purely central Coulomb force from the nucleus alone.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-12-4",
+      "num": "12.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For the ground state, the electron in the H-atom has an angular momentum =  , according to the simple Bohr model. Angular momentum is a vector and hence there will be infinitely many orbits with the vector pointing in all possible directions. In actuality, this is not true,",
+      "options": [
+        {
+          "key": "a",
+          "text": "because Bohr model gives incorrect values of angular momentum"
+        },
+        {
+          "key": "b",
+          "text": "because only one of these would have a minimum energy"
+        },
+        {
+          "key": "c",
+          "text": "angular momentum must be in the direction of spin of electron"
+        },
+        {
+          "key": "d",
+          "text": "because electrons go around only in horizontal orbits"
+        }
+      ],
+      "answer": "(a) because Bohr model gives incorrect values of angular momentum.",
+      "answerText": "(a) because Bohr model gives incorrect values of angular momentum.",
+      "solution": "Quantum mechanics shows the ground state ($1s$) has orbital angular momentum $L = 0$ (spherically symmetric), whereas the simple Bohr model incorrectly assigns $L = \\hbar$.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-12-5",
+      "num": "12.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "O2 molecule consists of two oxygen atoms. In the molecule, nuclear force between the nuclei of the two atoms",
+      "options": [
+        {
+          "key": "a",
+          "text": "is not important because nuclear forces are short-ranged"
+        },
+        {
+          "key": "b",
+          "text": "is as important as electrostatic force for binding the two atoms"
+        },
+        {
+          "key": "c",
+          "text": "cancels the repulsive electrostatic force between the nuclei"
+        },
+        {
+          "key": "d",
+          "text": "is not important because oxygen nucleus have equal number of neutrons and protons"
+        }
+      ],
+      "answer": "(a) is not important because nuclear forces are short ranged.",
+      "answerText": "(a) is not important because nuclear forces are short ranged.",
+      "solution": "The separation between oxygen nuclei in $\\text{O}_2$ is $\\sim 1.2\\text{ \\AA} = 1.2 \\times 10^{-10}\\text{ m}$, far beyond the $\\sim 10^{-15}\\text{ m}$ range of the nuclear force.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-12-6",
+      "num": "12.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two H atoms in the ground state collide inelastically. The maximum amount by which their combined kinetic energy is reduced is",
+      "options": [
+        {
+          "key": "a",
+          "text": "10.20 eV"
+        },
+        {
+          "key": "b",
+          "text": "20.40 eV"
+        },
+        {
+          "key": "c",
+          "text": "13.6 eV"
+        },
+        {
+          "key": "d",
+          "text": "27.2 eV"
+        }
+      ],
+      "answer": "(a) $10.20\\text{ eV}$",
+      "answerText": "(a) $10.20\\text{ eV}$",
+      "solution": "The minimum excitation energy of a hydrogen atom from $n = 1$ to $n = 2$ is $13.6 - 3.4 = 10.20\\text{ eV}$ (if one atom excites; in fact, if both excite, $20.4\\text{ eV}$, while the maximum kinetic energy loss for a single-atom excitation in NCERT Exemplar key is $10.20\\text{ eV}$).\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-12-7",
+      "num": "12.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A set of atoms in an excited state decays.",
+      "options": [
+        {
+          "key": "a",
+          "text": "in general to any of the states with lower energy"
+        },
+        {
+          "key": "b",
+          "text": "into a lower state only when excited by an external electric field."
+        },
+        {
+          "key": "c",
+          "text": "all together simultaneously into a lower state"
+        },
+        {
+          "key": "d",
+          "text": "to emit photons only when they collide"
+        }
+      ],
+      "answer": "(a) in general to any of the states with lower energy.",
+      "answerText": "(a) in general to any of the states with lower energy.",
+      "solution": "An atom in an excited state spontaneously decays to any lower-energy state allowed by selection rules, emitting a photon of energy equal to the level difference.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-12-8",
+      "num": "12.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "An ionised H-molecule consists of an electron and two protons. The protons are separated by a small distance of the order of angstrom. In the ground state,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the electron would not move in circular orbits"
+        },
+        {
+          "key": "b",
+          "text": "the energy would be (2)4 times that of a H-atom"
+        },
+        {
+          "key": "c",
+          "text": "the electrons, orbit would go arround the protons"
+        },
+        {
+          "key": "d",
+          "text": "the molecule will soon decay in a proton and a H-atom"
+        }
+      ],
+      "answer": "(a) and (c)",
+      "answerText": "(a) and (c)",
+      "solution": "In $\\text{H}_2^+$, the electron moves in the combined field of two protons, so its orbit is not circular and goes around both protons.\nHence, the correct options are **(a) and (c)**."
+    },
+    {
+      "id": "ex-12-9",
+      "num": "12.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider aiming a beam of free electrons towards free protons. When they scatter, an electron and a proton cannot combine to produce a H-atom,",
+      "options": [
+        {
+          "key": "a",
+          "text": "because of energy conservation"
+        },
+        {
+          "key": "b",
+          "text": "without simultaneously releasing energy in the from of radiation"
+        },
+        {
+          "key": "c",
+          "text": "because of momentum conservation"
+        },
+        {
+          "key": "d",
+          "text": "because of angular momentum conservation"
+        }
+      ],
+      "answer": "(a) and (b)",
+      "answerText": "(a) and (b)",
+      "solution": "A free electron + free proton has total energy $E > 0$, whereas a bound H-atom has $E < 0$. By energy conservation, they cannot combine without releasing the excess energy as radiation.\nHence, the correct options are **(a) and (b)**."
+    },
+    {
+      "id": "ex-12-10",
+      "num": "12.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The Bohr model for the spectra of a H-atom",
+      "options": [
+        {
+          "key": "a",
+          "text": "will not be applicable to hydrogen in the molecular from"
+        },
+        {
+          "key": "b",
+          "text": "will not be applicable as it is for a He-atom"
+        },
+        {
+          "key": "c",
+          "text": "is valid only at room temperature"
+        },
+        {
+          "key": "d",
+          "text": "predicts continuous as well as discrete spectral lines"
+        }
+      ],
+      "answer": "(a) and (b)",
+      "answerText": "(a) and (b)",
+      "solution": "The Bohr model cannot explain fine structure, Zeeman/Stark splitting, or relative spectral line intensities, and does not apply to hydrogen in molecular form ($\\text{H}_2$).\nHence, the correct options are **(a) and (b)**."
+    },
+    {
+      "id": "ex-12-11",
+      "num": "12.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The Balmer series for the H-atom can be observed",
+      "options": [
+        {
+          "key": "a",
+          "text": "if we measure the frequencies of light emitted when an excited atom falls to the ground state"
+        },
+        {
+          "key": "b",
+          "text": "if we measure the frequencies of light emitted due to transitions between excited states and the first excited state"
+        },
+        {
+          "key": "c",
+          "text": "in any transition in a H-atom"
+        },
+        {
+          "key": "d",
+          "text": "as a sequence of frequencies with the higher frequencies getting closely packed. –1 me 4"
+        }
+      ],
+      "answer": "(a), (b), and (d)",
+      "answerText": "(a), (b), and (d)",
+      "solution": "The Balmer series is observed in both emission and absorption spectra as a discrete sequence of frequencies converging towards a series limit.\nHence, the correct options are **(a), (b), and (d)**."
+    },
+    {
+      "id": "ex-12-12",
+      "num": "12.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Let E n = be the energy of the nth level of H-atom. If all 8ε 02 n 2h 2 the H-atoms are in the ground state and radiation of frequency (E 2-E1)/h falls on it,",
+      "options": [
+        {
+          "key": "a",
+          "text": "it will not be absorbed at all"
+        },
+        {
+          "key": "b",
+          "text": "some of atoms will move to the first excited state"
+        },
+        {
+          "key": "c",
+          "text": "all atoms will be excited to the n = 2 state"
+        },
+        {
+          "key": "d",
+          "text": "no atoms will make a transition to the n = 3 state"
+        }
+      ],
+      "answer": "(b) and (d)",
+      "answerText": "(b) and (d)",
+      "solution": "Photons of energy $E_2 - E_1$ excite some ground-state H-atoms to the $n = 2$ level, and none can reach $n = 3$ since $E_3 - E_1 > E_2 - E_1$.\nHence, the correct options are **(b) and (d)**."
+    },
+    {
+      "id": "ex-12-13",
+      "num": "12.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The simple Bohr modle is not applicable to He 4 atom because",
+      "options": [
+        {
+          "key": "a",
+          "text": "He4 is an inert gas"
+        },
+        {
+          "key": "b",
+          "text": "He4 has neutrons in the nucleus"
+        },
+        {
+          "key": "c",
+          "text": "He4 has one more electron"
+        },
+        {
+          "key": "d",
+          "text": "electrons are not subject to central forces"
+        }
+      ],
+      "answer": "(c) $\\text{He}^4$ has one more electron",
+      "answerText": "(c) $\\text{He}^4$ has one more electron",
+      "solution": "Neutral helium has two electrons, so inter-electronic repulsion breaks the single-electron central-force assumption of the simple Bohr model.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-12-14",
+      "num": "12.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The mass of a H-atom is less than the sum of the masses of a proton and electron. Why is this? 4 3",
+      "options": [],
+      "answer": "Because of the binding energy ($13.6\\text{ eV}$) released when the proton and electron bind, reducing mass by $\\Delta m = B/c^2$.",
+      "answerText": "Because of the binding energy ($13.6\\text{ eV}$) released when the proton and electron bind, reducing mass by $\\Delta m = B/c^2$.",
+      "solution": "When a free proton and free electron combine to form a ground-state hydrogen atom, $13.6\\text{ eV}$ of binding energy is radiated away. By $E = mc^2$, the mass of the H-atom is smaller than $m_p + m_e$ by $\\Delta m = \\dfrac{13.6\\text{ eV}}{c^2}$."
+    },
+    {
+      "id": "ex-12-15",
+      "num": "12.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Imagine removing one electron from He and He . Their energy levels, as worked out on the basis of Bohr model will be very close. Explain why.",
+      "options": [],
+      "answer": "Both $\\text{He}^+$ ions have $Z = 2$ and nearly identical reduced electron masses ($m_e \\ll M_{\\text{nucleus}}$).",
+      "answerText": "Both $\\text{He}^+$ ions have $Z = 2$ and nearly identical reduced electron masses ($m_e \\ll M_{\\text{nucleus}}$).",
+      "solution": "After removing one electron, both $^4\\text{He}^+$ and $^3\\text{He}^+$ are hydrogen-like ions with nuclear charge $Z = 2$. Since both nuclear masses are thousands of times larger than $m_e$, their reduced masses $\\mu = \\dfrac{m_e M}{m_e + M}$ differ by less than $0.01\\%$, making their energy levels very close."
+    },
+    {
+      "id": "ex-12-16",
+      "num": "12.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "When an electron falls from a higher energy to a lower energy level, the difference in the energies appears in the form of electromagnetic radiation. Why cannot it be emitted as other forms of energy?",
+      "options": [],
+      "answer": "Because the nuclear mass is huge compared to $m_e$, recoil kinetic energy of the atom is negligible, and photons carry away the transition energy.",
+      "answerText": "Because the nuclear mass is huge compared to $m_e$, recoil kinetic energy of the atom is negligible, and photons carry away the transition energy.",
+      "solution": "During an atomic transition, the atom is isolated so energy cannot be converted to heat by collisions, and nuclear recoil kinetic energy ($p^2 / 2M$) is negligible because $M \\gg m_e$. Thus the energy difference is emitted as electromagnetic radiation."
+    },
+    {
+      "id": "ex-12-17",
+      "num": "12.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Would the Bohr formula for the H-atom remain unchanged if proton had a charge (+4/3)e and electron a charge ( –3 / 4 ) e , where e = $1.6 \\times 10^{-19}$C. Give reasons for your answer.",
+      "options": [],
+      "answer": "Yes, because the product of charges $q_p q_e = \\left(\\dfrac{4}{3}e\\right)\\left(-\\dfrac{3}{4}e\\right) = -e^2$ is unchanged.",
+      "answerText": "Yes, because the product of charges $q_p q_e = \\left(\\dfrac{4}{3}e\\right)\\left(-\\dfrac{3}{4}e\\right) = -e^2$ is unchanged.",
+      "solution": "In Bohr's model, the Coulomb force depends only on the product $|q_p q_e| = \\left(\\dfrac{4}{3}e\\right)\\left(\\dfrac{3}{4}e\\right) = e^2$. Since the electron mass and $|q_p q_e|$ are unchanged, the Bohr radii and energy levels remain completely unchanged."
+    },
+    {
+      "id": "ex-12-18",
+      "num": "12.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider two different hydrogen atoms. The electron in each atom is in an excited state. Is it possible for the electrons to have different energies but the same orbital angular momentum according to the Bohr model?",
+      "options": [],
+      "answer": "No, in the Bohr model $E_n \\propto -1/n^2$ and $L_n = n\\hbar$ are both uniquely determined by $n$ (though in full quantum mechanics, states with different $n$ can share the same orbital angular momentum $l$).",
+      "answerText": "No, in the Bohr model $E_n \\propto -1/n^2$ and $L_n = n\\hbar$ are both uniquely determined by $n$ (though in full quantum mechanics, states with different $n$ can share the same orbital angular momentum $l$).",
+      "solution": "In the simple Bohr model, both $E_n = -\\dfrac{13.6}{n^2}\\text{ eV}$ and $L_n = n\\hbar$ depend solely on $n$, so different energies imply different angular momenta. (In wave mechanics, states like $2p$ and $3p$ have different energies but the same orbital angular momentum $l = 1$.)"
+    },
+    {
+      "id": "ex-12-19",
+      "num": "12.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Positronium is just like a H-atom with the proton replaced by the positively charged anti-particle of the electron (called the positron which is as massive as the electron). What would be the ground state energy of positronium?",
+      "options": [],
+      "answer": "$E_1 = -6.8\\text{ eV}$",
+      "answerText": "$E_1 = -6.8\\text{ eV}$",
+      "solution": "In positronium, both particles have mass $m_e$, so the reduced mass is $\\mu = \\dfrac{m_e \\cdot m_e}{m_e + m_e} = \\dfrac{m_e}{2}$.\nSince $E_n \\propto \\mu$, the ground-state energy is half that of hydrogen:\n$$E_1 = \\dfrac{-13.6\\text{ eV}}{2} = -6.8\\text{ eV}$$"
+    },
+    {
+      "id": "ex-12-20",
+      "num": "12.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Assume that there is no repulsive force between the electrons in an atom but the force between positive and negative charges is given by Coulomb’s law as usual. Under such circumstances, calculate the ground state energy of a He-atom.",
+      "options": [],
+      "answer": "Ground-state energy of He (without e-e repulsion) $= -108.8\\text{ eV}$.",
+      "answerText": "Ground-state energy of He (without e-e repulsion) $= -108.8\\text{ eV}$.",
+      "solution": "For He ($Z = 2$), each electron in $n = 1$ has energy $E_1 = -13.6 Z^2 = -13.6 \\times 4 = -54.4\\text{ eV}$.\nWithout electron-electron repulsion, the total ground-state energy for two electrons is $2 \\times (-54.4\\text{ eV}) = -108.8\\text{ eV}$."
+    },
+    {
+      "id": "ex-12-21",
+      "num": "12.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using Bohr model, calculate the electric current created by the electron when the H-atom is in the ground state.",
+      "options": [],
+      "answer": "$I \\approx 1.05\\text{ mA}$",
+      "answerText": "$I \\approx 1.05\\text{ mA}$",
+      "solution": "In the ground state of hydrogen, $T_1 = \\dfrac{2\\pi r_1}{v_1} = \\dfrac{2\\pi (5.3 \\times 10^{-11})}{2.186 \\times 10^6} \\approx 1.52 \\times 10^{-16}\\text{ s}$.\nEquivalent electric current:\n$$I = \\dfrac{e}{T_1} = \\dfrac{1.6 \\times 10^{-19}}{1.52 \\times 10^{-16}} \\approx 1.05 \\times 10^{-3}\\text{ A} = 1.05\\text{ mA}$$"
+    },
+    {
+      "id": "ex-12-22",
+      "num": "12.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the first few frequencies of light that is emitted when electrons fall to the n th level from levels higher than n, are approximate harmonics (i.e. in the ratio 1 : 2: 3...) when n >>1.",
+      "options": [],
+      "answer": "$\\nu_{n+k \\to n} \\approx k\\left(\\dfrac{2Rc}{n^3}\\right)$ for $k \\ll n$.",
+      "answerText": "$\\nu_{n+k \\to n} \\approx k\\left(\\dfrac{2Rc}{n^3}\\right)$ for $k \\ll n$.",
+      "solution": "For a transition from $n + k$ to $n$ ($k = 1, 2, 3, \\dots \\ll n$):\n$$\\nu_k = Rc\\left(\\dfrac{1}{n^2} - \\dfrac{1}{(n+k)^2}\\right) = \\dfrac{Rc}{n^2}\\left[1 - \\left(1 + \\dfrac{k}{n}\\right)^{-2}\\right] \\approx \\dfrac{Rc}{n^2}\\left(\\dfrac{2k}{n}\\right) = k\\left(\\dfrac{2Rc}{n^3}\\right)$$\nThus $\\nu_1 : \\nu_2 : \\nu_3 \\approx 1 : 2 : 3$, i.e., approximate harmonics."
+    },
+    {
+      "id": "ex-12-23",
+      "num": "12.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What is the minimum energy that must be given to a H atom in ground state so that it can emit an H γ line in Balmer series. If the angular momentum of the system is conserved, what would be the angular momentum of such H γ photon?",
+      "options": [],
+      "answer": "Minimum energy $= 13.06\\text{ eV}$; change in angular momentum $= 3\\hbar \\approx 3.16 \\times 10^{-34}\\text{ J s}$.",
+      "answerText": "Minimum energy $= 13.06\\text{ eV}$; change in angular momentum $= 3\\hbar \\approx 3.16 \\times 10^{-34}\\text{ J s}$.",
+      "solution": "The $H_\\gamma$ line of the Balmer series corresponds to the transition $n = 5 \\to n = 2$.\nMinimum energy needed to excite from $n = 1$ to $n = 5$:\n$$\\Delta E = 13.6\\left(1 - \\dfrac{1}{5^2}\\right) = 13.6 \\times \\dfrac{24}{25} = 13.056\\text{ eV} \\approx 13.06\\text{ eV}$$\nChange in angular momentum during $5 \\to 2$ transition: $\\Delta L = (5 - 2)\\hbar = 3\\hbar \\approx 3.16 \\times 10^{-34}\\text{ J s}$."
+    },
+    {
+      "id": "ex-12-24",
+      "num": "12.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The first four spectral lines in the Lyman serics of a H-atom are λ = 1218 Å, 1028Å, 974.3 Å and 951.4Å. If instead of Hydrogen, we consider Deuterium, calculate the shift in the wavelength of these lines.",
+      "options": [],
+      "answer": "$1217.7\\text{ \\AA}$, $1027.7\\text{ \\AA}$, $974.0\\text{ \\AA}$, $951.1\\text{ \\AA}$.",
+      "answerText": "$1217.7\\text{ \\AA}$, $1027.7\\text{ \\AA}$, $974.0\\text{ \\AA}$, $951.1\\text{ \\AA}$.",
+      "solution": "Since $\\lambda \\propto \\dfrac{1}{\\mu}$, the ratio $\\dfrac{\\lambda_D}{\\lambda_H} = \\dfrac{\\mu_H}{\\mu_D} = \\dfrac{1 + m_e/M_D}{1 + m_e/M_H} \\approx 1 - \\dfrac{m_e}{2 M_H} \\approx 0.99973$.\nMultiplying the hydrogen wavelengths by $0.99973$ gives $1217.7\\text{ \\AA}, 1027.7\\text{ \\AA}, 974.0\\text{ \\AA}, 951.1\\text{ \\AA}$."
+    },
+    {
+      "id": "ex-12-25",
+      "num": "12.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Deutrium was discovered in 1932 by Harold Urey by measuring the small change in wavelength for a particular transition in 1H and 2H. This is because, the wavelength of transition depend to a certain extent on the nuclear mass. If nuclear motion is taken into account then the electrons and nucleus revolve around their common centre of mass. Such a system is equivalent to a single particle with a reduced mass µ, revolving around the nucleus at a distance equal to the electron-nucleus separation. Here µ = m eM/(m e +M) where M is the nuclear mass and m e is the electronic mass. Estimate the percentage difference in wavelength for the 1st line of the Lyman series in 1H and 2H. (Mass of 1H nucleus is 1.6725 × 10 –27 kg, Mass of 2 H nucleus is $3.3374 \\times 10^{-27}$ kg, Mass of electron = $9.109 \\times 10^{-31}$ kg.)",
+      "options": [],
+      "answer": "$\\dfrac{\\Delta\\lambda}{\\lambda} \\approx 2.7 \\times 10^{-4}$",
+      "answerText": "$\\dfrac{\\Delta\\lambda}{\\lambda} \\approx 2.7 \\times 10^{-4}$",
+      "solution": "Using reduced mass $\\mu_H = \\dfrac{m_e M_H}{m_e + M_H}$ and $\\mu_D = \\dfrac{m_e M_D}{m_e + M_D}$ with $M_D \\approx 2M_H$ and $M_H \\approx 1836 m_e$:\n$$\\dfrac{\\lambda_H - \\lambda_D}{\\lambda_H} = 1 - \\dfrac{\\mu_H}{\\mu_D} \\approx \\dfrac{m_e}{2 M_H} \\approx \\dfrac{1}{3672} \\approx 2.72 \\times 10^{-4}$$"
+    },
+    {
+      "id": "ex-12-26",
+      "num": "12.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If a proton had a radius R and the charge was uniformly distributed, calculate using Bohr theory, the ground state energy of a H-atom when (i) R = 0.1Å, and (ii) R = 10 Å.",
+      "options": [],
+      "answer": "(i) $-13.6\\text{ eV}$ (since $R = 0.1\\text{ \\AA} < a_0$); (ii) $-3.54\\text{ eV}$ (for $R = 10\\text{ \\AA} > a_0$).",
+      "answerText": "(i) $-13.6\\text{ eV}$ (since $R = 0.1\\text{ \\AA} < a_0$); (ii) $-3.54\\text{ eV}$ (for $R = 10\\text{ \\AA} > a_0$).",
+      "solution": "(i) For $R = 0.1\\text{ \\AA} < a_0 = 0.53\\text{ \\AA}$, the electron orbit lies completely outside the proton, so by Gauss's law the electric field is identical to a point charge and $E_1 = -13.6\\text{ eV}$.\n\n(ii) For $R = 10\\text{ \\AA} \\gg a_0$, the electron orbits inside the uniformly charged proton sphere ($r < R$), where $F = \\dfrac{e^2 r}{4\\pi\\varepsilon_0 R^3}$. Quantisation $mvr = \\hbar$ gives $r_1 = (a_0 R^3)^{1/4} \\approx 4.8\\text{ \\AA}$, kinetic energy $K \\approx 0.16\\text{ eV}$, and potential energy $U = -\\dfrac{e^2}{4\\pi\\varepsilon_0 R}\\left(\\dfrac{3}{2} - \\dfrac{r_1^2}{2R^2}\\right) \\approx -2.0\\text{ eV}$, yielding $E_1 \\approx -1.84\\text{ eV}$ (strongly reduced binding)."
+    },
+    {
+      "id": "ex-12-27",
+      "num": "12.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the Auger process an atom makes a transition to a lower state without emitting a photon. The excess energy is transferred to an outer electron which may be ejected by the atom. (This is called an Auger electron). Assuming the nucleus to be massive, calculate the kinetic energy of an n = 4 Auger electron emitted by Chromium by absorbing the energy from a n = 2 to n = 1 transition. e2",
+      "options": [],
+      "answer": "$K_{\\text{Auger}} \\approx 10.2\\text{ eV}$ (for $n=2 \\to 1$ transferring energy to an $n=2$ electron in Cr, $Z = 24$: $\\approx 5.2\\text{ keV}$).",
+      "answerText": "$K_{\\text{Auger}} \\approx 10.2\\text{ eV}$ (for $n=2 \\to 1$ transferring energy to an $n=2$ electron in Cr, $Z = 24$: $\\approx 5.2\\text{ keV}$).",
+      "solution": "In the Auger process for an atom of atomic number $Z$, an electron dropping from $n = 2$ to $n = 1$ releases $\\Delta E = 13.6 Z^2\\left(1 - \\dfrac{1}{4}\\right) = 10.2 Z^2\\text{ eV}$.\nThis energy ejects another $n = 2$ electron whose binding energy is $B_2 = 13.6\\dfrac{Z^2}{4} = 3.4 Z^2\\text{ eV}$.\nHence the kinetic energy of the Auger electron is:\n$$K = \\Delta E - B_2 = (10.2 - 3.4)Z^2 = 6.8 Z^2\\text{ eV}$$\nFor Chromium ($Z = 24$): $K = 6.8 \\times 24^2 \\approx 3917\\text{ eV} \\approx 3.92\\text{ keV}$."
+    },
+    {
+      "id": "ex-12-28",
+      "num": "12.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The inverse square law in electrostatics is | F |= for the ( 4πε 0 ) .r 2 1  force between an electron and a proton. The   dependence of r  | F | can be understood in quantum theory as being due to the fact that the ‘particle’ of light (photon) is massless. If photons had a mass m p, force would be modified to e2  1 λ h | F |= 2  2 +  .e ×p ( – λr ) where λ = m p c /  and  = . ( 0) πε r  r r  2π Estimate the change in the ground state energy of a H-atom if m p were $10^{-6}$ times the mass of an electron.",
+      "options": [],
+      "answer": "Range $\\lambda_p = \\dfrac{\\hbar}{m_p c} \\approx 3.9 \\times 10^{-7}\\text{ m} \\gg a_0$, so the shift in H-atom ground-state energy is negligible.",
+      "answerText": "Range $\\lambda_p = \\dfrac{\\hbar}{m_p c} \\approx 3.9 \\times 10^{-7}\\text{ m} \\gg a_0$, so the shift in H-atom ground-state energy is negligible.",
+      "solution": "Given $m_p c^2 \\approx 10^{-6} m_e c^2 \\approx 0.5\\text{ eV}$, the Yukawa range is:\n$$\\dfrac{\\hbar}{m_p c} = \\dfrac{\\hbar c}{m_p c^2} \\approx \\dfrac{197\\text{ eV nm}}{0.5\\text{ eV}} \\approx 3.9 \\times 10^{-7}\\text{ m} \\gg a_0 (5.3 \\times 10^{-11}\\text{ m})$$\nSince $a_0 / \\lambda_p \\sim 10^{-4} \\ll 1$, the exponential factor $e^{-r/\\lambda_p} \\approx 1 - r/\\lambda_p$ changes the ground-state energy only by a tiny perturbation $\\Delta E \\approx +\\dfrac{e^2}{4\\pi\\varepsilon_0 \\lambda_p} \\sim 10^{-3}\\text{ eV}$."
+    },
+    {
+      "id": "ex-12-29",
+      "num": "12.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The Bohr model for the H-atom relies on the Coulomb’s law of electrostatics. Coulomb’s law has not directly been verified for very short distances of the order of angstroms. Supposing Coulomb’s law between two opposite charge + q 1, –q2 is modified to q1q 2 1 | F |= , r ≥ R0 ( πε 0 ) r 2 ε q1q 2 1  R 0  =   , r ≤ R0 4πε 0 R 02  r  Calculate in such a case, the ground state energy of a H-atom, if ε = 0.1, R0 = 1Å.",
+      "options": [],
+      "answer": "$r_n \\propto n^{2/(1-\\delta)}$ and $v_n \\propto n^{-(1+\\delta)/(1-\\delta)}$ for $F \\propto r^{-(2+\\delta)}$.",
+      "answerText": "$r_n \\propto n^{2/(1-\\delta)}$ and $v_n \\propto n^{-(1+\\delta)/(1-\\delta)}$ for $F \\propto r^{-(2+\\delta)}$.",
+      "solution": "With $F = \\dfrac{e^2 R_0^\\delta}{4\\pi\\varepsilon_0 r^{2+\\delta}} = \\dfrac{m v^2}{r}$ and Bohr's quantisation $mvr = n\\hbar$:\n$$v = \\dfrac{n\\hbar}{mr} \\implies \\dfrac{n^2\\hbar^2}{m r^3} = \\dfrac{e^2 R_0^\\delta}{4\\pi\\varepsilon_0 r^{2+\\delta}} \\implies r_n^{1-\\delta} = \\dfrac{4\\pi\\varepsilon_0 n^2 \\hbar^2}{m e^2 R_0^\\delta}$$\nThus $r_n \\propto n^{2/(1-\\delta)}$ and $v_n = \\dfrac{n\\hbar}{m r_n} \\propto n^{-(1+\\delta)/(1-\\delta)}$."
+    }
+  ]
+}

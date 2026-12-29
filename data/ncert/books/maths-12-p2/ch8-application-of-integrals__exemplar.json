@@ -1,0 +1,632 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch8-application-of-integrals",
+  "chapterTitle": "Application of Integrals",
+  "section": "exemplar",
+  "count": 34,
+  "questions": [
+    {
+      "id": "ex-8-1",
+      "num": "8.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the region bounded by the curves y2 = 9x, y = 3x.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$ sq. units",
+      "answerText": "$\\dfrac{1}{2}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{1}{2}$ sq. units\n\nSolving $y^2 = 9x$ and $y = 3x$ gives $9x^2 = 9x \\Rightarrow x = 0, 1$. On $[0, 1]$, $3\\sqrt{x} \\ge 3x$.\n\nRequired area $= \\displaystyle\\int_0^1 (3\\sqrt{x} - 3x)\\,dx = \\left[2x^{3/2} - \\dfrac{3x^2}{2}\\right]_0^1 = 2 - \\dfrac{3}{2} = \\dfrac{1}{2}$ sq. units."
+    },
+    {
+      "id": "ex-8-2",
+      "num": "8.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the region bounded by the parabola y2 = 2px, x2 = 2py.",
+      "options": [],
+      "answer": "$\\dfrac{4}{3}p^2$ sq. units",
+      "answerText": "$\\dfrac{4}{3}p^2$ sq. units",
+      "solution": "**Answer:** $\\dfrac{4}{3}p^2$ sq. units\n\nSubstituting $y = \\dfrac{x^2}{2p}$ into $y^2 = 2px$ gives $x^4 = 8p^3x \\Rightarrow x = 0, 2p$.\n\nRequired area $= \\displaystyle\\int_0^{2p} \\left(\\sqrt{2px} - \\dfrac{x^2}{2p}\\right)dx = \\left[\\dfrac{2\\sqrt{2p}}{3}x^{3/2} - \\dfrac{x^3}{6p}\\right]_0^{2p} = \\dfrac{8}{3}p^2 - \\dfrac{4}{3}p^2 = \\dfrac{4}{3}p^2$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjIwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwYXRoIGQ9Ik0gNjUuMCwxNzUuMCBMIDY3LjYsMTU2LjkgTCA3MC4xLDE0OS40IEwgNzIuNywxNDMuNiBMIDc1LjIsMTM4LjggTCA3Ny44LDEzNC41IEwgODAuNCwxMzAuNyBMIDgyLjksMTI3LjEgTCA4NS41LDEyMy44IEwgODguMCwxMjAuNyBMIDkwLjYsMTE3LjggTCA5My4yLDExNS4wIEwgOTUuNywxMTIuMyBMIDk4LjMsMTA5LjcgTCAxMDAuOCwxMDcuMyBMIDEwMy40LDEwNC45IEwgMTA2LjAsMTAyLjYgTCAxMDguNSwxMDAuNCBMIDExMS4xLDk4LjIgTCAxMTMuNiw5Ni4xIEwgMTE2LjIsOTQuMCBMIDExOC44LDkyLjAgTCAxMjEuMyw5MC4xIEwgMTIzLjksODguMiBMIDEyNi40LDg2LjMgTCAxMjkuMCw4NC41IEwgMTMxLjYsODIuNyBMIDEzNC4xLDgwLjkgTCAxMzYuNyw3OS4yIEwgMTM5LjIsNzcuNSBMIDE0MS44LDc1LjkgTCAxNDQuNCw3NC4yIEwgMTQ2LjksNzIuNiBMIDE0OS41LDcxLjAgTCAxNTIuMCw2OS40IEwgMTU0LjYsNjcuOSBMIDE1Ny4yLDY2LjQgTCAxNTkuNyw2NC45IEwgMTYyLjMsNjMuNCBMIDE2NC44LDYyLjAgTCAxNjcuNCw2MC41IEwgMTcwLjAsNTkuMSBMIDE3Mi41LDU3LjcgTCAxNzUuMSw1Ni4zIEwgMTc3LjYsNTQuOSBMIDE4MC4yLDUzLjYgTCAxODIuOCw1Mi4yIEwgMTg1LjMsNTAuOSBMIDE4Ny45LDQ5LjYgTCAxOTAuNCw0OC4zIEwgMTkzLjAsNDcuMCBMIDE5My4wLDQ3LjAgTCAxOTAuNCw1Mi4xIEwgMTg3LjksNTcuMCBMIDE4NS4zLDYxLjkgTCAxODIuOCw2Ni43IEwgMTgwLjIsNzEuMyBMIDE3Ny42LDc1LjkgTCAxNzUuMSw4MC4zIEwgMTcyLjUsODQuNyBMIDE3MC4wLDg4LjkgTCAxNjcuNCw5My4xIEwgMTY0LjgsOTcuMSBMIDE2Mi4zLDEwMS4xIEwgMTU5LjcsMTA0LjkgTCAxNTcuMiwxMDguNiBMIDE1NC42LDExMi4zIEwgMTUyLjAsMTE1LjggTCAxNDkuNSwxMTkuMiBMIDE0Ni45LDEyMi42IEwgMTQ0LjQsMTI1LjggTCAxNDEuOCwxMjguOSBMIDEzOS4yLDEzMS45IEwgMTM2LjcsMTM0LjkgTCAxMzQuMSwxMzcuNyBMIDEzMS42LDE0MC40IEwgMTI5LjAsMTQzLjAgTCAxMjYuNCwxNDUuNSBMIDEyMy45LDE0Ny45IEwgMTIxLjMsMTUwLjIgTCAxMTguOCwxNTIuNCBMIDExNi4yLDE1NC41IEwgMTEzLjYsMTU2LjUgTCAxMTEuMSwxNTguNCBMIDEwOC41LDE2MC4yIEwgMTA2LjAsMTYxLjkgTCAxMDMuNCwxNjMuNSBMIDEwMC44LDE2NS4wIEwgOTguMywxNjYuMyBMIDk1LjcsMTY3LjYgTCA5My4yLDE2OC44IEwgOTAuNiwxNjkuOSBMIDg4LjAsMTcwLjkgTCA4NS41LDE3MS43IEwgODIuOSwxNzIuNSBMIDgwLjQsMTczLjIgTCA3Ny44LDE3My43IEwgNzUuMiwxNzQuMiBMIDcyLjcsMTc0LjUgTCA3MC4xLDE3NC44IEwgNjcuNiwxNzQuOSBMIDY1LjAsMTc1LjAgWiIgZmlsbD0iIzBkOTQ4OCIgZmlsbC1vcGFjaXR5PSIwLjI1Ii8+PHBhdGggZD0iTSA2NS4wLDE3NS4wIEwgNjcuNiwxNTYuOSBMIDcwLjEsMTQ5LjQgTCA3Mi43LDE0My42IEwgNzUuMiwxMzguOCBMIDc3LjgsMTM0LjUgTCA4MC40LDEzMC43IEwgODIuOSwxMjcuMSBMIDg1LjUsMTIzLjggTCA4OC4wLDEyMC43IEwgOTAuNiwxMTcuOCBMIDkzLjIsMTE1LjAgTCA5NS43LDExMi4zIEwgOTguMywxMDkuNyBMIDEwMC44LDEwNy4zIEwgMTAzLjQsMTA0LjkgTCAxMDYuMCwxMDIuNiBMIDEwOC41LDEwMC40IEwgMTExLjEsOTguMiBMIDExMy42LDk2LjEgTCAxMTYuMiw5NC4wIEwgMTE4LjgsOTIuMCBMIDEyMS4zLDkwLjEgTCAxMjMuOSw4OC4yIEwgMTI2LjQsODYuMyBMIDEyOS4wLDg0LjUgTCAxMzEuNiw4Mi43IEwgMTM0LjEsODAuOSBMIDEzNi43LDc5LjIgTCAxMzkuMiw3Ny41IEwgMTQxLjgsNzUuOSBMIDE0NC40LDc0LjIgTCAxNDYuOSw3Mi42IEwgMTQ5LjUsNzEuMCBMIDE1Mi4wLDY5LjQgTCAxNTQuNiw2Ny45IEwgMTU3LjIsNjYuNCBMIDE1OS43LDY0LjkgTCAxNjIuMyw2My40IEwgMTY0LjgsNjIuMCBMIDE2Ny40LDYwLjUgTCAxNzAuMCw1OS4xIEwgMTcyLjUsNTcuNyBMIDE3NS4xLDU2LjMgTCAxNzcuNiw1NC45IEwgMTgwLjIsNTMuNiBMIDE4Mi44LDUyLjIgTCAxODUuMyw1MC45IEwgMTg3LjksNDkuNiBMIDE5MC40LDQ4LjMgTCAxOTMuMCw0Ny4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHBhdGggZD0iTSA2NS4wLDE3NS4wIEwgNjcuNiwxNzQuOSBMIDcwLjEsMTc0LjggTCA3Mi43LDE3NC41IEwgNzUuMiwxNzQuMiBMIDc3LjgsMTczLjcgTCA4MC40LDE3My4yIEwgODIuOSwxNzIuNSBMIDg1LjUsMTcxLjcgTCA4OC4wLDE3MC45IEwgOTAuNiwxNjkuOSBMIDkzLjIsMTY4LjggTCA5NS43LDE2Ny42IEwgOTguMywxNjYuMyBMIDEwMC44LDE2NS4wIEwgMTAzLjQsMTYzLjUgTCAxMDYuMCwxNjEuOSBMIDEwOC41LDE2MC4yIEwgMTExLjEsMTU4LjQgTCAxMTMuNiwxNTYuNSBMIDExNi4yLDE1NC41IEwgMTE4LjgsMTUyLjQgTCAxMjEuMywxNTAuMiBMIDEyMy45LDE0Ny45IEwgMTI2LjQsMTQ1LjUgTCAxMjkuMCwxNDMuMCBMIDEzMS42LDE0MC40IEwgMTM0LjEsMTM3LjcgTCAxMzYuNywxMzQuOSBMIDEzOS4yLDEzMS45IEwgMTQxLjgsMTI4LjkgTCAxNDQuNCwxMjUuOCBMIDE0Ni45LDEyMi42IEwgMTQ5LjUsMTE5LjIgTCAxNTIuMCwxMTUuOCBMIDE1NC42LDExMi4zIEwgMTU3LjIsMTA4LjYgTCAxNTkuNywxMDQuOSBMIDE2Mi4zLDEwMS4xIEwgMTY0LjgsOTcuMSBMIDE2Ny40LDkzLjEgTCAxNzAuMCw4OC45IEwgMTcyLjUsODQuNyBMIDE3NS4xLDgwLjMgTCAxNzcuNiw3NS45IEwgMTgwLjIsNzEuMyBMIDE4Mi44LDY2LjcgTCAxODUuMyw2MS45IEwgMTg3LjksNTcuMCBMIDE5MC40LDUyLjEgTCAxOTMuMCw0Ny4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9IjI0IiB5MT0iMTc1IiB4Mj0iMjc2IiB5Mj0iMTc1IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iNjUiIHkxPSIyMDAiIHgyPSI2NSIgeTI9IjIwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIyODAiIHk9IjE3OSIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij54PC90ZXh0Pjx0ZXh0IHg9IjYxIiB5PSIxNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55PC90ZXh0Pjx0ZXh0IHg9IjU1IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPk88L3RleHQ+PGNpcmNsZSBjeD0iMTkzIiBjeT0iNDciIHI9IjMuOCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjIwMSIgeT0iNTEiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNlMTFkNDgiPigycCwgMnApPC90ZXh0Pjx0ZXh0IHg9IjE1MC4wIiB5PSIxOCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGFyYWJvbGFzIHnCsiA9IDJweCBhbmQgeMKyID0gMnB5PC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Region enclosed between y² = 2px and x² = 2py"
+    },
+    {
+      "id": "ex-8-3",
+      "num": "8.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the region bounded by the curve y = x3 and y = x + 6 and x = 0.",
+      "options": [],
+      "answer": "$10$ sq. units",
+      "answerText": "$10$ sq. units",
+      "solution": "**Answer:** $10$ sq. units\n\nSetting $x^3 = x + 6$ gives $(x - 2)(x^2 + 2x + 3) = 0 \\Rightarrow x = 2$ (only real root). On $[0, 2]$, $x + 6 \\ge x^3$.\n\nRequired area $= \\displaystyle\\int_0^2 (x + 6 - x^3)\\,dx = \\left[\\dfrac{x^2}{2} + 6x - \\dfrac{x^4}{4}\\right]_0^2 = 2 + 12 - 4 = 10$ sq. units."
+    },
+    {
+      "id": "ex-8-4",
+      "num": "8.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the region bounded by the curve y2 = 4x, x2 = 4y.",
+      "options": [],
+      "answer": "$\\dfrac{16}{3}$ sq. units",
+      "answerText": "$\\dfrac{16}{3}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{16}{3}$ sq. units\n\nSolving $y^2 = 4x$ and $x^2 = 4y$ gives $x^4 = 64x \\Rightarrow x = 0, 4$.\n\nRequired area $= \\displaystyle\\int_0^4 \\left(2\\sqrt{x} - \\dfrac{x^2}{4}\\right)dx = \\left[\\dfrac{4}{3}x^{3/2} - \\dfrac{x^3}{12}\\right]_0^4 = \\dfrac{32}{3} - \\dfrac{16}{3} = \\dfrac{16}{3}$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjIwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwYXRoIGQ9Ik0gNjUuMCwxNzUuMCBMIDY3LjYsMTU2LjkgTCA3MC4xLDE0OS40IEwgNzIuNywxNDMuNiBMIDc1LjIsMTM4LjggTCA3Ny44LDEzNC41IEwgODAuNCwxMzAuNyBMIDgyLjksMTI3LjEgTCA4NS41LDEyMy44IEwgODguMCwxMjAuNyBMIDkwLjYsMTE3LjggTCA5My4yLDExNS4wIEwgOTUuNywxMTIuMyBMIDk4LjMsMTA5LjcgTCAxMDAuOCwxMDcuMyBMIDEwMy40LDEwNC45IEwgMTA2LjAsMTAyLjYgTCAxMDguNSwxMDAuNCBMIDExMS4xLDk4LjIgTCAxMTMuNiw5Ni4xIEwgMTE2LjIsOTQuMCBMIDExOC44LDkyLjAgTCAxMjEuMyw5MC4xIEwgMTIzLjksODguMiBMIDEyNi40LDg2LjMgTCAxMjkuMCw4NC41IEwgMTMxLjYsODIuNyBMIDEzNC4xLDgwLjkgTCAxMzYuNyw3OS4yIEwgMTM5LjIsNzcuNSBMIDE0MS44LDc1LjkgTCAxNDQuNCw3NC4yIEwgMTQ2LjksNzIuNiBMIDE0OS41LDcxLjAgTCAxNTIuMCw2OS40IEwgMTU0LjYsNjcuOSBMIDE1Ny4yLDY2LjQgTCAxNTkuNyw2NC45IEwgMTYyLjMsNjMuNCBMIDE2NC44LDYyLjAgTCAxNjcuNCw2MC41IEwgMTcwLjAsNTkuMSBMIDE3Mi41LDU3LjcgTCAxNzUuMSw1Ni4zIEwgMTc3LjYsNTQuOSBMIDE4MC4yLDUzLjYgTCAxODIuOCw1Mi4yIEwgMTg1LjMsNTAuOSBMIDE4Ny45LDQ5LjYgTCAxOTAuNCw0OC4zIEwgMTkzLjAsNDcuMCBMIDE5My4wLDQ3LjAgTCAxOTAuNCw1Mi4xIEwgMTg3LjksNTcuMCBMIDE4NS4zLDYxLjkgTCAxODIuOCw2Ni43IEwgMTgwLjIsNzEuMyBMIDE3Ny42LDc1LjkgTCAxNzUuMSw4MC4zIEwgMTcyLjUsODQuNyBMIDE3MC4wLDg4LjkgTCAxNjcuNCw5My4xIEwgMTY0LjgsOTcuMSBMIDE2Mi4zLDEwMS4xIEwgMTU5LjcsMTA0LjkgTCAxNTcuMiwxMDguNiBMIDE1NC42LDExMi4zIEwgMTUyLjAsMTE1LjggTCAxNDkuNSwxMTkuMiBMIDE0Ni45LDEyMi42IEwgMTQ0LjQsMTI1LjggTCAxNDEuOCwxMjguOSBMIDEzOS4yLDEzMS45IEwgMTM2LjcsMTM0LjkgTCAxMzQuMSwxMzcuNyBMIDEzMS42LDE0MC40IEwgMTI5LjAsMTQzLjAgTCAxMjYuNCwxNDUuNSBMIDEyMy45LDE0Ny45IEwgMTIxLjMsMTUwLjIgTCAxMTguOCwxNTIuNCBMIDExNi4yLDE1NC41IEwgMTEzLjYsMTU2LjUgTCAxMTEuMSwxNTguNCBMIDEwOC41LDE2MC4yIEwgMTA2LjAsMTYxLjkgTCAxMDMuNCwxNjMuNSBMIDEwMC44LDE2NS4wIEwgOTguMywxNjYuMyBMIDk1LjcsMTY3LjYgTCA5My4yLDE2OC44IEwgOTAuNiwxNjkuOSBMIDg4LjAsMTcwLjkgTCA4NS41LDE3MS43IEwgODIuOSwxNzIuNSBMIDgwLjQsMTczLjIgTCA3Ny44LDE3My43IEwgNzUuMiwxNzQuMiBMIDcyLjcsMTc0LjUgTCA3MC4xLDE3NC44IEwgNjcuNiwxNzQuOSBMIDY1LjAsMTc1LjAgWiIgZmlsbD0iIzBkOTQ4OCIgZmlsbC1vcGFjaXR5PSIwLjI1Ii8+PHBhdGggZD0iTSA2NS4wLDE3NS4wIEwgNjcuNiwxNTYuOSBMIDcwLjEsMTQ5LjQgTCA3Mi43LDE0My42IEwgNzUuMiwxMzguOCBMIDc3LjgsMTM0LjUgTCA4MC40LDEzMC43IEwgODIuOSwxMjcuMSBMIDg1LjUsMTIzLjggTCA4OC4wLDEyMC43IEwgOTAuNiwxMTcuOCBMIDkzLjIsMTE1LjAgTCA5NS43LDExMi4zIEwgOTguMywxMDkuNyBMIDEwMC44LDEwNy4zIEwgMTAzLjQsMTA0LjkgTCAxMDYuMCwxMDIuNiBMIDEwOC41LDEwMC40IEwgMTExLjEsOTguMiBMIDExMy42LDk2LjEgTCAxMTYuMiw5NC4wIEwgMTE4LjgsOTIuMCBMIDEyMS4zLDkwLjEgTCAxMjMuOSw4OC4yIEwgMTI2LjQsODYuMyBMIDEyOS4wLDg0LjUgTCAxMzEuNiw4Mi43IEwgMTM0LjEsODAuOSBMIDEzNi43LDc5LjIgTCAxMzkuMiw3Ny41IEwgMTQxLjgsNzUuOSBMIDE0NC40LDc0LjIgTCAxNDYuOSw3Mi42IEwgMTQ5LjUsNzEuMCBMIDE1Mi4wLDY5LjQgTCAxNTQuNiw2Ny45IEwgMTU3LjIsNjYuNCBMIDE1OS43LDY0LjkgTCAxNjIuMyw2My40IEwgMTY0LjgsNjIuMCBMIDE2Ny40LDYwLjUgTCAxNzAuMCw1OS4xIEwgMTcyLjUsNTcuNyBMIDE3NS4xLDU2LjMgTCAxNzcuNiw1NC45IEwgMTgwLjIsNTMuNiBMIDE4Mi44LDUyLjIgTCAxODUuMyw1MC45IEwgMTg3LjksNDkuNiBMIDE5MC40LDQ4LjMgTCAxOTMuMCw0Ny4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHBhdGggZD0iTSA2NS4wLDE3NS4wIEwgNjcuNiwxNzQuOSBMIDcwLjEsMTc0LjggTCA3Mi43LDE3NC41IEwgNzUuMiwxNzQuMiBMIDc3LjgsMTczLjcgTCA4MC40LDE3My4yIEwgODIuOSwxNzIuNSBMIDg1LjUsMTcxLjcgTCA4OC4wLDE3MC45IEwgOTAuNiwxNjkuOSBMIDkzLjIsMTY4LjggTCA5NS43LDE2Ny42IEwgOTguMywxNjYuMyBMIDEwMC44LDE2NS4wIEwgMTAzLjQsMTYzLjUgTCAxMDYuMCwxNjEuOSBMIDEwOC41LDE2MC4yIEwgMTExLjEsMTU4LjQgTCAxMTMuNiwxNTYuNSBMIDExNi4yLDE1NC41IEwgMTE4LjgsMTUyLjQgTCAxMjEuMywxNTAuMiBMIDEyMy45LDE0Ny45IEwgMTI2LjQsMTQ1LjUgTCAxMjkuMCwxNDMuMCBMIDEzMS42LDE0MC40IEwgMTM0LjEsMTM3LjcgTCAxMzYuNywxMzQuOSBMIDEzOS4yLDEzMS45IEwgMTQxLjgsMTI4LjkgTCAxNDQuNCwxMjUuOCBMIDE0Ni45LDEyMi42IEwgMTQ5LjUsMTE5LjIgTCAxNTIuMCwxMTUuOCBMIDE1NC42LDExMi4zIEwgMTU3LjIsMTA4LjYgTCAxNTkuNywxMDQuOSBMIDE2Mi4zLDEwMS4xIEwgMTY0LjgsOTcuMSBMIDE2Ny40LDkzLjEgTCAxNzAuMCw4OC45IEwgMTcyLjUsODQuNyBMIDE3NS4xLDgwLjMgTCAxNzcuNiw3NS45IEwgMTgwLjIsNzEuMyBMIDE4Mi44LDY2LjcgTCAxODUuMyw2MS45IEwgMTg3LjksNTcuMCBMIDE5MC40LDUyLjEgTCAxOTMuMCw0Ny4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9IjI0IiB5MT0iMTc1IiB4Mj0iMjc2IiB5Mj0iMTc1IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iNjUiIHkxPSIyMDAiIHgyPSI2NSIgeTI9IjIwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIyODAiIHk9IjE3OSIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij54PC90ZXh0Pjx0ZXh0IHg9IjYxIiB5PSIxNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55PC90ZXh0Pjx0ZXh0IHg9IjU1IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPk88L3RleHQ+PGNpcmNsZSBjeD0iMTkzIiBjeT0iNDciIHI9IjMuOCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjIwMSIgeT0iNTEiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNlMTFkNDgiPig0LCA0KTwvdGV4dD48dGV4dCB4PSIxNTAuMCIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBhcmFib2xhcyB5wrIgPSA0eCBhbmQgeMKyID0gNHk8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Region enclosed between y² = 4x and x² = 4y"
+    },
+    {
+      "id": "ex-8-5",
+      "num": "8.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the region included between y2 = 9x and y = x",
+      "options": [],
+      "answer": "$\\dfrac{27}{2}$ sq. units",
+      "answerText": "$\\dfrac{27}{2}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{27}{2}$ sq. units\n\nSolving $y^2 = 9x$ and $y = x$ gives $x^2 = 9x \\Rightarrow x = 0, 9$. On $[0, 9]$, $3\\sqrt{x} \\ge x$.\n\nRequired area $= \\displaystyle\\int_0^9 (3\\sqrt{x} - x)\\,dx = \\left[2x^{3/2} - \\dfrac{x^2}{2}\\right]_0^9 = 54 - \\dfrac{81}{2} = \\dfrac{27}{2}$ sq. units."
+    },
+    {
+      "id": "ex-8-6",
+      "num": "8.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the region enclosed by the parabola x2 = y and the line y = x + 2",
+      "options": [],
+      "answer": "$\\dfrac{9}{2}$ sq. units",
+      "answerText": "$\\dfrac{9}{2}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{9}{2}$ sq. units\n\nSolving $x^2 = x + 2 \\Rightarrow (x - 2)(x + 1) = 0 \\Rightarrow x = -1, 2$. On $[-1, 2]$, $x + 2 \\ge x^2$.\n\nRequired area $= \\displaystyle\\int_{-1}^{2} (x + 2 - x^2)\\,dx = \\left[\\dfrac{x^2}{2} + 2x - \\dfrac{x^3}{3}\\right]_{-1}^{2} = \\dfrac{10}{3} - \\left(-\\dfrac{7}{6}\\right) = \\dfrac{9}{2}$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjIwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwYXRoIGQ9Ik0gNzMuMCwxNDcuMCBMIDc1LjEsMTQ5LjcgTCA3Ny4yLDE1Mi4zIEwgNzkuMywxNTQuOCBMIDgxLjQsMTU3LjEgTCA4My41LDE1OS4yIEwgODUuNiwxNjEuMyBMIDg3LjcsMTYzLjIgTCA4OS44LDE2NC45IEwgOTEuOSwxNjYuNSBMIDk0LjAsMTY4LjAgTCA5Ni4xLDE2OS4zIEwgOTguMiwxNzAuNSBMIDEwMC4zLDE3MS42IEwgMTAyLjQsMTcyLjUgTCAxMDQuNSwxNzMuMiBMIDEwNi42LDE3My45IEwgMTA4LjcsMTc0LjQgTCAxMTAuOCwxNzQuNyBMIDExMi45LDE3NC45IEwgMTE1LjAsMTc1LjAgTCAxMTcuMSwxNzQuOSBMIDExOS4yLDE3NC43IEwgMTIxLjMsMTc0LjQgTCAxMjMuNCwxNzMuOSBMIDEyNS41LDE3My4yIEwgMTI3LjYsMTcyLjUgTCAxMjkuNywxNzEuNiBMIDEzMS44LDE3MC41IEwgMTMzLjksMTY5LjMgTCAxMzYuMCwxNjguMCBMIDEzOC4xLDE2Ni41IEwgMTQwLjIsMTY0LjkgTCAxNDIuMywxNjMuMiBMIDE0NC40LDE2MS4zIEwgMTQ2LjUsMTU5LjIgTCAxNDguNiwxNTcuMSBMIDE1MC43LDE1NC44IEwgMTUyLjgsMTUyLjMgTCAxNTQuOSwxNDkuNyBMIDE1Ny4wLDE0Ny4wIEwgMTU5LjEsMTQ0LjEgTCAxNjEuMiwxNDEuMSBMIDE2My4zLDEzOC4wIEwgMTY1LjQsMTM0LjcgTCAxNjcuNSwxMzEuMiBMIDE2OS42LDEyNy43IEwgMTcxLjcsMTI0LjAgTCAxNzMuOCwxMjAuMSBMIDE3NS45LDExNi4xIEwgMTc4LjAsMTEyLjAgTCAxODAuMSwxMDcuNyBMIDE4Mi4yLDEwMy4zIEwgMTg0LjMsOTguOCBMIDE4Ni40LDk0LjEgTCAxODguNSw4OS4yIEwgMTkwLjYsODQuMyBMIDE5Mi43LDc5LjIgTCAxOTQuOCw3My45IEwgMTk2LjksNjguNSBMIDE5OS4wLDYzLjAgTCAxOTkuMCw2My4wIEwgMTk2LjksNjQuNCBMIDE5NC44LDY1LjggTCAxOTIuNyw2Ny4yIEwgMTkwLjYsNjguNiBMIDE4OC41LDcwLjAgTCAxODYuNCw3MS40IEwgMTg0LjMsNzIuOCBMIDE4Mi4yLDc0LjIgTCAxODAuMSw3NS42IEwgMTc4LjAsNzcuMCBMIDE3NS45LDc4LjQgTCAxNzMuOCw3OS44IEwgMTcxLjcsODEuMiBMIDE2OS42LDgyLjYgTCAxNjcuNSw4NC4wIEwgMTY1LjQsODUuNCBMIDE2My4zLDg2LjggTCAxNjEuMiw4OC4yIEwgMTU5LjEsODkuNiBMIDE1Ny4wLDkxLjAgTCAxNTQuOSw5Mi40IEwgMTUyLjgsOTMuOCBMIDE1MC43LDk1LjIgTCAxNDguNiw5Ni42IEwgMTQ2LjUsOTguMCBMIDE0NC40LDk5LjQgTCAxNDIuMywxMDAuOCBMIDE0MC4yLDEwMi4yIEwgMTM4LjEsMTAzLjYgTCAxMzYuMCwxMDUuMCBMIDEzMy45LDEwNi40IEwgMTMxLjgsMTA3LjggTCAxMjkuNywxMDkuMiBMIDEyNy42LDExMC42IEwgMTI1LjUsMTEyLjAgTCAxMjMuNCwxMTMuNCBMIDEyMS4zLDExNC44IEwgMTE5LjIsMTE2LjIgTCAxMTcuMSwxMTcuNiBMIDExNS4wLDExOS4wIEwgMTEyLjksMTIwLjQgTCAxMTAuOCwxMjEuOCBMIDEwOC43LDEyMy4yIEwgMTA2LjYsMTI0LjYgTCAxMDQuNSwxMjYuMCBMIDEwMi40LDEyNy40IEwgMTAwLjMsMTI4LjggTCA5OC4yLDEzMC4yIEwgOTYuMSwxMzEuNiBMIDk0LjAsMTMzLjAgTCA5MS45LDEzNC40IEwgODkuOCwxMzUuOCBMIDg3LjcsMTM3LjIgTCA4NS42LDEzOC42IEwgODMuNSwxNDAuMCBMIDgxLjQsMTQxLjQgTCA3OS4zLDE0Mi44IEwgNzcuMiwxNDQuMiBMIDc1LjEsMTQ1LjYgTCA3My4wLDE0Ny4wIFoiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4yNCIvPjxwYXRoIGQ9Ik0gNDcuOCwxMDMuMyBMIDUwLjYsMTA5LjIgTCA1My40LDExNC44IEwgNTYuMiwxMjAuMSBMIDU5LjAsMTI1LjIgTCA2MS44LDEzMC4xIEwgNjQuNiwxMzQuNyBMIDY3LjQsMTM5LjAgTCA3MC4yLDE0My4xIEwgNzMuMCwxNDcuMCBMIDc1LjgsMTUwLjYgTCA3OC42LDE1NC4wIEwgODEuNCwxNTcuMSBMIDg0LjIsMTU5LjkgTCA4Ny4wLDE2Mi42IEwgODkuOCwxNjQuOSBMIDkyLjYsMTY3LjAgTCA5NS40LDE2OC45IEwgOTguMiwxNzAuNSBMIDEwMS4wLDE3MS45IEwgMTAzLjgsMTczLjAgTCAxMDYuNiwxNzMuOSBMIDEwOS40LDE3NC41IEwgMTEyLjIsMTc0LjkgTCAxMTUuMCwxNzUuMCBMIDExNy44LDE3NC45IEwgMTIwLjYsMTc0LjUgTCAxMjMuNCwxNzMuOSBMIDEyNi4yLDE3My4wIEwgMTI5LjAsMTcxLjkgTCAxMzEuOCwxNzAuNSBMIDEzNC42LDE2OC45IEwgMTM3LjQsMTY3LjAgTCAxNDAuMiwxNjQuOSBMIDE0My4wLDE2Mi42IEwgMTQ1LjgsMTU5LjkgTCAxNDguNiwxNTcuMSBMIDE1MS40LDE1NC4wIEwgMTU0LjIsMTUwLjYgTCAxNTcuMCwxNDcuMCBMIDE1OS44LDE0My4xIEwgMTYyLjYsMTM5LjAgTCAxNjUuNCwxMzQuNyBMIDE2OC4yLDEzMC4xIEwgMTcxLjAsMTI1LjIgTCAxNzMuOCwxMjAuMSBMIDE3Ni42LDExNC44IEwgMTc5LjQsMTA5LjIgTCAxODIuMiwxMDMuMyBMIDE4NS4wLDk3LjIgTCAxODcuOCw5MC45IEwgMTkwLjYsODQuMyBMIDE5My40LDc3LjQgTCAxOTYuMiw3MC4zIEwgMTk5LjAsNjMuMCBMIDIwMS44LDU1LjQgTCAyMDQuNiw0Ny42IEwgMjA3LjQsMzkuNSBMIDIxMC4yLDMxLjEgTCAyMTMuMCwyMi42IEwgMjE1LjgsMTMuNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIzOS40IiB5MT0iMTY5LjQiIHgyPSIyMjAuMCIgeTI9IjQ5LjAiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjI0IiB5MT0iMTc1IiB4Mj0iMjg2IiB5Mj0iMTc1IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iMTE1IiB5MT0iMjAwIiB4Mj0iMTE1IiB5Mj0iMjAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjI5MCIgeT0iMTc5IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iMTExIiB5PSIxNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55PC90ZXh0Pjx0ZXh0IHg9IjEwNSIgeT0iMTg4IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjczIiBjeT0iMTQ3IiByPSIzLjUiIGZpbGw9IiNlMTFkNDgiLz48Y2lyY2xlIGN4PSIxOTkiIGN5PSI2MyIgcj0iMy41IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMjkiIHk9IjE0MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2UxMWQ0OCI+KC0xLCAxKTwvdGV4dD48dGV4dCB4PSIyMDUiIHk9IjY3IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjZTExZDQ4Ij4oMiwgNCk8L3RleHQ+PHRleHQgeD0iMTU1LjAiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj54wrIgPSB5IGFuZCB5ID0geCArIDI8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Region enclosed by x² = y and y = x + 2"
+    },
+    {
+      "id": "ex-8-7",
+      "num": "8.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of region bounded by the line x = 2 and the parabola y2 = 8x",
+      "options": [],
+      "answer": "$\\dfrac{32}{3}$ sq. units",
+      "answerText": "$\\dfrac{32}{3}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{32}{3}$ sq. units\n\nBy symmetry of $y^2 = 8x$ about the $x$-axis:\n\nRequired area $= 2\\displaystyle\\int_0^2 \\sqrt{8x}\\,dx = 4\\sqrt{2}\\left[\\dfrac{2}{3}x^{3/2}\\right]_0^2 = \\dfrac{8\\sqrt{2}}{3}(2\\sqrt{2}) = \\dfrac{32}{3}$ sq. units."
+    },
+    {
+      "id": "ex-8-8",
+      "num": "8.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Sketch the region $\\{(x, y) : y = \\sqrt{4 - x^2}\\}$ and $x$-axis. Find the area of the region using integration.",
+      "options": [],
+      "answer": "$2\\pi$ sq. units",
+      "answerText": "$2\\pi$ sq. units",
+      "solution": "**Answer:** $2\\pi$ sq. units\n\nThe curve $y = \\sqrt{4 - x^2}$ is the upper half of $x^2 + y^2 = 4$, symmetric about the $y$-axis.\n\nRequired area $= 2\\displaystyle\\int_0^2 \\sqrt{4 - x^2}\\,dx = 2\\left[\\dfrac{x}{2}\\sqrt{4 - x^2} + 2\\sin^{-1}\\!\\left(\\dfrac{x}{2}\\right)\\right]_0^2 = 2\\pi$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTkwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE5MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwYXRoIGQ9Ik02NCwxNDggQTg2LDg2IDAgMCwxIDIzNiwxNDggWiIgZmlsbD0iIzBkOTQ4OCIgZmlsbC1vcGFjaXR5PSIwLjI0IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9IjI0IiB5MT0iMTQ4IiB4Mj0iMjc2IiB5Mj0iMTQ4IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iMTUwIiB5MT0iMTcwIiB4Mj0iMTUwIiB5Mj0iMjAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjI4MCIgeT0iMTUyIiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iMTQ2IiB5PSIxNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55PC90ZXh0Pjx0ZXh0IHg9IjE0MCIgeT0iMTYxIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTYyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj4oMiwgMCk8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjE2MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+KC0yLCAwKTwvdGV4dD48dGV4dCB4PSIxNTYiIHk9IjU4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj4oMCwgMik8L3RleHQ+PHRleHQgeD0iMTUwLjAiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5VcHBlciBzZW1pY2lyY2xlIHkgPSDiiJooNCAtIHjCsik8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Upper semicircle of radius 2 centred at origin"
+    },
+    {
+      "id": "ex-8-9",
+      "num": "8.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Calculate the area under the curve $y = 2\\sqrt{x}$ included between the lines $x = 0$ and $x = 1$.",
+      "options": [],
+      "answer": "$\\dfrac{4}{3}$ sq. units",
+      "answerText": "$\\dfrac{4}{3}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{4}{3}$ sq. units\n\nRequired area $= \\displaystyle\\int_0^1 2\\sqrt{x}\\,dx = 2\\left[\\dfrac{2}{3}x^{3/2}\\right]_0^1 = \\dfrac{4}{3}$ sq. units."
+    },
+    {
+      "id": "ex-8-10",
+      "num": "8.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using integration, find the area of the region bounded by the line $2y = 5x + 7$, $x$-axis and the lines $x = 2$ and $x = 8$.",
+      "options": [],
+      "answer": "$96$ sq. units",
+      "answerText": "$96$ sq. units",
+      "solution": "**Answer:** $96$ sq. units\n\nHere $y = \\dfrac{5x + 7}{2} > 0$ on $[2, 8]$.\n\nRequired area $= \\displaystyle\\int_2^8 \\dfrac{5x + 7}{2}\\,dx = \\dfrac{1}{2}\\left[\\dfrac{5x^2}{2} + 7x\\right]_2^8 = \\dfrac{1}{2}[(160 + 56) - (10 + 14)] = 96$ sq. units."
+    },
+    {
+      "id": "ex-8-11",
+      "num": "8.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Draw a rough sketch of the curve $y = \\sqrt{x - 1}$ in the interval $[1, 5]$. Find the area under the curve and between the lines $x = 1$ and $x = 5$.",
+      "options": [],
+      "answer": "$\\dfrac{16}{3}$ sq. units",
+      "answerText": "$\\dfrac{16}{3}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{16}{3}$ sq. units\n\nThe curve $y = \\sqrt{x - 1}$ is the upper branch of the rightward parabola $y^2 = x - 1$ with vertex at $(1, 0)$.\n\nRequired area $= \\displaystyle\\int_1^5 \\sqrt{x - 1}\\,dx = \\left[\\dfrac{2}{3}(x - 1)^{3/2}\\right]_1^5 = \\dfrac{2}{3}(8) = \\dfrac{16}{3}$ sq. units."
+    },
+    {
+      "id": "ex-8-12",
+      "num": "8.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Determine the area under the curve $y = \\sqrt{a^2 - x^2}$ included between the lines $x = 0$ and $x = a$.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi a^2}{4}$ sq. units",
+      "answerText": "$\\dfrac{\\pi a^2}{4}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{\\pi a^2}{4}$ sq. units\n\nRequired area $= \\displaystyle\\int_0^a \\sqrt{a^2 - x^2}\\,dx = \\left[\\dfrac{x}{2}\\sqrt{a^2 - x^2} + \\dfrac{a^2}{2}\\sin^{-1}\\!\\left(\\dfrac{x}{a}\\right)\\right]_0^a = \\dfrac{\\pi a^2}{4}$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjIwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjE0NSIgcj0iOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwYXRoIGQ9Ik0xMzAsMTQ1IEwyMjAsMTQ1IEE5MCw5MCAwIDAsMCAxMzAsNTUgWiIgZmlsbD0iIzAyODRjNyIgZmlsbC1vcGFjaXR5PSIwLjI0IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9IjI0IiB5MT0iMTQ1IiB4Mj0iMjc2IiB5Mj0iMTQ1IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iMTMwIiB5MT0iMjAwIiB4Mj0iMTMwIiB5Mj0iMjAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjI4MCIgeT0iMTQ5IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iMTI2IiB5PSIxNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55PC90ZXh0Pjx0ZXh0IHg9IjEyMCIgeT0iMTU4IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjIyMCIgY3k9IjE0NSIgcj0iMy41IiBmaWxsPSIjMDI4NGM3Ii8+PGNpcmNsZSBjeD0iMTMwIiBjeT0iNTUiIHI9IjMuNSIgZmlsbD0iIzAyODRjNyIvPjx0ZXh0IHg9IjIyNSIgeT0iMTYwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj4oYSwgMCk8L3RleHQ+PHRleHQgeD0iMTM2IiB5PSI1MSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+KDAsIGEpPC90ZXh0Pjx0ZXh0IHg9IjE1MC4wIiB5PSIxOCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmVnaW9uIHVuZGVyIHkgPSDiiJooYcKyIC0geMKyKSBvbiBbMCwgYV08L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "First-quadrant quarter circle of radius a"
+    },
+    {
+      "id": "ex-8-13",
+      "num": "8.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the region bounded by $y = \\sqrt{x}$ and $y = x$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{6}$ sq. units",
+      "answerText": "$\\dfrac{1}{6}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{1}{6}$ sq. units\n\nSolving $\\sqrt{x} = x \\Rightarrow x = 0, 1$. On $[0, 1]$, $\\sqrt{x} \\ge x$.\n\nRequired area $= \\displaystyle\\int_0^1 (\\sqrt{x} - x)\\,dx = \\left[\\dfrac{2}{3}x^{3/2} - \\dfrac{x^2}{2}\\right]_0^1 = \\dfrac{2}{3} - \\dfrac{1}{2} = \\dfrac{1}{6}$ sq. units."
+    },
+    {
+      "id": "ex-8-14",
+      "num": "8.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area enclosed by the curve $y = -x^2$ and the straight line $x + y + 2 = 0$.",
+      "options": [],
+      "answer": "$\\dfrac{9}{2}$ sq. units",
+      "answerText": "$\\dfrac{9}{2}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{9}{2}$ sq. units\n\nSolving $y = -x^2$ and $y = -x - 2$ gives $x^2 - x - 2 = 0 \\Rightarrow x = -1, 2$. On $[-1, 2]$, $-x^2 \\ge -x - 2$.\n\nRequired area $= \\displaystyle\\int_{-1}^{2} (x + 2 - x^2)\\,dx = \\left[\\dfrac{x^2}{2} + 2x - \\dfrac{x^3}{3}\\right]_{-1}^{2} = \\dfrac{10}{3} + \\dfrac{7}{6} = \\dfrac{9}{2}$ sq. units."
+    },
+    {
+      "id": "ex-8-15",
+      "num": "8.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area bounded by the curve $y = \\sqrt{x}$, $x = 2y + 3$ in the first quadrant and $x$-axis.",
+      "options": [],
+      "answer": "$9$ sq. units",
+      "answerText": "$9$ sq. units",
+      "solution": "**Answer:** $9$ sq. units\n\nThe curve $y = \\sqrt{x}$ is $x = y^2$ ($y \\ge 0$). Solving $y^2 = 2y + 3 \\Rightarrow (y - 3)(y + 1) = 0 \\Rightarrow y = 3$ in the first quadrant.\n\nIntegrating with respect to $y$ from $y = 0$ to $y = 3$:\nRequired area $= \\displaystyle\\int_0^3 [(2y + 3) - y^2]\\,dy = \\left[y^2 + 3y - \\dfrac{y^3}{3}\\right]_0^3 = 9 + 9 - 9 = 9$ sq. units."
+    },
+    {
+      "id": "ex-8-16",
+      "num": "8.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the area of the region bounded by the curve y2 = 2x and x2 + y2 = 4x.",
+      "options": [],
+      "answer": "$\\left(2\\pi - \\dfrac{16}{3}\\right)$ sq. units",
+      "answerText": "$\\left(2\\pi - \\dfrac{16}{3}\\right)$ sq. units",
+      "solution": "**Answer:** $\\left(2\\pi - \\dfrac{16}{3}\\right)$ sq. units\n\nThe circle $x^2 + y^2 = 4x$ is $(x - 2)^2 + y^2 = 4$ (centre $(2, 0)$, radius $2$). Substituting $y^2 = 2x$ gives $x^2 - 2x = 0 \\Rightarrow x = 0, 2$.\nOn $[0, 2]$, the circle lies outside the parabola ($\\sqrt{4x - x^2} \\ge \\sqrt{2x}$), and both curves are symmetric about the $x$-axis.\n\nRequired area between the circle and parabola on $[0, 2]$:\n$= 2\\displaystyle\\int_0^2 \\left(\\sqrt{4 - (x - 2)^2} - \\sqrt{2x}\\right)dx = 2\\left[\\pi - \\dfrac{2\\sqrt{2}}{3}(2^{3/2})\\right] = 2\\left(\\pi - \\dfrac{8}{3}\\right) = \\left(2\\pi - \\dfrac{16}{3}\\right)$ sq. units."
+    },
+    {
+      "id": "ex-8-17",
+      "num": "8.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the area bounded by the curve y = sinx between x = 0 and x = 2π.",
+      "options": [],
+      "answer": "$4$ sq. units",
+      "answerText": "$4$ sq. units",
+      "solution": "**Answer:** $4$ sq. units\n\nRequired area $= \\displaystyle\\int_0^{\\pi} \\sin x\\,dx + \\left|\\int_{\\pi}^{2\\pi} \\sin x\\,dx\\right| = \\left[-\\cos x\\right]_0^{\\pi} + \\left|\\left[-\\cos x\\right]_{\\pi}^{2\\pi}\\right| = 2 + 2 = 4$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMjAwIiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwYXRoIGQ9Ik0gNDIsMTA1IEwgNDIuMCwxMDUuMCBMIDQ0LjEsMTAyLjAgTCA0Ni4yLDk4LjkgTCA0OC4yLDk1LjkgTCA1MC4zLDkyLjkgTCA1Mi40LDkwLjAgTCA1NC41LDg3LjEgTCA1Ni42LDg0LjIgTCA1OC43LDgxLjQgTCA2MC44LDc4LjcgTCA2Mi44LDc2LjAgTCA2NC45LDczLjQgTCA2Ny4wLDcwLjkgTCA2OS4xLDY4LjUgTCA3MS4yLDY2LjIgTCA3My4yLDY0LjAgTCA3NS4zLDYxLjkgTCA3Ny40LDU5LjkgTCA3OS41LDU4LjEgTCA4MS42LDU2LjQgTCA4My43LDU0LjggTCA4NS44LDUzLjMgTCA4Ny44LDUyLjAgTCA4OS45LDUwLjkgTCA5Mi4wLDQ5LjggTCA5NC4xLDQ5LjAgTCA5Ni4yLDQ4LjMgTCA5OC4yLDQ3LjcgTCAxMDAuMyw0Ny4zIEwgMTAyLjQsNDcuMSBMIDEwNC41LDQ3LjAgTCAxMDYuNiw0Ny4xIEwgMTA4LjcsNDcuMyBMIDExMC44LDQ3LjcgTCAxMTIuOCw0OC4zIEwgMTE0LjksNDkuMCBMIDExNy4wLDQ5LjggTCAxMTkuMSw1MC45IEwgMTIxLjIsNTIuMCBMIDEyMy4yLDUzLjMgTCAxMjUuMyw1NC44IEwgMTI3LjQsNTYuNCBMIDEyOS41LDU4LjEgTCAxMzEuNiw1OS45IEwgMTMzLjcsNjEuOSBMIDEzNS44LDY0LjAgTCAxMzcuOCw2Ni4yIEwgMTM5LjksNjguNSBMIDE0Mi4wLDcwLjkgTCAxNDQuMSw3My40IEwgMTQ2LjIsNzYuMCBMIDE0OC4yLDc4LjcgTCAxNTAuMyw4MS40IEwgMTUyLjQsODQuMiBMIDE1NC41LDg3LjEgTCAxNTYuNiw5MC4wIEwgMTU4LjcsOTIuOSBMIDE2MC44LDk1LjkgTCAxNjIuOCw5OC45IEwgMTY0LjksMTAyLjAgTCAxNjcuMCwxMDUuMCBMIDE2OS4xLDEwOC4wIEwgMTcxLjIsMTExLjEgTCAxNzMuMiwxMTQuMSBMIDE3NS4zLDExNy4xIEwgMTc3LjQsMTIwLjAgTCAxNzkuNSwxMjIuOSBMIDE4MS42LDEyNS44IEwgMTgzLjcsMTI4LjYgTCAxODUuOCwxMzEuMyBMIDE4Ny44LDEzNC4wIEwgMTg5LjksMTM2LjYgTCAxOTIuMCwxMzkuMSBMIDE5NC4xLDE0MS41IEwgMTk2LjIsMTQzLjggTCAxOTguMiwxNDYuMCBMIDIwMC4zLDE0OC4xIEwgMjAyLjQsMTUwLjEgTCAyMDQuNSwxNTEuOSBMIDIwNi42LDE1My42IEwgMjA4LjcsMTU1LjIgTCAyMTAuOCwxNTYuNyBMIDIxMi44LDE1OC4wIEwgMjE0LjksMTU5LjEgTCAyMTcuMCwxNjAuMiBMIDIxOS4xLDE2MS4wIEwgMjIxLjIsMTYxLjcgTCAyMjMuMiwxNjIuMyBMIDIyNS4zLDE2Mi43IEwgMjI3LjQsMTYyLjkgTCAyMjkuNSwxNjMuMCBMIDIzMS42LDE2Mi45IEwgMjMzLjcsMTYyLjcgTCAyMzUuOCwxNjIuMyBMIDIzNy44LDE2MS43IEwgMjM5LjksMTYxLjAgTCAyNDIuMCwxNjAuMiBMIDI0NC4xLDE1OS4xIEwgMjQ2LjIsMTU4LjAgTCAyNDguMiwxNTYuNyBMIDI1MC4zLDE1NS4yIEwgMjUyLjQsMTUzLjYgTCAyNTQuNSwxNTEuOSBMIDI1Ni42LDE1MC4xIEwgMjU4LjcsMTQ4LjEgTCAyNjAuOCwxNDYuMCBMIDI2Mi44LDE0My44IEwgMjY0LjksMTQxLjUgTCAyNjcuMCwxMzkuMSBMIDI2OS4xLDEzNi42IEwgMjcxLjIsMTM0LjAgTCAyNzMuMiwxMzEuMyBMIDI3NS4zLDEyOC42IEwgMjc3LjQsMTI1LjggTCAyNzkuNSwxMjIuOSBMIDI4MS42LDEyMC4wIEwgMjgzLjcsMTE3LjEgTCAyODUuOCwxMTQuMSBMIDI4Ny44LDExMS4xIEwgMjg5LjksMTA4LjAgTCAyOTIuMCwxMDUuMCBMIDI5Mi4wLDEwNSBaIiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjIiLz48cGF0aCBkPSJNIDQyLjAsMTA1LjAgTCA0NC4xLDEwMi4wIEwgNDYuMiw5OC45IEwgNDguMiw5NS45IEwgNTAuMyw5Mi45IEwgNTIuNCw5MC4wIEwgNTQuNSw4Ny4xIEwgNTYuNiw4NC4yIEwgNTguNyw4MS40IEwgNjAuOCw3OC43IEwgNjIuOCw3Ni4wIEwgNjQuOSw3My40IEwgNjcuMCw3MC45IEwgNjkuMSw2OC41IEwgNzEuMiw2Ni4yIEwgNzMuMiw2NC4wIEwgNzUuMyw2MS45IEwgNzcuNCw1OS45IEwgNzkuNSw1OC4xIEwgODEuNiw1Ni40IEwgODMuNyw1NC44IEwgODUuOCw1My4zIEwgODcuOCw1Mi4wIEwgODkuOSw1MC45IEwgOTIuMCw0OS44IEwgOTQuMSw0OS4wIEwgOTYuMiw0OC4zIEwgOTguMiw0Ny43IEwgMTAwLjMsNDcuMyBMIDEwMi40LDQ3LjEgTCAxMDQuNSw0Ny4wIEwgMTA2LjYsNDcuMSBMIDEwOC43LDQ3LjMgTCAxMTAuOCw0Ny43IEwgMTEyLjgsNDguMyBMIDExNC45LDQ5LjAgTCAxMTcuMCw0OS44IEwgMTE5LjEsNTAuOSBMIDEyMS4yLDUyLjAgTCAxMjMuMiw1My4zIEwgMTI1LjMsNTQuOCBMIDEyNy40LDU2LjQgTCAxMjkuNSw1OC4xIEwgMTMxLjYsNTkuOSBMIDEzMy43LDYxLjkgTCAxMzUuOCw2NC4wIEwgMTM3LjgsNjYuMiBMIDEzOS45LDY4LjUgTCAxNDIuMCw3MC45IEwgMTQ0LjEsNzMuNCBMIDE0Ni4yLDc2LjAgTCAxNDguMiw3OC43IEwgMTUwLjMsODEuNCBMIDE1Mi40LDg0LjIgTCAxNTQuNSw4Ny4xIEwgMTU2LjYsOTAuMCBMIDE1OC43LDkyLjkgTCAxNjAuOCw5NS45IEwgMTYyLjgsOTguOSBMIDE2NC45LDEwMi4wIEwgMTY3LjAsMTA1LjAgTCAxNjkuMSwxMDguMCBMIDE3MS4yLDExMS4xIEwgMTczLjIsMTE0LjEgTCAxNzUuMywxMTcuMSBMIDE3Ny40LDEyMC4wIEwgMTc5LjUsMTIyLjkgTCAxODEuNiwxMjUuOCBMIDE4My43LDEyOC42IEwgMTg1LjgsMTMxLjMgTCAxODcuOCwxMzQuMCBMIDE4OS45LDEzNi42IEwgMTkyLjAsMTM5LjEgTCAxOTQuMSwxNDEuNSBMIDE5Ni4yLDE0My44IEwgMTk4LjIsMTQ2LjAgTCAyMDAuMywxNDguMSBMIDIwMi40LDE1MC4xIEwgMjA0LjUsMTUxLjkgTCAyMDYuNiwxNTMuNiBMIDIwOC43LDE1NS4yIEwgMjEwLjgsMTU2LjcgTCAyMTIuOCwxNTguMCBMIDIxNC45LDE1OS4xIEwgMjE3LjAsMTYwLjIgTCAyMTkuMSwxNjEuMCBMIDIyMS4yLDE2MS43IEwgMjIzLjIsMTYyLjMgTCAyMjUuMywxNjIuNyBMIDIyNy40LDE2Mi45IEwgMjI5LjUsMTYzLjAgTCAyMzEuNiwxNjIuOSBMIDIzMy43LDE2Mi43IEwgMjM1LjgsMTYyLjMgTCAyMzcuOCwxNjEuNyBMIDIzOS45LDE2MS4wIEwgMjQyLjAsMTYwLjIgTCAyNDQuMSwxNTkuMSBMIDI0Ni4yLDE1OC4wIEwgMjQ4LjIsMTU2LjcgTCAyNTAuMywxNTUuMiBMIDI1Mi40LDE1My42IEwgMjU0LjUsMTUxLjkgTCAyNTYuNiwxNTAuMSBMIDI1OC43LDE0OC4xIEwgMjYwLjgsMTQ2LjAgTCAyNjIuOCwxNDMuOCBMIDI2NC45LDE0MS41IEwgMjY3LjAsMTM5LjEgTCAyNjkuMSwxMzYuNiBMIDI3MS4yLDEzNC4wIEwgMjczLjIsMTMxLjMgTCAyNzUuMywxMjguNiBMIDI3Ny40LDEyNS44IEwgMjc5LjUsMTIyLjkgTCAyODEuNiwxMjAuMCBMIDI4My43LDExNy4xIEwgMjg1LjgsMTE0LjEgTCAyODcuOCwxMTEuMSBMIDI4OS45LDEwOC4wIEwgMjkyLjAsMTA1LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjAiIHkxPSIxMDUiIHgyPSIzMDgiIHkyPSIxMDUiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxsaW5lIHgxPSI0MiIgeTE9IjE4MCIgeDI9IjQyIiB5Mj0iMjAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjMxMiIgeT0iMTA5IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iMzgiIHk9IjE0IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjExOCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48dGV4dCB4PSIxNjciIHk9IjEyMCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+z4A8L3RleHQ+PHRleHQgeD0iMjkyIiB5PSIxMjAiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjLPgDwvdGV4dD48dGV4dCB4PSIyNiIgeT0iNTEiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPjE8L3RleHQ+PHRleHQgeD0iMjQiIHk9IjE2NyIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+LTE8L3RleHQ+PHRleHQgeD0iMTY1LjAiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55ID0gc2luIHggb24gWzAsIDLPgF08L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "y = sin x on [0, 2π]"
+    },
+    {
+      "id": "ex-8-18",
+      "num": "8.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the area of region bounded by the triangle whose vertices are (–1, 1), (0, 5) and (3, 2), using integration.",
+      "options": [],
+      "answer": "$\\dfrac{15}{2}$ sq. units",
+      "answerText": "$\\dfrac{15}{2}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{15}{2}$ sq. units\n\nLet $A(-1, 1)$, $B(0, 5)$, $C(3, 2)$. The equations of the sides are:\n- $AB$: $y = 4x + 5$\n- $BC$: $y = 5 - x$\n- $AC$: $y = \\dfrac{x + 5}{4}$\n\nRequired area $= \\displaystyle\\int_{-1}^{0} (4x + 5)\\,dx + \\int_0^3 (5 - x)\\,dx - \\int_{-1}^{3} \\dfrac{x + 5}{4}\\,dx$\n\n$= \\left[2x^2 + 5x\\right]_{-1}^{0} + \\left[5x - \\dfrac{x^2}{2}\\right]_0^3 - \\dfrac{1}{4}\\left[\\dfrac{x^2}{2} + 5x\\right]_{-1}^{3} = 3 + \\dfrac{21}{2} - 6 = \\dfrac{15}{2}$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjIwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iODMuMywxNDIuMSAxMjEuNyw1Ni40IDIzNi43LDEyMC43IiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjQiIHkxPSIxNjMuNiIgeDI9IjI4NiIgeTI9IjE2My42IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iMTIxLjciIHkxPSIyMDAiIHgyPSIxMjEuNyIgeTI9IjIwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIyOTAiIHk9IjE2Ny42IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iMTE3LjciIHk9IjE0IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMTExLjciIHk9IjE3Ni42IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjgzLjMiIGN5PSIxNDIuMSIgcj0iMy44IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMzkuMyIgeT0iMTU2LjEiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPkEoLTEsIDEpPC90ZXh0PjxjaXJjbGUgY3g9IjEyMS43IiBjeT0iNTYuNCIgcj0iMy44IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMTI4LjciIHk9IjUwLjQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPkIoMCwgNSk8L3RleHQ+PGNpcmNsZSBjeD0iMjM2LjciIGN5PSIxMjAuNyIgcj0iMy44IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMjQzLjciIHk9IjExNC43IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5DKDMsIDIpPC90ZXh0Pjx0ZXh0IHg9IjE1NS4wIiB5PSIxOCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VHJpYW5nbGUgd2l0aCB2ZXJ0aWNlcyAoLTEsIDEpLCAoMCwgNSksICgzLCAyKTwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Triangle ABC with vertices (-1, 1), (0, 5), (3, 2)"
+    },
+    {
+      "id": "ex-8-19",
+      "num": "8.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Draw a rough sketch of the region {(x, y): y2 ≤ 6ax and x2 + y2 ≤ 16a2}. Also find the area of the region sketched using method of integration.",
+      "options": [],
+      "answer": "$\\dfrac{4}{3}(\\sqrt{3} + 4\\pi)a^2$ sq. units",
+      "answerText": "$\\dfrac{4}{3}(\\sqrt{3} + 4\\pi)a^2$ sq. units",
+      "solution": "**Answer:** $\\dfrac{4}{3}(\\sqrt{3} + 4\\pi)a^2$ sq. units\n\nSubstituting $y^2 = 6ax$ into $x^2 + y^2 = 16a^2$ gives $x^2 + 6ax - 16a^2 = 0 \\Rightarrow (x + 8a)(x - 2a) = 0 \\Rightarrow x = 2a$ (since $x \\ge 0$).\n\nBy symmetry about the $x$-axis:\nRequired area $= 2\\left[\\displaystyle\\int_0^{2a} \\sqrt{6ax}\\,dx + \\int_{2a}^{4a} \\sqrt{16a^2 - x^2}\\,dx\\right]$\n\n$= 2\\left[\\dfrac{2\\sqrt{6a}}{3}(2a)^{3/2} + \\left(\\dfrac{x}{2}\\sqrt{16a^2 - x^2} + 8a^2\\sin^{-1}\\dfrac{x}{4a}\\right)_{2a}^{4a}\\right]$\n\n$= 2\\left[\\dfrac{8\\sqrt{3}}{3}a^2 + 4\\pi a^2 - 2\\sqrt{3}a^2 - \\dfrac{4\\pi}{3}a^2\\right] = 2\\left(\\dfrac{2\\sqrt{3}}{3} + \\dfrac{8\\pi}{3}\\right)a^2 = \\dfrac{4}{3}(\\sqrt{3} + 4\\pi)a^2$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjIwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxjaXJjbGUgY3g9IjE0NSIgY3k9IjExOCIgcj0iNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTSAxNDUuMCwxMTguMCBMIDE0Ni4zLDEwNS43IEwgMTQ3LjYsMTAwLjYgTCAxNDguOSw5Ni42IEwgMTUwLjIsOTMuMyBMIDE1MS41LDkwLjQgTCAxNTIuOCw4Ny44IEwgMTU0LjEsODUuNCBMIDE1NS40LDgzLjEgTCAxNTYuNyw4MS4wIEwgMTU4LjAsNzkuMCBMIDE1OS4zLDc3LjEgTCAxNjAuNiw3NS4zIEwgMTYxLjksNzMuNSBMIDE2My4yLDcxLjkgTCAxNjQuNSw3MC4yIEwgMTY1LjgsNjguNyBMIDE2Ny4xLDY3LjIgTCAxNjguNCw2NS43IEwgMTY5LjcsNjQuMiBMIDE3MS4wLDYyLjggTCAxNzIuMyw2MS41IEwgMTczLjYsNjAuMiBMIDE3NC45LDU4LjkgTCAxNzYuMiw1Ny42IEwgMTc3LjUsNTYuMyBMIDE3OC44LDU1LjEgTCAxODAuMSw1My45IEwgMTgxLjQsNTIuNyBMIDE4Mi43LDUxLjYgTCAxODQuMCw1MC41IEEgNzgsNzggMCAwLDEgMTg0LjAsMTg1LjUgTCAxODQuMCwxODUuNSBMIDE4Mi43LDE4NC40IEwgMTgxLjQsMTgzLjMgTCAxODAuMSwxODIuMSBMIDE3OC44LDE4MC45IEwgMTc3LjUsMTc5LjcgTCAxNzYuMiwxNzguNCBMIDE3NC45LDE3Ny4xIEwgMTczLjYsMTc1LjggTCAxNzIuMywxNzQuNSBMIDE3MS4wLDE3My4yIEwgMTY5LjcsMTcxLjggTCAxNjguNCwxNzAuMyBMIDE2Ny4xLDE2OC44IEwgMTY1LjgsMTY3LjMgTCAxNjQuNSwxNjUuOCBMIDE2My4yLDE2NC4xIEwgMTYxLjksMTYyLjUgTCAxNjAuNiwxNjAuNyBMIDE1OS4zLDE1OC45IEwgMTU4LjAsMTU3LjAgTCAxNTYuNywxNTUuMCBMIDE1NS40LDE1Mi45IEwgMTU0LjEsMTUwLjYgTCAxNTIuOCwxNDguMiBMIDE1MS41LDE0NS42IEwgMTUwLjIsMTQyLjcgTCAxNDguOSwxMzkuNCBMIDE0Ny42LDEzNS40IEwgMTQ2LjMsMTMwLjMgTCAxNDUuMCwxMTguMCBaIiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjYiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE4NC4wIiB5MT0iNTAuNSIgeDI9IjE4NC4wIiB5Mj0iMTg1LjUiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxsaW5lIHgxPSIyNCIgeTE9IjExOCIgeDI9IjI4NiIgeTI9IjExOCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjE0NSIgeTE9IjIwMCIgeDI9IjE0NSIgeTI9IjIwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIyOTAiIHk9IjEyMiIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij54PC90ZXh0Pjx0ZXh0IHg9IjE0MSIgeT0iMTQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIxMzUiIHk9IjEzMSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48dGV4dCB4PSIxODguMCIgeT0iMTMyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjZTExZDQ4Ij4yYTwvdGV4dD48dGV4dCB4PSIyMjgiIHk9IjEzMiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzAyODRjNyI+NGE8L3RleHQ+PHRleHQgeD0iMTU1LjAiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55wrIg4omkIDZheCBhbmQgeMKyICsgecKyIOKJpCAxNmHCsjwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Common region inside y² ≤ 6ax and x² + y² ≤ 16a²"
+    },
+    {
+      "id": "ex-8-20",
+      "num": "8.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Compute the area bounded by the lines x + 2y = 2, y – x = 1 and 2x + y = 7.",
+      "options": [],
+      "answer": "$6$ sq. units",
+      "answerText": "$6$ sq. units",
+      "solution": "**Answer:** $6$ sq. units\n\nSolving the pairs of lines gives the vertices $A(0, 1)$, $B(2, 3)$, and $C(4, -1)$.\n\nRequired area $= \\displaystyle\\int_0^2 (x + 1)\\,dx + \\int_2^4 (7 - 2x)\\,dx - \\int_0^4 \\dfrac{2 - x}{2}\\,dx$\n\n$= \\left[\\dfrac{x^2}{2} + x\\right]_0^2 + \\left[7x - x^2\\right]_2^4 - \\dfrac{1}{2}\\left[2x - \\dfrac{x^2}{2}\\right]_0^4 = 4 + 2 - 0 = 6$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjIwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iODMuMywxMTAuMCAxNjAuMCw2MC4wIDIzNi43LDE2MC4wIiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjQiIHkxPSIxMzUuMCIgeDI9IjI4NiIgeTI9IjEzNS4wIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iODMuMyIgeTE9IjIwMCIgeDI9IjgzLjMiIHkyPSIyMCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMjkwIiB5PSIxMzkuMCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij54PC90ZXh0Pjx0ZXh0IHg9Ijc5LjMiIHk9IjE0IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iNzMuMyIgeT0iMTQ4LjAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPk88L3RleHQ+PGNpcmNsZSBjeD0iODMuMyIgY3k9IjExMC4wIiByPSIzLjgiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSI5MC4zIiB5PSIxMjQuMCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+QSgwLCAxKTwvdGV4dD48Y2lyY2xlIGN4PSIxNjAuMCIgY3k9IjYwLjAiIHI9IjMuOCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjE2Ny4wIiB5PSI1NC4wIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5CKDIsIDMpPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi43IiBjeT0iMTYwLjAiIHI9IjMuOCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjI0My43IiB5PSIxNzQuMCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+Qyg0LCAtMSk8L3RleHQ+PHRleHQgeD0iMTU1LjAiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5SZWdpb24gYm91bmRlZCBieSB4KzJ5PTIsIHkteD0xLCAyeCt5PTc8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Triangle formed by the three given lines"
+    },
+    {
+      "id": "ex-8-21",
+      "num": "8.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the area bounded by the lines y = 4x + 5, y = 5 – x and 4y = x + 5.",
+      "options": [],
+      "answer": "$\\dfrac{15}{2}$ sq. units",
+      "answerText": "$\\dfrac{15}{2}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{15}{2}$ sq. units\n\nSolving the lines pairwise gives vertices $(-1, 1)$, $(0, 5)$, and $(3, 2)$.\n\nRequired area $= \\displaystyle\\int_{-1}^{0} (4x + 5)\\,dx + \\int_0^3 (5 - x)\\,dx - \\int_{-1}^{3} \\dfrac{x + 5}{4}\\,dx = 3 + \\dfrac{21}{2} - 6 = \\dfrac{15}{2}$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjIwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iODMuMywxNDIuMSAxMjEuNyw1Ni40IDIzNi43LDEyMC43IiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjQiIHkxPSIxNjMuNiIgeDI9IjI4NiIgeTI9IjE2My42IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iMTIxLjciIHkxPSIyMDAiIHgyPSIxMjEuNyIgeTI9IjIwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIyOTAiIHk9IjE2Ny42IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iMTE3LjciIHk9IjE0IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMTExLjciIHk9IjE3Ni42IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjgzLjMiIGN5PSIxNDIuMSIgcj0iMy44IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMzkuMyIgeT0iMTU2LjEiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPigtMSwgMSk8L3RleHQ+PGNpcmNsZSBjeD0iMTIxLjciIGN5PSI1Ni40IiByPSIzLjgiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIxMjguNyIgeT0iNTAuNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+KDAsIDUpPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi43IiBjeT0iMTIwLjciIHI9IjMuOCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjI0My43IiB5PSIxMTQuNyIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+KDMsIDIpPC90ZXh0Pjx0ZXh0IHg9IjE1NS4wIiB5PSIxOCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmVnaW9uIGJvdW5kZWQgYnkgeT00eCs1LCB5PTUteCwgNHk9eCs1PC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Triangle bounded by y = 4x + 5, y = 5 - x, 4y = x + 5"
+    },
+    {
+      "id": "ex-8-22",
+      "num": "8.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the area bounded by the curve y = 2cosx and the x-axis from. x = 0 to x = 2π",
+      "options": [],
+      "answer": "$8$ sq. units",
+      "answerText": "$8$ sq. units",
+      "solution": "**Answer:** $8$ sq. units\n\nSince $\\cos x \\ge 0$ on $[0, \\pi/2] \\cup [3\\pi/2, 2\\pi]$ and $\\cos x \\le 0$ on $[\\pi/2, 3\\pi/2]$:\n\nRequired area $= \\displaystyle\\int_0^{\\pi/2} 2\\cos x\\,dx + \\left|\\int_{\\pi/2}^{3\\pi/2} 2\\cos x\\,dx\\right| + \\int_{3\\pi/2}^{2\\pi} 2\\cos x\\,dx = 2 + 4 + 2 = 8$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMjAwIiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwYXRoIGQ9Ik0gNDIsMTA1IEwgNDIuMCw0Ny4wIEwgNDQuMSw0Ny4xIEwgNDYuMiw0Ny4zIEwgNDguMiw0Ny43IEwgNTAuMyw0OC4zIEwgNTIuNCw0OS4wIEwgNTQuNSw0OS44IEwgNTYuNiw1MC45IEwgNTguNyw1Mi4wIEwgNjAuOCw1My4zIEwgNjIuOCw1NC44IEwgNjQuOSw1Ni40IEwgNjcuMCw1OC4xIEwgNjkuMSw1OS45IEwgNzEuMiw2MS45IEwgNzMuMiw2NC4wIEwgNzUuMyw2Ni4yIEwgNzcuNCw2OC41IEwgNzkuNSw3MC45IEwgODEuNiw3My40IEwgODMuNyw3Ni4wIEwgODUuOCw3OC43IEwgODcuOCw4MS40IEwgODkuOSw4NC4yIEwgOTIuMCw4Ny4xIEwgOTQuMSw5MC4wIEwgOTYuMiw5Mi45IEwgOTguMiw5NS45IEwgMTAwLjMsOTguOSBMIDEwMi40LDEwMi4wIEwgMTA0LjUsMTA1LjAgTCAxMDYuNiwxMDguMCBMIDEwOC43LDExMS4xIEwgMTEwLjgsMTE0LjEgTCAxMTIuOCwxMTcuMSBMIDExNC45LDEyMC4wIEwgMTE3LjAsMTIyLjkgTCAxMTkuMSwxMjUuOCBMIDEyMS4yLDEyOC42IEwgMTIzLjIsMTMxLjMgTCAxMjUuMywxMzQuMCBMIDEyNy40LDEzNi42IEwgMTI5LjUsMTM5LjEgTCAxMzEuNiwxNDEuNSBMIDEzMy43LDE0My44IEwgMTM1LjgsMTQ2LjAgTCAxMzcuOCwxNDguMSBMIDEzOS45LDE1MC4xIEwgMTQyLjAsMTUxLjkgTCAxNDQuMSwxNTMuNiBMIDE0Ni4yLDE1NS4yIEwgMTQ4LjIsMTU2LjcgTCAxNTAuMywxNTguMCBMIDE1Mi40LDE1OS4xIEwgMTU0LjUsMTYwLjIgTCAxNTYuNiwxNjEuMCBMIDE1OC43LDE2MS43IEwgMTYwLjgsMTYyLjMgTCAxNjIuOCwxNjIuNyBMIDE2NC45LDE2Mi45IEwgMTY3LjAsMTYzLjAgTCAxNjkuMSwxNjIuOSBMIDE3MS4yLDE2Mi43IEwgMTczLjIsMTYyLjMgTCAxNzUuMywxNjEuNyBMIDE3Ny40LDE2MS4wIEwgMTc5LjUsMTYwLjIgTCAxODEuNiwxNTkuMSBMIDE4My43LDE1OC4wIEwgMTg1LjgsMTU2LjcgTCAxODcuOCwxNTUuMiBMIDE4OS45LDE1My42IEwgMTkyLjAsMTUxLjkgTCAxOTQuMSwxNTAuMSBMIDE5Ni4yLDE0OC4xIEwgMTk4LjIsMTQ2LjAgTCAyMDAuMywxNDMuOCBMIDIwMi40LDE0MS41IEwgMjA0LjUsMTM5LjEgTCAyMDYuNiwxMzYuNiBMIDIwOC43LDEzNC4wIEwgMjEwLjgsMTMxLjMgTCAyMTIuOCwxMjguNiBMIDIxNC45LDEyNS44IEwgMjE3LjAsMTIyLjkgTCAyMTkuMSwxMjAuMCBMIDIyMS4yLDExNy4xIEwgMjIzLjIsMTE0LjEgTCAyMjUuMywxMTEuMSBMIDIyNy40LDEwOC4wIEwgMjI5LjUsMTA1LjAgTCAyMzEuNiwxMDIuMCBMIDIzMy43LDk4LjkgTCAyMzUuOCw5NS45IEwgMjM3LjgsOTIuOSBMIDIzOS45LDkwLjAgTCAyNDIuMCw4Ny4xIEwgMjQ0LjEsODQuMiBMIDI0Ni4yLDgxLjQgTCAyNDguMiw3OC43IEwgMjUwLjMsNzYuMCBMIDI1Mi40LDczLjQgTCAyNTQuNSw3MC45IEwgMjU2LjYsNjguNSBMIDI1OC43LDY2LjIgTCAyNjAuOCw2NC4wIEwgMjYyLjgsNjEuOSBMIDI2NC45LDU5LjkgTCAyNjcuMCw1OC4xIEwgMjY5LjEsNTYuNCBMIDI3MS4yLDU0LjggTCAyNzMuMiw1My4zIEwgMjc1LjMsNTIuMCBMIDI3Ny40LDUwLjkgTCAyNzkuNSw0OS44IEwgMjgxLjYsNDkuMCBMIDI4My43LDQ4LjMgTCAyODUuOCw0Ny43IEwgMjg3LjgsNDcuMyBMIDI4OS45LDQ3LjEgTCAyOTIuMCw0Ny4wIEwgMjkyLjAsMTA1IFoiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4yMiIvPjxwYXRoIGQ9Ik0gNDIuMCw0Ny4wIEwgNDQuMSw0Ny4xIEwgNDYuMiw0Ny4zIEwgNDguMiw0Ny43IEwgNTAuMyw0OC4zIEwgNTIuNCw0OS4wIEwgNTQuNSw0OS44IEwgNTYuNiw1MC45IEwgNTguNyw1Mi4wIEwgNjAuOCw1My4zIEwgNjIuOCw1NC44IEwgNjQuOSw1Ni40IEwgNjcuMCw1OC4xIEwgNjkuMSw1OS45IEwgNzEuMiw2MS45IEwgNzMuMiw2NC4wIEwgNzUuMyw2Ni4yIEwgNzcuNCw2OC41IEwgNzkuNSw3MC45IEwgODEuNiw3My40IEwgODMuNyw3Ni4wIEwgODUuOCw3OC43IEwgODcuOCw4MS40IEwgODkuOSw4NC4yIEwgOTIuMCw4Ny4xIEwgOTQuMSw5MC4wIEwgOTYuMiw5Mi45IEwgOTguMiw5NS45IEwgMTAwLjMsOTguOSBMIDEwMi40LDEwMi4wIEwgMTA0LjUsMTA1LjAgTCAxMDYuNiwxMDguMCBMIDEwOC43LDExMS4xIEwgMTEwLjgsMTE0LjEgTCAxMTIuOCwxMTcuMSBMIDExNC45LDEyMC4wIEwgMTE3LjAsMTIyLjkgTCAxMTkuMSwxMjUuOCBMIDEyMS4yLDEyOC42IEwgMTIzLjIsMTMxLjMgTCAxMjUuMywxMzQuMCBMIDEyNy40LDEzNi42IEwgMTI5LjUsMTM5LjEgTCAxMzEuNiwxNDEuNSBMIDEzMy43LDE0My44IEwgMTM1LjgsMTQ2LjAgTCAxMzcuOCwxNDguMSBMIDEzOS45LDE1MC4xIEwgMTQyLjAsMTUxLjkgTCAxNDQuMSwxNTMuNiBMIDE0Ni4yLDE1NS4yIEwgMTQ4LjIsMTU2LjcgTCAxNTAuMywxNTguMCBMIDE1Mi40LDE1OS4xIEwgMTU0LjUsMTYwLjIgTCAxNTYuNiwxNjEuMCBMIDE1OC43LDE2MS43IEwgMTYwLjgsMTYyLjMgTCAxNjIuOCwxNjIuNyBMIDE2NC45LDE2Mi45IEwgMTY3LjAsMTYzLjAgTCAxNjkuMSwxNjIuOSBMIDE3MS4yLDE2Mi43IEwgMTczLjIsMTYyLjMgTCAxNzUuMywxNjEuNyBMIDE3Ny40LDE2MS4wIEwgMTc5LjUsMTYwLjIgTCAxODEuNiwxNTkuMSBMIDE4My43LDE1OC4wIEwgMTg1LjgsMTU2LjcgTCAxODcuOCwxNTUuMiBMIDE4OS45LDE1My42IEwgMTkyLjAsMTUxLjkgTCAxOTQuMSwxNTAuMSBMIDE5Ni4yLDE0OC4xIEwgMTk4LjIsMTQ2LjAgTCAyMDAuMywxNDMuOCBMIDIwMi40LDE0MS41IEwgMjA0LjUsMTM5LjEgTCAyMDYuNiwxMzYuNiBMIDIwOC43LDEzNC4wIEwgMjEwLjgsMTMxLjMgTCAyMTIuOCwxMjguNiBMIDIxNC45LDEyNS44IEwgMjE3LjAsMTIyLjkgTCAyMTkuMSwxMjAuMCBMIDIyMS4yLDExNy4xIEwgMjIzLjIsMTE0LjEgTCAyMjUuMywxMTEuMSBMIDIyNy40LDEwOC4wIEwgMjI5LjUsMTA1LjAgTCAyMzEuNiwxMDIuMCBMIDIzMy43LDk4LjkgTCAyMzUuOCw5NS45IEwgMjM3LjgsOTIuOSBMIDIzOS45LDkwLjAgTCAyNDIuMCw4Ny4xIEwgMjQ0LjEsODQuMiBMIDI0Ni4yLDgxLjQgTCAyNDguMiw3OC43IEwgMjUwLjMsNzYuMCBMIDI1Mi40LDczLjQgTCAyNTQuNSw3MC45IEwgMjU2LjYsNjguNSBMIDI1OC43LDY2LjIgTCAyNjAuOCw2NC4wIEwgMjYyLjgsNjEuOSBMIDI2NC45LDU5LjkgTCAyNjcuMCw1OC4xIEwgMjY5LjEsNTYuNCBMIDI3MS4yLDU0LjggTCAyNzMuMiw1My4zIEwgMjc1LjMsNTIuMCBMIDI3Ny40LDUwLjkgTCAyNzkuNSw0OS44IEwgMjgxLjYsNDkuMCBMIDI4My43LDQ4LjMgTCAyODUuOCw0Ny43IEwgMjg3LjgsNDcuMyBMIDI4OS45LDQ3LjEgTCAyOTIuMCw0Ny4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9IjIwIiB5MT0iMTA1IiB4Mj0iMzA4IiB5Mj0iMTA1IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iNDIiIHkxPSIxODAiIHgyPSI0MiIgeTI9IjIwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIzMTIiIHk9IjEwOSIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij54PC90ZXh0Pjx0ZXh0IHg9IjM4IiB5PSIxNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55PC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMTgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPk88L3RleHQ+PHRleHQgeD0iMTY3IiB5PSIxMjAiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPs+APC90ZXh0Pjx0ZXh0IHg9IjI5MiIgeT0iMTIwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yz4A8L3RleHQ+PHRleHQgeD0iMjYiIHk9IjUxIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij4yPC90ZXh0Pjx0ZXh0IHg9IjI0IiB5PSIxNjciIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPi0yPC90ZXh0Pjx0ZXh0IHg9IjE2NS4wIiB5PSIxOCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eSA9IDIgY29zIHggb24gWzAsIDLPgF08L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "y = 2 cos x from x = 0 to x = 2π"
+    },
+    {
+      "id": "ex-8-23",
+      "num": "8.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Draw a rough sketch of the given curve $y = 1 + |x + 1|$, $x = -3$, $x = 3$, $y = 0$ and find the area of the region bounded by them, using integration.",
+      "options": [],
+      "answer": "$16$ sq. units",
+      "answerText": "$16$ sq. units",
+      "solution": "**Answer:** $16$ sq. units\n\nWe have $y = 1 + |x + 1| = \\begin{cases} -x, & x < -1 \\\\ x + 2, & x \\ge -1 \\end{cases}$, which is V-shaped with vertex at $(-1, 1)$ and lies above the $x$-axis on $[-3, 3]$.\n\nRequired area $= \\displaystyle\\int_{-3}^{-1} (-x)\\,dx + \\int_{-1}^{3} (x + 2)\\,dx = \\left[-\\dfrac{x^2}{2}\\right]_{-3}^{-1} + \\left[\\dfrac{x^2}{2} + 2x\\right]_{-1}^{3} = 4 + 12 = 16$ sq. units."
+    },
+    {
+      "id": "ex-8-24",
+      "num": "8.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by the $y$-axis, $y = \\cos x$ and $y = \\sin x$, $0 \\le x \\le \\dfrac{\\pi}{2}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sqrt{2}$ sq. units"
+        },
+        {
+          "key": "b",
+          "text": "$(\\sqrt{2} + 1)$ sq. units"
+        },
+        {
+          "key": "c",
+          "text": "$(\\sqrt{2} - 1)$ sq. units"
+        },
+        {
+          "key": "d",
+          "text": "$(2\\sqrt{2} - 1)$ sq. units"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $(\\sqrt{2} - 1)$ sq. units",
+      "solution": "**Answer:** (C) $(\\sqrt{2} - 1)$ sq. units\n\nThe curves $y = \\cos x$ and $y = \\sin x$ intersect at $x = \\dfrac{\\pi}{4}$, and $\\cos x \\ge \\sin x$ on $\\left[0, \\dfrac{\\pi}{4}\\right]$.\n\nRequired area $= \\displaystyle\\int_0^{\\pi/4} (\\cos x - \\sin x)\\,dx = \\left[\\sin x + \\cos x\\right]_0^{\\pi/4} = \\left(\\dfrac{1}{\\sqrt{2}} + \\dfrac{1}{\\sqrt{2}}\\right) - (0 + 1) = (\\sqrt{2} - 1)$ sq. units."
+    },
+    {
+      "id": "ex-8-25",
+      "num": "8.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by the curve $x^2 = 4y$ and the straight line $x = 4y - 2$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{3}{8}$ sq. units"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{5}{8}$ sq. units"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{7}{8}$ sq. units"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{9}{8}$ sq. units"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\dfrac{9}{8}$ sq. units",
+      "solution": "**Answer:** (D) $\\dfrac{9}{8}$ sq. units\n\nSolving $x^2 = 4y$ and $4y = x + 2$ gives $x^2 - x - 2 = 0 \\Rightarrow x = -1, 2$.\n\nRequired area $= \\displaystyle\\int_{-1}^{2} \\left(\\dfrac{x + 2}{4} - \\dfrac{x^2}{4}\\right)dx = \\dfrac{1}{4}\\left[\\dfrac{x^2}{2} + 2x - \\dfrac{x^3}{3}\\right]_{-1}^{2} = \\dfrac{1}{4}\\cdot\\dfrac{9}{2} = \\dfrac{9}{8}$ sq. units."
+    },
+    {
+      "id": "ex-8-26",
+      "num": "8.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by the curve $y = \\sqrt{16 - x^2}$ and $x$-axis is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$8\\pi$ sq. units"
+        },
+        {
+          "key": "b",
+          "text": "$20\\pi$ sq. units"
+        },
+        {
+          "key": "c",
+          "text": "$16\\pi$ sq. units"
+        },
+        {
+          "key": "d",
+          "text": "$256\\pi$ sq. units"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $8\\pi$ sq. units",
+      "solution": "**Answer:** (A) $8\\pi$ sq. units\n\nThe curve $y = \\sqrt{16 - x^2}$ is the upper semicircle of $x^2 + y^2 = 16$ (radius $r = 4$).\n\nRequired area $= \\displaystyle\\int_{-4}^{4} \\sqrt{16 - x^2}\\,dx = \\dfrac{1}{2}\\pi(4)^2 = 8\\pi$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTkwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE5MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwYXRoIGQ9Ik02NCwxNDggQTg2LDg2IDAgMCwxIDIzNiwxNDggWiIgZmlsbD0iIzBkOTQ4OCIgZmlsbC1vcGFjaXR5PSIwLjI0IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9IjI0IiB5MT0iMTQ4IiB4Mj0iMjc2IiB5Mj0iMTQ4IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iMTUwIiB5MT0iMTcwIiB4Mj0iMTUwIiB5Mj0iMjAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjI4MCIgeT0iMTUyIiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iMTQ2IiB5PSIxNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55PC90ZXh0Pjx0ZXh0IHg9IjE0MCIgeT0iMTYxIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0Pjx0ZXh0IHg9IjI0MCIgeT0iMTYyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj4oNCwgMCk8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjE2MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+KC00LCAwKTwvdGV4dD48dGV4dCB4PSIxNTYiIHk9IjU4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj4oMCwgNCk8L3RleHQ+PHRleHQgeD0iMTUwLjAiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5VcHBlciBzZW1pY2lyY2xlIHkgPSDiiJooMTYgLSB4wrIpPC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Upper semicircle of radius 4"
+    },
+    {
+      "id": "ex-8-27",
+      "num": "8.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Area of the region in the first quadrant enclosed by the x-axis, the line y = x and the circle x2 + y2 = 32 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "16π sq units"
+        },
+        {
+          "key": "b",
+          "text": "4π sq units"
+        },
+        {
+          "key": "c",
+          "text": "32π sq units"
+        },
+        {
+          "key": "d",
+          "text": "24 sq units"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $4\\pi$ sq. units",
+      "solution": "**Answer:** (B) $4\\pi$ sq. units\n\nSolving $y = x$ with $x^2 + y^2 = 32$ gives $2x^2 = 32 \\Rightarrow x = 4$ in the first quadrant. The circle meets the positive $x$-axis at $x = 4\\sqrt{2}$.\n\nRequired area $= \\displaystyle\\int_0^4 x\\,dx + \\int_4^{4\\sqrt{2}} \\sqrt{32 - x^2}\\,dx = 8 + \\left[\\dfrac{x}{2}\\sqrt{32 - x^2} + 16\\sin^{-1}\\!\\left(\\dfrac{x}{4\\sqrt{2}}\\right)\\right]_4^{4\\sqrt{2}} = 8 + (8\\pi - 8 - 4\\pi) = 4\\pi$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjIwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjE1NSIgcj0iOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwYXRoIGQ9Ik0xMjAsMTU1IEwyMTUsMTU1IEE5NSw5NSAwIDAsMCAxODcuMiw4Ny44IFoiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4yNiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIxMjAiIHkxPSIxNTUiIHgyPSIyMDUuMiIgeTI9IjY5LjgiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMjQiIHkxPSIxNTUiIHgyPSIyNzYiIHkyPSIxNTUiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxsaW5lIHgxPSIxMjAiIHkxPSIyMDAiIHgyPSIxMjAiIHkyPSIyMCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMjgwIiB5PSIxNTkiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSIxMTYiIHk9IjE0IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMTEwIiB5PSIxNjgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPk88L3RleHQ+PGNpcmNsZSBjeD0iMTg3LjIiIGN5PSI4Ny44IiByPSIzLjUiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIxOTMuMiIgeT0iODMuOCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2UxMWQ0OCI+KDQsIDQpPC90ZXh0Pjx0ZXh0IHg9IjIxOSIgeT0iMTcwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj4oNOKImjIsIDApPC90ZXh0Pjx0ZXh0IHg9IjE1MC4wIiB5PSIxOCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eC1heGlzLCB5ID0geCwgYW5kIHjCsiArIHnCsiA9IDMyPC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "First-quadrant sector between x-axis, y = x, and x² + y² = 32"
+    },
+    {
+      "id": "ex-8-28",
+      "num": "8.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Area of the region bounded by the curve y = cosx between x = 0 and x = π is",
+      "options": [
+        {
+          "key": "a",
+          "text": "2 sq units"
+        },
+        {
+          "key": "b",
+          "text": "4 sq units"
+        },
+        {
+          "key": "c",
+          "text": "3 sq units"
+        },
+        {
+          "key": "d",
+          "text": "1 sq units"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $2$ sq. units",
+      "solution": "**Answer:** (A) $2$ sq. units\n\nRequired area $= \\displaystyle\\int_0^{\\pi/2} \\cos x\\,dx + \\left|\\int_{\\pi/2}^{\\pi} \\cos x\\,dx\\right| = [\\sin x]_0^{\\pi/2} + |[\\sin x]_{\\pi/2}^{\\pi}| = 1 + 1 = 2$ sq. units."
+    },
+    {
+      "id": "ex-8-29",
+      "num": "8.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by parabola $y^2 = x$ and the straight line $2y = x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{4}{3}$ sq. units"
+        },
+        {
+          "key": "b",
+          "text": "$1$ sq. unit"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2}{3}$ sq. units"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{3}$ sq. units"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $\\dfrac{4}{3}$ sq. units",
+      "solution": "**Answer:** (A) $\\dfrac{4}{3}$ sq. units\n\nSolving $y^2 = 2y$ gives $y = 0, 2$. On $[0, 2]$, $2y \\ge y^2$.\n\nRequired area $= \\displaystyle\\int_0^2 (2y - y^2)\\,dy = \\left[y^2 - \\dfrac{y^3}{3}\\right]_0^2 = 4 - \\dfrac{8}{3} = \\dfrac{4}{3}$ sq. units."
+    },
+    {
+      "id": "ex-8-30",
+      "num": "8.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by the curve $y = \\sin x$ between the ordinates $x = 0$, $x = \\dfrac{\\pi}{2}$ and the $x$-axis is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2$ sq. units"
+        },
+        {
+          "key": "b",
+          "text": "$4$ sq. units"
+        },
+        {
+          "key": "c",
+          "text": "$3$ sq. units"
+        },
+        {
+          "key": "d",
+          "text": "$1$ sq. unit"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $1$ sq. unit",
+      "solution": "**Answer:** (D) $1$ sq. unit\n\nRequired area $= \\displaystyle\\int_0^{\\pi/2} \\sin x\\,dx = \\left[-\\cos x\\right]_0^{\\pi/2} = 0 - (-1) = 1$ sq. unit."
+    },
+    {
+      "id": "ex-8-31",
+      "num": "8.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by the ellipse $\\dfrac{x^2}{25} + \\dfrac{y^2}{16} = 1$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "20π sq units"
+        },
+        {
+          "key": "b",
+          "text": "20π2 sq units"
+        },
+        {
+          "key": "c",
+          "text": "16π2 sq units"
+        },
+        {
+          "key": "d",
+          "text": "25 π sq units"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $20\\pi$ sq. units",
+      "solution": "**Answer:** (A) $20\\pi$ sq. units\n\nHere $a = 5$ and $b = 4$. Area of ellipse $= \\pi ab = \\pi(5)(4) = 20\\pi$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjIwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxlbGxpcHNlIGN4PSIxNjAiIGN5PSIxMTUiIHJ4PSIxMDUiIHJ5PSI4NCIgZmlsbD0iIzBkOTQ4OCIgZmlsbC1vcGFjaXR5PSIwLjE0IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHBhdGggZD0iTTE2MCwxMTUgTDI2NSwxMTUgQTEwNSw4NCAwIDAsMCAxNjAsMzEgWiIgZmlsbD0iIzBkOTQ4OCIgZmlsbC1vcGFjaXR5PSIwLjI4Ii8+PGxpbmUgeDE9IjI0IiB5MT0iMTE1IiB4Mj0iMjk2IiB5Mj0iMTE1IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iMTYwIiB5MT0iMjAwIiB4Mj0iMTYwIiB5Mj0iMjAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjMwMCIgeT0iMTE5IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iMTU2IiB5PSIxNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj55PC90ZXh0Pjx0ZXh0IHg9IjE1MCIgeT0iMTI4IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjI2NSIgY3k9IjExNSIgcj0iMy41IiBmaWxsPSIjMGQ5NDg4Ii8+PGNpcmNsZSBjeD0iMTYwIiBjeT0iMzEiIHI9IjMuNSIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjI3MSIgeT0iMTMwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj4oNSwgMCk8L3RleHQ+PHRleHQgeD0iMTY2IiB5PSIyNSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+KDAsIDQpPC90ZXh0Pjx0ZXh0IHg9IjIwNC4xIiB5PSI4NS42IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj4xc3QgUTwvdGV4dD48dGV4dCB4PSIxNjAuMCIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVsbGlwc2UgeMKyLzI1ICsgecKyLzE2ID0gMTwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Ellipse x²/25 + y²/16 = 1 with a = 5, b = 4"
+    },
+    {
+      "id": "ex-8-32",
+      "num": "8.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by the circle x2 + y2 = 1 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "2π sq units"
+        },
+        {
+          "key": "b",
+          "text": "π sq units"
+        },
+        {
+          "key": "c",
+          "text": "3π sq units"
+        },
+        {
+          "key": "d",
+          "text": "4π sq units"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\pi$ sq. units",
+      "solution": "**Answer:** (B) $\\pi$ sq. units\n\nThe circle $x^2 + y^2 = 1$ has radius $r = 1$. Area $= \\pi r^2 = \\pi$ sq. units."
+    },
+    {
+      "id": "ex-8-33",
+      "num": "8.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by the curve $y = x + 1$ and the lines $x = 2$ and $x = 3$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{7}{2}$ sq. units"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{9}{2}$ sq. units"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{11}{2}$ sq. units"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{13}{2}$ sq. units"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $\\dfrac{7}{2}$ sq. units",
+      "solution": "**Answer:** (A) $\\dfrac{7}{2}$ sq. units\n\nRequired area $= \\displaystyle\\int_2^3 (x + 1)\\,dx = \\left[\\dfrac{x^2}{2} + x\\right]_2^3 = \\left(\\dfrac{9}{2} + 3\\right) - (2 + 2) = \\dfrac{7}{2}$ sq. units."
+    },
+    {
+      "id": "ex-8-34",
+      "num": "8.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the region bounded by the curve $x = 2y + 3$ and the lines $y = 1$ and $y = -1$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$4$ sq. units"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{2}$ sq. units"
+        },
+        {
+          "key": "c",
+          "text": "$6$ sq. units"
+        },
+        {
+          "key": "d",
+          "text": "$8$ sq. units"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $6$ sq. units",
+      "solution": "**Answer:** (C) $6$ sq. units\n\nSince $x = 2y + 3 > 0$ on $[-1, 1]$,\nRequired area $= \\displaystyle\\int_{-1}^{1} (2y + 3)\\,dy = \\left[y^2 + 3y\\right]_{-1}^{1} = (1 + 3) - (1 - 3) = 6$ sq. units."
+    }
+  ]
+}

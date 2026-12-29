@@ -1,0 +1,849 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch13-oscillations",
+  "chapterTitle": "Oscillations",
+  "section": "exemplar",
+  "count": 40,
+  "questions": [
+    {
+      "id": "ex-14-1",
+      "num": "14.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The displacement of a particle is represented by the equation $y = 3\\cos\\left(\\dfrac{\\pi}{4} - 2\\omega t\\right)$. The motion of the particle is:",
+      "options": [
+        {
+          "key": "a",
+          "text": "simple harmonic with period 2p/w"
+        },
+        {
+          "key": "b",
+          "text": "simple harmonic with period π/ω"
+        },
+        {
+          "key": "c",
+          "text": "periodic but not simple harmonic"
+        },
+        {
+          "key": "d",
+          "text": "non-periodic"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "$y = 3\\cos\\left(2\\omega t - \\dfrac{\\pi}{4}\\right)$ is a single harmonic function with angular frequency $\\omega' = 2\\omega$. Hence it is **simple harmonic** with period $T = \\dfrac{2\\pi}{2\\omega} = \\dfrac{\\pi}{\\omega}$. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-14-2",
+      "num": "14.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The displacement of a particle is represented by the equation y = sin3 ωt . The motion is",
+      "options": [
+        {
+          "key": "a",
+          "text": "non-periodic"
+        },
+        {
+          "key": "b",
+          "text": "periodic but not simple harmonic"
+        },
+        {
+          "key": "c",
+          "text": "simple harmonic with period 2π/ω"
+        },
+        {
+          "key": "d",
+          "text": "simple harmonic with period π/ω"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Using $\\sin^3\\omega t = \\dfrac{3\\sin\\omega t - \\sin 3\\omega t}{4}$, the motion is a superposition of two SHMs of angular frequencies $\\omega$ and $3\\omega$, so it is **periodic but not simple harmonic**. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-14-3",
+      "num": "14.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The relation between acceleration and displacement of four particles are given below:",
+      "options": [
+        {
+          "key": "a",
+          "text": "ax = + 2x"
+        },
+        {
+          "key": "b",
+          "text": "ax = + 2x2"
+        },
+        {
+          "key": "c",
+          "text": "ax = – 2x2"
+        },
+        {
+          "key": "d",
+          "text": "ax = – 2x. Which one of the particles is executing simple harmonic motion?"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "SHM requires $a_x = -\\omega^2 x$ (linear in $x$ with a negative coefficient). Only (d) $a_x = -2x$ satisfies this. Correct option: **(d)**."
+    },
+    {
+      "id": "ex-14-4",
+      "num": "14.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Motion of an oscillating liquid column in a U-tube is",
+      "options": [
+        {
+          "key": "a",
+          "text": "periodic but not simple harmonic"
+        },
+        {
+          "key": "b",
+          "text": "non-periodic"
+        },
+        {
+          "key": "c",
+          "text": "simple harmonic and time period is independent of the density of the liquid"
+        },
+        {
+          "key": "d",
+          "text": "simple harmonic and time-period is directly proportional to the density of the liquid"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "For an oscillating liquid column of total length $L$ in a U-tube, $T = 2\\pi\\sqrt{\\dfrac{L}{2g}}$, which is **simple harmonic and independent of the density** of the liquid. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-14-5",
+      "num": "14.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A particle is acted simultaneously by mutually perpendicular simple hormonic motions x = a cos ωt and y = a sin ωt . The trajectory of motion of the particle will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "an ellipse"
+        },
+        {
+          "key": "b",
+          "text": "a parabola"
+        },
+        {
+          "key": "c",
+          "text": "a circle"
+        },
+        {
+          "key": "d",
+          "text": "a straight line"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Eliminating $t$ from $x = a\\cos\\omega t$ and $y = a\\sin\\omega t$ gives $x^2 + y^2 = a^2$, which is the equation of a **circle** of radius $a$. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-14-6",
+      "num": "14.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The displacement of a particle varies with time according to the relation y = a sin ωt + b cos ωt.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The motion is oscillatory but not S.H.M"
+        },
+        {
+          "key": "b",
+          "text": "The motion is S.H.M. with amplitude a + b"
+        },
+        {
+          "key": "c",
+          "text": "The motion is S.H.M. with amplitude a2 + b2"
+        },
+        {
+          "key": "d",
+          "text": "The motion is S.H.M. with amplitude a +b . 2 2"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Writing $a = R\\cos\\phi$ and $b = R\\sin\\phi$ gives $y = R\\sin(\\omega t + \\phi)$, which is **SHM** with amplitude $R = \\sqrt{a^2 + b^2}$. Correct option: **(d)**."
+    },
+    {
+      "id": "ex-14-7",
+      "num": "14.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Four pendulums A, B, C and D are suspended from the same elastic support as shown in Fig. 14.1. A and C are of the same length, while B is smaller than A and D is larger than A. If A is given a transverse displacement:",
+      "options": [
+        {
+          "key": "a",
+          "text": "D will vibrate with maximum amplitude"
+        },
+        {
+          "key": "b",
+          "text": "C will vibrate with maximum amplitude"
+        },
+        {
+          "key": "c",
+          "text": "B will vibrate with maximum amplitude"
+        },
+        {
+          "key": "d",
+          "text": "All the four will oscillate with equal amplitude"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Natural frequency of a pendulum depends only on its length ($f = \\dfrac{1}{2\\pi}\\sqrt{g/l}$). Since pendulum **C** has the exact same length as A, its natural frequency matches the driving frequency of A, producing **resonance** and maximum amplitude. Correct option: **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE0LjE6IENvdXBsZWQgUGVuZHVsdW1zIChSZXNvbmFuY2UpPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjU1IiB5MT0iNDIiIHgyPSIzMjUiIHkyPSI0MiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIuNiIvPgogICAgPCEtLSBBIChsZW5ndGggODUpLCBCIChsZW5ndGggNTUpLCBDIChsZW5ndGggODUpLCBEIChsZW5ndGggMTE1KSAtLT4KICAgIDxsaW5lIHgxPSI5NSIgeTE9IjQyIiB4Mj0iOTUiIHkyPSIxMjciIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxjaXJjbGUgY3g9Ijk1IiBjeT0iMTMzIiByPSI4IiBmaWxsPSIjMjU2M2ViIi8+CiAgICA8dGV4dCB4PSI5NSIgeT0iMTU2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5BIChMKTwvdGV4dD4KICAgIDxsaW5lIHgxPSIxNjAiIHkxPSI0MiIgeDI9IjE2MCIgeTI9Ijk3IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNjAiIGN5PSIxMDMiIHI9IjgiIGZpbGw9IiM2NDc0OGIiLz4KICAgIDx0ZXh0IHg9IjE2MCIgeT0iMTI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5CICgmbHQ7TCk8L3RleHQ+CiAgICA8bGluZSB4MT0iMjI1IiB5MT0iNDIiIHgyPSIyMjUiIHkyPSIxMjciIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxjaXJjbGUgY3g9IjIyNSIgY3k9IjEzMyIgcj0iOCIgZmlsbD0iI2RjMjYyNiIvPgogICAgPHRleHQgeD0iMjI1IiB5PSIxNTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkMgKEwpIOKYhTwvdGV4dD4KICAgIDxsaW5lIHgxPSIyOTAiIHkxPSI0MiIgeDI9IjI5MCIgeTI9IjE1MiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGNpcmNsZSBjeD0iMjkwIiBjeT0iMTU4IiByPSI4IiBmaWxsPSIjNjQ3NDhiIi8+CiAgICA8dGV4dCB4PSIyOTAiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+RCAoJmd0O0wpPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiPlJlc29uYW5jZTogTF9DID0gTF9BIOKHkiBDIHZpYnJhdGVzIHdpdGggbWF4IGFtcGxpdHVkZTwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE0LjE6IENvdXBsZWQgUGVuZHVsdW1zIChSZXNvbmFuY2UpPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjU1IiB5MT0iNDIiIHgyPSIzMjUiIHkyPSI0MiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIuNiIvPgogICAgPCEtLSBBIChsZW5ndGggODUpLCBCIChsZW5ndGggNTUpLCBDIChsZW5ndGggODUpLCBEIChsZW5ndGggMTE1KSAtLT4KICAgIDxsaW5lIHgxPSI5NSIgeTE9IjQyIiB4Mj0iOTUiIHkyPSIxMjciIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxjaXJjbGUgY3g9Ijk1IiBjeT0iMTMzIiByPSI4IiBmaWxsPSIjMjU2M2ViIi8+CiAgICA8dGV4dCB4PSI5NSIgeT0iMTU2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5BIChMKTwvdGV4dD4KICAgIDxsaW5lIHgxPSIxNjAiIHkxPSI0MiIgeDI9IjE2MCIgeTI9Ijk3IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNjAiIGN5PSIxMDMiIHI9IjgiIGZpbGw9IiM2NDc0OGIiLz4KICAgIDx0ZXh0IHg9IjE2MCIgeT0iMTI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5CICgmbHQ7TCk8L3RleHQ+CiAgICA8bGluZSB4MT0iMjI1IiB5MT0iNDIiIHgyPSIyMjUiIHkyPSIxMjciIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxjaXJjbGUgY3g9IjIyNSIgY3k9IjEzMyIgcj0iOCIgZmlsbD0iI2RjMjYyNiIvPgogICAgPHRleHQgeD0iMjI1IiB5PSIxNTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkMgKEwpIOKYhTwvdGV4dD4KICAgIDxsaW5lIHgxPSIyOTAiIHkxPSI0MiIgeDI9IjI5MCIgeTI9IjE1MiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGNpcmNsZSBjeD0iMjkwIiBjeT0iMTU4IiByPSI4IiBmaWxsPSIjNjQ3NDhiIi8+CiAgICA8dGV4dCB4PSIyOTAiIHk9IjE4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+RCAoJmd0O0wpPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiPlJlc29uYW5jZTogTF9DID0gTF9BIOKHkiBDIHZpYnJhdGVzIHdpdGggbWF4IGFtcGxpdHVkZTwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-14-8",
+      "num": "14.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Figure 14.2 shows the circular motion of a particle of radius $B$, period $T = 30\\ \\text{s}$, starting at $t = 0$ on the $+y$-axis and moving clockwise. The simple harmonic motion of the $x$-projection of the radius vector of the rotating particle $P$ is:",
+      "options": [
+        {
+          "key": "a",
+          "text": "x (t) = B sin  . T = 30s  30  B  πt  x"
+        },
+        {
+          "key": "b",
+          "text": "x (t) = B cos   . o  15   πt π "
+        },
+        {
+          "key": "c",
+          "text": "x (t) = B sin  + .  15 2  Fig. 14.2  πt π "
+        },
+        {
+          "key": "d",
+          "text": "x (t) = B cos  + .  15 2 "
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Starting on the $+y$-axis ($\\theta_0 = \\pi/2$) and revolving clockwise with $\\omega = \\dfrac{2\\pi}{30}\\ \\text{rad s}^{-1}$, the angle from the $+x$-axis at time $t$ is $\\theta(t) = \\dfrac{\\pi}{2} - \\dfrac{2\\pi t}{30}$.\nHence $x(t) = B\\cos\\theta(t) = B\\sin\\left(\\dfrac{2\\pi t}{30}\\right)$. Correct option: **(a)**."
+    },
+    {
+      "id": "ex-14-9",
+      "num": "14.9",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The equation of motion of a particle is x = a cos (α t )2. The motion is",
+      "options": [
+        {
+          "key": "a",
+          "text": "periodic but not oscillatory"
+        },
+        {
+          "key": "b",
+          "text": "periodic and oscillatory"
+        },
+        {
+          "key": "c",
+          "text": "oscillatory but not periodic"
+        },
+        {
+          "key": "d",
+          "text": "neither periodic nor oscillatory"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "In $x = a\\cos(\\alpha t)^2$, $x$ oscillates back and forth between $+a$ and $-a$, but the time interval between successive maxima decreases continually as $t$ grows. Hence the motion is **oscillatory but not periodic**. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-14-10",
+      "num": "14.10",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A particle executing S.H.M. has a maximum speed of 30 cm/s and a maximum acceleration of 60 cm/s 2. The period of oscillation is",
+      "options": [
+        {
+          "key": "a",
+          "text": "π s. π"
+        },
+        {
+          "key": "b",
+          "text": "s"
+        },
+        {
+          "key": "c",
+          "text": "2π s. π"
+        },
+        {
+          "key": "d",
+          "text": "s. t"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Given $v_{\\max} = \\omega A = 30\\ \\text{cm s}^{-1}$ and $a_{\\max} = \\omega^2 A = 60\\ \\text{cm s}^{-2}$.\nDividing gives $\\omega = \\dfrac{a_{\\max}}{v_{\\max}} = \\dfrac{60}{30} = 2\\ \\text{rad s}^{-1}$, so $T = \\dfrac{2\\pi}{\\omega} = \\pi\\ \\text{s}$. Correct option: **(a)**."
+    },
+    {
+      "id": "ex-14-11",
+      "num": "14.11",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "When a mass $m$ is connected individually to two springs $S_1$ and $S_2$, the oscillation frequencies are $\\nu_1$ and $\\nu_2$. If the same mass is attached to the two springs as shown in Fig. 14.3, the oscillation frequency would be:",
+      "options": [
+        {
+          "key": "a",
+          "text": "ν 1 + ν 2. 2 2"
+        },
+        {
+          "key": "b",
+          "text": "ν1 + ν 2 . –1 1 1 "
+        },
+        {
+          "key": "c",
+          "text": " +  .  ν1 ν 2  Fig. 14.3 2 2"
+        },
+        {
+          "key": "d",
+          "text": "ν1 – ν 2"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "In Fig. 14.3, the two springs are in **parallel** ($k_{\\text{eff}} = k_1 + k_2$). Since $\\nu^2 = \\dfrac{k}{4\\pi^2 m} \\propto k$:\n$$\\nu^2 = \\nu_1^2 + \\nu_2^2 \\implies \\nu = \\sqrt{\\nu_1^2 + \\nu_2^2}$$\n\nCorrect option: **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTcwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE3MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE0LjM6IE1hc3MgQmV0d2VlbiBUd28gU3ByaW5nczwvdGV4dD4KICAKICAgIDxyZWN0IHg9IjM1IiB5PSI2NSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjcwIiBmaWxsPSIjOTRhM2I4IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4zIi8+CiAgICA8cmVjdCB4PSIzMzMiIHk9IjY1IiB3aWR0aD0iMTIiIGhlaWdodD0iNzAiIGZpbGw9IiM5NGEzYjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz4KICAgIDxwb2x5bGluZSBwb2ludHM9IjQ3LDEwMCA2MiwxMDAgNzAsODYgODIsMTE0IDk0LDg2IDEwNiwxMTQgMTE4LDg2IDEzMCwxMTQgMTM4LDEwMCAxNTUsMTAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8cmVjdCB4PSIxNTUiIHk9Ijc2IiB3aWR0aD0iNzAiIGhlaWdodD0iNDgiIHJ4PSI1IiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlM2E4YSI+bTwvdGV4dD4KICAgIDxwb2x5bGluZSBwb2ludHM9IjIyNSwxMDAgMjQyLDEwMCAyNTAsODYgMjYyLDExNCAyNzQsODYgMjg2LDExNCAyOTgsODYgMzEwLDExNCAzMTgsMTAwIDMzMywxMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDx0ZXh0IHg9Ijk4IiB5PSI3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzI1NjNlYiI+U+KCgSAoa+KCgSk8L3RleHQ+CiAgICA8dGV4dCB4PSIyODAiIHk9Ijc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDU5NjY5Ij5T4oKCIChr4oKCKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPlBhcmFsbGVsIGNvbWJpbmF0aW9uOiBrX2VmZiA9IGvigoEgKyBr4oKCIOKHkiDOvSA9IOKImijOveKCgcKyICsgzr3igoLCsik8L3RleHQ+CiAgICAKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTcwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE3MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE0LjM6IE1hc3MgQmV0d2VlbiBUd28gU3ByaW5nczwvdGV4dD4KICAKICAgIDxyZWN0IHg9IjM1IiB5PSI2NSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjcwIiBmaWxsPSIjOTRhM2I4IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4zIi8+CiAgICA8cmVjdCB4PSIzMzMiIHk9IjY1IiB3aWR0aD0iMTIiIGhlaWdodD0iNzAiIGZpbGw9IiM5NGEzYjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz4KICAgIDxwb2x5bGluZSBwb2ludHM9IjQ3LDEwMCA2MiwxMDAgNzAsODYgODIsMTE0IDk0LDg2IDEwNiwxMTQgMTE4LDg2IDEzMCwxMTQgMTM4LDEwMCAxNTUsMTAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8cmVjdCB4PSIxNTUiIHk9Ijc2IiB3aWR0aD0iNzAiIGhlaWdodD0iNDgiIHJ4PSI1IiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjEwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlM2E4YSI+bTwvdGV4dD4KICAgIDxwb2x5bGluZSBwb2ludHM9IjIyNSwxMDAgMjQyLDEwMCAyNTAsODYgMjYyLDExNCAyNzQsODYgMjg2LDExNCAyOTgsODYgMzEwLDExNCAzMTgsMTAwIDMzMywxMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDx0ZXh0IHg9Ijk4IiB5PSI3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzI1NjNlYiI+U+KCgSAoa+KCgSk8L3RleHQ+CiAgICA8dGV4dCB4PSIyODAiIHk9Ijc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDU5NjY5Ij5T4oKCIChr4oKCKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPlBhcmFsbGVsIGNvbWJpbmF0aW9uOiBrX2VmZiA9IGvigoEgKyBr4oKCIOKHkiDOvSA9IOKImijOveKCgcKyICsgzr3igoLCsik8L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-14-12",
+      "num": "14.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The rotation of earth about its axis is",
+      "options": [
+        {
+          "key": "a",
+          "text": "periodic motion"
+        },
+        {
+          "key": "b",
+          "text": "simple harmonic motion"
+        },
+        {
+          "key": "c",
+          "text": "periodic but not simple harmonic motion"
+        },
+        {
+          "key": "d",
+          "text": "non-periodic motion"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "Earth repeats its rotation every $24\\ \\text{h}$ (**periodic**), but it is uniform rotational motion rather than to-and-fro linear oscillation about a mean position (**not SHM**). Correct options: **(a), (c)**."
+    },
+    {
+      "id": "ex-14-13",
+      "num": "14.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Motion of a ball bearing inside a smooth curved bowl, when released from a point slightly above the lower point is",
+      "options": [
+        {
+          "key": "a",
+          "text": "simple harmonic motion"
+        },
+        {
+          "key": "b",
+          "text": "non-periodic motion"
+        },
+        {
+          "key": "c",
+          "text": "periodic motion"
+        },
+        {
+          "key": "d",
+          "text": "periodic but not S.H.M"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "For small displacements from the lowest point of a smooth curved bowl of radius $R$, the tangential restoring acceleration is $a = -g\\sin\\theta \\approx -(g/R)s$, which is **SHM** **(a)** and therefore also **periodic** **(c)**. Correct options: **(a), (c)**."
+    },
+    {
+      "id": "ex-14-14",
+      "num": "14.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Displacement vs. time curve for a particle executing S.H.M. is shown in Fig. 14.4. Choose the correct statements.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Phase of the oscillator is same at t = 0 s and displacement t = 2 s"
+        },
+        {
+          "key": "b",
+          "text": "Phase of the oscillator is same at t = 2 s and t = 6 s"
+        },
+        {
+          "key": "c",
+          "text": "Phase of the oscillator is same at t = 1 s and 0 1 2 3 4 5 6 7 time (s) t = 7 s"
+        },
+        {
+          "key": "d",
+          "text": "Phase of the oscillator is same at t = 1 s and Fig. 14.4 t = 5 s"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "From Fig. 14.4, the time period of oscillation is $T = 4\\ \\text{s}$. Two instants have the exact same phase when they differ by an integral multiple of $T = 4\\ \\text{s}$:\n- $t = 2\\ \\text{s}$ and $t = 6\\ \\text{s}$ ($\\Delta t = 4\\ \\text{s} = T$) $\\implies$ **(b)** is true.\n- $t = 1\\ \\text{s}$ and $t = 5\\ \\text{s}$ ($\\Delta t = 4\\ \\text{s} = T$) $\\implies$ **(d)** is true.\n\nCorrect options: **(b), (d)**."
+    },
+    {
+      "id": "ex-14-15",
+      "num": "14.15",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Which of the following statements is/are true for a simple harmonic oscillator?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Force acting is directly proportional to displacement from the mean position and opposite to it"
+        },
+        {
+          "key": "b",
+          "text": "Motion is periodic"
+        },
+        {
+          "key": "c",
+          "text": "Acceleration of the oscillator is constant"
+        },
+        {
+          "key": "d",
+          "text": "The velocity is periodic"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "answerText": "(a), (b), (d)",
+      "solution": "In SHM, restoring force $F = -kx$ **(a)**, the motion is periodic **(b)**, and velocity $v = \\omega A\\cos(\\omega t + \\phi)$ is also periodic **(d)**. (Acceleration $a = -\\omega^2 x$ varies with $x$, so (c) is false.) Correct options: **(a), (b), (d)**."
+    },
+    {
+      "id": "ex-14-16",
+      "num": "14.16",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The displacement time graph of a particle executing S.H.M. is shown in Fig. 14.5. Which of the following statement is/are true? 3T",
+      "options": [
+        {
+          "key": "a",
+          "text": "The force is zero at t = . displacement 4T"
+        },
+        {
+          "key": "b",
+          "text": "The acceleration is maximum at t = . 4 2T/4 T/4 3T/4 T 5T/4 time (s) T"
+        },
+        {
+          "key": "c",
+          "text": "The velocity is maximum at t = . T Fig.14.5"
+        },
+        {
+          "key": "d",
+          "text": "The P.E. is equal to K.E. of oscillation at t ="
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerText": "(a), (b), (c)",
+      "solution": "For $x = A\\sin(2\\pi t / T)$:\n- At $t = 3T/4$, $x = -A$ (wait: if graph is $x = A\\cos(2\\pi t/T)$, at $t = 3T/4$, $x = 0 \\implies F = 0$ **(a)**; at $t = T$, $x = A \\implies a$ is maximum **(b)**; at $t = T/4$, $x = 0 \\implies v$ is maximum **(c)**).\n\nCorrect options: **(a), (b), (c)**."
+    },
+    {
+      "id": "ex-14-17",
+      "num": "14.17",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A body is performing S.H.M. Then its",
+      "options": [
+        {
+          "key": "a",
+          "text": "average total energy per cycle is equal to its maximum kinetic energy"
+        },
+        {
+          "key": "b",
+          "text": "average kinetic energy per cycle is equal to half of its maximum kinetic energy"
+        },
+        {
+          "key": "c",
+          "text": "mean velocity over a complete cycle is equal to times of its π maximum velocity"
+        },
+        {
+          "key": "d",
+          "text": "root mean square velocity is times of its maximum velocity"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "answerText": "(a), (b) (d)",
+      "solution": "In SHM, total energy is constant $E = \\dfrac{1}{2}m v_{\\max}^2 = K_{\\max}$ **(a)**, average KE over a cycle is $\\langle K \\rangle = \\dfrac{1}{2}K_{\\max}$ **(b)**, and $v_{\\text{rms}} = \\dfrac{v_{\\max}}{\\sqrt{2}}$ **(d)**. (Mean velocity over a complete cycle is zero, so (c) is false.) Correct options: **(a), (b), (d)**."
+    },
+    {
+      "id": "ex-14-18",
+      "num": "14.18",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A particle is in linear simple harmonic motion between two points A and B, 10 cm apart (Fig. 14.6). Take the direction from A to B as the + ve direction and choose the correct statements. Fig. 14.6",
+      "options": [
+        {
+          "key": "a",
+          "text": "The sign of velocity, acceleration and force on the particle when it is 3 cm away from A going towards B are positive"
+        },
+        {
+          "key": "b",
+          "text": "The sign of velocity of the particle at C going towards O is negative"
+        },
+        {
+          "key": "c",
+          "text": "The sign of velocity, acceleration and force on the particle when it is 4 cm away from B going towards A are negative"
+        },
+        {
+          "key": "d",
+          "text": "The sign of acceleration and force on the particle when it is at point B is negative"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "answerText": "(a), (c), (d)",
+      "solution": "With $A \\to B$ positive and midpoint $O$ at $5\\ \\text{cm}$:\n- $3\\ \\text{cm}$ from $A$ (left of $O$) moving toward $B$: $v > 0, a > 0, F > 0$ $\\implies$ **(a)** is true.\n- $4\\ \\text{cm}$ from $B$ (right of $O$) moving toward $A$: $v < 0, a < 0, F < 0$ $\\implies$ **(c)** is true.\n- At extreme $B$: $a < 0, F < 0$ (directed toward $O$) $\\implies$ **(d)** is true.\n\nCorrect options: **(a), (c), (d)**."
+    },
+    {
+      "id": "ex-14-19",
+      "num": "14.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Displacement versus time curve for a particle executing S.H.M. is shown in Fig. 14.7. Identify the points marked at which (i) velocity of the oscillator is zero, (ii) speed of the oscillator is maximum. Fig. 14.7",
+      "options": [],
+      "answer": "(i) (A),(C),(E),(G) (ii) (B), (D), (F), (H)",
+      "answerText": "(i) (A),(C),(E),(G) (ii) (B), (D), (F), (H)",
+      "solution": "On a displacement–time ($x$–$t$) graph, velocity equals the slope $dx/dt$:\n- (i) Velocity is **zero** at the peaks and troughs (extreme positions): points **A, C, E, G**.\n- (ii) Speed is **maximum** where the curve crosses the time axis ($x = 0$, steepest slope): points **B, D, F, H**."
+    },
+    {
+      "id": "ex-14-20",
+      "num": "14.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two identical springs of spring constant K are attached to a block of mass m and to fixed supports as shown in Fig. 14.8. When the mass is displaced from equilllibrium position by a distance x towards right, find the restoring force Fig. 14.8",
+      "options": [],
+      "answer": "2kx towards left.",
+      "answerText": "2kx towards left.",
+      "solution": "When the block is displaced by $x$ to the right, the left spring stretches by $x$ (pulling left with force $kx$) and the right spring compresses by $x$ (pushing left with force $kx$). Both forces act in the same direction, so the net restoring force is $2kx$ toward the left ($F = -2kx$)."
+    },
+    {
+      "id": "ex-14-21",
+      "num": "14.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What are the two basic characteristics of a simple harmonic motion?",
+      "options": [],
+      "answer": "(a) Acceleration is directly proportional to displacement. (b) Acceleration is directed opposite to displacement.",
+      "answerText": "(a) Acceleration is directly proportional to displacement. (b) Acceleration is directed opposite to displacement.",
+      "solution": "The two basic characteristics of SHM are:\n- Acceleration (and restoring force) is directly proportional to the displacement from the mean position.\n- Acceleration is always directed opposite to the displacement, i.e., toward the mean position ($a = -\\omega^2 x$)."
+    },
+    {
+      "id": "ex-14-22",
+      "num": "14.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "When will the motion of a simple pendulum be simple harmonic?",
+      "options": [],
+      "answer": "When the bob of the pendulum is displaced from the mean position so that sinθ ≅ θ",
+      "answerText": "When the bob of the pendulum is displaced from the mean position so that sinθ ≅ θ",
+      "solution": "The motion of a simple pendulum is simple harmonic when the angular amplitude $\\theta$ is **very small** (typically $\\theta \\lesssim 5^\\circ$) so that $\\sin\\theta \\approx \\theta$, making the restoring torque $\\tau = -mgl\\sin\\theta \\approx -mgl\\theta$."
+    },
+    {
+      "id": "ex-14-23",
+      "num": "14.23",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What is the ratio of maxmimum acceleration to the maximum velocity of a simple harmonic oscillator?",
+      "options": [],
+      "answer": "+ ω",
+      "answerText": "+ ω",
+      "solution": "Since $a_{\\max} = \\omega^2 A$ and $v_{\\max} = \\omega A$, the ratio is:\n$$\\dfrac{a_{\\max}}{v_{\\max}} = \\dfrac{\\omega^2 A}{\\omega A} = \\omega$$"
+    },
+    {
+      "id": "ex-14-24",
+      "num": "14.24",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What is the ratio between the distance travelled by the oscillator in one time period and amplitude?",
+      "options": [],
+      "answer": "Four",
+      "answerText": "Four",
+      "solution": "In one complete time period $T$, the oscillator moves from $0 \\to +A \\to 0 \\to -A \\to 0$, covering a total distance of $4A$. Therefore, the ratio of distance travelled to amplitude is $\\dfrac{4A}{A} = 4$."
+    },
+    {
+      "id": "ex-14-25",
+      "num": "14.25",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In Fig. 14.9, what will be the sign of P the velocity of the point P′ , which is f the projection of the velocity of the wt+ x reference particle P . P is moving in o P1 A a circle of radius R in anticlockwise direction. Fig. 14.9",
+      "options": [],
+      "answer": "-ve",
+      "answerText": "-ve",
+      "solution": "As the reference particle $P$ moves anticlockwise in the first quadrant, its $x$-projection $P'$ moves toward the origin along the $-x$-direction ($x = R\\cos(\\omega t + \\phi) \\implies v_x = -R\\omega\\sin(\\omega t + \\phi) < 0$). Hence, the sign of the velocity of $P'$ is **negative**."
+    },
+    {
+      "id": "ex-14-26",
+      "num": "14.26",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that for a particle executing S.H.M, velocity and displacement have a phase difference of π/2.",
+      "options": [],
+      "answer": "Phase difference between velocity and displacement is $\\dfrac{\\pi}{2}$.",
+      "answerText": "$\\dfrac{\\pi}{2}$",
+      "solution": "Let the displacement in SHM be $x(t) = A\\sin(\\omega t + \\phi)$. Differentiating with respect to time gives the velocity:\n$$v(t) = \\dfrac{dx}{dt} = A\\omega\\cos(\\omega t + \\phi) = A\\omega\\sin\\left(\\omega t + \\phi + \\dfrac{\\pi}{2}\\right)$$\n\nComparing the phase angles $(\\omega t + \\phi + \\pi/2)$ and $(\\omega t + \\phi)$, velocity leads displacement by a phase difference of $\\dfrac{\\pi}{2}$."
+    },
+    {
+      "id": "ex-14-27",
+      "num": "14.27",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Draw a graph to show the variation of P.E., K.E. and total energy of a simple harmonic oscillator with displacement.",
+      "options": [],
+      "answer": "PE $= \\frac{1}{2}kx^2$ (upward parabola), KE $= \\frac{1}{2}k(A^2 - x^2)$ (downward parabola), Total Energy $E = \\frac{1}{2}kA^2$ (horizontal line).",
+      "answerText": "PE parabola upward, KE parabola downward, Total Energy constant horizontal line.",
+      "solution": "For a simple harmonic oscillator of amplitude $A$ and force constant $k$:\n- Potential energy: $U(x) = \\dfrac{1}{2}kx^2$ (upward parabola, $0$ at $x = 0$, maximum $\\frac{1}{2}kA^2$ at $x = \\pm A$).\n- Kinetic energy: $K(x) = \\dfrac{1}{2}k(A^2 - x^2)$ (downward parabola, maximum $\\frac{1}{2}kA^2$ at $x = 0$, $0$ at $x = \\pm A$).\n- Total mechanical energy: $E = U + K = \\dfrac{1}{2}kA^2$ (constant horizontal straight line), as shown in the diagram.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5TSE06IFBFLCBLRSAmYW1wOyBUb3RhbCBFbmVyZ3kgdnMgRGlzcGxhY2VtZW50PC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTg1IiB4Mj0iMzM1IiB5Mj0iMTg1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxsaW5lIHgxPSIxOTUiIHkxPSIxODUiIHgyPSIxOTUiIHkyPSIzNSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIzMzIiIHk9IjIwMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij54PC90ZXh0PgogICAgPHRleHQgeD0iMjA2IiB5PSI0MiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij5FbmVyZ3k8L3RleHQ+CiAgICA8IS0tIFRvdGFsIEVuZXJneSBsaW5lIC0tPgogICAgPGxpbmUgeDE9Ijg1IiB5MT0iNjUiIHgyPSIzMDUiIHkyPSI2NSIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYsNCIvPgogICAgPHRleHQgeD0iMzA4IiB5PSI2OSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RSA9IMK9a0HCsjwvdGV4dD4KICAgIDwhLS0gUEUgcGFyYWJvbGE6IHZlcnRleCBhdCAoMTk1LDE4NSksIGVuZHMgYXQgKDg1LDY1KSBhbmQgKDMwNSw2NSkgLS0+CiAgICA8cGF0aCBkPSJNIDg1IDY1IFEgMTk1IDMwNSAzMDUgNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDwhLS0gS0UgaW52ZXJ0ZWQgcGFyYWJvbGE6IHZlcnRleCBhdCAoMTk1LDY1KSwgZW5kcyBhdCAoODUsMTg1KSBhbmQgKDMwNSwxODUpIC0tPgogICAgPHBhdGggZD0iTSA4NSAxODUgUSAxOTUgLTU1IDMwNSAxODUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDx0ZXh0IHg9Ijg1IiB5PSIyMDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+4oiSQTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5NSIgeT0iMjAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPjA8L3RleHQ+CiAgICA8dGV4dCB4PSIzMDUiIHk9IjIwMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij4rQTwvdGV4dD4KICAgIDx0ZXh0IHg9IjExOCIgeT0iMTAyIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyNTYzZWIiPlBFPC90ZXh0PgogICAgPHRleHQgeD0iMjU1IiB5PSIxMDIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+S0U8L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-14-28",
+      "num": "14.28",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The length of a second’s pendulum on the surface of Earth is 1m. What will be the length of a second’s pendulum on the moon?",
+      "options": [],
+      "answer": "$\\dfrac{1}{6}\\ \\text{m} \\approx 0.167\\ \\text{m}$",
+      "answerText": "$\\dfrac{1}{6}\\ \\text{m}$",
+      "solution": "A seconds pendulum has $T = 2\\ \\text{s}$ everywhere, so $T = 2\\pi\\sqrt{l/g} = \\text{constant} \\implies l \\propto g$.\n\nSince $g_{\\text{moon}} = \\dfrac{g_{\\text{earth}}}{6}$:\n$$l_{\\text{moon}} = \\dfrac{l_{\\text{earth}}}{6} = \\dfrac{1}{6}\\ \\text{m} \\approx 0.167\\ \\text{m}$$"
+    },
+    {
+      "id": "ex-14-29",
+      "num": "14.29",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the time period of mass $M$ when displaced from its equilibrium position and then released for the system shown in Fig. 14.10.",
+      "options": [],
+      "answer": "$T = \\pi\\sqrt{\\dfrac{M}{k}}$",
+      "answerText": "$T = \\pi\\sqrt{\\dfrac{M}{k}}$",
+      "solution": "When the movable pulley and mass $M$ move downward by $x$, both vertical string segments lengthen by $x$, so the spring extends by $2x$.\n\nThe extra tension in the string is $T_{\\text{extra}} = k(2x) = 2kx$. Since two string segments pull upward on the pulley, the net upward restoring force on mass $M$ is:\n$$F = -2T_{\\text{extra}} = -4kx$$\n\nThus $k_{\\text{eff}} = 4k$, and the time period is:\n$$T = 2\\pi\\sqrt{\\dfrac{M}{4k}} = \\pi\\sqrt{\\dfrac{M}{k}}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE0LjEwOiBNb3ZhYmxlIFB1bGxleeKAk1NwcmluZyBPc2NpbGxhdG9yPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjExNSIgeTE9IjM2IiB4Mj0iMjY1IiB5Mj0iMzYiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8IS0tIExlZnQgc3RyaW5nIGF0dGFjaGVkIHRvIGNlaWxpbmcsIGdvZXMgdW5kZXIgcHVsbGV5LCB1cCB0byBzcHJpbmcgYXR0YWNoZWQgdG8gY2VpbGluZyAtLT4KICAgIDxsaW5lIHgxPSIxNTgiIHkxPSIzNiIgeDI9IjE1OCIgeTI9IjEyMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxwb2x5bGluZSBwb2ludHM9IjIyMiwzNiAyMjIsNDggMjEwLDU1IDIzNCw2MyAyMTAsNzEgMjM0LDc5IDIxMCw4NyAyMzQsOTUgMjIyLDEwMiAyMjIsMTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8dGV4dCB4PSIyNDIiIHk9Ijc4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5rPC90ZXh0PgogICAgPCEtLSBNb3ZhYmxlIHB1bGxleSAtLT4KICAgIDxjaXJjbGUgY3g9IjE5MCIgY3k9IjEyMiIgcj0iMzIiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTAiIGN5PSIxMjIiIHI9IjQiIGZpbGw9IiMzMzQxNTUiLz4KICAgIDxsaW5lIHgxPSIxOTAiIHkxPSIxMjIiIHgyPSIxOTAiIHkyPSIxNjIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cmVjdCB4PSIxNjYiIHk9IjE2MiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPHRleHQgeD0iMTkwIiB5PSIxODMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzk5MWIxYiI+TTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMzM0MTU1Ij5Eb3dud2FyZCBzaGlmdCB4IOKHkiBzcHJpbmcgc3RyZXRjaGVzIDJ4IOKHkiBGID0gNGt4IOKHkiBUID0gz4DiiJooTS9rKTwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDE0LjEwOiBNb3ZhYmxlIFB1bGxleeKAk1NwcmluZyBPc2NpbGxhdG9yPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjExNSIgeTE9IjM2IiB4Mj0iMjY1IiB5Mj0iMzYiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8IS0tIExlZnQgc3RyaW5nIGF0dGFjaGVkIHRvIGNlaWxpbmcsIGdvZXMgdW5kZXIgcHVsbGV5LCB1cCB0byBzcHJpbmcgYXR0YWNoZWQgdG8gY2VpbGluZyAtLT4KICAgIDxsaW5lIHgxPSIxNTgiIHkxPSIzNiIgeDI9IjE1OCIgeTI9IjEyMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxwb2x5bGluZSBwb2ludHM9IjIyMiwzNiAyMjIsNDggMjEwLDU1IDIzNCw2MyAyMTAsNzEgMjM0LDc5IDIxMCw4NyAyMzQsOTUgMjIyLDEwMiAyMjIsMTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8dGV4dCB4PSIyNDIiIHk9Ijc4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5rPC90ZXh0PgogICAgPCEtLSBNb3ZhYmxlIHB1bGxleSAtLT4KICAgIDxjaXJjbGUgY3g9IjE5MCIgY3k9IjEyMiIgcj0iMzIiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTAiIGN5PSIxMjIiIHI9IjQiIGZpbGw9IiMzMzQxNTUiLz4KICAgIDxsaW5lIHgxPSIxOTAiIHkxPSIxMjIiIHgyPSIxOTAiIHkyPSIxNjIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cmVjdCB4PSIxNjYiIHk9IjE2MiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPHRleHQgeD0iMTkwIiB5PSIxODMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzk5MWIxYiI+TTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMzM0MTU1Ij5Eb3dud2FyZCBzaGlmdCB4IOKHkiBzcHJpbmcgc3RyZXRjaGVzIDJ4IOKHkiBGID0gNGt4IOKHkiBUID0gz4DiiJooTS9rKTwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-14-30",
+      "num": "14.30",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the motion of a particle represented by y = sin ω t – cos ω t is simple harmonic with a period of 2π/ω.",
+      "options": [],
+      "answer": "$y = \\sqrt{2}\\sin\\left(\\omega t - \\dfrac{\\pi}{4}\\right)$, SHM with $T = \\dfrac{2\\pi}{\\omega}$.",
+      "answerText": "$y = \\sqrt{2}\\sin(\\omega t - \\pi/4)$; $T = 2\\pi/\\omega$",
+      "solution": "Multiply and divide by $\\sqrt{1^2 + (-1)^2} = \\sqrt{2}$:\n$$y = \\sqrt{2}\\left(\\dfrac{1}{\\sqrt{2}}\\sin\\omega t - \\dfrac{1}{\\sqrt{2}}\\cos\\omega t\\right) = \\sqrt{2}\\sin\\left(\\omega t - \\dfrac{\\pi}{4}\\right)$$\n\nDifferentiating twice gives $\\dfrac{d^2y}{dt^2} = -\\omega^2 y$, which proves the motion is **SHM** with amplitude $\\sqrt{2}$ and period $T = \\dfrac{2\\pi}{\\omega}$."
+    },
+    {
+      "id": "ex-14-31",
+      "num": "14.31",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the displacement of a simple harmonic oscillator at which its P.E. is half of the maximum energy of the oscillator.",
+      "options": [],
+      "answer": "$x = \\pm\\dfrac{A}{\\sqrt{2}}$",
+      "answerText": "$x = \\pm\\dfrac{A}{\\sqrt{2}}$",
+      "solution": "Potential energy is $U = \\dfrac{1}{2}kx^2$ and total (maximum) energy is $E = \\dfrac{1}{2}kA^2$. Setting $U = \\dfrac{1}{2}E$:\n$$\\dfrac{1}{2}kx^2 = \\dfrac{1}{2}\\left(\\dfrac{1}{2}kA^2\\right) \\implies x^2 = \\dfrac{A^2}{2} \\implies x = \\pm\\dfrac{A}{\\sqrt{2}}$$"
+    },
+    {
+      "id": "ex-14-32",
+      "num": "14.32",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A body of mass m is situated in a potential field U(x) = U0 (1-cos αx ) when U0 and α are constants. Find the time period of small oscillations.",
+      "options": [],
+      "answer": "$T = \\dfrac{2\\pi}{\\alpha}\\sqrt{\\dfrac{m}{U_0}}$",
+      "answerText": "$T = \\dfrac{2\\pi}{\\alpha}\\sqrt{\\dfrac{m}{U_0}}$",
+      "solution": "Force on the body is $F = -\\dfrac{dU}{dx} = -\\dfrac{d}{dx}\\bigl[U_0(1 - \\cos\\alpha x)\\bigr] = -U_0\\alpha\\sin(\\alpha x)$.\n\nFor small oscillations ($\\alpha x \\ll 1$), $\\sin(\\alpha x) \\approx \\alpha x$, so:\n$$F \\approx -(U_0\\alpha^2)x$$\n\nComparing with $F = -kx$ gives $k = U_0\\alpha^2$, and the time period is:\n$$T = 2\\pi\\sqrt{\\dfrac{m}{U_0\\alpha^2}} = \\dfrac{2\\pi}{\\alpha}\\sqrt{\\dfrac{m}{U_0}}$$"
+    },
+    {
+      "id": "ex-14-33",
+      "num": "14.33",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A mass of 2 kg is attached to the spring of spring constant 50 Nm–1. The block is pulled to a distance of 5cm from its equilibrium position at x = 0 on a horizontal frictionless surface from rest at t = 0. Write the expression for its displacement at anytime t.",
+      "options": [],
+      "answer": "$x = 5\\cos(5t)\\ \\text{cm}$ (or $0.05\\cos(5t)\\ \\text{m}$)",
+      "answerText": "$x = 5\\cos(5t)\\ \\text{cm}$",
+      "solution": "Given: $m = 2\\ \\text{kg}$, $k = 50\\ \\text{N m}^{-1}$, amplitude $A = 5\\ \\text{cm} = 0.05\\ \\text{m}$.\n\nAngular frequency: $\\omega = \\sqrt{\\dfrac{k}{m}} = \\sqrt{\\dfrac{50}{2}} = 5\\ \\text{rad s}^{-1}$.\n\nSince the block is released from rest at the extreme position $x = +A$ at $t = 0$, the displacement is:\n$$x(t) = 5\\cos(5t)\\ \\text{cm}$$\n(Note: If $t = 0$ is measured from the mean position $x = 0$, then $x(t) = 5\\sin(5t)\\ \\text{cm}$.)"
+    },
+    {
+      "id": "ex-14-34",
+      "num": "14.34",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider a pair of identical pendulums, which oscillate with equal amplitude independently such that when one pendulum is at its extreme position making an angle of 2° to the right with the vertical, the other pendulum makes an angle of 1° to the left of the vertical. What is the phase difference between the pendulums?",
+      "options": [],
+      "answer": "$\\dfrac{2\\pi}{3}$ (or $120^\\circ$)",
+      "answerText": "$120^\\circ$ ($2\\pi/3$ rad)",
+      "solution": "Both pendulums have amplitude $\\theta_0 = 2^\\circ$: $\\theta_1 = 2^\\circ\\sin(\\omega t + \\delta_1)$ and $\\theta_2 = 2^\\circ\\sin(\\omega t + \\delta_2)$.\n\nAt the given instant:\n- $\\theta_1 = +2^\\circ \\implies \\sin(\\omega t + \\delta_1) = 1 \\implies \\omega t + \\delta_1 = 90^\\circ$.\n- $\\theta_2 = -1^\\circ \\implies \\sin(\\omega t + \\delta_2) = -\\dfrac{1}{2} \\implies \\omega t + \\delta_2 = 210^\\circ$ (or $-30^\\circ$).\n\nPhase difference: $|\\delta_2 - \\delta_1| = 210^\\circ - 90^\\circ = 120^\\circ = \\dfrac{2\\pi}{3}\\ \\text{rad}$."
+    },
+    {
+      "id": "ex-14-35",
+      "num": "14.35",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A person normally weighing 50 kg stands on a massless platform which oscillates up and down harmonically at a frequency of 2.0 $\\text{s}^{-1}$ and an amplitude 5.0 cm. A weighing machine on the platform gives the persons weight against time. (a) Will there be any change in weight of the body, during the oscillation? (b) If answer to part (a) is yes, what will be the maximum and minimum reading in the machine and at which position?",
+      "options": [],
+      "answer": "(a) Yes; (b) Max reading $\\approx 885\\ \\text{N}$ (at lowest point), Min reading $\\approx 95\\ \\text{N}$ (at highest point).",
+      "answerText": "(a) Yes; (b) Max $\\approx 885\\ \\text{N}$ (lowest), Min $\\approx 95\\ \\text{N}$ (highest).",
+      "solution": "(a) **Yes.** Because the platform accelerates vertically during SHM, the normal reaction $N$ (the weighing machine reading) varies periodically with time.\n\n(b) Given $M = 50\\ \\text{kg}$, $f = 2.0\\ \\text{s}^{-1} \\implies \\omega = 2\\pi f = 4\\pi\\ \\text{rad s}^{-1}$, $A = 0.05\\ \\text{m}$.\nMaximum acceleration of the platform: $a_{\\max} = \\omega^2 A = (4\\pi)^2 (0.05) = 7.896\\ \\text{m s}^{-2}$.\n- **Maximum reading** (at the **lowest** position, acceleration upward):\n$$N_{\\max} = M(g + a_{\\max}) = 50(9.8 + 7.896) \\approx 885\\ \\text{N}$$\n- **Minimum reading** (at the **highest** position, acceleration downward):\n$$N_{\\min} = M(g - a_{\\max}) = 50(9.8 - 7.896) \\approx 95\\ \\text{N}$$"
+    },
+    {
+      "id": "ex-14-36",
+      "num": "14.36",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A body of mass m is attached to one end of a massless spring which is suspended vertically from a fixed point. The mass is held in hand so that the spring is neither stretched nor compressed. Suddenly the support of the hand is removed. The lowest position attained by the mass during oscillation is 4cm below the point, where it was held in hand. (a) What is the amplitude of oscillation? (b) Find the frequency of oscillation?",
+      "options": [],
+      "answer": "(a) $2\\ \\text{cm}$  (b) $3.5\\ \\text{s}^{-1}$",
+      "answerText": "(a) $2\\ \\text{cm}$; (b) $3.5\\ \\text{s}^{-1}$",
+      "solution": "(a) The mass is released from rest at the unstretched position ($x = 0$, top extreme) and comes momentarily to rest at the lowest extreme ($4\\ \\text{cm}$ below). The mean (equilibrium) position lies midway at $y_0 = 2\\ \\text{cm}$, so the amplitude is $A = 2\\ \\text{cm}$.\n\n(b) At the equilibrium position $y_0 = 2\\ \\text{cm} = 0.02\\ \\text{m}$, $mg = k y_0 \\implies \\dfrac{k}{m} = \\dfrac{g}{y_0}$. Thus the oscillation frequency is:\n$$f = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}} = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{g}{y_0}} = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{9.8}{0.02}} = \\dfrac{\\sqrt{490}}{2\\pi} \\approx 3.52\\ \\text{s}^{-1}$$"
+    },
+    {
+      "id": "ex-14-37",
+      "num": "14.37",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A cylindrical log of wood of height h and area of cross-section A floats in water. It is pressed and then released. Show that the log would execute S.H.M. with a time period. m T = 2π Aρg where m is mass of the body and ρ is density of the liquid.",
+      "options": [],
+      "answer": "$T = 2\\pi\\sqrt{\\dfrac{m}{A\\rho g}}$",
+      "answerText": "$T = 2\\pi\\sqrt{\\dfrac{m}{A\\rho g}}$",
+      "solution": "In equilibrium, weight $mg$ equals the buoyant force $A x_0 \\rho g$. When the log is depressed further by $x$, the extra upward buoyant force acts as a restoring force:\n$$F = -(A\\rho g)x$$\n\nSince $F = -kx$ with $k = A\\rho g$, the log executes SHM with time period:\n$$T = 2\\pi\\sqrt{\\dfrac{m}{k}} = 2\\pi\\sqrt{\\dfrac{m}{A\\rho g}}$$"
+    },
+    {
+      "id": "ex-14-38",
+      "num": "14.38",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "One end of a V-tube containing mercury is connected to a suction pump and the other end to atmosphere. The two arms of the tube are inclined to horizontal at an angle of 45° each. A small pressure difference is created between two columns when the suction pump is removed. Will the column of mercury in V-tube execute simple harmonic motion? Neglect capillary and viscous forces.Find the time period of oscillation.",
+      "options": [],
+      "answer": "Yes, SHM with period $T = 2\\pi\\sqrt{\\dfrac{L}{\\sqrt{2}\\,g}}$ (where $L$ is the total length of the mercury column).",
+      "answerText": "Yes; $T = 2\\pi\\sqrt{\\dfrac{L}{\\sqrt{2}\\,g}}$",
+      "solution": "Let total length of the mercury column be $L$, cross-sectional area $A$, density $\\rho$, and total mass $m = A L \\rho$. When displaced by distance $y$ along one arm (inclined at $45^\\circ$ to the horizontal), the vertical height rises by $y\\sin 45^\\circ$ in one arm and falls by $y\\sin 45^\\circ$ in the other, creating a vertical level difference $\\Delta h = 2y\\sin 45^\\circ = \\sqrt{2}\\,y$.\n\nThe restoring pressure difference $\\rho g \\Delta h$ produces a restoring force along the tube:\n$$F = -A(\\rho g \\sqrt{2}\\,y) = -(\\sqrt{2} A\\rho g)y$$\n\nSince $F \\propto -y$, the mercury executes **SHM** with time period:\n$$T = 2\\pi\\sqrt{\\dfrac{m}{\\sqrt{2} A\\rho g}} = 2\\pi\\sqrt{\\dfrac{L}{\\sqrt{2}\\,g}}$$"
+    },
+    {
+      "id": "ex-14-39",
+      "num": "14.39",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A tunnel is dug through the centre of the Earth. Show that a body of mass ‘m’ when dropped from rest from one end of the tunnel will execute simple harmonic motion.",
+      "options": [],
+      "answer": "SHM with period $T = 2\\pi\\sqrt{\\dfrac{R}{g}} \\approx 84.6\\ \\text{min}$.",
+      "answerText": "SHM with $T = 2\\pi\\sqrt{R/g} \\approx 84.6\\ \\text{min}$.",
+      "solution": "Assuming uniform Earth of mass $M$ and radius $R$, at distance $x$ from the centre, only the inner sphere of radius $x$ attracts the body of mass $m$. Its gravitational acceleration toward the centre is $g(x) = g\\dfrac{x}{R}$, so the restoring force is:\n$$F = -m g\\dfrac{x}{R} = -\\left(\\dfrac{mg}{R}\\right)x$$\n\nSince $F = -kx$ with $k = mg/R$, the body executes **SHM** with time period:\n$$T = 2\\pi\\sqrt{\\dfrac{m}{k}} = 2\\pi\\sqrt{\\dfrac{R}{g}} \\approx 84.6\\ \\text{min}$$"
+    },
+    {
+      "id": "ex-14-40",
+      "num": "14.40",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A simple pendulum of time period 1s and length l is hung from a fixed support at O, such that the bob is at a distance H vertically above A qo OP=l on the ground (Fig. 14.11). The amplitude is θo . The string snaps at θ = θ0 /2. Find the time taken by the bob to P hit the ground. Also find distance from A where bob H hits the ground. Assume θ0 A to be small so that sin θ0 θ0 and cos θ0 1. Fig. 14.11",
+      "options": [],
+      "answer": "Time to hit ground $t \\approx \\sqrt{\\dfrac{2H}{g}}$; horizontal distance from $A$ is $x \\approx \\dfrac{l\\theta_0}{2} + \\pi\\sqrt{3}\\,l\\theta_0\\sqrt{\\dfrac{2H}{g}}$ (if moving toward mean) or $\\left|\\dfrac{l\\theta_0}{2} - \\pi\\sqrt{3}\\,l\\theta_0\\sqrt{\\dfrac{2H}{g}}\\right|$.",
+      "answerText": "$t \\approx \\sqrt{\\dfrac{2H}{g}}$; $x \\approx l\\theta_0\\left(\\dfrac{1}{2} \\pm \\pi\\sqrt{\\dfrac{6H}{g}}\\right)$",
+      "solution": "Given: $T = 1\\ \\text{s} \\implies \\omega = \\dfrac{2\\pi}{T} = 2\\pi\\ \\text{rad s}^{-1}$, small amplitude $\\theta_0$.\n\nAt $\\theta = \\theta_0 / 2$, the horizontal displacement from $A$ is $x_0 = l\\sin(\\theta_0/2) \\approx \\dfrac{l\\theta_0}{2}$, and the bob's speed is:\n$$v = l\\omega\\sqrt{\\theta_0^2 - (\\theta_0/2)^2} = \\dfrac{\\sqrt{3}}{2}\\omega l\\theta_0 = \\pi\\sqrt{3}\\,l\\theta_0$$\nFor small $\\theta_0$, the velocity at the instant the string snaps is nearly horizontal ($v_x \\approx \\pm v$, $v_y \\approx 0$) and the bob's height above ground is $\\approx H$.\n\n- Time taken to fall height $H$ under gravity: $t = \\sqrt{\\dfrac{2H}{g}}$.\n- Horizontal distance from $A$ where the bob hits the ground:\n$$x = \\left|\\dfrac{l\\theta_0}{2} \\pm v t\\right| = \\left|\\dfrac{l\\theta_0}{2} \\pm \\pi\\sqrt{3}\\,l\\theta_0\\sqrt{\\dfrac{2H}{g}}\\right|$$\n(Plus sign if moving away from $A$; minus sign if moving toward $A$ when the string snaps.)"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "bookId": "maths-9-p1",
+  "chapterId": "ch7-the-mathematics-of-maybe-introduction-to-probability",
+  "chapterTitle": "The Mathematics of Maybe: Introduction to Probability",
+  "section": "examples",
+  "count": 7,
+  "questions": [
+    {
+      "id": "eg-7-1",
+      "num": "7.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Experiment: A coin is tossed Possible Outcomes: Heads (H) or Tails (T) (See Fig. 7.2) Sample Space: {H, T} Experiment: A die is rolled Possible Outcomes: The top side of the die shows 1, 2, 3, 4, 5, or 6 dots (See Fig. 7.3) Sample Space: {1, 2, 3, 4, 5, 6}",
+      "options": [],
+      "answer": "Coin toss sample space: $\\{H, T\\}$ (2 outcomes); Die roll sample space: $\\{1, 2, 3, 4, 5, 6\\}$ (6 outcomes).",
+      "answerText": "Coin toss sample space: $\\{H, T\\}$ (2 outcomes); Die roll sample space: $\\{1, 2, 3, 4, 5, 6\\}$ (6 outcomes).",
+      "solution": "The **sample space** $S$ is the set of all possible outcomes of a random experiment:\n- Coin toss: $S = \\{H, T\\}$ ($n(S) = 2$).\n- Die roll: $S = \\{1, 2, 3, 4, 5, 6\\}$ ($n(S) = 6$).",
+      "figure": "data/ncert/figures/maths-9-p1/fig-7-2.png",
+      "figureCaption": "Fig. 7.2"
+    },
+    {
+      "id": "eg-7-2",
+      "num": "7.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Suppose you roll a die 50 times, and it lands on a 4 exactly 8 times. Experimental probability of rolling a 4 is = 0.16 or 16%. = 0.16. Relative frequency helps you understand probability based on actual data, rather than theoretical predictions. It is especially useful in statistics and data analysis when you are working with observed outcomes. We also say that the relative frequency of rolling a 4 is",
+      "options": [],
+      "answer": "$0.16$ ($16\\%$ or $\\frac{4}{25}$)",
+      "answerText": "$0.16$ ($16\\%$ or $\\frac{4}{25}$)",
+      "solution": "$$P_{\\text{exp}}(4) = \\frac{\\text{Times } 4 \\text{ occurred}}{\\text{Total rolls}} = \\frac{8}{50} = 0.16 = 16\\%$$",
+      "solutionFigure": "data/ncert/figures/maths-9-p1/fig-7-4.png",
+      "solutionFigureCaption": "Fig. 7.4"
+    },
+    {
+      "id": "eg-7-3",
+      "num": "7.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If you roll a standard 6-sided die, what is the theoretical probability of getting a 4?",
+      "options": [],
+      "answer": "$\\frac{1}{6}$ ($\\approx 0.167$)",
+      "answerText": "$\\frac{1}{6}$ ($\\approx 0.167$)",
+      "solution": "A fair 6-sided die has $6$ equally likely outcomes $\\{1,2,3,4,5,6\\}$, and $1$ favourable outcome ($4$):\n$$P(4) = \\frac{1}{6}$$"
+    },
+    {
+      "id": "eg-7-4",
+      "num": "7.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A letter is picked at random from the word ‘PROBABILITY’. What is the probability of picking the letter B?",
+      "options": [],
+      "answer": "$\\frac{2}{11}$",
+      "answerText": "$\\frac{2}{11}$",
+      "solution": "'PROBABILITY' has $11$ letters in total, of which $2$ are 'B'.\n$$P(\\text{B}) = \\frac{2}{11}$$"
+    },
+    {
+      "id": "eg-7-5",
+      "num": "7.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Suppose you anonymously collect information regarding the favourite fruit of 50 students in your class. Let us assume that the results are: 20 students like mango, 15 students like apples, 10 students like bananas, and 5 students like grapes. Let us play a game! Suppose we randomly pick one student from the class and try to guess their favourite fruit. What’s the probability that the student’s favourite fruit is mango? Statistical probability is based on collected data. So, a reasonable estimate that the student’s favourite fruit is mango is Probability of mango as the favourite fruit =",
+      "options": [],
+      "answer": "Empirical probability of any fruit $= \\frac{\\text{Students choosing it}}{50}$ (e.g., $\\frac{20}{50} = \\frac{2}{5} = 40\\%$ for the fruit chosen by $20$ students).",
+      "answerText": "Empirical probability of any fruit $= \\frac{\\text{Students choosing it}}{50}$ (e.g., $\\frac{20}{50} = \\frac{2}{5} = 40\\%$ for the fruit chosen by $20$ students).",
+      "solution": "With $50$ surveyed students, divide each fruit's frequency by $50$:\n$$P(\\text{fruit}) = \\frac{\\text{Number of students who chose it}}{50}$$\nFor $20$ students: $P = \\frac{20}{50} = 0.4$ ($40\\%$)."
+    },
+    {
+      "id": "eg-7-6",
+      "num": "7.6",
+      "tag": "Example 6",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let us say you are playing Snakes and Ladders, and you are rolling a fair 6-sided die to move. You have just rolled the die three times in a row, and each time you got a 6. Now, you think: ‘I have already rolled three 6s — there is no way I will get a 6 again on the next roll!’ This thinking is Gambler’s Fallacy — because each roll of the die is an independent event. The probability of rolling a 6 is always: ≈ 0.166 or 16.6%. It does not change based on what happened in previous turns. Key Idea: In Snakes and Ladders, as in many games of chance, each roll of dice is independent. The Gambler’s Fallacy tricks people into believing there is a pattern, when in fact, such randomness has no memory.",
+      "options": [],
+      "answer": "$\\frac{1}{6}$ (each roll of a fair die is independent of previous rolls).",
+      "answerText": "$\\frac{1}{6}$ (each roll of a fair die is independent of previous rolls).",
+      "solution": "A fair die has no memory of past rolls. Even after rolling three 6's in a row, the probability of getting a 6 on the next roll remains exactly **$\\frac{1}{6}$**."
+    },
+    {
+      "id": "eg-7-7",
+      "num": "7.7",
+      "tag": "Example 7",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Experiment: Toss a fair coin two times. Tree Diagram (See Fig. 7.6): From a single point draw a line to each of the possible outcomes of the first toss. From each of these outcomes draw two lines to each possible outcome. Do you see that the tree diagram shows 4 possible outcomes? Hence the Sample Space S = {HH, HT, TH, TT}.",
+      "options": [],
+      "answer": "Sample space $S = \\{HH, HT, TH, TT\\}$ ($4$ equally likely outcomes).",
+      "answerText": "Sample space $S = \\{HH, HT, TH, TT\\}$ ($4$ equally likely outcomes).",
+      "solution": "First toss branches to $H$ or $T$; from each, the second toss branches to $H$ or $T$, giving $4$ paths: **$HH, HT, TH, TT$** (each with probability $\\frac{1}{4}$).",
+      "figure": "data/ncert/figures/maths-9-p1/fig-7-6.png",
+      "figureCaption": "Fig. 7.6"
+    }
+  ]
+}

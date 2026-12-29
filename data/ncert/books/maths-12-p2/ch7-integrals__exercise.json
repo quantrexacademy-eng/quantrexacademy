@@ -1,0 +1,1466 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch7-integrals",
+  "chapterTitle": "Integrals",
+  "section": "exercise",
+  "count": 100,
+  "questions": [
+    {
+      "id": "tb-7-1-1",
+      "num": "7.1.1",
+      "tag": "Exercise 7.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find an anti-derivative (or integral) of $\\sin 2x$ by the method of inspection.",
+      "options": [],
+      "answer": "$-\\dfrac{1}{2}\\cos 2x$",
+      "answerText": "$-\\dfrac{1}{2}\\cos 2x$",
+      "solution": "**Answer:** $-\\dfrac{1}{2}\\cos 2x$\n\nSince $\\dfrac{d}{dx}(\\cos 2x) = -2\\sin 2x$, we have $\\sin 2x = \\dfrac{d}{dx}\\!\\left(-\\dfrac{1}{2}\\cos 2x\\right)$."
+    },
+    {
+      "id": "tb-7-1-4",
+      "num": "7.1.4",
+      "tag": "Exercise 7.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find an anti-derivative (or integral) of $(ax + b)^2$ by the method of inspection.",
+      "options": [],
+      "answer": "$\\dfrac{(ax + b)^3}{3a}$",
+      "answerText": "$\\dfrac{(ax + b)^3}{3a}$",
+      "solution": "**Answer:** $\\dfrac{(ax + b)^3}{3a}$\n\nSince $\\dfrac{d}{dx}(ax + b)^3 = 3a(ax + b)^2$, an anti-derivative is $\\dfrac{(ax + b)^3}{3a}$."
+    },
+    {
+      "id": "tb-7-1-6",
+      "num": "7.1.6",
+      "tag": "Exercise 7.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the integral $\\displaystyle\\int (4e^{3x} + 1)\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{4}{3}e^{3x} + x + C$",
+      "answerText": "$\\dfrac{4}{3}e^{3x} + x + C$",
+      "solution": "**Answer:** $\\dfrac{4}{3}e^{3x} + x + C$\n\n$\\displaystyle\\int (4e^{3x} + 1)\\,dx = 4\\cdot\\dfrac{e^{3x}}{3} + x + C = \\dfrac{4}{3}e^{3x} + x + C$."
+    },
+    {
+      "id": "tb-7-1-9",
+      "num": "7.1.9",
+      "tag": "Exercise 7.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the integral $\\displaystyle\\int (2x^2 + e^x)\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{2}{3}x^3 + e^x + C$",
+      "answerText": "$\\dfrac{2}{3}x^3 + e^x + C$",
+      "solution": "**Answer:** $\\dfrac{2}{3}x^3 + e^x + C$\n\n$\\displaystyle\\int (2x^2 + e^x)\\,dx = \\dfrac{2}{3}x^3 + e^x + C$."
+    },
+    {
+      "id": "tb-7-1-12",
+      "num": "7.1.12",
+      "tag": "Exercise 7.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the integral $\\displaystyle\\int \\dfrac{x^3 + 3x + 4}{\\sqrt{x}}\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{2}{7}x^{7/2} + 2x^{3/2} + 8\\sqrt{x} + C$",
+      "answerText": "$\\dfrac{2}{7}x^{7/2} + 2x^{3/2} + 8\\sqrt{x} + C$",
+      "solution": "**Answer:** $\\dfrac{2}{7}x^{7/2} + 2x^{3/2} + 8\\sqrt{x} + C$\n\n$\\displaystyle\\int (x^{5/2} + 3x^{1/2} + 4x^{-1/2})\\,dx = \\dfrac{2}{7}x^{7/2} + 2x^{3/2} + 8\\sqrt{x} + C$."
+    },
+    {
+      "id": "tb-7-1-17",
+      "num": "7.1.17",
+      "tag": "Exercise 7.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the integral $\\displaystyle\\int (2x^2 - 3\\sin x + 5\\sqrt{x})\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{2}{3}x^3 + 3\\cos x + \\dfrac{10}{3}x^{3/2} + C$",
+      "answerText": "$\\dfrac{2}{3}x^3 + 3\\cos x + \\dfrac{10}{3}x^{3/2} + C$",
+      "solution": "**Answer:** $\\dfrac{2}{3}x^3 + 3\\cos x + \\dfrac{10}{3}x^{3/2} + C$\n\nIntegrating term by term: $\\dfrac{2}{3}x^3 + 3\\cos x + \\dfrac{10}{3}x^{3/2} + C$."
+    },
+    {
+      "id": "tb-7-1-19",
+      "num": "7.1.19",
+      "tag": "Exercise 7.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the integral $\\displaystyle\\int \\dfrac{\\sec^2 x}{\\operatorname{cosec}^2 x}\\,dx$.",
+      "options": [],
+      "answer": "$\\tan x - x + C$",
+      "answerText": "$\\tan x - x + C$",
+      "solution": "**Answer:** $\\tan x - x + C$\n\n$\\displaystyle\\int \\tan^2 x\\,dx = \\int (\\sec^2 x - 1)\\,dx = \\tan x - x + C$."
+    },
+    {
+      "id": "tb-7-1-21",
+      "num": "7.1.21",
+      "tag": "Exercise 7.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The anti-derivative of $\\left(\\sqrt{x} + \\dfrac{1}{\\sqrt{x}}\\right)$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{3}x^{\\frac{3}{2}} + 2x^{\\frac{1}{2}} + C$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2}{3}x^{\\frac{3}{2}} + \\dfrac{1}{2}x^{\\frac{1}{2}} + C$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2}{3}x^{\\frac{3}{2}} + 2x^{\\frac{1}{2}} + C$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{2}x^{\\frac{3}{2}} + \\dfrac{1}{2}x^{\\frac{1}{2}} + C$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $\\dfrac{2}{3}x^{3/2} + 2x^{1/2} + C$",
+      "solution": "**Answer:** (C) $\\dfrac{2}{3}x^{3/2} + 2x^{1/2} + C$\n\n$\\displaystyle\\int (x^{1/2} + x^{-1/2})\\,dx = \\dfrac{2}{3}x^{3/2} + 2x^{1/2} + C$."
+    },
+    {
+      "id": "tb-7-1-22",
+      "num": "7.1.22",
+      "tag": "Exercise 7.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\dfrac{d}{dx}f(x) = 4x^3 - \\dfrac{3}{x^4}$ such that $f(2) = 0$, then $f(x)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x^4 + \\dfrac{1}{x^3} - \\dfrac{129}{8}$"
+        },
+        {
+          "key": "b",
+          "text": "$x^4 + \\dfrac{1}{x^3} + \\dfrac{129}{8}$"
+        },
+        {
+          "key": "c",
+          "text": "$x^4 - \\dfrac{1}{x^3} + \\dfrac{129}{8}$"
+        },
+        {
+          "key": "d",
+          "text": "$x^4 - \\dfrac{1}{x^3} - \\dfrac{129}{8}$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $x^4 + \\dfrac{1}{x^3} - \\dfrac{129}{8}$",
+      "solution": "**Answer:** (A) $x^4 + \\dfrac{1}{x^3} - \\dfrac{129}{8}$\n\n$f(x) = x^4 + \\dfrac{1}{x^3} + C$. Using $f(2) = 0$ gives $C = -\\dfrac{129}{8}$."
+    },
+    {
+      "id": "tb-7-2-4",
+      "num": "7.2.4",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\sin x \\sin(\\cos x)$.",
+      "options": [],
+      "answer": "$\\cos(\\cos x) + C$",
+      "answerText": "$\\cos(\\cos x) + C$",
+      "solution": "**Answer:** $\\cos(\\cos x) + C$\n\nPut $t = \\cos x \\Rightarrow dt = -\\sin x\\,dx$: $-\\displaystyle\\int \\sin t\\,dt = \\cos(\\cos x) + C$."
+    },
+    {
+      "id": "tb-7-2-6",
+      "num": "7.2.6",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\sqrt{ax + b}$.",
+      "options": [],
+      "answer": "$\\dfrac{2}{3a}(ax + b)^{3/2} + C$",
+      "answerText": "$\\dfrac{2}{3a}(ax + b)^{3/2} + C$",
+      "solution": "**Answer:** $\\dfrac{2}{3a}(ax + b)^{3/2} + C$\n\nPut $t = ax + b$: $\\dfrac{1}{a}\\displaystyle\\int t^{1/2}\\,dt = \\dfrac{2}{3a}(ax + b)^{3/2} + C$."
+    },
+    {
+      "id": "tb-7-2-9",
+      "num": "7.2.9",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $(4x + 2)\\sqrt{x^2 + x + 1}$.",
+      "options": [],
+      "answer": "$\\dfrac{4}{3}(x^2 + x + 1)^{3/2} + C$",
+      "answerText": "$\\dfrac{4}{3}(x^2 + x + 1)^{3/2} + C$",
+      "solution": "**Answer:** $\\dfrac{4}{3}(x^2 + x + 1)^{3/2} + C$\n\nPut $t = x^2 + x + 1 \\Rightarrow (4x + 2)\\,dx = 2\\,dt$: $2\\displaystyle\\int t^{1/2}\\,dt = \\dfrac{4}{3}(x^2 + x + 1)^{3/2} + C$."
+    },
+    {
+      "id": "tb-7-2-12",
+      "num": "7.2.12",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $(x^3 - 1)^{1/3} x^5$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{7}(x^3 - 1)^{7/3} + \\dfrac{1}{4}(x^3 - 1)^{4/3} + C$",
+      "answerText": "$\\dfrac{1}{7}(x^3 - 1)^{7/3} + \\dfrac{1}{4}(x^3 - 1)^{4/3} + C$",
+      "solution": "**Answer:** $\\dfrac{1}{7}(x^3 - 1)^{7/3} + \\dfrac{1}{4}(x^3 - 1)^{4/3} + C$\n\nPut $t = x^3 - 1$: $\\dfrac{1}{3}\\displaystyle\\int t^{1/3}(t + 1)\\,dt = \\dfrac{1}{7}(x^3 - 1)^{7/3} + \\dfrac{1}{4}(x^3 - 1)^{4/3} + C$."
+    },
+    {
+      "id": "tb-7-2-15",
+      "num": "7.2.15",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{x}{9 - 4x^2}$.",
+      "options": [],
+      "answer": "$-\\dfrac{1}{8}\\log|9 - 4x^2| + C$",
+      "answerText": "$-\\dfrac{1}{8}\\log|9 - 4x^2| + C$",
+      "solution": "**Answer:** $-\\dfrac{1}{8}\\log|9 - 4x^2| + C$\n\nPut $t = 9 - 4x^2 \\Rightarrow dt = -8x\\,dx$: $-\\dfrac{1}{8}\\displaystyle\\int \\dfrac{dt}{t} = -\\dfrac{1}{8}\\log|9 - 4x^2| + C$."
+    },
+    {
+      "id": "tb-7-2-18",
+      "num": "7.2.18",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{e^{\\tan^{-1} x}}{1 + x^2}$.",
+      "options": [],
+      "answer": "$e^{\\tan^{-1} x} + C$",
+      "answerText": "$e^{\\tan^{-1} x} + C$",
+      "solution": "**Answer:** $e^{\\tan^{-1} x} + C$\n\nPut $t = \\tan^{-1} x \\Rightarrow dt = \\dfrac{dx}{1 + x^2}$: $\\displaystyle\\int e^t\\,dt = e^{\\tan^{-1} x} + C$."
+    },
+    {
+      "id": "tb-7-2-21",
+      "num": "7.2.21",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\tan^2(2x - 3)$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}\\tan(2x - 3) - x + C$",
+      "answerText": "$\\dfrac{1}{2}\\tan(2x - 3) - x + C$",
+      "solution": "**Answer:** $\\dfrac{1}{2}\\tan(2x - 3) - x + C$\n\n$\\displaystyle\\int [\\sec^2(2x - 3) - 1]\\,dx = \\dfrac{1}{2}\\tan(2x - 3) - x + C$."
+    },
+    {
+      "id": "tb-7-2-24",
+      "num": "7.2.24",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{2\\cos x - 3\\sin x}{6\\cos x + 4\\sin x}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}\\log|3\\cos x + 2\\sin x| + C$",
+      "answerText": "$\\dfrac{1}{2}\\log|3\\cos x + 2\\sin x| + C$",
+      "solution": "**Answer:** $\\dfrac{1}{2}\\log|3\\cos x + 2\\sin x| + C$\n\nPut $t = 3\\cos x + 2\\sin x$: $\\dfrac{1}{2}\\displaystyle\\int \\dfrac{dt}{t} = \\dfrac{1}{2}\\log|3\\cos x + 2\\sin x| + C$."
+    },
+    {
+      "id": "tb-7-2-27",
+      "num": "7.2.27",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\sqrt{\\sin 2x}\\cos 2x$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{3}(\\sin 2x)^{3/2} + C$",
+      "answerText": "$\\dfrac{1}{3}(\\sin 2x)^{3/2} + C$",
+      "solution": "**Answer:** $\\dfrac{1}{3}(\\sin 2x)^{3/2} + C$\n\nPut $t = \\sin 2x \\Rightarrow dt = 2\\cos 2x\\,dx$: $\\dfrac{1}{2}\\displaystyle\\int t^{1/2}\\,dt = \\dfrac{1}{3}(\\sin 2x)^{3/2} + C$."
+    },
+    {
+      "id": "tb-7-2-30",
+      "num": "7.2.30",
+      "tag": "Exercise 7.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{\\sin x}{1 + \\cos x}$.",
+      "options": [],
+      "answer": "$-\\log|1 + \\cos x| + C$",
+      "answerText": "$-\\log|1 + \\cos x| + C$",
+      "solution": "**Answer:** $-\\log|1 + \\cos x| + C$\n\nPut $t = 1 + \\cos x \\Rightarrow dt = -\\sin x\\,dx$: $-\\displaystyle\\int \\dfrac{dt}{t} = -\\log|1 + \\cos x| + C$."
+    },
+    {
+      "id": "tb-7-3-1",
+      "num": "7.3.1",
+      "tag": "Exercise 7.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\sin^2(2x + 5)$.",
+      "options": [],
+      "answer": "$\\dfrac{x}{2} - \\dfrac{1}{8}\\sin(4x + 10) + C$",
+      "answerText": "$\\dfrac{x}{2} - \\dfrac{1}{8}\\sin(4x + 10) + C$",
+      "solution": "**Answer:** $\\dfrac{x}{2} - \\dfrac{1}{8}\\sin(4x + 10) + C$\n\n$\\displaystyle\\int \\dfrac{1 - \\cos(4x + 10)}{2}\\,dx = \\dfrac{x}{2} - \\dfrac{1}{8}\\sin(4x + 10) + C$."
+    },
+    {
+      "id": "tb-7-3-4",
+      "num": "7.3.4",
+      "tag": "Exercise 7.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\sin^3(2x + 1)$.",
+      "options": [],
+      "answer": "$-\\dfrac{1}{2}\\cos(2x + 1) + \\dfrac{1}{6}\\cos^3(2x + 1) + C$",
+      "answerText": "$-\\dfrac{1}{2}\\cos(2x + 1) + \\dfrac{1}{6}\\cos^3(2x + 1) + C$",
+      "solution": "**Answer:** $-\\dfrac{1}{2}\\cos(2x + 1) + \\dfrac{1}{6}\\cos^3(2x + 1) + C$\n\nPut $t = \\cos(2x + 1)$: $-\\dfrac{1}{2}\\displaystyle\\int (1 - t^2)\\,dt = -\\dfrac{1}{2}\\cos(2x + 1) + \\dfrac{1}{6}\\cos^3(2x + 1) + C$."
+    },
+    {
+      "id": "tb-7-3-7",
+      "num": "7.3.7",
+      "tag": "Exercise 7.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\sin 4x \\sin 8x$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{8}\\sin 4x - \\dfrac{1}{24}\\sin 12x + C$",
+      "answerText": "$\\dfrac{1}{8}\\sin 4x - \\dfrac{1}{24}\\sin 12x + C$",
+      "solution": "**Answer:** $\\dfrac{1}{8}\\sin 4x - \\dfrac{1}{24}\\sin 12x + C$\n\n$\\dfrac{1}{2}\\displaystyle\\int (\\cos 4x - \\cos 12x)\\,dx = \\dfrac{1}{8}\\sin 4x - \\dfrac{1}{24}\\sin 12x + C$."
+    },
+    {
+      "id": "tb-7-3-10",
+      "num": "7.3.10",
+      "tag": "Exercise 7.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\sin^4 x$.",
+      "options": [],
+      "answer": "$\\dfrac{3x}{8} - \\dfrac{1}{4}\\sin 2x + \\dfrac{1}{32}\\sin 4x + C$",
+      "answerText": "$\\dfrac{3x}{8} - \\dfrac{1}{4}\\sin 2x + \\dfrac{1}{32}\\sin 4x + C$",
+      "solution": "**Answer:** $\\dfrac{3x}{8} - \\dfrac{1}{4}\\sin 2x + \\dfrac{1}{32}\\sin 4x + C$\n\n$\\sin^4 x = \\dfrac{3}{8} - \\dfrac{1}{2}\\cos 2x + \\dfrac{1}{8}\\cos 4x$, giving $\\dfrac{3x}{8} - \\dfrac{1}{4}\\sin 2x + \\dfrac{1}{32}\\sin 4x + C$."
+    },
+    {
+      "id": "tb-7-3-13",
+      "num": "7.3.13",
+      "tag": "Exercise 7.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{\\cos 2x - \\cos 2\\alpha}{\\cos x - \\cos\\alpha}$.",
+      "options": [],
+      "answer": "$2(\\sin x + x\\cos\\alpha) + C$",
+      "answerText": "$2(\\sin x + x\\cos\\alpha) + C$",
+      "solution": "**Answer:** $2(\\sin x + x\\cos\\alpha) + C$\n\nSimplifies to $2(\\cos x + \\cos\\alpha)$, whose integral is $2(\\sin x + x\\cos\\alpha) + C$."
+    },
+    {
+      "id": "tb-7-3-16",
+      "num": "7.3.16",
+      "tag": "Exercise 7.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\tan^4 x$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{3}\\tan^3 x - \\tan x + x + C$",
+      "answerText": "$\\dfrac{1}{3}\\tan^3 x - \\tan x + x + C$",
+      "solution": "**Answer:** $\\dfrac{1}{3}\\tan^3 x - \\tan x + x + C$\n\n$\\tan^4 x = \\tan^2 x\\sec^2 x - \\sec^2 x + 1$, giving $\\dfrac{1}{3}\\tan^3 x - \\tan x + x + C$."
+    },
+    {
+      "id": "tb-7-3-19",
+      "num": "7.3.19",
+      "tag": "Exercise 7.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{1}{\\sin x\\cos^3 x}$.",
+      "options": [],
+      "answer": "$\\log|\\tan x| + \\dfrac{1}{2}\\tan^2 x + C$",
+      "answerText": "$\\log|\\tan x| + \\dfrac{1}{2}\\tan^2 x + C$",
+      "solution": "**Answer:** $\\log|\\tan x| + \\dfrac{1}{2}\\tan^2 x + C$\n\nDividing by $\\cos^4 x$ and putting $t = \\tan x$: $\\displaystyle\\int \\left(\\dfrac{1}{t} + t\\right)dt = \\log|\\tan x| + \\dfrac{1}{2}\\tan^2 x + C$."
+    },
+    {
+      "id": "tb-7-3-23",
+      "num": "7.3.23",
+      "tag": "Exercise 7.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int \\dfrac{\\sin^2 x - \\cos^2 x}{\\sin^2 x\\cos^2 x}\\,dx$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\tan x + \\cot x + C$"
+        },
+        {
+          "key": "b",
+          "text": "$\\tan x - \\cot x + C$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\tan x + \\cot x + C$"
+        },
+        {
+          "key": "d",
+          "text": "$\\tan x + \\sec x + C$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $\\tan x + \\cot x + C$",
+      "solution": "**Answer:** (A) $\\tan x + \\cot x + C$\n\n$\\displaystyle\\int (\\sec^2 x - \\operatorname{cosec}^2 x)\\,dx = \\tan x + \\cot x + C$."
+    },
+    {
+      "id": "tb-7-3-24",
+      "num": "7.3.24",
+      "tag": "Exercise 7.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int \\dfrac{e^x(1 + x)}{\\cos^2(e^x x)}\\,dx$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-\\cot(e^x x) + C$"
+        },
+        {
+          "key": "b",
+          "text": "$\\tan(x e^x) + C$"
+        },
+        {
+          "key": "c",
+          "text": "$\\tan(e^x) + C$"
+        },
+        {
+          "key": "d",
+          "text": "$\\cot(e^x) + C$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\tan(xe^x) + C$",
+      "solution": "**Answer:** (B) $\\tan(xe^x) + C$\n\nPut $t = xe^x \\Rightarrow dt = e^x(1 + x)\\,dx$: $\\displaystyle\\int \\sec^2 t\\,dt = \\tan(xe^x) + C$."
+    },
+    {
+      "id": "tb-7-4-1",
+      "num": "7.4.1",
+      "tag": "Exercise 7.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\dfrac{3x^2}{x^6 + 1}$.",
+      "options": [],
+      "answer": "$\\tan^{-1}(x^3) + C$",
+      "answerText": "$\\tan^{-1}(x^3) + C$",
+      "solution": "**Answer:** $\\tan^{-1}(x^3) + C$\n\nPut $t = x^3$: $\\displaystyle\\int \\dfrac{dt}{t^2 + 1} = \\tan^{-1}(x^3) + C$."
+    },
+    {
+      "id": "tb-7-4-4",
+      "num": "7.4.4",
+      "tag": "Exercise 7.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\dfrac{1}{\\sqrt{9 - 25x^2}}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{5}\\sin^{-1}\\!\\left(\\dfrac{5x}{3}\\right) + C$",
+      "answerText": "$\\dfrac{1}{5}\\sin^{-1}\\!\\left(\\dfrac{5x}{3}\\right) + C$",
+      "solution": "**Answer:** $\\dfrac{1}{5}\\sin^{-1}\\!\\left(\\dfrac{5x}{3}\\right) + C$\n\nPut $t = 5x$: $\\dfrac{1}{5}\\displaystyle\\int \\dfrac{dt}{\\sqrt{3^2 - t^2}} = \\dfrac{1}{5}\\sin^{-1}\\!\\left(\\dfrac{5x}{3}\\right) + C$."
+    },
+    {
+      "id": "tb-7-4-7",
+      "num": "7.4.7",
+      "tag": "Exercise 7.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{x - 1}{\\sqrt{x^2 - 1}}$.",
+      "options": [],
+      "answer": "$\\sqrt{x^2 - 1} - \\log|x + \\sqrt{x^2 - 1}| + C$",
+      "answerText": "$\\sqrt{x^2 - 1} - \\log|x + \\sqrt{x^2 - 1}| + C$",
+      "solution": "**Answer:** $\\sqrt{x^2 - 1} - \\log|x + \\sqrt{x^2 - 1}| + C$\n\nSplit as $\\displaystyle\\int \\dfrac{x}{\\sqrt{x^2 - 1}}\\,dx - \\int \\dfrac{1}{\\sqrt{x^2 - 1}}\\,dx = \\sqrt{x^2 - 1} - \\log|x + \\sqrt{x^2 - 1}| + C$."
+    },
+    {
+      "id": "tb-7-4-10",
+      "num": "7.4.10",
+      "tag": "Exercise 7.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{1}{\\sqrt{x^2 + 2x + 2}}$.",
+      "options": [],
+      "answer": "$\\log|(x + 1) + \\sqrt{x^2 + 2x + 2}| + C$",
+      "answerText": "$\\log|(x + 1) + \\sqrt{x^2 + 2x + 2}| + C$",
+      "solution": "**Answer:** $\\log|(x + 1) + \\sqrt{x^2 + 2x + 2}| + C$\n\nWrite $x^2 + 2x + 2 = (x + 1)^2 + 1^2$ and use the standard $\\log|t + \\sqrt{t^2 + a^2}|$ formula."
+    },
+    {
+      "id": "tb-7-4-13",
+      "num": "7.4.13",
+      "tag": "Exercise 7.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{1}{\\sqrt{(x - 1)(x - 2)}}$.",
+      "options": [],
+      "answer": "$\\log\\left|\\left(x - \\dfrac{3}{2}\\right) + \\sqrt{x^2 - 3x + 2}\\right| + C$",
+      "answerText": "$\\log\\left|\\left(x - \\dfrac{3}{2}\\right) + \\sqrt{x^2 - 3x + 2}\\right| + C$",
+      "solution": "**Answer:** $\\log\\left|\\left(x - \\dfrac{3}{2}\\right) + \\sqrt{x^2 - 3x + 2}\\right| + C$\n\nComplete the square: $\\left(x - \\dfrac{3}{2}\\right)^2 - \\left(\\dfrac{1}{2}\\right)^2$ and apply the standard formula."
+    },
+    {
+      "id": "tb-7-4-16",
+      "num": "7.4.16",
+      "tag": "Exercise 7.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{4x + 1}{\\sqrt{2x^2 + x - 3}}$.",
+      "options": [],
+      "answer": "$2\\sqrt{2x^2 + x - 3} + C$",
+      "answerText": "$2\\sqrt{2x^2 + x - 3} + C$",
+      "solution": "**Answer:** $2\\sqrt{2x^2 + x - 3} + C$\n\nPut $t = 2x^2 + x - 3$: $\\displaystyle\\int \\dfrac{dt}{\\sqrt{t}} = 2\\sqrt{2x^2 + x - 3} + C$."
+    },
+    {
+      "id": "tb-7-4-19",
+      "num": "7.4.19",
+      "tag": "Exercise 7.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{6x + 7}{\\sqrt{(x - 5)(x - 4)}}$.",
+      "options": [],
+      "answer": "$6\\sqrt{x^2 - 9x + 20} + 34\\log\\left|\\left(x - \\dfrac{9}{2}\\right) + \\sqrt{x^2 - 9x + 20}\\right| + C$",
+      "answerText": "$6\\sqrt{x^2 - 9x + 20} + 34\\log\\left|\\left(x - \\dfrac{9}{2}\\right) + \\sqrt{x^2 - 9x + 20}\\right| + C$",
+      "solution": "**Answer:** $6\\sqrt{x^2 - 9x + 20} + 34\\log\\left|\\left(x - \\dfrac{9}{2}\\right) + \\sqrt{x^2 - 9x + 20}\\right| + C$\n\nWrite $6x + 7 = 3(2x - 9) + 34$ and integrate both parts using $t = x^2 - 9x + 20$ and completing the square."
+    },
+    {
+      "id": "tb-7-4-22",
+      "num": "7.4.22",
+      "tag": "Exercise 7.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{x + 3}{x^2 - 2x - 5}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}\\log|x^2 - 2x - 5| + \\dfrac{2}{\\sqrt{6}}\\log\\left|\\dfrac{x - 1 - \\sqrt{6}}{x - 1 + \\sqrt{6}}\\right| + C$",
+      "answerText": "$\\dfrac{1}{2}\\log|x^2 - 2x - 5| + \\dfrac{2}{\\sqrt{6}}\\log\\left|\\dfrac{x - 1 - \\sqrt{6}}{x - 1 + \\sqrt{6}}\\right| + C$",
+      "solution": "**Answer:** $\\dfrac{1}{2}\\log|x^2 - 2x - 5| + \\dfrac{2}{\\sqrt{6}}\\log\\left|\\dfrac{x - 1 - \\sqrt{6}}{x - 1 + \\sqrt{6}}\\right| + C$\n\nWrite $x + 3 = \\dfrac{1}{2}(2x - 2) + 4$ and $x^2 - 2x - 5 = (x - 1)^2 - 6$, then integrate each term."
+    },
+    {
+      "id": "tb-7-4-24",
+      "num": "7.4.24",
+      "tag": "Exercise 7.4",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int \\dfrac{dx}{x^2 + 2x + 2}$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x\\tan^{-1}(x+1) + C$"
+        },
+        {
+          "key": "b",
+          "text": "$\\tan^{-1}(x+1) + C$"
+        },
+        {
+          "key": "c",
+          "text": "$(x+1)\\tan^{-1}x + C$"
+        },
+        {
+          "key": "d",
+          "text": "$\\tan^{-1}x + C$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\tan^{-1}(x + 1) + C$",
+      "solution": "**Answer:** (B) $\\tan^{-1}(x + 1) + C$\n\n$\\displaystyle\\int \\dfrac{dx}{(x + 1)^2 + 1} = \\tan^{-1}(x + 1) + C$."
+    },
+    {
+      "id": "tb-7-4-25",
+      "num": "7.4.25",
+      "tag": "Exercise 7.4",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int \\dfrac{dx}{\\sqrt{9x - 4x^2}}$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{9}\\sin^{-1}\\!\\left(\\dfrac{9x-8}{8}\\right) + C$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}\\sin^{-1}\\!\\left(\\dfrac{8x-9}{9}\\right) + C$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{3}\\sin^{-1}\\!\\left(\\dfrac{9x-8}{8}\\right) + C$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{2}\\sin^{-1}\\!\\left(\\dfrac{9x-8}{8}\\right) + C$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\dfrac{1}{2}\\sin^{-1}\\!\\left(\\dfrac{8x - 9}{9}\\right) + C$",
+      "solution": "**Answer:** (B) $\\dfrac{1}{2}\\sin^{-1}\\!\\left(\\dfrac{8x - 9}{9}\\right) + C$\n\nComplete the square: $9x - 4x^2 = 4\\left[\\left(\\dfrac{9}{8}\\right)^2 - \\left(x - \\dfrac{9}{8}\\right)^2\\right]$, giving $\\dfrac{1}{2}\\sin^{-1}\\!\\left(\\dfrac{8x - 9}{9}\\right) + C$."
+    },
+    {
+      "id": "tb-7-5-1",
+      "num": "7.5.1",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\dfrac{x}{(x + 1)(x + 2)}$.",
+      "options": [],
+      "answer": "$\\log\\left|\\dfrac{(x + 2)^2}{x + 1}\\right| + C$",
+      "answerText": "$\\log\\left|\\dfrac{(x + 2)^2}{x + 1}\\right| + C$",
+      "solution": "**Answer:** $\\log\\left|\\dfrac{(x + 2)^2}{x + 1}\\right| + C$\n\nPartial fractions: $\\dfrac{-1}{x + 1} + \\dfrac{2}{x + 2}$, giving $2\\log|x + 2| - \\log|x + 1| + C$."
+    },
+    {
+      "id": "tb-7-5-4",
+      "num": "7.5.4",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\dfrac{x}{(x - 1)(x - 2)(x - 3)}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}\\log|x - 1| - 2\\log|x - 2| + \\dfrac{3}{2}\\log|x - 3| + C$",
+      "answerText": "$\\dfrac{1}{2}\\log|x - 1| - 2\\log|x - 2| + \\dfrac{3}{2}\\log|x - 3| + C$",
+      "solution": "**Answer:** $\\dfrac{1}{2}\\log|x - 1| - 2\\log|x - 2| + \\dfrac{3}{2}\\log|x - 3| + C$\n\nPartial fractions: $\\dfrac{1/2}{x - 1} - \\dfrac{2}{x - 2} + \\dfrac{3/2}{x - 3}$, then integrate term by term."
+    },
+    {
+      "id": "tb-7-5-7",
+      "num": "7.5.7",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{x}{(x^2 + 1)(x - 1)}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}\\log|x - 1| - \\dfrac{1}{4}\\log(x^2 + 1) + \\dfrac{1}{2}\\tan^{-1} x + C$",
+      "answerText": "$\\dfrac{1}{2}\\log|x - 1| - \\dfrac{1}{4}\\log(x^2 + 1) + \\dfrac{1}{2}\\tan^{-1} x + C$",
+      "solution": "**Answer:** $\\dfrac{1}{2}\\log|x - 1| - \\dfrac{1}{4}\\log(x^2 + 1) + \\dfrac{1}{2}\\tan^{-1} x + C$\n\nPartial fractions: $\\dfrac{1/2}{x - 1} + \\dfrac{-\\frac{1}{2}x + \\frac{1}{2}}{x^2 + 1}$, then integrate each term."
+    },
+    {
+      "id": "tb-7-5-10",
+      "num": "7.5.10",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{2x - 3}{(x^2 - 1)(2x + 3)}$.",
+      "options": [],
+      "answer": "$\\dfrac{5}{2}\\log|x + 1| - \\dfrac{1}{10}\\log|x - 1| - \\dfrac{12}{5}\\log|2x + 3| + C$",
+      "answerText": "$\\dfrac{5}{2}\\log|x + 1| - \\dfrac{1}{10}\\log|x - 1| - \\dfrac{12}{5}\\log|2x + 3| + C$",
+      "solution": "**Answer:** $\\dfrac{5}{2}\\log|x + 1| - \\dfrac{1}{10}\\log|x - 1| - \\dfrac{12}{5}\\log|2x + 3| + C$\n\nPartial fractions: $\\dfrac{-1/10}{x - 1} + \\dfrac{5/2}{x + 1} - \\dfrac{24/5}{2x + 3}$, then integrate."
+    },
+    {
+      "id": "tb-7-5-13",
+      "num": "7.5.13",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{2}{(1 - x)(1 + x^2)}$.",
+      "options": [],
+      "answer": "$-\\log|1 - x| + \\dfrac{1}{2}\\log(1 + x^2) + \\tan^{-1} x + C$",
+      "answerText": "$-\\log|1 - x| + \\dfrac{1}{2}\\log(1 + x^2) + \\tan^{-1} x + C$",
+      "solution": "**Answer:** $-\\log|1 - x| + \\dfrac{1}{2}\\log(1 + x^2) + \\tan^{-1} x + C$\n\nPartial fractions: $\\dfrac{1}{1 - x} + \\dfrac{x + 1}{1 + x^2}$, then integrate."
+    },
+    {
+      "id": "tb-7-5-16",
+      "num": "7.5.16",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{1}{x(x^n + 1)}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{n}\\log\\left|\\dfrac{x^n}{x^n + 1}\\right| + C$",
+      "answerText": "$\\dfrac{1}{n}\\log\\left|\\dfrac{x^n}{x^n + 1}\\right| + C$",
+      "solution": "**Answer:** $\\dfrac{1}{n}\\log\\left|\\dfrac{x^n}{x^n + 1}\\right| + C$\n\nPut $t = x^n$: $\\dfrac{1}{n}\\displaystyle\\int \\left(\\dfrac{1}{t} - \\dfrac{1}{t + 1}\\right)dt = \\dfrac{1}{n}\\log\\left|\\dfrac{x^n}{x^n + 1}\\right| + C$."
+    },
+    {
+      "id": "tb-7-5-17",
+      "num": "7.5.17",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{\\cos x}{(1 - \\sin x)(2 - \\sin x)}$.",
+      "options": [],
+      "answer": "$\\log\\left|\\dfrac{2 - \\sin x}{1 - \\sin x}\\right| + C$",
+      "answerText": "$\\log\\left|\\dfrac{2 - \\sin x}{1 - \\sin x}\\right| + C$",
+      "solution": "**Answer:** $\\log\\left|\\dfrac{2 - \\sin x}{1 - \\sin x}\\right| + C$\n\nPut $t = \\sin x$: $\\displaystyle\\int \\left(\\dfrac{1}{1 - t} - \\dfrac{1}{2 - t}\\right)dt = \\log\\left|\\dfrac{2 - \\sin x}{1 - \\sin x}\\right| + C$."
+    },
+    {
+      "id": "tb-7-5-18",
+      "num": "7.5.18",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{(x^2 + 1)(x^2 + 2)}{(x^2 + 3)(x^2 + 4)}$.",
+      "options": [],
+      "answer": "$x + \\dfrac{2}{\\sqrt{3}}\\tan^{-1}\\!\\left(\\dfrac{x}{\\sqrt{3}}\\right) - 3\\tan^{-1}\\!\\left(\\dfrac{x}{2}\\right) + C$",
+      "answerText": "$x + \\dfrac{2}{\\sqrt{3}}\\tan^{-1}\\!\\left(\\dfrac{x}{\\sqrt{3}}\\right) - 3\\tan^{-1}\\!\\left(\\dfrac{x}{2}\\right) + C$",
+      "solution": "**Answer:** $x + \\dfrac{2}{\\sqrt{3}}\\tan^{-1}\\!\\left(\\dfrac{x}{\\sqrt{3}}\\right) - 3\\tan^{-1}\\!\\left(\\dfrac{x}{2}\\right) + C$\n\nRewrite as $1 + \\dfrac{2}{x^2 + 3} - \\dfrac{6}{x^2 + 4}$ and integrate each term."
+    },
+    {
+      "id": "tb-7-5-21",
+      "num": "7.5.21",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\dfrac{1}{e^x - 1}$.",
+      "options": [],
+      "answer": "$\\log\\left|\\dfrac{e^x - 1}{e^x}\\right| + C$",
+      "answerText": "$\\log\\left|\\dfrac{e^x - 1}{e^x}\\right| + C$",
+      "solution": "**Answer:** $\\log\\left|\\dfrac{e^x - 1}{e^x}\\right| + C$\n\nPut $t = e^x$: $\\displaystyle\\int \\left(\\dfrac{1}{t - 1} - \\dfrac{1}{t}\\right)dt = \\log\\left|\\dfrac{e^x - 1}{e^x}\\right| + C$."
+    },
+    {
+      "id": "tb-7-5-22",
+      "num": "7.5.22",
+      "tag": "Exercise 7.5",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int \\dfrac{x\\,dx}{(x - 1)(x - 2)}$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\log\\left|\\dfrac{(x-1)^2}{x-2}\\right| + C$"
+        },
+        {
+          "key": "b",
+          "text": "$\\log\\left|\\dfrac{(x-2)^2}{x-1}\\right| + C$"
+        },
+        {
+          "key": "c",
+          "text": "$\\log\\left|\\dfrac{x-1}{x-2}\\right| + C$"
+        },
+        {
+          "key": "d",
+          "text": "$\\log|(x-1)(x-2)| + C$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\log\\left|\\dfrac{(x - 2)^2}{x - 1}\\right| + C$",
+      "solution": "**Answer:** (B) $\\log\\left|\\dfrac{(x - 2)^2}{x - 1}\\right| + C$\n\nPartial fractions: $\\dfrac{-1}{x - 1} + \\dfrac{2}{x - 2}$, yielding $\\log\\left|\\dfrac{(x - 2)^2}{x - 1}\\right| + C$."
+    },
+    {
+      "id": "tb-7-5-23",
+      "num": "7.5.23",
+      "tag": "Exercise 7.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$\\displaystyle\\int \\dfrac{dx}{x(x^2 + 1)}$ equals",
+      "options": [],
+      "answer": "(A) $\\log|x| - \\dfrac{1}{2}\\log(x^2 + 1) + C$",
+      "answerText": "(A) $\\log|x| - \\dfrac{1}{2}\\log(x^2 + 1) + C$",
+      "solution": "**Answer:** (A) $\\log|x| - \\dfrac{1}{2}\\log(x^2 + 1) + C$\n\nPartial fractions: $\\dfrac{1}{x} - \\dfrac{x}{x^2 + 1}$, yielding $\\log|x| - \\dfrac{1}{2}\\log(x^2 + 1) + C$."
+    },
+    {
+      "id": "tb-7-6-1",
+      "num": "7.6.1",
+      "tag": "Exercise 7.6",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $x\\sin x$.",
+      "options": [],
+      "answer": "$-x\\cos x + \\sin x + C$",
+      "answerText": "$-x\\cos x + \\sin x + C$",
+      "solution": "**Answer:** $-x\\cos x + \\sin x + C$\n\nBy parts ($u = x, dv = \\sin x\\,dx$): $-x\\cos x + \\sin x + C$."
+    },
+    {
+      "id": "tb-7-6-5",
+      "num": "7.6.5",
+      "tag": "Exercise 7.6",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $x\\log 2x$.",
+      "options": [],
+      "answer": "$\\dfrac{x^2}{2}\\log 2x - \\dfrac{x^2}{4} + C$",
+      "answerText": "$\\dfrac{x^2}{2}\\log 2x - \\dfrac{x^2}{4} + C$",
+      "solution": "**Answer:** $\\dfrac{x^2}{2}\\log 2x - \\dfrac{x^2}{4} + C$\n\nBy parts ($u = \\log 2x, dv = x\\,dx$): $\\dfrac{x^2}{2}\\log 2x - \\dfrac{x^2}{4} + C$."
+    },
+    {
+      "id": "tb-7-6-9",
+      "num": "7.6.9",
+      "tag": "Exercise 7.6",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $x\\cos^{-1} x$.",
+      "options": [],
+      "answer": "$\\dfrac{2x^2 - 1}{4}\\cos^{-1} x - \\dfrac{x\\sqrt{1 - x^2}}{4} + C$",
+      "answerText": "$\\dfrac{2x^2 - 1}{4}\\cos^{-1} x - \\dfrac{x\\sqrt{1 - x^2}}{4} + C$",
+      "solution": "**Answer:** $\\dfrac{2x^2 - 1}{4}\\cos^{-1} x - \\dfrac{x\\sqrt{1 - x^2}}{4} + C$\n\nBy parts ($u = \\cos^{-1} x, dv = x\\,dx$) and writing $x^2 = 1 - (1 - x^2)$ gives the result."
+    },
+    {
+      "id": "tb-7-6-13",
+      "num": "7.6.13",
+      "tag": "Exercise 7.6",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\tan^{-1} x$.",
+      "options": [],
+      "answer": "$x\\tan^{-1} x - \\dfrac{1}{2}\\log(1 + x^2) + C$",
+      "answerText": "$x\\tan^{-1} x - \\dfrac{1}{2}\\log(1 + x^2) + C$",
+      "solution": "**Answer:** $x\\tan^{-1} x - \\dfrac{1}{2}\\log(1 + x^2) + C$\n\nBy parts ($u = \\tan^{-1} x, dv = dx$): $x\\tan^{-1} x - \\dfrac{1}{2}\\log(1 + x^2) + C$."
+    },
+    {
+      "id": "tb-7-6-16",
+      "num": "7.6.16",
+      "tag": "Exercise 7.6",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $e^x(\\sin x + \\cos x)$.",
+      "options": [],
+      "answer": "$e^x\\sin x + C$",
+      "answerText": "$e^x\\sin x + C$",
+      "solution": "**Answer:** $e^x\\sin x + C$\n\nMatches $\\displaystyle\\int e^x[f(x) + f'(x)]\\,dx = e^x f(x) + C$ with $f(x) = \\sin x$."
+    },
+    {
+      "id": "tb-7-6-19",
+      "num": "7.6.19",
+      "tag": "Exercise 7.6",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $e^x\\left(\\dfrac{1}{x} - \\dfrac{1}{x^2}\\right)$.",
+      "options": [],
+      "answer": "$\\dfrac{e^x}{x} + C$",
+      "answerText": "$\\dfrac{e^x}{x} + C$",
+      "solution": "**Answer:** $\\dfrac{e^x}{x} + C$\n\nMatches $\\displaystyle\\int e^x[f(x) + f'(x)]\\,dx = e^x f(x) + C$ with $f(x) = \\dfrac{1}{x}$."
+    },
+    {
+      "id": "tb-7-6-22",
+      "num": "7.6.22",
+      "tag": "Exercise 7.6",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\sin^{-1}\\!\\left(\\dfrac{2x}{1 + x^2}\\right)$.",
+      "options": [],
+      "answer": "$2x\\tan^{-1} x - \\log(1 + x^2) + C$",
+      "answerText": "$2x\\tan^{-1} x - \\log(1 + x^2) + C$",
+      "solution": "**Answer:** $2x\\tan^{-1} x - \\log(1 + x^2) + C$\n\nPut $x = \\tan\\theta \\Rightarrow \\sin^{-1}(\\sin 2\\theta) = 2\\tan^{-1} x$; integrating by parts yields $2x\\tan^{-1} x - \\log(1 + x^2) + C$."
+    },
+    {
+      "id": "tb-7-7-1",
+      "num": "7.7.1",
+      "tag": "Exercise 7.7",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\sqrt{4 - x^2}$.",
+      "options": [],
+      "answer": "$\\dfrac{x}{2}\\sqrt{4 - x^2} + 2\\sin^{-1}\\!\\left(\\dfrac{x}{2}\\right) + C$",
+      "answerText": "$\\dfrac{x}{2}\\sqrt{4 - x^2} + 2\\sin^{-1}\\!\\left(\\dfrac{x}{2}\\right) + C$",
+      "solution": "**Answer:** $\\dfrac{x}{2}\\sqrt{4 - x^2} + 2\\sin^{-1}\\!\\left(\\dfrac{x}{2}\\right) + C$\n\nDirectly from the standard formula $\\displaystyle\\int \\sqrt{a^2 - x^2}\\,dx$ with $a = 2$."
+    },
+    {
+      "id": "tb-7-7-4",
+      "num": "7.7.4",
+      "tag": "Exercise 7.7",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Integrate $\\sqrt{x^2 + 4x + 1}$.",
+      "options": [],
+      "answer": "$\\dfrac{x + 2}{2}\\sqrt{x^2 + 4x + 1} - \\dfrac{3}{2}\\log|(x + 2) + \\sqrt{x^2 + 4x + 1}| + C$",
+      "answerText": "$\\dfrac{x + 2}{2}\\sqrt{x^2 + 4x + 1} - \\dfrac{3}{2}\\log|(x + 2) + \\sqrt{x^2 + 4x + 1}| + C$",
+      "solution": "**Answer:** $\\dfrac{x + 2}{2}\\sqrt{x^2 + 4x + 1} - \\dfrac{3}{2}\\log|(x + 2) + \\sqrt{x^2 + 4x + 1}| + C$\n\nWrite $(x + 2)^2 - (\\sqrt{3})^2$ and apply $\\displaystyle\\int \\sqrt{t^2 - a^2}\\,dt$."
+    },
+    {
+      "id": "tb-7-7-7",
+      "num": "7.7.7",
+      "tag": "Exercise 7.7",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Integrate $\\sqrt{1 + 3x - x^2}$.",
+      "options": [],
+      "answer": "$\\dfrac{2x - 3}{4}\\sqrt{1 + 3x - x^2} + \\dfrac{13}{8}\\sin^{-1}\\!\\left(\\dfrac{2x - 3}{\\sqrt{13}}\\right) + C$",
+      "answerText": "$\\dfrac{2x - 3}{4}\\sqrt{1 + 3x - x^2} + \\dfrac{13}{8}\\sin^{-1}\\!\\left(\\dfrac{2x - 3}{\\sqrt{13}}\\right) + C$",
+      "solution": "**Answer:** $\\dfrac{2x - 3}{4}\\sqrt{1 + 3x - x^2} + \\dfrac{13}{8}\\sin^{-1}\\!\\left(\\dfrac{2x - 3}{\\sqrt{13}}\\right) + C$\n\nComplete the square: $\\dfrac{13}{4} - \\left(x - \\dfrac{3}{2}\\right)^2$ and apply $\\displaystyle\\int \\sqrt{a^2 - t^2}\\,dt$."
+    },
+    {
+      "id": "tb-7-8-1",
+      "num": "7.8.1",
+      "tag": "Exercise 7.8",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate $\\displaystyle\\int_{-1}^{1} (x + 1)\\,dx$.",
+      "options": [],
+      "answer": "$2$",
+      "answerText": "$2$",
+      "solution": "**Answer:** $2$\n\n$\\left[\\dfrac{x^2}{2} + x\\right]_{-1}^{1} = \\dfrac{3}{2} - \\left(-\\dfrac{1}{2}\\right) = 2$."
+    },
+    {
+      "id": "tb-7-8-4",
+      "num": "7.8.4",
+      "tag": "Exercise 7.8",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi/4} \\sin 2x\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "**Answer:** $\\dfrac{1}{2}$\n\n$\\left[-\\dfrac{\\cos 2x}{2}\\right]_0^{\\pi/4} = 0 - \\left(-\\dfrac{1}{2}\\right) = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "tb-7-8-8",
+      "num": "7.8.8",
+      "tag": "Exercise 7.8",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_{\\pi/6}^{\\pi/4} \\operatorname{cosec} x\\,dx$.",
+      "options": [],
+      "answer": "$\\log\\!\\left(\\dfrac{\\sqrt{2} - 1}{2 - \\sqrt{3}}\\right)$",
+      "answerText": "$\\log\\!\\left(\\dfrac{\\sqrt{2} - 1}{2 - \\sqrt{3}}\\right)$",
+      "solution": "**Answer:** $\\log\\!\\left(\\dfrac{\\sqrt{2} - 1}{2 - \\sqrt{3}}\\right)$\n\n$\\left[\\log|\\operatorname{cosec} x - \\cot x|\\right]_{\\pi/6}^{\\pi/4} = \\log\\!\\left(\\dfrac{\\sqrt{2} - 1}{2 - \\sqrt{3}}\\right)$."
+    },
+    {
+      "id": "tb-7-8-12",
+      "num": "7.8.12",
+      "tag": "Exercise 7.8",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2} \\cos^2 x\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{4}$",
+      "answerText": "$\\dfrac{\\pi}{4}$",
+      "solution": "**Answer:** $\\dfrac{\\pi}{4}$\n\n$\\displaystyle\\int_0^{\\pi/2} \\dfrac{1 + \\cos 2x}{2}\\,dx = \\left[\\dfrac{x}{2} + \\dfrac{\\sin 2x}{4}\\right]_0^{\\pi/2} = \\dfrac{\\pi}{4}$."
+    },
+    {
+      "id": "tb-7-8-16",
+      "num": "7.8.16",
+      "tag": "Exercise 7.8",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_1^2 \\dfrac{5x^2}{x^2 + 4x + 3}\\,dx$.",
+      "options": [],
+      "answer": "$5 - \\dfrac{45}{2}\\log\\!\\left(\\dfrac{5}{4}\\right) + \\dfrac{5}{2}\\log\\!\\left(\\dfrac{3}{2}\\right)$",
+      "answerText": "$5 - \\dfrac{45}{2}\\log\\!\\left(\\dfrac{5}{4}\\right) + \\dfrac{5}{2}\\log\\!\\left(\\dfrac{3}{2}\\right)$",
+      "solution": "**Answer:** $5 - \\dfrac{45}{2}\\log\\!\\left(\\dfrac{5}{4}\\right) + \\dfrac{5}{2}\\log\\!\\left(\\dfrac{3}{2}\\right)$\n\nUsing $\\dfrac{5x^2}{(x + 1)(x + 3)} = 5 + \\dfrac{5/2}{x + 1} - \\dfrac{45/2}{x + 3}$ and integrating from $1$ to $2$ gives the result."
+    },
+    {
+      "id": "tb-7-8-19",
+      "num": "7.8.19",
+      "tag": "Exercise 7.8",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_0^2 \\dfrac{6x + 3}{x^2 + 4}\\,dx$.",
+      "options": [],
+      "answer": "$3\\log 2 + \\dfrac{3\\pi}{8}$",
+      "answerText": "$3\\log 2 + \\dfrac{3\\pi}{8}$",
+      "solution": "**Answer:** $3\\log 2 + \\dfrac{3\\pi}{8}$\n\n$\\left[3\\log(x^2 + 4) + \\dfrac{3}{2}\\tan^{-1}\\!\\left(\\dfrac{x}{2}\\right)\\right]_0^2 = 3\\log 2 + \\dfrac{3\\pi}{8}$."
+    },
+    {
+      "id": "tb-7-8-21",
+      "num": "7.8.21",
+      "tag": "Exercise 7.8",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int_1^{\\sqrt{3}} \\dfrac{dx}{1 + x^2}$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2\\pi}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{\\pi}{12}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\dfrac{\\pi}{12}$",
+      "solution": "**Answer:** (D) $\\dfrac{\\pi}{12}$\n\n$\\left[\\tan^{-1} x\\right]_1^{\\sqrt{3}} = \\dfrac{\\pi}{3} - \\dfrac{\\pi}{4} = \\dfrac{\\pi}{12}$."
+    },
+    {
+      "id": "tb-7-8-22",
+      "num": "7.8.22",
+      "tag": "Exercise 7.8",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int_0^{2/3} \\dfrac{dx}{4 + 9x^2}$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\pi}{12}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\pi}{24}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{\\pi}{4}$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $\\dfrac{\\pi}{24}$",
+      "solution": "**Answer:** (C) $\\dfrac{\\pi}{24}$\n\n$\\dfrac{1}{6}\\left[\\tan^{-1}\\!\\left(\\dfrac{3x}{2}\\right)\\right]_0^{2/3} = \\dfrac{\\pi}{24}$."
+    },
+    {
+      "id": "tb-7-9-1",
+      "num": "7.9.1",
+      "tag": "Exercise 7.9",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate $\\displaystyle\\int_0^1 \\dfrac{x}{x^2 + 1}\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}\\log 2$",
+      "answerText": "$\\dfrac{1}{2}\\log 2$",
+      "solution": "**Answer:** $\\dfrac{1}{2}\\log 2$\n\nPut $t = x^2 + 1$ ($t: 1 \\to 2$): $\\dfrac{1}{2}\\displaystyle\\int_1^2 \\dfrac{dt}{t} = \\dfrac{1}{2}\\log 2$."
+    },
+    {
+      "id": "tb-7-9-4",
+      "num": "7.9.4",
+      "tag": "Exercise 7.9",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate $\\displaystyle\\int_0^2 x\\sqrt{x + 2}\\,dx$. (Put $x + 2 = t^2$)",
+      "options": [],
+      "answer": "$\\dfrac{16\\sqrt{2}(\\sqrt{2} + 1)}{15}$",
+      "answerText": "$\\dfrac{16\\sqrt{2}(\\sqrt{2} + 1)}{15}$",
+      "solution": "**Answer:** $\\dfrac{16\\sqrt{2}(\\sqrt{2} + 1)}{15}$\n\nPut $x + 2 = t^2$ ($t: \\sqrt{2} \\to 2$): $2\\displaystyle\\int_{\\sqrt{2}}^2 (t^4 - 2t^2)\\,dt = 2\\left[\\dfrac{t^5}{5} - \\dfrac{2t^3}{3}\\right]_{\\sqrt{2}}^2 = \\dfrac{16(2 + \\sqrt{2})}{15} = \\dfrac{16\\sqrt{2}(\\sqrt{2} + 1)}{15}$."
+    },
+    {
+      "id": "tb-7-9-6",
+      "num": "7.9.6",
+      "tag": "Exercise 7.9",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_0^2 \\dfrac{dx}{x + 4 - x^2}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{17}}\\log\\!\\left(\\dfrac{21 + 5\\sqrt{17}}{4}\\right)$",
+      "answerText": "$\\dfrac{1}{\\sqrt{17}}\\log\\!\\left(\\dfrac{21 + 5\\sqrt{17}}{4}\\right)$",
+      "solution": "**Answer:** $\\dfrac{1}{\\sqrt{17}}\\log\\!\\left(\\dfrac{21 + 5\\sqrt{17}}{4}\\right)$\n\nWrite $x + 4 - x^2 = \\dfrac{17}{4} - \\left(x - \\dfrac{1}{2}\\right)^2$ and apply $\\dfrac{1}{2a}\\log\\left|\\dfrac{a + t}{a - t}\\right|$ from $x = 0$ to $2$."
+    },
+    {
+      "id": "tb-7-9-9",
+      "num": "7.9.9",
+      "tag": "Exercise 7.9",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The value of the integral $\\displaystyle\\int_{1/3}^{1} \\dfrac{(x - x^3)^{1/3}}{x^4}\\,dx$ is",
+      "options": [],
+      "answer": "(A) $6$",
+      "answerText": "(A) $6$",
+      "solution": "**Answer:** (A) $6$\n\nRewrite as $\\displaystyle\\int_{1/3}^{1} \\left(\\dfrac{1}{x^2} - 1\\right)^{1/3}\\dfrac{dx}{x^3}$. Put $t = \\dfrac{1}{x^2} - 1$ ($t: 8 \\to 0$, $dt = -\\dfrac{2}{x^3}\\,dx$): $\\dfrac{1}{2}\\displaystyle\\int_0^8 t^{1/3}\\,dt = \\dfrac{3}{8}(16) = 6$."
+    },
+    {
+      "id": "tb-7-9-10",
+      "num": "7.9.10",
+      "tag": "Exercise 7.9",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\displaystyle\\int_0^x t\\sin t\\,dt$, then $f'(x)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "cosx + x sin x"
+        },
+        {
+          "key": "b",
+          "text": "x sinx"
+        },
+        {
+          "key": "c",
+          "text": "x cosx"
+        },
+        {
+          "key": "d",
+          "text": "sinx + x cosx"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $x\\sin x$",
+      "solution": "**Answer:** (B) $x\\sin x$\n\nBy the First Fundamental Theorem of Calculus, $f'(x) = \\dfrac{d}{dx}\\displaystyle\\int_0^x t\\sin t\\,dt = x\\sin x$."
+    },
+    {
+      "id": "tb-7-10-1",
+      "num": "7.10.1",
+      "tag": "Exercise 7.10",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2} \\cos^2 x\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{4}$",
+      "answerText": "$\\dfrac{\\pi}{4}$",
+      "solution": "**Answer:** $\\dfrac{\\pi}{4}$\n\nUsing $I = \\displaystyle\\int_0^{\\pi/2} \\cos^2 x\\,dx = \\int_0^{\\pi/2} \\sin^2 x\\,dx$, we get $2I = \\int_0^{\\pi/2} 1\\,dx = \\dfrac{\\pi}{2} \\Rightarrow I = \\dfrac{\\pi}{4}$."
+    },
+    {
+      "id": "tb-7-10-4",
+      "num": "7.10.4",
+      "tag": "Exercise 7.10",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2} \\dfrac{\\cos^5 x}{\\sin^5 x + \\cos^5 x}\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{4}$",
+      "answerText": "$\\dfrac{\\pi}{4}$",
+      "solution": "**Answer:** $\\dfrac{\\pi}{4}$\n\nReplacing $x$ by $\\dfrac{\\pi}{2} - x$ gives $I = \\displaystyle\\int_0^{\\pi/2} \\dfrac{\\sin^5 x}{\\cos^5 x + \\sin^5 x}\\,dx$. Adding gives $2I = \\dfrac{\\pi}{2} \\Rightarrow I = \\dfrac{\\pi}{4}$."
+    },
+    {
+      "id": "tb-7-10-7",
+      "num": "7.10.7",
+      "tag": "Exercise 7.10",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_0^1 x(1 - x)^n\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{(n + 1)(n + 2)}$",
+      "answerText": "$\\dfrac{1}{(n + 1)(n + 2)}$",
+      "solution": "**Answer:** $\\dfrac{1}{(n + 1)(n + 2)}$\n\nReplacing $x$ by $1 - x$: $\\displaystyle\\int_0^1 (1 - x)x^n\\,dx = \\left[\\dfrac{x^{n+1}}{n + 1} - \\dfrac{x^{n+2}}{n + 2}\\right]_0^1 = \\dfrac{1}{(n + 1)(n + 2)}$."
+    },
+    {
+      "id": "tb-7-10-10",
+      "num": "7.10.10",
+      "tag": "Exercise 7.10",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2} (2\\log\\sin x - \\log\\sin 2x)\\,dx$.",
+      "options": [],
+      "answer": "$-\\dfrac{\\pi}{2}\\log 2$",
+      "answerText": "$-\\dfrac{\\pi}{2}\\log 2$",
+      "solution": "**Answer:** $-\\dfrac{\\pi}{2}\\log 2$\n\nUsing $\\sin 2x = 2\\sin x\\cos x$: $I = \\displaystyle\\int_0^{\\pi/2} (\\log\\sin x - \\log\\cos x - \\log 2)\\,dx$. Since $\\int_0^{\\pi/2} \\log\\sin x\\,dx = \\int_0^{\\pi/2} \\log\\cos x\\,dx$, the first two terms cancel, leaving $-\\dfrac{\\pi}{2}\\log 2$."
+    },
+    {
+      "id": "tb-7-10-12",
+      "num": "7.10.12",
+      "tag": "Exercise 7.10",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi} \\dfrac{x\\,dx}{1 + \\sin x}$.",
+      "options": [],
+      "answer": "$\\pi$",
+      "answerText": "$\\pi$",
+      "solution": "**Answer:** $\\pi$\n\nUsing $x \\to \\pi - x$: $2I = \\pi\\displaystyle\\int_0^{\\pi} \\dfrac{dx}{1 + \\sin x} = \\pi\\int_0^{\\pi} \\dfrac{1 - \\sin x}{\\cos^2 x}\\,dx = \\pi\\left[\\tan x - \\sec x\\right]_0^{\\pi} = 2\\pi \\Rightarrow I = \\pi$."
+    },
+    {
+      "id": "tb-7-10-15",
+      "num": "7.10.15",
+      "tag": "Exercise 7.10",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2} \\dfrac{\\sin x - \\cos x}{1 + \\sin x\\cos x}\\,dx$.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "**Answer:** $0$\n\nReplacing $x$ by $\\dfrac{\\pi}{2} - x$ gives $I = -I \\Rightarrow 2I = 0 \\Rightarrow I = 0$."
+    },
+    {
+      "id": "tb-7-10-18",
+      "num": "7.10.18",
+      "tag": "Exercise 7.10",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\int_0^4 |x - 1|\\,dx$.",
+      "options": [],
+      "answer": "$5$",
+      "answerText": "$5$",
+      "solution": "**Answer:** $5$\n\nSplit at $x = 1$: $\\displaystyle\\int_0^1 (1 - x)\\,dx + \\int_1^4 (x - 1)\\,dx = \\dfrac{1}{2} + \\dfrac{9}{2} = 5$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjAwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNjAsMTYwIDYwLDEyNiAxMTIsMTYwIiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjQiLz48cG9seWdvbiBwb2ludHM9IjExMiwxNjAgMjY4LDU4IDI2OCwxNjAiIGZpbGw9IiMwMjg0YzciIGZpbGwtb3BhY2l0eT0iMC4yNCIvPjxwb2x5bGluZSBwb2ludHM9IjYwLDEyNiAxMTIsMTYwIDI2OCw1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIyNCIgeTE9IjE2MCIgeDI9IjI5MCIgeTI9IjE2MCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjYwIiB5MT0iMTgwIiB4Mj0iNjAiIHkyPSIyMCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMjk0IiB5PSIxNjQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSI1NiIgeT0iMTQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTczIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iMTc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xPC90ZXh0Pjx0ZXh0IHg9IjI2OCIgeT0iMTc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0Pjx0ZXh0IHg9IjE1NS4wIiB5PSIxNiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7iiKvigoDigbQgfHggLSAxfCBkeCA9IDEvMiArIDkvMiA9IDU8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Splitting ∫₀⁴ |x - 1| dx at x = 1 into two triangles"
+    },
+    {
+      "id": "tb-7-10-19",
+      "num": "7.10.19",
+      "tag": "Exercise 7.10",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $\\displaystyle\\int_0^a f(x)g(x)\\,dx = 2\\int_0^a f(x)\\,dx$, if $f(x) = f(a - x)$ and $g(x) + g(a - x) = 4$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nLet $I = \\displaystyle\\int_0^a f(x)g(x)\\,dx = \\int_0^a f(a - x)g(a - x)\\,dx = \\int_0^a f(x)[4 - g(x)]\\,dx = 4\\int_0^a f(x)\\,dx - I$. Hence $2I = 4\\displaystyle\\int_0^a f(x)\\,dx \\Rightarrow I = 2\\int_0^a f(x)\\,dx$."
+    },
+    {
+      "id": "tb-7-10-20",
+      "num": "7.10.20",
+      "tag": "Exercise 7.10",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\displaystyle\\int_{-\\pi/2}^{\\pi/2} (x^3 + x\\cos x + \\tan^5 x + 1)\\,dx$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "π"
+        },
+        {
+          "key": "d",
+          "text": "1 π 4 + 3 sin x"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $\\pi$",
+      "solution": "**Answer:** (C) $\\pi$\n\nSince $x^3$, $x\\cos x$, and $\\tan^5 x$ are odd functions, their integrals over $[-\\pi/2, \\pi/2]$ vanish, leaving $\\displaystyle\\int_{-\\pi/2}^{\\pi/2} 1\\,dx = \\pi$."
+    },
+    {
+      "id": "tb-7-10-21",
+      "num": "7.10.21",
+      "tag": "Exercise 7.10",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\displaystyle\\int_0^{\\pi/2} \\log\\!\\left(\\dfrac{4 + 3\\sin x}{4 + 3\\cos x}\\right)dx$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{4}$"
+        },
+        {
+          "key": "c",
+          "text": "$0$"
+        },
+        {
+          "key": "d",
+          "text": "$-2$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $0$",
+      "solution": "**Answer:** (C) $0$\n\nReplacing $x$ by $\\dfrac{\\pi}{2} - x$ inverts the fraction inside $\\log$, giving $I = -I \\Rightarrow I = 0$."
+    },
+    {
+      "id": "tb-7-M-1",
+      "num": "7.M.1",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Integrate $\\dfrac{1}{x - x^3}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}\\log\\left|\\dfrac{x^2}{1 - x^2}\\right| + C$",
+      "answerText": "$\\dfrac{1}{2}\\log\\left|\\dfrac{x^2}{1 - x^2}\\right| + C$",
+      "solution": "**Answer:** $\\dfrac{1}{2}\\log\\left|\\dfrac{x^2}{1 - x^2}\\right| + C$\n\nPartial fractions: $\\dfrac{1}{x} + \\dfrac{1/2}{1 - x} - \\dfrac{1/2}{1 + x}$, integrating to $\\log|x| - \\dfrac{1}{2}\\log|1 - x^2| + C = \\dfrac{1}{2}\\log\\left|\\dfrac{x^2}{1 - x^2}\\right| + C$."
+    },
+    {
+      "id": "tb-7-M-4",
+      "num": "7.M.4",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Integrate $\\dfrac{1}{x^2(x^4 + 1)^{3/4}}$.",
+      "options": [],
+      "answer": "$-\\left(1 + \\dfrac{1}{x^4}\\right)^{1/4} + C$",
+      "answerText": "$-\\left(1 + \\dfrac{1}{x^4}\\right)^{1/4} + C$",
+      "solution": "**Answer:** $-\\left(1 + \\dfrac{1}{x^4}\\right)^{1/4} + C$\n\nFactor $x^4$ out of $(x^4 + 1)^{3/4}$ to get $\\dfrac{1}{x^5(1 + x^{-4})^{3/4}}$. Put $t = 1 + x^{-4} \\Rightarrow dt = -4x^{-5}\\,dx$: $-\\dfrac{1}{4}\\displaystyle\\int t^{-3/4}\\,dt = -t^{1/4} + C$."
+    },
+    {
+      "id": "tb-7-M-6",
+      "num": "7.M.6",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Integrate $\\dfrac{5x}{(x + 1)(x^2 + 9)}$.",
+      "options": [],
+      "answer": "$-\\dfrac{1}{2}\\log|x + 1| + \\dfrac{1}{4}\\log(x^2 + 9) + \\dfrac{3}{2}\\tan^{-1}\\!\\left(\\dfrac{x}{3}\\right) + C$",
+      "answerText": "$-\\dfrac{1}{2}\\log|x + 1| + \\dfrac{1}{4}\\log(x^2 + 9) + \\dfrac{3}{2}\\tan^{-1}\\!\\left(\\dfrac{x}{3}\\right) + C$",
+      "solution": "**Answer:** $-\\dfrac{1}{2}\\log|x + 1| + \\dfrac{1}{4}\\log(x^2 + 9) + \\dfrac{3}{2}\\tan^{-1}\\!\\left(\\dfrac{x}{3}\\right) + C$\n\nPartial fractions: $\\dfrac{-1/2}{x + 1} + \\dfrac{\\frac{1}{2}x + \\frac{9}{2}}{x^2 + 9}$, then integrate each term."
+    },
+    {
+      "id": "tb-7-M-9",
+      "num": "7.M.9",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Integrate $\\dfrac{\\cos x}{\\sqrt{4 - \\sin^2 x}}$.",
+      "options": [],
+      "answer": "$\\sin^{-1}\\!\\left(\\dfrac{\\sin x}{2}\\right) + C$",
+      "answerText": "$\\sin^{-1}\\!\\left(\\dfrac{\\sin x}{2}\\right) + C$",
+      "solution": "**Answer:** $\\sin^{-1}\\!\\left(\\dfrac{\\sin x}{2}\\right) + C$\n\nPut $t = \\sin x$: $\\displaystyle\\int \\dfrac{dt}{\\sqrt{2^2 - t^2}} = \\sin^{-1}\\!\\left(\\dfrac{\\sin x}{2}\\right) + C$."
+    },
+    {
+      "id": "tb-7-M-12",
+      "num": "7.M.12",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Integrate $\\dfrac{x^3}{\\sqrt{1 - x^8}}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{4}\\sin^{-1}(x^4) + C$",
+      "answerText": "$\\dfrac{1}{4}\\sin^{-1}(x^4) + C$",
+      "solution": "**Answer:** $\\dfrac{1}{4}\\sin^{-1}(x^4) + C$\n\nPut $t = x^4 \\Rightarrow x^3\\,dx = \\dfrac{dt}{4}$: $\\dfrac{1}{4}\\displaystyle\\int \\dfrac{dt}{\\sqrt{1 - t^2}} = \\dfrac{1}{4}\\sin^{-1}(x^4) + C$."
+    },
+    {
+      "id": "tb-7-M-15",
+      "num": "7.M.15",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Integrate $\\cos^3 x \\, e^{\\log\\sin x}$.",
+      "options": [],
+      "answer": "$-\\dfrac{\\cos^4 x}{4} + C$",
+      "answerText": "$-\\dfrac{\\cos^4 x}{4} + C$",
+      "solution": "**Answer:** $-\\dfrac{\\cos^4 x}{4} + C$\n\nSince $e^{\\log\\sin x} = \\sin x$, put $t = \\cos x \\Rightarrow dt = -\\sin x\\,dx$: $-\\displaystyle\\int t^3\\,dt = -\\dfrac{\\cos^4 x}{4} + C$."
+    },
+    {
+      "id": "tb-7-M-18",
+      "num": "7.M.18",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Integrate $\\dfrac{1}{\\sqrt{\\sin^3 x\\sin(x + \\alpha)}}$.",
+      "options": [],
+      "answer": "$-\\dfrac{2}{\\sin\\alpha}\\sqrt{\\cos\\alpha + \\cot x\\sin\\alpha} + C$",
+      "answerText": "$-\\dfrac{2}{\\sin\\alpha}\\sqrt{\\cos\\alpha + \\cot x\\sin\\alpha} + C$",
+      "solution": "**Answer:** $-\\dfrac{2}{\\sin\\alpha}\\sqrt{\\cos\\alpha + \\cot x\\sin\\alpha} + C$\n\nRewrite denominator as $\\sin^2 x\\sqrt{\\cos\\alpha + \\cot x\\sin\\alpha}$ and put $t = \\cos\\alpha + \\cot x\\sin\\alpha \\Rightarrow dt = -\\operatorname{cosec}^2 x\\sin\\alpha\\,dx$."
+    },
+    {
+      "id": "tb-7-M-21",
+      "num": "7.M.21",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Integrate $\\dfrac{2 + \\sin 2x}{1 + \\cos 2x}e^x$.",
+      "options": [],
+      "answer": "$e^x\\tan x + C$",
+      "answerText": "$e^x\\tan x + C$",
+      "solution": "**Answer:** $e^x\\tan x + C$\n\n$\\dfrac{2 + 2\\sin x\\cos x}{2\\cos^2 x}e^x = e^x(\\sec^2 x + \\tan x) = \\dfrac{d}{dx}(e^x\\tan x)$, giving $e^x\\tan x + C$."
+    },
+    {
+      "id": "tb-7-M-24",
+      "num": "7.M.24",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\displaystyle\\int_{\\pi/2}^{\\pi} e^x\\left(\\dfrac{1 - \\sin x}{1 - \\cos x}\\right)dx$.",
+      "options": [],
+      "answer": "$e^{\\pi/2}$",
+      "answerText": "$e^{\\pi/2}$",
+      "solution": "**Answer:** $e^{\\pi/2}$\n\n$\\dfrac{1 - \\sin x}{1 - \\cos x} = \\dfrac{1}{2}\\operatorname{cosec}^2\\dfrac{x}{2} - \\cot\\dfrac{x}{2} = f'(x) + f(x)$ with $f(x) = -\\cot\\dfrac{x}{2}$. Thus $\\left[-e^x\\cot\\dfrac{x}{2}\\right]_{\\pi/2}^{\\pi} = 0 - (-e^{\\pi/2}) = e^{\\pi/2}$."
+    },
+    {
+      "id": "tb-7-M-27",
+      "num": "7.M.27",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2} \\dfrac{\\cos^2 x}{\\cos^2 x + 4\\sin^2 x}\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{6}$",
+      "answerText": "$\\dfrac{\\pi}{6}$",
+      "solution": "**Answer:** $\\dfrac{\\pi}{6}$\n\nDivide by $\\cos^2 x$ and put $t = \\tan x$: $\\displaystyle\\int_0^{\\infty} \\dfrac{dt}{(1 + t^2)(1 + 4t^2)} = \\dfrac{1}{3}\\int_0^{\\infty}\\left(\\dfrac{4}{1 + 4t^2} - \\dfrac{1}{1 + t^2}\\right)dt = \\dfrac{1}{3}\\left(2\\cdot\\dfrac{\\pi}{2} - \\dfrac{\\pi}{2}\\right) = \\dfrac{\\pi}{6}$."
+    },
+    {
+      "id": "tb-7-M-30",
+      "num": "7.M.30",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2} \\sin 2x \\tan^{-1}(\\sin x)\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{2} - 1$",
+      "answerText": "$\\dfrac{\\pi}{2} - 1$",
+      "solution": "**Answer:** $\\dfrac{\\pi}{2} - 1$\n\nPut $t = \\sin x$ ($t: 0 \\to 1$): $2\\displaystyle\\int_0^1 t\\tan^{-1} t\\,dt = \\left[(t^2 + 1)\\tan^{-1} t - t\\right]_0^1 = \\dfrac{\\pi}{2} - 1$."
+    },
+    {
+      "id": "tb-7-M-31",
+      "num": "7.M.31",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\displaystyle\\int_1^4 [|x - 1| + |x - 2| + |x - 3|]\\,dx$.",
+      "options": [],
+      "answer": "$\\dfrac{19}{2}$",
+      "answerText": "$\\dfrac{19}{2}$",
+      "solution": "**Answer:** $\\dfrac{19}{2}$\n\nEvaluate each term separately: $\\displaystyle\\int_1^4 (x - 1)\\,dx = \\dfrac{9}{2}$, $\\displaystyle\\int_1^4 |x - 2|\\,dx = \\dfrac{1}{2} + 2 = \\dfrac{5}{2}$, $\\displaystyle\\int_1^4 |x - 3|\\,dx = 2 + \\dfrac{1}{2} = \\dfrac{5}{2}$. Total $= \\dfrac{9 + 5 + 5}{2} = \\dfrac{19}{2}$."
+    },
+    {
+      "id": "tb-7-M-32",
+      "num": "7.M.32",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $\\displaystyle\\int_1^3 \\dfrac{dx}{x^2(x + 1)} = \\dfrac{2}{3} + \\log\\dfrac{2}{3}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nPartial fractions: $\\dfrac{1}{x^2} - \\dfrac{1}{x} + \\dfrac{1}{x + 1}$. Integrating from $1$ to $3$: $\\left[-\\dfrac{1}{x} + \\log\\dfrac{x + 1}{x}\\right]_1^3 = \\left(-\\dfrac{1}{3} + \\log\\dfrac{4}{3}\\right) - (-1 + \\log 2) = \\dfrac{2}{3} + \\log\\dfrac{2}{3}$."
+    },
+    {
+      "id": "tb-7-M-34",
+      "num": "7.M.34",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $\\displaystyle\\int_{-1}^{1} x^{17}\\cos^4 x\\,dx = 0$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nLet $f(x) = x^{17}\\cos^4 x$. Then $f(-x) = (-x)^{17}\\cos^4(-x) = -f(x)$, so $f$ is an odd function and its integral over $[-1, 1]$ is $0$."
+    },
+    {
+      "id": "tb-7-M-36",
+      "num": "7.M.36",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $\\displaystyle\\int_0^{\\pi/4} 2\\tan^3 x\\,dx = 1 - \\log 2$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\n$2\\displaystyle\\int_0^{\\pi/4} \\tan x(\\sec^2 x - 1)\\,dx = \\left[\\tan^2 x + 2\\log|\\cos x|\\right]_0^{\\pi/4} = 1 + 2\\log\\dfrac{1}{\\sqrt{2}} = 1 - \\log 2$."
+    },
+    {
+      "id": "tb-7-M-38",
+      "num": "7.M.38",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int \\dfrac{dx}{e^x + e^{-x}}$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\tan^{-1}(e^x) + C$"
+        },
+        {
+          "key": "b",
+          "text": "$\\tan^{-1}(e^{-x}) + C$"
+        },
+        {
+          "key": "c",
+          "text": "$\\log(e^x - e^{-x}) + C$"
+        },
+        {
+          "key": "d",
+          "text": "$\\log(e^x + e^{-x}) + C$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $\\tan^{-1}(e^x) + C$",
+      "solution": "**Answer:** (A) $\\tan^{-1}(e^x) + C$\n\nMultiply numerator and denominator by $e^x$ and put $t = e^x$: $\\displaystyle\\int \\dfrac{dt}{t^2 + 1} = \\tan^{-1}(e^x) + C$."
+    },
+    {
+      "id": "tb-7-M-39",
+      "num": "7.M.39",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\int \\dfrac{\\cos 2x}{(\\sin x + \\cos x)^2}\\,dx$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-\\dfrac{1}{\\sin x + \\cos x} + C$"
+        },
+        {
+          "key": "b",
+          "text": "$\\log|\\sin x + \\cos x| + C$"
+        },
+        {
+          "key": "c",
+          "text": "$\\log|\\sin x - \\cos x| + C$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{(\\sin x + \\cos x)^2}$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\log|\\sin x + \\cos x| + C$",
+      "solution": "**Answer:** (B) $\\log|\\sin x + \\cos x| + C$\n\nSince $\\cos 2x = (\\cos x - \\sin x)(\\cos x + \\sin x)$, the integrand simplifies to $\\dfrac{\\cos x - \\sin x}{\\sin x + \\cos x}$, whose integral is $\\log|\\sin x + \\cos x| + C$."
+    },
+    {
+      "id": "tb-7-M-40",
+      "num": "7.M.40",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(a + b - x) = f(x)$, then $\\displaystyle\\int_a^b x f(x)\\,dx$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{a+b}{2}\\displaystyle\\int_a^b f(b-x)\\,dx$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{a+b}{2}\\displaystyle\\int_a^b f(b+x)\\,dx$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{b-a}{2}\\displaystyle\\int_a^b f(x)\\,dx$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{a+b}{2}\\displaystyle\\int_a^b f(x)\\,dx$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\dfrac{a + b}{2}\\displaystyle\\int_a^b f(x)\\,dx$",
+      "solution": "**Answer:** (D) $\\dfrac{a + b}{2}\\displaystyle\\int_a^b f(x)\\,dx$\n\nReplacing $x$ by $a + b - x$ gives $I = (a + b)\\displaystyle\\int_a^b f(x)\\,dx - I \\Rightarrow I = \\dfrac{a + b}{2}\\int_a^b f(x)\\,dx$."
+    }
+  ]
+}

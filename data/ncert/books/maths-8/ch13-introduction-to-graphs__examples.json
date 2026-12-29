@@ -1,0 +1,79 @@
+{
+  "bookId": "maths-8",
+  "chapterId": "ch13-introduction-to-graphs",
+  "chapterTitle": "Introduction to Graphs",
+  "section": "examples",
+  "count": 5,
+  "questions": [
+    {
+      "id": "eg-13-1",
+      "num": "13.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(A graph on “performance”) The given graph (Fig 13.3) represents the total runs scored by two batsmen A and B, during each of the ten different matches in the year 2007. Study the graph and answer the following questions.\n(i) What information is given on the two axes?\n(ii) Which line shows the runs scored by batsman A?\n(iii) Were the run scored by them same in any match in 2007? If so, in which match?\n(iii) Among the two batsmen, who is steadier? How do you judge it?",
+      "options": [],
+      "answer": "(i) Horizontal axis: Matches played; Vertical axis: Runs scored.\n(ii) Both scored equal runs (60) in Match 4.\n(iii) Batsman A is more consistent overall; Batsman B peaked higher (115 in Match 1) but dropped to 0 in Match 2.",
+      "answerText": "(i) Horizontal axis: Matches played; Vertical axis: Runs scored.\n(ii) Both scored equal runs (60) in Match 4.\n(iii) Batsman A is more consistent overall; Batsman B peaked higher (115 in Match 1) but dropped to 0 in Match 2.",
+      "solution": "Read directly from Fig. 13.3:\n- X-axis represents **Matches (1 to 10)**; Y-axis represents **Runs scored**.\n- The two curves intersect at **Match 4** (both scored $60$ runs).\n- Batsman A's curve stays steady with fewer extreme dips, showing higher consistency.",
+      "figure": "data/ncert/figures/maths-8/fig-13-3.png",
+      "figureCaption": "Fig. 13.3"
+    },
+    {
+      "id": "eg-13-2",
+      "num": "13.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The given graph (Fig 13.4) describes the distances of a car from a city P at different times when it is travelling from City P to City Q, which are 350 km apart. Study the graph and answer the following:\n(i) What information is given on the two axes?\n(ii) From where and when did the car begin its journey?\n(iii) How far did the car go in the first hour?\n(iv) How far did the car go during (i) the 2nd hour? (ii) the 3rd hour?\n(v) Was the speed same during the first three hours? How do you know it?\n(vi) Did the car stop for some duration at any place? Justify your answer.\n(vii) When did the car reach City Q? Fig 13.4 Fig 13.3",
+      "options": [],
+      "answer": "(i) 350 km  (ii) 6 hours (8 a.m. to 2 p.m.)  (iii) 10 a.m. to 11 a.m. (at 150 km)  (iv) 11 a.m. to 12 noon (100 km/h)  (v) 50 km/h",
+      "answerText": "(i) 350 km  (ii) 6 hours (8 a.m. to 2 p.m.)  (iii) 10 a.m. to 11 a.m. (at 150 km)  (iv) 11 a.m. to 12 noon (100 km/h)  (v) 50 km/h",
+      "solution": "From Fig. 13.4:\n- Total distance from P to Q $= 350\\text{ km}$, time $= 8\\text{ a.m.}$ to $2\\text{ p.m.} = 6\\text{ hours}$.\n- Horizontal segment from $10\\text{ a.m.}$ to $11\\text{ a.m.}$ shows the car **stopped** for $1\\text{ hour}$.\n- Steepest rise is $11\\text{ a.m.}$ to $12\\text{ noon}$ ($150$ to $250\\text{ km} = 100\\text{ km/h}$).",
+      "figure": "data/ncert/figures/maths-8/fig-13-4.png",
+      "figureCaption": "Fig. 13.4"
+    },
+    {
+      "id": "eg-13-3",
+      "num": "13.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "(Quantity and Cost) The following table gives the quantity of petrol and its cost. No. of Litres of petrol Cost of petrol in ₹ 1000 1250 Plot a graph to show the data.",
+      "options": [],
+      "answer": "Cost of 12 litres = ₹ 600 (cost is ₹ 50 per litre; straight line through origin).",
+      "answerText": "Cost of 12 litres = ₹ 600 (cost is ₹ 50 per litre; straight line through origin).",
+      "solution": "Plot Litres ($10, 15, 20, 25$) on X-axis and Cost (₹ $500, 750, 1000, 1250$) on Y-axis. The points form a **straight line** ($y = 50x$). Reading at $x = 12\\text{ L}$ gives $y = 12 \\times 50 = \\text{₹ } 600$.",
+      "solutionFigure": "data/ncert/figures/maths-8/fig-13-5.png",
+      "solutionFigureCaption": "Fig. 13.5"
+    },
+    {
+      "id": "eg-13-4",
+      "num": "13.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(Principal and Simple Interest) A bank gives 10% Simple Interest (S.I.) on deposits by senior citizens. Draw a graph to illustrate the relation between the sum deposited and simple interest earned. Find from your graph\n(a) the annual interest obtainable for an investment of ₹ 250.\n(b) the investment one has to make to get an annual simple interest of ₹ 70.",
+      "options": [],
+      "answer": "(a) Annual interest for ₹ 250 = ₹ 25\n(b) Investment needed for ₹ 70 interest = ₹ 700",
+      "answerText": "(a) Annual interest for ₹ 250 = ₹ 25\n(b) Investment needed for ₹ 70 interest = ₹ 700",
+      "solution": "Simple Interest for 1 year at $10\\%$ is $\\text{SI} = 0.10 P$ (linear graph through origin: $(100,10), (200,20), (300,30), (500,50), (1000,100)$).\n- **(a)** At $P = 250$: $\\text{SI} = \\text{₹ } 25$.\n- **(b)** For $\\text{SI} = 70$: $P = \\text{₹ } 700$.",
+      "solutionFigure": "data/ncert/figures/maths-8/fig-13-6.png",
+      "solutionFigureCaption": "Fig. 13.6"
+    },
+    {
+      "id": "eg-13-5",
+      "num": "13.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "(Time and Distance) Ajit can ride a scooter constantly at a speed of 30 kms/hour. Draw a time-distance graph for this situation. Use it to find\n(i) the time taken by Ajit to ride 75 km. (ii) the distance covered by Ajit in 3 hours.",
+      "options": [],
+      "answer": "(i) 2.5 hours (2 h 30 min) for 75 km\n(ii) 105 km in 3.5 hours",
+      "answerText": "(i) 2.5 hours (2 h 30 min) for 75 km\n(ii) 105 km in 3.5 hours",
+      "solution": "Distance $= 30 \\times \\text{Time}$ (points: $(1,30), (2,60), (3,90), (4,120)$).\n- **(i)** For $75\\text{ km}$: $t = \\frac{75}{30} = 2.5\\text{ hours}$.\n- **(ii)** In $3.5\\text{ hours}$: $d = 30 \\times 3.5 = 105\\text{ km}$.",
+      "solutionFigure": "data/ncert/figures/maths-8/fig-13-7.png",
+      "solutionFigureCaption": "Fig. 13.7"
+    }
+  ]
+}

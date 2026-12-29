@@ -1,0 +1,680 @@
+{
+  "bookId": "physics-11-p1",
+  "chapterId": "ch5-work-energy-and-power",
+  "chapterTitle": "Work, Energy and Power",
+  "section": "exemplar",
+  "count": 47,
+  "questions": [
+    {
+      "id": "ex-6-1",
+      "num": "6.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An electron and a proton are moving under the influence of mutual forces. In calculating the change in the kinetic energy of the system during motion, one ignores the magnetic force of one on another. This is because,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the two magnetic forces are equal and opposite, so they produce no net effect"
+        },
+        {
+          "key": "b",
+          "text": "the magnetic forces do no work on each particle"
+        },
+        {
+          "key": "c",
+          "text": "the magnetic forces do equal and opposite (but non-zero) work on each particle"
+        },
+        {
+          "key": "d",
+          "text": "the magenetic forces are necessarily negligible"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "The magnetic Lorentz force $\\vec{F}_m = q(\\vec{v}\\times\\vec{B})$ is always **perpendicular** to the velocity $\\vec{v}$ of the charged particle. Therefore, the instantaneous work done by the magnetic force is $dW = \\vec{F}_m\\cdot\\vec{v}\\,dt = 0$, so magnetic forces never change kinetic energy.\n\n**Correct option:** (B)."
+    },
+    {
+      "id": "ex-6-2",
+      "num": "6.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A proton is kept at rest. A positively charged particle is released from rest at a distance d in its field. Consider two experiments; one in which the charged particle is also a proton and in another, a positron. In the same time t, the work done on the two moving charged particles is",
+      "options": [
+        {
+          "key": "a",
+          "text": "same as the same force law is involved in the two experiments"
+        },
+        {
+          "key": "b",
+          "text": "less for the case of a positron, as the positron moves away more rapidly and the force on it weakens"
+        },
+        {
+          "key": "c",
+          "text": "more for the case of a positron, as the positron moves away a"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Both a proton and a positron have the same charge $+e$, so at the same initial distance $d$ they experience the same repulsive Coulomb force $F$. However, the positron's mass is $\\approx 1836$ times smaller than the proton's mass, so its acceleration $a = F/m$ is much larger.\n\nIn the same time $t$, the positron travels a **much larger distance** and acquires far greater kinetic energy, meaning **more work is done on the positron**.\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-6-3",
+      "num": "6.3",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A man squatting on the ground gets straight up and stand. The force of reaction of ground on the man during the process is (a) constant and equal to mg in magnitude. (b) constant and greater than mg in magnitude. (c) variable but always greater than mg. (d) at first greater than mg, and later becomes equal to mg.",
+      "options": [],
+      "answer": "(d)",
+      "answerText": "(d)",
+      "solution": "To accelerate upwards from the squatting position, the normal reaction $N$ from the ground must initially exceed $mg$ ($N - mg = ma > 0$). Once the man comes to rest in the standing posture ($a = 0$), the reaction equals $mg$.\n\n**Correct option:** (d)."
+    },
+    {
+      "id": "ex-6-4",
+      "num": "6.4",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A bicyclist comes to a skidding stop in 10 m. During this process, the force on the bicycle due to the road is 200N and is directly opposed to the motion. The work done by the cycle on the road is (a) + 2000J (b) – 200J (c) zero (d) – 20,000J",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "Although the bicycle exerts a forward frictional force of $200\\text{ N}$ on the road (by Newton's Third Law), the **road undergoes zero displacement** ($\\vec{s}_{\\text{road}} = \\vec{0}$). Hence the work done **by the cycle on the road** is **zero**.\n\n**Correct option:** (c)."
+    },
+    {
+      "id": "ex-6-5",
+      "num": "6.5",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A body is falling freely under the action of gravity alone in vacuum. Which of the following quantities remain constant during the fall? (a) Kinetic energy. (b) Potential energy. (c) Total mechanical energy. (d) Total linear momentum.",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "In vacuum, only the conservative gravitational force acts on the freely falling body. While KE increases and PE decreases, their sum—the **total mechanical energy** ($K + U$)—remains constant.\n\n**Correct option:** (c)."
+    },
+    {
+      "id": "ex-6-6",
+      "num": "6.6",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "During inelastic collision between two bodies, which of the following quantities always remain conserved? (a) Total kinetic energy. (b) Total mechanical energy. (c) Total linear momentum. (d) Speed of each body.",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "In an inelastic collision (with no net external force), kinetic energy is not conserved, but **total linear momentum** is always conserved.\n\n**Correct option:** (c)."
+    },
+    {
+      "id": "ex-6-7",
+      "num": "6.7",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two inclined frictionless tracks, one gradual and the other steep meet at A from where two stones are allowed to slide down from rest, one on each track as shown in Fig. 6.1. Which of the following statement is correct? (a) Both the stones reach the bottom at the same time but not with the same speed. (b) Both the stones reach the bottom with the same speed and stone I reaches the bottom earlier than stone II. Fig. 6.1 (c) Both the stones reach the bottom with the same speed and stone II reaches the bottom earlier than stone I. (d) Both the stones reach the bottom at different times and with different speeds.",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "Both tracks are frictionless and have the same vertical height $h$, so by conservation of mechanical energy both stones reach the bottom with the **same speed** $v = \\sqrt{2gh}$.\n\nHowever, along an incline of angle $\\theta$, acceleration is $a = g\\sin\\theta$ and path length is $s = \\dfrac{h}{\\sin\\theta}$, giving travel time:\n$$t = \\sqrt{\\dfrac{2s}{a}} = \\dfrac{1}{\\sin\\theta}\\sqrt{\\dfrac{2h}{g}}$$\nSince track II is steeper ($\\theta_2 > \\theta_1 \\implies \\sin\\theta_2 > \\sin\\theta_1$), **stone II reaches the bottom earlier than stone I**.\n\n**Correct option:** (c).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTc1IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iMjUiIHkxPSIxNTAiIHgyPSIyOTUiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICA8bGluZSB4MT0iMTU1IiB5MT0iMzUiIHgyPSI0MCIgeTI9IjE1MCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDxsaW5lIHgxPSIxNTUiIHkxPSIzNSIgeDI9IjIyNSIgeTI9IjE1MCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDxsaW5lIHgxPSIxNTUiIHkxPSIzNSIgeDI9IjE1NSIgeTI9IjE1MCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICA8Y2lyY2xlIGN4PSIxNTUiIGN5PSIzNSIgcj0iNCIgZmlsbD0iI2RjMjYyNiIvPgogIDx0ZXh0IHg9IjE1MCIgeT0iMjUiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPHRleHQgeD0iNjQiIHk9IjkyIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNzAwIj5UcmFjayBJICjOuOKCgSk8L3RleHQ+CiAgPHRleHQgeD0iMTk4IiB5PSI5MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+VHJhY2sgSUkgKM644oKCKTwvdGV4dD4KICA8dGV4dCB4PSIxNjAiIHk9IjEwNSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+aDwvdGV4dD4KICA8dGV4dCB4PSI3MiIgeT0iMTY2IiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjQ3NDhiIj7OuOKCgiAmZ3Q7IM644oKBIOKHkiB24oKBID0gduKCgiA9IOKImigyZ2gpLCB04oKCICZsdDsgdOKCgTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-6-8",
+      "num": "6.8",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The potential energy function for a particle executing linear SHM 1 2 is given by V ( x ) = kx where k is the force constant of the oscillator (Fig. 6.2). For k = 0.5N/m, the graph of V(x) versus x is shown in the figure. A particle of total energy E turns back when it reaches x = ± x m . If V and K indicate the P.E. and K.E., respectively of the particle at x = +xm, then which of the following is correct? (a) V = O, K=E (b) V = E, K=O (c) V < E, K=O (d) V = O, K < E. Fig. 6.2",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "At the turning points $x = \\pm x_m$, the oscillator momentarily comes to rest, so its kinetic energy is $K = 0$ and its entire mechanical energy is potential: $V = E$.\n\n**Correct option:** (b).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMTk1IiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iMjUiIHkxPSIxNjAiIHgyPSIyOTAiIHkyPSIxNjAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPGxpbmUgeDE9IjE1NSIgeTE9IjE3NSIgeDI9IjE1NSIgeTI9IjE4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxwYXRoIGQ9Ik0gNTUgMzAgUSAxNTUgMjkwIDI1NSAzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxsaW5lIHgxPSI3OCIgeTE9IjgwIiB4Mj0iMjMyIiB5Mj0iODAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjUsMyIvPgogIDxsaW5lIHgxPSI3OCIgeTE9IjgwIiB4Mj0iNzgiIHkyPSIxNjAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPGxpbmUgeDE9IjIzMiIgeTE9IjgwIiB4Mj0iMjMyIiB5Mj0iMTYwIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogIDxjaXJjbGUgY3g9Ijc4IiBjeT0iODAiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPjxjaXJjbGUgY3g9IjIzMiIgY3k9IjgwIiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz4KICA8dGV4dCB4PSIyOTIiIHk9IjE2NCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+eDwvdGV4dD4KICA8dGV4dCB4PSIxNjIiIHk9IjIwIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNjAwIj5WKHgpPC90ZXh0PgogIDx0ZXh0IHg9IjE2MCIgeT0iNzQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkUgPSAxIEo8L3RleHQ+CiAgPHRleHQgeD0iNjQiIHk9IjE3NCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+LTIgbTwvdGV4dD4KICA8dGV4dCB4PSIyMjAiIHk9IjE3NCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+KzIgbTwvdGV4dD4KICA8dGV4dCB4PSIyMjAiIHk9IjQyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNjAwIj5WID0gwr1reMKyPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-6-9",
+      "num": "6.9",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two identical ball bearings in contact with each other and resting on a frictionless table are hit head-on by another ball bearing of the",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "In a head-on elastic collision of identical ball bearings (same as Textbook Ex 5.16), both linear momentum ($mV$) and kinetic energy ($\\frac{1}{2}mV^2$) are conserved only when the incoming ball and the middle ball come to **rest** while the third ball moves off with speed $V$.\n\n**Correct option:** (b).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTQ1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE0NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iMjAiIHkxPSI2MiIgeDI9IjMxMCIgeTI9IjYyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIi8+CiAgPGxpbmUgeDE9IjIwIiB5MT0iMTI0IiB4Mj0iMzEwIiB5Mj0iMTI0IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIi8+CiAgPHRleHQgeD0iMjQiIHk9IjI0IiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNzAwIj5CZWZvcmU6PC90ZXh0PgogIDxjaXJjbGUgY3g9Ijg1IiBjeT0iNDgiIHI9IjEzIiBmaWxsPSIjZTBmMmZlIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSIxMDAiIHkxPSI0OCIgeDI9IjE0MCIgeTI9IjQ4IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCN0bCkiLz4KICA8dGV4dCB4PSIxMTUiIHk9IjQxIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNzAwIj5WPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE3OCIgY3k9IjQ4IiByPSIxMyIgZmlsbD0iI2YxZjVmOSIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8Y2lyY2xlIGN4PSIyMDQiIGN5PSI0OCIgcj0iMTMiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMjQiIHk9Ijg4IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMTU4MDNkIiBmb250LXdlaWdodD0iNzAwIj5BZnRlciAoaWkpOjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxNTIiIGN5PSIxMTAiIHI9IjEzIiBmaWxsPSIjZjFmNWY5IiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxjaXJjbGUgY3g9IjE3OCIgY3k9IjExMCIgcj0iMTMiIGZpbGw9IiNmMWY1ZjkiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMTQ4IiB5PSIxMzkiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzY0NzQ4YiI+YXQgcmVzdDwvdGV4dD4KICA8Y2lyY2xlIGN4PSIyMzUiIGN5PSIxMTAiIHI9IjEzIiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSIyNTAiIHkxPSIxMTAiIHgyPSIyOTAiIHkyPSIxMTAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDx0ZXh0IHg9IjI2NSIgeT0iMTAzIiBmb250LXNpemU9IjEwIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5WPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-6-10",
+      "num": "6.10",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A body of mass 0.5 kg travels in a straight line with velocity v = a x3/2 where a = 5 $\\text{m}^{-1}$/2s–1. The work done by the net force during its displacement from x = 0 to x = 2 m is (a) 1.5 J (b) 50 J (c) 10 J (d) 100 J",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "Given $m = 0.5\\text{ kg}$ and $v = 5x^{3/2}$. At $x = 0$, $v_1 = 0$; at $x = 2\\text{ m}$, $v_2 = 5(2)^{3/2} = 10\\sqrt{2}\\text{ m s}^{-1}$.\n\nBy the Work-Energy Theorem:\n$$W = \\Delta K = \\dfrac{1}{2}(0.5)\\bigl(200 - 0\\bigr) = 50\\text{ J}$$\n\n**Correct option:** (b) $50\\text{ J}$."
+    },
+    {
+      "id": "ex-6-11",
+      "num": "6.11",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A body is moving unidirectionally under the influence of a source of constant power supplying energy. Which of the diagrams shown in Fig. 6.5 correctly shows the displacement-time curve for its motion? (a) (b) (c) (d) Fig. 6.5",
+      "options": [],
+      "answer": "(b) as displacement α t 3 / 2",
+      "answerText": "(b) as displacement α t 3 / 2",
+      "solution": "For constant power $P$, $v \\propto t^{1/2}$, so integrating gives displacement:\n$$x \\propto t^{3/2}$$\nThis curve starts at the origin with zero slope and bends **concave upwards** (increasing slope with $t$).\n\n**Correct option:** (b).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMTc1IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iMzgiIHkxPSIxNDUiIHgyPSIyNDAiIHkyPSIxNDUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPGxpbmUgeDE9IjM4IiB5MT0iMTQ1IiB4Mj0iMzgiIHkyPSIyMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8cGF0aCBkPSJNIDM4IDE0NSBRIDE0NSAxMzUgMjI1IDI4IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi42Ii8+CiAgPHRleHQgeD0iMjQyIiB5PSIxNDkiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI2MDAiPnQ8L3RleHQ+CiAgPHRleHQgeD0iMzAiIHk9IjE2IiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNjAwIj54PC90ZXh0PgogIDx0ZXh0IHg9IjEyNSIgeT0iNzAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPngg4oidIHReKDMvMik8L3RleHQ+CiAgPHRleHQgeD0iMTI1IiB5PSI4NiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+KGNvbmNhdmUgdXB3YXJkKTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-6-12",
+      "num": "6.12",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which of the diagrams shown in Fig. 6.6 most closely shows the variation in kinetic energy of the earth as it moves once around the sun in its elliptical orbit? (a) (b) K.E t (c) (d) Fig. 6.6",
+      "options": [],
+      "answer": "(d)",
+      "answerText": "(d)",
+      "solution": "In its elliptical orbit around the Sun, Earth's speed (and hence KE) is **maximum at perihelion** (closest approach) and **minimum (but never zero) at aphelion** (farthest point), varying smoothly and periodically once per revolution without ever touching zero.\n\n**Correct option:** (d)."
+    },
+    {
+      "id": "ex-6-13",
+      "num": "6.13",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which of the diagrams shown in Fig. 6.7 represents variation of total mechanical energy of a pendulum oscillating in air as function of time? E E t t (a) (b) E E t t (c) (d) Fig. 6.7",
+      "options": [],
+      "answer": "(d)",
+      "answerText": "(d)",
+      "solution": "For a pendulum oscillating in air, air drag continuously dissipates mechanical energy, so total mechanical energy $E(t)$ decreases smoothly (exponentially) with time towards zero.\n\n**Correct option:** (d)."
+    },
+    {
+      "id": "ex-6-14",
+      "num": "6.14",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A mass of 5 kg is moving along a circular path of radius 1 m. If the mass moves with 300 revolutions per minute, its kinetic energy would be (a) 250π2 (b) 100π2 (c) 5π2 (d) 0",
+      "options": [],
+      "answer": "(a)",
+      "answerText": "(a)",
+      "solution": "Given $m = 5\\text{ kg}$, $r = 1\\text{ m}$, and frequency $\\nu = \\dfrac{300}{60} = 5\\text{ s}^{-1}$.\n\nSpeed: $v = 2\\pi r\\nu = 2\\pi(1)(5) = 10\\pi\\text{ m s}^{-1}$.\n\nKinetic energy:\n$$K = \\dfrac{1}{2}mv^2 = \\dfrac{1}{2}(5)(10\\pi)^2 = 250\\pi^2\\text{ J}$$\n\n**Correct option:** (a) $250\\pi^2$."
+    },
+    {
+      "id": "ex-6-15",
+      "num": "6.15",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A raindrop falling from a height h above ground, attains a near terminal velocity when it has fallen through a height (3/4)h. Which of the diagrams shown in Fig. 6.8 correctly shows the change in kinetic and potential energy of the drop during its fall up to the ground? h h PE PE h/4 KE KE t t (a) (b) h PE h KE PE KE t t (c) (d) Fig. 6.8",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "As the raindrop falls from height $h$:\n- Its **potential energy** ($mgy$) decreases continuously from $mgh$ to $0$ at the ground (curving downwards initially while accelerating, then linearly once terminal speed is reached).\n- Its **kinetic energy** increases from $0$ and flattens out to a **constant** value once it attains terminal velocity after falling $\\dfrac{3}{4}h$.\n\n**Correct option:** (b).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTAgMTgwIiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjE4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iNDAiIHkxPSIxNTAiIHgyPSIyNzAiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPGxpbmUgeDE9IjQwIiB5MT0iMTUwIiB4Mj0iNDAiIHkyPSIyMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8cGF0aCBkPSJNIDQwIDM1IFEgMTMwIDU1IDI0NSAxNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICA8cGF0aCBkPSJNIDQwIDE1MCBRIDExNSA4OCAxODAgODYgTCAyNDUgODYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICA8dGV4dCB4PSIyNzIiIHk9IjE1NCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+dDwvdGV4dD4KICA8dGV4dCB4PSIxNSIgeT0iMjIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI2MDAiPkU8L3RleHQ+CiAgPHRleHQgeD0iNjUiIHk9IjQ1IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNzAwIj5QRSAoZGVjcmVhc2VzIHRvIDApPC90ZXh0PgogIDx0ZXh0IHg9IjE1NSIgeT0iNzYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPktFIChjb25zdGFudCBhdCB2X1QpPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-6-16",
+      "num": "6.16",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a shotput event an athlete throws the shotput of mass 10 kg with an initial speed of 1m $\\text{s}^{-1}$ at 45° from a height 1.5 m above ground. Assuming air resistance to be negligible and acceleration due to gravity to be 10 m $\\text{s}^{-2}$ , the kinetic energy of the shotput when it just reaches the ground will be (a) 2.5 J (b) 5.0 J (c) 52.5 J (d) 155.0 J",
+      "options": [],
+      "answer": "(d)",
+      "answerText": "(d)",
+      "solution": "Given $m = 10\\text{ kg}$, $u = 1\\text{ m s}^{-1}$, $h = 1.5\\text{ m}$, and $g = 10\\text{ m s}^{-2}$.\n\nBy conservation of mechanical energy:\n$$K_{\\text{ground}} = \\dfrac{1}{2}mu^2 + mgh = \\dfrac{1}{2}(10)(1)^2 + 10(10)(1.5) = 5 + 150 = 155.0\\text{ J}$$\n\n**Correct option:** (d) $155.0\\text{ J}$."
+    },
+    {
+      "id": "ex-6-17",
+      "num": "6.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which of the diagrams in Fig. 6.9 correctly shows the change in kinetic energy of an iron sphere falling freely in a lake having sufficient depth to impart it a terminal velocity? K.E K.E depth depth (a) (b) K.E K.E depth depth (c) (d) Fig. 6.9",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "As the iron sphere falls into the lake, it accelerates until viscous drag plus buoyancy balances its weight, after which it descends at constant **terminal velocity**. Thus its KE rises from $0$ and smoothly saturates at a constant value with increasing depth.\n\n**Correct option:** (b)."
+    },
+    {
+      "id": "ex-6-18",
+      "num": "6.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A cricket ball of mass 150 g moving with a speed of 126 km/h hits at the middle of the bat, held firmly at its position by the batsman. The ball moves straight back to the bowler after hitting the bat. Assuming that collision between ball and bat is completely elastic and the two remain in contact for 0.001s, the force that the batsman had to apply to hold the bat firmly at its place would be (a) 10.5 N (b) 21 N (c) $1.05 \\times 10^{4}$ N (d) $2.1 \\times 10^{4}$ N",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "Given $m = 150\\text{ g} = 0.15\\text{ kg}$, $v = 126\\text{ km h}^{-1} = 35\\text{ m s}^{-1}$, and $\\Delta t = 0.001\\text{ s}$.\n\nSince the ball rebounds straight back with the same speed ($-35\\text{ m s}^{-1}$):\n$$|\\Delta p| = 2mv = 2 \\times 0.15 \\times 35 = 10.5\\text{ kg m s}^{-1}$$\n\nAverage force required to hold the bat firmly:\n$$F = \\dfrac{|\\Delta p|}{\\Delta t} = \\dfrac{10.5}{0.001} = 1.05 \\times 10^4\\text{ N}$$\n\n**Correct option:** (c) $1.05 \\times 10^4\\text{ N}$."
+    },
+    {
+      "id": "ex-6-19",
+      "num": "6.19",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A man, of mass m, standing at the bottom of the staircase, of height L climbs it and stands at its top.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Work done by all forces on man is equal to the rise in potential energy mgL"
+        },
+        {
+          "key": "b",
+          "text": "Work done by all forces on man is zero"
+        },
+        {
+          "key": "c",
+          "text": "Work done by the gravitational force on man is mgL"
+        },
+        {
+          "key": "d",
+          "text": "The reaction force from a step does not do work because the point of application of the force does not move while the force exists"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "- **(B) Correct:** The man starts from rest at the bottom and ends at rest at the top ($\\Delta K = 0$). By the Work-Energy Theorem, the net work done by **all forces** (gravity + internal muscular forces + normal reaction) is zero.\n- **(D) Correct:** Each stair step exerts a normal reaction force only while the man's foot is stationary on that step (zero displacement of the point of application), so the normal reaction does **zero work**.\n- (A) is false (net work is $0$, not $mgL$), and (C) is false (work done by gravity is $-mgL$).\n\n**Correct options:** (B) and (D)."
+    },
+    {
+      "id": "ex-6-20",
+      "num": "6.20",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A bullet of mass m fired at 30° to the horizontal leaves the barrel of the gun with a velocity v. The bullet hits a soft target at a height h above the ground while it is moving downward and emerges out with half the kinetic energy it had before hitting the target. Which of the following statements are correct in respect of bullet after it emerges out of the target?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The velocity of the bullet will be reduced to half its initial value"
+        },
+        {
+          "key": "b",
+          "text": "The velocity of the bullet will be more than half of its earlier velocity"
+        },
+        {
+          "key": "c",
+          "text": "The bullet will continue to move along the same parabolic path"
+        },
+        {
+          "key": "d",
+          "text": "The bullet will move in a different parabolic path"
+        },
+        {
+          "key": "e",
+          "text": "The bullet will fall vertically downward after hitting the target. (f) The internal energy of the particles of the target will increase"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d), (f)",
+      "solution": "Let $K_1 = \\dfrac{1}{2}mv_1^2$ be the KE just before hitting the target, and $K_2 = \\dfrac{1}{2}K_1$ just after emerging:\n$$\\dfrac{1}{2}mv_2^2 = \\dfrac{1}{2}\\left(\\dfrac{1}{2}mv_1^2\\right) \\implies v_2 = \\dfrac{v_1}{\\sqrt{2}} \\approx 0.707\\,v_1 > \\dfrac{v_1}{2}$$\nThus **(B)** is correct. Since the bullet emerges with a smaller speed at height $h$, its subsequent projectile path under gravity is a **different parabolic path** $\\implies$ **(D)** is correct. (Note: the lost KE also heats the target, increasing its internal energy.)\n\n**Correct options:** (B) and (D)."
+    },
+    {
+      "id": "ex-6-21",
+      "num": "6.21",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Two blocks M1 and M2 having equal mass are free to move on a horizontal frictionless surface. M2 is attached to a massless spring as shown in Fig. 6.10. Iniially M2 is at rest and M1 is moving toward M2 with speed v and collides head-on with M2.",
+      "options": [
+        {
+          "key": "a",
+          "text": "While spring is fully compressed all the KE of M 1 is stored as PE of spring"
+        },
+        {
+          "key": "b",
+          "text": "While spring is fully compressed the system momentum is not conserved, though final momentum is equal to initial momentum"
+        },
+        {
+          "key": "c",
+          "text": "If spring is massless, the final state of the M1 is state of rest"
+        },
+        {
+          "key": "d",
+          "text": "If the surface on which blocks are moving has friction, then collision cannot be elastic. Fig. 6.10"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "- **(A) Incorrect:** At maximum compression, both blocks move together with common centre-of-mass velocity $v/2$, so half of the initial KE remains as KE while only half is stored as spring PE.\n- **(B) Incorrect:** No external horizontal force acts on the system, so momentum is conserved at **every** instant, including maximum compression.\n- **(C) Correct:** For equal masses $M_1 = M_2$ colliding elastically via a massless spring, they completely exchange velocities, so $M_1$ comes to rest and $M_2$ moves off with speed $v$.\n- **(D) Also true physically:** Friction dissipates mechanical energy, preventing an elastic collision (NCERT Exemplar key lists **(C)**).\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-6-22",
+      "num": "6.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A rough inclined plane is placed on a cart moving with a constant velocity u on horizontal ground. A block of mass M rests on the incline. Is any work done by force of friction between the block and incline? Is there then a dissipation of energy?",
+      "options": [],
+      "answer": "Yes, No.",
+      "answerText": "Yes, No.",
+      "solution": "- **Is work done by friction? Yes.** From the ground frame, the block moves horizontally with velocity $\\vec{u}$, while static friction $f = Mg\\sin\\theta$ acts **up the incline** (making an acute or obtuse angle $\\theta$ with $\\vec{u}$, not $90^\\circ$). Hence $\\vec{f}\\cdot\\vec{s} \\ne 0$, so friction does work in the ground frame (cancelled by equal and opposite work of the normal force).\n- **Is there dissipation of energy? No.** Because there is **no relative slipping** between the block and the incline (the friction is purely static), no mechanical energy is converted into heat."
+    },
+    {
+      "id": "ex-6-23",
+      "num": "6.23",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why is electrical power required at all when the elevator is descending? Why should there be a limit on the number of passengers in this case?",
+      "options": [],
+      "answer": "To prevent elevator from falling freely under gravity.",
+      "answerText": "To prevent elevator from falling freely under gravity.",
+      "solution": "When an elevator descends, gravity tends to accelerate it downwards in free fall. Electrical power (driving the motor/braking system) is required to apply a controlled upward retarding force so that the elevator descends at a safe, **uniform speed**.\n\nThere must be a **limit on the number of passengers** because the motor and cables are rated for a maximum load/tension; overloading could exceed the safe braking capacity or cable strength."
+    },
+    {
+      "id": "ex-6-24",
+      "num": "6.24",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A body is being raised to a height h from the surface of earth. What is the sign of work done by (a) applied force (b) gravitational force?",
+      "options": [],
+      "answer": "(a) Positive, (b) Negative",
+      "answerText": "(a) Positive, (b) Negative",
+      "solution": "- **(a) Applied force: Positive**, because both the upward applied force and the upward displacement are in the same direction ($\\theta = 0^\\circ$).\n- **(b) Gravitational force: Negative**, because gravity acts downwards while the displacement is upwards ($\\theta = 180^\\circ$)."
+    },
+    {
+      "id": "ex-6-25",
+      "num": "6.25",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Calculate the work done by a car against gravity in moving along a straight horizontal road. The mass of the car is 400 kg and the distance moved is 2m.",
+      "options": [],
+      "answer": "Work done against gravity in moving along horizontal road is zero .",
+      "answerText": "Work done against gravity in moving along horizontal road is zero .",
+      "solution": "On a straight horizontal road, the gravitational force ($mg$, vertically downwards) is **perpendicular** ($\\theta = 90^\\circ$) to the horizontal displacement ($s = 2\\text{ m}$):\n$$W = mg s \\cos 90^\\circ = 0$$\n\n**Answer:** Zero."
+    },
+    {
+      "id": "ex-6-26",
+      "num": "6.26",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A body falls towards earth in air. Will its total mechanical energy be conserved during the fall? Justify.",
+      "options": [],
+      "answer": "No, because resistive force of air also acts on the body which is a non-conservative force. So the gain in KE would be smaller than the loss in PE.",
+      "answerText": "No, because resistive force of air also acts on the body which is a non-conservative force. So the gain in KE would be smaller than the loss in PE.",
+      "solution": "**No.** While falling through air, the body experiences a **non-conservative resistive force** (air drag) which does negative work and converts part of the mechanical energy into heat. Hence total mechanical energy decreases (gain in KE is less than loss in PE)."
+    },
+    {
+      "id": "ex-6-27",
+      "num": "6.27",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A body is moved along a closed loop. Is the work done in moving the body necessarily zero? If not, state the condition under which work done over a closed path is always zero.",
+      "options": [],
+      "answer": "No, work done over each closed path is necessarily zero only if all the forces acting on the system are conservative.",
+      "answerText": "No, work done over each closed path is necessarily zero only if all the forces acting on the system are conservative.",
+      "solution": "**No**, work done around a closed loop is not necessarily zero (for example, work done by friction over a closed path is always negative).\n\n**Condition:** Work done over any closed path is always zero **if and only if the force acting on the body is conservative** (such as gravitational, electrostatic, or ideal spring force)."
+    },
+    {
+      "id": "ex-6-28",
+      "num": "6.28",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In an elastic collision of two billiard balls, which of the following quantities remain conserved during the short time of collision of the balls (i.e., when they are in contact). (a) Kinetic energy. (b) Total linear momentum? Give reason for your answer in each case.",
+      "options": [],
+      "answer": "(b) Total linear momentum. While balls are in contact, there may be deformation which means elastic potential energy which came from part of KE. Momentum is always conserved. mgh 100 × 9.8 × 10",
+      "answerText": "(b) Total linear momentum. While balls are in contact, there may be deformation which means elastic potential energy which came from part of KE. Momentum is always conserved. mgh 100 × 9.8 × 10",
+      "solution": "- **(a) Kinetic energy: Not conserved during contact.** While the balls are in contact, they deform slightly, temporarily storing part of the kinetic energy as elastic potential energy.\n- **(b) Total linear momentum: Conserved at every instant**, because the mutual collision forces are internal and cancel out by Newton's Third Law (no net external horizontal force acts on the two-ball system)."
+    },
+    {
+      "id": "ex-6-29",
+      "num": "6.29",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Calculate the power of a crane in watts, which lifts a mass of 100 kg to a height of 10 m in 20s.",
+      "options": [],
+      "answer": "Power = = W = 490W T 20 ∆E 0.5 × 72",
+      "answerText": "Power = = W = 490W T 20 ∆E 0.5 × 72",
+      "solution": "Given $m = 100\\text{ kg}$, $h = 10\\text{ m}$, $t = 20\\text{ s}$, and $g = 9.8\\text{ m s}^{-2}$.\n\n$$P = \\dfrac{mgh}{t} = \\dfrac{100 \\times 9.8 \\times 10}{20} = 490\\text{ W}$$\n\n**Answer:** $490\\text{ W}$."
+    },
+    {
+      "id": "ex-6-30",
+      "num": "6.30",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The average work done by a human heart while it beats once is 0.5 J. Calculate the power used by heart if it beats 72 times in a minute.",
+      "options": [],
+      "answer": "P= = = 0.6 watts ∆t 60",
+      "answerText": "P= = = 0.6 watts ∆t 60",
+      "solution": "Work per beat $= 0.5\\text{ J}$, beats per minute $= 72$ (in $t = 60\\text{ s}$).\n\n$$P = \\dfrac{\\text{Total work}}{\\text{Time}} = \\dfrac{72 \\times 0.5}{60} = \\dfrac{36}{60} = 0.6\\text{ W}$$\n\n**Answer:** $0.6\\text{ W}$."
+    },
+    {
+      "id": "ex-6-31",
+      "num": "6.31",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Give example of a situation in which an applied force does not result in a change in kinetic energy.",
+      "options": [],
+      "answer": "A charged particle moving in an uniform magnetic field.",
+      "answerText": "A charged particle moving in an uniform magnetic field.",
+      "solution": "Whenever the applied force is always **perpendicular** to the instantaneous velocity, it does zero work and produces no change in kinetic energy.\n\n**Examples:**\n- A charged particle moving perpendicular to a uniform magnetic field (magnetic force $q\\vec{v}\\times\\vec{B} \\perp \\vec{v}$).\n- A stone whirled in a horizontal circle at uniform speed (string tension $\\perp \\vec{v}$)."
+    },
+    {
+      "id": "ex-6-32",
+      "num": "6.32",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two bodies of unequal mass are moving in the same direction with equal kinetic energy. The two bodies are brought to rest by applying retarding force of same magnitude. How would the C m distance moved by them before coming to rest compare? x 6.33 A bob of mass m suspended by a light string of length L is whirled into a vertical circle as shown in Fig. 6.11. What will be the B trajectory of the particle if the string is cut at L (a) Point B? (b) Point C? A (c) Point X? Fig. 6.11",
+      "options": [],
+      "answer": "Work done = change in KE Both bodies had same KE and hence same amount of work is needed to be done. Since force aplied is same, they would come to rest within the same distance.",
+      "answerText": "Work done = change in KE Both bodies had same KE and hence same amount of work is needed to be done. Since force aplied is same, they would come to rest within the same distance.",
+      "solution": "**Part 1 (Ex 6.32 — Stopping distance of unequal masses with equal KE):**\nBy the Work-Energy Theorem, $Fs = \\Delta K = K_i$, so $s = \\dfrac{K_i}{F}$. Since both bodies have the **same initial kinetic energy** $K_i$ and experience the **same retarding force** $F$, they travel the **exact same distance** before coming to rest (independent of their masses).\n\n---\n\n**Part 2 (Ex 6.33 — String cut in vertical circle, Fig. 6.11):**\nWhen the string is cut, the bob moves under gravity alone with its instantaneous tangential velocity at that point:\n- **(a) At** $B$ **(lowest point):** Velocity is horizontal, so it follows a **horizontal projectile (parabolic) path**.\n- **(b) At** $C$ **(highest point):** Velocity is horizontal, so it follows a **parabolic path** downwards.\n- **(c) At** $X$ **(side point where string is horizontal):** Velocity is vertically upwards, so it goes **vertically upwards to a peak and then falls vertically downwards along a straight vertical line**."
+    },
+    {
+      "id": "ex-6-34",
+      "num": "6.34",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A graph of potential energy V ( x ) A F verses x is shown in Fig. 6.12. A particle of energy E0 is executing Eo motion in it. Draw graph of velocity B and kinetic energy versus x for one D x C complete cycle AFA. Fig. 6.12",
+      "options": [],
+      "answer": "C D KE Velocity Eo C D B B Eo O x F F X C D",
+      "answerText": "C D KE Velocity Eo C D B B Eo O x F F X C D",
+      "solution": "Since total mechanical energy $E_0 = K(x) + V(x)$ is constant:\n- **Kinetic energy graph** $K(x) = E_0 - V(x)$: It is the exact **vertical mirror image** of $V(x)$ reflected across the horizontal line $E_0/2$:\n  - $K = 0$ at turning points $A$ and $F$.\n  - $K$ is maximum (flat plateau) in the flat valley region $BC$.\n  - $K$ dips slightly at the small bump $D$ and returns to $0$ at $F$.\n- **Velocity graph** $v(x) = \\pm\\sqrt{\\dfrac{2K(x)}{m}}$: Forms a closed loop over one complete cycle $A \\to F \\to A$—positive branch ($v > 0$) while moving from $A$ to $F$, and symmetric negative branch ($v < 0$) while returning from $F$ to $A$, passing through $v = 0$ at $A$ and $F$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTg1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iMjUiIHkxPSIxNTAiIHgyPSIxNTgiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPGxpbmUgeDE9IjM1IiB5MT0iMTYwIiB4Mj0iMzUiIHkyPSIyMiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8cGF0aCBkPSJNIDQyIDQwIEwgNjUgMTMwIEwgMTA1IDEzMCBMIDExOCA4NSBMIDE0NSA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxsaW5lIHgxPSIzNSIgeTE9IjQwIiB4Mj0iMTUwIiB5Mj0iNDAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDx0ZXh0IHg9IjU4IiB5PSIxNiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+Vih4KSB2cyB4PC90ZXh0PgogIDx0ZXh0IHg9IjEyIiB5PSI0NCIgZm9udC1zaXplPSI5IiBmaWxsPSIjZGMyNjI2Ij5F4oKAPC90ZXh0PgogIDwhLS0gS0UoeCkgbWlycm9yIC0tPgogIDxsaW5lIHgxPSIxNzUiIHkxPSIxNTAiIHgyPSIzMTUiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPGxpbmUgeDE9IjE4NSIgeTE9IjE2MCIgeDI9IjE4NSIgeTI9IjIyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxwYXRoIGQ9Ik0gMTkyIDE1MCBMIDIxNSA2MCBMIDI1NSA2MCBMIDI2OCAxMDUgTCAyOTUgMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPHRleHQgeD0iMjA4IiB5PSIxNiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+Syh4KSA9IEXigoAgLSBWKHgpPC90ZXh0PgogIDx0ZXh0IHg9IjE4OCIgeT0iMTY0IiBmb250LXNpemU9IjkiIGZpbGw9IiM2NDc0OGIiPkE8L3RleHQ+CiAgPHRleHQgeD0iMjkyIiB5PSIxNjQiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzY0NzQ4YiI+RjwvdGV4dD4KPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTg1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iMjUiIHkxPSIxNTAiIHgyPSIxNTgiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPGxpbmUgeDE9IjM1IiB5MT0iMTYwIiB4Mj0iMzUiIHkyPSIyMiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8cGF0aCBkPSJNIDQyIDQwIEwgNjUgMTMwIEwgMTA1IDEzMCBMIDExOCA4NSBMIDE0NSA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxsaW5lIHgxPSIzNSIgeTE9IjQwIiB4Mj0iMTUwIiB5Mj0iNDAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDx0ZXh0IHg9IjU4IiB5PSIxNiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+Vih4KSB2cyB4PC90ZXh0PgogIDx0ZXh0IHg9IjEyIiB5PSI0NCIgZm9udC1zaXplPSI5IiBmaWxsPSIjZGMyNjI2Ij5F4oKAPC90ZXh0PgogIDwhLS0gS0UoeCkgbWlycm9yIC0tPgogIDxsaW5lIHgxPSIxNzUiIHkxPSIxNTAiIHgyPSIzMTUiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPGxpbmUgeDE9IjE4NSIgeTE9IjE2MCIgeDI9IjE4NSIgeTI9IjIyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxwYXRoIGQ9Ik0gMTkyIDE1MCBMIDIxNSA2MCBMIDI1NSA2MCBMIDI2OCAxMDUgTCAyOTUgMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPHRleHQgeD0iMjA4IiB5PSIxNiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+Syh4KSA9IEXigoAgLSBWKHgpPC90ZXh0PgogIDx0ZXh0IHg9IjE4OCIgeT0iMTY0IiBmb250LXNpemU9IjkiIGZpbGw9IiM2NDc0OGIiPkE8L3RleHQ+CiAgPHRleHQgeD0iMjkyIiB5PSIxNjQiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzY0NzQ4YiI+RjwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-6-35",
+      "num": "6.35",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A ball of mass m, moving with a speed 2v0, collides inelastically (e > 0) with an identical ball at rest. Show that (a) For head-on collision, both the balls move forward. (b) For a general collision, the angle between the two velocities of scattered balls is less than 90°.",
+      "options": [],
+      "answer": "(a) For head on collission: Conservation of momentum ⇒ 2mv0 = mv1 + mv2 Or 2v0 = v1 + v2 v -v and e = 2 1 ⇒ v2 = v1+ 2v0e 2v ∴ 2v1 = 2v00– 2ev0 ∴ v1 = v0(1 – e) Since e <1 ⇒ v1 has the same sign as v0, therefore the ball moves on after collission. (b) Conservation of momentum ⇒ p = p1+ p2 p 2 p 2 2 p 22 But KE is lost ⇒ > + 2m 2m 2m p1 p p p2 q before after p2 p1",
+      "answerText": "(a) For head on collission: Conservation of momentum ⇒ 2mv0 = mv1 + mv2 Or 2v0 = v1 + v2 v -v and e = 2 1 ⇒ v2 = v1+ 2v0e 2v ∴ 2v1 = 2v00– 2ev0 ∴ v1 = v0(1 – e) Since e <1 ⇒ v1 has the same sign as v0, therefore the ball moves on after collission. (b) Conservation of momentum ⇒ p = p1+ p2 p 2 p 2 2 p 22 But KE is lost ⇒ > + 2m 2m 2m p1 p p p2 q before after p2 p1",
+      "solution": "**(a) Head-on inelastic collision (**$0 < e < 1$):\nBy momentum conservation ($m$ cancels): $2v_0 = v_1 + v_2$.\nBy definition of coefficient of restitution: $e = \\dfrac{v_2 - v_1}{2v_0} \\implies v_2 - v_1 = 2ev_0$.\n\nSolving the two equations:\n$$v_1 = v_0(1 - e), \\qquad v_2 = v_0(1 + e)$$\nSince $0 < e < 1$, both $v_1 > 0$ and $v_2 > 0$, so **both balls move forward**.\n\n**(b) General (oblique) inelastic collision:**\nMomentum conservation gives $2\\vec{v}_0 = \\vec{v}_1 + \\vec{v}_2$. Squaring both sides:\n$$4v_0^2 = v_1^2 + v_2^2 + 2\\vec{v}_1\\cdot\\vec{v}_2$$\nSince the collision is inelastic, final KE $<$ initial KE:\n$$\\dfrac{1}{2}m(v_1^2 + v_2^2) < \\dfrac{1}{2}m(2v_0)^2 \\implies v_1^2 + v_2^2 < 4v_0^2$$\nComparing with the squared momentum equation gives $2\\vec{v}_1\\cdot\\vec{v}_2 > 0 \\implies \\cos\\theta > 0 \\implies \\theta < 90^\\circ$."
+    },
+    {
+      "id": "ex-6-36",
+      "num": "6.36",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider a one-dimensional motion of a particle with total energy E. There are four regions A, B, C and D in which the relation between potential energy V, kinetic energy (K) and total energy E is as given below: Region A : V > E Region B : V < E Region C : K > E Region D : V > K State with reason in each case whether a particle can be found in the given region or not.",
+      "options": [],
+      "answer": "Region A : No, as KE will become negative. Region B : Yes, total energy can be greater than PE for non zero K.E. Region C : Yes, KE can be greater than total energy if its PE is negative. Region D : Yes, as PE can be greater than KE.",
+      "answerText": "Region A : No, as KE will become negative. Region B : Yes, total energy can be greater than PE for non zero K.E. Region C : Yes, KE can be greater than total energy if its PE is negative. Region D : Yes, as PE can be greater than KE.",
+      "solution": "Using $E = K + V$ with the physical requirement $K \\ge 0$:\n\n- **Region A (**$V > E$**): No.** Here $K = E - V < 0$, which is impossible since kinetic energy cannot be negative.\n- **Region B (**$V < E$**): Yes.** Here $K = E - V > 0$, which is physically allowed.\n- **Region C (**$K > E$**): Yes.** Here $V = E - K < 0$, which is allowed whenever potential energy is negative (e.g., gravitational or Coulomb bound states).\n- **Region D (**$V > K$**): Yes.** As long as $K \\ge 0$ (and $E = K + V$), potential energy can easily exceed kinetic energy (e.g., near turning points of SHM)."
+    },
+    {
+      "id": "ex-6-37",
+      "num": "6.37",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The bob A of a pendulum released from horizontal to A m the vertical hits another bob B of the same mass at rest on a table as shown in Fig. 6.13. 1m If the length of the pendulum is 1m, calculate B m (a) the height to which bob A will rise after collision. (b) the speed with which bob B starts moving. Neglect the size of the bobs and assume the collision Fig. 6.13 to be elastic.",
+      "options": [],
+      "answer": "(a) Ball A transfers its entire momentum to the ball on the table and does not rise at all. (b) v = 2gh = 4.42m/$\\text{s}^{-3}$ –3",
+      "answerText": "(a) Ball A transfers its entire momentum to the ball on the table and does not rise at all. (b) v = 2gh = 4.42m/$\\text{s}^{-3}$ –3",
+      "solution": "Given $L = 1\\text{ m}$ and $g = 9.8\\text{ m s}^{-2}$.\n\n**(a)** In a head-on elastic collision between identical masses with bob $B$ initially at rest, bob $A$ transfers its entire velocity to bob $B$ and stops dead. Hence bob $A$ rises to height $0\\text{ m}$.\n\n**(b)** Speed of bob $A$ just before impact (and hence speed of bob $B$ right after impact):\n$$v = \\sqrt{2gL} = \\sqrt{2 \\times 9.8 \\times 1} = \\sqrt{19.6} \\approx 4.43\\text{ m s}^{-1}$$\n\n**Answer:** (a) $0\\text{ m}$; (b) $4.43\\text{ m s}^{-1}$."
+    },
+    {
+      "id": "ex-6-38",
+      "num": "6.38",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A raindrop of mass 1.00 g falling from a height of 1 km hits the ground with a speed of 50 m $\\text{s}^{-1}$. Calculate (a) the loss of P.E. of the drop. (b) the gain in K.E. of the drop. (c) Is the gain in K.E. equal to loss of P.E.? If not why. Take g = 10 m $\\text{s}^{-2}$",
+      "options": [],
+      "answer": "(a) Loss of PE = mgh = 1 ×10 ×10 ×10 = 10J 1 1 (b) Gain in KE = mv 2 = ×10 –3 × 2500 = 1.25J 2 2 (c) No, because a part of PE is used up in doing work against the viscous drag of air.",
+      "answerText": "(a) Loss of PE = mgh = 1 ×10 ×10 ×10 = 10J 1 1 (b) Gain in KE = mv 2 = ×10 –3 × 2500 = 1.25J 2 2 (c) No, because a part of PE is used up in doing work against the viscous drag of air.",
+      "solution": "Given $m = 1.00\\text{ g} = 10^{-3}\\text{ kg}$, $h = 1\\text{ km} = 1000\\text{ m}$, $v = 50\\text{ m s}^{-1}$, and $g = 10\\text{ m s}^{-2}$.\n\n- **(a) Loss of PE:** $\\Delta U = mgh = 10^{-3} \\times 10 \\times 1000 = 10\\text{ J}$.\n- **(b) Gain in KE:** $\\Delta K = \\dfrac{1}{2}mv^2 = \\dfrac{1}{2}(10^{-3})(50)^2 = 1.25\\text{ J}$.\n- **(c) Comparison:** **No**, gain in KE ($1.25\\text{ J}$) is much smaller than loss in PE ($10\\text{ J}$), because the remaining $8.75\\text{ J}$ is dissipated as heat in doing work against **air resistance (viscous drag)**."
+    },
+    {
+      "id": "ex-6-39",
+      "num": "6.39",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two pendulums with identical bobs and lengths are suspended from a common support such that in rest position the two bobs are in contact (Fig. 6.14). One of the bobs is released after being displaced by 10o so that it collides elastically head-on with the other bob. (a) Describe the motion of two bobs. (b) Draw a graph showing variation in energy of either pendulum with time, for 0 ≤ t ≤ 2T , where T is the period of each pendulum. Fig. 6.14",
+      "options": [],
+      "answer": "(b) E1 E2 E0 E0 t t T/4 3T/4 5T/4 7T/4 T/4 3T/4 5T/4 7T/4",
+      "answerText": "(b) E1 E2 E0 E0 t t T/4 3T/4 5T/4 7T/4 T/4 3T/4 5T/4 7T/4",
+      "solution": "**(a) Motion of the two bobs:**\nBob 1 is released from $10^\\circ$ at $t = 0$ with total energy $E_0$. At $t = \\dfrac{T}{4}$, it hits bob 2 elastically at the mean position, transferring all its velocity/energy to bob 2 and coming to rest. Bob 2 swings out to $10^\\circ$ and returns to hit bob 1 at $t = \\dfrac{3T}{4}$, transferring $E_0$ back to bob 1. This alternating exchange repeats every half-period $\\dfrac{T}{2}$ (at $\\dfrac{T}{4}, \\dfrac{3T}{4}, \\dfrac{5T}{4}, \\dfrac{7T}{4}$).\n\n**(b) Energy vs time graphs (**$0 \\le t \\le 2T$):\n- $E_1(t) = E_0$ for $[0, T/4]$, $[3T/4, 5T/4]$, $[7T/4, 2T]$ and $0$ otherwise.\n- $E_2(t) = E_0$ for $[T/4, 3T/4]$, $[5T/4, 7T/4]$ and $0$ otherwise (complementary square waves summing to $E_0$).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTc1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iMzAiIHkxPSI4MCIgeDI9IjMxMCIgeTI9IjgwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIzNSIgeTE9Ijg1IiB4Mj0iMzUiIHkyPSIxOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIzNSwzMiA4NSwzMiA4NSw4MCAxODUsODAgMTg1LDMyIDI4NSwzMiAyODUsODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8dGV4dCB4PSIxMCIgeT0iMzYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkXigoE8L3RleHQ+CiAgPGxpbmUgeDE9IjMwIiB5MT0iMTU1IiB4Mj0iMzEwIiB5Mj0iMTU1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIzNSIgeTE9IjE2MCIgeDI9IjM1IiB5Mj0iOTUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHBvbHlsaW5lIHBvaW50cz0iMzUsMTU1IDg1LDE1NSA4NSwxMDggMTg1LDEwOCAxODUsMTU1IDI4NSwxNTUgMjg1LDEwOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDx0ZXh0IHg9IjEwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkXigoI8L3RleHQ+CiAgPHRleHQgeD0iNzQiIHk9IjE3MCIgZm9udC1zaXplPSI5IiBmaWxsPSIjMGYxNzJhIj5ULzQ8L3RleHQ+CiAgPHRleHQgeD0iMTc0IiB5PSIxNzAiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzBmMTcyYSI+M1QvNDwvdGV4dD4KICA8dGV4dCB4PSIyNzQiIHk9IjE3MCIgZm9udC1zaXplPSI5IiBmaWxsPSIjMGYxNzJhIj41VC80PC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTc1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8bGluZSB4MT0iMzAiIHkxPSI4MCIgeDI9IjMxMCIgeTI9IjgwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIzNSIgeTE9Ijg1IiB4Mj0iMzUiIHkyPSIxOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIzNSwzMiA4NSwzMiA4NSw4MCAxODUsODAgMTg1LDMyIDI4NSwzMiAyODUsODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8dGV4dCB4PSIxMCIgeT0iMzYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkXigoE8L3RleHQ+CiAgPGxpbmUgeDE9IjMwIiB5MT0iMTU1IiB4Mj0iMzEwIiB5Mj0iMTU1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIzNSIgeTE9IjE2MCIgeDI9IjM1IiB5Mj0iOTUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHBvbHlsaW5lIHBvaW50cz0iMzUsMTU1IDg1LDE1NSA4NSwxMDggMTg1LDEwOCAxODUsMTU1IDI4NSwxNTUgMjg1LDEwOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDx0ZXh0IHg9IjEwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkXigoI8L3RleHQ+CiAgPHRleHQgeD0iNzQiIHk9IjE3MCIgZm9udC1zaXplPSI5IiBmaWxsPSIjMGYxNzJhIj5ULzQ8L3RleHQ+CiAgPHRleHQgeD0iMTc0IiB5PSIxNzAiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzBmMTcyYSI+M1QvNDwvdGV4dD4KICA8dGV4dCB4PSIyNzQiIHk9IjE3MCIgZm9udC1zaXplPSI5IiBmaWxsPSIjMGYxNzJhIj41VC80PC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-6-40",
+      "num": "6.40",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose the average mass of raindrops is $3.0 \\times 10^{-5}$kg and their average terminal velocity 9 m $\\text{s}^{-1}$. Calculate the energy transferred by rain to each square metre of the surface at a place which receives 100 cm of rain in a year.",
+      "options": [],
+      "answer": "m = 3.0 × 10 – 5 kg ρ = 10 – 3 kg/m2 v = 9 m/s A = 1m2 h = 100 cm ⇒ n = 1m3 1 1 M = ρ v = $10^{-3}$ kg, E = Mv 2 = ×103 ×(9)2 = $4.05 \\times 10^{4}$ J . 2 2 1 1",
+      "answerText": "m = 3.0 × 10 – 5 kg ρ = 10 – 3 kg/m2 v = 9 m/s A = 1m2 h = 100 cm ⇒ n = 1m3 1 1 M = ρ v = $10^{-3}$ kg, E = Mv 2 = ×103 ×(9)2 = $4.05 \\times 10^{4}$ J . 2 2 1 1",
+      "solution": "For area $A = 1\\text{ m}^2$ receiving rainfall of depth $h = 100\\text{ cm} = 1\\text{ m}$ in a year, the total volume of rainwater is $V = Ah = 1\\text{ m}^3$.\n\nTotal mass of rain falling per $\\text{m}^2$ (density of water $\\rho = 1000\\text{ kg m}^{-3}$):\n$$M = \\rho V = 1000\\text{ kg}$$\n\nWith terminal velocity $v = 9\\text{ m s}^{-1}$, total kinetic energy transferred per $\\text{m}^2$:\n$$E = \\dfrac{1}{2}Mv^2 = \\dfrac{1}{2}(1000)(9)^2 = 40{,}500\\text{ J} = 4.05 \\times 10^4\\text{ J}$$\n\n**Answer:** $4.05 \\times 10^4\\text{ J m}^{-2}$."
+    },
+    {
+      "id": "ex-6-41",
+      "num": "6.41",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An engine is attached to a wagon through a shock absorber of length 1.5m. The system with a total mass of 50,000 kg is moving with a speed of 36 km h-1 when the brakes are applied to bring it to rest. In the process of the system being brought to rest, the spring of the shock absorber gets compressed by 1.0 m. If 90% of energy of the wagon is lost due to friction, calculate the spring constant.",
+      "options": [],
+      "answer": "KE = mv 2 ≅ × $5 \\times 10^{4}$ × 102 2 2 = 2.5 × 10 J. 10% of this is stored in the spring. 1 2 kx = $2.5 \\times 10^{4}$ x=1m k = 5 × 10 N/m.",
+      "answerText": "KE = mv 2 ≅ × $5 \\times 10^{4}$ × 102 2 2 = 2.5 × 10 J. 10% of this is stored in the spring. 1 2 kx = $2.5 \\times 10^{4}$ x=1m k = 5 × 10 N/m.",
+      "solution": "Given total mass $M = 50{,}000\\text{ kg}$, speed $v = 36\\text{ km h}^{-1} = 10\\text{ m s}^{-1}$, and compression $x = 1.0\\text{ m}$.\n\nInitial kinetic energy:\n$$K = \\dfrac{1}{2}Mv^2 = \\dfrac{1}{2}(50{,}000)(10)^2 = 2.5 \\times 10^6\\text{ J}$$\n\nSince $90\\%$ is lost to friction, $10\\%$ is stored as spring potential energy:\n$$\\dfrac{1}{2}kx^2 = 0.10\\,K = 2.5 \\times 10^5\\text{ J}$$\n$$k = \\dfrac{2 \\times 2.5 \\times 10^5}{(1.0)^2} = 5.0 \\times 10^5\\text{ N m}^{-1}$$\n\n**Answer:** $5 \\times 10^5\\text{ N m}^{-1}$."
+    },
+    {
+      "id": "ex-6-42",
+      "num": "6.42",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An adult weighing 600N raises the centre of gravity of his body by 0.25 m while taking each step of 1 m length in jogging. If he jogs for 6 km, calculate the energy utilised by him in jogging assuming that there is no energy loss due to friction of ground and air. Assuming that the body of the adult is capable of converting 10% of energy intake in the form of food, calculate the energy equivalents of food that would be required to compensate energy utilised for jogging.",
+      "options": [],
+      "answer": "In 6 km there are 6000 steps. ∴ E = 6000 (mg)h = 6000 × 600 × 0.25 = 9 × 10 J. This is 10 % of intake. ∴ Intake energy = 10 E = 9 ×10 J.",
+      "answerText": "In 6 km there are 6000 steps. ∴ E = 6000 (mg)h = 6000 × 600 × 0.25 = 9 × 10 J. This is 10 % of intake. ∴ Intake energy = 10 E = 9 ×10 J.",
+      "solution": "Number of $1\\text{ m}$ steps in $6\\text{ km}$ ($6000\\text{ m}$) is $n = 6000$. Weight $mg = 600\\text{ N}$, lift per step $h = 0.25\\text{ m}$.\n\nMechanical energy utilized in jogging:\n$$E = n(mg)h = 6000 \\times 600 \\times 0.25 = 9.0 \\times 10^5\\text{ J}$$\n\nSince only $10\\%$ of food energy intake is converted to mechanical energy:\n$$E_{\\text{food}} = \\dfrac{E}{0.10} = 9.0 \\times 10^6\\text{ J}$$\n\n**Answer:** Energy utilized $= 9 \\times 10^5\\text{ J}$; food energy required $= 9 \\times 10^6\\text{ J}$."
+    },
+    {
+      "id": "ex-6-43",
+      "num": "6.43",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "On complete combustion a litre of petrol gives off heat equivalent to $3 \\times 10^{7}$ J. In a test drive a car weighing 1200 kg. including the mass of driver, runs 15 km per litre while moving with a uniform speed on a straight track. Assuming that friction offered by the road surface and air to be uniform, calculate the force of friction acting on the car during the test drive, if the efficiency of the car engine were 0.5.",
+      "options": [],
+      "answer": "With 0.5 efficiency, 1 litre generates 1.5 × 10 J, which is used for 15 km drive. ∴ F d = $1.5 \\times 10^{7}$J. with d = 15000 m ∴ F = 1000 N : force of friction.",
+      "answerText": "With 0.5 efficiency, 1 litre generates 1.5 × 10 J, which is used for 15 km drive. ∴ F d = $1.5 \\times 10^{7}$J. with d = 15000 m ∴ F = 1000 N : force of friction.",
+      "solution": "Heat energy per litre $= 3 \\times 10^7\\text{ J}$, efficiency $\\eta = 0.5$, so useful mechanical energy per litre:\n$$W = 0.5 \\times 3 \\times 10^7 = 1.5 \\times 10^7\\text{ J}$$\n\nAt uniform speed over $d = 15\\text{ km} = 15{,}000\\text{ m}$, all useful work overcomes friction $f$:\n$$f = \\dfrac{W}{d} = \\dfrac{1.5 \\times 10^7}{15{,}000} = 1000\\text{ N}$$\n\n**Answer:** $1000\\text{ N}$."
+    },
+    {
+      "id": "ex-6-44",
+      "num": "6.44",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A block of mass 1 kg is pushed up a surface inclined to horizontal at an angle of 30° by a force of 10 N parallel to the inclined surface (Fig. 6.15).The coefficient of friction between block and the incline is 0.1. If the block is pushed up by 10 m along the F m incline, calulate (a) work done against gravity (b) work done against force of friction o 30 (c) increase in potential energy (d) increase in kinetic energy Fig. 6.15 (e) work done by applied force.",
+      "options": [],
+      "answer": "(a) Wg = mg sinθ d = 1×10 × 0.5 ×10 = 50 J. (b) Wf = µ mg cosθ d = 0.1 ×10 × 0.866 × 10 = 8.66 J. (c) ∆ U = mgh = 1 ×10 × 5 = 50 J (d) a = {F - (mg sinθ + µ mg cosθ )} = [10 - 5.87 ] = 4.13 m/s2 v = u + at or v2 = u2 + 2ad 1 1 ∆K = mv 2 – mu 2 = mad = 41.3 J 2 2 (e) W = F d = 100 J",
+      "answerText": "(a) Wg = mg sinθ d = 1×10 × 0.5 ×10 = 50 J. (b) Wf = µ mg cosθ d = 0.1 ×10 × 0.866 × 10 = 8.66 J. (c) ∆ U = mgh = 1 ×10 × 5 = 50 J (d) a = {F - (mg sinθ + µ mg cosθ )} = [10 - 5.87 ] = 4.13 m/s2 v = u + at or v2 = u2 + 2ad 1 1 ∆K = mv 2 – mu 2 = mad = 41.3 J 2 2 (e) W = F d = 100 J",
+      "solution": "Given $m = 1\\text{ kg}$, $\\theta = 30^\\circ$, $F = 10\\text{ N}$, $\\mu = 0.1$, $d = 10\\text{ m}$, and $g = 10\\text{ m s}^{-2}$.\n\n- **(a) Work done against gravity:** $W_g = (mg\\sin 30^\\circ)\\,d = 1 \\times 10 \\times 0.5 \\times 10 = 50\\text{ J}$.\n- **(b) Work done against friction:** $W_f = (\\mu mg\\cos 30^\\circ)\\,d = 0.1 \\times 10 \\times 0.866 \\times 10 = 8.66\\text{ J}$.\n- **(c) Increase in potential energy:** $\\Delta U = mgh = mg(d\\sin 30^\\circ) = 1 \\times 10 \\times 5 = 50\\text{ J}$.\n- **(e) Work done by applied force:** $W_F = Fd = 10 \\times 10 = 100\\text{ J}$.\n- **(d) Increase in kinetic energy:** By the Work-Energy Theorem:\n  $$\\Delta K = W_F - W_g - W_f = 100 - 50 - 8.66 = 41.34\\text{ J}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTgwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CjwvZGVmcz4KICA8cG9seWdvbiBwb2ludHM9IjM1LDE1NSAyNjUsMTU1IDI2NSw0NSIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCwxMDApIHJvdGF0ZSgtMjUuNSkiPgogICAgPHJlY3QgeD0iLTI0IiB5PSItMjYiIHdpZHRoPSI0OCIgaGVpZ2h0PSIyNiIgZmlsbD0iI2UwZjJmZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiIHJ4PSIyIi8+CiAgICA8dGV4dCB4PSItMTIiIHk9Ii05IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNzAwIj4xIGtnPC90ZXh0PgogICAgPGxpbmUgeDE9IjI0IiB5MT0iLTEzIiB4Mj0iNzIiIHkyPSItMTMiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjIiIG1hcmtlci1lbmQ9InVybCgjcmQpIi8+CiAgICA8dGV4dCB4PSIzNiIgeT0iLTIwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5GPTEwIE48L3RleHQ+CiAgPC9nPgogIDx0ZXh0IHg9Ijc2IiB5PSIxNDciIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPjMwwrA8L3RleHQ+CiAgPHRleHQgeD0iMTEyIiB5PSIxNzIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPmQgPSAxMCBtLCDOvCA9IDAuMTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-6-45",
+      "num": "6.45",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A curved surface is shown in Fig. 6.16. The portion BCD is free of friction. There are three spherical balls of identical radii and masses. Balls are released from rest one by one from A which is at a slightly greater height than C. A C D B Fig. 6.16 With the surface AB, ball 1 has large enough friction to cause rolling down without slipping; ball 2 has a small friction and ball 3 has a negligible friction. (a) For which balls is total mechanical energy conserved? (b) Which ball (s) can reach D? (c) For balls which do not reach D, which of the balls can reach back A?",
+      "options": [],
+      "answer": "(a) Energy is conserved for balls 1 and 3. (b) Ball 1 acquires rotational energy, ball 2 loses energy by friction. They cannot cross at C. Ball 3 can cross over. (c) Ball 1, 2 turn back before reaching C. Because of loss of energy, ball 2 cannot reach back to A. Ball 1 has a rotational motion in “wrong” sense when it reaches B. It cannot roll back to A, because of kinetic friction. 1 1",
+      "answerText": "(a) Energy is conserved for balls 1 and 3. (b) Ball 1 acquires rotational energy, ball 2 loses energy by friction. They cannot cross at C. Ball 3 can cross over. (c) Ball 1, 2 turn back before reaching C. Because of loss of energy, ball 2 cannot reach back to A. Ball 1 has a rotational motion in “wrong” sense when it reaches B. It cannot roll back to A, because of kinetic friction. 1 1",
+      "solution": "- **(a) Mechanical energy conserved:** For **ball 1** (pure rolling means static friction does zero work—no slipping, no heat) and **ball 3** (negligible friction). For ball 2, sliding friction dissipates energy as heat.\n- **(b) Balls reaching** $D$: **Only ball 3** can cross $C$ to reach $D$. Ball 1 converts part of its initial PE into rotational KE on $AB$, and because $BC$ is frictionless its rotational KE cannot convert back to PE on the climb $BC$, so it cannot reach height $C$. Ball 2 loses energy to friction on $AB$ and also falls short of $C$.\n- **(c) Returning to** $A$: **Ball 1** returns back to $A$ (since its total mechanical energy is conserved and static friction on $AB$ converts its rotational KE back into PE as it rolls back up to $A$). Ball 2 loses further energy to friction and cannot reach $A$."
+    },
+    {
+      "id": "ex-6-46",
+      "num": "6.46",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A rocket accelerates straight up by ejecting gas downwards. In a small time interval ∆t, it ejects a gas of mass ∆m at a relative speed u. Calculate KE of the entire system at t + ∆t and t and show that the device that ejects gas does work = 1( 2) ∆m u in this time interval (neglect gravity).",
+      "options": [],
+      "answer": "( KE )t +∆t = ( M – ∆m ) (v + ∆v )2 + ∆m (v – u )2 2 2 rocket gas 1 1 = Mv 2 + Mv ∆v – ∆mvu + ∆mu 2 2 2 (KE )t = Mv2 1 1 ( KE )t +∆t – ( KE )t = ( M ∆v – ∆mu )v + ∆m u 2 = ∆m u 2 = W 2 2 (By Work - Energy theorem)  Mdv  dm   Since  =  ( u )  ⇒ ( M ∆v – ∆m u ) = 0  dt  dt   F ∆L",
+      "answerText": "( KE )t +∆t = ( M – ∆m ) (v + ∆v )2 + ∆m (v – u )2 2 2 rocket gas 1 1 = Mv 2 + Mv ∆v – ∆mvu + ∆mu 2 2 2 (KE )t = Mv2 1 1 ( KE )t +∆t – ( KE )t = ( M ∆v – ∆mu )v + ∆m u 2 = ∆m u 2 = W 2 2 (By Work - Energy theorem)  Mdv  dm   Since  =  ( u )  ⇒ ( M ∆v – ∆m u ) = 0  dt  dt   F ∆L",
+      "solution": "At time $t$, rocket mass is $M$ moving at speed $v$:\n$$K(t) = \\dfrac{1}{2}Mv^2$$\n\nAt $t + \\Delta t$, the remaining rocket of mass $(M - \\Delta m)$ moves at $(v + \\Delta v)$, and the ejected gas of mass $\\Delta m$ moves at $(v - u)$ relative to the ground:\n$$K(t + \\Delta t) = \\dfrac{1}{2}(M - \\Delta m)(v + \\Delta v)^2 + \\dfrac{1}{2}\\Delta m(v - u)^2$$\n\nExpanding and neglecting second-order small terms ($\\Delta m\\,\\Delta v$, $(\\Delta v)^2$):\n$$K(t + \\Delta t) \\approx \\dfrac{1}{2}Mv^2 + Mv\\,\\Delta v - \\Delta m\\,vu + \\dfrac{1}{2}\\Delta m\\,u^2$$\n\nBy conservation of momentum (neglecting gravity), $Mv = (M - \\Delta m)(v + \\Delta v) + \\Delta m(v - u) \\implies M\\Delta v = \\Delta m\\,u$. Substituting this into $\\Delta K = K(t + \\Delta t) - K(t)$:\n$$\\Delta K = (M\\Delta v - \\Delta m\\,u)v + \\dfrac{1}{2}\\Delta m\\,u^2 = 0 + \\dfrac{1}{2}\\Delta m\\,u^2 = \\dfrac{1}{2}\\Delta m\\,u^2$$\n\nBy the Work-Energy Theorem, the internal ejection mechanism does work $W = \\Delta K = \\dfrac{1}{2}\\Delta m\\,u^2$."
+    },
+    {
+      "id": "ex-6-47",
+      "num": "6.47",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two identical steel cubes (masses 50g, side 1cm) collide head-on face to face with a speed of 10cm/s each. Find the maximum compression of each. Young’s modulus for steel = Y= 2 × 10 11 N/m 2 .",
+      "options": [],
+      "answer": "Hooke’s law : =Y A L where A is the surface area and L is length of the side of the cube. If k is spring or compression constant, then F = k ∆ L A ∴ k= Y = YL L 1 2 –4 Initial KE = 2 × mv = 5 ×10 J Final PE = 2 × k ( ∆L )2 KE KE 5 ×10 –4 ∴ ∆L = = = 11 =$1.58 \\times 10^{-7}$m k YL 2 ×10 × 0.1",
+      "answerText": "Hooke’s law : =Y A L where A is the surface area and L is length of the side of the cube. If k is spring or compression constant, then F = k ∆ L A ∴ k= Y = YL L 1 2 –4 Initial KE = 2 × mv = 5 ×10 J Final PE = 2 × k ( ∆L )2 KE KE 5 ×10 –4 ∴ ∆L = = = 11 =$1.58 \\times 10^{-7}$m k YL 2 ×10 × 0.1",
+      "solution": "Given $m = 50\\text{ g} = 0.05\\text{ kg}$, cube side $L = 1\\text{ cm} = 0.01\\text{ m}$, speed $v = 10\\text{ cm s}^{-1} = 0.1\\text{ m s}^{-1}$, and $Y = 2 \\times 10^{11}\\text{ N m}^{-2}$.\n\nBy Hooke's law, $F = \\dfrac{YA}{L}\\Delta L = (YL)\\Delta L$, so the effective spring constant of each cube (with $A = L^2$) is:\n$$k = YL = (2 \\times 10^{11})(0.01) = 2 \\times 10^9\\text{ N m}^{-1}$$\n\nAt maximum compression $\\Delta L$, each cube comes to rest and its kinetic energy converts completely into elastic strain energy:\n$$\\dfrac{1}{2}k(\\Delta L)^2 = \\dfrac{1}{2}mv^2 \\implies \\Delta L = v\\sqrt{\\dfrac{m}{k}} = 0.1\\sqrt{\\dfrac{0.05}{2 \\times 10^9}} = 0.1 \\times 5 \\times 10^{-6} = 5 \\times 10^{-7}\\text{ m}$$\n\n**Answer:** $5 \\times 10^{-7}\\text{ m}$ ($0.5\\,\\mu\\text{m}$)."
+    },
+    {
+      "id": "ex-6-48",
+      "num": "6.48",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A baloon filled with helium rises against gravity increasing its potential energy. The speed of the baloon also increases as it rises. How do you reconcile this with the law of conservation of mechanical energy? You can neglect viscous drag of air and assume that density of air is constant.",
+      "options": [],
+      "answer": "Let m , V, ρH e denote respectively the mass, volume and density of helium baloon and ρair be density of air Volume V of baloon displaces volume V of air. ( So, V ρair – ρHe g = m a ) (1) Integrating with respect to t, V ( ρair – ρHe ) gt = m v 1 2 1 1 V2 2 ⇒ mv 2 = m 2 ( ρair – ρHe ) g 2t 2 = 2 2 m 2m V 2 ρ –ρ air He ( ) gt2 2",
+      "answerText": "Let m , V, ρH e denote respectively the mass, volume and density of helium baloon and ρair be density of air Volume V of baloon displaces volume V of air. ( So, V ρair – ρHe g = m a ) (1) Integrating with respect to t, V ( ρair – ρHe ) gt = m v 1 2 1 1 V2 2 ⇒ mv 2 = m 2 ( ρair – ρHe ) g 2t 2 = 2 2 m 2m V 2 ρ –ρ air He ( ) gt2 2",
+      "solution": "Consider the **isolated system (balloon + surrounding air)**. As the helium balloon of volume $V$ rises by height $h$, an **equal volume** $V$ **of denser air descends** by height $h$ to occupy the space vacated by the balloon.\n\n- Net change in gravitational potential energy of the (balloon + air) system:\n  $$\\Delta U_{\\text{sys}} = m_{\\text{He}}gh - m_{\\text{air}}gh = -(\\rho_{\\text{air}} - \\rho_{\\text{He}})Vgh < 0$$\n- This **decrease** in the gravitational potential energy of the displaced air supplies both the gain in PE of the balloon and the gain in KE of the balloon (and moving air):\n  $$\\Delta K_{\\text{balloon}} + \\Delta U_{\\text{balloon}} + \\Delta U_{\\text{air}} = 0$$\n\nThus the total mechanical energy of the (balloon + air) system is strictly **conserved**."
+    }
+  ]
+}

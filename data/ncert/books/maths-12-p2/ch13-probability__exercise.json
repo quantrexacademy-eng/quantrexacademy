@@ -1,0 +1,918 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch13-probability",
+  "chapterTitle": "Probability",
+  "section": "exercise",
+  "count": 62,
+  "questions": [
+    {
+      "id": "tb-13-1-1",
+      "num": "13.1.1",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Given that $E$ and $F$ are events such that $P(E) = 0.6$, $P(F) = 0.3$ and $P(E \\cap F) = 0.2$, find $P(E \\mid F)$ and $P(F \\mid E)$.",
+      "options": [],
+      "answer": "$P(E \\mid F) = \\dfrac{2}{3}$, $P(F \\mid E) = \\dfrac{1}{3}$",
+      "answerText": "$P(E \\mid F) = \\dfrac{2}{3}$, $P(F \\mid E) = \\dfrac{1}{3}$",
+      "solution": "**Answer:** $P(E \\mid F) = \\dfrac{2}{3}$, $P(F \\mid E) = \\dfrac{1}{3}$\n\nBy definition, $P(E \\mid F) = \\dfrac{P(E \\cap F)}{P(F)} = \\dfrac{0.2}{0.3} = \\dfrac{2}{3}$.\n\nSimilarly, $P(F \\mid E) = \\dfrac{P(E \\cap F)}{P(E)} = \\dfrac{0.2}{0.6} = \\dfrac{1}{3}$."
+    },
+    {
+      "id": "tb-13-1-2",
+      "num": "13.1.2",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Compute $P(A \\mid B)$, if $P(B) = 0.5$ and $P(A \\cap B) = 0.32$.",
+      "options": [],
+      "answer": "$P(A \\mid B) = 0.64$",
+      "answerText": "$P(A \\mid B) = 0.64$",
+      "solution": "**Answer:** $P(A \\mid B) = 0.64$\n\n$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{0.32}{0.5} = 0.64$."
+    },
+    {
+      "id": "tb-13-1-3",
+      "num": "13.1.3",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $P(A) = 0.8$, $P(B) = 0.5$ and $P(B \\mid A) = 0.4$, find (i) $P(A \\cap B)$ (ii) $P(A \\mid B)$ (iii) $P(A \\cup B)$.",
+      "options": [],
+      "answer": "(i) $0.32$ (ii) $0.64$ (iii) $0.98$",
+      "answerText": "(i) $0.32$ (ii) $0.64$ (iii) $0.98$",
+      "solution": "**Answer:** (i) $0.32$ (ii) $0.64$ (iii) $0.98$\n\n(i) By the multiplication rule, $P(A \\cap B) = P(A)\\,P(B \\mid A) = 0.8 \\times 0.4 = 0.32$.\n\n(ii) $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{0.32}{0.5} = 0.64$.\n\n(iii) $P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0.8 + 0.5 - 0.32 = 0.98$."
+    },
+    {
+      "id": "tb-13-1-4",
+      "num": "13.1.4",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate $P(A \\cup B)$, if $2P(A) = P(B) = \\dfrac{5}{13}$ and $P(A \\mid B) = \\dfrac{2}{5}$.",
+      "options": [],
+      "answer": "$\\dfrac{11}{26}$",
+      "answerText": "$\\dfrac{11}{26}$",
+      "solution": "**Answer:** $\\dfrac{11}{26}$\n\nFrom $2P(A) = \\dfrac{5}{13}$ we get $P(A) = \\dfrac{5}{26}$, and $P(B) = \\dfrac{5}{13}$.\n\n$P(A \\cap B) = P(B)\\,P(A \\mid B) = \\dfrac{5}{13} \\times \\dfrac{2}{5} = \\dfrac{2}{13}$.\n\nHence $P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = \\dfrac{5}{26} + \\dfrac{10}{26} - \\dfrac{4}{26} = \\dfrac{11}{26}$."
+    },
+    {
+      "id": "tb-13-1-5",
+      "num": "13.1.5",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $P(A) = \\dfrac{6}{11}$, $P(B) = \\dfrac{5}{11}$ and $P(A \\cup B) = \\dfrac{7}{11}$, find (i) $P(A \\cap B)$ (ii) $P(A \\mid B)$ (iii) $P(B \\mid A)$.",
+      "options": [],
+      "answer": "(i) $\\dfrac{4}{11}$ (ii) $\\dfrac{4}{5}$ (iii) $\\dfrac{2}{3}$",
+      "answerText": "(i) $\\dfrac{4}{11}$ (ii) $\\dfrac{4}{5}$ (iii) $\\dfrac{2}{3}$",
+      "solution": "**Answer:** (i) $\\dfrac{4}{11}$ (ii) $\\dfrac{4}{5}$ (iii) $\\dfrac{2}{3}$\n\n(i) $P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = \\dfrac{6}{11} + \\dfrac{5}{11} - \\dfrac{7}{11} = \\dfrac{4}{11}$.\n\n(ii) $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{4/11}{5/11} = \\dfrac{4}{5}$.\n\n(iii) $P(B \\mid A) = \\dfrac{P(A \\cap B)}{P(A)} = \\dfrac{4/11}{6/11} = \\dfrac{2}{3}$."
+    },
+    {
+      "id": "tb-13-1-6",
+      "num": "13.1.6",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A coin is tossed three times. Determine $P(E \\mid F)$ where\n\n(i) $E$: head on third toss, $F$: heads on first two tosses\n\n(ii) $E$: at least two heads, $F$: at most two heads\n\n(iii) $E$: at most two tails, $F$: at least one tail.",
+      "options": [],
+      "answer": "(i) $\\dfrac{1}{2}$ (ii) $\\dfrac{3}{7}$ (iii) $\\dfrac{6}{7}$",
+      "answerText": "(i) $\\dfrac{1}{2}$ (ii) $\\dfrac{3}{7}$ (iii) $\\dfrac{6}{7}$",
+      "solution": "**Answer:** (i) $\\dfrac{1}{2}$ (ii) $\\dfrac{3}{7}$ (iii) $\\dfrac{6}{7}$\n\nSample space $S = \\{HHH, HHT, HTH, THH, HTT, THT, TTH, TTT\\}$, so $n(S) = 8$.\n\n(i) $F = \\{HHH, HHT\\}$, $E \\cap F = \\{HHH\\}$. So $P(E \\mid F) = \\dfrac{1}{2}$.\n\n(ii) $E = \\{HHH, HHT, HTH, THH\\}$ and $F = S - \\{HHH\\}$, so $n(F) = 7$. $E \\cap F = \\{HHT, HTH, THH\\}$, so $P(E \\mid F) = \\dfrac{3}{7}$.\n\n(iii) $E = S - \\{TTT\\}$ and $F = S - \\{HHH\\}$, so $n(F) = 7$. $E \\cap F = S - \\{HHH, TTT\\}$, so $n(E \\cap F) = 6$ and $P(E \\mid F) = \\dfrac{6}{7}$."
+    },
+    {
+      "id": "tb-13-1-7",
+      "num": "13.1.7",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two coins are tossed once. Determine $P(E \\mid F)$ where\n\n(i) $E$: tail appears on one coin, $F$: one coin shows head\n\n(ii) $E$: no tail appears, $F$: no head appears.",
+      "options": [],
+      "answer": "(i) $1$ (ii) $0$",
+      "answerText": "(i) $1$ (ii) $0$",
+      "solution": "**Answer:** (i) $1$ (ii) $0$\n\nSample space $S = \\{HH, HT, TH, TT\\}$.\n\n(i) $E = \\{$tail appears on one coin$\\} = \\{HT, TH\\}$ and $F = \\{$one coin shows head$\\} = \\{HT, TH\\}$. So $E \\cap F = F$ and $P(E \\mid F) = \\dfrac{2}{2} = 1$.\n\n(ii) $E = \\{$no tail$\\} = \\{HH\\}$ and $F = \\{$no head$\\} = \\{TT\\}$. So $E \\cap F = \\varnothing$ and $P(E \\mid F) = 0$."
+    },
+    {
+      "id": "tb-13-1-8",
+      "num": "13.1.8",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A die is thrown three times. $E$: $4$ appears on the third toss, $F$: $6$ and $5$ appear respectively on the first two tosses. Find $P(E \\mid F)$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{6}$",
+      "answerText": "$\\dfrac{1}{6}$",
+      "solution": "**Answer:** $\\dfrac{1}{6}$\n\nHere $n(S) = 6^3 = 216$.\n\n$F = \\{(6, 5, 1), (6, 5, 2), (6, 5, 3), (6, 5, 4), (6, 5, 5), (6, 5, 6)\\}$, so $n(F) = 6$.\n\n$E \\cap F = \\{(6, 5, 4)\\}$, so $n(E \\cap F) = 1$.\n\nHence $P(E \\mid F) = \\dfrac{n(E \\cap F)}{n(F)} = \\dfrac{1}{6}$."
+    },
+    {
+      "id": "tb-13-1-9",
+      "num": "13.1.9",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Mother, father and son line up at random for a family picture. $E$: son on one end, $F$: father in middle. Find $P(E \\mid F)$.",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "**Answer:** $1$\n\nThe three persons can line up in $3! = 6$ ways. Writing $M$, $Fa$, $S$ for mother, father and son:\n\n$F = \\{M\\,Fa\\,S,\\ S\\,Fa\\,M\\}$, so $n(F) = 2$.\n\nIn both outcomes of $F$ the son is on one end, so $E \\cap F = F$ and $P(E \\mid F) = \\dfrac{2}{2} = 1$."
+    },
+    {
+      "id": "tb-13-1-10",
+      "num": "13.1.10",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A black and a red dice are rolled.\n\n(a) Find the conditional probability of obtaining a sum greater than $9$, given that the black die resulted in a $5$.\n\n(b) Find the conditional probability of obtaining the sum $8$, given that the red die resulted in a number less than $4$.",
+      "options": [],
+      "answer": "(a) $\\dfrac{1}{3}$ (b) $\\dfrac{1}{9}$",
+      "answerText": "(a) $\\dfrac{1}{3}$ (b) $\\dfrac{1}{9}$",
+      "solution": "**Answer:** (a) $\\dfrac{1}{3}$ (b) $\\dfrac{1}{9}$\n\n(a) Given black die shows $5$, the outcomes are $(5,1), (5,2), (5,3), (5,4), (5,5), (5,6)$ (black, red). Sum $> 9$ for red $= 5, 6$, i.e. $2$ outcomes. So probability $= \\dfrac{2}{6} = \\dfrac{1}{3}$.\n\n(b) Given red die $< 4$, red is $1, 2$ or $3$ and black is $1$ to $6$: $3 \\times 6 = 18$ outcomes. Sum $= 8$ for $(6, 2)$ and $(5, 3)$, i.e. $2$ outcomes. So probability $= \\dfrac{2}{18} = \\dfrac{1}{9}$."
+    },
+    {
+      "id": "tb-13-1-11",
+      "num": "13.1.11",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A fair die is rolled. Consider events $E = \\{1, 3, 5\\}$, $F = \\{2, 3\\}$ and $G = \\{2, 3, 4, 5\\}$. Find\n\n(i) $P(E \\mid F)$ and $P(F \\mid E)$ (ii) $P(E \\mid G)$ and $P(G \\mid E)$ (iii) $P((E \\cup F) \\mid G)$ and $P((E \\cap F) \\mid G)$.",
+      "options": [],
+      "answer": "(i) $\\dfrac{1}{2}, \\dfrac{1}{3}$ (ii) $\\dfrac{1}{2}, \\dfrac{2}{3}$ (iii) $\\dfrac{3}{4}, \\dfrac{1}{4}$",
+      "answerText": "(i) $\\dfrac{1}{2}, \\dfrac{1}{3}$ (ii) $\\dfrac{1}{2}, \\dfrac{2}{3}$ (iii) $\\dfrac{3}{4}, \\dfrac{1}{4}$",
+      "solution": "**Answer:** (i) $P(E \\mid F) = \\dfrac{1}{2}$, $P(F \\mid E) = \\dfrac{1}{3}$ (ii) $P(E \\mid G) = \\dfrac{1}{2}$, $P(G \\mid E) = \\dfrac{2}{3}$ (iii) $P((E \\cup F) \\mid G) = \\dfrac{3}{4}$, $P((E \\cap F) \\mid G) = \\dfrac{1}{4}$\n\n$P(E) = \\dfrac{3}{6}$, $P(F) = \\dfrac{2}{6}$, $P(G) = \\dfrac{4}{6}$, $E \\cap F = \\{3\\}$, $E \\cap G = \\{3, 5\\}$.\n\n(i) $P(E \\mid F) = \\dfrac{1/6}{2/6} = \\dfrac{1}{2}$, $P(F \\mid E) = \\dfrac{1/6}{3/6} = \\dfrac{1}{3}$.\n\n(ii) $P(E \\mid G) = \\dfrac{2/6}{4/6} = \\dfrac{1}{2}$, $P(G \\mid E) = \\dfrac{2/6}{3/6} = \\dfrac{2}{3}$.\n\n(iii) $E \\cup F = \\{1, 2, 3, 5\\}$, so $(E \\cup F) \\cap G = \\{2, 3, 5\\}$ and $P((E \\cup F) \\mid G) = \\dfrac{3/6}{4/6} = \\dfrac{3}{4}$. Also $(E \\cap F) \\cap G = \\{3\\}$, so $P((E \\cap F) \\mid G) = \\dfrac{1/6}{4/6} = \\dfrac{1}{4}$."
+    },
+    {
+      "id": "tb-13-1-12",
+      "num": "13.1.12",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Assume that each born child is equally likely to be a boy or a girl. If a family has two children, what is the conditional probability that both are girls given that (i) the youngest is a girl, (ii) at least one is a girl?",
+      "options": [],
+      "answer": "(i) $\\dfrac{1}{2}$ (ii) $\\dfrac{1}{3}$",
+      "answerText": "(i) $\\dfrac{1}{2}$ (ii) $\\dfrac{1}{3}$",
+      "solution": "**Answer:** (i) $\\dfrac{1}{2}$ (ii) $\\dfrac{1}{3}$\n\nLet the sample space be $S = \\{(b, b), (b, g), (g, b), (g, g)\\}$, where the first entry is the elder child.\n\n(i) Youngest is a girl: $\\{(b, g), (g, g)\\}$. Both girls: $\\{(g, g)\\}$. Probability $= \\dfrac{1}{2}$.\n\n(ii) At least one is a girl: $\\{(b, g), (g, b), (g, g)\\}$. Both girls: $\\{(g, g)\\}$. Probability $= \\dfrac{1}{3}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMjUwIiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjI1MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMTY1LjAiIHk9IjIyIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlR3by1jaGlsZCBmYW1pbGllczogeW91bmdlc3QgaXMgYSBnaXJsPC90ZXh0Pjx0ZXh0IHg9IjE5MiIgeT0iNDYiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+WW91bmdlciBjaGlsZDwvdGV4dD48dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMCwxMzYpIHJvdGF0ZSgtOTApIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVsZGVyIGNoaWxkPC90ZXh0Pjx0ZXh0IHg9IjE0Mi4wIiB5PSI2MiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Qm95PC90ZXh0Pjx0ZXh0IHg9IjI0Mi4wIiB5PSI2MiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R2lybDwvdGV4dD48dGV4dCB4PSI4MiIgeT0iMTA3LjAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJlbmQiPkJveTwvdGV4dD48cmVjdCB4PSI5MiIgeT0iNzAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNjYiIGZpbGw9IiNlMmU4ZjAiIGZpbGwtb3BhY2l0eT0iMC41IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHRleHQgeD0iMTQyLjAiIHk9IjEwOC4wIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5CQjwvdGV4dD48cmVjdCB4PSIxOTIiIHk9IjcwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjY2IiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMjUiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSIyNDIuMCIgeT0iMTA4LjAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJHPC90ZXh0Pjx0ZXh0IHg9IjgyIiB5PSIxNzMuMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+R2lybDwvdGV4dD48cmVjdCB4PSI5MiIgeT0iMTM2IiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjY2IiBmaWxsPSIjZTJlOGYwIiBmaWxsLW9wYWNpdHk9IjAuNSIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9IjE0Mi4wIiB5PSIxNzQuMCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R0I8L3RleHQ+PHJlY3QgeD0iMTkyIiB5PSIxMzYiIHdpZHRoPSIxMDAiIGhlaWdodD0iNjYiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4zNSIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9IjI0Mi4wIiB5PSIxNzQuMCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R0c8L3RleHQ+PHJlY3QgeD0iOTIiIHk9IjIxNSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMjUiIHN0cm9rZT0iIzQ3NTU2OSIvPjx0ZXh0IHg9IjExMiIgeT0iMjI2IiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5naXZlbiBjb25kaXRpb248L3RleHQ+PHJlY3QgeD0iMjEwIiB5PSIyMTUiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgZmlsbD0iIzBkOTQ4OCIgZmlsbC1vcGFjaXR5PSIwLjM1IiBzdHJva2U9IiM0NzU1NjkiLz48dGV4dCB4PSIyMzAiIHk9IjIyNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSI+Ym90aCBnaXJsczwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Taking (elder, younger): BG and GG have the youngest child a girl; only GG has both girls, so the conditional probability is 1/2."
+    },
+    {
+      "id": "tb-13-1-13",
+      "num": "13.1.13",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An instructor has a question bank consisting of $300$ easy True/False questions, $200$ difficult True/False questions, $500$ easy multiple choice questions and $400$ difficult multiple choice questions. If a question is selected at random from the question bank, what is the probability that it will be an easy question given that it is a multiple choice question?",
+      "options": [],
+      "answer": "$\\dfrac{5}{9}$",
+      "answerText": "$\\dfrac{5}{9}$",
+      "solution": "**Answer:** $\\dfrac{5}{9}$\n\nLet $E$: the question is easy, $M$: the question is multiple choice.\n\nTotal questions $= 300 + 200 + 500 + 400 = 1400$. Multiple choice questions $= 500 + 400 = 900$, and easy multiple choice questions $= 500$.\n\n$P(E \\mid M) = \\dfrac{n(E \\cap M)}{n(M)} = \\dfrac{500}{900} = \\dfrac{5}{9}$."
+    },
+    {
+      "id": "tb-13-1-14",
+      "num": "13.1.14",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given that the two numbers appearing on throwing two dice are different. Find the probability of the event 'the sum of numbers on the dice is $4$'.",
+      "options": [],
+      "answer": "$\\dfrac{1}{15}$",
+      "answerText": "$\\dfrac{1}{15}$",
+      "solution": "**Answer:** $\\dfrac{1}{15}$\n\nLet $F$: the two numbers are different, $E$: the sum is $4$.\n\n$n(S) = 36$ and $n(F) = 36 - 6 = 30$.\n\n$E \\cap F = \\{(1, 3), (3, 1)\\}$, so $n(E \\cap F) = 2$.\n\nHence $P(E \\mid F) = \\dfrac{2}{30} = \\dfrac{1}{15}$."
+    },
+    {
+      "id": "tb-13-1-15",
+      "num": "13.1.15",
+      "tag": "Exercise 13.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider the experiment of throwing a die, if a multiple of $3$ comes up, throw the die again and if any other number comes, toss a coin. Find the conditional probability of the event 'the coin shows a tail', given that 'at least one die shows a $3$'.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "**Answer:** $0$\n\nLet $A$: the coin shows a tail, $B$: at least one die shows a $3$.\n\nThe coin is tossed only when the first throw is $1, 2, 4$ or $5$, none of which is a multiple of $3$. In that case only one die is thrown and it does not show $3$, so $B$ cannot occur.\n\nThus $A \\cap B = \\varnothing$, and $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = 0$."
+    },
+    {
+      "id": "tb-13-1-16",
+      "num": "13.1.16",
+      "tag": "Exercise 13.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $P(A) = \\dfrac{1}{2}$, $P(B) = 0$, then $P(A \\mid B)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "not defined"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": "(C) not defined",
+      "answerText": "not defined",
+      "solution": "**Answer:** (C) not defined\n\n$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$ is defined only when $P(B) \\ne 0$. Since $P(B) = 0$, $P(A \\mid B)$ is not defined."
+    },
+    {
+      "id": "tb-13-1-17",
+      "num": "13.1.17",
+      "tag": "Exercise 13.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are events such that $P(A \\mid B) = P(B \\mid A)$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$A \\subset B$ but $A \\ne B$"
+        },
+        {
+          "key": "b",
+          "text": "$A = B$"
+        },
+        {
+          "key": "c",
+          "text": "$A \\cap B = \\varnothing$"
+        },
+        {
+          "key": "d",
+          "text": "$P(A) = P(B)$"
+        }
+      ],
+      "answer": "(D) $P(A) = P(B)$",
+      "answerText": "$P(A) = P(B)$",
+      "solution": "**Answer:** (D) $P(A) = P(B)$\n\n$P(A \\mid B) = P(B \\mid A) \\Rightarrow \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{P(A \\cap B)}{P(A)}$.\n\nIf $P(A \\cap B) \\ne 0$, this gives $P(A) = P(B)$. (If $P(A \\cap B) = 0$, both sides are $0$ and the equality holds for any $P(A), P(B)$; the intended answer, as per the given options, is $P(A) = P(B)$.)"
+    },
+    {
+      "id": "tb-13-2-1",
+      "num": "13.2.1",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $P(A) = \\dfrac{3}{5}$ and $P(B) = \\dfrac{1}{5}$, find $P(A \\cap B)$ if $A$ and $B$ are independent events.",
+      "options": [],
+      "answer": "$\\dfrac{3}{25}$",
+      "answerText": "$\\dfrac{3}{25}$",
+      "solution": "**Answer:** $\\dfrac{3}{25}$\n\nSince $A$ and $B$ are independent, $P(A \\cap B) = P(A)\\,P(B) = \\dfrac{3}{5} \\times \\dfrac{1}{5} = \\dfrac{3}{25}$."
+    },
+    {
+      "id": "tb-13-2-2",
+      "num": "13.2.2",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two cards are drawn at random and without replacement from a pack of $52$ playing cards. Find the probability that both the cards are black.",
+      "options": [],
+      "answer": "$\\dfrac{25}{102}$",
+      "answerText": "$\\dfrac{25}{102}$",
+      "solution": "**Answer:** $\\dfrac{25}{102}$\n\nThere are $26$ black cards. Let $A$: first card black, $B$: second card black.\n\n$P(A) = \\dfrac{26}{52}$, and $P(B \\mid A) = \\dfrac{25}{51}$.\n\n$P(A \\cap B) = P(A)\\,P(B \\mid A) = \\dfrac{26}{52} \\times \\dfrac{25}{51} = \\dfrac{25}{102}$."
+    },
+    {
+      "id": "tb-13-2-3",
+      "num": "13.2.3",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A box of oranges is inspected by examining three randomly selected oranges drawn without replacement. If all the three oranges are good, the box is approved for sale, otherwise, it is rejected. Find the probability that a box containing $15$ oranges out of which $12$ are good and $3$ are bad ones will be approved for sale.",
+      "options": [],
+      "answer": "$\\dfrac{44}{91}$",
+      "answerText": "$\\dfrac{44}{91}$",
+      "solution": "**Answer:** $\\dfrac{44}{91}$\n\nThe box is approved if all three drawn oranges are good.\n\n$P = \\dfrac{12}{15} \\times \\dfrac{11}{14} \\times \\dfrac{10}{13} = \\dfrac{1320}{2730} = \\dfrac{44}{91}$."
+    },
+    {
+      "id": "tb-13-2-4",
+      "num": "13.2.4",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A fair coin and an unbiased die are tossed. Let $A$ be the event 'head appears on the coin' and $B$ be the event '$3$ on the die'. Check whether $A$ and $B$ are independent events or not.",
+      "options": [],
+      "answer": "$A$ and $B$ are independent",
+      "answerText": "$A$ and $B$ are independent",
+      "solution": "**Answer:** $A$ and $B$ are independent.\n\n$n(S) = 2 \\times 6 = 12$.\n\n$P(A) = \\dfrac{6}{12} = \\dfrac{1}{2}$, $P(B) = \\dfrac{2}{12} = \\dfrac{1}{6}$, $P(A \\cap B) = \\dfrac{1}{12}$.\n\n$P(A)\\,P(B) = \\dfrac{1}{2} \\times \\dfrac{1}{6} = \\dfrac{1}{12} = P(A \\cap B)$. Hence $A$ and $B$ are independent."
+    },
+    {
+      "id": "tb-13-2-5",
+      "num": "13.2.5",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A die marked $1, 2, 3$ in red and $4, 5, 6$ in green is tossed. Let $A$ be the event, 'the number is even,' and $B$ be the event, 'the number is red'. Are $A$ and $B$ independent?",
+      "options": [],
+      "answer": "No, $A$ and $B$ are not independent",
+      "answerText": "No, $A$ and $B$ are not independent",
+      "solution": "**Answer:** No, $A$ and $B$ are not independent.\n\n$A = \\{2, 4, 6\\}$, $B = \\{1, 2, 3\\}$, $A \\cap B = \\{2\\}$.\n\n$P(A) = \\dfrac{1}{2}$, $P(B) = \\dfrac{1}{2}$, $P(A \\cap B) = \\dfrac{1}{6}$.\n\n$P(A)\\,P(B) = \\dfrac{1}{4} \\ne \\dfrac{1}{6} = P(A \\cap B)$. Hence $A$ and $B$ are not independent."
+    },
+    {
+      "id": "tb-13-2-6",
+      "num": "13.2.6",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $E$ and $F$ be events with $P(E) = \\dfrac{3}{5}$, $P(F) = \\dfrac{3}{10}$ and $P(E \\cap F) = \\dfrac{1}{5}$. Are $E$ and $F$ independent?",
+      "options": [],
+      "answer": "No, $E$ and $F$ are not independent",
+      "answerText": "No, $E$ and $F$ are not independent",
+      "solution": "**Answer:** No, $E$ and $F$ are not independent.\n\n$P(E)\\,P(F) = \\dfrac{3}{5} \\times \\dfrac{3}{10} = \\dfrac{9}{50}$.\n\n$P(E \\cap F) = \\dfrac{1}{5} = \\dfrac{10}{50} \\ne \\dfrac{9}{50}$. Hence $E$ and $F$ are not independent."
+    },
+    {
+      "id": "tb-13-2-7",
+      "num": "13.2.7",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given that the events $A$ and $B$ are such that $P(A) = \\dfrac{1}{2}$, $P(A \\cup B) = \\dfrac{3}{5}$ and $P(B) = p$. Find $p$ if they are (i) mutually exclusive (ii) independent.",
+      "options": [],
+      "answer": "(i) $\\dfrac{1}{10}$ (ii) $\\dfrac{1}{5}$",
+      "answerText": "(i) $\\dfrac{1}{10}$ (ii) $\\dfrac{1}{5}$",
+      "solution": "**Answer:** (i) $p = \\dfrac{1}{10}$ (ii) $p = \\dfrac{1}{5}$\n\n(i) If $A$ and $B$ are mutually exclusive, $P(A \\cap B) = 0$, so $P(A \\cup B) = P(A) + P(B) \\Rightarrow \\dfrac{3}{5} = \\dfrac{1}{2} + p \\Rightarrow p = \\dfrac{3}{5} - \\dfrac{1}{2} = \\dfrac{1}{10}$.\n\n(ii) If $A$ and $B$ are independent, $P(A \\cap B) = \\dfrac{1}{2}p$, so $\\dfrac{3}{5} = \\dfrac{1}{2} + p - \\dfrac{p}{2} = \\dfrac{1}{2} + \\dfrac{p}{2} \\Rightarrow \\dfrac{p}{2} = \\dfrac{1}{10} \\Rightarrow p = \\dfrac{1}{5}$."
+    },
+    {
+      "id": "tb-13-2-8",
+      "num": "13.2.8",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $A$ and $B$ be independent events with $P(A) = 0.3$ and $P(B) = 0.4$. Find (i) $P(A \\cap B)$ (ii) $P(A \\cup B)$ (iii) $P(A \\mid B)$ (iv) $P(B \\mid A)$.",
+      "options": [],
+      "answer": "(i) $0.12$ (ii) $0.58$ (iii) $0.3$ (iv) $0.4$",
+      "answerText": "(i) $0.12$ (ii) $0.58$ (iii) $0.3$ (iv) $0.4$",
+      "solution": "**Answer:** (i) $0.12$ (ii) $0.58$ (iii) $0.3$ (iv) $0.4$\n\n(i) $P(A \\cap B) = P(A)\\,P(B) = 0.3 \\times 0.4 = 0.12$.\n\n(ii) $P(A \\cup B) = 0.3 + 0.4 - 0.12 = 0.58$.\n\n(iii) Since $A, B$ are independent, $P(A \\mid B) = P(A) = 0.3$.\n\n(iv) Similarly $P(B \\mid A) = P(B) = 0.4$."
+    },
+    {
+      "id": "tb-13-2-9",
+      "num": "13.2.9",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A$ and $B$ are two events such that $P(A) = \\dfrac{1}{4}$, $P(B) = \\dfrac{1}{2}$ and $P(A \\cap B) = \\dfrac{1}{8}$, find $P(\\text{not } A \\text{ and not } B)$.",
+      "options": [],
+      "answer": "$\\dfrac{3}{8}$",
+      "answerText": "$\\dfrac{3}{8}$",
+      "solution": "**Answer:** $\\dfrac{3}{8}$\n\n$P(\\text{not } A \\text{ and not } B) = P(A' \\cap B') = P((A \\cup B)') = 1 - P(A \\cup B)$.\n\n$P(A \\cup B) = \\dfrac{1}{4} + \\dfrac{1}{2} - \\dfrac{1}{8} = \\dfrac{5}{8}$.\n\nHence the required probability $= 1 - \\dfrac{5}{8} = \\dfrac{3}{8}$."
+    },
+    {
+      "id": "tb-13-2-10",
+      "num": "13.2.10",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Events $A$ and $B$ are such that $P(A) = \\dfrac{1}{2}$, $P(B) = \\dfrac{7}{12}$ and $P(\\text{not } A \\text{ or not } B) = \\dfrac{1}{4}$. State whether $A$ and $B$ are independent.",
+      "options": [],
+      "answer": "No, $A$ and $B$ are not independent",
+      "answerText": "No, $A$ and $B$ are not independent",
+      "solution": "**Answer:** No, $A$ and $B$ are not independent.\n\n'Not $A$ or not $B$' is $(A \\cap B)'$, so $P(A \\cap B) = 1 - \\dfrac{1}{4} = \\dfrac{3}{4}$.\n\n$P(A)\\,P(B) = \\dfrac{1}{2} \\times \\dfrac{7}{12} = \\dfrac{7}{24} \\ne \\dfrac{3}{4} = P(A \\cap B)$. Hence $A$ and $B$ are not independent."
+    },
+    {
+      "id": "tb-13-2-11",
+      "num": "13.2.11",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given two independent events $A$ and $B$ such that $P(A) = 0.3$, $P(B) = 0.6$. Find (i) $P(A \\text{ and } B)$ (ii) $P(A \\text{ and not } B)$ (iii) $P(A \\text{ or } B)$ (iv) $P(\\text{neither } A \\text{ nor } B)$.",
+      "options": [],
+      "answer": "(i) $0.18$ (ii) $0.12$ (iii) $0.72$ (iv) $0.28$",
+      "answerText": "(i) $0.18$ (ii) $0.12$ (iii) $0.72$ (iv) $0.28$",
+      "solution": "**Answer:** (i) $0.18$ (ii) $0.12$ (iii) $0.72$ (iv) $0.28$\n\n(i) $P(A \\cap B) = 0.3 \\times 0.6 = 0.18$.\n\n(ii) $P(A \\cap B') = P(A)\\,P(B') = 0.3 \\times 0.4 = 0.12$.\n\n(iii) $P(A \\cup B) = 0.3 + 0.6 - 0.18 = 0.72$.\n\n(iv) $P(A' \\cap B') = P(A')\\,P(B') = 0.7 \\times 0.4 = 0.28$."
+    },
+    {
+      "id": "tb-13-2-12",
+      "num": "13.2.12",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A die is tossed thrice. Find the probability of getting an odd number at least once.",
+      "options": [],
+      "answer": "$\\dfrac{7}{8}$",
+      "answerText": "$\\dfrac{7}{8}$",
+      "solution": "**Answer:** $\\dfrac{7}{8}$\n\n$P(\\text{odd on one toss}) = \\dfrac{3}{6} = \\dfrac{1}{2}$, so $P(\\text{even}) = \\dfrac{1}{2}$.\n\n$P(\\text{no odd in three tosses}) = \\left(\\dfrac{1}{2}\\right)^3 = \\dfrac{1}{8}$.\n\nHence $P(\\text{at least one odd}) = 1 - \\dfrac{1}{8} = \\dfrac{7}{8}$."
+    },
+    {
+      "id": "tb-13-2-13",
+      "num": "13.2.13",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two balls are drawn at random with replacement from a box containing $10$ black and $8$ red balls. Find the probability that (i) both balls are red. (ii) first ball is black and second is red. (iii) one of them is black and other is red.",
+      "options": [],
+      "answer": "(i) $\\dfrac{16}{81}$ (ii) $\\dfrac{20}{81}$ (iii) $\\dfrac{40}{81}$",
+      "answerText": "(i) $\\dfrac{16}{81}$ (ii) $\\dfrac{20}{81}$ (iii) $\\dfrac{40}{81}$",
+      "solution": "**Answer:** (i) $\\dfrac{16}{81}$ (ii) $\\dfrac{20}{81}$ (iii) $\\dfrac{40}{81}$\n\nTotal balls $= 18$. With replacement the draws are independent, $P(R) = \\dfrac{8}{18} = \\dfrac{4}{9}$, $P(B) = \\dfrac{10}{18} = \\dfrac{5}{9}$.\n\n(i) $P(RR) = \\dfrac{4}{9} \\times \\dfrac{4}{9} = \\dfrac{16}{81}$.\n\n(ii) $P(BR) = \\dfrac{5}{9} \\times \\dfrac{4}{9} = \\dfrac{20}{81}$.\n\n(iii) $P(BR) + P(RB) = 2 \\times \\dfrac{20}{81} = \\dfrac{40}{81}$."
+    },
+    {
+      "id": "tb-13-2-14",
+      "num": "13.2.14",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Probability of solving specific problem independently by $A$ and $B$ are $\\dfrac{1}{2}$ and $\\dfrac{1}{3}$ respectively. If both try to solve the problem independently, find the probability that (i) the problem is solved (ii) exactly one of them solves the problem.",
+      "options": [],
+      "answer": "(i) $\\dfrac{2}{3}$ (ii) $\\dfrac{1}{2}$",
+      "answerText": "(i) $\\dfrac{2}{3}$ (ii) $\\dfrac{1}{2}$",
+      "solution": "**Answer:** (i) $\\dfrac{2}{3}$ (ii) $\\dfrac{1}{2}$\n\n$P(A) = \\dfrac{1}{2}$, $P(A') = \\dfrac{1}{2}$, $P(B) = \\dfrac{1}{3}$, $P(B') = \\dfrac{2}{3}$.\n\n(i) $P(\\text{solved}) = 1 - P(A')\\,P(B') = 1 - \\dfrac{1}{2} \\times \\dfrac{2}{3} = 1 - \\dfrac{1}{3} = \\dfrac{2}{3}$.\n\n(ii) $P(\\text{exactly one}) = P(A)P(B') + P(A')P(B) = \\dfrac{1}{2} \\times \\dfrac{2}{3} + \\dfrac{1}{2} \\times \\dfrac{1}{3} = \\dfrac{1}{3} + \\dfrac{1}{6} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "tb-13-2-15",
+      "num": "13.2.15",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "One card is drawn at random from a well shuffled deck of $52$ cards. In which of the following cases are the events $E$ and $F$ independent?\n\n(i) $E$: 'the card drawn is a spade', $F$: 'the card drawn is an ace'\n\n(ii) $E$: 'the card drawn is black', $F$: 'the card drawn is a king'\n\n(iii) $E$: 'the card drawn is a king or queen', $F$: 'the card drawn is a queen or jack'.",
+      "options": [],
+      "answer": "(i) and (ii) independent; (iii) not independent",
+      "answerText": "(i) and (ii) independent; (iii) not independent",
+      "solution": "**Answer:** In (i) and (ii) the events are independent; in (iii) they are not independent.\n\n(i) $P(E) = \\dfrac{13}{52} = \\dfrac{1}{4}$, $P(F) = \\dfrac{4}{52} = \\dfrac{1}{13}$, $P(E \\cap F) = \\dfrac{1}{52}$. Since $\\dfrac{1}{4} \\times \\dfrac{1}{13} = \\dfrac{1}{52}$, $E$ and $F$ are independent.\n\n(ii) $P(E) = \\dfrac{26}{52} = \\dfrac{1}{2}$, $P(F) = \\dfrac{4}{52} = \\dfrac{1}{13}$, $P(E \\cap F) = \\dfrac{2}{52} = \\dfrac{1}{26}$. Since $\\dfrac{1}{2} \\times \\dfrac{1}{13} = \\dfrac{1}{26}$, $E$ and $F$ are independent.\n\n(iii) $P(E) = \\dfrac{8}{52} = \\dfrac{2}{13}$, $P(F) = \\dfrac{8}{52} = \\dfrac{2}{13}$, $P(E \\cap F) = P(\\text{queen}) = \\dfrac{4}{52} = \\dfrac{1}{13}$. Since $\\dfrac{2}{13} \\times \\dfrac{2}{13} = \\dfrac{4}{169} \\ne \\dfrac{1}{13}$, $E$ and $F$ are not independent."
+    },
+    {
+      "id": "tb-13-2-16",
+      "num": "13.2.16",
+      "tag": "Exercise 13.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a hostel, $60\\%$ of the students read Hindi newspaper, $40\\%$ read English newspaper and $20\\%$ read both Hindi and English newspapers. A student is selected at random.\n\n(a) Find the probability that she reads neither Hindi nor English newspapers.\n\n(b) If she reads Hindi newspaper, find the probability that she reads English newspaper.\n\n(c) If she reads English newspaper, find the probability that she reads Hindi newspaper.",
+      "options": [],
+      "answer": "(a) $0.2$ (b) $\\dfrac{1}{3}$ (c) $\\dfrac{1}{2}$",
+      "answerText": "(a) $0.2$ (b) $\\dfrac{1}{3}$ (c) $\\dfrac{1}{2}$",
+      "solution": "**Answer:** (a) $0.2$ (b) $\\dfrac{1}{3}$ (c) $\\dfrac{1}{2}$\n\nLet $H$: reads Hindi newspaper, $E$: reads English newspaper. $P(H) = 0.6$, $P(E) = 0.4$, $P(H \\cap E) = 0.2$.\n\n(a) $P(H' \\cap E') = 1 - P(H \\cup E) = 1 - (0.6 + 0.4 - 0.2) = 1 - 0.8 = 0.2$.\n\n(b) $P(E \\mid H) = \\dfrac{P(H \\cap E)}{P(H)} = \\dfrac{0.2}{0.6} = \\dfrac{1}{3}$.\n\n(c) $P(H \\mid E) = \\dfrac{P(H \\cap E)}{P(E)} = \\dfrac{0.2}{0.4} = \\dfrac{1}{2}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMjQwIiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjI0MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHJlY3QgeD0iOCIgeT0iMzQiIHdpZHRoPSIzMjQiIGhlaWdodD0iMTk2IiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyNCIgeT0iNTIiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+PGNpcmNsZSBjeD0iMTM1IiBjeT0iMTI4IiByPSI2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxjaXJjbGUgY3g9IjIwNSIgY3k9IjEyOCIgcj0iNjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48dGV4dCB4PSI5NSIgeT0iNzgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc3R5bGU9Iml0YWxpYyI+SDwvdGV4dD48dGV4dCB4PSIyNDUiIHk9Ijc4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDM2OWExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXN0eWxlPSJpdGFsaWMiPkU8L3RleHQ+PHRleHQgeD0iMTAzIiB5PSIxMzMiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuNDwvdGV4dD48dGV4dCB4PSIxNzAuMCIgeT0iMTMzIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wLjI8L3RleHQ+PHRleHQgeD0iMjM3IiB5PSIxMzMiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuMjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjIxOCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC4yPC90ZXh0Pjx0ZXh0IHg9IjE3MC4wIiB5PSIyMiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Ib3N0ZWwgc3R1ZGVudHMgYW5kIG5ld3NwYXBlcnM8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Venn diagram: H = reads Hindi, E = reads English; 0.2 read neither."
+    },
+    {
+      "id": "tb-13-2-17",
+      "num": "13.2.17",
+      "tag": "Exercise 13.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The probability of obtaining an even prime number on each die, when a pair of dice is rolled is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{12}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{36}$"
+        }
+      ],
+      "answer": "(D) $\\dfrac{1}{36}$",
+      "answerText": "$\\dfrac{1}{36}$",
+      "solution": "**Answer:** (D) $\\dfrac{1}{36}$\n\nThe only even prime number is $2$. The two dice are independent, so $P(2 \\text{ on each die}) = \\dfrac{1}{6} \\times \\dfrac{1}{6} = \\dfrac{1}{36}$."
+    },
+    {
+      "id": "tb-13-2-18",
+      "num": "13.2.18",
+      "tag": "Exercise 13.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two events $A$ and $B$ will be independent, if",
+      "options": [
+        {
+          "key": "a",
+          "text": "$A$ and $B$ are mutually exclusive"
+        },
+        {
+          "key": "b",
+          "text": "$P(A'B') = [1 - P(A)][1 - P(B)]$"
+        },
+        {
+          "key": "c",
+          "text": "$P(A) = P(B)$"
+        },
+        {
+          "key": "d",
+          "text": "$P(A) + P(B) = 1$"
+        }
+      ],
+      "answer": "(B) $P(A'B') = [1 - P(A)][1 - P(B)]$",
+      "answerText": "$P(A'B') = [1 - P(A)][1 - P(B)]$",
+      "solution": "**Answer:** (B) $P(A'B') = [1 - P(A)][1 - P(B)]$\n\nIf $A$ and $B$ are independent, then $A'$ and $B'$ are independent, so $P(A' \\cap B') = P(A')\\,P(B') = [1 - P(A)][1 - P(B)]$. Conversely, this equality implies $P(A \\cap B) = P(A)P(B)$. Hence it characterises independence."
+    },
+    {
+      "id": "tb-13-3-1",
+      "num": "13.3.1",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An urn contains $5$ red and $5$ black balls. A ball is drawn at random, its colour is noted and is returned to the urn. Moreover, $2$ additional balls of the colour drawn are put in the urn and then a ball is drawn at random. What is the probability that the second ball is red?",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "**Answer:** $\\dfrac{1}{2}$\n\nLet $R_1, B_1$: first ball red, black; $R_2$: second ball red. The first ball is returned, so the urn then has $12$ balls.\n\n$P(R_2) = P(R_1)P(R_2 \\mid R_1) + P(B_1)P(R_2 \\mid B_1) = \\dfrac{5}{10} \\times \\dfrac{7}{12} + \\dfrac{5}{10} \\times \\dfrac{5}{12} = \\dfrac{35}{120} + \\dfrac{25}{120} = \\dfrac{60}{120} = \\dfrac{1}{2}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMjI2IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjIyNiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlVybiB3aXRoIDIgZXh0cmEgYmFsbHMgb2YgdGhlIGRyYXduIGNvbG91cjwvdGV4dD48Y2lyY2xlIGN4PSI0MCIgY3k9IjEyNS4wIiByPSI1IiBmaWxsPSIjMzM0MTU1Ii8+PGxpbmUgeDE9IjQwIiB5MT0iMTI1LjAiIHgyPSIyMDAiIHkyPSI4Mi41IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyMC4wIiB5PSI5Ni43NSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41LzEwPC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iNjkuNSIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iODYuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xc3QgcmVkPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSI4Mi41IiB4Mj0iMzUwIiB5Mj0iNjEuMiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSI2NS44NzUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZDk0ODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjcvMTI8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iNjEuMiIgcj0iNCIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjM2MCIgeT0iNjUuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij4ybmQgcmVkICAgMzUvMTIwPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSI4Mi41IiB4Mj0iMzUwIiB5Mj0iMTAzLjgiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iODcuMTI1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41LzEyPC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjEwMy44IiByPSI0IiBmaWxsPSIjMGQ5NDg4Ii8+PHRleHQgeD0iMzYwIiB5PSIxMDcuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij4ybmQgYmxhY2s8L3RleHQ+PGxpbmUgeDE9IjQwIiB5MT0iMTI1LjAiIHgyPSIyMDAiIHkyPSIxNjcuNSIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMjAuMCIgeT0iMTM5LjI1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjUvMTA8L3RleHQ+PHJlY3QgeD0iMTY2IiB5PSIxNTQuNSIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iMTcxLjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MXN0IGJsYWNrPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSIxNjcuNSIgeDI9IjM1MCIgeTI9IjE0Ni4yIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9IjE1MC44NzUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjUvMTI8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTQ2LjIiIHI9IjQiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIzNjAiIHk9IjE1MC4yNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjJuZCByZWQgICAyNS8xMjA8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjE2Ny41IiB4Mj0iMzUwIiB5Mj0iMTg4LjgiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMTcyLjEyNSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAyODRjNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Ny8xMjwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSIxODguOCIgcj0iNCIgZmlsbD0iIzAyODRjNyIvPjx0ZXh0IHg9IjM2MCIgeT0iMTkyLjc1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+Mm5kIGJsYWNrPC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Tree diagram: P(second ball red) = 35/120 + 25/120 = 1/2."
+    },
+    {
+      "id": "tb-13-3-2",
+      "num": "13.3.2",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A bag contains $4$ red and $4$ black balls, another bag contains $2$ red and $6$ black balls. One of the two bags is selected at random and a ball is drawn from the bag which is found to be red. Find the probability that the ball is drawn from the first bag.",
+      "options": [],
+      "answer": "$\\dfrac{2}{3}$",
+      "answerText": "$\\dfrac{2}{3}$",
+      "solution": "**Answer:** $\\dfrac{2}{3}$\n\nLet $E_1, E_2$: first bag, second bag selected; $R$: red ball drawn. $P(E_1) = P(E_2) = \\dfrac{1}{2}$, $P(R \\mid E_1) = \\dfrac{4}{8}$, $P(R \\mid E_2) = \\dfrac{2}{8}$.\n\nBy Bayes' theorem, $P(E_1 \\mid R) = \\dfrac{\\frac{1}{2} \\times \\frac{4}{8}}{\\frac{1}{2} \\times \\frac{4}{8} + \\frac{1}{2} \\times \\frac{2}{8}} = \\dfrac{1/4}{1/4 + 1/8} = \\dfrac{1/4}{3/8} = \\dfrac{2}{3}$."
+    },
+    {
+      "id": "tb-13-3-3",
+      "num": "13.3.3",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Of the students in a college, it is known that $60\\%$ reside in hostel and $40\\%$ are day scholars (not residing in hostel). Previous year results report that $30\\%$ of all students who reside in hostel attain A grade and $20\\%$ of day scholars attain A grade in their annual examination. At the end of the year, one student is chosen at random from the college and he has an A grade, what is the probability that the student is a hostler?",
+      "options": [],
+      "answer": "$\\dfrac{9}{13}$",
+      "answerText": "$\\dfrac{9}{13}$",
+      "solution": "**Answer:** $\\dfrac{9}{13}$\n\nLet $E_1$: hostler, $E_2$: day scholar, $A$: A grade.\n\n$P(E_1) = 0.6$, $P(E_2) = 0.4$, $P(A \\mid E_1) = 0.3$, $P(A \\mid E_2) = 0.2$.\n\n$P(E_1 \\mid A) = \\dfrac{0.6 \\times 0.3}{0.6 \\times 0.3 + 0.4 \\times 0.2} = \\dfrac{0.18}{0.18 + 0.08} = \\dfrac{0.18}{0.26} = \\dfrac{9}{13}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMjI2IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjIyNiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN0dWRlbnQgY2hvc2VuIGF0IHJhbmRvbTwvdGV4dD48Y2lyY2xlIGN4PSI0MCIgY3k9IjEyNS4wIiByPSI1IiBmaWxsPSIjMzM0MTU1Ii8+PGxpbmUgeDE9IjQwIiB5MT0iMTI1LjAiIHgyPSIyMDAiIHkyPSI4Mi41IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyMC4wIiB5PSI5Ni43NSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wLjY8L3RleHQ+PHJlY3QgeD0iMTY2IiB5PSI2OS41IiB3aWR0aD0iNjgiIGhlaWdodD0iMjYiIHJ4PSI3IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjAwIiB5PSI4Ni41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvc3RlbDwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODIuNSIgeDI9IjM1MCIgeTI9IjYxLjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iNjUuODc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wLjM8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iNjEuMiIgcj0iNCIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjM2MCIgeT0iNjUuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5BIGdyYWRlICAgMC4xODwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODIuNSIgeDI9IjM1MCIgeTI9IjEwMy44IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9Ijg3LjEyNSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBkOTQ4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC43PC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjEwMy44IiByPSI0IiBmaWxsPSIjMGQ5NDg4Ii8+PHRleHQgeD0iMzYwIiB5PSIxMDcuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5ub3QgQTwvdGV4dD48bGluZSB4MT0iNDAiIHkxPSIxMjUuMCIgeDI9IjIwMCIgeTI9IjE2Ny41IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyMC4wIiB5PSIxMzkuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAyODRjNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC40PC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iMTU0LjUiIHdpZHRoPSI2OCIgaGVpZ2h0PSIyNiIgcng9IjciIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIyMDAiIHk9IjE3MS41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRheSBzY2hvbGFyPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSIxNjcuNSIgeDI9IjM1MCIgeTI9IjE0Ni4yIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9IjE1MC44NzUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuMjwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSIxNDYuMiIgcj0iNCIgZmlsbD0iIzAyODRjNyIvPjx0ZXh0IHg9IjM2MCIgeT0iMTUwLjI1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+QSBncmFkZSAgIDAuMDg8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjE2Ny41IiB4Mj0iMzUwIiB5Mj0iMTg4LjgiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMTcyLjEyNSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAyODRjNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC44PC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE4OC44IiByPSI0IiBmaWxsPSIjMDI4NGM3Ii8+PHRleHQgeD0iMzYwIiB5PSIxOTIuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5ub3QgQTwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Tree diagram: P(hostel and A) = 0.18, P(day scholar and A) = 0.08, so P(hostel | A) = 0.18/0.26 = 9/13."
+    },
+    {
+      "id": "tb-13-3-4",
+      "num": "13.3.4",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In answering a question on a multiple choice test, a student either knows the answer or guesses. Let $\\dfrac{3}{4}$ be the probability that he knows the answer and $\\dfrac{1}{4}$ be the probability that he guesses. Assuming that a student who guesses at the answer will be correct with probability $\\dfrac{1}{4}$. What is the probability that the student knows the answer given that he answered it correctly?",
+      "options": [],
+      "answer": "$\\dfrac{12}{13}$",
+      "answerText": "$\\dfrac{12}{13}$",
+      "solution": "**Answer:** $\\dfrac{12}{13}$\n\nLet $E_1$: student knows the answer, $E_2$: student guesses, $A$: answers correctly.\n\n$P(E_1) = \\dfrac{3}{4}$, $P(E_2) = \\dfrac{1}{4}$, $P(A \\mid E_1) = 1$, $P(A \\mid E_2) = \\dfrac{1}{4}$.\n\n$P(E_1 \\mid A) = \\dfrac{\\frac{3}{4} \\times 1}{\\frac{3}{4} \\times 1 + \\frac{1}{4} \\times \\frac{1}{4}} = \\dfrac{3/4}{3/4 + 1/16} = \\dfrac{12/16}{13/16} = \\dfrac{12}{13}$."
+    },
+    {
+      "id": "tb-13-3-5",
+      "num": "13.3.5",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A laboratory blood test is $99\\%$ effective in detecting a certain disease when it is in fact, present. However, the test also yields a false positive result for $0.5\\%$ of the healthy person tested (i.e. if a healthy person is tested, then, with probability $0.005$, the test will imply he has the disease). If $0.1$ percent of the population actually has the disease, what is the probability that a person has the disease given that his test result is positive?",
+      "options": [],
+      "answer": "$\\dfrac{22}{133}$",
+      "answerText": "$\\dfrac{22}{133}$",
+      "solution": "**Answer:** $\\dfrac{22}{133}$\n\nLet $E$: person has the disease, $A$: test is positive.\n\n$P(E) = 0.001$, $P(E') = 0.999$, $P(A \\mid E) = 0.99$, $P(A \\mid E') = 0.005$.\n\n$P(E \\mid A) = \\dfrac{0.001 \\times 0.99}{0.001 \\times 0.99 + 0.999 \\times 0.005} = \\dfrac{0.00099}{0.00099 + 0.004995} = \\dfrac{0.00099}{0.005985} = \\dfrac{990}{5985} = \\dfrac{22}{133}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMjI2IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjIyNiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJsb29kIHRlc3QgZm9yIHRoZSBkaXNlYXNlPC90ZXh0PjxjaXJjbGUgY3g9IjQwIiBjeT0iMTI1LjAiIHI9IjUiIGZpbGw9IiMzMzQxNTUiLz48bGluZSB4MT0iNDAiIHkxPSIxMjUuMCIgeDI9IjIwMCIgeTI9IjgyLjUiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTIwLjAiIHk9Ijk2Ljc1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuMDAxPC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iNjkuNSIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iODYuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EaXNlYXNlPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSI4Mi41IiB4Mj0iMzUwIiB5Mj0iNjEuMiIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSI2NS44NzUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuOTk8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iNjEuMiIgcj0iNCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjM2MCIgeT0iNjUuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Qb3NpdGl2ZSAgIDAuMDAwOTk8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjgyLjUiIHgyPSIzNTAiIHkyPSIxMDMuOCIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSI4Ny4xMjUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuMDE8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTAzLjgiIHI9IjQiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIzNjAiIHk9IjEwNy43NSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPk5lZ2F0aXZlPC90ZXh0PjxsaW5lIHgxPSI0MCIgeTE9IjEyNS4wIiB4Mj0iMjAwIiB5Mj0iMTY3LjUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTIwLjAiIHk9IjEzOS4yNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wLjk5OTwvdGV4dD48cmVjdCB4PSIxNjYiIHk9IjE1NC41IiB3aWR0aD0iNjgiIGhlaWdodD0iMjYiIHJ4PSI3IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjAwIiB5PSIxNzEuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IZWFsdGh5PC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSIxNjcuNSIgeDI9IjM1MCIgeTI9IjE0Ni4yIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9IjE1MC44NzUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuMDA1PC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE0Ni4yIiByPSI0IiBmaWxsPSIjMDI4NGM3Ii8+PHRleHQgeD0iMzYwIiB5PSIxNTAuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Qb3NpdGl2ZSAgIDAuMDA0OTk1PC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSIxNjcuNSIgeDI9IjM1MCIgeTI9IjE4OC44IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9IjE3Mi4xMjUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuOTk1PC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE4OC44IiByPSI0IiBmaWxsPSIjMDI4NGM3Ii8+PHRleHQgeD0iMzYwIiB5PSIxOTIuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5OZWdhdGl2ZTwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Tree diagram: P(disease and positive) = 0.00099, P(positive) = 0.005985, so P(disease | positive) = 22/133."
+    },
+    {
+      "id": "tb-13-3-6",
+      "num": "13.3.6",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "There are three coins. One is a two headed coin (having head on both faces), another is a biased coin that comes up heads $75\\%$ of the time and third is an unbiased coin. One of the three coins is chosen at random and tossed, it shows heads, what is the probability that it was the two headed coin?",
+      "options": [],
+      "answer": "$\\dfrac{4}{9}$",
+      "answerText": "$\\dfrac{4}{9}$",
+      "solution": "**Answer:** $\\dfrac{4}{9}$\n\nLet $E_1, E_2, E_3$: two-headed, biased, unbiased coin chosen; $A$: head appears.\n\n$P(E_i) = \\dfrac{1}{3}$, $P(A \\mid E_1) = 1$, $P(A \\mid E_2) = \\dfrac{3}{4}$, $P(A \\mid E_3) = \\dfrac{1}{2}$.\n\n$P(E_1 \\mid A) = \\dfrac{\\frac{1}{3} \\times 1}{\\frac{1}{3}\\left(1 + \\frac{3}{4} + \\frac{1}{2}\\right)} = \\dfrac{1}{9/4} = \\dfrac{4}{9}$."
+    },
+    {
+      "id": "tb-13-3-7",
+      "num": "13.3.7",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An insurance company insured $2000$ scooter drivers, $4000$ car drivers and $6000$ truck drivers. The probability of an accidents are $0.01$, $0.03$ and $0.15$ respectively. One of the insured persons meets with an accident. What is the probability that he is a scooter driver?",
+      "options": [],
+      "answer": "$\\dfrac{1}{52}$",
+      "answerText": "$\\dfrac{1}{52}$",
+      "solution": "**Answer:** $\\dfrac{1}{52}$\n\nLet $E_1, E_2, E_3$: scooter, car, truck driver; $A$: meets with an accident. Total insured $= 12000$.\n\n$P(E_1) = \\dfrac{1}{6}$, $P(E_2) = \\dfrac{1}{3}$, $P(E_3) = \\dfrac{1}{2}$.\n\n$P(E_1 \\mid A) = \\dfrac{\\frac{1}{6} \\times 0.01}{\\frac{1}{6} \\times 0.01 + \\frac{1}{3} \\times 0.03 + \\frac{1}{2} \\times 0.15} = \\dfrac{20}{20 + 120 + 900} = \\dfrac{20}{1040} = \\dfrac{1}{52}$ (numerators scaled by $12000$)."
+    },
+    {
+      "id": "tb-13-3-8",
+      "num": "13.3.8",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A factory has two machines $A$ and $B$. Past record shows that machine $A$ produced $60\\%$ of the items of output and machine $B$ produced $40\\%$ of the items. Further, $2\\%$ of the items produced by machine $A$ and $1\\%$ produced by machine $B$ were defective. All the items are put into one stockpile and then one item is chosen at random from this and is found to be defective. What is the probability that it was produced by machine $B$?",
+      "options": [],
+      "answer": "$\\dfrac{1}{4}$",
+      "answerText": "$\\dfrac{1}{4}$",
+      "solution": "**Answer:** $\\dfrac{1}{4}$\n\nLet $E_1, E_2$: item produced by $A$, $B$; $D$: item defective.\n\n$P(E_1) = 0.6$, $P(E_2) = 0.4$, $P(D \\mid E_1) = 0.02$, $P(D \\mid E_2) = 0.01$.\n\n$P(E_2 \\mid D) = \\dfrac{0.4 \\times 0.01}{0.6 \\times 0.02 + 0.4 \\times 0.01} = \\dfrac{0.004}{0.012 + 0.004} = \\dfrac{0.004}{0.016} = \\dfrac{1}{4}$."
+    },
+    {
+      "id": "tb-13-3-9",
+      "num": "13.3.9",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two groups are competing for the position on the Board of directors of a corporation. The probabilities that the first and the second groups will win are $0.6$ and $0.4$ respectively. Further, if the first group wins, the probability of introducing a new product is $0.7$ and the corresponding probability is $0.3$ if the second group wins. Find the probability that the new product introduced was by the second group.",
+      "options": [],
+      "answer": "$\\dfrac{2}{9}$",
+      "answerText": "$\\dfrac{2}{9}$",
+      "solution": "**Answer:** $\\dfrac{2}{9}$\n\nLet $E_1, E_2$: first, second group wins; $N$: new product introduced.\n\n$P(E_2 \\mid N) = \\dfrac{0.4 \\times 0.3}{0.6 \\times 0.7 + 0.4 \\times 0.3} = \\dfrac{0.12}{0.42 + 0.12} = \\dfrac{0.12}{0.54} = \\dfrac{2}{9}$."
+    },
+    {
+      "id": "tb-13-3-10",
+      "num": "13.3.10",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose a girl throws a die. If she gets a $5$ or $6$, she tosses a coin three times and notes the number of heads. If she gets $1, 2, 3$ or $4$, she tosses a coin once and notes whether a head or tail is obtained. If she obtained exactly one head, what is the probability that she threw $1, 2, 3$ or $4$ with the die?",
+      "options": [],
+      "answer": "$\\dfrac{8}{11}$",
+      "answerText": "$\\dfrac{8}{11}$",
+      "solution": "**Answer:** $\\dfrac{8}{11}$\n\nLet $E_1$: die shows $1, 2, 3$ or $4$; $E_2$: die shows $5$ or $6$; $A$: exactly one head.\n\n$P(E_1) = \\dfrac{4}{6} = \\dfrac{2}{3}$, $P(E_2) = \\dfrac{1}{3}$.\n\n$P(A \\mid E_1) = \\dfrac{1}{2}$ (one toss). $P(A \\mid E_2) = \\dbinom{3}{1}\\left(\\dfrac{1}{2}\\right)^3 = \\dfrac{3}{8}$.\n\n$P(E_1 \\mid A) = \\dfrac{\\frac{2}{3} \\times \\frac{1}{2}}{\\frac{2}{3} \\times \\frac{1}{2} + \\frac{1}{3} \\times \\frac{3}{8}} = \\dfrac{1/3}{1/3 + 1/8} = \\dfrac{8/24}{11/24} = \\dfrac{8}{11}$."
+    },
+    {
+      "id": "tb-13-3-11",
+      "num": "13.3.11",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A manufacturer has three machine operators $A$, $B$ and $C$. The first operator $A$ produces $1\\%$ defective items, where as the other two operators $B$ and $C$ produce $5\\%$ and $7\\%$ defective items respectively. $A$ is on the job for $50\\%$ of the time, $B$ is on the job for $30\\%$ of the time and $C$ is on the job for $20\\%$ of the time. A defective item is produced, what is the probability that it was produced by $A$?",
+      "options": [],
+      "answer": "$\\dfrac{5}{34}$",
+      "answerText": "$\\dfrac{5}{34}$",
+      "solution": "**Answer:** $\\dfrac{5}{34}$\n\nLet $E_1, E_2, E_3$: item produced by $A, B, C$; $D$: defective item.\n\n$P(E_1 \\mid D) = \\dfrac{0.5 \\times 0.01}{0.5 \\times 0.01 + 0.3 \\times 0.05 + 0.2 \\times 0.07} = \\dfrac{0.005}{0.005 + 0.015 + 0.014} = \\dfrac{0.005}{0.034} = \\dfrac{5}{34}$."
+    },
+    {
+      "id": "tb-13-3-12",
+      "num": "13.3.12",
+      "tag": "Exercise 13.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A card from a pack of $52$ cards is lost. From the remaining cards of the pack, two cards are drawn and are found to be both diamonds. Find the probability of the lost card being a diamond.",
+      "options": [],
+      "answer": "$\\dfrac{11}{50}$",
+      "answerText": "$\\dfrac{11}{50}$",
+      "solution": "**Answer:** $\\dfrac{11}{50}$\n\nLet $E_1$: lost card is a diamond, $E_2$: lost card is not a diamond; $A$: two diamonds drawn from the remaining $51$ cards.\n\n$P(E_1) = \\dfrac{13}{52} = \\dfrac{1}{4}$, $P(E_2) = \\dfrac{3}{4}$, $P(A \\mid E_1) = \\dfrac{\\binom{12}{2}}{\\binom{51}{2}}$, $P(A \\mid E_2) = \\dfrac{\\binom{13}{2}}{\\binom{51}{2}}$.\n\n$P(E_1 \\mid A) = \\dfrac{\\frac{1}{4} \\times 12 \\times 11}{\\frac{1}{4} \\times 12 \\times 11 + \\frac{3}{4} \\times 13 \\times 12} = \\dfrac{132}{132 + 468} = \\dfrac{132}{600} = \\dfrac{11}{50}$."
+    },
+    {
+      "id": "tb-13-3-13",
+      "num": "13.3.13",
+      "tag": "Exercise 13.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Probability that $A$ speaks truth is $\\dfrac{4}{5}$. A coin is tossed. $A$ reports that a head appears. The probability that actually there was head is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{2}{5}$"
+        }
+      ],
+      "answer": "(B) $\\dfrac{4}{5}$",
+      "answerText": "$\\dfrac{4}{5}$",
+      "solution": "**Answer:** (B) $\\dfrac{4}{5}$\n\nLet $E_1$: head appears, $E_2$: tail appears, $R$: $A$ reports head. $P(E_1) = P(E_2) = \\dfrac{1}{2}$.\n\n$A$ reports head if (head and truth) or (tail and lie): $P(R \\mid E_1) = \\dfrac{4}{5}$, $P(R \\mid E_2) = \\dfrac{1}{5}$.\n\n$P(E_1 \\mid R) = \\dfrac{\\frac{1}{2} \\times \\frac{4}{5}}{\\frac{1}{2} \\times \\frac{4}{5} + \\frac{1}{2} \\times \\frac{1}{5}} = \\dfrac{4}{5}$."
+    },
+    {
+      "id": "tb-13-3-14",
+      "num": "13.3.14",
+      "tag": "Exercise 13.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are two events such that $A \\subset B$ and $P(B) \\ne 0$, then which of the following is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$P(A \\mid B) = \\dfrac{P(B)}{P(A)}$"
+        },
+        {
+          "key": "b",
+          "text": "$P(A \\mid B) < P(A)$"
+        },
+        {
+          "key": "c",
+          "text": "$P(A \\mid B) \\ge P(A)$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "(C) $P(A \\mid B) \\ge P(A)$",
+      "answerText": "$P(A \\mid B) \\ge P(A)$",
+      "solution": "**Answer:** (C) $P(A \\mid B) \\ge P(A)$\n\nSince $A \\subset B$, $A \\cap B = A$, so $P(A \\mid B) = \\dfrac{P(A)}{P(B)}$.\n\nAs $0 < P(B) \\le 1$, $\\dfrac{P(A)}{P(B)} \\ge P(A)$. Hence $P(A \\mid B) \\ge P(A)$."
+    },
+    {
+      "id": "tb-13-M-1",
+      "num": "13.M.1",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "$A$ and $B$ are two events such that $P(A) \\ne 0$. Find $P(B \\mid A)$, if (i) $A$ is a subset of $B$ (ii) $A \\cap B = \\varnothing$.",
+      "options": [],
+      "answer": "(i) $1$ (ii) $0$",
+      "answerText": "(i) $1$ (ii) $0$",
+      "solution": "**Answer:** (i) $1$ (ii) $0$\n\n(i) If $A \\subset B$, then $A \\cap B = A$, so $P(B \\mid A) = \\dfrac{P(A)}{P(A)} = 1$.\n\n(ii) If $A \\cap B = \\varnothing$, then $P(A \\cap B) = 0$, so $P(B \\mid A) = 0$."
+    },
+    {
+      "id": "tb-13-M-2",
+      "num": "13.M.2",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A couple has two children, (i) Find the probability that both children are males, if it is known that at least one of the children is male. (ii) Find the probability that both children are females, if it is known that the elder child is a female.",
+      "options": [],
+      "answer": "(i) $\\dfrac{1}{3}$ (ii) $\\dfrac{1}{2}$",
+      "answerText": "(i) $\\dfrac{1}{3}$ (ii) $\\dfrac{1}{2}$",
+      "solution": "**Answer:** (i) $\\dfrac{1}{3}$ (ii) $\\dfrac{1}{2}$\n\nSample space (elder, younger): $S = \\{(b, b), (b, g), (g, b), (g, g)\\}$.\n\n(i) At least one male: $\\{(b, b), (b, g), (g, b)\\}$; both males: $\\{(b, b)\\}$. Probability $= \\dfrac{1}{3}$.\n\n(ii) Elder child female: $\\{(g, b), (g, g)\\}$; both females: $\\{(g, g)\\}$. Probability $= \\dfrac{1}{2}$."
+    },
+    {
+      "id": "tb-13-M-3",
+      "num": "13.M.3",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Suppose that $5\\%$ of men and $0.25\\%$ of women have grey hair. A grey haired person is selected at random. What is the probability of this person being male? Assume that there are equal number of males and females.",
+      "options": [],
+      "answer": "$\\dfrac{20}{21}$",
+      "answerText": "$\\dfrac{20}{21}$",
+      "solution": "**Answer:** $\\dfrac{20}{21}$\n\nLet $E_1$: male, $E_2$: female, $G$: grey haired. $P(E_1) = P(E_2) = \\dfrac{1}{2}$, $P(G \\mid E_1) = 0.05$, $P(G \\mid E_2) = 0.0025$.\n\n$P(E_1 \\mid G) = \\dfrac{0.5 \\times 0.05}{0.5 \\times 0.05 + 0.5 \\times 0.0025} = \\dfrac{0.025}{0.025 + 0.00125} = \\dfrac{0.025}{0.02625} = \\dfrac{20}{21}$."
+    },
+    {
+      "id": "tb-13-M-4",
+      "num": "13.M.4",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Suppose that $90\\%$ of people are right-handed. What is the probability that at most $6$ of a random sample of $10$ people are right-handed?",
+      "options": [],
+      "answer": "$\\displaystyle\\sum_{k=0}^{6} \\binom{10}{k}(0.9)^k (0.1)^{10-k} = \\dfrac{7996999}{625000000} \\approx 0.0128$",
+      "answerText": "$\\displaystyle\\sum_{k=0}^{6} \\binom{10}{k}(0.9)^k (0.1)^{10-k} = \\dfrac{7996999}{625000000} \\approx 0.0128$",
+      "solution": "**Answer:** $\\displaystyle\\sum_{k=0}^{6} \\binom{10}{k}(0.9)^k (0.1)^{10-k} \\approx 0.0128$\n\nLet $X$ be the number of right-handed people in the sample. Then $X$ is binomial with $n = 10$, $p = 0.9$, $q = 0.1$.\n\n$P(X \\le 6) = \\displaystyle\\sum_{k=0}^{6} \\binom{10}{k}(0.9)^k (0.1)^{10-k} = 1 - \\left[\\binom{10}{7}(0.9)^7(0.1)^3 + \\binom{10}{8}(0.9)^8(0.1)^2 + \\binom{10}{9}(0.9)^9(0.1) + (0.9)^{10}\\right] = \\dfrac{7996999}{625000000} \\approx 0.0128$."
+    },
+    {
+      "id": "tb-13-M-5",
+      "num": "13.M.5",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If a leap year is selected at random, what is the chance that it will contain $53$ tuesdays?",
+      "options": [],
+      "answer": "$\\dfrac{2}{7}$",
+      "answerText": "$\\dfrac{2}{7}$",
+      "solution": "**Answer:** $\\dfrac{2}{7}$\n\nA leap year has $366$ days $= 52$ weeks $+ 2$ days. It has $53$ Tuesdays if one of the two extra days is a Tuesday.\n\nThe $7$ equally likely pairs of extra days are (Sun, Mon), (Mon, Tue), (Tue, Wed), (Wed, Thu), (Thu, Fri), (Fri, Sat), (Sat, Sun). Tuesday occurs in (Mon, Tue) and (Tue, Wed).\n\nHence the probability $= \\dfrac{2}{7}$."
+    },
+    {
+      "id": "tb-13-M-6",
+      "num": "13.M.6",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Suppose we have four boxes $A, B, C$ and $D$ containing coloured marbles as given below:\n\n| Box | Red | White | Black |\n|---|---|---|---|\n| $A$ | $1$ | $6$ | $3$ |\n| $B$ | $6$ | $2$ | $2$ |\n| $C$ | $8$ | $1$ | $1$ |\n| $D$ | $0$ | $6$ | $4$ |\n\nOne of the boxes has been selected at random and a single marble is drawn from it. If the marble is red, what is the probability that it was drawn from box $A$?, box $B$?, box $C$?",
+      "options": [],
+      "answer": "Box $A$: $\\dfrac{1}{15}$; Box $B$: $\\dfrac{2}{5}$; Box $C$: $\\dfrac{8}{15}$",
+      "answerText": "Box $A$: $\\dfrac{1}{15}$; Box $B$: $\\dfrac{2}{5}$; Box $C$: $\\dfrac{8}{15}$",
+      "solution": "**Answer:** From box $A$: $\\dfrac{1}{15}$; from box $B$: $\\dfrac{2}{5}$; from box $C$: $\\dfrac{8}{15}$\n\nLet $E_A, E_B, E_C, E_D$: box selected, each with probability $\\dfrac{1}{4}$; $R$: red marble drawn. Each box has $10$ marbles.\n\n$P(R \\mid E_A) = \\dfrac{1}{10}$, $P(R \\mid E_B) = \\dfrac{6}{10}$, $P(R \\mid E_C) = \\dfrac{8}{10}$, $P(R \\mid E_D) = 0$.\n\n$P(R) = \\dfrac{1}{4}\\left(\\dfrac{1}{10} + \\dfrac{6}{10} + \\dfrac{8}{10} + 0\\right) = \\dfrac{15}{40} = \\dfrac{3}{8}$.\n\n$P(E_A \\mid R) = \\dfrac{\\frac{1}{40}}{\\frac{3}{8}} = \\dfrac{1}{15}$, $P(E_B \\mid R) = \\dfrac{\\frac{6}{40}}{\\frac{3}{8}} = \\dfrac{2}{5}$, $P(E_C \\mid R) = \\dfrac{\\frac{8}{40}}{\\frac{3}{8}} = \\dfrac{8}{15}$."
+    },
+    {
+      "id": "tb-13-M-7",
+      "num": "13.M.7",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Assume that the chances of a patient having a heart attack is $40\\%$. It is also assumed that a meditation and yoga course reduce the risk of heart attack by $30\\%$ and prescription of certain drug reduces its chances by $25\\%$. At a time a patient can choose any one of the two options with equal probabilities. It is given that after going through one of the two options the patient selected at random suffers a heart attack. Find the probability that the patient followed a course of meditation and yoga?",
+      "options": [],
+      "answer": "$\\dfrac{14}{29}$",
+      "answerText": "$\\dfrac{14}{29}$",
+      "solution": "**Answer:** $\\dfrac{14}{29}$\n\nLet $E_1$: patient took the meditation and yoga course, $E_2$: patient took the drug, $H$: heart attack. $P(E_1) = P(E_2) = \\dfrac{1}{2}$.\n\nYoga reduces the risk by $30\\%$: $P(H \\mid E_1) = 0.40 \\times 0.70 = 0.28$. Drug reduces it by $25\\%$: $P(H \\mid E_2) = 0.40 \\times 0.75 = 0.30$.\n\n$P(E_1 \\mid H) = \\dfrac{0.5 \\times 0.28}{0.5 \\times 0.28 + 0.5 \\times 0.30} = \\dfrac{0.14}{0.29} = \\dfrac{14}{29}$."
+    },
+    {
+      "id": "tb-13-M-8",
+      "num": "13.M.8",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If each element of a second order determinant is either zero or one, what is the probability that the value of the determinant is positive? (Assume that the individual entries of the determinant are chosen independently, each value being assumed with probability $\\dfrac{1}{2}$).",
+      "options": [],
+      "answer": "$\\dfrac{3}{16}$",
+      "answerText": "$\\dfrac{3}{16}$",
+      "solution": "**Answer:** $\\dfrac{3}{16}$\n\nLet the determinant be $\\begin{vmatrix} a & b \\\\ c & d \\end{vmatrix} = ad - bc$. Each of $a, b, c, d$ is $0$ or $1$, so there are $2^4 = 16$ equally likely determinants.\n\n$ad - bc > 0$ only when $ad = 1$ and $bc = 0$, i.e. $a = d = 1$ and $(b, c) \\in \\{(0,0), (0,1), (1,0)\\}$: $3$ cases.\n\nHence the probability $= \\dfrac{3}{16}$."
+    },
+    {
+      "id": "tb-13-M-9",
+      "num": "13.M.9",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An electronic assembly consists of two subsystems, say, $A$ and $B$. From previous testing procedures, the following probabilities are assumed to be known: $P(A \\text{ fails}) = 0.2$, $P(B \\text{ fails alone}) = 0.15$, $P(A \\text{ and } B \\text{ fail}) = 0.15$. Evaluate the following probabilities (i) $P(A \\text{ fails} \\mid B \\text{ has failed})$ (ii) $P(A \\text{ fails alone})$.",
+      "options": [],
+      "answer": "(i) $0.5$ (ii) $0.05$",
+      "answerText": "(i) $0.5$ (ii) $0.05$",
+      "solution": "**Answer:** (i) $0.5$ (ii) $0.05$\n\nLet $F_A$: $A$ fails, $F_B$: $B$ fails. Given $P(F_A) = 0.2$, $P(F_B \\cap F_A') = 0.15$, $P(F_A \\cap F_B) = 0.15$.\n\n$P(F_B) = P(F_B \\cap F_A') + P(F_A \\cap F_B) = 0.15 + 0.15 = 0.30$.\n\n(i) $P(F_A \\mid F_B) = \\dfrac{P(F_A \\cap F_B)}{P(F_B)} = \\dfrac{0.15}{0.30} = 0.5$.\n\n(ii) $P(A \\text{ fails alone}) = P(F_A) - P(F_A \\cap F_B) = 0.2 - 0.15 = 0.05$."
+    },
+    {
+      "id": "tb-13-M-10",
+      "num": "13.M.10",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Bag I contains $3$ red and $4$ black balls and Bag II contains $4$ red and $5$ black balls. One ball is transferred from Bag I to Bag II and then a ball is drawn from Bag II. The ball so drawn is found to be red in colour. Find the probability that the transferred ball is black.",
+      "options": [],
+      "answer": "$\\dfrac{16}{31}$",
+      "answerText": "$\\dfrac{16}{31}$",
+      "solution": "**Answer:** $\\dfrac{16}{31}$\n\nLet $E_1$: transferred ball red, $E_2$: transferred ball black, $R$: red ball drawn from Bag II.\n\n$P(E_1) = \\dfrac{3}{7}$, $P(E_2) = \\dfrac{4}{7}$. After transfer Bag II has $10$ balls: $P(R \\mid E_1) = \\dfrac{5}{10}$, $P(R \\mid E_2) = \\dfrac{4}{10}$.\n\n$P(E_2 \\mid R) = \\dfrac{\\frac{4}{7} \\times \\frac{4}{10}}{\\frac{3}{7} \\times \\frac{5}{10} + \\frac{4}{7} \\times \\frac{4}{10}} = \\dfrac{16/70}{15/70 + 16/70} = \\dfrac{16}{31}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMjI2IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjIyNiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRyYW5zZmVyIGZyb20gQmFnIEkgdG8gQmFnIElJPC90ZXh0PjxjaXJjbGUgY3g9IjQwIiBjeT0iMTI1LjAiIHI9IjUiIGZpbGw9IiMzMzQxNTUiLz48bGluZSB4MT0iNDAiIHkxPSIxMjUuMCIgeDI9IjIwMCIgeTI9IjgyLjUiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTIwLjAiIHk9Ijk2Ljc1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjMvNzwvdGV4dD48cmVjdCB4PSIxNjYiIHk9IjY5LjUiIHdpZHRoPSI2OCIgaGVpZ2h0PSIyNiIgcng9IjciIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIyMDAiIHk9Ijg2LjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmVkIGZyb20gSTwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODIuNSIgeDI9IjM1MCIgeTI9IjYxLjIiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iNjUuODc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41LzEwPC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjYxLjIiIHI9IjQiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIzNjAiIHk9IjY1LjI1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+UmVkIGZyb20gSUkgICAxNS83MDwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODIuNSIgeDI9IjM1MCIgeTI9IjEwMy44IiBzdHJva2U9IiNlMTFkNDgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9Ijg3LjEyNSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2UxMWQ0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NS8xMDwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSIxMDMuOCIgcj0iNCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjM2MCIgeT0iMTA3Ljc1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+QmxhY2sgZnJvbSBJSTwvdGV4dD48bGluZSB4MT0iNDAiIHkxPSIxMjUuMCIgeDI9IjIwMCIgeTI9IjE2Ny41IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyMC4wIiB5PSIxMzkuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAyODRjNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NC83PC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iMTU0LjUiIHdpZHRoPSI2OCIgaGVpZ2h0PSIyNiIgcng9IjciIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIyMDAiIHk9IjE3MS41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJsYWNrIGZyb20gSTwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iMTY3LjUiIHgyPSIzNTAiIHkyPSIxNDYuMiIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSIxNTAuODc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40LzEwPC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE0Ni4yIiByPSI0IiBmaWxsPSIjMDI4NGM3Ii8+PHRleHQgeD0iMzYwIiB5PSIxNTAuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5SZWQgZnJvbSBJSSAgIDE2LzcwPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSIxNjcuNSIgeDI9IjM1MCIgeTI9IjE4OC44IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9IjE3Mi4xMjUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjYvMTA8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTg4LjgiIHI9IjQiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIzNjAiIHk9IjE5Mi43NSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkJsYWNrIGZyb20gSUk8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Tree diagram: given the drawn ball is red, P(transferred ball black) = (16/70) / (31/70) = 16/31."
+    },
+    {
+      "id": "tb-13-M-11",
+      "num": "13.M.11",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are two events such that $P(A) \\ne 0$ and $P(B \\mid A) = 1$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$A \\subset B$"
+        },
+        {
+          "key": "b",
+          "text": "$B \\subset A$"
+        },
+        {
+          "key": "c",
+          "text": "$B = \\varnothing$"
+        },
+        {
+          "key": "d",
+          "text": "$A = \\varnothing$"
+        }
+      ],
+      "answer": "(A) $A \\subset B$",
+      "answerText": "$A \\subset B$",
+      "solution": "**Answer:** (A) $A \\subset B$\n\n$P(B \\mid A) = 1 \\Rightarrow \\dfrac{P(A \\cap B)}{P(A)} = 1 \\Rightarrow P(A \\cap B) = P(A)$, which means $A \\subset B$."
+    },
+    {
+      "id": "tb-13-M-12",
+      "num": "13.M.12",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $P(A \\mid B) > P(A)$, then which of the following is correct:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$P(B \\mid A) < P(B)$"
+        },
+        {
+          "key": "b",
+          "text": "$P(A \\cap B) < P(A) \\cdot P(B)$"
+        },
+        {
+          "key": "c",
+          "text": "$P(B \\mid A) > P(B)$"
+        },
+        {
+          "key": "d",
+          "text": "$P(B \\mid A) = P(B)$"
+        }
+      ],
+      "answer": "(C) $P(B \\mid A) > P(B)$",
+      "answerText": "$P(B \\mid A) > P(B)$",
+      "solution": "**Answer:** (C) $P(B \\mid A) > P(B)$\n\n$P(A \\mid B) > P(A) \\Rightarrow \\dfrac{P(A \\cap B)}{P(B)} > P(A) \\Rightarrow P(A \\cap B) > P(A)\\,P(B)$.\n\nDividing by $P(A) > 0$: $\\dfrac{P(A \\cap B)}{P(A)} > P(B) \\Rightarrow P(B \\mid A) > P(B)$."
+    },
+    {
+      "id": "tb-13-M-13",
+      "num": "13.M.13",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are any two events such that $P(A) + P(B) - P(A \\text{ and } B) = P(A)$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$P(B \\mid A) = 1$"
+        },
+        {
+          "key": "b",
+          "text": "$P(A \\mid B) = 1$"
+        },
+        {
+          "key": "c",
+          "text": "$P(B \\mid A) = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$P(A \\mid B) = 0$"
+        }
+      ],
+      "answer": "(B) $P(A \\mid B) = 1$",
+      "answerText": "$P(A \\mid B) = 1$",
+      "solution": "**Answer:** (B) $P(A \\mid B) = 1$\n\nThe given relation gives $P(B) - P(A \\cap B) = 0$, so $P(A \\cap B) = P(B)$.\n\nHence $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = 1$."
+    }
+  ]
+}
