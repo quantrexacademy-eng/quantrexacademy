@@ -119,20 +119,40 @@
   }
 
   function setTheme(theme, persist) {
-    document.documentElement.setAttribute("data-theme", theme);
+    var next = theme === "dark" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", next);
+    document.documentElement.style.background = next === "dark" ? "#0b1220" : "#f4efe6";
+    document.documentElement.style.colorScheme = next;
     var meta = document.getElementById("qxThemeColor");
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#10161f" : "#f4efe6");
+    if (meta) meta.setAttribute("content", next === "dark" ? "#0b1220" : "#f4efe6");
+    var themeBtn = document.getElementById("themeBtn");
+    if (themeBtn) {
+      themeBtn.setAttribute("aria-pressed", next === "dark" ? "true" : "false");
+      themeBtn.setAttribute("aria-label", next === "dark" ? "Switch to light mode" : "Switch to dark mode");
+    }
     if (persist) {
-      try { localStorage.setItem("quantrex_theme", theme); } catch (e) {}
+      try { localStorage.setItem("quantrex_theme", next); } catch (e) {}
     }
   }
 
   function bindChrome() {
+    setTheme(document.documentElement.getAttribute("data-theme"), false);
     var themeBtn = document.getElementById("themeBtn");
     if (themeBtn) {
       themeBtn.addEventListener("click", function () {
         setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark", true);
       });
+    }
+    if (window.matchMedia) {
+      var media = window.matchMedia("(prefers-color-scheme: dark)");
+      var onScheme = function () {
+        var saved = null;
+        try { saved = localStorage.getItem("quantrex_theme"); } catch (e) {}
+        if (saved === "light" || saved === "dark") return;
+        setTheme(media.matches ? "dark" : "light", false);
+      };
+      if (media.addEventListener) media.addEventListener("change", onScheme);
+      else if (media.addListener) media.addListener(onScheme);
     }
     var menuBtn = document.getElementById("menuBtn");
     var drawer = document.getElementById("navDrawer");

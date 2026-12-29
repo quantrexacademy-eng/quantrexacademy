@@ -3,6 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+(function(){
+  var theme="light";
+  try{
+    var saved=localStorage.getItem("quantrex_theme");
+    var forced=(location.search.match(/[?&]theme=(light|dark)\b/)||[])[1];
+    var prefersDark=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;
+    theme=forced||((saved==="light"||saved==="dark")?saved:(prefersDark?"dark":"light"));
+  }catch(e){}
+  document.documentElement.setAttribute("data-theme",theme);
+  document.documentElement.style.background=theme==="dark"?"#0b1220":"#f4efe6";
+  document.documentElement.style.colorScheme=theme;
+})();
+</script>
 <title>Quantrex Academy — JEE Main &amp; Advanced PYQs &amp; Complete Class 8–12 NCERT by A.K Sir</title>
 <meta name="description" content="Quantrex Academy by A.K Sir (B.Tech, NIT Rourkela): Master official JEE Main &amp; Advanced PYQs (2002–2026), 9,477+ Class 8–12 NCERT Textbook &amp; Exemplar solutions with 1,091 labelled SVG diagrams, 829 CBT tests, Reference Library, and Jovi AI.">
 <meta name="google-site-verification" content="pemTmZW6o6YInk0dhVyPgIz7R4v4mWvKhIb1AdI9Alw">
@@ -28,20 +42,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,560;8..60,650&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/qx-home.css?v=home3">
+<link rel="stylesheet" href="/assets/qx-home.css?v=home4">
 <script>
 document.documentElement.classList.add("js");
 (function(){
-  try{
-    var saved=localStorage.getItem("quantrex_theme");
-    var prefersDark=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;
-    var theme=(saved==="light"||saved==="dark")?saved:(prefersDark?"dark":"light");
-    document.documentElement.setAttribute("data-theme",theme);
-    var mc=document.getElementById("qxThemeColor");
-    if(mc)mc.setAttribute("content",theme==="dark"?"#10161f":"#f4efe6");
-  }catch(e){
-    document.documentElement.setAttribute("data-theme","light");
-  }
+  var theme=document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light";
+  var mc=document.getElementById("qxThemeColor");
+  if(mc)mc.setAttribute("content",theme==="dark"?"#0b1220":"#f4efe6");
 })();
 (function(){
   try{
@@ -83,7 +90,7 @@ document.documentElement.classList.add("js");
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav-acts">
-      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle light and dark theme">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
         <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
@@ -464,7 +471,7 @@ document.documentElement.classList.add("js");
   <a class="btn btn-primary" href="/login">Start Free</a>
 </div>
 
-<script src="/assets/qx-home.js?v=home2" defer></script>
+<script src="/assets/qx-home.js?v=home4" defer></script>
 <script src="assets/qx-protect.js?v=qxsec1" defer></script>
 </body>
 </html>
