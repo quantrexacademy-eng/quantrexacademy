@@ -3,7 +3,7 @@
   "chapterId": "ch2-inverse-trigonometric-functions",
   "chapterTitle": "Inverse Trigonometric Functions",
   "section": "exemplar",
-  "count": 50,
+  "count": 53,
   "questions": [
     {
       "id": "ex-2-1",
@@ -303,6 +303,37 @@
       "solution": "**Correct Answer:** (B) $1$\n\nUsing $\\tan^{-1} x + \\cot^{-1} x = \\dfrac{\\pi}{2}$:\n$$2\\tan^{-1} x + (\\tan^{-1} x + \\cot^{-1} x) = \\pi \\implies 2\\tan^{-1} x + \\dfrac{\\pi}{2} = \\pi \\implies \\tan^{-1} x = \\dfrac{\\pi}{4} \\implies x = 1$$"
     },
     {
+      "id": "ex-2-23",
+      "num": "2.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "The value of $\\sin^{-1}\\left(\\cos\\dfrac{33\\pi}{5}\\right)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{3\\pi}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$-\\dfrac{7\\pi}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\pi}{10}$"
+        },
+        {
+          "key": "d",
+          "text": "$-\\dfrac{\\pi}{10}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $-\\dfrac{\\pi}{10}$",
+      "solution": "**Concept:** $\\sin^{-1}$ gives the principal value in $\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]$.\n\n$\\dfrac{33\\pi}{5}=6\\pi+\\dfrac{3\\pi}{5}$, so $\\cos\\dfrac{33\\pi}{5}=\\cos\\dfrac{3\\pi}{5}=\\sin\\left(-\\dfrac{\\pi}{10}\\right)$.\n\nHence the principal value is $-\\dfrac{\\pi}{10}$.\n\n**Final Answer:** (D)"
+    },
+    {
       "id": "ex-2-24",
       "num": "2.24",
       "tag": "MCQ",
@@ -518,6 +549,68 @@
       ],
       "answerText": "(A) $\\dfrac{\\pi}{5}$",
       "solution": "**Correct Answer:** (A) $\\dfrac{\\pi}{5}$\n\nUsing $\\cot^{-1} t = \\dfrac{\\pi}{2} - \\tan^{-1} t$:\n$$\\cot^{-1} x + \\cot^{-1} y = \\left(\\dfrac{\\pi}{2} - \\tan^{-1} x\\right) + \\left(\\dfrac{\\pi}{2} - \\tan^{-1} y\\right) = \\pi - (\\tan^{-1} x + \\tan^{-1} y) = \\pi - \\dfrac{4\\pi}{5} = \\dfrac{\\pi}{5}$$"
+    },
+    {
+      "id": "ex-2-31",
+      "num": "2.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "If $\\sin^{-1}\\left(\\dfrac{2a}{1+a^2}\\right)+\\cos^{-1}\\left(\\dfrac{1-a^2}{1+a^2}\\right)=\\tan^{-1}\\left(\\dfrac{2x}{1-x^2}\\right)$, where $a,x\\in\\,]0,1[$, then the value of $x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{a}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$a$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{2a}{1-a^2}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $\\dfrac{2a}{1-a^2}$",
+      "solution": "**Concept:** For $0<a<1$, $\\sin^{-1}\\dfrac{2a}{1+a^2}=2\\tan^{-1}a$ and $\\cos^{-1}\\dfrac{1-a^2}{1+a^2}=2\\tan^{-1}a$. For $0<x<1$, $\\tan^{-1}\\dfrac{2x}{1-x^2}=2\\tan^{-1}x$.\n\nThe equation becomes $4\\tan^{-1}a=2\\tan^{-1}x$, so $x=\\dfrac{2a}{1-a^2}$.\n\n**Final Answer:** (D)"
+    },
+    {
+      "id": "ex-2-32",
+      "num": "2.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\cot\\left[\\cos^{-1}\\left(\\dfrac{7}{25}\\right)\\right]$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{25}{24}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{25}{7}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{24}{25}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{7}{24}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $\\dfrac{7}{24}$",
+      "solution": "**Concept:** Let $\\theta=\\cos^{-1}\\dfrac{7}{25}$. Then $\\cos\\theta=\\dfrac{7}{25}$ and $\\sin\\theta=\\dfrac{24}{25}$.\n\n$$\\cot\\theta=\\dfrac{7}{24}.$$\n\n**Final Answer:** (D)"
     },
     {
       "id": "ex-2-33",

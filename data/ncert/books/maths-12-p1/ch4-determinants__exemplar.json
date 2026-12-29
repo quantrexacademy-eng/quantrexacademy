@@ -3,7 +3,7 @@
   "chapterId": "ch4-determinants",
   "chapterTitle": "Determinants",
   "section": "exemplar",
-  "count": 52,
+  "count": 53,
   "questions": [
     {
       "id": "ex-4-1",
@@ -313,6 +313,37 @@
       ],
       "answerText": "(B) $3$",
       "solution": "**Correct Answer:** (B) $3$\n\nBase on the $x$-axis is $6$, height is $|k|$, so $\\dfrac{1}{2}(6)|k| = 9 \\implies |k| = 3 \\implies k = \\pm 3$. Among the choices, $k = 3$."
+    },
+    {
+      "id": "ex-4-27",
+      "num": "4.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "The determinant $\\begin{vmatrix} b^2-ab & b-c & bc-ac \\\\ ab-a^2 & a-b & b^2-ab \\\\ bc-ac & c-a & ab-a^2 \\end{vmatrix}$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$abc(b-c)(c-a)(a-b)$"
+        },
+        {
+          "key": "b",
+          "text": "$(b-c)(c-a)(a-b)$"
+        },
+        {
+          "key": "c",
+          "text": "$(a+b+c)(b-c)(c-a)(a-b)$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) None of these",
+      "solution": "**Concept:** Factor each row, then simplify by column operations.\n\nThe first row has a factor $b$, the second a factor $a$. After factoring and reducing, the determinant equals $ab(a-b)(b-c)(c-a)$. This is not equal to any of (A), (B) or (C).\n\n**Final Answer:** (D)"
     },
     {
       "id": "ex-4-28",
