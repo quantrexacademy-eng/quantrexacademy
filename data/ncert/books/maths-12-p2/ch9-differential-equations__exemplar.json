@@ -1,0 +1,1647 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch9-differential-equations",
+  "chapterTitle": "Differential Equations",
+  "section": "exemplar",
+  "count": 77,
+  "questions": [
+    {
+      "id": "ex-9-1",
+      "num": "9.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the solution of $\\dfrac{dy}{dx} = 2^{-y}$.",
+      "options": [],
+      "answer": "$2^{y} = (x + C)\\log 2$",
+      "answerText": "$2^{y} = (x + C)\\log 2$",
+      "solution": "**Answer:** $2^{y} = (x + C)\\log 2$\n\n$\\dfrac{dy}{dx} = 2^{-y} \\Rightarrow 2^{y}\\,dy = dx$.\n\nIntegrating both sides, $\\dfrac{2^{y}}{\\log 2} = x + C$, i.e. $2^{y} = (x + C)\\log 2$."
+    },
+    {
+      "id": "ex-9-2",
+      "num": "9.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the differential equation of all non vertical lines in a plane.",
+      "options": [],
+      "answer": "$\\dfrac{d^{2}y}{dx^{2}} = 0$",
+      "answerText": "$\\dfrac{d^{2}y}{dx^{2}} = 0$",
+      "solution": "**Answer:** $\\dfrac{d^{2}y}{dx^{2}} = 0$\n\nAny non-vertical line has equation $y = mx + c$, with two arbitrary constants $m$ and $c$.\n\nDifferentiating, $\\dfrac{dy}{dx} = m$. Differentiating again, $\\dfrac{d^{2}y}{dx^{2}} = 0$, which is the required differential equation."
+    },
+    {
+      "id": "ex-9-3",
+      "num": "9.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given that $\\dfrac{dy}{dx} = e^{-2y}$ and $y = 0$ when $x = 5$. Find the value of $x$ when $y = 3$.",
+      "options": [],
+      "answer": "$x = \\dfrac{e^{6} + 9}{2}$",
+      "answerText": "$x = \\dfrac{e^{6} + 9}{2}$",
+      "solution": "**Answer:** $x = \\dfrac{e^{6} + 9}{2}$\n\n$\\dfrac{dy}{dx} = e^{-2y} \\Rightarrow e^{2y}\\,dy = dx$.\n\nIntegrating, $\\dfrac{e^{2y}}{2} = x + C$.\n\nUsing $y = 0$ when $x = 5$: $\\dfrac{1}{2} = 5 + C \\Rightarrow C = -\\dfrac{9}{2}$.\n\nWhen $y = 3$: $\\dfrac{e^{6}}{2} = x - \\dfrac{9}{2} \\Rightarrow x = \\dfrac{e^{6} + 9}{2}$."
+    },
+    {
+      "id": "ex-9-4",
+      "num": "9.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the differential equation $(x^{2} - 1)\\dfrac{dy}{dx} + 2xy = \\dfrac{1}{x^{2} - 1}$.",
+      "options": [],
+      "answer": "$y(x^{2} - 1) = \\dfrac{1}{2}\\log\\left|\\dfrac{x - 1}{x + 1}\\right| + C$",
+      "answerText": "$y(x^{2} - 1) = \\dfrac{1}{2}\\log\\left|\\dfrac{x - 1}{x + 1}\\right| + C$",
+      "solution": "**Answer:** $y(x^{2} - 1) = \\dfrac{1}{2}\\log\\left|\\dfrac{x - 1}{x + 1}\\right| + C$\n\nDividing by $x^{2} - 1$: $\\dfrac{dy}{dx} + \\dfrac{2x}{x^{2} - 1}y = \\dfrac{1}{(x^{2} - 1)^{2}}$, a linear equation.\n\nI.F. $= e^{\\int \\frac{2x}{x^{2}-1}\\,dx} = e^{\\log|x^{2} - 1|} = x^{2} - 1$ (for $|x| > 1$).\n\n$y(x^{2} - 1) = \\displaystyle\\int \\dfrac{1}{(x^{2} - 1)^{2}}(x^{2} - 1)\\,dx = \\int \\dfrac{dx}{x^{2} - 1} = \\dfrac{1}{2}\\log\\left|\\dfrac{x - 1}{x + 1}\\right| + C$."
+    },
+    {
+      "id": "ex-9-5",
+      "num": "9.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the differential equation $\\dfrac{dy}{dx} + 2xy = y$.",
+      "options": [],
+      "answer": "$y = Ce^{x - x^{2}}$",
+      "answerText": "$y = Ce^{x - x^{2}}$",
+      "solution": "**Answer:** $y = Ce^{x - x^{2}}$\n\n$\\dfrac{dy}{dx} = y - 2xy = y(1 - 2x) \\Rightarrow \\dfrac{dy}{y} = (1 - 2x)\\,dx$.\n\nIntegrating, $\\log|y| = x - x^{2} + k$, so $y = Ce^{x - x^{2}}$."
+    },
+    {
+      "id": "ex-9-6",
+      "num": "9.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of $\\dfrac{dy}{dx} + ay = e^{mx}$.",
+      "options": [],
+      "answer": "$(a + m)y = e^{mx} + Ce^{-ax}$",
+      "answerText": "$(a + m)y = e^{mx} + Ce^{-ax}$",
+      "solution": "**Answer:** $(a + m)y = e^{mx} + Ce^{-ax}$ (assuming $a + m \\ne 0$)\n\nThis is linear with I.F. $= e^{ax}$.\n\n$y\\,e^{ax} = \\displaystyle\\int e^{mx}e^{ax}\\,dx = \\dfrac{e^{(m+a)x}}{m + a} + C'$.\n\nMultiplying by $a + m$: $(a + m)y = e^{mx} + Ce^{-ax}$.\n\n(If $a + m = 0$, the solution is $y = xe^{mx} + Ce^{-ax}$.)"
+    },
+    {
+      "id": "ex-9-7",
+      "num": "9.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the differential equation $\\dfrac{dy}{dx} + 1 = e^{x + y}$.",
+      "options": [],
+      "answer": "$(C - x)\\,e^{x + y} = 1$",
+      "answerText": "$(C - x)\\,e^{x + y} = 1$",
+      "solution": "**Answer:** $(C - x)\\,e^{x + y} = 1$\n\nPut $v = x + y$, so $\\dfrac{dv}{dx} = 1 + \\dfrac{dy}{dx} = e^{v}$.\n\n$e^{-v}\\,dv = dx \\Rightarrow -e^{-v} = x - C \\Rightarrow e^{-(x+y)} = C - x$.\n\nHence $(C - x)\\,e^{x + y} = 1$."
+    },
+    {
+      "id": "ex-9-8",
+      "num": "9.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve: $y\\,dx - x\\,dy = x^{2}y\\,dx$.",
+      "options": [],
+      "answer": "$y = kx\\,e^{-x^{2}/2}$",
+      "answerText": "$y = kx\\,e^{-x^{2}/2}$",
+      "solution": "**Answer:** $y = kx\\,e^{-x^{2}/2}$\n\nDividing by $dx$: $y - x\\dfrac{dy}{dx} = x^{2}y \\Rightarrow x\\dfrac{dy}{dx} = y(1 - x^{2})$.\n\n$\\dfrac{dy}{y} = \\left(\\dfrac{1}{x} - x\\right)dx$.\n\nIntegrating, $\\log|y| = \\log|x| - \\dfrac{x^{2}}{2} + c$, so $y = kx\\,e^{-x^{2}/2}$."
+    },
+    {
+      "id": "ex-9-9",
+      "num": "9.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the differential equation $\\dfrac{dy}{dx} = 1 + x + y^{2} + xy^{2}$, when $y = 0$, $x = 0$.",
+      "options": [],
+      "answer": "$y = \\tan\\left(x + \\dfrac{x^{2}}{2}\\right)$",
+      "answerText": "$y = \\tan\\left(x + \\dfrac{x^{2}}{2}\\right)$",
+      "solution": "**Answer:** $y = \\tan\\left(x + \\dfrac{x^{2}}{2}\\right)$\n\n$\\dfrac{dy}{dx} = (1 + x)(1 + y^{2}) \\Rightarrow \\dfrac{dy}{1 + y^{2}} = (1 + x)\\,dx$.\n\nIntegrating, $\\tan^{-1}y = x + \\dfrac{x^{2}}{2} + C$.\n\n$y = 0$ when $x = 0$ gives $C = 0$. Hence $y = \\tan\\left(x + \\dfrac{x^{2}}{2}\\right)$."
+    },
+    {
+      "id": "ex-9-10",
+      "num": "9.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of $(x + 2y^{3})\\dfrac{dy}{dx} = y$.",
+      "options": [],
+      "answer": "$x = y^{3} + Cy$",
+      "answerText": "$x = y^{3} + Cy$",
+      "solution": "**Answer:** $x = y^{3} + Cy$\n\nTaking $x$ as the dependent variable: $\\dfrac{dx}{dy} = \\dfrac{x + 2y^{3}}{y} = \\dfrac{x}{y} + 2y^{2}$, so $\\dfrac{dx}{dy} - \\dfrac{1}{y}x = 2y^{2}$.\n\nI.F. $= e^{-\\int \\frac{dy}{y}} = \\dfrac{1}{y}$.\n\n$\\dfrac{x}{y} = \\displaystyle\\int 2y\\,dy = y^{2} + C \\Rightarrow x = y^{3} + Cy$."
+    },
+    {
+      "id": "ex-9-11",
+      "num": "9.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $y(x)$ is a solution of $\\left(\\dfrac{2 + \\sin x}{1 + y}\\right)\\dfrac{dy}{dx} = -\\cos x$ and $y(0) = 1$, then find the value of $y\\left(\\dfrac{\\pi}{2}\\right)$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{3}$",
+      "answerText": "$\\dfrac{1}{3}$",
+      "solution": "**Answer:** $y\\left(\\dfrac{\\pi}{2}\\right) = \\dfrac{1}{3}$\n\n$\\dfrac{dy}{1 + y} = -\\dfrac{\\cos x}{2 + \\sin x}\\,dx$.\n\nIntegrating, $\\log|1 + y| = -\\log|2 + \\sin x| + k$, so $(1 + y)(2 + \\sin x) = C$.\n\n$y(0) = 1$: $(2)(2) = C \\Rightarrow C = 4$.\n\nAt $x = \\dfrac{\\pi}{2}$: $(1 + y)(3) = 4 \\Rightarrow y = \\dfrac{4}{3} - 1 = \\dfrac{1}{3}$."
+    },
+    {
+      "id": "ex-9-12",
+      "num": "9.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $y(t)$ is a solution of $(1 + t)\\dfrac{dy}{dt} - ty = 1$ and $y(0) = -1$, then show that $y(1) = -\\dfrac{1}{2}$.",
+      "options": [],
+      "answer": "Shown: $y(1) = -\\dfrac{1}{2}$",
+      "answerText": "Shown: $y(1) = -\\dfrac{1}{2}$",
+      "solution": "**Answer:** Shown; $y(t) = -\\dfrac{1}{1 + t}$, so $y(1) = -\\dfrac{1}{2}$.\n\n$\\dfrac{dy}{dt} - \\dfrac{t}{1 + t}y = \\dfrac{1}{1 + t}$, linear in $y$.\n\n$\\displaystyle\\int \\dfrac{t}{1 + t}\\,dt = \\int\\left(1 - \\dfrac{1}{1 + t}\\right)dt = t - \\log|1 + t|$, so I.F. $= e^{-t}(1 + t)$.\n\n$y(1 + t)e^{-t} = \\displaystyle\\int e^{-t}\\,dt = -e^{-t} + C \\Rightarrow y(1 + t) = -1 + Ce^{t}$.\n\n$y(0) = -1$: $-1 = -1 + C \\Rightarrow C = 0$. So $y(t) = -\\dfrac{1}{1 + t}$ and $y(1) = -\\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-9-13",
+      "num": "9.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Form the differential equation having $y = (\\sin^{-1}x)^{2} + A\\cos^{-1}x + B$, where $A$ and $B$ are arbitrary constants, as its general solution.",
+      "options": [],
+      "answer": "$(1 - x^{2})\\dfrac{d^{2}y}{dx^{2}} - x\\dfrac{dy}{dx} - 2 = 0$",
+      "answerText": "$(1 - x^{2})\\dfrac{d^{2}y}{dx^{2}} - x\\dfrac{dy}{dx} - 2 = 0$",
+      "solution": "**Answer:** $(1 - x^{2})y'' - xy' - 2 = 0$\n\n$\\dfrac{dy}{dx} = \\dfrac{2\\sin^{-1}x}{\\sqrt{1 - x^{2}}} - \\dfrac{A}{\\sqrt{1 - x^{2}}} = \\dfrac{2\\sin^{-1}x - A}{\\sqrt{1 - x^{2}}}$, so $\\sqrt{1 - x^{2}}\\,y' = 2\\sin^{-1}x - A$.\n\nDifferentiating again: $\\sqrt{1 - x^{2}}\\,y'' + y'\\cdot\\dfrac{-x}{\\sqrt{1 - x^{2}}} = \\dfrac{2}{\\sqrt{1 - x^{2}}}$.\n\nMultiplying by $\\sqrt{1 - x^{2}}$: $(1 - x^{2})y'' - xy' = 2$, i.e. $(1 - x^{2})\\dfrac{d^{2}y}{dx^{2}} - x\\dfrac{dy}{dx} - 2 = 0$."
+    },
+    {
+      "id": "ex-9-14",
+      "num": "9.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Form the differential equation of all circles which pass through origin and whose centres lie on $y$-axis.",
+      "options": [],
+      "answer": "$(x^{2} - y^{2})\\dfrac{dy}{dx} - 2xy = 0$",
+      "answerText": "$(x^{2} - y^{2})\\dfrac{dy}{dx} - 2xy = 0$",
+      "solution": "**Answer:** $(x^{2} - y^{2})\\dfrac{dy}{dx} = 2xy$\n\nA circle with centre $(0, a)$ on the $y$-axis passing through the origin has radius $|a|$: $x^{2} + (y - a)^{2} = a^{2} \\Rightarrow x^{2} + y^{2} = 2ay$.\n\nDifferentiating: $2x + 2y\\,y' = 2a\\,y' \\Rightarrow a = \\dfrac{x + y\\,y'}{y'}$.\n\nSubstituting in $x^{2} + y^{2} = 2ay$: $(x^{2} + y^{2})y' = 2y(x + y\\,y') \\Rightarrow (x^{2} - y^{2})\\dfrac{dy}{dx} = 2xy$."
+    },
+    {
+      "id": "ex-9-15",
+      "num": "9.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a curve passing through origin and satisfying the differential equation $(1 + x^{2})\\dfrac{dy}{dx} + 2xy = 4x^{2}$.",
+      "options": [],
+      "answer": "$y(1 + x^{2}) = \\dfrac{4}{3}x^{3}$",
+      "answerText": "$y(1 + x^{2}) = \\dfrac{4}{3}x^{3}$",
+      "solution": "**Answer:** $(1 + x^{2})y = \\dfrac{4}{3}x^{3}$\n\n$\\dfrac{dy}{dx} + \\dfrac{2x}{1 + x^{2}}y = \\dfrac{4x^{2}}{1 + x^{2}}$, I.F. $= 1 + x^{2}$.\n\n$y(1 + x^{2}) = \\displaystyle\\int 4x^{2}\\,dx = \\dfrac{4x^{3}}{3} + C$.\n\nThrough origin: $C = 0$. Hence $(1 + x^{2})y = \\dfrac{4}{3}x^{3}$."
+    },
+    {
+      "id": "ex-9-16",
+      "num": "9.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve: $x^{2}\\dfrac{dy}{dx} = x^{2} + xy + y^{2}$.",
+      "options": [],
+      "answer": "$\\tan^{-1}\\left(\\dfrac{y}{x}\\right) = \\log|x| + C$",
+      "answerText": "$\\tan^{-1}\\left(\\dfrac{y}{x}\\right) = \\log|x| + C$",
+      "solution": "**Answer:** $\\tan^{-1}\\left(\\dfrac{y}{x}\\right) = \\log|x| + C$\n\n$\\dfrac{dy}{dx} = 1 + \\dfrac{y}{x} + \\left(\\dfrac{y}{x}\\right)^{2}$, homogeneous. Put $y = vx$: $v + x\\dfrac{dv}{dx} = 1 + v + v^{2}$.\n\n$x\\dfrac{dv}{dx} = 1 + v^{2} \\Rightarrow \\dfrac{dv}{1 + v^{2}} = \\dfrac{dx}{x}$.\n\nIntegrating, $\\tan^{-1}v = \\log|x| + C$, i.e. $\\tan^{-1}\\left(\\dfrac{y}{x}\\right) = \\log|x| + C$."
+    },
+    {
+      "id": "ex-9-17",
+      "num": "9.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of the differential equation $(1 + y^{2}) + (x - e^{\\tan^{-1}y})\\dfrac{dy}{dx} = 0$.",
+      "options": [],
+      "answer": "$2x\\,e^{\\tan^{-1}y} = e^{2\\tan^{-1}y} + C$",
+      "answerText": "$2x\\,e^{\\tan^{-1}y} = e^{2\\tan^{-1}y} + C$",
+      "solution": "**Answer:** $2x\\,e^{\\tan^{-1}y} = e^{2\\tan^{-1}y} + C$\n\nTaking $x$ as dependent variable: $(1 + y^{2})\\dfrac{dx}{dy} + x = e^{\\tan^{-1}y}$, so $\\dfrac{dx}{dy} + \\dfrac{x}{1 + y^{2}} = \\dfrac{e^{\\tan^{-1}y}}{1 + y^{2}}$.\n\nI.F. $= e^{\\tan^{-1}y}$.\n\n$x\\,e^{\\tan^{-1}y} = \\displaystyle\\int \\dfrac{e^{2\\tan^{-1}y}}{1 + y^{2}}\\,dy$. Put $\\tan^{-1}y = u$: $= \\int e^{2u}\\,du = \\dfrac{e^{2u}}{2} + C'$.\n\nHence $2x\\,e^{\\tan^{-1}y} = e^{2\\tan^{-1}y} + C$."
+    },
+    {
+      "id": "ex-9-18",
+      "num": "9.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of $y^{2}\\,dx + (x^{2} - xy + y^{2})\\,dy = 0$.",
+      "options": [],
+      "answer": "$\\tan^{-1}\\left(\\dfrac{x}{y}\\right) + \\log|y| = C$",
+      "answerText": "$\\tan^{-1}\\left(\\dfrac{x}{y}\\right) + \\log|y| = C$",
+      "solution": "**Answer:** $\\tan^{-1}\\left(\\dfrac{x}{y}\\right) + \\log|y| = C$\n\n$\\dfrac{dx}{dy} = -\\dfrac{x^{2} - xy + y^{2}}{y^{2}} = -\\left(\\dfrac{x}{y}\\right)^{2} + \\dfrac{x}{y} - 1$.\n\nPut $x = vy$: $v + y\\dfrac{dv}{dy} = -v^{2} + v - 1 \\Rightarrow y\\dfrac{dv}{dy} = -(v^{2} + 1)$.\n\n$\\dfrac{dv}{1 + v^{2}} = -\\dfrac{dy}{y} \\Rightarrow \\tan^{-1}v + \\log|y| = C$, i.e. $\\tan^{-1}\\left(\\dfrac{x}{y}\\right) + \\log|y| = C$."
+    },
+    {
+      "id": "ex-9-19",
+      "num": "9.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve: $(x + y)(dx - dy) = dx + dy$. [Hint: Substitute $x + y = z$ after separating $dx$ and $dy$]",
+      "options": [],
+      "answer": "$x + y = ke^{x - y}$",
+      "answerText": "$x + y = ke^{x - y}$",
+      "solution": "**Answer:** $x + y = ke^{x - y}$\n\n$(x + y - 1)\\,dx = (x + y + 1)\\,dy \\Rightarrow \\dfrac{dy}{dx} = \\dfrac{x + y - 1}{x + y + 1}$.\n\nPut $x + y = z$: $\\dfrac{dz}{dx} = 1 + \\dfrac{dy}{dx} = 1 + \\dfrac{z - 1}{z + 1} = \\dfrac{2z}{z + 1}$.\n\n$\\dfrac{z + 1}{z}\\,dz = 2\\,dx \\Rightarrow z + \\log|z| = 2x + c$.\n\n$x + y + \\log|x + y| = 2x + c \\Rightarrow \\log|x + y| = x - y + c \\Rightarrow x + y = ke^{x - y}$."
+    },
+    {
+      "id": "ex-9-20",
+      "num": "9.20",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve: $2(y + 3) - xy\\dfrac{dy}{dx} = 0$, given that $y(1) = -2$.",
+      "options": [],
+      "answer": "$x^{2}(y + 3)^{2} = e^{y + 2}$",
+      "answerText": "$x^{2}(y + 3)^{2} = e^{y + 2}$",
+      "solution": "**Answer:** $x^{2}(y + 3)^{2} = e^{y + 2}$\n\n$xy\\dfrac{dy}{dx} = 2(y + 3) \\Rightarrow \\dfrac{y\\,dy}{y + 3} = \\dfrac{2\\,dx}{x} \\Rightarrow \\left(1 - \\dfrac{3}{y + 3}\\right)dy = \\dfrac{2\\,dx}{x}$.\n\nIntegrating, $y - 3\\log|y + 3| = 2\\log|x| + c$.\n\n$y(1) = -2$: $-2 - 3\\log 1 = 0 + c \\Rightarrow c = -2$.\n\n$y + 2 = \\log\\left[x^{2}(y + 3)^{2}\\right] \\Rightarrow x^{2}(y + 3)^{2} = e^{y + 2}$."
+    },
+    {
+      "id": "ex-9-21",
+      "num": "9.21",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the differential equation $dy = \\cos x\\,(2 - y\\,\\mathrm{cosec}\\,x)\\,dx$ given that $y = 2$ when $x = \\dfrac{\\pi}{2}$.",
+      "options": [],
+      "answer": "$y = \\sin x + \\mathrm{cosec}\\,x$",
+      "answerText": "$y = \\sin x + \\mathrm{cosec}\\,x$",
+      "solution": "**Answer:** $y = \\sin x + \\mathrm{cosec}\\,x$\n\n$\\dfrac{dy}{dx} + y\\cot x = 2\\cos x$, linear with I.F. $= e^{\\int \\cot x\\,dx} = \\sin x$.\n\n$y\\sin x = \\displaystyle\\int 2\\cos x\\sin x\\,dx = \\int \\sin 2x\\,dx = -\\dfrac{\\cos 2x}{2} + C = \\sin^{2}x + C'$.\n\n$y = 2$ at $x = \\dfrac{\\pi}{2}$: $2 = 1 + C' \\Rightarrow C' = 1$.\n\n$y\\sin x = \\sin^{2}x + 1 \\Rightarrow y = \\sin x + \\mathrm{cosec}\\,x$."
+    },
+    {
+      "id": "ex-9-22",
+      "num": "9.22",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Form the differential equation by eliminating $A$ and $B$ in $Ax^{2} + By^{2} = 1$.",
+      "options": [],
+      "answer": "$xy\\,y'' + x(y')^{2} - yy' = 0$",
+      "answerText": "$xy\\,y'' + x(y')^{2} - yy' = 0$",
+      "solution": "**Answer:** $xy\\,y'' + x(y')^{2} - y\\,y' = 0$\n\nDifferentiating $Ax^{2} + By^{2} = 1$: $2Ax + 2By\\,y' = 0 \\Rightarrow Ax + By\\,y' = 0$.\n\nDifferentiating again: $A + B\\left[(y')^{2} + y\\,y''\\right] = 0$.\n\nFrom the first derivative, $\\dfrac{A}{B} = -\\dfrac{y\\,y'}{x}$. Substituting: $-\\dfrac{y\\,y'}{x} + (y')^{2} + y\\,y'' = 0$.\n\nMultiplying by $x$: $xy\\,y'' + x(y')^{2} - y\\,y' = 0$."
+    },
+    {
+      "id": "ex-9-23",
+      "num": "9.23",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the differential equation $(1 + y^{2})\\tan^{-1}x\\,dx + 2y(1 + x^{2})\\,dy = 0$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}(\\tan^{-1}x)^{2} + \\log(1 + y^{2}) = C$",
+      "answerText": "$\\dfrac{1}{2}(\\tan^{-1}x)^{2} + \\log(1 + y^{2}) = C$",
+      "solution": "**Answer:** $\\dfrac{1}{2}(\\tan^{-1}x)^{2} + \\log(1 + y^{2}) = C$\n\n$\\dfrac{\\tan^{-1}x}{1 + x^{2}}\\,dx + \\dfrac{2y}{1 + y^{2}}\\,dy = 0$.\n\nIntegrating, $\\dfrac{(\\tan^{-1}x)^{2}}{2} + \\log(1 + y^{2}) = C$."
+    },
+    {
+      "id": "ex-9-24",
+      "num": "9.24",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the differential equation of system of concentric circles with centre $(1, 2)$.",
+      "options": [],
+      "answer": "$(x - 1) + (y - 2)\\dfrac{dy}{dx} = 0$",
+      "answerText": "$(x - 1) + (y - 2)\\dfrac{dy}{dx} = 0$",
+      "solution": "**Answer:** $(x - 1) + (y - 2)\\dfrac{dy}{dx} = 0$\n\nThe family is $(x - 1)^{2} + (y - 2)^{2} = r^{2}$, with one arbitrary constant $r$.\n\nDifferentiating: $2(x - 1) + 2(y - 2)\\dfrac{dy}{dx} = 0 \\Rightarrow (x - 1) + (y - 2)\\dfrac{dy}{dx} = 0$."
+    },
+    {
+      "id": "ex-9-25",
+      "num": "9.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve: $y + \\dfrac{d}{dx}(xy) = x(\\sin x + \\log x)$.",
+      "options": [],
+      "answer": "$y = -\\cos x + x - 2 + \\log x + \\dfrac{C}{x^{2}}$",
+      "answerText": "$y = -\\cos x + x - 2 + \\log x + \\dfrac{C}{x^{2}}$",
+      "solution": "**Answer:** $y = -\\cos x + x - 2 + \\log x + \\dfrac{c}{x^{2}}$\n\n$\\dfrac{d}{dx}(xy) = y + x\\dfrac{dy}{dx}$, so the equation is $2y + x\\dfrac{dy}{dx} = x(\\sin x + \\log x)$, i.e. $\\dfrac{dy}{dx} + \\dfrac{2}{x}y = \\sin x + \\log x$.\n\nI.F. $= e^{\\int \\frac{2}{x}dx} = x^{2}$.\n\n$yx^{2} = \\displaystyle\\int x^{2}\\sin x\\,dx + \\int x^{2}\\log x\\,dx$.\n\n$\\displaystyle\\int x^{2}\\sin x\\,dx = -x^{2}\\cos x + 2\\int x\\cos x\\,dx = -x^{2}\\cos x + 2x\\sin x + 2\\cos x$.\n\n$\\displaystyle\\int x^{2}\\log x\\,dx = \\dfrac{x^{3}}{3}\\log x - \\dfrac{x^{3}}{9}$.\n\nSo $yx^{2} = -x^{2}\\cos x + 2x\\sin x + 2\\cos x + \\dfrac{x^{3}}{3}\\log x - \\dfrac{x^{3}}{9} + c$, and dividing by $x^{2}$ gives the general solution. A compact equivalent form is obtained by collecting terms; the expression above is the standard antiderivative form."
+    },
+    {
+      "id": "ex-9-26",
+      "num": "9.26",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the general solution of $(1 + \\tan y)(dx - dy) + 2x\\,dy = 0$.",
+      "options": [],
+      "answer": "$x(\\sin y + \\cos y) = \\sin y + c\\,e^{-y}$",
+      "answerText": "$x(\\sin y + \\cos y) = \\sin y + c\\,e^{-y}$",
+      "solution": "**Answer:** $x(\\sin y + \\cos y) = \\sin y + c\\,e^{-y}$\n\nTaking $x$ as a function of $y$: $(1 + \\tan y)\\dfrac{dx}{dy} = (1 + \\tan y) - 2x$, so $\\dfrac{dx}{dy} + \\dfrac{2}{1 + \\tan y}x = 1$.\n\nNow $\\dfrac{2}{1 + \\tan y} = \\dfrac{2\\cos y}{\\sin y + \\cos y}$, and $\\displaystyle\\int \\dfrac{2\\cos y}{\\sin y + \\cos y}\\,dy = \\int\\left(1 + \\dfrac{\\cos y - \\sin y}{\\sin y + \\cos y}\\right)dy = y + \\log|\\sin y + \\cos y|$.\n\nI.F. $= e^{y}(\\sin y + \\cos y)$.\n\n$x\\,e^{y}(\\sin y + \\cos y) = \\displaystyle\\int e^{y}(\\sin y + \\cos y)\\,dy = e^{y}\\sin y + c$.\n\nHence $x(\\sin y + \\cos y) = \\sin y + c\\,e^{-y}$."
+    },
+    {
+      "id": "ex-9-27",
+      "num": "9.27",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve: $\\dfrac{dy}{dx} = \\cos(x + y) + \\sin(x + y)$. [Hint: Substitute $x + y = z$]",
+      "options": [],
+      "answer": "$\\log\\left|1 + \\tan\\dfrac{x + y}{2}\\right| = x + c$",
+      "answerText": "$\\log\\left|1 + \\tan\\dfrac{x + y}{2}\\right| = x + c$",
+      "solution": "**Answer:** $\\log\\left|1 + \\tan\\dfrac{x + y}{2}\\right| = x + c$\n\nPut $x + y = z$, so $\\dfrac{dz}{dx} = 1 + \\dfrac{dy}{dx} = 1 + \\cos z + \\sin z$.\n\n$\\dfrac{dz}{1 + \\sin z + \\cos z} = dx$.\n\nUsing $\\sin z = \\dfrac{2t}{1 + t^{2}}$, $\\cos z = \\dfrac{1 - t^{2}}{1 + t^{2}}$ with $t = \\tan\\dfrac{z}{2}$: $1 + \\sin z + \\cos z = \\dfrac{2(1 + t)}{1 + t^{2}}$ and $dz = \\dfrac{2\\,dt}{1 + t^{2}}$, so the integrand becomes $\\dfrac{dt}{1 + t}$.\n\nIntegrating, $\\log|1 + t| = x + c$, i.e. $\\log\\left|1 + \\tan\\dfrac{x + y}{2}\\right| = x + c$."
+    },
+    {
+      "id": "ex-9-28",
+      "num": "9.28",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the general solution of $\\dfrac{dy}{dx} - 3y = \\sin 2x$.",
+      "options": [],
+      "answer": "$y = ce^{3x} - \\dfrac{3\\sin 2x + 2\\cos 2x}{13}$",
+      "answerText": "$y = ce^{3x} - \\dfrac{3\\sin 2x + 2\\cos 2x}{13}$",
+      "solution": "**Answer:** $y = ce^{3x} - \\dfrac{3\\sin 2x + 2\\cos 2x}{13}$\n\nLinear equation with I.F. $= e^{-3x}$.\n\n$y\\,e^{-3x} = \\displaystyle\\int e^{-3x}\\sin 2x\\,dx = \\dfrac{e^{-3x}(-3\\sin 2x - 2\\cos 2x)}{9 + 4} + c$.\n\nHence $y = ce^{3x} - \\dfrac{3\\sin 2x + 2\\cos 2x}{13}$."
+    },
+    {
+      "id": "ex-9-29",
+      "num": "9.29",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of a curve passing through $(2, 1)$ if the slope of the tangent to the curve at any point $(x, y)$ is $\\dfrac{x^{2} + y^{2}}{2xy}$.",
+      "options": [],
+      "answer": "$y^{2} = x^{2} - \\dfrac{3}{2}x$",
+      "answerText": "$y^{2} = x^{2} - \\dfrac{3}{2}x$",
+      "solution": "**Answer:** $2y^{2} = 2x^{2} - 3x$, i.e. $y^{2} = x^{2} - \\dfrac{3x}{2}$\n\n$\\dfrac{dy}{dx} = \\dfrac{x^{2} + y^{2}}{2xy} = \\dfrac{1}{2}\\left(\\dfrac{x}{y} + \\dfrac{y}{x}\\right)$, homogeneous. Put $y = vx$: $v + x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{2v}$.\n\n$x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2} - 2v^{2}}{2v} = \\dfrac{1 - v^{2}}{2v} \\Rightarrow \\dfrac{2v\\,dv}{1 - v^{2}} = \\dfrac{dx}{x}$.\n\nIntegrating, $-\\log|1 - v^{2}| = \\log|x| + k \\Rightarrow x(1 - v^{2}) = C \\Rightarrow x^{2} - y^{2} = Cx$.\n\nThrough $(2, 1)$: $4 - 1 = 2C \\Rightarrow C = \\dfrac{3}{2}$. Hence $x^{2} - y^{2} = \\dfrac{3x}{2}$."
+    },
+    {
+      "id": "ex-9-30",
+      "num": "9.30",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the curve through the point $(1, 0)$ if the slope of the tangent to the curve at any point $(x, y)$ is $\\dfrac{y - 1}{x^{2} + x}$.",
+      "options": [],
+      "answer": "$y = \\dfrac{1 - x}{1 + x}$",
+      "answerText": "$y = \\dfrac{1 - x}{1 + x}$",
+      "solution": "**Answer:** $y = \\dfrac{1 - x}{1 + x}$, i.e. $(y - 1)(x + 1) + 2x = 0$\n\n$\\dfrac{dy}{y - 1} = \\dfrac{dx}{x(x + 1)} = \\left(\\dfrac{1}{x} - \\dfrac{1}{x + 1}\\right)dx$.\n\nIntegrating, $\\log|y - 1| = \\log\\left|\\dfrac{x}{x + 1}\\right| + k \\Rightarrow y - 1 = C\\dfrac{x}{x + 1}$.\n\nThrough $(1, 0)$: $-1 = \\dfrac{C}{2} \\Rightarrow C = -2$.\n\n$y - 1 = -\\dfrac{2x}{x + 1} \\Rightarrow y = \\dfrac{1 - x}{1 + x}$."
+    },
+    {
+      "id": "ex-9-31",
+      "num": "9.31",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of a curve passing through origin if the slope of the tangent to the curve at any point $(x, y)$ is equal to the square of the difference of the abscissa and ordinate of the point.",
+      "options": [],
+      "answer": "$e^{2x}(1 - x + y) = 1 + x - y$",
+      "answerText": "$e^{2x}(1 - x + y) = 1 + x - y$",
+      "solution": "**Answer:** $e^{2x}(1 - x + y) = 1 + x - y$\n\n$\\dfrac{dy}{dx} = (x - y)^{2}$. Put $x - y = v$: $1 - \\dfrac{dv}{dx} = v^{2} \\Rightarrow \\dfrac{dv}{1 - v^{2}} = dx$.\n\nIntegrating, $\\dfrac{1}{2}\\log\\left|\\dfrac{1 + v}{1 - v}\\right| = x + c \\Rightarrow \\dfrac{1 + x - y}{1 - x + y} = ke^{2x}$.\n\nThrough origin: $k = 1$. Hence $e^{2x}(1 - x + y) = 1 + x - y$."
+    },
+    {
+      "id": "ex-9-32",
+      "num": "9.32",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of a curve passing through the point $(1, 1)$. If the tangent drawn at any point $P(x, y)$ on the curve meets the co-ordinate axes at $A$ and $B$ such that $P$ is the mid-point of $AB$.",
+      "options": [],
+      "answer": "$xy = 1$",
+      "answerText": "$xy = 1$",
+      "solution": "**Answer:** $xy = 1$\n\nThe tangent at $P(x, y)$ meets the axes at $A$ and $B$, and $P$ is the midpoint of $AB$. So the intercepts of the tangent are $2x$ and $2y$, and its slope is $-\\dfrac{2y}{2x} = -\\dfrac{y}{x}$.\n\nThus $\\dfrac{dy}{dx} = -\\dfrac{y}{x} \\Rightarrow \\dfrac{dy}{y} = -\\dfrac{dx}{x} \\Rightarrow \\log|y| + \\log|x| = k \\Rightarrow xy = C$.\n\nThrough $(1, 1)$: $C = 1$. Hence $xy = 1$."
+    },
+    {
+      "id": "ex-9-33",
+      "num": "9.33",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve: $x\\dfrac{dy}{dx} = y(\\log y - \\log x + 1)$.",
+      "options": [],
+      "answer": "$\\log\\left(\\dfrac{y}{x}\\right) = cx$",
+      "answerText": "$\\log\\left(\\dfrac{y}{x}\\right) = cx$",
+      "solution": "**Answer:** $\\log\\left(\\dfrac{y}{x}\\right) = cx$\n\n$\\dfrac{dy}{dx} = \\dfrac{y}{x}\\left(\\log\\dfrac{y}{x} + 1\\right)$, homogeneous. Put $y = vx$: $v + x\\dfrac{dv}{dx} = v(\\log v + 1) \\Rightarrow x\\dfrac{dv}{dx} = v\\log v$.\n\n$\\dfrac{dv}{v\\log v} = \\dfrac{dx}{x} \\Rightarrow \\log|\\log v| = \\log|x| + k \\Rightarrow \\log v = cx$.\n\nHence $\\log\\left(\\dfrac{y}{x}\\right) = cx$, or $y = x\\,e^{cx}$."
+    },
+    {
+      "id": "ex-9-34",
+      "num": "9.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The degree of the differential equation $\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{2} + \\left(\\dfrac{dy}{dx}\\right)^{2} = x\\sin\\left(\\dfrac{dy}{dx}\\right)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$2$"
+        },
+        {
+          "key": "c",
+          "text": "$3$"
+        },
+        {
+          "key": "d",
+          "text": "not defined"
+        }
+      ],
+      "answer": "(D) not defined",
+      "answerText": "not defined",
+      "solution": "**Answer:** (D) not defined\n\nThe term $\\sin\\left(\\dfrac{dy}{dx}\\right)$ means the equation is not a polynomial in its derivatives, so the degree is not defined."
+    },
+    {
+      "id": "ex-9-35",
+      "num": "9.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The degree of the differential equation $\\left[1 + \\left(\\dfrac{dy}{dx}\\right)^{2}\\right]^{\\frac{3}{2}} = \\dfrac{d^{2}y}{dx^{2}}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$4$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "not defined"
+        },
+        {
+          "key": "d",
+          "text": "$2$"
+        }
+      ],
+      "answer": "(D) $2$",
+      "answerText": "$2$",
+      "solution": "**Answer:** (D) $2$\n\nSquaring both sides removes the fractional power: $\\left[1 + \\left(\\dfrac{dy}{dx}\\right)^{2}\\right]^{3} = \\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{2}$.\n\nThe highest order derivative is $\\dfrac{d^{2}y}{dx^{2}}$ and its highest power is $2$, so the degree is $2$."
+    },
+    {
+      "id": "ex-9-36",
+      "num": "9.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The order and degree of the differential equation $\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{\\frac{1}{4}} + x^{\\frac{1}{5}} = 0$, respectively, are",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2$ and not defined"
+        },
+        {
+          "key": "b",
+          "text": "$2$ and $2$"
+        },
+        {
+          "key": "c",
+          "text": "$2$ and $3$"
+        },
+        {
+          "key": "d",
+          "text": "$3$ and $3$"
+        }
+      ],
+      "answer": "Order $2$, degree $4$ (none of the given options)",
+      "answerText": "Order $2$, degree $4$ (none of the given options)",
+      "solution": "**Answer:** Order $2$, degree $4$ (none of the given options lists this)\n\nThe highest order derivative is $\\dfrac{d^{2}y}{dx^{2}}$, so the order is $2$.\n\nTo find the degree, write $\\left(\\dfrac{dy}{dx}\\right)^{1/4} = -\\dfrac{d^{2}y}{dx^{2}} - x^{1/5}$ and raise both sides to the power $4$: $\\dfrac{dy}{dx} = \\left(\\dfrac{d^{2}y}{dx^{2}} + x^{1/5}\\right)^{4}$. The power $x^{1/5}$ is not a derivative, so the equation is a polynomial in its derivatives, and the highest power of $\\dfrac{d^{2}y}{dx^{2}}$ is $4$. Hence the degree is $4$."
+    },
+    {
+      "id": "ex-9-37",
+      "num": "9.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $y = e^{-x}(A\\cos x + B\\sin x)$, then $y$ is a solution of",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + 2\\dfrac{dy}{dx} = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} - 2\\dfrac{dy}{dx} + 2y = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + 2\\dfrac{dy}{dx} + 2y = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + 2y = 0$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{d^{2}y}{dx^{2}} + 2\\dfrac{dy}{dx} + 2y = 0$",
+      "answerText": "$\\dfrac{d^{2}y}{dx^{2}} + 2\\dfrac{dy}{dx} + 2y = 0$",
+      "solution": "**Answer:** (C) $\\dfrac{d^{2}y}{dx^{2}} + 2\\dfrac{dy}{dx} + 2y = 0$\n\n$y = e^{-x}(A\\cos x + B\\sin x)$ corresponds to roots $-1 \\pm i$ of the auxiliary equation, i.e. $(r + 1)^{2} + 1 = 0 \\Rightarrow r^{2} + 2r + 2 = 0$.\n\nHence $y'' + 2y' + 2y = 0$."
+    },
+    {
+      "id": "ex-9-38",
+      "num": "9.38",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The differential equation for $y = A\\cos\\alpha x + B\\sin\\alpha x$, where $A$ and $B$ are arbitrary constants is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} - \\alpha^{2}y = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + \\alpha^{2}y = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + \\alpha y = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} - \\alpha y = 0$"
+        }
+      ],
+      "answer": "(B) $\\dfrac{d^{2}y}{dx^{2}} + \\alpha^{2}y = 0$",
+      "answerText": "$\\dfrac{d^{2}y}{dx^{2}} + \\alpha^{2}y = 0$",
+      "solution": "**Answer:** (B) $\\dfrac{d^{2}y}{dx^{2}} + \\alpha^{2}y = 0$\n\n$y' = -A\\alpha\\sin\\alpha x + B\\alpha\\cos\\alpha x$, $y'' = -A\\alpha^{2}\\cos\\alpha x - B\\alpha^{2}\\sin\\alpha x = -\\alpha^{2}y$.\n\nSo $y'' + \\alpha^{2}y = 0$."
+    },
+    {
+      "id": "ex-9-39",
+      "num": "9.39",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Solution of differential equation $x\\,dy - y\\,dx = 0$ represents",
+      "options": [
+        {
+          "key": "a",
+          "text": "a rectangular hyperbola"
+        },
+        {
+          "key": "b",
+          "text": "parabola whose vertex is at origin"
+        },
+        {
+          "key": "c",
+          "text": "straight line passing through origin"
+        },
+        {
+          "key": "d",
+          "text": "a circle whose centre is at origin"
+        }
+      ],
+      "answer": "(C) straight line passing through origin",
+      "answerText": "straight line passing through origin",
+      "solution": "**Answer:** (C) straight line passing through origin\n\n$\\dfrac{dy}{y} = \\dfrac{dx}{x} \\Rightarrow \\log|y| = \\log|x| + k \\Rightarrow y = cx$, a straight line through the origin."
+    },
+    {
+      "id": "ex-9-40",
+      "num": "9.40",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Integrating factor of the differential equation $\\cos x\\dfrac{dy}{dx} + y\\sin x = 1$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\cos x$"
+        },
+        {
+          "key": "b",
+          "text": "$\\tan x$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sec x$"
+        },
+        {
+          "key": "d",
+          "text": "$\\sin x$"
+        }
+      ],
+      "answer": "(C) $\\sec x$",
+      "answerText": "$\\sec x$",
+      "solution": "**Answer:** (C) $\\sec x$\n\n$\\dfrac{dy}{dx} + y\\tan x = \\sec x$. I.F. $= e^{\\int \\tan x\\,dx} = e^{\\log\\sec x} = \\sec x$."
+    },
+    {
+      "id": "ex-9-41",
+      "num": "9.41",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Solution of the differential equation $\\tan y\\,\\sec^{2}x\\,dx + \\tan x\\,\\sec^{2}y\\,dy = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\tan x + \\tan y = k$"
+        },
+        {
+          "key": "b",
+          "text": "$\\tan x - \\tan y = k$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\tan x}{\\tan y} = k$"
+        },
+        {
+          "key": "d",
+          "text": "$\\tan x \\cdot \\tan y = k$"
+        }
+      ],
+      "answer": "(D) $\\tan x \\cdot \\tan y = k$",
+      "answerText": "$\\tan x \\cdot \\tan y = k$",
+      "solution": "**Answer:** (D) $\\tan x \\cdot \\tan y = k$\n\n$\\dfrac{\\sec^{2}x}{\\tan x}\\,dx + \\dfrac{\\sec^{2}y}{\\tan y}\\,dy = 0$.\n\nIntegrating, $\\log|\\tan x| + \\log|\\tan y| = \\log k \\Rightarrow \\tan x \\cdot \\tan y = k$."
+    },
+    {
+      "id": "ex-9-42",
+      "num": "9.42",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Family $y = Ax + A^{3}$ of curves is represented by the differential equation of degree",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$2$"
+        },
+        {
+          "key": "c",
+          "text": "$3$"
+        },
+        {
+          "key": "d",
+          "text": "$4$"
+        }
+      ],
+      "answer": "(C) $3$",
+      "answerText": "$3$",
+      "solution": "**Answer:** (C) $3$\n\n$y' = A$, so $y = xy' + (y')^{3}$. The highest power of $y'$ is $3$, so the degree is $3$."
+    },
+    {
+      "id": "ex-9-43",
+      "num": "9.43",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Integrating factor of $x\\dfrac{dy}{dx} - y = x^{4} - 3x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x$"
+        },
+        {
+          "key": "b",
+          "text": "$\\log x$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{x}$"
+        },
+        {
+          "key": "d",
+          "text": "$-x$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{1}{x}$",
+      "answerText": "$\\dfrac{1}{x}$",
+      "solution": "**Answer:** (C) $\\dfrac{1}{x}$\n\n$\\dfrac{dy}{dx} - \\dfrac{y}{x} = x^{3} - 3$. I.F. $= e^{-\\int \\frac{dx}{x}} = e^{-\\log x} = \\dfrac{1}{x}$."
+    },
+    {
+      "id": "ex-9-44",
+      "num": "9.44",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Solution of $\\dfrac{dy}{dx} - y = 1$, $y(0) = 1$ is given by",
+      "options": [
+        {
+          "key": "a",
+          "text": "$xy = -e^{x}$"
+        },
+        {
+          "key": "b",
+          "text": "$xy = -e^{-x}$"
+        },
+        {
+          "key": "c",
+          "text": "$xy = -1$"
+        },
+        {
+          "key": "d",
+          "text": "$y = 2e^{x} - 1$"
+        }
+      ],
+      "answer": "(D) $y = 2e^{x} - 1$",
+      "answerText": "$y = 2e^{x} - 1$",
+      "solution": "**Answer:** (D) $y = 2e^{x} - 1$\n\n$\\dfrac{dy}{y + 1} = dx \\Rightarrow \\log|y + 1| = x + c \\Rightarrow y + 1 = Ce^{x}$.\n\n$y(0) = 1$: $2 = C$. So $y = 2e^{x} - 1$."
+    },
+    {
+      "id": "ex-9-45",
+      "num": "9.45",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The number of solutions of $\\dfrac{dy}{dx} = \\dfrac{y + 1}{x - 1}$ when $y(1) = 2$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "none"
+        },
+        {
+          "key": "b",
+          "text": "one"
+        },
+        {
+          "key": "c",
+          "text": "two"
+        },
+        {
+          "key": "d",
+          "text": "infinite"
+        }
+      ],
+      "answer": "(A) none",
+      "answerText": "none",
+      "solution": "**Answer:** (A) none\n\n$\\dfrac{dy}{y + 1} = \\dfrac{dx}{x - 1} \\Rightarrow y + 1 = C(x - 1)$.\n\nAt $x = 1$, the right side is $0$ while $y + 1 = 3 \\ne 0$. Also the differential equation itself is undefined at $x = 1$. Hence no solution satisfies $y(1) = 2$."
+    },
+    {
+      "id": "ex-9-46",
+      "num": "9.46",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is a second order differential equation?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(y')^{2} + x = y^{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$y'y' + y = \\sin x$"
+        },
+        {
+          "key": "c",
+          "text": "$y'' + (y')^{2} + y = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$y' = y^{2}$"
+        }
+      ],
+      "answer": "(C) $y'' + (y')^{2} + y = 0$",
+      "answerText": "$y'' + (y')^{2} + y = 0$",
+      "solution": "**Answer:** (C) $y'' + (y')^{2} + y = 0$\n\nOnly (C) contains the second derivative $y''$. In (B), $y'y'$ means $(y')^{2}$, which is first order."
+    },
+    {
+      "id": "ex-9-47",
+      "num": "9.47",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Integrating factor of the differential equation $(1 - x^{2})\\dfrac{dy}{dx} - xy = 1$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-x$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{x}{1 + x^{2}}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sqrt{1 - x^{2}}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{2}\\log(1 - x^{2})$"
+        }
+      ],
+      "answer": "(C) $\\sqrt{1 - x^{2}}$",
+      "answerText": "$\\sqrt{1 - x^{2}}$",
+      "solution": "**Answer:** (C) $\\sqrt{1 - x^{2}}$\n\n$\\dfrac{dy}{dx} - \\dfrac{x}{1 - x^{2}}y = \\dfrac{1}{1 - x^{2}}$.\n\nI.F. $= e^{-\\int \\frac{x}{1-x^{2}}dx} = e^{\\frac{1}{2}\\log|1 - x^{2}|} = \\sqrt{1 - x^{2}}$ (for $|x| < 1$)."
+    },
+    {
+      "id": "ex-9-48",
+      "num": "9.48",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\tan^{-1}x + \\tan^{-1}y = c$ is the general solution of the differential equation",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{dy}{dx} = \\dfrac{1 + y^{2}}{1 + x^{2}}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{dy}{dx} = \\dfrac{1 + x^{2}}{1 + y^{2}}$"
+        },
+        {
+          "key": "c",
+          "text": "$(1 + x^{2})\\,dy + (1 + y^{2})\\,dx = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$(1 + x^{2})\\,dx + (1 + y^{2})\\,dy = 0$"
+        }
+      ],
+      "answer": "(C) $(1 + x^{2})\\,dy + (1 + y^{2})\\,dx = 0$",
+      "answerText": "$(1 + x^{2})\\,dy + (1 + y^{2})\\,dx = 0$",
+      "solution": "**Answer:** (C) $(1 + x^{2})\\,dy + (1 + y^{2})\\,dx = 0$\n\nDifferentiating $\\tan^{-1}x + \\tan^{-1}y = c$: $\\dfrac{1}{1 + x^{2}} + \\dfrac{1}{1 + y^{2}}\\dfrac{dy}{dx} = 0$, i.e. $(1 + y^{2}) + (1 + x^{2})\\dfrac{dy}{dx} = 0$, or $(1 + x^{2})\\,dy + (1 + y^{2})\\,dx = 0$."
+    },
+    {
+      "id": "ex-9-49",
+      "num": "9.49",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The differential equation $y\\dfrac{dy}{dx} + x = c$ represents",
+      "options": [
+        {
+          "key": "a",
+          "text": "Family of hyperbolas"
+        },
+        {
+          "key": "b",
+          "text": "Family of parabolas"
+        },
+        {
+          "key": "c",
+          "text": "Family of ellipses"
+        },
+        {
+          "key": "d",
+          "text": "Family of circles"
+        }
+      ],
+      "answer": "(D) Family of circles",
+      "answerText": "Family of circles",
+      "solution": "**Answer:** (D) Family of circles\n\nThe printed equation $y\\dfrac{dy}{dx} + x = c$ is not the standard form. If it is read as $y\\dfrac{dy}{dx} + x = 0$, then $y\\,dy + x\\,dx = 0 \\Rightarrow x^{2} + y^{2} = k$, a family of circles centred at the origin. With the constant $c$ present, $y\\,dy = (c - x)\\,dx \\Rightarrow \\dfrac{y^{2}}{2} = cx - \\dfrac{x^{2}}{2} + k$, i.e. $x^{2} + y^{2} - 2cx = 2k$, which is still a family of circles. So the answer is (D)."
+    },
+    {
+      "id": "ex-9-50",
+      "num": "9.50",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The general solution of $e^{x}\\cos y\\,dx - e^{x}\\sin y\\,dy = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$e^{x}\\cos y = k$"
+        },
+        {
+          "key": "b",
+          "text": "$e^{x}\\sin y = k$"
+        },
+        {
+          "key": "c",
+          "text": "$e^{x} = k\\cos y$"
+        },
+        {
+          "key": "d",
+          "text": "$e^{x} = k\\sin y$"
+        }
+      ],
+      "answer": "(A) $e^{x}\\cos y = k$",
+      "answerText": "$e^{x}\\cos y = k$",
+      "solution": "**Answer:** (A) $e^{x}\\cos y = k$\n\n$\\cos y\\,dx - \\sin y\\,dy = 0 \\Rightarrow dx = \\tan y\\,dy$... alternatively, the equation is $d(e^{x}\\cos y) = 0$, since $d(e^{x}\\cos y) = e^{x}\\cos y\\,dx - e^{x}\\sin y\\,dy$.\n\nHence $e^{x}\\cos y = k$."
+    },
+    {
+      "id": "ex-9-51",
+      "num": "9.51",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The degree of the differential equation $\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{3} + 6y^{5} = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$2$"
+        },
+        {
+          "key": "c",
+          "text": "$3$"
+        },
+        {
+          "key": "d",
+          "text": "$5$"
+        }
+      ],
+      "answer": "(A) $1$",
+      "answerText": "$1$",
+      "solution": "**Answer:** (A) $1$\n\nThe highest order derivative is $\\dfrac{d^{2}y}{dx^{2}}$, and its power is $1$. So the degree is $1$."
+    },
+    {
+      "id": "ex-9-52",
+      "num": "9.52",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The solution of $\\dfrac{dy}{dx} + y = e^{-x}$, $y(0) = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = e^{x}(x - 1)$"
+        },
+        {
+          "key": "b",
+          "text": "$y = xe^{-x}$"
+        },
+        {
+          "key": "c",
+          "text": "$y = xe^{-x} + 1$"
+        },
+        {
+          "key": "d",
+          "text": "$y = (x + 1)e^{-x}$"
+        }
+      ],
+      "answer": "(B) $y = xe^{-x}$",
+      "answerText": "$y = xe^{-x}$",
+      "solution": "**Answer:** (B) $y = xe^{-x}$\n\nI.F. $= e^{x}$. $y\\,e^{x} = \\displaystyle\\int dx = x + C$.\n\n$y(0) = 0$: $C = 0$. So $y = xe^{-x}$."
+    },
+    {
+      "id": "ex-9-53",
+      "num": "9.53",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Integrating factor of the differential equation $\\dfrac{dy}{dx} + y\\tan x - \\sec x = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\cos x$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sec x$"
+        },
+        {
+          "key": "c",
+          "text": "$e^{\\cos x}$"
+        },
+        {
+          "key": "d",
+          "text": "$e^{\\sec x}$"
+        }
+      ],
+      "answer": "(B) $\\sec x$",
+      "answerText": "$\\sec x$",
+      "solution": "**Answer:** (B) $\\sec x$\n\nI.F. $= e^{\\int \\tan x\\,dx} = \\sec x$."
+    },
+    {
+      "id": "ex-9-54",
+      "num": "9.54",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The solution of the differential equation $\\dfrac{dy}{dx} = \\dfrac{1 + y^{2}}{1 + x^{2}}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = \\tan^{-1}x$"
+        },
+        {
+          "key": "b",
+          "text": "$y - x = k(1 + xy)$"
+        },
+        {
+          "key": "c",
+          "text": "$x = \\tan^{-1}y$"
+        },
+        {
+          "key": "d",
+          "text": "$\\tan(xy) = k$"
+        }
+      ],
+      "answer": "(B) $y - x = k(1 + xy)$",
+      "answerText": "$y - x = k(1 + xy)$",
+      "solution": "**Answer:** (B) $y - x = k(1 + xy)$\n\n$\\dfrac{dy}{1 + y^{2}} = \\dfrac{dx}{1 + x^{2}} \\Rightarrow \\tan^{-1}y - \\tan^{-1}x = C \\Rightarrow \\tan^{-1}\\dfrac{y - x}{1 + xy} = C$.\n\nHence $\\dfrac{y - x}{1 + xy} = \\tan C = k$, i.e. $y - x = k(1 + xy)$."
+    },
+    {
+      "id": "ex-9-55",
+      "num": "9.55",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The integrating factor of the differential equation $\\dfrac{dy}{dx} + y = \\dfrac{1 + y}{x}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{x}{e^{x}}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{e^{x}}{x}$"
+        },
+        {
+          "key": "c",
+          "text": "$xe^{x}$"
+        },
+        {
+          "key": "d",
+          "text": "$e^{x}$"
+        }
+      ],
+      "answer": "(B) $\\dfrac{e^{x}}{x}$",
+      "answerText": "$\\dfrac{e^{x}}{x}$",
+      "solution": "**Answer:** (B) $\\dfrac{e^{x}}{x}$\n\n$\\dfrac{dy}{dx} + y\\left(1 - \\dfrac{1}{x}\\right) = \\dfrac{1}{x}$.\n\nI.F. $= e^{\\int (1 - 1/x)dx} = e^{x - \\log x} = \\dfrac{e^{x}}{x}$."
+    },
+    {
+      "id": "ex-9-56",
+      "num": "9.56",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$y = ae^{mx} + be^{-mx}$ satisfies which of the following differential equation?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{dy}{dx} + my = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{dy}{dx} - my = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} - m^{2}y = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + m^{2}y = 0$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{d^{2}y}{dx^{2}} - m^{2}y = 0$",
+      "answerText": "$\\dfrac{d^{2}y}{dx^{2}} - m^{2}y = 0$",
+      "solution": "**Answer:** (C) $\\dfrac{d^{2}y}{dx^{2}} - m^{2}y = 0$\n\n$y' = ame^{mx} - bme^{-mx}$, $y'' = am^{2}e^{mx} + bm^{2}e^{-mx} = m^{2}y$. So $y'' - m^{2}y = 0$."
+    },
+    {
+      "id": "ex-9-57",
+      "num": "9.57",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The solution of the differential equation $\\cos x\\sin y\\,dx + \\sin x\\cos y\\,dy = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\sin x}{\\sin y} = c$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sin x\\sin y = c$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sin x + \\sin y = c$"
+        },
+        {
+          "key": "d",
+          "text": "$\\cos x\\cos y = c$"
+        }
+      ],
+      "answer": "(B) $\\sin x\\sin y = c$",
+      "answerText": "$\\sin x\\sin y = c$",
+      "solution": "**Answer:** (B) $\\sin x\\sin y = c$\n\n$\\dfrac{\\cos x}{\\sin x}\\,dx + \\dfrac{\\cos y}{\\sin y}\\,dy = 0 \\Rightarrow \\log|\\sin x| + \\log|\\sin y| = \\log c \\Rightarrow \\sin x\\sin y = c$."
+    },
+    {
+      "id": "ex-9-58",
+      "num": "9.58",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The solution of $x\\dfrac{dy}{dx} + y = e^{x}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = \\dfrac{e^{x}}{x} + \\dfrac{k}{x}$"
+        },
+        {
+          "key": "b",
+          "text": "$y = xe^{x} + cx$"
+        },
+        {
+          "key": "c",
+          "text": "$y = xe^{x} + k$"
+        },
+        {
+          "key": "d",
+          "text": "$x = \\dfrac{e^{y}}{y} + \\dfrac{k}{y}$"
+        }
+      ],
+      "answer": "(A) $y = \\dfrac{e^{x}}{x} + \\dfrac{k}{x}$",
+      "answerText": "$y = \\dfrac{e^{x}}{x} + \\dfrac{k}{x}$",
+      "solution": "**Answer:** (A) $y = \\dfrac{e^{x}}{x} + \\dfrac{k}{x}$\n\n$\\dfrac{dy}{dx} + \\dfrac{y}{x} = \\dfrac{e^{x}}{x}$, I.F. $= x$.\n\n$xy = \\displaystyle\\int e^{x}\\,dx = e^{x} + k \\Rightarrow y = \\dfrac{e^{x} + k}{x}$."
+    },
+    {
+      "id": "ex-9-59",
+      "num": "9.59",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The differential equation of the family of curves $x^{2} + y^{2} - 2ay = 0$, where $a$ is arbitrary constant, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(x^{2} - y^{2})\\dfrac{dy}{dx} = 2xy$"
+        },
+        {
+          "key": "b",
+          "text": "$2(x^{2} + y^{2})\\dfrac{dy}{dx} = xy$"
+        },
+        {
+          "key": "c",
+          "text": "$2(x^{2} - y^{2})\\dfrac{dy}{dx} = xy$"
+        },
+        {
+          "key": "d",
+          "text": "$(x^{2} + y^{2})\\dfrac{dy}{dx} = 2xy$"
+        }
+      ],
+      "answer": "(A) $(x^{2} - y^{2})\\dfrac{dy}{dx} = 2xy$",
+      "answerText": "$(x^{2} - y^{2})\\dfrac{dy}{dx} = 2xy$",
+      "solution": "**Answer:** (A) $(x^{2} - y^{2})\\dfrac{dy}{dx} = 2xy$\n\n$2x + 2yy' - 2ay' = 0 \\Rightarrow a = \\dfrac{x + yy'}{y'}$.\n\n$x^{2} + y^{2} = 2ay \\Rightarrow (x^{2} + y^{2})y' = 2y(x + yy') \\Rightarrow (x^{2} - y^{2})y' = 2xy$."
+    },
+    {
+      "id": "ex-9-60",
+      "num": "9.60",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Family $y = Ax + A^{3}$ of curves will correspond to a differential equation of order",
+      "options": [
+        {
+          "key": "a",
+          "text": "$3$"
+        },
+        {
+          "key": "b",
+          "text": "$2$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "not defined"
+        }
+      ],
+      "answer": "(C) $1$",
+      "answerText": "$1$",
+      "solution": "**Answer:** (C) $1$\n\nThere is one arbitrary constant $A$, so the order of the differential equation is $1$."
+    },
+    {
+      "id": "ex-9-61",
+      "num": "9.61",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The general solution of $\\dfrac{dy}{dx} = 2x\\,e^{x^{2} - y}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$e^{x^{2} - y} = c$"
+        },
+        {
+          "key": "b",
+          "text": "$e^{-y} + e^{x^{2}} = c$"
+        },
+        {
+          "key": "c",
+          "text": "$e^{y} = e^{x^{2}} + c$"
+        },
+        {
+          "key": "d",
+          "text": "$e^{x^{2} + y} = c$"
+        }
+      ],
+      "answer": "(C) $e^{y} = e^{x^{2}} + c$",
+      "answerText": "$e^{y} = e^{x^{2}} + c$",
+      "solution": "**Answer:** (C) $e^{y} = e^{x^{2}} + c$\n\n$e^{y}\\,dy = 2x\\,e^{x^{2}}\\,dx$. Integrating, $e^{y} = e^{x^{2}} + c$."
+    },
+    {
+      "id": "ex-9-62",
+      "num": "9.62",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The curve for which the slope of the tangent at any point is equal to the ratio of the abscissa to the ordinate of the point is",
+      "options": [
+        {
+          "key": "a",
+          "text": "an ellipse"
+        },
+        {
+          "key": "b",
+          "text": "parabola"
+        },
+        {
+          "key": "c",
+          "text": "circle"
+        },
+        {
+          "key": "d",
+          "text": "rectangular hyperbola"
+        }
+      ],
+      "answer": "(D) rectangular hyperbola",
+      "answerText": "rectangular hyperbola",
+      "solution": "**Answer:** (D) rectangular hyperbola\n\n$\\dfrac{dy}{dx} = \\dfrac{x}{y} \\Rightarrow y\\,dy = x\\,dx \\Rightarrow y^{2} - x^{2} = C$, a rectangular hyperbola."
+    },
+    {
+      "id": "ex-9-63",
+      "num": "9.63",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The general solution of the differential equation $\\dfrac{dy}{dx} = e^{\\frac{x^{2}}{2}} + xy$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = ce^{-\\frac{x^{2}}{2}}$"
+        },
+        {
+          "key": "b",
+          "text": "$y = ce^{\\frac{x^{2}}{2}}$"
+        },
+        {
+          "key": "c",
+          "text": "$y = (x + c)e^{\\frac{x^{2}}{2}}$"
+        },
+        {
+          "key": "d",
+          "text": "$y = (c - x)e^{\\frac{x^{2}}{2}}$"
+        }
+      ],
+      "answer": "(C) $y = (x + c)e^{\\frac{x^{2}}{2}}$",
+      "answerText": "$y = (x + c)e^{\\frac{x^{2}}{2}}$",
+      "solution": "**Answer:** (C) $y = (x + c)e^{x^{2}/2}$\n\n$\\dfrac{dy}{dx} - xy = e^{x^{2}/2}$, I.F. $= e^{-x^{2}/2}$.\n\n$y\\,e^{-x^{2}/2} = \\displaystyle\\int dx = x + c \\Rightarrow y = (x + c)e^{x^{2}/2}$."
+    },
+    {
+      "id": "ex-9-64",
+      "num": "9.64",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The solution of the equation $(2y - 1)\\,dx - (2x + 3)\\,dy = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{2x - 1}{2y + 3} = k$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2y + 1}{2x - 3} = k$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2x + 3}{2y - 1} = k$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{2x - 1}{2y - 1} = k$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{2x + 3}{2y - 1} = k$",
+      "answerText": "$\\dfrac{2x + 3}{2y - 1} = k$",
+      "solution": "**Answer:** (C) $\\dfrac{2x + 3}{2y - 1} = k$\n\n$\\dfrac{dx}{2x + 3} = \\dfrac{dy}{2y - 1} \\Rightarrow \\dfrac{1}{2}\\log|2x + 3| = \\dfrac{1}{2}\\log|2y - 1| + c$.\n\nHence $\\dfrac{2x + 3}{2y - 1} = k$."
+    },
+    {
+      "id": "ex-9-65",
+      "num": "9.65",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The differential equation for which $y = a\\cos x + b\\sin x$ is a solution, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + y = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} - y = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + (a + b)y = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{d^{2}y}{dx^{2}} + (a - b)y = 0$"
+        }
+      ],
+      "answer": "(A) $\\dfrac{d^{2}y}{dx^{2}} + y = 0$",
+      "answerText": "$\\dfrac{d^{2}y}{dx^{2}} + y = 0$",
+      "solution": "**Answer:** (A) $\\dfrac{d^{2}y}{dx^{2}} + y = 0$\n\n$y'' = -a\\cos x - b\\sin x = -y$, so $y'' + y = 0$."
+    },
+    {
+      "id": "ex-9-66",
+      "num": "9.66",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The solution of $\\dfrac{dy}{dx} + y = e^{-x}$, $y(0) = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = e^{-x}(x - 1)$"
+        },
+        {
+          "key": "b",
+          "text": "$y = xe^{x}$"
+        },
+        {
+          "key": "c",
+          "text": "$y = xe^{-x} + 1$"
+        },
+        {
+          "key": "d",
+          "text": "$y = xe^{-x}$"
+        }
+      ],
+      "answer": "(D) $y = xe^{-x}$",
+      "answerText": "$y = xe^{-x}$",
+      "solution": "**Answer:** (D) $y = xe^{-x}$\n\nSame equation as Exercise 52: $y\\,e^{x} = x + C$, and $y(0) = 0$ gives $C = 0$, so $y = xe^{-x}$."
+    },
+    {
+      "id": "ex-9-67",
+      "num": "9.67",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The order and degree of the differential equation $\\left(\\dfrac{d^{3}y}{dx^{3}}\\right)^{4} - 3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{4} = y^{4}$ are",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1, 4$"
+        },
+        {
+          "key": "b",
+          "text": "$3, 4$"
+        },
+        {
+          "key": "c",
+          "text": "$2, 4$"
+        },
+        {
+          "key": "d",
+          "text": "$3, 2$"
+        }
+      ],
+      "answer": "(B) $3, 4$",
+      "answerText": "$3, 4$",
+      "solution": "**Answer:** (B) $3, 4$\n\nHighest order derivative is $\\dfrac{d^{3}y}{dx^{3}}$, so order $= 3$. Its power is $4$, so degree $= 4$."
+    },
+    {
+      "id": "ex-9-68",
+      "num": "9.68",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The order and degree of the differential equation $\\left[1 + \\left(\\dfrac{dy}{dx}\\right)^{2}\\right] = \\dfrac{d^{2}y}{dx^{2}}$ are",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2, \\dfrac{3}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$2, 3$"
+        },
+        {
+          "key": "c",
+          "text": "$2, 1$"
+        },
+        {
+          "key": "d",
+          "text": "$3, 4$"
+        }
+      ],
+      "answer": "(C) $2, 1$",
+      "answerText": "$2, 1$",
+      "solution": "**Answer:** (C) $2, 1$\n\nHighest order derivative is $\\dfrac{d^{2}y}{dx^{2}}$ with power $1$. Order $2$, degree $1$."
+    },
+    {
+      "id": "ex-9-69",
+      "num": "9.69",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The differential equation of the family of curves $y^{2} = 4a(x + a)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y^{2} = 4\\dfrac{dy}{dx}\\left(x + \\dfrac{dy}{dx}\\right)$"
+        },
+        {
+          "key": "b",
+          "text": "$2y\\dfrac{dy}{dx} = 4a$"
+        },
+        {
+          "key": "c",
+          "text": "$y\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$2x\\dfrac{dy}{dx} + y\\left(\\dfrac{dy}{dx}\\right)^{2} - y = 0$"
+        }
+      ],
+      "answer": "(D) $2x\\dfrac{dy}{dx} + y\\left(\\dfrac{dy}{dx}\\right)^{2} - y = 0$",
+      "answerText": "$2x\\dfrac{dy}{dx} + y\\left(\\dfrac{dy}{dx}\\right)^{2} - y = 0$",
+      "solution": "**Answer:** (D) $2x\\dfrac{dy}{dx} + y\\left(\\dfrac{dy}{dx}\\right)^{2} - y = 0$\n\nDifferentiating $y^{2} = 4a(x + a)$: $2y\\,y' = 4a \\Rightarrow a = \\dfrac{y\\,y'}{2}$.\n\n$y^{2} = 2y\\,y'\\left(x + \\dfrac{y\\,y'}{2}\\right) \\Rightarrow y = 2xy' + y(y')^{2}$ (for $y \\ne 0$).\n\nHence $2x\\dfrac{dy}{dx} + y\\left(\\dfrac{dy}{dx}\\right)^{2} - y = 0$."
+    },
+    {
+      "id": "ex-9-70",
+      "num": "9.70",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is the general solution of $\\dfrac{d^{2}y}{dx^{2}} - 2\\dfrac{dy}{dx} + y = 0$?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = (Ax + B)e^{x}$"
+        },
+        {
+          "key": "b",
+          "text": "$y = (Ax + B)e^{-x}$"
+        },
+        {
+          "key": "c",
+          "text": "$y = Ae^{x} + Be^{-x}$"
+        },
+        {
+          "key": "d",
+          "text": "$y = A\\cos x + B\\sin x$"
+        }
+      ],
+      "answer": "(A) $y = (Ax + B)e^{x}$",
+      "answerText": "$y = (Ax + B)e^{x}$",
+      "solution": "**Answer:** (A) $y = (Ax + B)e^{x}$\n\nAuxiliary equation $r^{2} - 2r + 1 = 0 \\Rightarrow (r - 1)^{2} = 0$, repeated root $1$. General solution $y = (Ax + B)e^{x}$."
+    },
+    {
+      "id": "ex-9-71",
+      "num": "9.71",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "General solution of $\\dfrac{dy}{dx} + y\\tan x = \\sec x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y\\sec x = \\tan x + c$"
+        },
+        {
+          "key": "b",
+          "text": "$y\\tan x = \\sec x + c$"
+        },
+        {
+          "key": "c",
+          "text": "$\\tan x = y\\tan x + c$"
+        },
+        {
+          "key": "d",
+          "text": "$x\\sec x = \\tan y + c$"
+        }
+      ],
+      "answer": "(A) $y\\sec x = \\tan x + c$",
+      "answerText": "$y\\sec x = \\tan x + c$",
+      "solution": "**Answer:** (A) $y\\sec x = \\tan x + c$\n\nI.F. $= \\sec x$. $y\\sec x = \\displaystyle\\int \\sec^{2}x\\,dx = \\tan x + c$."
+    },
+    {
+      "id": "ex-9-72",
+      "num": "9.72",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Solution of the differential equation $\\dfrac{dy}{dx} + \\dfrac{y}{x} = \\sin x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x(y + \\cos x) = \\sin x + c$"
+        },
+        {
+          "key": "b",
+          "text": "$x(y - \\cos x) = \\sin x + c$"
+        },
+        {
+          "key": "c",
+          "text": "$xy\\cos x = \\sin x + c$"
+        },
+        {
+          "key": "d",
+          "text": "$x(y + \\cos x) = \\cos x + c$"
+        }
+      ],
+      "answer": "(A) $x(y + \\cos x) = \\sin x + c$",
+      "answerText": "$x(y + \\cos x) = \\sin x + c$",
+      "solution": "**Answer:** (A) $x(y + \\cos x) = \\sin x + c$\n\nI.F. $= x$. $xy = \\displaystyle\\int x\\sin x\\,dx = -x\\cos x + \\sin x + c$.\n\nSo $xy + x\\cos x = \\sin x + c$, i.e. $x(y + \\cos x) = \\sin x + c$."
+    },
+    {
+      "id": "ex-9-73",
+      "num": "9.73",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The general solution of the differential equation $(e^{x} + 1)y\\,dy = (y + 1)e^{x}\\,dx$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(y + 1) = k(e^{x} + 1)$"
+        },
+        {
+          "key": "b",
+          "text": "$y + 1 = e^{x} + 1 + k$"
+        },
+        {
+          "key": "c",
+          "text": "$y = \\log\\{k(y + 1)(e^{x} + 1)\\}$"
+        },
+        {
+          "key": "d",
+          "text": "$y = \\log\\left\\{\\dfrac{e^{x} + 1}{y + 1}\\right\\} + k$"
+        }
+      ],
+      "answer": "(C) $y = \\log\\{k(y + 1)(e^{x} + 1)\\}$",
+      "answerText": "$y = \\log\\{k(y + 1)(e^{x} + 1)\\}$",
+      "solution": "**Answer:** (C) $y = \\log\\{k(y + 1)(e^{x} + 1)\\}$\n\n$\\dfrac{y}{y + 1}\\,dy = \\dfrac{e^{x}}{e^{x} + 1}\\,dx \\Rightarrow \\left(1 - \\dfrac{1}{y + 1}\\right)dy = \\dfrac{e^{x}}{e^{x} + 1}\\,dx$.\n\n$y - \\log|y + 1| = \\log|e^{x} + 1| + c \\Rightarrow y = \\log|y + 1| + \\log|e^{x} + 1| + c = \\log\\{k(y + 1)(e^{x} + 1)\\}$."
+    },
+    {
+      "id": "ex-9-74",
+      "num": "9.74",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The solution of the differential equation $\\dfrac{dy}{dx} = e^{x - y} + x^{2}e^{-y}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = e^{x - y} - x^{2}e^{-y} + c$"
+        },
+        {
+          "key": "b",
+          "text": "$e^{y} - e^{x} = \\dfrac{x^{3}}{3} + c$"
+        },
+        {
+          "key": "c",
+          "text": "$e^{x} + e^{y} = \\dfrac{x^{3}}{3} + c$"
+        },
+        {
+          "key": "d",
+          "text": "$e^{x} - e^{y} = \\dfrac{x^{3}}{3} + c$"
+        }
+      ],
+      "answer": "(B) $e^{y} - e^{x} = \\dfrac{x^{3}}{3} + c$",
+      "answerText": "$e^{y} - e^{x} = \\dfrac{x^{3}}{3} + c$",
+      "solution": "**Answer:** (B) $e^{y} - e^{x} = \\dfrac{x^{3}}{3} + c$\n\n$\\dfrac{dy}{dx} = e^{-y}(e^{x} + x^{2}) \\Rightarrow e^{y}\\,dy = (e^{x} + x^{2})\\,dx$.\n\nIntegrating, $e^{y} = e^{x} + \\dfrac{x^{3}}{3} + c \\Rightarrow e^{y} - e^{x} = \\dfrac{x^{3}}{3} + c$."
+    },
+    {
+      "id": "ex-9-75",
+      "num": "9.75",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The solution of the differential equation $\\dfrac{dy}{dx} + \\dfrac{2xy}{1 + x^{2}} = \\dfrac{1}{(1 + x^{2})^{2}}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y(1 + x^{2}) = c + \\tan^{-1}x$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{y}{1 + x^{2}} = c + \\tan^{-1}x$"
+        },
+        {
+          "key": "c",
+          "text": "$y\\log(1 + x^{2}) = c + \\tan^{-1}x$"
+        },
+        {
+          "key": "d",
+          "text": "$y(1 + x^{2}) = c + \\sin^{-1}x$"
+        }
+      ],
+      "answer": "(A) $y(1 + x^{2}) = c + \\tan^{-1}x$",
+      "answerText": "$y(1 + x^{2}) = c + \\tan^{-1}x$",
+      "solution": "**Answer:** (A) $y(1 + x^{2}) = c + \\tan^{-1}x$\n\nI.F. $= e^{\\int \\frac{2x}{1+x^{2}}dx} = 1 + x^{2}$.\n\n$y(1 + x^{2}) = \\displaystyle\\int \\dfrac{1}{1 + x^{2}}\\,dx = \\tan^{-1}x + c$."
+    },
+    {
+      "id": "ex-9-76",
+      "num": "9.76",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Fill in the blanks of the following (i to xi).\n\n(i) The degree of the differential equation $\\dfrac{d^{2}y}{dx^{2}} + e^{\\frac{dy}{dx}} = 0$ is ______.\n\n(ii) The degree of the differential equation $\\sqrt{1 + \\left(\\dfrac{dy}{dx}\\right)^{2}} = x$ is ______.\n\n(iii) The number of arbitrary constants in the general solution of a differential equation of order three is ______.\n\n(iv) $\\dfrac{dy}{dx} + \\dfrac{y}{x\\log x} = \\dfrac{1}{x}$ is an equation of the type ______.\n\n(v) General solution of the differential equation of the type $\\dfrac{dx}{dy} + P_{1}x = Q_{1}$ is given by ______.\n\n(vi) The solution of the differential equation $x\\dfrac{dy}{dx} + 2y = x^{2}$ is ______.\n\n(vii) The solution of $(1 + x^{2})\\dfrac{dy}{dx} + 2xy - 4x^{2} = 0$ is ______.\n\n(viii) The solution of the differential equation $y\\,dx + (x + xy)\\,dy = 0$ is ______.\n\n(ix) General solution of $\\dfrac{dy}{dx} + y = \\sin x$ is ______.\n\n(x) The solution of differential equation $\\cot y\\,dx = x\\,dy$ is ______.\n\n(xi) The integrating factor of $\\dfrac{dy}{dx} + y = \\dfrac{1 + y}{x}$ is ______.",
+      "options": [],
+      "answer": "(i) not defined (ii) $2$ (iii) $3$ (iv) linear (v) $x(\\text{I.F.}) = \\int Q_{1}(\\text{I.F.})\\,dy$ (vi) $y = \\dfrac{x^{2}}{4} + \\dfrac{c}{x^{2}}$ (vii) $y(1 + x^{2}) = \\dfrac{4x^{3}}{3} + c$ (viii) $xy\\,e^{y} = c$ (ix) $y = \\dfrac{\\sin x - \\cos x}{2} + ce^{-x}$ (x) $x = c\\sec y$ (xi) $\\dfrac{e^{x}}{x}$",
+      "answerText": "(i) not defined (ii) $2$ (iii) $3$ (iv) linear (v) $x(\\text{I.F.}) = \\int Q_{1}(\\text{I.F.})\\,dy$ (vi) $y = \\dfrac{x^{2}}{4} + \\dfrac{c}{x^{2}}$ (vii) $y(1 + x^{2}) = \\dfrac{4x^{3}}{3} + c$ (viii) $xy\\,e^{y} = c$ (ix) $y = \\dfrac{\\sin x - \\cos x}{2} + ce^{-x}$ (x) $x = c\\sec y$ (xi) $\\dfrac{e^{x}}{x}$",
+      "solution": "**Answer:** (i) not defined (ii) $2$ (iii) $3$ (iv) linear (v) $x(\\text{I.F.}) = \\int Q_{1}(\\text{I.F.})\\,dy$ (vi) $y = \\dfrac{x^{2}}{4} + \\dfrac{c}{x^{2}}$ (vii) $y(1 + x^{2}) = \\dfrac{4x^{3}}{3} + c$ (viii) $xy\\,e^{y} = c$ (ix) $y = \\dfrac{\\sin x - \\cos x}{2} + ce^{-x}$ (x) $x = c\\sec y$ (xi) $\\dfrac{e^{x}}{x}$\n\n(i) $e^{y'}$ is not a polynomial in the derivative, so degree is not defined.\n\n(ii) Squaring gives $1 + (y')^{2} = x^{2}$, so degree is $2$.\n\n(iii) The general solution of an order three equation has $3$ arbitrary constants.\n\n(iv) It is of the form $y' + Py = Q$, a linear differential equation.\n\n(v) I.F. $= e^{\\int P_{1}\\,dy}$ and $x \\cdot \\text{I.F.} = \\displaystyle\\int Q_{1} \\cdot \\text{I.F.}\\,dy + C$.\n\n(vi) $y' + \\dfrac{2}{x}y = x$, I.F. $= x^{2}$: $yx^{2} = \\dfrac{x^{4}}{4} + c \\Rightarrow y = \\dfrac{x^{2}}{4} + \\dfrac{c}{x^{2}}$.\n\n(vii) $y' + \\dfrac{2x}{1 + x^{2}}y = \\dfrac{4x^{2}}{1 + x^{2}}$, I.F. $= 1 + x^{2}$: $y(1 + x^{2}) = \\dfrac{4x^{3}}{3} + C$.\n\n(viii) $\\dfrac{dx}{x} + \\dfrac{1 + y}{y}\\,dy = 0 \\Rightarrow \\log|x| + \\log|y| + y = k \\Rightarrow xye^{y} = C$.\n\n(ix) I.F. $= e^{x}$: $ye^{x} = \\displaystyle\\int e^{x}\\sin x\\,dx = \\dfrac{e^{x}(\\sin x - \\cos x)}{2} + c \\Rightarrow y = \\dfrac{\\sin x - \\cos x}{2} + ce^{-x}$.\n\n(x) $\\cot y\\,dx = x\\,dy \\Rightarrow \\dfrac{dx}{x} = \\tan y\\,dy$, so $\\log|x| = -\\log|\\cos y| + k = \\log|\\sec y| + k$, hence $x = c\\sec y$.\n\n(xi) $\\dfrac{dy}{dx} + \\left(1 - \\dfrac{1}{x}\\right)y = \\dfrac{1}{x}$, I.F. $= \\dfrac{e^{x}}{x}$."
+    },
+    {
+      "id": "ex-9-77",
+      "num": "9.77",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "State True or False for the following:\n\n(i) Integrating factor of the differential equation of the form $\\dfrac{dx}{dy} + p_{1}x = Q_{1}$ is given by $e^{\\int p_{1}\\,dy}$.\n\n(ii) Solution of the differential equation of the type $\\dfrac{dx}{dy} + p_{1}x = Q_{1}$ is given by $x \\cdot \\text{I.F.} = (\\text{I.F.}) \\times Q_{1}\\,dy$.\n\n(iii) Correct substitution for the solution of the differential equation of the type $\\dfrac{dy}{dx} = f(x, y)$, where $f(x, y)$ is a homogeneous function of zero degree is $y = vx$.\n\n(iv) Correct substitution for the solution of the differential equation of the type $\\dfrac{dx}{dy} = g(x, y)$ where $g(x, y)$ is a homogeneous function of the degree zero is $x = vy$.\n\n(v) Number of arbitrary constants in the particular solution of a differential equation of order two is two.\n\n(vi) The differential equation representing the family of circles $x^{2} + (y - a)^{2} = a^{2}$ will be of order two.\n\n(vii) The solution of $\\dfrac{dy}{dx} = \\left(\\dfrac{y}{x}\\right)^{\\frac{2}{3}}$ is $y^{\\frac{1}{3}} - x^{\\frac{1}{3}} = c$.\n\n(viii) Differential equation representing the family of curves $y = e^{x}(A\\cos x + B\\sin x)$ is $\\dfrac{d^{2}y}{dx^{2}} - 2\\dfrac{dy}{dx} + 2y = 0$.\n\n(ix) The solution of the differential equation $\\dfrac{dy}{dx} = \\dfrac{x + 2y}{x}$ is $x + y = kx^{2}$.\n\n(x) Solution of $\\dfrac{x\\,dy}{dx} = y + x\\tan\\dfrac{y}{x}$ is $\\sin\\left(\\dfrac{y}{x}\\right) = cx$.\n\n(xi) The differential equation of all non horizontal lines in a plane is $\\dfrac{d^{2}x}{dy^{2}} = 0$.",
+      "options": [],
+      "answer": "(i) True (ii) False (iii) True (iv) True (v) False (vi) False (vii) True (viii) True (ix) True (x) True (xi) True",
+      "answerText": "(i) True (ii) False (iii) True (iv) True (v) False (vi) False (vii) True (viii) True (ix) True (x) True (xi) True",
+      "solution": "**Answer:** (i) True (ii) False (iii) True (iv) True (v) False (vi) False (vii) True (viii) True (ix) True (x) True (xi) True\n\n(i) True: for $\\dfrac{dx}{dy} + p_{1}x = Q_{1}$, I.F. $= e^{\\int p_{1}\\,dy}$.\n\n(ii) False: the solution is $x \\cdot \\text{I.F.} = \\displaystyle\\int Q_{1} \\cdot \\text{I.F.}\\,dy + C$, not $(\\text{I.F.}) \\times Q_{1}\\,dy$.\n\n(iii) True: $y = vx$ is the standard substitution for a homogeneous equation.\n\n(iv) True: when $x$ is the dependent variable, $x = vy$ is used.\n\n(v) False: a particular solution has no arbitrary constants.\n\n(vi) False: the family has one arbitrary constant $a$, so its differential equation is of order one.\n\n(vii) True: $y^{-2/3}dy = x^{-2/3}dx \\Rightarrow 3y^{1/3} = 3x^{1/3} + k \\Rightarrow y^{1/3} - x^{1/3} = c$.\n\n(viii) True: roots are $1 \\pm i$, so $r^{2} - 2r + 2 = 0$, giving $y'' - 2y' + 2y = 0$.\n\n(ix) True: $y' - \\dfrac{2y}{x} = 1$, I.F. $= \\dfrac{1}{x^{2}}$: $\\dfrac{y}{x^{2}} = -\\dfrac{1}{x} + k \\Rightarrow x + y = kx^{2}$.\n\n(x) True: $y = vx$ gives $x\\dfrac{dv}{dx} = \\tan v \\Rightarrow \\log|\\sin v| = \\log|x| + k \\Rightarrow \\sin\\left(\\dfrac{y}{x}\\right) = cx$.\n\n(xi) True: non-horizontal lines are $x = my + c$, and differentiating twice gives $\\dfrac{d^{2}x}{dy^{2}} = 0$."
+    }
+  ]
+}

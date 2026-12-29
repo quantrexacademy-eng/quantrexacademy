@@ -1,0 +1,740 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch2-relations-and-functions",
+  "chapterTitle": "Relations and Functions",
+  "section": "exemplar",
+  "count": 42,
+  "questions": [
+    {
+      "id": "ex-2-1",
+      "num": "2.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let A = {–1, 2, 3} and B = {1, 3}. Determine (i) A × B (ii) B × A (iii) B × B (iv) A × A",
+      "options": [],
+      "answer": "(i) $\\{(-1,1),(-1,3),(2,1),(2,3),(3,1),(3,3)\\}$ (ii) $\\{(1,-1),(1,2),(1,3),(3,-1),(3,2),(3,3)\\}$ (iii) $\\{(1,1),(1,3),(3,1),(3,3)\\}$ (iv) $\\{(-1,-1),(-1,2),(-1,3),(2,-1),(2,2),(2,3),(3,-1),(3,2),(3,3)\\}$",
+      "answerText": "(i) $\\{(-1,1),(-1,3),(2,1),(2,3),(3,1),(3,3)\\}$ (ii) $\\{(1,-1),(1,2),(1,3),(3,-1),(3,2),(3,3)\\}$ (iii) $\\{(1,1),(1,3),(3,1),(3,3)\\}$ (iv) $\\{(-1,-1),(-1,2),(-1,3),(2,-1),(2,2),(2,3),(3,-1),(3,2),(3,3)\\}$",
+      "solution": "- (i) $A \\times B = \\{(-1,1),(-1,3),(2,1),(2,3),(3,1),(3,3)\\}$\n- (ii) $B \\times A = \\{(1,-1),(1,2),(1,3),(3,-1),(3,2),(3,3)\\}$\n- (iii) $B \\times B = \\{(1,1),(1,3),(3,1),(3,3)\\}$\n- (iv) $A \\times A = \\{(-1,-1),(-1,2),(-1,3),(2,-1),(2,2),(2,3),(3,-1),(3,2),(3,3)\\}$"
+    },
+    {
+      "id": "ex-2-2",
+      "num": "2.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If P = {x: x < 3, x ∈ N}, Q = {x: x ≤ 2, x ∈ W}. Find (P ∪ Q) × (P ∩ Q), where W is the set of whole numbers.",
+      "options": [],
+      "answer": "$\\{(0,1), (0,2), (1,1), (1,2), (2,1), (2,2)\\}$",
+      "answerText": "$\\{(0,1), (0,2), (1,1), (1,2), (2,1), (2,2)\\}$",
+      "solution": "$P = \\{1, 2\\}$ and $Q = \\{0, 1, 2\\}$, so $P \\cup Q = \\{0, 1, 2\\}$ and $P \\cap Q = \\{1, 2\\}$.\n\nHence $(P \\cup Q) \\times (P \\cap Q) = \\{(0,1), (0,2), (1,1), (1,2), (2,1), (2,2)\\}$."
+    },
+    {
+      "id": "ex-2-3",
+      "num": "2.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If A = {x: x ∈ W, x < 2} B = {x: x ∈ N, 1 < x < 5} C = {3, 5} find (i) A × (B ∩ C) (ii) A × (B ∪ C)",
+      "options": [],
+      "answer": "(i) $\\{(0,3), (1,3)\\}$ (ii) $\\{(0,2),(0,3),(0,4),(0,5),(1,2),(1,3),(1,4),(1,5)\\}$",
+      "answerText": "(i) $\\{(0,3), (1,3)\\}$ (ii) $\\{(0,2),(0,3),(0,4),(0,5),(1,2),(1,3),(1,4),(1,5)\\}$",
+      "solution": "Here $A = \\{0, 1\\}$, $B = \\{2, 3, 4\\}$, $C = \\{3, 5\\}$.\n\n- (i) $B \\cap C = \\{3\\} \\implies A \\times (B \\cap C) = \\{(0, 3), (1, 3)\\}$.\n- (ii) $B \\cup C = \\{2, 3, 4, 5\\} \\implies A \\times (B \\cup C) = \\{(0,2),(0,3),(0,4),(0,5),(1,2),(1,3),(1,4),(1,5)\\}$."
+    },
+    {
+      "id": "ex-2-4",
+      "num": "2.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In each of the following cases, find $a$ and $b$: (i) $(2a + b, a - b) = (8, 3)$ (ii) $\\left(\\dfrac{a}{4},\\ a - 2b\\right) = (0,\\ 6 + b)$.",
+      "options": [],
+      "answer": "(i) $a = \\dfrac{11}{3},\\ b = \\dfrac{2}{3}$ (ii) $a = 0,\\ b = -2$",
+      "answerText": "(i) $a = \\dfrac{11}{3},\\ b = \\dfrac{2}{3}$ (ii) $a = 0,\\ b = -2$",
+      "solution": "- (i) $2a + b = 8$ and $a - b = 3$. Adding: $3a = 11 \\implies a = \\dfrac{11}{3}$, and $b = a - 3 = \\dfrac{2}{3}$.\n- (ii) $\\dfrac{a}{4} = 0 \\implies a = 0$; then $0 - 2b = 6 + b \\implies 3b = -6 \\implies b = -2$."
+    },
+    {
+      "id": "ex-2-5",
+      "num": "2.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given $A = \\{1, 2, 3, 4, 5\\}$, $S = \\{(x, y) : x \\in A,\\ y \\in A\\}$. Find the ordered pairs which satisfy: (i) $x + y = 5$ (ii) $x + y < 5$ (iii) $x + y > 8$.",
+      "options": [],
+      "answer": "(i) $\\{(1,4),(2,3),(3,2),(4,1)\\}$ (ii) $\\{(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)\\}$ (iii) $\\{(4,5),(5,4),(5,5)\\}$",
+      "answerText": "(i) $\\{(1,4),(2,3),(3,2),(4,1)\\}$ (ii) $\\{(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)\\}$ (iii) $\\{(4,5),(5,4),(5,5)\\}$",
+      "solution": "- (i) $x + y = 5$: $\\{(1,4), (2,3), (3,2), (4,1)\\}$.\n- (ii) $x + y < 5$: $\\{(1,1), (1,2), (1,3), (2,1), (2,2), (3,1)\\}$.\n- (iii) $x + y > 8$: $\\{(4,5), (5,4), (5,5)\\}$."
+    },
+    {
+      "id": "ex-2-6",
+      "num": "2.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given $R = \\{(x, y) : x, y \\in W,\\ x^2 + y^2 = 25\\}$. Find the domain and range of $R$.",
+      "options": [],
+      "answer": "Domain $= \\{0, 3, 4, 5\\}$, Range $= \\{0, 3, 4, 5\\}$.",
+      "answerText": "Domain $= \\{0, 3, 4, 5\\}$, Range $= \\{0, 3, 4, 5\\}$.",
+      "solution": "Whole-number solutions of $x^2 + y^2 = 25$ are $(0, 5), (3, 4), (4, 3), (5, 0)$.\n\nHence Domain $= \\{0, 3, 4, 5\\}$ and Range $= \\{0, 3, 4, 5\\}$."
+    },
+    {
+      "id": "ex-2-7",
+      "num": "2.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If R1 = {(x, y) | y = 2x + 7, where x ∈ R and – 5 ≤ x ≤ 5} is a relation. Then find the domain and Range of R1.",
+      "options": [],
+      "answer": "Domain $= [-5, 5]$, Range $= [-3, 17]$.",
+      "answerText": "Domain $= [-5, 5]$, Range $= [-3, 17]$.",
+      "solution": "Domain $= [-5, 5]$. Since $-5 \\le x \\le 5 \\implies -10 \\le 2x \\le 10 \\implies -3 \\le 2x + 7 \\le 17$, Range $= [-3, 17]$."
+    },
+    {
+      "id": "ex-2-8",
+      "num": "2.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If R2 = {(x, y) | x and y are integers and x2 + y2 = 64} is a relation. Then find R2.",
+      "options": [],
+      "answer": "$R_2 = \\{(0, 8), (0, -8), (8, 0), (-8, 0)\\}$",
+      "answerText": "$R_2 = \\{(0, 8), (0, -8), (8, 0), (-8, 0)\\}$",
+      "solution": "The only integer solutions to $x^2 + y^2 = 64$ occur when one square is $64$ and the other is $0$: $(0, 8), (0, -8), (8, 0), (-8, 0)$."
+    },
+    {
+      "id": "ex-2-9",
+      "num": "2.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $R_3 = \\{(x, |x|) \\mid x \\text{ is a real number}\\}$ is a relation, find the domain and range of $R_3$.",
+      "options": [],
+      "answer": "Domain $= \\mathbb{R}$, Range $= [0, \\infty)$.",
+      "answerText": "Domain $= \\mathbb{R}$, Range $= [0, \\infty)$.",
+      "solution": "Every $x \\in \\mathbb{R}$ has image $|x| \\ge 0$, covering all non-negative reals. Hence Domain $= \\mathbb{R}$ and Range $= [0, \\infty)$."
+    },
+    {
+      "id": "ex-2-10",
+      "num": "2.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Is the given relation a function? Give reasons: (i) $h = \\{(4,6),(3,9),(-11,6),(3,11)\\}$ (ii) $f = \\{(x, x) \\mid x \\in \\mathbb{R}\\}$ (iii) $g = \\left\\{\\left(n, \\dfrac{1}{n}\\right) \\mid n \\text{ is a positive integer}\\right\\}$ (iv) $s = \\{(n, n^2) \\mid n \\text{ is a positive integer}\\}$ (v) $t = \\{(x, 3) \\mid x \\in \\mathbb{R}\\}$.",
+      "options": [],
+      "answer": "(i) Not a function (ii)–(v) Functions.",
+      "answerText": "(i) Not a function (ii)–(v) Functions.",
+      "solution": "- (i) Not a function — $3$ has two distinct images, $9$ and $11$.\n- (ii) Function — every real $x$ has a unique image $x$.\n- (iii) Function — every positive integer $n$ has a unique reciprocal $\\dfrac{1}{n}$.\n- (iv) Function — every positive integer $n$ has a unique square $n^2$.\n- (v) Function — every real $x$ maps to the unique value $3$ (constant function)."
+    },
+    {
+      "id": "ex-2-11",
+      "num": "2.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $f$ and $g$ are real functions defined by $f(x) = x^2 + 7$ and $g(x) = 3x + 5$, find: (a) $f(3) + g(-5)$ (b) $f\\left(\\dfrac{1}{2}\\right) \\times g(14)$ (c) $f(-2) + g(-1)$ (d) $f(t) - f(-2)$ (e) $\\dfrac{f(t) - f(5)}{t - 5}$ if $t \\ne 5$.",
+      "options": [],
+      "answer": "(a) $6$ (b) $\\dfrac{1363}{4}$ (c) $13$ (d) $t^2 - 4$ (e) $t + 5$",
+      "answerText": "(a) $6$ (b) $\\dfrac{1363}{4}$ (c) $13$ (d) $t^2 - 4$ (e) $t + 5$",
+      "solution": "- (a) $f(3) + g(-5) = (9 + 7) + (-15 + 5) = 16 - 10 = 6$.\n- (b) $f\\left(\\dfrac{1}{2}\\right) \\times g(14) = \\left(\\dfrac{1}{4} + 7\\right)(42 + 5) = \\dfrac{29}{4} \\times 47 = \\dfrac{1363}{4}$.\n- (c) $f(-2) + g(-1) = (4 + 7) + (-3 + 5) = 11 + 2 = 13$.\n- (d) $f(t) - f(-2) = (t^2 + 7) - 11 = t^2 - 4$.\n- (e) $\\dfrac{(t^2 + 7) - 32}{t - 5} = \\dfrac{t^2 - 25}{t - 5} = t + 5$."
+    },
+    {
+      "id": "ex-2-12",
+      "num": "2.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let f and g be real functions defined by f (x) = 2x + 1 and g (x) = 4x – 7. (a) For what real numbers x, f (x) = g (x)? (b) For what real numbers x, f (x) < g (x)?",
+      "options": [],
+      "answer": "(a) x = 4 (b) x > 4",
+      "answerText": "(a) x = 4 (b) x > 4",
+      "solution": "- (a) $2x + 1 = 4x - 7 \\implies 2x = 8 \\implies x = 4$.\n- (b) $2x + 1 < 4x - 7 \\implies 8 < 2x \\implies x > 4$."
+    },
+    {
+      "id": "ex-2-13",
+      "num": "2.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $f$ and $g$ are two real-valued functions defined as $f(x) = 2x + 1$, $g(x) = x^2 + 1$, find (i) $f + g$ (ii) $f - g$ (iii) $fg$ (iv) $\\dfrac{f}{g}$.",
+      "options": [],
+      "answer": "(i) $x^2 + 2x + 2$ (ii) $2x - x^2$ (iii) $2x^3 + x^2 + 2x + 1$ (iv) $\\dfrac{2x + 1}{x^2 + 1}$",
+      "answerText": "(i) $x^2 + 2x + 2$ (ii) $2x - x^2$ (iii) $2x^3 + x^2 + 2x + 1$ (iv) $\\dfrac{2x + 1}{x^2 + 1}$",
+      "solution": "- (i) $(f + g)(x) = x^2 + 2x + 2$\n- (ii) $(f - g)(x) = 2x - x^2$\n- (iii) $(fg)(x) = (2x + 1)(x^2 + 1) = 2x^3 + x^2 + 2x + 1$\n- (iv) $\\left(\\dfrac{f}{g}\\right)(x) = \\dfrac{2x + 1}{x^2 + 1}$ (defined for all $x \\in \\mathbb{R}$ since $x^2 + 1 > 0$)."
+    },
+    {
+      "id": "ex-2-14",
+      "num": "2.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Express the following functions as set of ordered pairs and determine their range. f: X → R, f (x) = x3 + 1, where X = {–1, 0, 3, 9, 7}",
+      "options": [],
+      "answer": "$f = \\{(-1, 0), (0, 1), (3, 28), (7, 344), (9, 730)\\}$; Range $= \\{0, 1, 28, 344, 730\\}$.",
+      "answerText": "$f = \\{(-1, 0), (0, 1), (3, 28), (7, 344), (9, 730)\\}$; Range $= \\{0, 1, 28, 344, 730\\}$.",
+      "solution": "Computing $x^3 + 1$ for $x \\in X$: $f(-1) = 0$, $f(0) = 1$, $f(3) = 28$, $f(7) = 344$, $f(9) = 730$.\n\nHence $f = \\{(-1,0), (0,1), (3,28), (7,344), (9,730)\\}$ and Range $= \\{0, 1, 28, 344, 730\\}$."
+    },
+    {
+      "id": "ex-2-15",
+      "num": "2.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the values of x for which the functions f (x) = 3x2 – 1 and g (x) = 3 + x are equal",
+      "options": [],
+      "answer": "$x = -1,\\ \\dfrac{4}{3}$",
+      "answerText": "$x = -1,\\ \\dfrac{4}{3}$",
+      "solution": "$3x^2 - 1 = 3 + x \\implies 3x^2 - x - 4 = 0 \\implies (3x - 4)(x + 1) = 0 \\implies x = -1,\\ \\dfrac{4}{3}$."
+    },
+    {
+      "id": "ex-2-16",
+      "num": "2.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Is g = {(1, 1), (2, 3), (3, 5), (4, 7)} a function? Justify. If this is described by the relation, g (x) = αx + β, then what values should be assigned to α and β?",
+      "options": [],
+      "answer": "Yes, α = 2, β = –1",
+      "answerText": "Yes, α = 2, β = –1",
+      "solution": "Each first coordinate $1, 2, 3, 4$ has a unique image, so $g$ is a function.\n\nFrom $g(1) = \\alpha + \\beta = 1$ and $g(2) = 2\\alpha + \\beta = 3$, subtracting gives $\\alpha = 2$ and $\\beta = -1$ (check: $g(3)=5, g(4)=7$)."
+    },
+    {
+      "id": "ex-2-17",
+      "num": "2.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the domain of each of the following functions: (i) $f(x) = \\dfrac{1}{1 - \\cos x}$ (ii) $f(x) = \\dfrac{1}{x + |x|}$ (iii) $f(x) = x|x|$ (iv) $f(x) = \\dfrac{x^3 - x + 3}{x^2 - 1}$ (v) $f(x) = \\dfrac{3x}{2x - 8}$.",
+      "options": [],
+      "answer": "(i) $\\mathbb{R} - \\{2n\\pi : n \\in \\mathbb{Z}\\}$ (ii) $(0, \\infty)$ (iii) $\\mathbb{R}$ (iv) $\\mathbb{R} - \\{-1, 1\\}$ (v) $\\mathbb{R} - \\{4\\}$",
+      "answerText": "(i) $\\mathbb{R} - \\{2n\\pi : n \\in \\mathbb{Z}\\}$ (ii) $(0, \\infty)$ (iii) $\\mathbb{R}$ (iv) $\\mathbb{R} - \\{-1, 1\\}$ (v) $\\mathbb{R} - \\{4\\}$",
+      "solution": "- (i) $1 - \\cos x \\ne 0 \\implies \\cos x \\ne 1 \\implies x \\ne 2n\\pi,\\ n \\in \\mathbb{Z}$. Domain $= \\mathbb{R} - \\{2n\\pi : n \\in \\mathbb{Z}\\}$.\n- (ii) For $x \\le 0$, $x + |x| = 0$; for $x > 0$, $x + |x| = 2x \\ne 0$. Domain $= (0, \\infty) = \\mathbb{R}^+$.\n- (iii) Defined for all real $x$. Domain $= \\mathbb{R}$.\n- (iv) $x^2 - 1 \\ne 0 \\implies x \\ne \\pm 1$. Domain $= \\mathbb{R} - \\{-1, 1\\}$.\n- (v) $2x - 8 \\ne 0 \\implies x \\ne 4$. Domain $= \\mathbb{R} - \\{4\\}$."
+    },
+    {
+      "id": "ex-2-18",
+      "num": "2.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the range of the following functions: (i) $f(x) = \\dfrac{3}{2 - x^2}$ (ii) $f(x) = 1 - |x - 2|$ (iii) $f(x) = |x - 3|$ (iv) $f(x) = 1 + 3\\cos 2x$.",
+      "options": [],
+      "answer": "(i) $(-\\infty, 0) \\cup \\left[\\dfrac{3}{2}, \\infty\\right)$ (ii) $(-\\infty, 1]$ (iii) $[0, \\infty)$ (iv) $[-2, 4]$",
+      "answerText": "(i) $(-\\infty, 0) \\cup \\left[\\dfrac{3}{2}, \\infty\\right)$ (ii) $(-\\infty, 1]$ (iii) $[0, \\infty)$ (iv) $[-2, 4]$",
+      "solution": "- (i) Since $x^2 \\ge 0$, $2 - x^2 \\le 2$. When $0 < 2 - x^2 \\le 2$, $f(x) \\ge \\dfrac{3}{2}$; when $2 - x^2 < 0$, $f(x) < 0$. Range $= (-\\infty, 0) \\cup \\left[\\dfrac{3}{2}, \\infty\\right)$.\n- (ii) $|x - 2| \\ge 0 \\implies 1 - |x - 2| \\le 1$. Range $= (-\\infty, 1]$.\n- (iii) $|x - 3| \\ge 0$, taking all non-negative values. Range $= [0, \\infty)$.\n- (iv) $-1 \\le \\cos 2x \\le 1 \\implies -3 \\le 3\\cos 2x \\le 3 \\implies -2 \\le 1 + 3\\cos 2x \\le 4$. Range $= [-2, 4]$."
+    },
+    {
+      "id": "ex-2-19",
+      "num": "2.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Redefine the function $f(x) = |x - 2| + |2 + x|,$ $-3 \\le x \\le 3$.",
+      "options": [],
+      "answer": "$f(x) = \\begin{cases} -2x, & -3 \\le x < -2 \\\\ 4, & -2 \\le x < 2 \\\\ 2x, & 2 \\le x \\le 3 \\end{cases}$",
+      "answerText": "$f(x) = \\begin{cases} -2x, & -3 \\le x < -2 \\\\ 4, & -2 \\le x < 2 \\\\ 2x, & 2 \\le x \\le 3 \\end{cases}$",
+      "solution": "The critical points are $x = -2$ and $x = 2$:\n\n- For $-3 \\le x < -2$: $f(x) = -(x - 2) - (x + 2) = -2x$.\n- For $-2 \\le x < 2$: $f(x) = -(x - 2) + (x + 2) = 4$.\n- For $2 \\le x \\le 3$: $f(x) = (x - 2) + (x + 2) = 2x$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTk4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE5OCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQaWVjZXdpc2UgZ3JhcGggb2YgfHgtMnwgKyB8Mit4fCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5HcmFwaCBvZiBmKHgpID0gfHggLSAyfCArIHwyICsgeHwgb24gWy0zLCAzXTwvdGV4dD4KICAgIDxsaW5lIHgxPSI1MCIgeTE9IjE3MCIgeDI9IjMzMCIgeTI9IjE3MCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPGxpbmUgeDE9IjE5MCIgeTE9IjM2IiB4Mj0iMTkwIiB5Mj0iMTg1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8cG9seWxpbmUgcG9pbnRzPSI4NSw1MCAxMjAsOTAgMjYwLDkwIDI5NSw1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPGNpcmNsZSBjeD0iODUiIGN5PSI1MCIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iNzciIHk9IjQ0IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMWUyOTNiIj4oLTMsNik8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIxMjAiIGN5PSI5MCIgcj0iMy41IiBmaWxsPSIjMGY3NjZlIi8+PHRleHQgeD0iMTAyIiB5PSIxMDUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMxZTI5M2IiPigtMiw0KTwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjI2MCIgY3k9IjkwIiByPSIzLjUiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIyNjQiIHk9IjEwNSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzFlMjkzYiI+KDIsNCk8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIyOTUiIGN5PSI1MCIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMjc3IiB5PSI0NCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzFlMjkzYiI+KDMsNik8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjgyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjNDMzOGNhIj5mKHgpID0gNCBvbiBbLTIsIDJdPC90ZXh0PgogIDwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-2-20",
+      "num": "2.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $f(x) = \\dfrac{x - 1}{x + 1}$, show that (i) $f\\left(\\dfrac{1}{x}\\right) = -f(x)$ (ii) $f\\left(-\\dfrac{1}{x}\\right) = \\dfrac{-1}{f(x)}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "- (i) $f\\left(\\dfrac{1}{x}\\right) = \\dfrac{\\frac{1}{x} - 1}{\\frac{1}{x} + 1} = \\dfrac{1 - x}{1 + x} = -\\dfrac{x - 1}{x + 1} = -f(x)$.\n- (ii) $f\\left(-\\dfrac{1}{x}\\right) = \\dfrac{-\\frac{1}{x} - 1}{-\\frac{1}{x} + 1} = \\dfrac{-(x + 1)}{x - 1} = \\dfrac{-1}{f(x)}$."
+    },
+    {
+      "id": "ex-2-21",
+      "num": "2.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $f(x) = \\sqrt{x}$ and $g(x) = x$ be two functions defined on $\\mathbb{R}^+ \\cup \\{0\\}$. Find (i) $(f + g)(x)$ (ii) $(f - g)(x)$ (iii) $(fg)(x)$ (iv) $\\left(\\dfrac{f}{g}\\right)(x)$.",
+      "options": [],
+      "answer": "(i) $\\sqrt{x} + x$ (ii) $\\sqrt{x} - x$ (iii) $x^{3/2}$ (iv) $\\dfrac{1}{\\sqrt{x}},\\ x > 0$",
+      "answerText": "(i) $\\sqrt{x} + x$ (ii) $\\sqrt{x} - x$ (iii) $x^{3/2}$ (iv) $\\dfrac{1}{\\sqrt{x}},\\ x > 0$",
+      "solution": "- (i) $(f + g)(x) = \\sqrt{x} + x$\n- (ii) $(f - g)(x) = \\sqrt{x} - x$\n- (iii) $(fg)(x) = \\sqrt{x} \\cdot x = x^{3/2}$\n- (iv) $\\left(\\dfrac{f}{g}\\right)(x) = \\dfrac{\\sqrt{x}}{x} = \\dfrac{1}{\\sqrt{x}}$ for $x > 0$."
+    },
+    {
+      "id": "ex-2-22",
+      "num": "2.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the domain and range of the function $f(x) = \\dfrac{1}{\\sqrt{x - 5}}$.",
+      "options": [],
+      "answer": "Domain $= (5, \\infty)$, Range $= (0, \\infty) = \\mathbb{R}^+$.",
+      "answerText": "Domain $= (5, \\infty)$, Range $= (0, \\infty) = \\mathbb{R}^+$.",
+      "solution": "For $f(x)$ to be real, $x - 5 > 0 \\implies x > 5$, so Domain $= (5, \\infty)$.\n\nSince $\\sqrt{x - 5}$ takes all values in $(0, \\infty)$, its reciprocal also takes all values in $(0, \\infty)$. Hence Range $= \\mathbb{R}^+$."
+    },
+    {
+      "id": "ex-2-23",
+      "num": "2.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $f(x) = y = \\dfrac{ax - b}{cx - a}$, prove that $f(y) = x$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$f(y) = \\dfrac{a\\left(\\dfrac{ax - b}{cx - a}\\right) - b}{c\\left(\\dfrac{ax - b}{cx - a}\\right) - a} = \\dfrac{a^2 x - ab - bcx + ab}{acx - bc - acx + a^2} = \\dfrac{(a^2 - bc)x}{a^2 - bc} = x$$"
+    },
+    {
+      "id": "ex-2-24",
+      "num": "2.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $n(A) = m$ and $n(B) = n$. Then the total number of non-empty relations that can be defined from $A$ to $B$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$m^n$"
+        },
+        {
+          "key": "b",
+          "text": "$n^m - 1$"
+        },
+        {
+          "key": "c",
+          "text": "$mn - 1$"
+        },
+        {
+          "key": "d",
+          "text": "$2^{mn} - 1$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$n(A \\times B) = mn$, so total relations $= 2^{mn}$. Excluding the empty relation $\\emptyset$ gives $2^{mn} - 1$. Option (d)."
+    },
+    {
+      "id": "ex-2-25",
+      "num": "2.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If [x]2 – 5 [x] + 6 = 0, where [. ] denote the greatest integer function, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "x ∈ [3, 4]"
+        },
+        {
+          "key": "b",
+          "text": "x ∈ (2, 3]"
+        },
+        {
+          "key": "c",
+          "text": "x ∈ [2, 3]"
+        },
+        {
+          "key": "d",
+          "text": "x ∈ [2, 4)"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$[x]^2 - 5[x] + 6 = ([x] - 2)([x] - 3) = 0 \\implies [x] = 2 \\text{ or } 3 \\implies x \\in [2, 3) \\cup [3, 4) = [2, 4)$. Option (d)."
+    },
+    {
+      "id": "ex-2-26",
+      "num": "2.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Range of $f(x) = \\dfrac{1}{1 - 2\\cos x}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\left[\\dfrac{1}{3}, 1\\right]$"
+        },
+        {
+          "key": "b",
+          "text": "$\\left[-1, \\dfrac{1}{3}\\right]$"
+        },
+        {
+          "key": "c",
+          "text": "$(-\\infty, -1] \\cup \\left[\\dfrac{1}{3}, \\infty\\right)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\left[-\\dfrac{1}{3}, 1\\right]$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "c",
+      "solution": "Since $-1 \\le \\cos x \\le 1$, we have $-1 \\le 1 - 2\\cos x \\le 3$ (with $1 - 2\\cos x \\ne 0$). Taking reciprocals:\n- For $-1 \\le 1 - 2\\cos x < 0$: $f(x) \\le -1$.\n- For $0 < 1 - 2\\cos x \\le 3$: $f(x) \\ge \\dfrac{1}{3}$.\n\nHence Range $= (-\\infty, -1] \\cup \\left[\\dfrac{1}{3}, \\infty\\right)$, option (c)."
+    },
+    {
+      "id": "ex-2-27",
+      "num": "2.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $f(x) = \\sqrt{1 + x^2}$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "f (xy) = f (x). f (y)"
+        },
+        {
+          "key": "b",
+          "text": "f (xy) ≥ f (x). f (y)"
+        },
+        {
+          "key": "c",
+          "text": "f (xy) ≤ f (x). f (y)"
+        },
+        {
+          "key": "d",
+          "text": "None of these [Hint: find f (xy) = 1+ x 2 y 2, f (x). f (y) = 1+ x 2 y 2 + x 2 + y 2 ]"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$f(xy) = \\sqrt{1 + x^2 y^2}$ while $f(x)f(y) = \\sqrt{(1 + x^2)(1 + y^2)} = \\sqrt{1 + x^2 y^2 + x^2 + y^2}$. Since $x^2 + y^2 \\ge 0$, $f(xy) \\le f(x)f(y)$. Option (c)."
+    },
+    {
+      "id": "ex-2-28",
+      "num": "2.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Domain of $\\sqrt{a^2 - x^2}$ ($a > 0$) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "(– a, a)"
+        },
+        {
+          "key": "b",
+          "text": "[– a, a]"
+        },
+        {
+          "key": "c",
+          "text": "[0, a]"
+        },
+        {
+          "key": "d",
+          "text": "(– a, 0]"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$a^2 - x^2 \\ge 0 \\implies x^2 \\le a^2 \\implies -a \\le x \\le a$, i.e., $[-a, a]$. Option (b)."
+    },
+    {
+      "id": "ex-2-29",
+      "num": "2.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If f (x) = ax + b, where a and b are integers, f (–1) = – 5 and f (3) = 3, then a and b are equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "a = – 3, b = –1"
+        },
+        {
+          "key": "b",
+          "text": "a = 2, b = – 3"
+        },
+        {
+          "key": "c",
+          "text": "a = 0, b = 2"
+        },
+        {
+          "key": "d",
+          "text": "a = 2, b = 3"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$f(-1) = -a + b = -5$ and $f(3) = 3a + b = 3$. Subtracting: $4a = 8 \\implies a = 2$, so $b = -3$. Option (b)."
+    },
+    {
+      "id": "ex-2-30",
+      "num": "2.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The domain of the function $f$ defined by $f(x) = \\sqrt{4 - x} + \\dfrac{1}{\\sqrt{x^2 - 1}}$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(-\\infty, -1) \\cup (1, 4]$"
+        },
+        {
+          "key": "b",
+          "text": "$(-\\infty, -1] \\cup (1, 4]$"
+        },
+        {
+          "key": "c",
+          "text": "$(-\\infty, -1) \\cup [1, 4]$"
+        },
+        {
+          "key": "d",
+          "text": "$(-\\infty, -1) \\cup [1, 4)$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "Requires $4 - x \\ge 0 \\implies x \\le 4$ and $x^2 - 1 > 0 \\implies x < -1$ or $x > 1$. Intersecting gives $(-\\infty, -1) \\cup (1, 4]$. Option (a)."
+    },
+    {
+      "id": "ex-2-31",
+      "num": "2.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The domain and range of the real function $f$ defined by $f(x) = \\dfrac{4 - x}{x - 4}$ is given by",
+      "options": [
+        {
+          "key": "a",
+          "text": "Domain = R, Range = {–1, 1}"
+        },
+        {
+          "key": "b",
+          "text": "Domain = R – {1}, Range = R"
+        },
+        {
+          "key": "c",
+          "text": "Domain = R – {4}, Range = {– 1}"
+        },
+        {
+          "key": "d",
+          "text": "Domain = R – {– 4}, Range = {–1, 1}"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Defined for $x \\ne 4$, and for all $x \\ne 4$, $f(x) = \\dfrac{-(x - 4)}{x - 4} = -1$. Thus Domain $= \\mathbb{R} - \\{4\\}$ and Range $= \\{-1\\}$. Option (c)."
+    },
+    {
+      "id": "ex-2-32",
+      "num": "2.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The domain and range of the real function $f$ defined by $f(x) = \\sqrt{x - 1}$ is given by",
+      "options": [
+        {
+          "key": "a",
+          "text": "Domain $= (1, \\infty)$, Range $= (0, \\infty)$"
+        },
+        {
+          "key": "b",
+          "text": "Domain $= [1, \\infty)$, Range $= (0, \\infty)$"
+        },
+        {
+          "key": "c",
+          "text": "Domain $= [1, \\infty)$, Range $= [0, \\infty)$"
+        },
+        {
+          "key": "d",
+          "text": "Domain $= (1, \\infty)$, Range $= [0, \\infty)$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$x - 1 \\ge 0 \\implies x \\ge 1$, so Domain $= [1, \\infty)$ and $\\sqrt{x - 1} \\ge 0$ gives Range $= [0, \\infty)$. Option (c)."
+    },
+    {
+      "id": "ex-2-33",
+      "num": "2.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The domain of the function $f$ given by $f(x) = \\dfrac{x^2 + 2x + 1}{x^2 - x - 6}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "R – {3, – 2}"
+        },
+        {
+          "key": "b",
+          "text": "R – {–3, 2}"
+        },
+        {
+          "key": "c",
+          "text": "R – [3, – 2]"
+        },
+        {
+          "key": "d",
+          "text": "R – (3, – 2)"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$x^2 - x - 6 = (x - 3)(x + 2) = 0 \\implies x = 3, -2$. Hence Domain $= \\mathbb{R} - \\{3, -2\\}$. Option (a)."
+    },
+    {
+      "id": "ex-2-34",
+      "num": "2.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The domain and range of the function $f$ given by $f(x) = 2 - |x - 5|$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "Domain = R+, Range = (– ∞, 1]"
+        },
+        {
+          "key": "b",
+          "text": "Domain = R, Range = (– ∞, 2]"
+        },
+        {
+          "key": "c",
+          "text": "Domain = R, Range = (– ∞, 2)"
+        },
+        {
+          "key": "d",
+          "text": "Domain = R+, Range = (– ∞, 2]"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "Defined for all $x \\in \\mathbb{R}$, and since $|x - 5| \\ge 0$, $f(x) = 2 - |x - 5| \\le 2$. Thus Domain $= \\mathbb{R}$, Range $= (-\\infty, 2]$. Option (b)."
+    },
+    {
+      "id": "ex-2-35",
+      "num": "2.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The domain for which the functions defined by $f(x) = 3x^2 - 1$ and $g(x) = 3 + x$ are equal is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\left\\{-1, \\dfrac{4}{3}\\right\\}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\left[-1, \\dfrac{4}{3}\\right]$"
+        },
+        {
+          "key": "c",
+          "text": "$\\left(-1, \\dfrac{4}{3}\\right)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\left[-1, \\dfrac{4}{3}\\right)$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$3x^2 - 1 = 3 + x \\implies 3x^2 - x - 4 = (3x - 4)(x + 1) = 0 \\implies x \\in \\left\\{-1, \\dfrac{4}{3}\\right\\}$. Option (a)."
+    },
+    {
+      "id": "ex-2-36",
+      "num": "2.36",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let f and g be two real functions given by f = {(0, 1), (2, 0), (3, – 4), (4, 2), (5, 1)} g = {(1, 0), (2, 2), (3, – 1), (4, 4), (5, 3)} then the domain of f. g is given by _________.",
+      "options": [],
+      "answer": "{2, 3, 4, 5}",
+      "answerText": "{2, 3, 4, 5}",
+      "solution": "The domain of $f \\cdot g$ is $\\text{dom}(f) \\cap \\text{dom}(g) = \\{0, 2, 3, 4, 5\\} \\cap \\{1, 2, 3, 4, 5\\} = \\{2, 3, 4, 5\\}$."
+    },
+    {
+      "id": "ex-2-37",
+      "num": "2.37",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let $f = \\{(2,4),(5,6),(8,-1),(10,-3)\\}$ and $g = \\{(2,5),(7,1),(8,4),(10,13),(11,5)\\}$. Match: (a) $f - g$, (b) $f + g$, (c) $f \\cdot g$, (d) $\\dfrac{f}{g}$ with (i) $\\left\\{\\left(2,\\frac{4}{5}\\right), \\left(8,-\\frac{1}{4}\\right), \\left(10,-\\frac{3}{13}\\right)\\right\\}$, (ii) $\\{(2,20),(8,-4),(10,-39)\\}$, (iii) $\\{(2,-1),(8,-5),(10,-16)\\}$, (iv) $\\{(2,9),(8,3),(10,10)\\}$.",
+      "options": [],
+      "answer": "(a) ↔ (iii) (b) ↔ (iv) (c) ↔ (ii) (d) ↔ (i)",
+      "answerText": "(a) ↔ (iii) (b) ↔ (iv) (c) ↔ (ii) (d) ↔ (i)",
+      "solution": "Common domain is $\\{2, 8, 10\\}$:\n- (a) $f - g = \\{(2, 4-5), (8, -1-4), (10, -3-13)\\} \\leftrightarrow$ (iii)\n- (b) $f + g = \\{(2, 9), (8, 3), (10, 10)\\} \\leftrightarrow$ (iv)\n- (c) $f \\cdot g = \\{(2, 20), (8, -4), (10, -39)\\} \\leftrightarrow$ (ii)\n- (d) $\\dfrac{f}{g} = \\left\\{\\left(2, \\dfrac{4}{5}\\right), \\left(8, -\\dfrac{1}{4}\\right), \\left(10, -\\dfrac{3}{13}\\right)\\right\\} \\leftrightarrow$ (i)"
+    },
+    {
+      "id": "ex-2-38",
+      "num": "2.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The ordered pair (5, 2) belongs to the relation R = {(x, y): y = x – 5, x, y ∈ Z}",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. For $x = 5$, $y = 5 - 5 = 0 \\ne 2$, so $(5, 2) \\notin R$."
+    },
+    {
+      "id": "ex-2-39",
+      "num": "2.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If P = {1, 2}, then P × P × P = {(1, 1, 1), (2, 2, 2), (1, 2, 2), (2, 1, 1)}",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. $P \\times P \\times P$ has $2^3 = 8$ ordered triplets, not $4$."
+    },
+    {
+      "id": "ex-2-40",
+      "num": "2.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A = \\{1, 2, 3\\}$, $B = \\{3, 4\\}$ and $C = \\{4, 5, 6\\}$, then $(A \\times B) \\cup (A \\times C) = \\{(1,3),(1,4),(1,5),(1,6),(2,3),(2,4),(2,5),(2,6),(3,3),(3,4),(3,5),(3,6)\\}$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. $(A \\times B) \\cup (A \\times C) = A \\times (B \\cup C) = \\{1, 2, 3\\} \\times \\{3, 4, 5, 6\\}$, which gives all $12$ listed pairs."
+    },
+    {
+      "id": "ex-2-41",
+      "num": "2.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $(x - 2, y + 5) = \\left(-2, \\dfrac{1}{3}\\right)$ are two equal ordered pairs, then $x = 4,\\ y = -\\dfrac{14}{3}$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. $x - 2 = -2 \\implies x = 0 \\ne 4$ (though $y + 5 = \\dfrac{1}{3} \\implies y = -\\dfrac{14}{3}$)."
+    },
+    {
+      "id": "ex-2-42",
+      "num": "2.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If A × B = {(a, x), (a, y), (b, x), (b, y)}, then A = {a, b}, B = {x, y}",
+      "options": [],
+      "answer": "True.",
+      "answerText": "True.",
+      "solution": "True. First elements give $A = \\{a, b\\}$ and second elements give $B = \\{x, y\\}$."
+    }
+  ]
+}

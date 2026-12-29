@@ -1,0 +1,107 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch11-thermodynamics",
+  "chapterTitle": "Thermodynamics",
+  "section": "exercise",
+  "count": 8,
+  "questions": [
+    {
+      "id": "tb-11-1",
+      "num": "11.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A geyser heats water flowing at the rate of 3.0 litres per minute from 27 °C to 77 °C. If the geyser operates on a gas burner, what is the rate of consumption of the fuel if its heat of combustion is $4.0 \\times 10^{4}$ J/g ?",
+      "options": [],
+      "answer": "16 g per min",
+      "answerText": "16 g per min",
+      "solution": "Given: Mass of water heated per minute $m = 3.0\\ \\text{L min}^{-1} = 3000\\ \\text{g min}^{-1}$, $\\Delta T = 77 - 27 = 50^\\circ\\text{C}$, $c = 4.2\\ \\text{J g}^{-1}\\ ^\\circ\\text{C}^{-1}$, heat of combustion $H = 4.0 \\times 10^{4}\\ \\text{J g}^{-1}$.\n\nHeat required per minute:\n$$Q = m c \\Delta T = 3000 \\times 4.2 \\times 50 = 6.3 \\times 10^{5}\\ \\text{J min}^{-1}$$\n\nRate of fuel consumption:\n$$\\text{Rate} = \\dfrac{Q}{H} = \\dfrac{6.3 \\times 10^{5}}{4.0 \\times 10^{4}} = 15.75\\ \\text{g min}^{-1} \\approx 16\\ \\text{g min}^{-1}$$"
+    },
+    {
+      "id": "tb-11-2",
+      "num": "11.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What amount of heat must be supplied to $2.0 \\times 10^{-2}$ kg of nitrogen (at room temperature) to raise its temperature by 45 °C at constant pressure ? (Molecular mass of N2 = 28; R = 8.3 J $\\text{mol}^{-1} \\text{K}^{-1}$.)",
+      "options": [],
+      "answer": "934 J",
+      "answerText": "934 J",
+      "solution": "Given: $m = 2.0 \\times 10^{-2}\\ \\text{kg} = 20\\ \\text{g}$, $M = 28\\ \\text{g mol}^{-1}$, $\\Delta T = 45\\ \\text{K}$, $R = 8.3\\ \\text{J mol}^{-1}\\text{ K}^{-1}$.\n\nNumber of moles: $n = \\dfrac{20}{28} = \\dfrac{5}{7}\\ \\text{mol}$. For diatomic nitrogen at room temperature, $C_p = \\dfrac{7}{2}R$.\n\nHeat supplied at constant pressure:\n$$Q = n C_p \\Delta T = \\dfrac{5}{7} \\times \\dfrac{7}{2} \\times 8.3 \\times 45 = 933.75\\ \\text{J} \\approx 934\\ \\text{J}$$"
+    },
+    {
+      "id": "tb-11-3",
+      "num": "11.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Explain why (a) Two bodies at different temperatures T1 and T2 if brought in thermal contact do not necessarily settle to the mean temperature (T1 + T2 )/2. (b) The coolant in a chemical or a nuclear plant (i.e., the liquid used to prevent the different parts of a plant from getting too hot) should have high specific heat. (c) Air pressure in a car tyre increases during driving. (d) The climate of a harbour town is more temperate than that of a town in a desert at the same latitude.",
+      "options": [],
+      "answer": "(a) Different heat capacities; (b) High specific heat absorbs more heat per degree rise; (c) Isochoric heating by road friction raises pressure; (d) High specific heat of seawater moderates coastal climate.",
+      "answerText": "(a) Different thermal capacities; (b) High heat absorption capacity; (c) Heating at constant volume; (d) Moderating effect of sea.",
+      "solution": "(a) The final equilibrium temperature is $T = \\dfrac{C_1 T_1 + C_2 T_2}{C_1 + C_2}$, which equals the arithmetic mean $\\dfrac{T_1 + T_2}{2}$ **only if** the two bodies have equal thermal capacities ($C_1 = C_2$).\n\n(b) A coolant with high specific heat $c$ can absorb a large amount of heat $Q = mc\\Delta T$ for a small rise in temperature $\\Delta T$, preventing overheating.\n\n(c) During driving, friction with the road heats the air inside the tyre. Because the tyre volume stays nearly constant, by Gay-Lussac's law ($P \\propto T$), the air pressure increases.\n\n(d) Relative humidity and the huge thermal capacity of seawater near a harbour town prevent large temperature swings between day and night (and summer and winter), unlike a dry desert at the same latitude."
+    },
+    {
+      "id": "tb-11-4",
+      "num": "11.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A cylinder with a movable piston contains 3 moles of hydrogen at standard temperature and pressure. The walls of the cylinder are made of a heat insulator, and the piston is insulated by having a pile of sand on it. By what factor does the pressure of the gas increase if the gas is compressed to half its original volume ?",
+      "options": [],
+      "answer": "2.64",
+      "answerText": "2.64",
+      "solution": "Since the cylinder walls and piston are thermally insulated, the compression is **adiabatic** ($P V^\\gamma = \\text{constant}$).\n\nFor diatomic hydrogen ($\\text{H}_2$), $\\gamma = 1.4$. Given $V_2 = \\dfrac{V_1}{2}$:\n$$\\dfrac{P_2}{P_1} = \\left(\\dfrac{V_1}{V_2}\\right)^{\\gamma} = 2^{1.4} \\approx 2.64$$\n\nThus, the pressure increases by a factor of $2.64$."
+    },
+    {
+      "id": "tb-11-5",
+      "num": "11.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In changing the state of a gas adiabatically from an equilibrium state A to another equilibrium state B, an amount of work equal to 22.3 J is done on the system. If the gas is taken from state A to B via a process in which the net heat absorbed by the system is 9.35 cal, how much is the net work done by the system in the latter case ? (Take 1 cal = 4.19 J)",
+      "options": [],
+      "answer": "16.9 J",
+      "answerText": "16.9 J",
+      "solution": "In the adiabatic process ($\\Delta Q = 0$), work done **on** the system is $22.3\\ \\text{J}$, so $\\Delta W = -22.3\\ \\text{J}$. By the first law of thermodynamics:\n$$\\Delta U = \\Delta Q - \\Delta W = 0 - (-22.3) = +22.3\\ \\text{J}$$\n\nSince internal energy $U$ is a state function, $\\Delta U = 22.3\\ \\text{J}$ is the same for any process between states A and B. In the second process, $\\Delta Q' = 9.35\\ \\text{cal} = 9.35 \\times 4.19 = 39.18\\ \\text{J}$, so:\n$$\\Delta W' = \\Delta Q' - \\Delta U = 39.18 - 22.3 = 16.88\\ \\text{J} \\approx 16.9\\ \\text{J}$$"
+    },
+    {
+      "id": "tb-11-6",
+      "num": "11.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two cylinders A and B of equal capacity are connected to each other via a stopcock. A contains a gas at standard temperature and pressure. B is completely evacuated. The entire system is thermally insulated. The stopcock is suddenly opened. Answer the following : (a) What is the final pressure of the gas in A and B ? (b) What is the change in internal energy of the gas ? (c) What is the change in the temperature of the gas ? (d) Do the intermediate states of the system (before settling to the final equilibrium state) lie on its P-V-T surface ?",
+      "options": [],
+      "answer": "(a) 0.5 atm (b) zero (c) zero (assuming the gas to be ideal) (d) No, since the process (called free expansion) is rapid and cannot be controlled. The intermediate states are non-equilibrium states and do not satisfy the gas equation. In due course, the gas does return to an equilibrium state.",
+      "answerText": "(a) 0.5 atm (b) zero (c) zero (assuming the gas to be ideal) (d) No, since the process (called free expansion) is rapid and cannot be controlled. The intermediate states are non-equilibrium states and do not satisfy the gas equation. In due course, the gas does return to an equilibrium state.",
+      "solution": "This is a **free adiabatic expansion** into vacuum ($\\Delta Q = 0$ and $\\Delta W = 0$).\n\n(a) Volume doubles ($V_2 = 2V_1$) at constant temperature, so by Boyle's law $P_2 = \\dfrac{P_1}{2} = \\dfrac{1.0\\ \\text{atm}}{2} = 0.5\\ \\text{atm}$.\n(b) By the first law, $\\Delta U = \\Delta Q - \\Delta W = 0$.\n(c) For an ideal gas, $U$ depends only on $T$, so $\\Delta U = 0 \\implies \\Delta T = 0$ (zero change in temperature).\n(d) **No.** Free expansion is a rapid, non-equilibrium process; intermediate states do not have well-defined uniform $P$ and $T$, so they do not lie on the equilibrium $P$–$V$–$T$ surface."
+    },
+    {
+      "id": "tb-11-7",
+      "num": "11.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An electric heater supplies heat to a system at a rate of $100\\ \\text{W}$. If the system performs work at a rate of $75\\ \\text{J s}^{-1}$, at what rate is the internal energy increasing?",
+      "options": [],
+      "answer": "25 W",
+      "answerText": "25 W",
+      "solution": "By the first law of thermodynamics in rate form:\n$$\\dfrac{dU}{dt} = \\dfrac{dQ}{dt} - \\dfrac{dW}{dt} = 100\\ \\text{W} - 75\\ \\text{W} = 25\\ \\text{W} = 25\\ \\text{J s}^{-1}$$"
+    },
+    {
+      "id": "tb-11-8",
+      "num": "11.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A thermodynamic system is taken from an original state to an intermediate state by the linear process shown in Fig. 11.13. Its volume is then reduced to the original value from $E$ to $F$ by an isobaric process. Calculate the total work done by the gas from $D$ to $E$ to $F$.",
+      "options": [],
+      "answer": "450 J",
+      "answerText": "450 J",
+      "solution": "From the $P$–$V$ diagram, state $D$ is $(2.0\\ \\text{m}^3, 600\\ \\text{N m}^{-2})$, state $E$ is $(5.0\\ \\text{m}^3, 300\\ \\text{N m}^{-2})$, and state $F$ is $(2.0\\ \\text{m}^3, 300\\ \\text{N m}^{-2})$.\n\nThe net work done by the gas along $D \\to E \\to F$ equals the area of the right triangle $DEF$:\n$$W = \\dfrac{1}{2} \\times \\Delta V \\times \\Delta P = \\dfrac{1}{2} \\times (5.0 - 2.0) \\times (600 - 300) = \\dfrac{1}{2} \\times 3.0 \\times 300 = 450\\ \\text{J}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDExLjEzOiBQ4oCTViBJbmRpY2F0b3IgRGlhZ3JhbSAoRCDihpIgRSDihpIgRik8L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSIzMzUiIHkyPSIxODUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjY1IiB5MT0iMTg1IiB4Mj0iNjUiIHkyPSIzMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIyMDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSI+Vm9sdW1lIFYgKG3Csyk8L3RleHQ+CiAgICA8dGV4dCB4PSIyMiIgeT0iMTA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgMjIgMTA4KSI+UHJlc3N1cmUgUCAoTiBt4oG7wrIpPC90ZXh0PgogICAgPCEtLSBTaGFkZWQgdHJpYW5nbGUgRCgxMzUsNTUpLCBFKDI4NSwxMzApLCBGKDEzNSwxMzApIC0tPgogICAgPHBvbHlnb24gcG9pbnRzPSIxMzUsNTUgMjg1LDEzMCAxMzUsMTMwIiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8bGluZSB4MT0iNjUiIHkxPSI1NSIgeDI9IjEzNSIgeTI9IjU1IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPGxpbmUgeDE9IjY1IiB5MT0iMTMwIiB4Mj0iMTM1IiB5Mj0iMTMwIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPGxpbmUgeDE9IjEzNSIgeTE9IjEzMCIgeDI9IjEzNSIgeTI9IjE4NSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICAgIDxsaW5lIHgxPSIyODUiIHkxPSIxMzAiIHgyPSIyODUiIHkyPSIxODUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgICA8Y2lyY2xlIGN4PSIxMzUiIGN5PSI1NSIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+CiAgICA8Y2lyY2xlIGN4PSIyODUiIGN5PSIxMzAiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPgogICAgPGNpcmNsZSBjeD0iMTM1IiBjeT0iMTMwIiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz4KICAgIDx0ZXh0IHg9IjU4IiB5PSI1OSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij42MDA8L3RleHQ+CiAgICA8dGV4dCB4PSI1OCIgeT0iMTM0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPjMwMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjEzNSIgeT0iMTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPjIuMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjI4NSIgeT0iMTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPjUuMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjE0NCIgeT0iNTIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkQgKDIsIDYwMCk8L3RleHQ+CiAgICA8dGV4dCB4PSIyODgiIHk9IjEyNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+RSAoNSwgMzAwKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEyMiIgeT0iMTI0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5GPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlNDBhZiI+VyA9IEFyZWEgPSA0NTAgSjwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDExLjEzOiBQ4oCTViBJbmRpY2F0b3IgRGlhZ3JhbSAoRCDihpIgRSDihpIgRik8L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSIzMzUiIHkyPSIxODUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjY1IiB5MT0iMTg1IiB4Mj0iNjUiIHkyPSIzMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIyMDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSI+Vm9sdW1lIFYgKG3Csyk8L3RleHQ+CiAgICA8dGV4dCB4PSIyMiIgeT0iMTA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgMjIgMTA4KSI+UHJlc3N1cmUgUCAoTiBt4oG7wrIpPC90ZXh0PgogICAgPCEtLSBTaGFkZWQgdHJpYW5nbGUgRCgxMzUsNTUpLCBFKDI4NSwxMzApLCBGKDEzNSwxMzApIC0tPgogICAgPHBvbHlnb24gcG9pbnRzPSIxMzUsNTUgMjg1LDEzMCAxMzUsMTMwIiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8bGluZSB4MT0iNjUiIHkxPSI1NSIgeDI9IjEzNSIgeTI9IjU1IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPGxpbmUgeDE9IjY1IiB5MT0iMTMwIiB4Mj0iMTM1IiB5Mj0iMTMwIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPGxpbmUgeDE9IjEzNSIgeTE9IjEzMCIgeDI9IjEzNSIgeTI9IjE4NSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICAgIDxsaW5lIHgxPSIyODUiIHkxPSIxMzAiIHgyPSIyODUiIHkyPSIxODUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgICA8Y2lyY2xlIGN4PSIxMzUiIGN5PSI1NSIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+CiAgICA8Y2lyY2xlIGN4PSIyODUiIGN5PSIxMzAiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPgogICAgPGNpcmNsZSBjeD0iMTM1IiBjeT0iMTMwIiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz4KICAgIDx0ZXh0IHg9IjU4IiB5PSI1OSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij42MDA8L3RleHQ+CiAgICA8dGV4dCB4PSI1OCIgeT0iMTM0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPjMwMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjEzNSIgeT0iMTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPjIuMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjI4NSIgeT0iMTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPjUuMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjE0NCIgeT0iNTIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkQgKDIsIDYwMCk8L3RleHQ+CiAgICA8dGV4dCB4PSIyODgiIHk9IjEyNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+RSAoNSwgMzAwKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEyMiIgeT0iMTI0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5GPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlNDBhZiI+VyA9IEFyZWEgPSA0NTAgSjwvdGV4dD4KICAgIAo8L3N2Zz4="
+    }
+  ]
+}

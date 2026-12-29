@@ -1,0 +1,1048 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch10-straight-lines",
+  "chapterTitle": "Straight Lines",
+  "section": "exemplar",
+  "count": 58,
+  "questions": [
+    {
+      "id": "ex-10-1",
+      "num": "10.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the straight line which passes through the point (1, – 2) and cuts off equal intercepts from axes.",
+      "options": [],
+      "answer": "$x + y + 1 = 0$",
+      "answerText": "$x + y + 1 = 0$",
+      "solution": "Equal intercepts $a$ give $x + y = a$. Passing through $(1, -2)$: $a = 1 - 2 = -1$.\nEquation: $x + y + 1 = 0$."
+    },
+    {
+      "id": "ex-10-2",
+      "num": "10.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the line passing through the point (5, 2) and perpendicular to the line joining the points (2, 3) and (3, – 1).",
+      "options": [],
+      "answer": "$x - 4y + 3 = 0$",
+      "answerText": "$x - 4y + 3 = 0$",
+      "solution": "Slope of line through $(2, 3)$ and $(3, -1)$ is $\\dfrac{-1 - 3}{3 - 2} = -4$.\nPerpendicular slope $= \\dfrac{1}{4}$. Through $(5, 2)$: $y - 2 = \\dfrac{1}{4}(x - 5) \\implies x - 4y + 3 = 0$."
+    },
+    {
+      "id": "ex-10-3",
+      "num": "10.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the angle between the lines $y = (2 - \\sqrt{3})(x + 5)$ and $y = (2 + \\sqrt{3})(x - 7)$.",
+      "options": [],
+      "answer": "$60^\\circ$ or $120^\\circ$",
+      "answerText": "$60^\\circ$ or $120^\\circ$",
+      "solution": "Slopes are $m_1 = 2 - \\sqrt{3}$ and $m_2 = 2 + \\sqrt{3}$.\n$\\tan\\theta = \\left|\\dfrac{m_2 - m_1}{1 + m_1 m_2}\\right| = \\left|\\dfrac{2\\sqrt{3}}{1 + (4 - 3)}\\right| = \\sqrt{3} \\implies \\theta = 60^\\circ$ (obtuse angle $120^\\circ$)."
+    },
+    {
+      "id": "ex-10-4",
+      "num": "10.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the lines which passes through the point (3, 4) and cuts off intercepts from the coordinate axes such that their sum is 14.",
+      "options": [],
+      "answer": "$x + y = 7$ or $4x + 3y = 24$",
+      "answerText": "$x + y = 7$ or $4x + 3y = 24$",
+      "solution": "Let intercepts be $a$ and $14 - a$. Passing through $(3, 4)$:\n$\\dfrac{3}{a} + \\dfrac{4}{14 - a} = 1 \\implies a^2 - 13a + 42 = 0 \\implies a = 7$ or $6$.\n- $a = 7, b = 7 \\implies x + y = 7$.\n- $a = 6, b = 8 \\implies \\dfrac{x}{6} + \\dfrac{y}{8} = 1 \\implies 4x + 3y = 24$."
+    },
+    {
+      "id": "ex-10-5",
+      "num": "10.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the points on the line $x + y = 4$ which lie at a unit distance from the line $4x + 3y = 10$.",
+      "options": [],
+      "answer": "$(3, 1)$ and $(-7, 11)$",
+      "answerText": "$(3, 1)$ and $(-7, 11)$",
+      "solution": "Let the point on $x + y = 4$ be $(h, 4 - h)$. Its distance from $4x + 3y - 10 = 0$ is $1$:\n$\\dfrac{|4h + 3(4 - h) - 10|}{5} = 1 \\implies |h + 2| = 5 \\implies h = 3$ or $h = -7$.\nPoints: $(3, 1)$ and $(-7, 11)$."
+    },
+    {
+      "id": "ex-10-6",
+      "num": "10.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the tangent of an angle between the lines $\\dfrac{x}{a} + \\dfrac{y}{b} = 1$ and $\\dfrac{x}{a} - \\dfrac{y}{b} = 1$ is $\\dfrac{2ab}{a^2 - b^2}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Slopes are $m_1 = -\\dfrac{b}{a}$ and $m_2 = \\dfrac{b}{a}$.\n$\\tan\\theta = \\left|\\dfrac{m_2 - m_1}{1 + m_1 m_2}\\right| = \\left|\\dfrac{2b/a}{1 - b^2/a^2}\\right| = \\left|\\dfrac{2ab}{a^2 - b^2}\\right|$."
+    },
+    {
+      "id": "ex-10-7",
+      "num": "10.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of lines passing through (1, 2) and making angle 30° with y-axis.",
+      "options": [],
+      "answer": "$y - \\sqrt{3}x - 2 + \\sqrt{3} = 0$ and $y + \\sqrt{3}x - 2 - \\sqrt{3} = 0$",
+      "answerText": "$y - \\sqrt{3}x - 2 + \\sqrt{3} = 0$ and $y + \\sqrt{3}x - 2 - \\sqrt{3} = 0$",
+      "solution": "Lines making $30^\\circ$ with the $y$-axis make $60^\\circ$ or $120^\\circ$ with the positive $x$-axis, so $m = \\pm\\sqrt{3}$.\nThrough $(1, 2)$: $y - 2 = \\pm\\sqrt{3}(x - 1)$, i.e., $y - \\sqrt{3}x - 2 + \\sqrt{3} = 0$ and $y + \\sqrt{3}x - 2 - \\sqrt{3} = 0$."
+    },
+    {
+      "id": "ex-10-8",
+      "num": "10.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the line passing through the point of intersection of 2x + y = 5 and x + 3y + 8 = 0 and parallel to the line 3x + 4y = 7.",
+      "options": [],
+      "answer": "$3x + 4y + 3 = 0$",
+      "answerText": "$3x + 4y + 3 = 0$",
+      "solution": "Solving $2x + y = 5$ and $x + 3y = -8$ gives $x = \\dfrac{23}{5}, y = -\\dfrac{21}{5}$.\nLine parallel to $3x + 4y = 7$ is $3x + 4y = 3\\left(\\dfrac{23}{5}\\right) + 4\\left(-\\dfrac{21}{5}\\right) = -3 \\implies 3x + 4y + 3 = 0$."
+    },
+    {
+      "id": "ex-10-9",
+      "num": "10.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For what values of a and b the intercepts cut off on the coordinate axes by the line ax + by + 8 = 0 are equal in length but opposite in signs to those cut off by the line 2x – 3y + 6 = 0 on the axes.",
+      "options": [],
+      "answer": "$a = -\\dfrac{8}{3}, b = 4$",
+      "answerText": "$a = -\\dfrac{8}{3}, b = 4$",
+      "solution": "Intercepts of $2x - 3y + 6 = 0$ are $x_0 = -3, y_0 = 2$.\nOpposite-sign intercepts are $3$ and $-2$, giving $\\dfrac{x}{3} + \\dfrac{y}{-2} = 1 \\implies -\\dfrac{8}{3}x + 4y + 8 = 0$.\nComparing with $ax + by + 8 = 0$: $a = -\\dfrac{8}{3}, b = 4$."
+    },
+    {
+      "id": "ex-10-10",
+      "num": "10.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the intercept of a line between the coordinate axes is divided by the point (–5, 4) in the ratio 1: 2, then find the equation of the line.",
+      "options": [],
+      "answer": "$8x - 5y + 60 = 0$",
+      "answerText": "$8x - 5y + 60 = 0$",
+      "solution": "Let intercepts be $(a, 0)$ and $(0, b)$. Dividing in ratio $1 : 2$ by $(-5, 4)$:\n$\\dfrac{2a}{3} = -5 \\implies a = -\\dfrac{15}{2}$, and $\\dfrac{b}{3} = 4 \\implies b = 12$.\nEquation: $-\\dfrac{2x}{15} + \\dfrac{y}{12} = 1 \\implies 8x - 5y + 60 = 0$."
+    },
+    {
+      "id": "ex-10-11",
+      "num": "10.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a straight line on which length of perpendicular from the origin is four units and the line makes an angle of $120^\\circ$ with the positive direction of $x$-axis.",
+      "options": [],
+      "answer": "$\\sqrt{3}x + y = 8$",
+      "answerText": "$\\sqrt{3}x + y = 8$",
+      "solution": "Since the line makes $120^\\circ$ with the positive $x$-axis, the normal from the origin makes $\\omega = 30^\\circ$ (in the first quadrant) with $p = 4$.\nNormal form: $x\\cos 30^\\circ + y\\sin 30^\\circ = 4 \\implies \\dfrac{\\sqrt{3}}{2}x + \\dfrac{1}{2}y = 4 \\implies \\sqrt{3}x + y = 8$."
+    },
+    {
+      "id": "ex-10-12",
+      "num": "10.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of one of the sides of an isosceles right angled triangle whose hypotenuse is given by 3x + 4y = 4 and the opposite vertex of the hypotenuse is (2, 2).",
+      "options": [],
+      "answer": "$x - 7y + 12 = 0$ or $7x + y - 16 = 0$",
+      "answerText": "$x - 7y + 12 = 0$ or $7x + y - 16 = 0$",
+      "solution": "Slope of hypotenuse $3x + 4y = 4$ is $-\\dfrac{3}{4}$. Each leg makes $45^\\circ$ with it:\n$\\left|\\dfrac{m + 3/4}{1 - 3m/4}\\right| = 1 \\implies \\dfrac{4m + 3}{4 - 3m} = \\pm 1 \\implies m = \\dfrac{1}{7}$ or $m = -7$.\nThrough $(2, 2)$:\n- $y - 2 = \\dfrac{1}{7}(x - 2) \\implies x - 7y + 12 = 0$.\n- $y - 2 = -7(x - 2) \\implies 7x + y - 16 = 0$."
+    },
+    {
+      "id": "ex-10-13",
+      "num": "10.13",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If the equation of the base of an equilateral triangle is $x + y = 2$ and the vertex is $(2, -1)$, then find the length of the side of the triangle.",
+      "options": [],
+      "answer": "$\\sqrt{\\dfrac{2}{3}}$",
+      "answerText": "$\\sqrt{\\dfrac{2}{3}}$",
+      "solution": "Altitude from $(2, -1)$ to $x + y - 2 = 0$ is $p = \\dfrac{|2 - 1 - 2|}{\\sqrt{2}} = \\dfrac{1}{\\sqrt{2}}$.\nIn an equilateral triangle of side $l$, $p = l\\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2}l \\implies l = \\dfrac{2}{\\sqrt{6}} = \\sqrt{\\dfrac{2}{3}}$."
+    },
+    {
+      "id": "ex-10-14",
+      "num": "10.14",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A variable line passes through a fixed point $P$. The algebraic sum of the perpendiculars drawn from the points $(2, 0)$, $(0, 2)$ and $(1, 1)$ on the line is zero. Find the coordinates of the point $P$.",
+      "options": [],
+      "answer": "$(1, 1)$",
+      "answerText": "$(1, 1)$",
+      "solution": "Let the line be $ax + by + c = 0$. Setting the algebraic sum of perpendiculars to zero:\n$\\dfrac{(2a + c) + (2b + c) + (a + b + c)}{\\sqrt{a^2 + b^2}} = 0 \\implies 3a + 3b + 3c = 0 \\implies a(1) + b(1) + c = 0$.\nThus the line always passes through $P(1, 1)$."
+    },
+    {
+      "id": "ex-10-15",
+      "num": "10.15",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In what direction should a line be drawn through the point $(1, 2)$ so that its point of intersection with the line $x + y = 4$ is at a distance $\\dfrac{\\sqrt{6}}{3}$ from the given point?",
+      "options": [],
+      "answer": "$15^\\circ$ or $75^\\circ$ with the positive $x$-axis",
+      "answerText": "$15^\\circ$ or $75^\\circ$ with the positive $x$-axis",
+      "solution": "A point at distance $r = \\dfrac{\\sqrt{6}}{3}$ from $(1, 2)$ along angle $\\theta$ is $(1 + r\\cos\\theta, 2 + r\\sin\\theta)$.\nSubstituting in $x + y = 4$: $r(\\cos\\theta + \\sin\\theta) = 1 \\implies \\cos\\theta + \\sin\\theta = \\dfrac{3}{\\sqrt{6}} = \\sqrt{\\dfrac{3}{2}}$.\nSquaring: $1 + \\sin 2\\theta = \\dfrac{3}{2} \\implies \\sin 2\\theta = \\dfrac{1}{2} \\implies 2\\theta = 30^\\circ$ or $150^\\circ \\implies \\theta = 15^\\circ$ or $75^\\circ$."
+    },
+    {
+      "id": "ex-10-16",
+      "num": "10.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A straight line moves so that the sum of the reciprocals of its intercepts made on axes is constant. Show that the line passes through a fixed point.",
+      "options": [],
+      "answer": "Proved (fixed point $(k, k)$)",
+      "answerText": "Proved (fixed point $(k, k)$)",
+      "solution": "Let the line be $\\dfrac{x}{a} + \\dfrac{y}{b} = 1$ with $\\dfrac{1}{a} + \\dfrac{1}{b} = \\dfrac{1}{k}$ (constant).\nMultiplying by $k$: $\\dfrac{k}{a} + \\dfrac{k}{b} = 1$, which shows that $(k, k)$ satisfies the line equation for all $a, b$. Hence the line passes through the fixed point $(k, k)$."
+    },
+    {
+      "id": "ex-10-17",
+      "num": "10.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the line which passes through the point (– 4, 3) and the portion of the line intercepted between the axes is divided internally in the ratio 5: 3 by this point.",
+      "options": [],
+      "answer": "$9x - 20y + 96 = 0$",
+      "answerText": "$9x - 20y + 96 = 0$",
+      "solution": "Let intercepts be $(a, 0)$ and $(0, b)$. Dividing in ratio $5 : 3$ by $(-4, 3)$:\n$\\dfrac{3a}{8} = -4 \\implies a = -\\dfrac{32}{3}$, and $\\dfrac{5b}{8} = 3 \\implies b = \\dfrac{24}{5}$.\nEquation: $-\\dfrac{3x}{32} + \\dfrac{5y}{24} = 1 \\implies 9x - 20y + 96 = 0$."
+    },
+    {
+      "id": "ex-10-18",
+      "num": "10.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equations of the lines through the point of intersection of the lines $x - y + 1 = 0$ and $2x - 3y + 5 = 0$ and whose distance from the point $(3, 2)$ is $\\dfrac{7}{5}$.",
+      "options": [],
+      "answer": "$3x - 4y + 6 = 0$ and $4x - 3y + 1 = 0$",
+      "answerText": "$3x - 4y + 6 = 0$ and $4x - 3y + 1 = 0$",
+      "solution": "Solving $x - y + 1 = 0$ and $2x - 3y + 5 = 0$ gives $(2, 3)$. Let the line through $(2, 3)$ be $mx - y + (3 - 2m) = 0$.\nDistance from $(3, 2)$ is $\\dfrac{|m + 1|}{\\sqrt{m^2 + 1}} = \\dfrac{7}{5}$.\nSquaring: $25(m^2 + 2m + 1) = 49(m^2 + 1) \\implies 12m^2 - 25m + 12 = 0 \\implies (3m - 4)(4m - 3) = 0$.\nSo $m = \\dfrac{4}{3}$ or $\\dfrac{3}{4}$, giving $4x - 3y + 1 = 0$ and $3x - 4y + 6 = 0$."
+    },
+    {
+      "id": "ex-10-19",
+      "num": "10.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If the sum of the distances of a moving point in a plane from the axes is $1$, then find the locus of the point.",
+      "options": [],
+      "answer": "$|x| + |y| = 1$ (a square with vertices $(\\pm 1, 0), (0, \\pm 1)$)",
+      "answerText": "$|x| + |y| = 1$ (a square with vertices $(\\pm 1, 0), (0, \\pm 1)$)",
+      "solution": "Distances of $P(x, y)$ from the $y$-axis and $x$-axis are $|x|$ and $|y|$ respectively.\nGiven $|x| + |y| = 1$, which represents the four sides $x + y = 1$, $x - y = 1$, $-x + y = 1$, and $-x - y = 1$ of a square.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMjEwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyMCIgeTE9IjEwNSIgeDI9IjIyMCIgeTI9IjEwNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjE5NSIgeDI9IjEyMCIgeTI9IjE1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8cG9seWdvbiBwb2ludHM9IjEyMCw0NSAxODAsMTA1IDEyMCwxNjUgNjAsMTA1IiBmaWxsPSJyZ2JhKDE0LDExNiwxNDQsMC4xMikiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICA8Y2lyY2xlIGN4PSIxMjAiIGN5PSI0NSIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTI2IiB5PSI0MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+KDAsIDEpPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4MCIgY3k9IjEwNSIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTg0IiB5PSIxMDAiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPigxLCAwKTwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxMjAiIGN5PSIxNjUiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjEyNiIgeT0iMTcyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj4oMCwgLTEpPC90ZXh0PgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iMTA1IiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSIyNCIgeT0iMTAwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj4oLTEsIDApPC90ZXh0PgogIDx0ZXh0IHg9IjEyMCIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPnx4fCArIHx5fCA9IDEgKFNxdWFyZSk8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-10-20",
+      "num": "10.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "$P_1, P_2$ are points on either of the two lines $y - \\sqrt{3}|x| = 2$ at a distance of $5$ units from their point of intersection. Find the coordinates of the foot of perpendiculars drawn from $P_1, P_2$ on the bisector of the angle between the given lines.",
+      "options": [],
+      "answer": "$\\left(0, 2 + \\dfrac{5\\sqrt{3}}{2}\\right)$",
+      "answerText": "$\\left(0, 2 + \\dfrac{5\\sqrt{3}}{2}\\right)$",
+      "solution": "The two rays are $y = \\sqrt{3}x + 2$ ($x \\ge 0$) and $y = -\\sqrt{3}x + 2$ ($x < 0$), intersecting at $A(0, 2)$.\nThe $y$-axis is the angle bisector, and each ray makes $30^\\circ$ with the positive $y$-axis.\nAt distance $5$ from $A(0, 2)$, the common foot of perpendicular on the $y$-axis is $\\left(0, 2 + 5\\cos 30^\\circ\\right) = \\left(0, 2 + \\dfrac{5\\sqrt{3}}{2}\\right)$."
+    },
+    {
+      "id": "ex-10-21",
+      "num": "10.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $p$ is the length of perpendicular from the origin on the line $\\dfrac{x}{a} + \\dfrac{y}{b} = 1$ and $a^2, p^2, b^2$ are in A.P., then show that $a^4 + b^4 = 0$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "From $\\dfrac{1}{p^2} = \\dfrac{1}{a^2} + \\dfrac{1}{b^2}$, we get $p^2 = \\dfrac{a^2 b^2}{a^2 + b^2}$.\nSince $a^2, p^2, b^2$ are in A.P., $2p^2 = a^2 + b^2 \\implies \\dfrac{2a^2 b^2}{a^2 + b^2} = a^2 + b^2$.\nCross-multiplying: $2a^2 b^2 = (a^2 + b^2)^2 = a^4 + 2a^2 b^2 + b^4 \\implies a^4 + b^4 = 0$."
+    },
+    {
+      "id": "ex-10-22",
+      "num": "10.22",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A line cutting off intercept $-3$ from the $y$-axis and the tangent of angle to the $x$-axis is $\\dfrac{3}{5}$; its equation is",
+      "options": [
+        {
+          "key": "a",
+          "text": "5y – 3x + 15 = 0"
+        },
+        {
+          "key": "b",
+          "text": "3y – 5x + 15 = 0"
+        },
+        {
+          "key": "c",
+          "text": "5y – 3x – 15 = 0"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$5y - 3x + 15 = 0$",
+      "solution": "Here $c = -3$ and $m = \\dfrac{3}{5}$. Using $y = mx + c$: $y = \\dfrac{3}{5}x - 3 \\implies 5y - 3x + 15 = 0$. Correct option: (a)."
+    },
+    {
+      "id": "ex-10-23",
+      "num": "10.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Slope of a line which cuts off intercepts of equal lengths on the axes is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-1$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$2$"
+        },
+        {
+          "key": "d",
+          "text": "$\\sqrt{3}$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$-1$",
+      "solution": "For equal intercepts $a$ on both axes, $\\dfrac{x}{a} + \\dfrac{y}{a} = 1 \\implies y = -x + a$, so slope $m = -1$. Correct option: (a)."
+    },
+    {
+      "id": "ex-10-24",
+      "num": "10.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The equation of the straight line passing through the point (3, 2) and perpendicular to the line y = x is",
+      "options": [
+        {
+          "key": "a",
+          "text": "x – y = 5"
+        },
+        {
+          "key": "b",
+          "text": "x + y = 5"
+        },
+        {
+          "key": "c",
+          "text": "x + y = 1"
+        },
+        {
+          "key": "d",
+          "text": "x – y = 1"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$x + y = 5$",
+      "solution": "Perpendicular to $y = x$ (slope $1$) has slope $-1$. Through $(3, 2)$: $y - 2 = -(x - 3) \\implies x + y = 5$. Correct option: (b)."
+    },
+    {
+      "id": "ex-10-25",
+      "num": "10.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The equation of the line passing through the point (1, 2) and perpendicular to the line x + y + 1 = 0 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "y – x + 1 = 0"
+        },
+        {
+          "key": "b",
+          "text": "y – x – 1 = 0"
+        },
+        {
+          "key": "c",
+          "text": "y – x + 2 = 0"
+        },
+        {
+          "key": "d",
+          "text": "y – x – 2 = 0"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$y - x - 1 = 0$",
+      "solution": "Perpendicular to $x + y + 1 = 0$ (slope $-1$) has slope $1$. Through $(1, 2)$: $y - 2 = x - 1 \\implies y - x - 1 = 0$. Correct option: (b)."
+    },
+    {
+      "id": "ex-10-26",
+      "num": "10.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The tangent of angle between the lines whose intercepts on the axes are $a, -b$ and $b, -a$, respectively, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{a^2 - b^2}{ab}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{b^2 - a^2}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{b^2 - a^2}{2ab}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$\\dfrac{b^2 - a^2}{2ab}$",
+      "solution": "Slopes are $m_1 = \\dfrac{b}{a}$ and $m_2 = \\dfrac{a}{b}$. Then $\\tan\\theta = \\dfrac{b/a - a/b}{1 + (b/a)(a/b)} = \\dfrac{b^2 - a^2}{2ab}$. Correct option: (c)."
+    },
+    {
+      "id": "ex-10-27",
+      "num": "10.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the line $\\dfrac{x}{a} + \\dfrac{y}{b} = 1$ passes through the points $(2, -3)$ and $(4, -5)$, then $(a, b)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "(1, 1)"
+        },
+        {
+          "key": "b",
+          "text": "(– 1, 1)"
+        },
+        {
+          "key": "c",
+          "text": "(1, – 1)"
+        },
+        {
+          "key": "d",
+          "text": "(– 1, –1)"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$(-1, -1)$",
+      "solution": "Line through $(2, -3)$ and $(4, -5)$ has slope $-1$: $y + 3 = -(x - 2) \\implies x + y = -1 \\implies \\dfrac{x}{-1} + \\dfrac{y}{-1} = 1$. Thus $(a, b) = (-1, -1)$. Correct option: (d)."
+    },
+    {
+      "id": "ex-10-28",
+      "num": "10.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The distance of the point of intersection of the lines $2x - 3y + 5 = 0$ and $3x + 4y = 0$ from the line $5x - 2y = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{130}{17\\sqrt{29}}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{13}{7\\sqrt{29}}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{130}{7}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\dfrac{130}{17\\sqrt{29}}$",
+      "solution": "Solving $2x - 3y = -5$ and $3x + 4y = 0$ gives $\\left(-\\dfrac{20}{17}, \\dfrac{15}{17}\\right)$.\nDistance from $5x - 2y = 0$ is $\\dfrac{|-100/17 - 30/17|}{\\sqrt{25 + 4}} = \\dfrac{130}{17\\sqrt{29}}$. Correct option: (a)."
+    },
+    {
+      "id": "ex-10-29",
+      "num": "10.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The equations of the lines which pass through the point $(3, -2)$ and are inclined at $60^\\circ$ to the line $\\sqrt{3}x + y = 1$ are",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y + 2 = 0, \\sqrt{3}x - y - 2 - 3\\sqrt{3} = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$x - 2 = 0, \\sqrt{3}x - y + 2 + 3\\sqrt{3} = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sqrt{3}x - y - 2 - 3\\sqrt{3} = 0$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$y + 2 = 0, \\sqrt{3}x - y - 2 - 3\\sqrt{3} = 0$",
+      "solution": "Given line has inclination $120^\\circ$. Lines at $60^\\circ$ to it have inclinations $60^\\circ$ ($m = \\sqrt{3}$) and $180^\\circ$ ($m = 0$).\nThrough $(3, -2)$: $y + 2 = 0$ and $y + 2 = \\sqrt{3}(x - 3) \\implies \\sqrt{3}x - y - 2 - 3\\sqrt{3} = 0$. Correct option: (a)."
+    },
+    {
+      "id": "ex-10-30",
+      "num": "10.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The equations of the lines passing through the point $(1, 0)$ and at a distance $\\dfrac{\\sqrt{3}}{2}$ from the origin are",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sqrt{3}x + y - \\sqrt{3} = 0, \\sqrt{3}x - y - \\sqrt{3} = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sqrt{3}x + y + \\sqrt{3} = 0, \\sqrt{3}x - y + \\sqrt{3} = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$x + \\sqrt{3}y - \\sqrt{3} = 0, x - \\sqrt{3}y - \\sqrt{3} = 0$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\sqrt{3}x + y - \\sqrt{3} = 0, \\sqrt{3}x - y - \\sqrt{3} = 0$",
+      "solution": "Line through $(1, 0)$ is $mx - y - m = 0$. Distance from origin: $\\dfrac{|-m|}{\\sqrt{m^2 + 1}} = \\dfrac{\\sqrt{3}}{2} \\implies 4m^2 = 3m^2 + 3 \\implies m = \\pm\\sqrt{3}$.\nEquations: $\\sqrt{3}x \\pm y - \\sqrt{3} = 0$. Correct option: (a)."
+    },
+    {
+      "id": "ex-10-31",
+      "num": "10.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The distance between the lines $y = mx + c_1$ and $y = mx + c_2$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{c_1 - c_2}{\\sqrt{m^2 + 1}}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{|c_1 - c_2|}{\\sqrt{1 + m^2}}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{c_2 - c_1}{\\sqrt{1 + m^2}}$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\dfrac{|c_1 - c_2|}{\\sqrt{1 + m^2}}$",
+      "solution": "Rewriting as $mx - y + c_1 = 0$ and $mx - y + c_2 = 0$, the distance between parallel lines is $\\dfrac{|c_1 - c_2|}{\\sqrt{1 + m^2}}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-10-32",
+      "num": "10.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The coordinates of the foot of perpendicular from the point $(2, 3)$ on the line $y = 3x + 4$ are given by",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\left(\\dfrac{37}{10}, -\\dfrac{1}{10}\\right)$"
+        },
+        {
+          "key": "b",
+          "text": "$\\left(-\\dfrac{1}{10}, \\dfrac{37}{10}\\right)$"
+        },
+        {
+          "key": "c",
+          "text": "$\\left(\\dfrac{10}{37}, -10\\right)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\left(\\dfrac{2}{3}, -\\dfrac{1}{3}\\right)$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\left(-\\dfrac{1}{10}, \\dfrac{37}{10}\\right)$",
+      "solution": "For $3x - y + 4 = 0$: $\\dfrac{x - 2}{3} = \\dfrac{y - 3}{-1} = -\\dfrac{6 - 3 + 4}{10} = -\\dfrac{7}{10} \\implies x = -\\dfrac{1}{10}, y = \\dfrac{37}{10}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-10-33",
+      "num": "10.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the coordinates of the middle point of the portion of a line intercepted between the coordinate axes is (3, 2), then the equation of the line will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "2x + 3y = 12"
+        },
+        {
+          "key": "b",
+          "text": "3x + 2y = 12"
+        },
+        {
+          "key": "c",
+          "text": "4x – 3y = 6"
+        },
+        {
+          "key": "d",
+          "text": "5x – 2y = 10"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$2x + 3y = 12$",
+      "solution": "Midpoint $(3, 2)$ gives intercepts $a = 6, b = 4$, so $\\dfrac{x}{6} + \\dfrac{y}{4} = 1 \\implies 2x + 3y = 12$. Correct option: (a)."
+    },
+    {
+      "id": "ex-10-34",
+      "num": "10.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equation of the line passing through (1, 2) and parallel to the line y = 3x – 1 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "y + 2 = x + 1"
+        },
+        {
+          "key": "b",
+          "text": "y + 2 = 3 (x + 1)"
+        },
+        {
+          "key": "c",
+          "text": "y – 2 = 3 (x – 1)"
+        },
+        {
+          "key": "d",
+          "text": "y – 2 = x – 1"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$y - 2 = 3(x - 1)$",
+      "solution": "Slope is $3$. Through $(1, 2)$: $y - 2 = 3(x - 1)$. Correct option: (c)."
+    },
+    {
+      "id": "ex-10-35",
+      "num": "10.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equations of diagonals of the square formed by the lines x = 0, y = 0, x = 1 and y = 1 are",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y = x, y + x = 1$"
+        },
+        {
+          "key": "b",
+          "text": "$y = x, x + y = 2$"
+        },
+        {
+          "key": "c",
+          "text": "$2y = x, y + x = \\dfrac{1}{3}$"
+        },
+        {
+          "key": "d",
+          "text": "$y = 2x, y + 2x = 1$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$y = x, y + x = 1$",
+      "solution": "Vertices of the square are $(0, 0), (1, 0), (1, 1), (0, 1)$. Diagonals join $(0, 0)$ to $(1, 1)$ ($y = x$) and $(1, 0)$ to $(0, 1)$ ($x + y = 1$). Correct option: (a).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMzAgMTk1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyNSIgeTE9IjE1NSIgeDI9IjIxMCIgeTI9IjE1NSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjU1IiB5MT0iMTgwIiB4Mj0iNTUiIHkyPSIxNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPHJlY3QgeD0iNTUiIHk9IjU1IiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMDgpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjE1NSIgeDI9IjE1NSIgeTI9IjU1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPGxpbmUgeDE9IjU1IiB5MT0iNTUiIHgyPSIxNTUiIHkyPSIxNTUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8dGV4dCB4PSIxNTgiIHk9IjUyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj4oMSwgMSk8L3RleHQ+CiAgPHRleHQgeD0iMTU1IiB5PSIxNzAiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPigxLCAwKTwvdGV4dD4KICA8dGV4dCB4PSIyNSIgeT0iNTgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPigwLCAxKTwvdGV4dD4KICA8dGV4dCB4PSIxMTgiIHk9Ijg4IiBmb250LXNpemU9IjkuNSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjYwMCI+eSA9IHg8L3RleHQ+CiAgPHRleHQgeD0iMTE1IiB5PSIxMzIiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNjAwIj54K3k9MTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-10-36",
+      "num": "10.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For specifying a straight line, how many geometrical parameters should be known?",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "4"
+        },
+        {
+          "key": "d",
+          "text": "3"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$2$",
+      "solution": "A straight line is uniquely specified by $2$ independent geometrical parameters (e.g., slope and intercept, or two points). Correct option: (b)."
+    },
+    {
+      "id": "ex-10-37",
+      "num": "10.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The point (4, 1) undergoes the following two successive transformations: (i) Reflection about the line y = x (ii) Translation through a distance 2 units along the positive x-axis Then the final coordinates of the point are 7 7",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(4, 3)$"
+        },
+        {
+          "key": "b",
+          "text": "$(3, 4)$"
+        },
+        {
+          "key": "c",
+          "text": "$(1, 4)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\left(\\dfrac{7}{2}, \\dfrac{7}{2}\\right)$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$(3, 4)$",
+      "solution": "(i) Reflecting $(4, 1)$ about $y = x$ gives $(1, 4)$.\n(ii) Translating $2$ units along positive $x$-axis gives $(1 + 2, 4) = (3, 4)$. Correct option: (b)."
+    },
+    {
+      "id": "ex-10-38",
+      "num": "10.38",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A point equidistant from the lines 4x + 3y + 10 = 0, 5x – 12y + 26 = 0 and 7x + 24y – 50 = 0 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "(1, –1)"
+        },
+        {
+          "key": "b",
+          "text": "(1, 1)"
+        },
+        {
+          "key": "c",
+          "text": "(0, 0)"
+        },
+        {
+          "key": "d",
+          "text": "(0, 1)"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$(0, 0)$",
+      "solution": "Distances from $(0, 0)$ to the three lines are $\\dfrac{10}{5} = 2$, $\\dfrac{26}{13} = 2$, and $\\dfrac{50}{25} = 2$ — all equal. Correct option: (c)."
+    },
+    {
+      "id": "ex-10-39",
+      "num": "10.39",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A line passes through $(2, 2)$ and is perpendicular to the line $3x + y = 3$. Its $y$-intercept is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{4}{3}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$\\dfrac{4}{3}$",
+      "solution": "Perpendicular slope is $\\dfrac{1}{3}$. Line: $y - 2 = \\dfrac{1}{3}(x - 2) \\implies y = \\dfrac{1}{3}x + \\dfrac{4}{3}$, so $y$-intercept is $\\dfrac{4}{3}$. Correct option: (d)."
+    },
+    {
+      "id": "ex-10-40",
+      "num": "10.40",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The ratio in which the line 3x + 4y + 2 = 0 divides the distance between the lines 3x + 4y + 5 = 0 and 3x + 4y – 5 = 0 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1: 2"
+        },
+        {
+          "key": "b",
+          "text": "3: 7"
+        },
+        {
+          "key": "c",
+          "text": "2: 3"
+        },
+        {
+          "key": "d",
+          "text": "2: 5"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$3 : 7$",
+      "solution": "Distances from $3x + 4y + 2 = 0$ to $3x + 4y + 5 = 0$ and $3x + 4y - 5 = 0$ are $\\dfrac{|5 - 2|}{5} = \\dfrac{3}{5}$ and $\\dfrac{|2 - (-5)|}{5} = \\dfrac{7}{5}$. Ratio $= 3 : 7$. Correct option: (b)."
+    },
+    {
+      "id": "ex-10-41",
+      "num": "10.41",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "One vertex of the equilateral triangle with centroid at the origin and one side as x + y – 2 = 0 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(-1, -1)$"
+        },
+        {
+          "key": "b",
+          "text": "$(2, 2)$"
+        },
+        {
+          "key": "c",
+          "text": "$(-2, -2)$"
+        },
+        {
+          "key": "d",
+          "text": "$(2, -2)$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$(-2, -2)$",
+      "solution": "Foot of perpendicular from centroid $G(0, 0)$ to side $BC$ ($x + y = 2$) is the midpoint $D(1, 1)$.\nSince $G$ divides median $AD$ in ratio $2 : 1$, $\\dfrac{h + 2(1)}{3} = 0$ and $\\dfrac{k + 2(1)}{3} = 0 \\implies A = (-2, -2)$. Correct option: (c).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNzAgMjAwIiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyMCIgeTE9IjExNSIgeDI9IjI1MCIgeTI9IjExNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjEyNSIgeTE9IjE5MCIgeDI9IjEyNSIgeTI9IjE1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8bGluZSB4MT0iNjUiIHkxPSIyNSIgeDI9IjIyNSIgeTI9IjE4NSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSIxODAiIHk9IjE3MCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+eCArIHkgPSAyPC90ZXh0PgogIDxsaW5lIHgxPSI2NSIgeTE9IjE3NSIgeDI9IjE1NSIgeTI9Ijg1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICA8Y2lyY2xlIGN4PSIxMjUiIGN5PSIxMTUiIHI9IjQiIGZpbGw9IiM0MzM4Y2EiLz48dGV4dCB4PSIxMzEiIHk9IjEyOCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+RygwLCAwKTwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxNTUiIGN5PSI4NSIgcj0iMy41IiBmaWxsPSIjMGU3NDkwIi8+PHRleHQgeD0iMTYwIiB5PSI4MyIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+RCgxLCAxKTwvdGV4dD4KICA8Y2lyY2xlIGN4PSI2NSIgY3k9IjE3NSIgcj0iNCIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjIwIiB5PSIxODIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkEoLTIsIC0yKTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-10-42",
+      "num": "10.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a, b, c are in A.P., then the straight lines ax + by + c = 0 will always pass through ____.",
+      "options": [],
+      "answer": "$(1, -2)$",
+      "answerText": "$(1, -2)$",
+      "solution": "Since $a, b, c$ are in A.P., $2b = a + c \\implies a(1) + b(-2) + c = 0$.\nThus every line $ax + by + c = 0$ passes through $(1, -2)$."
+    },
+    {
+      "id": "ex-10-43",
+      "num": "10.43",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The line which cuts off equal intercept from the axes and pass through the point (1, –2) is ____.",
+      "options": [],
+      "answer": "$x + y + 1 = 0$",
+      "answerText": "$x + y + 1 = 0$",
+      "solution": "Equal intercepts give $x + y = a$. Passing through $(1, -2)$ gives $a = -1 \\implies x + y + 1 = 0$."
+    },
+    {
+      "id": "ex-10-44",
+      "num": "10.44",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Equations of the lines through the point (3, 2) and making an angle of 45° with the line x – 2y = 3 are ____.",
+      "options": [],
+      "answer": "$3x - y - 7 = 0$ and $x + 3y - 9 = 0$",
+      "answerText": "$3x - y - 7 = 0$ and $x + 3y - 9 = 0$",
+      "solution": "Slopes making $45^\\circ$ with $m_1 = \\dfrac{1}{2}$ are $m = 3$ and $m = -\\dfrac{1}{3}$. Through $(3, 2)$: $3x - y - 7 = 0$ and $x + 3y - 9 = 0$."
+    },
+    {
+      "id": "ex-10-45",
+      "num": "10.45",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The points (3, 4) and (2, – 6) are situated on the ____ of the line 3x – 4y – 8 = 0.",
+      "options": [],
+      "answer": "opposite sides",
+      "answerText": "opposite sides",
+      "solution": "For $L(x, y) = 3x - 4y - 8$: $L(3, 4) = 9 - 16 - 8 = -15 < 0$ and $L(2, -6) = 6 + 24 - 8 = 22 > 0$.\nSince they have opposite signs, the points lie on opposite sides of the line."
+    },
+    {
+      "id": "ex-10-46",
+      "num": "10.46",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A point moves so that square of its distance from the point (3, –2) is numerically equal to its distance from the line 5x – 12y = 3. The equation of its locus is ____.",
+      "options": [],
+      "answer": "$13(x^2 + y^2) - 83x + 64y + 182 = 0$ or $13(x^2 + y^2) - 73x + 40y + 176 = 0$",
+      "answerText": "$13(x^2 + y^2) - 83x + 64y + 182 = 0$ or $13(x^2 + y^2) - 73x + 40y + 176 = 0$",
+      "solution": "Given $(x - 3)^2 + (y + 2)^2 = \\dfrac{|5x - 12y - 3|}{13}$.\nTaking the $+$ sign: $13(x^2 + y^2 - 6x + 4y + 13) = 5x - 12y - 3 \\implies 13(x^2 + y^2) - 83x + 64y + 172 = 0$ (or with $-$ sign: $13(x^2 + y^2) - 73x + 40y + 166 = 0$)."
+    },
+    {
+      "id": "ex-10-47",
+      "num": "10.47",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Locus of the mid-points of the portion of the line x sin θ + y cos θ = p intercepted between the axes is ____.",
+      "options": [],
+      "answer": "$4x^2 y^2 = p^2(x^2 + y^2)$",
+      "answerText": "$4x^2 y^2 = p^2(x^2 + y^2)$",
+      "solution": "Intercepts are $A\\left(\\dfrac{p}{\\sin\\theta}, 0\\right)$ and $B\\left(0, \\dfrac{p}{\\cos\\theta}\\right)$. Midpoint $(h, k)$ gives $\\sin\\theta = \\dfrac{p}{2h}$ and $\\cos\\theta = \\dfrac{p}{2k}$.\nUsing $\\sin^2\\theta + \\cos^2\\theta = 1$: $\\dfrac{p^2}{4h^2} + \\dfrac{p^2}{4k^2} = 1 \\implies 4x^2 y^2 = p^2(x^2 + y^2)$."
+    },
+    {
+      "id": "ex-10-48",
+      "num": "10.48",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the vertices of a triangle have integral coordinates, then the triangle can not be equilateral.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. A triangle with integer vertices has rational area $\\dfrac{1}{2}|x_1(y_2 - y_3) + \\dots|$, whereas an equilateral triangle with integer vertices has integer $a^2$ and irrational area $\\dfrac{\\sqrt{3}}{4}a^2$ — a contradiction."
+    },
+    {
+      "id": "ex-10-49",
+      "num": "10.49",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The points A (– 2, 1), B (0, 5), C (– 1, 2) are collinear.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Slope of $AB = \\dfrac{5 - 1}{0 - (-2)} = 2$, while slope of $BC = \\dfrac{2 - 5}{-1 - 0} = 3 \\neq 2$."
+    },
+    {
+      "id": "ex-10-50",
+      "num": "10.50",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Equation of the line passing through the point $(a\\cos^3\\theta, a\\sin^3\\theta)$ and perpendicular to the line $x\\sec\\theta + y\\operatorname{cosec}\\theta = a$ is $x\\cos\\theta - y\\sin\\theta = a\\sin 2\\theta$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Slope of $x\\sec\\theta + y\\operatorname{cosec}\\theta = a$ is $-\\tan\\theta$, so perpendicular slope is $\\cot\\theta$.\nEquation through $(a\\cos^3\\theta, a\\sin^3\\theta)$: $x\\cos\\theta - y\\sin\\theta = a(\\cos^4\\theta - \\sin^4\\theta) = a\\cos 2\\theta \\neq a\\sin 2\\theta$."
+    },
+    {
+      "id": "ex-10-51",
+      "num": "10.51",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The straight line 5x + 4y = 0 passes through the point of intersection of the straight lines x + 2y – 10 = 0 and 2x + y + 5 = 0.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Solving $x + 2y = 10$ and $2x + y = -5$ gives $(-\\frac{20}{3}, \\frac{25}{3})$. Substituting in $5x + 4y = -\\dfrac{100}{3} + \\dfrac{100}{3} = 0$."
+    },
+    {
+      "id": "ex-10-52",
+      "num": "10.52",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The vertex of an equilateral triangle is $(2, 3)$ and the equation of the opposite side is $x + y = 2$. Then the other two sides are $y - 3 = (2 \\pm \\sqrt{3})(x - 2)$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Sides making $60^\\circ$ with slope $-1$ satisfy $\\left|\\dfrac{m + 1}{1 - m}\\right| = \\sqrt{3} \\implies m = 2 \\pm \\sqrt{3}$. Through $(2, 3)$: $y - 3 = (2 \\pm \\sqrt{3})(x - 2)$."
+    },
+    {
+      "id": "ex-10-53",
+      "num": "10.53",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of the line joining the point $(3, 5)$ to the point of intersection of the lines $4x + y - 1 = 0$ and $7x - 3y - 35 = 0$ is equidistant from the points $(0, 0)$ and $(8, 34)$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Intersection of $4x + y = 1$ and $7x - 3y = 35$ is $(2, -7)$. Line through $(3, 5)$ and $(2, -7)$ is $12x - y - 31 = 0$.\nDistances from $(0, 0)$ and $(8, 34)$ are $\\dfrac{|-31|}{\\sqrt{145}} = \\dfrac{31}{\\sqrt{145}}$ and $\\dfrac{|96 - 34 - 31|}{\\sqrt{145}} = \\dfrac{31}{\\sqrt{145}}$ — equal."
+    },
+    {
+      "id": "ex-10-54",
+      "num": "10.54",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The line $\\dfrac{x}{a} + \\dfrac{y}{b} = 1$ moves in such a way that $\\dfrac{1}{a^2} + \\dfrac{1}{b^2} = \\dfrac{1}{c^2}$, where $c$ is a constant. The locus of the foot of the perpendicular from the origin on the given line is $x^2 + y^2 = c^2$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Distance of the line from $(0, 0)$ is $p = \\dfrac{1}{\\sqrt{1/a^2 + 1/b^2}} = c$. So the foot of perpendicular $(h, k)$ always lies at distance $c$ from the origin: $x^2 + y^2 = c^2$."
+    },
+    {
+      "id": "ex-10-55",
+      "num": "10.55",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The lines ax + 2y + 1 = 0, bx + 3y + 1 = 0 and cx + 4y + 1 = 0 are concurrent if a, b, c are in G.P.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. For concurrency, $\\begin{vmatrix} a & 2 & 1 \\\\ b & 3 & 1 \\\\ c & 4 & 1 \\end{vmatrix} = 0 \\implies a - 2b + c = 0 \\implies 2b = a + c$, so $a, b, c$ must be in A.P., not G.P."
+    },
+    {
+      "id": "ex-10-56",
+      "num": "10.56",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Line joining the points $(3, -4)$ and $(-2, 6)$ is perpendicular to the line joining the points $(-3, 6)$ and $(9, -18)$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Slopes are $m_1 = \\dfrac{6 - (-4)}{-2 - 3} = -2$ and $m_2 = \\dfrac{-18 - 6}{9 - (-3)} = -2$. Since $m_1 = m_2$, the lines are parallel, not perpendicular."
+    },
+    {
+      "id": "ex-10-58",
+      "num": "10.58",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match the value of $\\lambda$ if the line $(2x + 3y + 4) + \\lambda(6x - y + 12) = 0$ is:\n(a) parallel to $y$-axis — (i) $\\lambda = -\\dfrac{3}{4}$\n(b) perpendicular to $7x + y - 4 = 0$ — (ii) $\\lambda = -\\dfrac{1}{3}$\n(c) passes through $(1, 2)$ — (iii) $\\lambda = -\\dfrac{17}{41}$\n(d) parallel to $x$-axis — (iv) $\\lambda = 3$",
+      "options": [],
+      "answer": "(a) $\\leftrightarrow$ (iv), (b) $\\leftrightarrow$ (iii), (c) $\\leftrightarrow$ (i), (d) $\\leftrightarrow$ (ii)",
+      "answerText": "(a) $\\leftrightarrow$ (iv), (b) $\\leftrightarrow$ (iii), (c) $\\leftrightarrow$ (i), (d) $\\leftrightarrow$ (ii)",
+      "solution": "The line is $(2 + 6\\lambda)x + (3 - \\lambda)y + (4 + 12\\lambda) = 0$.\n- (a) Parallel to $y$-axis: $3 - \\lambda = 0 \\implies \\lambda = 3$ (iv).\n- (b) Perpendicular to $7x + y - 4 = 0$: $7(2 + 6\\lambda) + (3 - \\lambda) = 0 \\implies 41\\lambda = -17 \\implies \\lambda = -\\dfrac{17}{41}$ (iii).\n- (c) Through $(1, 2)$: $12 + 16\\lambda = 0 \\implies \\lambda = -\\dfrac{3}{4}$ (i).\n- (d) Parallel to $x$-axis: $2 + 6\\lambda = 0 \\implies \\lambda = -\\dfrac{1}{3}$ (ii)."
+    },
+    {
+      "id": "ex-10-59",
+      "num": "10.59",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match the equation of the line through the intersection of $2x - 3y = 0$ and $4x - 5y = 2$ and:\n(a) through $(2, 1)$ — (i) $2x - y = 4$\n(b) perpendicular to $x + 2y + 1 = 0$ — (ii) $x + y - 5 = 0$\n(c) parallel to $3x - 4y + 5 = 0$ — (iii) $x - y - 1 = 0$\n(d) equally inclined to the axes — (iv) $3x - 4y - 1 = 0$",
+      "options": [],
+      "answer": "(a) $\\leftrightarrow$ (iii), (b) $\\leftrightarrow$ (i), (c) $\\leftrightarrow$ (iv), (d) $\\leftrightarrow$ (ii)",
+      "answerText": "(a) $\\leftrightarrow$ (iii), (b) $\\leftrightarrow$ (i), (c) $\\leftrightarrow$ (iv), (d) $\\leftrightarrow$ (ii)",
+      "solution": "Intersection of $2x - 3y = 0$ and $4x - 5y = 2$ is $(3, 2)$.\n- (a) Through $(3, 2)$ and $(2, 1)$: $x - y - 1 = 0$ (iii).\n- (b) Slope $2$ through $(3, 2)$: $2x - y = 4$ (i).\n- (c) Slope $\\dfrac{3}{4}$ through $(3, 2)$: $3x - 4y - 1 = 0$ (iv).\n- (d) Slope $-1$ through $(3, 2)$: $x + y - 5 = 0$ (ii)."
+    }
+  ]
+}

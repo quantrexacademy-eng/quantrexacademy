@@ -1,0 +1,107 @@
+{
+  "bookId": "maths-9-p1",
+  "chapterId": "ch1-orienting-yourself-the-use-of-coordinates",
+  "chapterTitle": "Orienting Yourself: The Use of Coordinates",
+  "section": "exercise",
+  "count": 8,
+  "questions": [
+    {
+      "id": "ex-1-1",
+      "num": "1.1.1",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What are the standard widths for a room door? Look around your home and in school.",
+      "options": [],
+      "answer": "Room doors are usually about 75 cm to 90 cm wide.",
+      "answerText": "Room doors are usually about 75 cm to 90 cm wide.",
+      "solution": "A common room door is about $75$ cm to $90$ cm wide and about $2$ m high.\n\nBathroom doors are often a little narrower, about $60$ cm to $75$ cm.\n\nMain entrance doors are usually wider, about $90$ cm to $120$ cm.\n\nMeasure a few doors at home or in school and compare them with these usual widths."
+    },
+    {
+      "id": "ex-1-2",
+      "num": "1.1.2",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Are the doors in your school suitable for people in wheelchairs? What can you say about the coordinates of points that are not on either coordinate axis?",
+      "options": [],
+      "answer": "A wheelchair-accessible door should be at least 90 cm (about 3 ft) wide. Any point not on either coordinate axis has both coordinates non-zero ($x \\neq 0$ and $y \\neq 0$) and lies in one of the four quadrants.",
+      "answerText": "A wheelchair-accessible door should be at least 90 cm (about 3 ft) wide. Any point not on either coordinate axis has both coordinates non-zero ($x \\neq 0$ and $y \\neq 0$) and lies in one of the four quadrants.",
+      "solution": "- Standard wheelchair accessibility requires a clear doorway width of at least **$90\\text{ cm}$** ($\\approx 3\\text{ ft}$), so check whether school doors meet this width.\n- Points on the x-axis have $y = 0$, and points on the y-axis have $x = 0$. Any point **not on either axis** has **$x \\neq 0$ and $y \\neq 0$**, placing it strictly inside Quadrant I, II, III, or IV.",
+      "figure": "data/ncert/figures/maths-9-p1/fig-1-4.png",
+      "figureCaption": "Fig. 1.4"
+    },
+    {
+      "id": "ex-1-3",
+      "num": "1.1.3",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Does point Q (y, x) ever coincide with point P (x, y)? Justify your answer.",
+      "options": [],
+      "answer": "Only when $x = y$.",
+      "answerText": "Only when $x = y$.",
+      "solution": "The point $P(x, y)$ and the point $Q(y, x)$ are the same only when the two coordinates are equal.\n\nIf $x = y$, then $(x, y) = (y, x)$, so $P$ and $Q$ coincide.\n\nIf $x \\ne y$, then $(x, y) \\ne (y, x)$, so $P$ and $Q$ are different points.\n\nFor example, $(2, 5)$ and $(5, 2)$ are different, while $(3, 3)$ and $(3, 3)$ are the same.\n\nSo $Q(y, x)$ coincides with $P(x, y)$ only when $x = y$."
+    },
+    {
+      "id": "ex-1-4",
+      "num": "1.1.4",
+      "tag": "Exercise 1.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If x ≠ y, then (x, y) ≠ (y, x); and (x, y) = (y, x) if and only if x = y. Is this claim true?",
+      "options": [],
+      "answer": "Yes, the claim is true.",
+      "answerText": "Yes, the claim is true.",
+      "solution": "Two ordered pairs are equal only when the first coordinates are equal and the second coordinates are equal.\n\nIf $x \\ne y$, the first coordinate of $(x, y)$ is not the first coordinate of $(y, x)$. So $(x, y) \\ne (y, x)$.\n\nIf $x = y$, both pairs become $(x, x)$, so $(x, y) = (y, x)$.\n\nTherefore the claim is true."
+    },
+    {
+      "id": "ex-1-5",
+      "num": "1.2.1",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "\u0007Place Reiaan’s rectangular study table with three of its feet at the points (8, 9), (11, 9) and (11, 7).\n(i) Where will the fourth foot of the table be?\n(ii) Is this a good spot for the table?\n(iii)\t\u0007What is the width of the table? The length? Can you make out the height of the table?",
+      "options": [],
+      "answer": "(i) $(8, 7)$\n(ii) Yes, it leaves clear walking space near the door and window while fitting neatly along the wall.\n(iii) Length $= 3\\text{ units}$, breadth $= 2\\text{ units}$, area $= 6\\text{ sq. units}$.",
+      "answerText": "(i) $(8, 7)$\n(ii) Yes, it leaves clear walking space near the door and window while fitting neatly along the wall.\n(iii) Length $= 3\\text{ units}$, breadth $= 2\\text{ units}$, area $= 6\\text{ sq. units}$.",
+      "solution": "**(i)** Opposite sides of a rectangle are parallel to the axes. Three corners are $(8,9), (11,9), (11,7)$, so the fourth corner has $x = 8$ and $y = 7$: **$(8, 7)$**.\n\n**(ii)** Yes, placing the table from $x=8$ to $11$ and $y=7$ to $9$ keeps the doorway clear and leaves comfortable room to sit.\n\n**(iii)** Dimensions: length $= 11 - 8 = 3\\text{ units}$, width $= 9 - 7 = 2\\text{ units}$, area $= 3 \\times 2 = 6\\text{ sq. units}$."
+    },
+    {
+      "id": "ex-1-6",
+      "num": "1.2.2",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "\u0007If the bathroom door has a hinge at B1 and opens into the bedroom, will it hit the wardrobe? Are there any changes you would suggest if the door is made wider?",
+      "options": [],
+      "answer": "The present door does not hit the wardrobe. A wider door may hit it, so open it into the bathroom or shift the wardrobe.",
+      "answerText": "The present door does not hit the wardrobe. A wider door may hit it, so open it into the bathroom or shift the wardrobe.",
+      "solution": "In Fig. 1.5, the bathroom door is hinged at $B_1$ on the wall between the bathroom and the bedroom.\n\nIf it opens into the bedroom, it swings in an arc whose radius is the width of the door.\n\nThe wardrobe stands along the lower wall of the bedroom, a little away from this door. With the present width, the swinging door stays clear of the wardrobe.\n\nIf the door is made wider, the arc becomes larger and can reach the wardrobe.\n\nA safe change is to let the door open into the bathroom, or to move the wardrobe farther from the door."
+    },
+    {
+      "id": "ex-1-7",
+      "num": "1.2.3",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Look at Reiaan’s bathroom.\n(i)\t\u0007What are the coordinates of the four corners O, F, R, and P of the bathroom?\n(ii)\t\u0007What is the shape of the showering area SHWR in Reiaan’s bathroom? Write the coordinates of the four corners.\n(iii)\t\u0007Mark off a 3 ft × 2 ft space for the washbasin and a 2 ft × 3 ft space for the toilet. Write the coordinates of the corners of these spaces.",
+      "options": [],
+      "answer": "(i) Read the four corner coordinates $O(0,0), F, R, P$ directly from Reiaan's room grid.\n(ii) The showering area $SHWR$ is a rectangle/square whose four corner coordinates are read as $(x, y)$ from the grid.",
+      "answerText": "(i) Read the four corner coordinates $O(0,0), F, R, P$ directly from Reiaan's room grid.\n(ii) The showering area $SHWR$ is a rectangle/square whose four corner coordinates are read as $(x, y)$ from the grid.",
+      "solution": "In the coordinate plan of Reiaan's bathroom:\n- **(i)** Starting from the origin $O(0, 0)$, read the horizontal distance ($x$-coordinate) and vertical distance ($y$-coordinate) of corners $F, R,$ and $P$.\n- **(ii)** Opposite sides of $SHWR$ are horizontal and vertical (meeting at $90^\\circ$), so it forms a **rectangle** (or square if all four sides are equal); list the $(x, y)$ pairs of $S, H, W,$ and $R$ from the grid."
+    },
+    {
+      "id": "ex-1-8",
+      "num": "1.2.4",
+      "tag": "Exercise 1.2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Other rooms in the house:\n(i)\t\u0007Reiaan’s room door leads from the dining room which has the length 18 ft and width 15 ft. The length of the dining room extends from point P to point A. Sketch the dining room and mark the coordinates of its corners.\n(ii)\t\u0007Place a rectangular 5 ft × 3 ft dining table precisely in the centre of the dining room. Write down the coordinates of the feet of the table.",
+      "options": [],
+      "answer": "(i) Mark the dining room rectangle ($18\\text{ ft} \\times 15\\text{ ft}$) extending from $P$ to $A$ on the coordinate grid using the same scale.\n(ii) Use horizontal and vertical coordinate differences to determine the remaining corner coordinates.",
+      "answerText": "(i) Mark the dining room rectangle ($18\\text{ ft} \\times 15\\text{ ft}$) extending from $P$ to $A$ on the coordinate grid using the same scale.\n(ii) Use horizontal and vertical coordinate differences to determine the remaining corner coordinates.",
+      "solution": "With length $= 18\\text{ ft}$ along $PA$ and width $= 15\\text{ ft}$ perpendicular to $PA$:\n- Place one edge along the line $PA$ of length $18$ units.\n- Extend $15$ units perpendicular to $PA$ to locate the other two vertices.\n- Since opposite sides of a rectangle are parallel to the axes, the four corners share pairs of $x$- and $y$-coordinates differing by $18$ and $15$."
+    }
+  ]
+}

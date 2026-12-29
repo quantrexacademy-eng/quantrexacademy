@@ -1,0 +1,443 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch10-wave-optics",
+  "chapterTitle": "Wave Optics",
+  "section": "exemplar",
+  "count": 23,
+  "questions": [
+    {
+      "id": "ex-10-1",
+      "num": "10.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider a light beam incident from air to a glass slab at Brewster's angle as shown in Fig. 10.1. A polaroid is placed in the path of the emergent ray at point $P$ and rotated about an axis passing through the centre and perpendicular to the plane of the polaroid.",
+      "options": [
+        {
+          "label": "a",
+          "text": "For a particular orientation there shall be darkness as observed through the polaroid"
+        },
+        {
+          "label": "b",
+          "text": "The intensity of light as seen through the polaroid shall be independent of the rotation"
+        },
+        {
+          "label": "c",
+          "text": "The intensity of light as seen through the polaroid shall go through a minimum but not zero for two orientations of the polaroid"
+        },
+        {
+          "label": "d",
+          "text": "The intensity of light as seen through the polaroid shall go through a minimum for four orientations of the polaroid"
+        }
+      ],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "At Brewster's angle, the reflected ray is completely plane polarised, whereas the refracted (and emergent) ray at $P$ is only **partially polarised**.\nRotating the polaroid through $360^\\circ$ therefore produces two non-zero minima (separated by $180^\\circ$).\nHence, the correct option is **(c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEwLjEgQnJld3N0ZXIgYW5nbGUgZ2xhc3Mgc2xhYiI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1wdXJwbGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjN2UyMmNlIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzOTgiIGhlaWdodD0iMjE2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjx0ZXh0IHg9IjIwMC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5GaWcuIDEwLjE6IExpZ2h0IEluY2lkZW50IG9uIEdsYXNzIFNsYWIgYXQgQnJld3N0ZXIncyBBbmdsZTwvdGV4dD48cmVjdCB4PSIxMTUiIHk9Ijk1IiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjU4IiBmaWxsPSIjZGJlYWZlIiBmaWxsLW9wYWNpdHk9IjAuNTUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMTY1IiB5MT0iNDUiIHgyPSIxNjUiIHkyPSIxNzAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PGxpbmUgeDE9Ijg1LjAiIHkxPSI0NS4wIiB4Mj0iMTY1LjAiIHkyPSI5NS4wIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+PGxpbmUgeDE9IjE2NS4wIiB5MT0iOTUuMCIgeDI9IjI0NS4wIiB5Mj0iNDUuMCIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+PGxpbmUgeDE9IjE2NS4wIiB5MT0iOTUuMCIgeDI9IjIwMC4wIiB5Mj0iMTUzLjAiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLWJsdWUpIi8+PGxpbmUgeDE9IjIwMC4wIiB5MT0iMTUzLjAiIHgyPSIyODUuMCIgeTI9IjIwMC4wIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1pbmRpZ28pIi8+PGVsbGlwc2UgY3g9IjI2MiIgY3k9IjE4NyIgcng9IjgiIHJ5PSIxOCIgZmlsbD0iI2ZlZjNjNyIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIiIHRyYW5zZm9ybT0icm90YXRlKC0zMCAyNjIgMTg3KSIvPjx0ZXh0IHg9IjI3OCIgeT0iMTgyIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPlBvbGFyb2lkIFA8L3RleHQ+PHRleHQgeD0iMTQwIiB5PSI3MiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij7OuF9CPC90ZXh0Pjx0ZXh0IHg9IjI1OCIgeT0iNTYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMxNTgwM2QiPlBsYW5lIHBvbGFyaXNlZDwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSI+UGFydGlhbGx5IHBvbGFyaXNlZDwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-10-2",
+      "num": "10.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider sunlight incident on a slit of width 104 A. The image seen through the slit shall",
+      "options": [
+        {
+          "key": "a",
+          "text": "be a fine sharp slit white in colour at the center"
+        },
+        {
+          "key": "b",
+          "text": "a bright slit white at the center diffusing to zero intensities at the edges"
+        },
+        {
+          "key": "c",
+          "text": "a bright slit white at the center diffusing to regions of different colours"
+        },
+        {
+          "key": "d",
+          "text": "only be a diffused slit white in colour"
+        }
+      ],
+      "answer": "(a) be a fine sharp slit white in colour at the center",
+      "answerText": "(a) be a fine sharp slit white in colour at the center",
+      "solution": "Slit width $a = 10^4\\text{ \\AA} = 1000\\text{ nm}$, which is larger than visible wavelengths ($400\\text{--}700\\text{ nm}$). At the centre ($\\theta = 0$), all wavelengths interfere constructively to form a sharp white central maximum.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-10-3",
+      "num": "10.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider a ray of light incident from air onto a slab of glass (refractive index n) of width d, at an angle θ. The phase difference between the ray reflected by the top surface of the glass and the bottom surface is 1/ 2 4 πd  1 2 ",
+      "options": [
+        {
+          "key": "a",
+          "text": "1 – 2 sin θ  +π λ  n  1/2 4 πd  1 2 "
+        },
+        {
+          "key": "b",
+          "text": "1 – 2 sin θ  λ  n  1/2 4 πd  1 2  π"
+        },
+        {
+          "key": "c",
+          "text": "1 – 2 sin θ  + λ  n  2 1/ 2 4 πd  1 2 "
+        },
+        {
+          "key": "d",
+          "text": "1 – 2 sin θ  + 2π . λ  n "
+        }
+      ],
+      "answer": "(a) $\\dfrac{4\\pi d}{\\lambda}\\left(1 - \\dfrac{1}{n^2}\\sin^2\\theta\\right)^{1/2} + \\pi$",
+      "answerText": "(a) $\\dfrac{4\\pi d}{\\lambda}\\left(1 - \\dfrac{1}{n^2}\\sin^2\\theta\\right)^{1/2} + \\pi$",
+      "solution": "The geometrical optical path difference inside the slab is $2nd\\cos r = 2nd\\sqrt{1 - \\dfrac{\\sin^2\\theta}{n^2}}$. Reflection at the top air-glass interface introduces an extra phase change of $\\pi$, giving total phase difference $\\Delta\\phi = \\dfrac{4\\pi nd}{\\lambda}\\sqrt{1 - \\dfrac{\\sin^2\\theta}{n^2}} + \\pi$.\nHence, the correct option is **(a)**."
+    },
+    {
+      "id": "ex-10-4",
+      "num": "10.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a Young’s double slit experiment, the source is white light. One of the holes is covered by a red filter and another by a blue filter. In this case",
+      "options": [
+        {
+          "key": "a",
+          "text": "there shall be alternate interference patterns of red and blue"
+        },
+        {
+          "key": "b",
+          "text": "there shall be an interference pattern for red distinct from that for blue"
+        },
+        {
+          "key": "c",
+          "text": "there shall be no interference fringes"
+        },
+        {
+          "key": "d",
+          "text": "there shall be an interference pattern for red mixing with one for blue"
+        }
+      ],
+      "answer": "(c) there shall be no interference fringes",
+      "answerText": "(c) there shall be no interference fringes",
+      "solution": "Red light and blue light have different wavelengths and frequencies, so waves emerging from the two slits are incoherent and cannot produce a sustained interference pattern.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-10-5",
+      "num": "10.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Figure 10.2 shows a standard two-slit arrangement with slits $S_1, S_2$. $P_1, P_2$ are the two minima points on either side of $P$. At $P_2$ on the screen, there is a hole and behind $P_2$ is a second 2-slit arrangement with slits $S_3, S_4$ and a second screen behind them.",
+      "options": [
+        {
+          "key": "a",
+          "text": "There would be no interference pattern on the Screen second screen but it would be lighted"
+        },
+        {
+          "key": "b",
+          "text": "The second screen would be totally dark. Fig. 10.2"
+        },
+        {
+          "key": "c",
+          "text": "There would be a single bright point on the second screen"
+        },
+        {
+          "key": "d",
+          "text": "There would be a regular two slit pattern on the second screen"
+        }
+      ],
+      "answer": "(d) there would be no interference pattern on the second screen but it would be completely dark.",
+      "answerText": "(d) there would be no interference pattern on the second screen but it would be completely dark.",
+      "solution": "Since $P_2$ is a point of destructive interference (minimum), the resultant wave amplitude at the hole $P_2$ is zero. Consequently, no light passes through $P_2$ to illuminate $S_3$ and $S_4$, and the second screen remains dark.\nHence, the correct option is **(d)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEwLjIgZG91YmxlIHNsaXQgd2l0aCBob2xlIGF0IG1pbmltdW0gUDIiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIyMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiAxMC4yOiBUd28tU2xpdCBBcnJhbmdlbWVudCB3aXRoIFNlY29uZGFyeSBTbGl0cyBCZWhpbmQgUF8yPC90ZXh0PjxsaW5lIHgxPSI5MCIgeTE9IjQ1IiB4Mj0iOTAiIHkyPSIxOTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iOTAiIGN5PSI5NSIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPjxjaXJjbGUgY3g9IjkwIiBjeT0iMTQ1IiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iNzIiIHk9Ijk5IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlNfMTwvdGV4dD48dGV4dCB4PSI3MiIgeT0iMTQ5IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlNfMjwvdGV4dD48bGluZSB4MT0iMjEwIiB5MT0iNDUiIHgyPSIyMTAiIHkyPSIxNDgiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjIxMCIgeTE9IjE2MCIgeDI9IjIxMCIgeTI9IjE5NSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyMTAuMCIgY3k9IjkwLjAiIHI9IjMiIGZpbGw9IiMxZDRlZDgiLz48dGV4dCB4PSIyMTAuMCIgeT0iODIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWQ0ZWQ4Ij5QXzEgKG1pbik8L3RleHQ+PGNpcmNsZSBjeD0iMjEwLjAiIGN5PSIxMjAuMCIgcj0iMyIgZmlsbD0iIzFlMjkzYiIvPjx0ZXh0IHg9IjIxMC4wIiB5PSIxMTIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5QPC90ZXh0Pjx0ZXh0IHg9IjE5NiIgeT0iMTYyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlBfMiAoaG9sZSwgbWluKTwvdGV4dD48bGluZSB4MT0iMjg1IiB5MT0iOTUiIHgyPSIyODUiIHkyPSIxOTUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iMzU1IiB5MT0iNjUiIHgyPSIzNTUiIHkyPSIxOTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48dGV4dCB4PSIyODUiIHk9Ijg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGY3NjZlIj5TXzMsIFNfNDwvdGV4dD48dGV4dCB4PSIzNTUiIHk9IjU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMWUyOTNiIj5TY3JlZW4gMjwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMWUyOTNiIj5BdCBQXzIgaW50ZW5zaXR5IGlzIHplcm8gKG1pbmltdW0pLCBzbyBubyBsaWdodCBlbnRlcnMgYmVoaW5kIFBfMjwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-10-6",
+      "num": "10.6",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Two sources $S_1$ and $S_2$ of intensity $I_1$ and $I_2$ are placed in front of a screen. The pattern of intensity distribution seen in the central portion shows uniform fringes with zero minima. In this case, which of the following statements are true?",
+      "options": [
+        {
+          "label": "a",
+          "text": "$S_1$ and $S_2$ have the same intensities"
+        },
+        {
+          "label": "b",
+          "text": "$S_1$ and $S_2$ have a constant phase difference"
+        },
+        {
+          "label": "c",
+          "text": "$S_1$ and $S_2$ have the same phase"
+        },
+        {
+          "label": "d",
+          "text": "$S_1$ and $S_2$ have the same wavelength"
+        }
+      ],
+      "answer": "(a), (b), (d)",
+      "answerText": "(a), (b), (d)",
+      "solution": "A sustained interference pattern with zero minimum intensity ($I_{\\min} = (\\sqrt{I_1} - \\sqrt{I_2})^2 = 0$) requires equal intensities ($I_1 = I_2$), a constant phase difference (coherence), and the same wavelength.\nHence, the correct options are **(a), (b), and (d)**."
+    },
+    {
+      "id": "ex-10-7",
+      "num": "10.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider sunlight incident on a pinhole of width $10^3\\text{ \\AA}$. The image of the pinhole seen on a screen shall be:",
+      "options": [
+        {
+          "label": "a",
+          "text": "a sharp white ring"
+        },
+        {
+          "label": "b",
+          "text": "different from a geometrical image"
+        },
+        {
+          "label": "c",
+          "text": "a diffused central spot, white in colour"
+        },
+        {
+          "label": "d",
+          "text": "diffused coloured region around a sharp central white spot"
+        }
+      ],
+      "answer": "(b) and (d)",
+      "answerText": "(b) and (d)",
+      "solution": "Since the pinhole width $10^3\\text{ \\AA} = 100\\text{ nm}$ is smaller than visible wavelengths ($400\\text{--}700\\text{ nm}$), strong diffraction occurs. The image is completely different from the geometrical shadow, showing a central white spot surrounded by diffused coloured diffraction rings.\nHence, the correct options are **(b) and (d)**."
+    },
+    {
+      "id": "ex-10-8",
+      "num": "10.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider the diffraction patern for a small pinhole. As the size of the hole is increased",
+      "options": [
+        {
+          "key": "a",
+          "text": "the size decreases"
+        },
+        {
+          "key": "b",
+          "text": "the intensity increases"
+        },
+        {
+          "key": "c",
+          "text": "the size increases"
+        },
+        {
+          "key": "d",
+          "text": "the intensity decreases"
+        }
+      ],
+      "answer": "(a) and (b)",
+      "answerText": "(a) and (b)",
+      "solution": "Angular width of the central diffraction maximum is $\\theta \\approx \\dfrac{1.22\\lambda}{a}$. As pinhole diameter $a$ increases, the size of the central spot **decreases** while more light passes through, so the **intensity increases**.\nHence, the correct options are **(a) and (b)**."
+    },
+    {
+      "id": "ex-10-9",
+      "num": "10.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "For light diverging from a point source",
+      "options": [
+        {
+          "key": "a",
+          "text": "the wavefront is spherical"
+        },
+        {
+          "key": "b",
+          "text": "the intensity decreases in proportion to the distance squared"
+        },
+        {
+          "key": "c",
+          "text": "the wavefront is parabolic"
+        },
+        {
+          "key": "d",
+          "text": "the intensity at the wavefront does not depend on the distance"
+        }
+      ],
+      "answer": "(a) and (b)",
+      "answerText": "(a) and (b)",
+      "solution": "For light diverging from a point source, wavefronts are **spherical** and by energy conservation over area $4\\pi r^2$, intensity falls as $1/r^2$.\nHence, the correct options are **(a) and (b)**."
+    },
+    {
+      "id": "ex-10-10",
+      "num": "10.10",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is Huygen’s principle valid for longitudunal sound waves?",
+      "options": [],
+      "answer": "Yes.",
+      "answerText": "Yes.",
+      "solution": "**Yes.** Huygens' principle is a purely geometric wave-propagation principle valid for all types of waves—both transverse (light) and longitudinal (sound)."
+    },
+    {
+      "id": "ex-10-11",
+      "num": "10.11",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider a point at the focal point of a convergent lens. Another convergent lens of short focal length is placed on the other side. What is the nature of the wavefronts emerging from the final image?",
+      "options": [],
+      "answer": "Spherical wavefronts.",
+      "answerText": "Spherical wavefronts.",
+      "solution": "Light from the point source at the focus of the first converging lens emerges as a **plane wavefront**. The second converging lens focuses this plane wavefront to its focal point, from which **spherical wavefronts** diverge."
+    },
+    {
+      "id": "ex-10-12",
+      "num": "10.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What is the shape of the wavefront on earth for sunlight?",
+      "options": [],
+      "answer": "Practically a plane wavefront.",
+      "answerText": "Practically a plane wavefront.",
+      "solution": "The Sun emits spherical wavefronts, but since the Earth-Sun distance ($1.5 \\times 10^{11}\\text{ m}$) is huge compared to Earth's radius, the small portion intercepted on Earth is practically a **plane wavefront**."
+    },
+    {
+      "id": "ex-10-13",
+      "num": "10.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why is the diffraction of sound waves more evident in daily experience than that of light wave?",
+      "options": [],
+      "answer": "Sound wavelengths ($15\\text{ mm}$ to $15\\text{ m}$) are comparable to everyday obstacles, unlike light ($\\sim 5 \\times 10^{-7}\\text{ m}$).",
+      "answerText": "Sound wavelengths ($15\\text{ mm}$ to $15\\text{ m}$) are comparable to everyday obstacles, unlike light ($\\sim 5 \\times 10^{-7}\\text{ m}$).",
+      "solution": "Pronounced diffraction requires obstacle/aperture sizes comparable to wavelength. Audible sound waves ($20\\text{ Hz}\\text{--}20\\text{ kHz}$) have wavelengths from $15\\text{ mm}$ to $15\\text{ m}$, matching doors and windows. Visible light has $\\lambda \\sim 5 \\times 10^{-7}\\text{ m}$, far smaller than everyday apertures."
+    },
+    {
+      "id": "ex-10-14",
+      "num": "10.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The human eye has an approximate angular resolution of φ = 5.8 × 10 –4 rad and a typical photoprinter prints a minimum of 300 dpi (dots per inch, 1 inch = 2.54 cm). At what minimal distance z should a printed page be held so that one does not see the individual dots.",
+      "options": [],
+      "answer": "$z \\approx 14.6\\text{ cm}$",
+      "answerText": "$z \\approx 14.6\\text{ cm}$",
+      "solution": "Spacing between adjacent dots at $300\\text{ dpi}$:\n$$l = \\dfrac{2.54\\text{ cm}}{300} \\approx 8.47 \\times 10^{-3}\\text{ cm}$$\nFor dots not to be resolved as separate, the angle subtended at the eye must be $\\le \\phi = 5.8 \\times 10^{-4}\\text{ rad}$:\n$$z = \\dfrac{l}{\\phi} = \\dfrac{8.47 \\times 10^{-3}}{5.8 \\times 10^{-4}} \\approx 14.6\\text{ cm}$$"
+    },
+    {
+      "id": "ex-10-15",
+      "num": "10.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A polariod (I) is placed in front of a monochromatic source. Another polatiod (II) is placed in front of this polaroid (I) and rotated till no light passes. A third polaroid (III) is now placed in between (I) and (II). In this case, will light emerge from (II). Explain.",
+      "options": [],
+      "answer": "Yes, for all orientations except when the pass axis of (III) is parallel to (I) or (II).",
+      "answerText": "Yes, for all orientations except when the pass axis of (III) is parallel to (I) or (II).",
+      "solution": "Let polaroid (III) make an angle $\\theta$ with polaroid (I) (and hence $90^\\circ - \\theta$ with polaroid (II)). By Malus's law, if $I_0$ passes through (I), the transmitted intensity through (II) is:\n$$I = I_0 \\cos^2\\theta \\sin^2\\theta = \\dfrac{I_0}{4}\\sin^2(2\\theta)$$\nThus light emerges for all orientations except $\\theta = 0^\\circ$ or $90^\\circ$ (when (III) is parallel to (I) or (II))."
+    },
+    {
+      "id": "ex-10-16",
+      "num": "10.16",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Can reflection result in plane polarised light if the light is incident on the interface from the side with higher refractive index?",
+      "options": [],
+      "answer": "Yes, because Brewster's angle $\\theta_B$ is always less than the critical angle $\\theta_c$.",
+      "answerText": "Yes, because Brewster's angle $\\theta_B$ is always less than the critical angle $\\theta_c$.",
+      "solution": "When light travels from a denser medium ($n_1$) to a rarer medium ($n_2 < n_1$):\n$$\\tan\\theta_B = \\dfrac{n_2}{n_1} = \\sin\\theta_c$$\nSince $\\sin\\theta < \\tan\\theta$ for $0 < \\theta < 90^\\circ$, we have $\\sin\\theta_B < \\tan\\theta_B = \\sin\\theta_c \\implies \\theta_B < \\theta_c$.\nThus Brewster's angle is reached before total internal reflection, so reflection **can** produce plane-polarised light."
+    },
+    {
+      "id": "ex-10-17",
+      "num": "10.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For the same objective, find the ratio of the least separation between two points to be distinguished by a microscope for light  of 5000 A and electrons accelerated through 100V used as the illuminating substance.",
+      "options": [],
+      "answer": "$\\dfrac{d_{\\min}(\\text{electron})}{d_{\\min}(\\text{light})} \\approx 2.45 \\times 10^{-4}$",
+      "answerText": "$\\dfrac{d_{\\min}(\\text{electron})}{d_{\\min}(\\text{light})} \\approx 2.45 \\times 10^{-4}$",
+      "solution": "Limit of resolution of a microscope is $d_{\\min} = \\dfrac{1.22\\lambda}{2\\sin\\beta} \\propto \\lambda$.\n\nFor electrons accelerated through $V = 100\\text{ V}$, the de Broglie wavelength is:\n$$\\lambda_e = \\dfrac{12.27}{\\sqrt{V}}\\text{ \\AA} = \\dfrac{12.27}{\\sqrt{100}} = 1.227\\text{ \\AA}$$\n\nFor light of wavelength $\\lambda_L = 5000\\text{ \\AA}$:\n$$\\dfrac{d_{\\min}(\\text{electron})}{d_{\\min}(\\text{light})} = \\dfrac{\\lambda_e}{\\lambda_L} = \\dfrac{1.227}{5000} \\approx 2.45 \\times 10^{-4}$$"
+    },
+    {
+      "id": "ex-10-18",
+      "num": "10.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider a two slit interference arrangements (Fig. 10.4) such that the distance of the screen from the slits is half the distance between the slits. Obtain the value of D in terms of λ such that the first minima on the screen falls at a distance D from the centre O. S1 T1 OP = x P CO = D Source O S1C = CS2 = D S C S2 T2 Screen Fig. 10.4",
+      "options": [],
+      "answer": "$D = \\dfrac{\\lambda}{2(\\sqrt{5} - 1)}$",
+      "answerText": "$D = \\dfrac{\\lambda}{2(\\sqrt{5} - 1)}$",
+      "solution": "Here the slit separation is $2D$ (since screen distance $D$ is half the slit separation). For point $P$ at $x = D$ directly opposite $S_1$:\n$$S_1 P = D, \\quad S_2 P = \\sqrt{D^2 + (2D)^2} = \\sqrt{5}\\,D$$\n\nFor the first minimum at $P$, the path difference equals $\\dfrac{\\lambda}{2}$:\n$$(\\sqrt{5} - 1)D = \\dfrac{\\lambda}{2} \\implies D = \\dfrac{\\lambda}{2(\\sqrt{5} - 1)}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEwLjQgdHdvLXNsaXQgaW50ZXJmZXJlbmNlIGdlb21ldHJ5Ij48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkZpZy4gMTAuNDogVHdvLVNsaXQgR2VvbWV0cnkgd2l0aCBEID0gZC8yIChTXzEgU18yID0gMkQpPC90ZXh0PjxsaW5lIHgxPSIxMTAiIHkxPSI0NSIgeDI9IjExMCIgeTI9IjE5NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxsaW5lIHgxPSIyNzAiIHkxPSI0NSIgeDI9IjI3MCIgeTI9IjE5NSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxsaW5lIHgxPSI3MCIgeTE9IjEyMCIgeDI9IjMyMCIgeTI9IjEyMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWRhc2hhcnJheT0iNSw0Ii8+PGNpcmNsZSBjeD0iMTEwLjAiIGN5PSI3MC4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTEwLjAiIHk9IjYyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+U18xPC90ZXh0PjxjaXJjbGUgY3g9IjExMC4wIiBjeT0iMTcwLjAiIHI9IjMiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSIxMTAuMCIgeT0iMTg2LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+U18yPC90ZXh0PjxjaXJjbGUgY3g9IjI3MC4wIiBjeT0iNzAuMCIgcj0iMyIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjI3MC4wIiB5PSI2Mi4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZDRlZDgiPlAgKHggPSBEKTwvdGV4dD48bGluZSB4MT0iMTEwLjAiIHkxPSI3MC4wIiB4Mj0iMjcwLjAiIHkyPSI3MC4wIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1hbWJlcikiLz48bGluZSB4MT0iMTEwLjAiIHkxPSIxNzAuMCIgeDI9IjI3MC4wIiB5Mj0iNzAuMCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48dGV4dCB4PSIxOTAiIHk9IjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPlNfMSBQID0gRDwvdGV4dD48dGV4dCB4PSIyMDUiIHk9IjEzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5TXzIgUCA9IOKImihEwrIgKyA0RMKyKSA9IOKImjUgRDwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-10-19",
+      "num": "10.19",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Figure 10.5 shows a two-slit arrangement with a source $S$ emitting unpolarised light. $P$ is a polariser placed in front of slit $S_2$ with axis whose direction is not given. If $I_0$ is the intensity of the principal maxima when no polariser is present, calculate in the present case, the intensity of the principal maxima as well as of the first minima.",
+      "options": [],
+      "answer": "Principal maximum: $\\dfrac{5}{8} I_0$; first minimum: $\\dfrac{1}{8} I_0$.",
+      "answerText": "Principal maximum: $\\dfrac{5}{8} I_0$; first minimum: $\\dfrac{1}{8} I_0$.",
+      "solution": "Unpolarised light consists of two incoherent orthogonal components, each contributing $\\dfrac{I_0}{2}$ to the original maximum (so each slit contributes $\\dfrac{I_0}{8}$ per component).\n\nWhen polariser $P$ is placed over $S_2$:\n- The parallel component passes through both $S_1$ and $S_2$, giving $I_{\\parallel,\\max} = 4\\left(\\dfrac{I_0}{8}\\right) = \\dfrac{I_0}{2}$ and $I_{\\parallel,\\min} = 0$.\n- The perpendicular component passes only through $S_1$ (blocked at $S_2$), giving a uniform intensity $I_{\\perp} = \\dfrac{I_0}{8}$ everywhere.\n\nTherefore:\n- Intensity of principal maximum $= \\dfrac{I_0}{2} + \\dfrac{I_0}{8} = \\dfrac{5}{8} I_0$.\n- Intensity of first minimum $= 0 + \\dfrac{I_0}{8} = \\dfrac{1}{8} I_0$."
+    },
+    {
+      "id": "ex-10-20",
+      "num": "10.20",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In Fig. 10.6, $AC = CO = D$ and $S_1 C = S_2 C = d \\ll D$. A small transparent slab of thickness $l = \\dfrac{d}{4}$ and refractive index $\\mu = 1.5$ is placed along $AS_2$. What will be the distance from $O$ of the principal maxima and of the first minima on either side of the principal maxima obtained in the absence of the glass slab? (Given $d = \\lambda$.)",
+      "options": [],
+      "answer": "Principal maximum at $-\\dfrac{D}{16}$; first minima at $+\\dfrac{3D}{16}$ and $-\\dfrac{5D}{16}$.",
+      "answerText": "Principal maximum at $-\\dfrac{D}{16}$; first minima at $+\\dfrac{3D}{16}$ and $-\\dfrac{5D}{16}$.",
+      "solution": "The optical path difference at angle $\\theta$ on the screen is $\\Delta = 2d\\sin\\theta + (\\mu - 1)l = 2d\\sin\\theta + 0.5\\left(\\dfrac{d}{4}\\right) = 2d\\sin\\theta + \\dfrac{d}{8}$.\n\n- **Principal maximum** ($\\Delta = 0$): $2d\\sin\\theta_0 = -\\dfrac{d}{8} \\implies \\sin\\theta_0 = -\\dfrac{1}{16} \\implies y_0 \\approx D\\theta_0 = -\\dfrac{D}{16}$.\n\n- **First minima** ($\\Delta = \\pm\\dfrac{\\lambda}{2} = \\pm\\dfrac{d}{2}$):\n$$2d\\sin\\theta_1 = \\pm\\dfrac{d}{2} - \\dfrac{d}{8} \\implies \\sin\\theta_1 = +\\dfrac{3}{16} \\text{ or } -\\dfrac{5}{16}$$\nHence the first minima lie at $+\\dfrac{3D}{16}$ and $-\\dfrac{5D}{16}$ from $O$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEwLjYgc2xhYiBhbG9uZyBBUzIgaW4gWURTRSI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1wdXJwbGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjN2UyMmNlIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzOTgiIGhlaWdodD0iMjEwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjx0ZXh0IHg9IjIwMC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5GaWcuIDEwLjY6IFRyYW5zcGFyZW50IFNsYWIgKM68ID0gMS41KSBBbG9uZyBQYXRoIEFTXzI8L3RleHQ+PGNpcmNsZSBjeD0iNTUuMCIgY3k9IjEyNS4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iNTUuMCIgeT0iMTQxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+QTwvdGV4dD48bGluZSB4MT0iMTg1IiB5MT0iNDUiIHgyPSIxODUiIHkyPSIxOTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iMzM1IiB5MT0iNDUiIHgyPSIzMzUiIHkyPSIxOTUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iNDAiIHkxPSIxMjUiIHgyPSIzNjAiIHkyPSIxMjUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPjxjaXJjbGUgY3g9IjE4NS4wIiBjeT0iODUuMCIgcj0iMyIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjE4NS4wIiB5PSI3Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZDRlZDgiPlNfMTwvdGV4dD48Y2lyY2xlIGN4PSIxODUuMCIgY3k9IjE2NS4wIiByPSIzIiBmaWxsPSIjMWQ0ZWQ4Ii8+PHRleHQgeD0iMTg1LjAiIHk9IjE4MS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZDRlZDgiPlNfMjwvdGV4dD48cmVjdCB4PSIxMDgiIHk9IjEzNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiBmaWxsPSIjY2NmYmYxIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS44IiB0cmFuc2Zvcm09InJvdGF0ZSgxOCAxMTkgMTQ1KSIvPjxsaW5lIHgxPSI1NS4wIiB5MT0iMTI1LjAiIHgyPSIxODUuMCIgeTI9Ijg1LjAiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLWFtYmVyKSIvPjxsaW5lIHgxPSI1NS4wIiB5MT0iMTI1LjAiIHgyPSIxODUuMCIgeTI9IjE2NS4wIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1hbWJlcikiLz48bGluZSB4MT0iMTg1LjAiIHkxPSI4NS4wIiB4Mj0iMzM1LjAiIHkyPSIxNDguMCIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+PGxpbmUgeDE9IjE4NS4wIiB5MT0iMTY1LjAiIHgyPSIzMzUuMCIgeTI9IjE0OC4wIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1ncmVlbikiLz48Y2lyY2xlIGN4PSIzMzUuMCIgY3k9IjEyNS4wIiByPSIzIiBmaWxsPSIjMWUyOTNiIi8+PHRleHQgeD0iMzM1LjAiIHk9IjExNy4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPk88L3RleHQ+PGNpcmNsZSBjeD0iMzM1LjAiIGN5PSIxNDguMCIgcj0iMyIgZmlsbD0iIzE1ODAzZCIvPjx0ZXh0IHg9IjMzNS4wIiB5PSIxNjQuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTU4MDNkIj5QXzA8L3RleHQ+PHRleHQgeD0iMTE1IiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPlNsYWIgKM68PTEuNSk8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-10-21",
+      "num": "10.21",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Four identical monochromatic sources A,B,C,D as shown in the (Fig.10.7) produce waves of the same wavelength λ and are coherent. Two receiver R1 and R2 are at great but equal distaces from B. (i) Which of the two receivers picks up the larger signal? (ii) Which of the two receivers picks up the larger signal when B is turned off? (iii) Which of the two receivers picks up the larger signal when D is turned off? (iv) Which of the two receivers can distinguish which of the sources B or D has been turned off? R2 /2 /2 R1 A B C R1B = d = R2B /2 AB = BC = BD = λ/2 D Fig. 10.7",
+      "options": [],
+      "answer": "(i) $R_2$ picks up the larger signal ($4I_0$ vs $I_0$); (ii) $R_1$ picks up the larger signal if $B$ is switched off ($I_0$ vs $0$); (iii) $R_2$ picks up the larger signal if $D$ is switched off ($I_0$ vs $0$).",
+      "answerText": "(i) $R_2$ picks up the larger signal ($4I_0$ vs $I_0$); (ii) $R_1$ picks up the larger signal if $B$ is switched off ($I_0$ vs $0$); (iii) $R_2$ picks up the larger signal if $D$ is switched off ($I_0$ vs $0$).",
+      "solution": "Let each source produce amplitude $a$ (intensity $I_0 \\propto a^2$) at the distant receivers.\n\n(i) **All four sources on**:\n- At $R_1$: path differences relative to $A$ are $B: \\lambda/2$ (phase $\\pi$), $C: \\lambda$ ($2\\pi$), $D: \\lambda/2$ ($\\pi$). Since $D$ is at perpendicular distance $\\lambda/2$ from $B$, at distant $R_1$ along $AC$, $D$ is equidistant with $B$ (path difference $\\lambda/2$ from $A$). Thus $Y_A = a\\cos\\omega t$, $Y_B = -a\\cos\\omega t$, $Y_C = a\\cos\\omega t$, $Y_D = -a\\cos\\omega t \\implies$ resultant $= 0$ at $R_1$. At $R_2$ (along $DB$ extended), $A, B, C$ are equidistant from $R_2$ (phase $0$), while $D$ is farther by $\\lambda/2$ (phase $\\pi$). Resultant at $R_2$: $a + a + a - a = 2a \\implies I_{R_2} = 4I_0$. Thus $R_2$ picks up the larger signal.\n\n(ii) If $B$ is switched off:\n- At $R_1$: $a + a - a = a \\implies I_{R_1} = I_0$.\n- At $R_2$: $a + a - a = a \\implies I_{R_2} = I_0$. (Both receive equal signal $I_0$.)\n\n(iii) If $D$ is switched off:\n- At $R_1$: $a - a + a = a \\implies I_{R_1} = I_0$.\n- At $R_2$: $a + a + a = 3a \\implies I_{R_2} = 9I_0$. Thus $R_2$ picks up the larger signal.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEwLjcgZm91ciBjb2hlcmVudCBzb3VyY2VzIEEsIEIsIEMsIEQiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIxMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiAxMC43OiBGb3VyIENvaGVyZW50IFNvdXJjZXMgQSwgQiwgQywgRCBhbmQgUmVjZWl2ZXJzIFJfMSwgUl8yPC90ZXh0PjxjaXJjbGUgY3g9IjE0MC4wIiBjeT0iMTIwLjAiIHI9IjMiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSIxNDAuMCIgeT0iMTM2LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+QTwvdGV4dD48Y2lyY2xlIGN4PSIyMDAuMCIgY3k9IjEyMC4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMjAwLjAiIHk9IjEzNi4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNkYzI2MjYiPkI8L3RleHQ+PGNpcmNsZSBjeD0iMjYwLjAiIGN5PSIxMjAuMCIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjI2MC4wIiB5PSIxMzYuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjZGMyNjI2Ij5DPC90ZXh0PjxjaXJjbGUgY3g9IjIwMC4wIiBjeT0iNjUuMCIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjIwMC4wIiB5PSI1Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNkYzI2MjYiPkQ8L3RleHQ+PGxpbmUgeDE9IjE0MCIgeTE9IjEyMCIgeDI9IjI2MCIgeTI9IjEyMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz48bGluZSB4MT0iMjAwIiB5MT0iNjUiIHgyPSIyMDAiIHkyPSIxMjAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+PHRleHQgeD0iMTcwIiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMxZTI5M2IiPs67LzI8L3RleHQ+PHRleHQgeD0iMjMwIiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMxZTI5M2IiPs67LzI8L3RleHQ+PHRleHQgeD0iMjE0IiB5PSI5NSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzFlMjkzYiI+zrsvMjwvdGV4dD48bGluZSB4MT0iMjcwLjAiIHkxPSIxMjAuMCIgeDI9IjM1NS4wIiB5Mj0iMTIwLjAiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLWJsdWUpIi8+PHRleHQgeD0iMzYwIiB5PSIxMjQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPlJfMTwvdGV4dD48bGluZSB4MT0iMjAwLjAiIHkxPSIxMzYuMCIgeDI9IjIwMC4wIiB5Mj0iMTk1LjAiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLWdyZWVuKSIvPjx0ZXh0IHg9IjIxNiIgeT0iMTkyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5SXzI8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-10-22",
+      "num": "10.22",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The optical properties of a medium are governed by the relative permitivity (εr ) and relative permeability (µr ). The refractive index is defined as µr εr = n. For ordinary material εr > 0 and µr > 0 and the positive sign is taken for the square root. In 1964, a Russian scientist V. Veselago postulated the existence of material with εr < 0 and µr < 0. Since then such ‘metamaterials’ have been produced in the laboratories and their optical properties studied. For such materials n = – µr εr . As light enters a medium of such refractive index the phases travel away from the direction of propagation. (i) According to the description above show that if rays of light enter such a medium from air (refractive index =1) at an angle θ in 2nd quadrant, them the refracted beam is in the 3rd quadrant. (ii) Prove that Snell’s law holds for such a medium.",
+      "options": [],
+      "answer": "Snell's law with $n = -\\sqrt{\\varepsilon_r \\mu_r}$ gives refraction on the same side of the normal.",
+      "answerText": "Snell's law with $n = -\\sqrt{\\varepsilon_r \\mu_r}$ gives refraction on the same side of the normal.",
+      "solution": "(i) Using Huygens' wavefront construction with optical path length $n\\,l$ where $n = -|n| < 0$, equal optical path between incident wavefront $AE$ and refracted wavefront $CD$ requires:\n$$BC = n\\,AD = -|n|\\,AD$$\nFor this equality to hold with positive geometric lengths, the refracted ray must bend to the **same side of the normal** as the incident ray, satisfying $\\dfrac{\\sin i}{\\sin r} = -|n|$.\n\n(ii) A negative-index flat slab therefore refocuses diverging rays from a point source to form a real image (Veselago flat lens)."
+    },
+    {
+      "id": "ex-10-23",
+      "num": "10.23",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "To ensure almost 100 per cent transmittivity, photographic lenses are often coated with a thin layer of dielectric material. The refractive index of this material is intermediated between that of air and glass (which makes the optical element of the lens). A typically used dielectric film is MgF2 (n = 1.38). What should the thickness of the  film be so that at the center of the visible speetrum (5500 A ) there is maximum transmission.",
+      "options": [],
+      "answer": "Minimum film thickness $d = \\dfrac{\\lambda}{4 n_2}$.",
+      "answerText": "Minimum film thickness $d = \\dfrac{\\lambda}{4 n_2}$.",
+      "solution": "Since $n_1 (=1) < n_2 < n_3$, reflection at both the air-film interface and the film-glass interface produces a phase shift of $\\pi$, so the net reflection phase shift is zero.\n\nFor destructive interference of the two reflected rays at normal incidence (giving near-100% transmission), the optical path difference $2 n_2 d$ must equal $\\dfrac{\\lambda}{2}$:\n$$2 n_2 d = \\dfrac{\\lambda}{2} \\implies d = \\dfrac{\\lambda}{4 n_2}$$"
+    }
+  ]
+}

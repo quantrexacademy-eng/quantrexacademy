@@ -1,0 +1,787 @@
+{
+  "bookId": "physics-11-p1",
+  "chapterId": "ch7-gravitation",
+  "chapterTitle": "Gravitation",
+  "section": "exemplar",
+  "count": 38,
+  "questions": [
+    {
+      "id": "ex-8-1",
+      "num": "8.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The earth is an approximate sphere. If the interior contained matter which is not of the same density everywhere, then on the surface of the earth, the acceleration due to gravity",
+      "options": [
+        {
+          "key": "a",
+          "text": "will be directed towards the centre but not the same everywhere"
+        },
+        {
+          "key": "b",
+          "text": "will have the same value everywhere but not directed towards the centre"
+        },
+        {
+          "key": "c",
+          "text": "will be same everywhere in magnitude directed towards the centre"
+        },
+        {
+          "key": "d",
+          "text": "cannot be zero at any point"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "If Earth's interior density is non-uniform (not spherically symmetric), $g$ on the surface need not point strictly towards the geometric centre nor have the same magnitude everywhere. However, because every mass element attracts a surface test mass towards the interior of the sphere (into the same half-space), the net gravitational acceleration $g$ on the surface **cannot be zero at any point**.\n\n**Correct option:** (D)."
+    },
+    {
+      "id": "ex-8-2",
+      "num": "8.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "As observed from earth, the sun appears to move in an approximate circular orbit. For the motion of another planet like mercury as observed from earth, this would",
+      "options": [
+        {
+          "key": "a",
+          "text": "be similarly true"
+        },
+        {
+          "key": "b",
+          "text": "not be true because the force between earth and mercury is not inverse square law"
+        },
+        {
+          "key": "c",
+          "text": "not be true because the major gravitational force on mercury is due to sun"
+        },
+        {
+          "key": "d",
+          "text": "not be true because mercury is influenced by forces other than gravitational forces"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "The dominant gravitational force governing Mercury's motion is the pull of the **Sun** (not the Earth), so Mercury orbits the Sun in an ellipse. Relative to the moving Earth, Mercury's apparent path is a complex looped (retrograde) curve, not a circle.\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-8-3",
+      "num": "8.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Different points in earth are at slightly different distances from the sun and hence experience different forces due to gravitation. For a rigid body, we know that if various forces act at various points in it, the resultant motion is as if a net force acts on the c.m. (centre of mass) causing translation and a net torque at the c.m. causing rotation around an axis through the c.m. For the earth-sun system (approximating the earth as a uniform density sphere)",
+      "options": [
+        {
+          "key": "a",
+          "text": "the torque is zero"
+        },
+        {
+          "key": "b",
+          "text": "the torque causes the earth to spin"
+        },
+        {
+          "key": "c",
+          "text": "the rigid body result is not applicable since the earth is not even approximately a rigid body"
+        },
+        {
+          "key": "d",
+          "text": "the torque causes the earth to move around the sun"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "For a **uniform-density spherical** Earth, every gravitational pull from the Sun on symmetric volume elements combines into a single resultant force passing strictly through Earth's centre of mass (CM). Hence the **net gravitational torque about the CM is zero**.\n\n**Correct option:** (A)."
+    },
+    {
+      "id": "ex-8-4",
+      "num": "8.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Satellites orbiting the earth have finite life and sometimes debris of satellites fall to the earth. This is because,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the solar cells and batteries in satellites run out"
+        },
+        {
+          "key": "b",
+          "text": "the laws of gravitation predict a trajectory spiralling inwards"
+        },
+        {
+          "key": "c",
+          "text": "of viscous forces causing the speed of satellite and hence height to gradually decrease"
+        },
+        {
+          "key": "d",
+          "text": "of collisions with other satellites"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Even at satellite altitudes, traces of Earth's upper atmosphere exert a small **viscous drag** force that continuously dissipates the satellite's mechanical energy, causing its orbital height to decrease gradually until it spirals in and burns up or falls to Earth.\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-8-5",
+      "num": "8.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Both earth and moon are subject to the gravitational force of the sun. As observed from the sun, the orbit of the moon",
+      "options": [
+        {
+          "key": "a",
+          "text": "will be elliptical"
+        },
+        {
+          "key": "b",
+          "text": "will not be strictly elliptical because the total gravitational force on it is not central"
+        },
+        {
+          "key": "c",
+          "text": "is not elliptical but will necessarily be a closed curve"
+        },
+        {
+          "key": "d",
+          "text": "deviates considerably from being elliptical due to influence of planets other than earth"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "The Moon experiences gravitational forces from **both the Sun and the Earth**. As seen from the Sun, the resultant force on the Moon is **not a pure central force** directed strictly towards the Sun, so the Moon's orbit around the Sun is not strictly elliptical.\n\n**Correct option:** (B)."
+    },
+    {
+      "id": "ex-8-6",
+      "num": "8.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In our solar system, the inter-planetary region has chunks of matter (much smaller in size compared to planets) called asteroids. They",
+      "options": [
+        {
+          "key": "a",
+          "text": "will not move around the sun since they have very small masses compared to sun"
+        },
+        {
+          "key": "b",
+          "text": "will move in an irregular way because of their small masses and will drift away into outer space"
+        },
+        {
+          "key": "c",
+          "text": "will move around the sun in closed orbits but not obey Kepler’s laws"
+        },
+        {
+          "key": "d",
+          "text": "will move in orbits like planets and obey Kepler’s laws"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Since gravitational acceleration $a = \\dfrac{GM_{\\text{sun}}}{r^2}$ is completely independent of the orbiting body's mass, asteroids move around the Sun in elliptical orbits just like planets and strictly **obey Kepler's laws**.\n\n**Correct option:** (D)."
+    },
+    {
+      "id": "ex-8-7",
+      "num": "8.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Choose the wrong option.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Inertial mass is a measure of difficulty of accelerating a body by an external force whereas the gravitational mass is relevant in determining the gravitational force on it by an external mass"
+        },
+        {
+          "key": "b",
+          "text": "That the gravitational mass and inertial mass are equal is an experimental result"
+        },
+        {
+          "key": "c",
+          "text": "That the acceleration due to gravity on earth is the same for all bodies is due to the equality of gravitational mass and inertial mass"
+        },
+        {
+          "key": "d",
+          "text": "Gravitational mass of a particle like proton can depend on the presence of neighouring heavy objects but the inertial mass cannot"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Statement **(D) is wrong**: the gravitational mass of a particle (like a proton) is an intrinsic property of the particle and does **not** depend on the presence of neighbouring heavy objects. (Statements A, B, and C are all true.)\n\n**Correct option:** (D)."
+    },
+    {
+      "id": "ex-8-8",
+      "num": "8.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Particles of masses 2M, m and M are respectively at points A, B and C with AB = ½ (BC). m is much-much smaller than M and at time t = 0, they are all at rest (Fig. 8.1). At subsequent times before any collision takes place: A B C 2M m M Fig. 8.1",
+      "options": [
+        {
+          "key": "a",
+          "text": "m will remain at rest"
+        },
+        {
+          "key": "b",
+          "text": "m will move towards M"
+        },
+        {
+          "key": "c",
+          "text": "m will move towards 2M"
+        },
+        {
+          "key": "d",
+          "text": "m will have oscillatory motion"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Let $AB = r$, so $BC = 2r$. Forces on mass $m$ at $B$:\n- Towards $A$ ($2M$): $F_{BA} = \\dfrac{G(2M)m}{r^2} = \\dfrac{2GMm}{r^2}$.\n- Towards $C$ ($M$): $F_{BC} = \\dfrac{GMm}{(2r)^2} = \\dfrac{GMm}{4r^2}$.\n\nSince $F_{BA} > F_{BC}$, the net force on $m$ is directed towards $A$, so $m$ **moves towards** $2M$.\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-8-9",
+      "num": "8.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Which of the following options are correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Acceleration due to gravity decreases with increasing altitude"
+        },
+        {
+          "key": "b",
+          "text": "Acceleration due to gravity increases with increasing depth (assume the earth to be a sphere of uniform density)"
+        },
+        {
+          "key": "c",
+          "text": "Acceleration due to gravity increases with increasing latitude"
+        },
+        {
+          "key": "d",
+          "text": "Acceleration due to gravity is independent of the mass of the earth"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "- **(A) Correct:** $g_h = \\dfrac{g}{(1 + h/R)^2}$ decreases with increasing altitude.\n- **(B) Incorrect:** $g_d = g(1 - d/R)$ decreases with increasing depth.\n- **(C) Correct:** Due to Earth's rotation, $g_\\lambda = g - \\omega^2 R\\cos^2\\lambda$, which **increases** with increasing latitude $\\lambda$ (minimum at equator, maximum at poles).\n- **(D) Incorrect:** $g = \\dfrac{GM_E}{R_E^2}$ directly depends on Earth's mass.\n\n**Correct options:** (A) and (C)."
+    },
+    {
+      "id": "ex-8-10",
+      "num": "8.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "If the law of gravitation, instead of being inverse-square law, becomes an inverse-cube law-",
+      "options": [
+        {
+          "key": "a",
+          "text": "planets will not have elliptic orbits"
+        },
+        {
+          "key": "b",
+          "text": "circular orbits of planets is not possible"
+        },
+        {
+          "key": "c",
+          "text": "projectile motion of a stone thrown by hand on the surface of the earth will be approximately parabolic"
+        },
+        {
+          "key": "d",
+          "text": "there will be no gravitational force inside a spherical shell of uniform density"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "- **(A) Correct:** Closed elliptical orbits (Bertrand's theorem) occur for inverse-square ($1/r^2$) and linear ($r$) forces, not for an inverse-cube ($1/r^3$) force.\n- **(B) Incorrect:** Circular orbits are still mathematically possible (though unstable) when $\\dfrac{mv^2}{r} = \\dfrac{k}{r^3}$.\n- **(C) Correct:** Near Earth's surface ($h \\ll R$), gravity is still nearly constant and vertical, so a hand-thrown stone still follows an **approximately parabolic** path.\n- **(D) Incorrect:** Zero field inside a hollow spherical shell is a unique property of the inverse-square law.\n\n**Correct options:** (A) and (C)."
+    },
+    {
+      "id": "ex-8-11",
+      "num": "8.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "If the mass of sun were ten times smaller and gravitational constant G were ten times larger in magnitudes-",
+      "options": [
+        {
+          "key": "a",
+          "text": "walking on ground would became more difficult"
+        },
+        {
+          "key": "b",
+          "text": "the acceleration due to gravity on earth will not change"
+        },
+        {
+          "key": "c",
+          "text": "raindrops will fall much faster"
+        },
+        {
+          "key": "d",
+          "text": "airplanes will have to travel much faster"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "answerText": "(a), (c), (d)",
+      "solution": "If $G' = 10G$ and $M_S' = M_S/10$, then on Earth's surface $g' = \\dfrac{G'M_E}{R_E^2} = 10g$ (ten times larger!):\n- **(A) Correct:** Our weight $mg'$ becomes $10$ times greater, making walking much more difficult.\n- **(B) Incorrect:** $g$ becomes $10g$, not unchanged.\n- **(C) Correct:** Terminal velocity of raindrops increases ($v_T \\propto g'$), so rain falls much faster.\n- **(D) Correct:** To generate $10$ times greater aerodynamic lift ($L \\propto v^2$), airplanes must fly much faster ($\\sqrt{10}$ times faster).\n\n**Correct options:** (A), (C), and (D)."
+    },
+    {
+      "id": "ex-8-12",
+      "num": "8.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "If the sun and the planets carried huge amounts of opposite charges,",
+      "options": [
+        {
+          "key": "a",
+          "text": "all three of Kepler’s laws would still be valid"
+        },
+        {
+          "key": "b",
+          "text": "only the third law will be valid"
+        },
+        {
+          "key": "c",
+          "text": "the second law will not change"
+        },
+        {
+          "key": "d",
+          "text": "the first law will still be valid"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "An opposite electrostatic charge adds an attractive Coulomb force $\\dfrac{kq_1 q_2}{r^2}$ which is also an **inverse-square central force** just like gravity:\n- **(C) Correct:** Since the net force is still central, angular momentum (and areal velocity — Kepler's Second Law) is unchanged.\n- **(D) Correct:** Since the net force still obeys the $1/r^2$ law, planets still move in elliptical orbits (Kepler's First Law).\n- (A, B) Incorrect: Kepler's Third Law constant $\\dfrac{T^2}{a^3}$ now depends on each planet's charge-to-mass ratio $q/m$, so it is no longer the same for all planets.\n\n**Correct options:** (C) and (D)."
+    },
+    {
+      "id": "ex-8-13",
+      "num": "8.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "There have been suggestions that the value of the gravitational constant G becomes smaller when considered over very large time period (in billions of years) in the future. If that happens, for our earth,",
+      "options": [
+        {
+          "key": "a",
+          "text": "nothing will change"
+        },
+        {
+          "key": "b",
+          "text": "we will become hotter after billions of years"
+        },
+        {
+          "key": "c",
+          "text": "we will be going around but not strictly in closed orbits"
+        },
+        {
+          "key": "d",
+          "text": "after sufficiently long time we will leave the solar system"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "If $G$ decreases slowly over billions of years, the Sun's gravitational pull on Earth weakens continuously:\n- **(C) Correct:** Earth's orbit gradually spirals outwards and is **not strictly a closed ellipse**.\n- **(D) Correct:** After a sufficiently long time, as $G \\to 0$, Earth escapes the solar system.\n- (B) Incorrect: Moving farther from the Sun makes Earth colder, not hotter.\n\n**Correct options:** (C) and (D)."
+    },
+    {
+      "id": "ex-8-14",
+      "num": "8.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Supposing Newton’s law of gravitation for gravitation forces F1 and F2 between two masses m1 and m2 at positions r1 and r2 read n r m m  F1 = – F2 = – 123 GM 0 2  1 2 2  where M0 is a constant of dimension r12  M0  of mass, r12 = r1 – r2 and n is a number. In such a case,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the acceleration due to gravity on earth will be different for different objects"
+        },
+        {
+          "key": "b",
+          "text": "none of the three laws of Kepler will be valid"
+        },
+        {
+          "key": "c",
+          "text": "only the third law will become invalid"
+        },
+        {
+          "key": "d",
+          "text": "for n negative, an object lighter than water will sink in water"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "answerText": "(a), (c), (d)",
+      "solution": "With $F \\propto \\dfrac{(m_1 m_2)^n}{r^2}$ (for $n \\ne 1$):\n- **(A) Correct:** $g = \\dfrac{F}{m} \\propto m^{n-1}$ depends on the object's mass $m$, so $g$ differs for different objects!\n- **(C) Correct:** Since the force is still central and inverse-square, Kepler's 1st and 2nd laws still hold, but the 3rd law becomes invalid (since $T^2/r^3$ depends on planetary mass).\n- **(D) Correct:** If $n < 0$, a lighter object (smaller mass $m$) experiences a **larger** gravitational pull per unit mass than a heavier equal-volume water element, so an object lighter than water sinks!\n\n**Correct options:** (A), (C), and (D)."
+    },
+    {
+      "id": "ex-8-15",
+      "num": "8.15",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Which of the following are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "A polar satellite goes around the earth’s pole in north- south direction"
+        },
+        {
+          "key": "b",
+          "text": "A geostationary satellite goes around the earth in east-west direction"
+        },
+        {
+          "key": "c",
+          "text": "A geostationary satellite goes around the earth in west-east direction"
+        },
+        {
+          "key": "d",
+          "text": "A polar satellite goes around the earth in east-west direction"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "- **(A) Correct:** A polar satellite orbits over the North and South poles (north-south direction).\n- **(C) Correct:** A geostationary satellite orbits in the equatorial plane in the same sense as Earth's rotation, i.e., **west to east**.\n\n**Correct options:** (A) and (C)."
+    },
+    {
+      "id": "ex-8-16",
+      "num": "8.16",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The centre of mass of an extended body on the surface of the earth and its centre of gravity",
+      "options": [
+        {
+          "key": "a",
+          "text": "are always at the same point for any size of the body"
+        },
+        {
+          "key": "b",
+          "text": "are always at the same point only for spherical bodies"
+        },
+        {
+          "key": "c",
+          "text": "can never be at the same point"
+        },
+        {
+          "key": "d",
+          "text": "is close to each other for objects, say of sizes less than 100 m"
+        },
+        {
+          "key": "e",
+          "text": "both can change if the object is taken deep inside the earth"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Over distances much smaller than Earth's radius ($R_E \\approx 6400\\text{ km}$), such as objects of size less than $100\\text{ m}$, $g$ is practically uniform, so the centre of mass and centre of gravity are very **close to each other** (virtually coincident).\n\n**Correct option:** (D)."
+    },
+    {
+      "id": "ex-8-17",
+      "num": "8.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Molecules in air in the atmosphere are attracted by gravitational force of the earth. Explain why all of them do not fall into the earth just like an apple falling from a tree.",
+      "options": [],
+      "answer": "Molecules experience the vertically downward force due to gravity just like an apple falling from a tree. Due to thermal motion, which is random, their velocity is not in the vertical direction. The downward force of gravity causes the density of air in the atmosphere close to earth higher than the density as we go up.",
+      "answerText": "Molecules experience the vertically downward force due to gravity just like an apple falling from a tree. Due to thermal motion, which is random, their velocity is not in the vertical direction. The downward force of gravity causes the density of air in the atmosphere close to earth higher than the density as we go up.",
+      "solution": "Air molecules do experience downward gravity, but because of their **random thermal motion** at room temperature ($v_{\\text{rms}} \\approx 500\\text{ m s}^{-1}$), they constantly collide with one another and with Earth's surface in all directions. This thermal agitation keeps them distributed throughout the atmosphere rather than collapsing onto the ground like a macroscopic apple."
+    },
+    {
+      "id": "ex-8-18",
+      "num": "8.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Give one example each of central force and non-central force.",
+      "options": [],
+      "answer": "Central force; gravitational force of a point mass, electrostatic force due to a point charge. Non-central force: spin-dependent nuclear forces, magnetic force between two current carrying loops. Areal",
+      "answerText": "Central force; gravitational force of a point mass, electrostatic force due to a point charge. Non-central force: spin-dependent nuclear forces, magnetic force between two current carrying loops. Areal",
+      "solution": "- **Central force:** Gravitational force between two point masses (or electrostatic Coulomb force between two point charges), always directed along the line joining them.\n- **Non-central force:** Spin-dependent nuclear force between nucleons (or magnetic force between two current-carrying elements)."
+    },
+    {
+      "id": "ex-8-19",
+      "num": "8.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Draw areal velocity versus time graph for mars.",
+      "options": [],
+      "answer": "velocity t",
+      "answerText": "velocity t",
+      "solution": "By **Kepler's Second Law** (conservation of angular momentum), the areal velocity $\\dfrac{dA}{dt} = \\dfrac{L}{2m}$ of Mars around the Sun is **constant** at all times. Therefore, the areal velocity vs time graph is a **straight horizontal line parallel to the time axis**."
+    },
+    {
+      "id": "ex-8-20",
+      "num": "8.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What is the direction of areal velocity of the earth around the sun?",
+      "options": [],
+      "answer": "It is normal to the plane containing the earth and the sun as areal velocity ∆A 1 = r × v∆t . ∆t 2",
+      "answerText": "It is normal to the plane containing the earth and the sun as areal velocity ∆A 1 = r × v∆t . ∆t 2",
+      "solution": "Areal velocity is given by $\\dfrac{d\\vec{A}}{dt} = \\dfrac{1}{2}(\\vec{r}\\times\\vec{v}) = \\dfrac{\\vec{L}}{2m}$.\n\nSince both $\\vec{r}$ and $\\vec{v}$ lie in Earth's orbital plane, the direction of areal velocity is **perpendicular (normal) to the orbital plane** containing the Earth and the Sun (pointing towards the north ecliptic pole by the right-hand rule)."
+    },
+    {
+      "id": "ex-8-21",
+      "num": "8.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "How is the gravitational force between two point masses affected when they are dipped in water keeping the separation between them the same?",
+      "options": [],
+      "answer": "It remains same as the gravitational force is independent of the medium separating the masses.",
+      "answerText": "It remains same as the gravitational force is independent of the medium separating the masses.",
+      "solution": "The gravitational force **remains completely unchanged**, because the universal gravitational constant $G$ and Newton's law of gravitation are **independent of the intervening medium**."
+    },
+    {
+      "id": "ex-8-22",
+      "num": "8.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is it possibe for a body to have inertia but no weight?",
+      "options": [],
+      "answer": "Yes, a body will always have mass but the gravitational force on it can be zero; for example, when it is kept at the centre of the earth.",
+      "answerText": "Yes, a body will always have mass but the gravitational force on it can be zero; for example, when it is kept at the centre of the earth.",
+      "solution": "**Yes.** Inertia depends on **mass** ($m$), which is always non-zero for any material body, whereas weight ($W = mg$) depends on the local gravitational field $g$. At the **centre of the Earth** (or in deep outer space far from all masses), $g = 0$ so weight is zero while inertia ($m$) remains unchanged."
+    },
+    {
+      "id": "ex-8-23",
+      "num": "8.23",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "We can shield a charge from electric fields by putting it inside a hollow conductor. Can we shield a body from the gravitational influence of nearby matter by putting it inside a hollow sphere or by some other means?",
+      "options": [],
+      "answer": "No.",
+      "answerText": "No.",
+      "solution": "**No.** Unlike electric charge, mass exists in only one positive sign, so gravitational forces are always attractive and cannot be cancelled by induced opposite \"gravitational charges.\" Also, gravity does not depend on the intervening medium. Thus gravitational shielding is impossible."
+    },
+    {
+      "id": "ex-8-24",
+      "num": "8.24",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An astronaut inside a small spaceship orbiting around the earth cannot detect gravity. If the space station orbiting around the earth has a large size, can he hope to detect gravity?",
+      "options": [],
+      "answer": "Yes, if the size of the spaceship is large enough for him to detect the variation in g. F",
+      "answerText": "Yes, if the size of the spaceship is large enough for him to detect the variation in g. F",
+      "solution": "**Yes.** In a very large orbiting space station, the gravitational field $g = \\dfrac{GM}{r^2}$ differs slightly between the end nearer to Earth and the end farther from Earth. By observing the tiny relative (tidal) acceleration of free-floating objects at opposite ends of the station, the astronaut can detect Earth's gravity."
+    },
+    {
+      "id": "ex-8-25",
+      "num": "8.25",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The gravitational force between a hollow spherical shell (of radius R and uniform density) and a point mass is F. Show the nature of F vs r graph where r is the distance of the point from the centre of the hollow spherical shell of uniform density.",
+      "options": [],
+      "answer": "0 Rr",
+      "answerText": "0 Rr",
+      "solution": "For a uniform hollow spherical shell of mass $M$ and radius $R$:\n- **Inside the shell (**$0 \\le r < R$): The net gravitational force is $F = 0$ (flat along the $r$-axis).\n- **On and outside the shell (**$r \\ge R$): The shell acts as if all its mass is concentrated at the centre, so $F = \\dfrac{GMm}{r^2}$, jumping discontinuously to $\\dfrac{GMm}{R^2}$ at $r = R$ and decreasing hyperbolically ($\\propto 1/r^2$) as $r \\to \\infty$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTAgMTgwIiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjE4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iaW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj4KPC9kZWZzPgogIDxsaW5lIHgxPSI0MCIgeTE9IjE0OCIgeDI9IjI3MCIgeTI9IjE0OCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8bGluZSB4MT0iNDAiIHkxPSIxNDgiIHgyPSI0MCIgeTI9IjE4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSI0MCIgeTE9IjE0OCIgeDI9IjExNSIgeTI9IjE0OCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8bGluZSB4MT0iMTE1IiB5MT0iMTQ4IiB4Mj0iMTE1IiB5Mj0iNDIiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPHBhdGggZD0iTSAxMTUgNDIgUSAxNTUgMTIyIDI2MCAxNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8Y2lyY2xlIGN4PSIxMTUiIGN5PSI0MiIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+CiAgPHRleHQgeD0iMjcyIiB5PSIxNTIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI2MDAiPnI8L3RleHQ+CiAgPHRleHQgeD0iMjgiIHk9IjE2IiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNjAwIj5GPC90ZXh0PgogIDx0ZXh0IHg9IjExMCIgeT0iMTY0IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5SPC90ZXh0PgogIDx0ZXh0IHg9IjUyIiB5PSIxMzgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkYgPSAwPC90ZXh0PgogIDx0ZXh0IHg9IjE1NSIgeT0iNzUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkYgPSBHTW0gLyBywrI8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-8-26",
+      "num": "8.26",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Out of aphelion and perihelion, where is the speed of the earth more and why ?",
+      "options": [],
+      "answer": "At perihelion because the earth has to cover greater linear distance to keep the areal velocity constant. o o",
+      "answerText": "At perihelion because the earth has to cover greater linear distance to keep the areal velocity constant. o o",
+      "solution": "The speed of the Earth is **greater at perihelion** (closest point to the Sun). By Kepler's Second Law, angular momentum $L = mvr$ (and areal velocity $\\frac{1}{2}vr$) is constant, so speed $v = \\dfrac{L}{mr}$ is maximum where distance $r$ is minimum (perihelion)."
+    },
+    {
+      "id": "ex-8-27",
+      "num": "8.27",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What is the angle between the equatorial plane and the orbital plane of (a) Polar satellite? (b) Geostationary satellite?",
+      "options": [],
+      "answer": "(a) 90 (b) 0",
+      "answerText": "(a) 90 (b) 0",
+      "solution": "- **(a) Polar satellite:** $90^\\circ$ (orbits over the poles perpendicular to the equatorial plane).\n- **(b) Geostationary satellite:** $0^\\circ$ (orbits directly in the equatorial plane)."
+    },
+    {
+      "id": "ex-8-28",
+      "num": "8.28",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Mean solar day is the time interval between two successive noon when sun passes through zenith point (meridian). Sidereal day is the time interval between two successive transit of a distant star through the zenith point (meridian). By drawing appropriate diagram showing earth’s spin and orbital motion, show that mean solar day is four minutes longer than the sidereal day. In other words, distant stars would rise 4 minutes early every successive day. (Hint: you may assume circular orbit for the earth).",
+      "options": [],
+      "answer": "Every day the earth advances in the orbit by approximately 1o. Then, it will have to rotate by 361° (which we define as 1 day) to have sun at zenith point again. Since 361° corresponds to 24 hours; extra 1° corresponds to approximately 4 minute [3 min 59 seconds].",
+      "answerText": "Every day the earth advances in the orbit by approximately 1o. Then, it will have to rotate by 361° (which we define as 1 day) to have sun at zenith point again. Since 361° corresponds to 24 hours; extra 1° corresponds to approximately 4 minute [3 min 59 seconds].",
+      "solution": "Earth completes one $360^\\circ$ orbit around the Sun in $365.25$ days, advancing by approximately $\\dfrac{360^\\circ}{365.25} \\approx 0.986^\\circ \\approx 1^\\circ$ along its orbit each day.\n\n- After one complete $360^\\circ$ rotation about its own axis (**1 sidereal day**), a distant star is back at the zenith.\n- However, because Earth has moved $\\approx 1^\\circ$ forward in its orbit, Earth must rotate an **extra** $\\approx 1^\\circ$ (total $\\approx 361^\\circ$) for the Sun to return to the zenith (**1 mean solar day** $= 24\\text{ h} = 1440\\text{ min}$).\n\nTime taken for the extra $1^\\circ$ rotation:\n$$\\Delta t = \\dfrac{1^\\circ}{360^\\circ} \\times 1440\\text{ min} = 4\\text{ min}$$\n\nHence a mean solar day is **4 minutes longer** than a sidereal day."
+    },
+    {
+      "id": "ex-8-29",
+      "num": "8.29",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two identical heavy spheres are separated by a distance 10 times their radius. Will an object placed at the mid point of the line joining their centres be in stable equilibrium or unstable equilibrium? Give reason for your answer.",
+      "options": [],
+      "answer": "Consider moving the mass at the middle by a small amount GMm 10R h to the right. Then the forces on it are: ( R – h )2 to the M R M m GMm h right and ( R + h )2 to the left. The first is larger than the second. Hence the net force will also be towards the right. Hence the equilibrium is unstable.",
+      "answerText": "Consider moving the mass at the middle by a small amount GMm 10R h to the right. Then the forces on it are: ( R – h )2 to the M R M m GMm h right and ( R + h )2 to the left. The first is larger than the second. Hence the net force will also be towards the right. Hence the equilibrium is unstable.",
+      "solution": "At the midpoint ($5R$ from each centre), the two equal gravitational pulls cancel, so the object is in equilibrium.\n\nIf the object is displaced slightly by $h$ towards the right sphere, its distance to the right sphere becomes $(5R - h)$ and to the left sphere becomes $(5R + h)$. The rightward pull $\\dfrac{GMm}{(5R - h)^2}$ becomes **greater** than the leftward pull $\\dfrac{GMm}{(5R + h)^2}$, producing a net force pulling it further away from the midpoint. Hence the equilibrium is **unstable**."
+    },
+    {
+      "id": "ex-8-30",
+      "num": "8.30",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show the nature of the following graph for a satellite orbiting the earth. (a) KE vs orbital radius R (b) PE vs orbital radius R (c) TE vs orbital radius R.",
+      "options": [],
+      "answer": "KE R",
+      "answerText": "KE R",
+      "solution": "For a satellite of mass $m$ in a circular orbit of radius $R$ around Earth (mass $M$):\n- **(a) Kinetic energy:** $K = +\\dfrac{GMm}{2R}$ (always positive, decreases hyperbolically towards $0$ as $R \\to \\infty$).\n- **(b) Potential energy:** $U = -\\dfrac{GMm}{R}$ (always negative, increases towards $0$ as $R \\to \\infty$).\n- **(c) Total energy:** $E = K + U = -\\dfrac{GMm}{2R}$ (always negative, half the magnitude of $U$, increases towards $0$ as $R \\to \\infty$).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTk1IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iaW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj4KPC9kZWZzPgogIDxsaW5lIHgxPSIzNSIgeTE9Ijk4IiB4Mj0iMzAwIiB5Mj0iOTgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPGxpbmUgeDE9IjQ1IiB5MT0iMTg1IiB4Mj0iNDUiIHkyPSIxNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8cGF0aCBkPSJNIDYyIDI0IFEgMTE1IDg0IDI4NSA5MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIuMyIvPgogIDxwYXRoIGQ9Ik0gNjIgMTQyIFEgMTE1IDEwNiAyODUgMTAyIiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgPHBhdGggZD0iTSA2MiAxNzggUSAxMTUgMTE4IDI4NSAxMDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICA8dGV4dCB4PSIzMDIiIHk9IjEwMiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+UjwvdGV4dD4KICA8dGV4dCB4PSIxOCIgeT0iMjAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI2MDAiPkU8L3RleHQ+CiAgPHRleHQgeD0iMTM1IiB5PSI1MCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzE1ODAzZCIgZm9udC13ZWlnaHQ9IjcwMCI+S0UgPSArR01tIC8gKDJSKTwvdGV4dD4KICA8dGV4dCB4PSIxMzUiIHk9IjEyOCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+VEUgPSAtR01tIC8gKDJSKTwvdGV4dD4KICA8dGV4dCB4PSIxMzUiIHk9IjE2NCIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+UEUgPSAtR01tIC8gUjwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-8-31",
+      "num": "8.31",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Shown are several curves (Fig. 8.2). Explain with reason, which ones amongst them can be possible trajectories traced by a projectile (neglect air friction). Earth Earth Earth (a) (b) (c) Earth Earth Earth (d) (e) (f ) Fig. 8.2",
+      "options": [],
+      "answer": "The trajectory of a particle under gravitational force of the earth will be a conic section (for motion outside the earth) with the centre of the earth as a focus. Only (c) meets this requirement.",
+      "answerText": "The trajectory of a particle under gravitational force of the earth will be a conic section (for motion outside the earth) with the centre of the earth as a focus. Only (c) meets this requirement.",
+      "solution": "Under Earth's inverse-square central gravitational force (neglecting air friction), the trajectory of any projectile outside Earth must be a **conic section** (ellipse, parabola, or hyperbola) with **Earth's centre at one focus**.\n\n- Only curve **(c)** represents a valid closed/open conic orbit having the centre of the Earth at its focus (and intersecting Earth's surface appropriately if launched from it). All other curves violate central-force geometry (wrong focus, closed loop not enclosing Earth's centre, or sharp kinks).\n\n**Answer:** Only **(c)**."
+    },
+    {
+      "id": "ex-8-32",
+      "num": "8.32",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An object of mass m is raised from the surface of the earth to a height equal to the radius of the earth, that is, taken from a distance R to 2R from the centre of the earth. What is the gain in its potential energy?",
+      "options": [],
+      "answer": "mgR/2.",
+      "answerText": "mgR/2.",
+      "solution": "Potential energy at distance $r$ from Earth's centre is $U(r) = -\\dfrac{GMm}{r}$.\n\nGain in potential energy from $r_1 = R$ to $r_2 = 2R$:\n$$\\Delta U = U(2R) - U(R) = -\\dfrac{GMm}{2R} - \\left(-\\dfrac{GMm}{R}\\right) = \\dfrac{GMm}{2R}$$\n\nUsing $GM = gR^2$:\n$$\\Delta U = \\dfrac{gR^2 m}{2R} = \\dfrac{1}{2}mgR$$\n\n**Answer:** $\\dfrac{mgR}{2}$."
+    },
+    {
+      "id": "ex-8-33",
+      "num": "8.33",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A mass m is placed at P a distance h along the normal through the centre O of a thin circular ring of mass M and radius r (Fig. 8.3). r P o h m M Fig. 8.3 If the mass is removed further away such that OP becomes 2h, by what factor the force of gravitation will decrease, if h=r?",
+      "options": [],
+      "answer": "Only the horizontal component (i.e. along the line joining m and O) will survive. The horizontal component of the force on any point on the ring changes by a factor:  2r   µ  ( 2 2 3/2  ( 2 2 3/2   4r + r )   r +r )  4 2. = 5 5",
+      "answerText": "Only the horizontal component (i.e. along the line joining m and O) will survive. The horizontal component of the force on any point on the ring changes by a factor:  2r   µ  ( 2 2 3/2  ( 2 2 3/2   4r + r )   r +r )  4 2. = 5 5",
+      "solution": "By symmetry, the components of gravitational force perpendicular to the axis $OP$ cancel out, leaving only the axial force towards $O$:\n$$F(h) = \\dfrac{GMmh}{(r^2 + h^2)^{3/2}}$$\n\nGiven $h = r$:\n- Initially at $OP = r$:\n  $$F_1 = \\dfrac{GMmr}{(r^2 + r^2)^{3/2}} = \\dfrac{GMm}{2\\sqrt{2}\\,r^2}$$\n- When moved to $OP = 2h = 2r$:\n  $$F_2 = \\dfrac{GMm(2r)}{(r^2 + 4r^2)^{3/2}} = \\dfrac{2GMm}{5\\sqrt{5}\\,r^2}$$\n\nRatio:\n$$\\dfrac{F_2}{F_1} = \\dfrac{2 / (5\\sqrt{5})}{1 / (2\\sqrt{2})} = \\dfrac{4\\sqrt{2}}{5\\sqrt{5}} \\approx 0.506$$\n\n**Answer:** The force decreases to $\\dfrac{4\\sqrt{2}}{5\\sqrt{5}}$ ($\\approx 0.506$) times its initial value.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTc1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iaW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj4KPC9kZWZzPgogIDxlbGxpcHNlIGN4PSI5MCIgY3k9Ijg4IiByeD0iMjIiIHJ5PSI1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxsaW5lIHgxPSI5MCIgeTE9Ijg4IiB4Mj0iMjQ1IiB5Mj0iODgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDxsaW5lIHgxPSI5MCIgeTE9IjMyIiB4Mj0iMjMwIiB5Mj0iODgiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iOTAiIHkxPSIxNDQiIHgyPSIyMzAiIHkyPSI4OCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxjaXJjbGUgY3g9IjkwIiBjeT0iODgiIHI9IjMiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSI3NiIgeT0iMTAyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5PPC90ZXh0PgogIDxjaXJjbGUgY3g9IjIzMCIgY3k9Ijg4IiByPSI0LjUiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSIyMzQiIHk9Ijc4IiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5QIChtKTwvdGV4dD4KICA8dGV4dCB4PSIxNTIiIHk9IjgyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj5oPC90ZXh0PgogIDx0ZXh0IHg9Ijk1IiB5PSI1OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+cjwvdGV4dD4KICA8dGV4dCB4PSI1OCIgeT0iMTYyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjQ3NDhiIj5GID0gR01taCAvIChywrIgKyBowrIpXigzLzIpPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-8-34",
+      "num": "8.34",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A star like the sun has several bodies moving around it at different distances. Consider that all of them are moving in circular orbits. Let r be the distance of the body from the centre of the star and let its linear velocity be v, angular velocity ω, kinetic energy K, gravitational potential energy U, total energy E and angular momentum l. As the radius r of the orbit increases, determine which of the above quantities increase and which ones decrease.",
+      "options": [],
+      "answer": "As r increases: U  = – GMm   increases.  r   GM  vc  =  decreases.  r   vc 1  ω = × 3  decreases.  r r 2 K decreases because v increases. E increases because U = 2K and U < O l increases because mvr ∝ r.",
+      "answerText": "As r increases: U  = – GMm   increases.  r   GM  vc  =  decreases.  r   vc 1  ω = × 3  decreases.  r r 2 K decreases because v increases. E increases because U = 2K and U < O l increases because mvr ∝ r.",
+      "solution": "For a body of mass $m$ in a circular orbit of radius $r$ around a star of mass $M$:\n- **Linear velocity** $v = \\sqrt{\\dfrac{GM}{r}}$ $\\longrightarrow$ **decreases** as $r$ increases.\n- **Angular velocity** $\\omega = \\dfrac{v}{r} = \\sqrt{\\dfrac{GM}{r^3}}$ $\\longrightarrow$ **decreases** as $r$ increases.\n- **Kinetic energy** $K = \\dfrac{GMm}{2r}$ $\\longrightarrow$ **decreases** as $r$ increases.\n- **Gravitational potential energy** $U = -\\dfrac{GMm}{r}$ $\\longrightarrow$ **increases** (becomes less negative) as $r$ increases.\n- **Total energy** $E = -\\dfrac{GMm}{2r}$ $\\longrightarrow$ **increases** (becomes less negative) as $r$ increases.\n- **Angular momentum** $l = mvr = m\\sqrt{GMr}$ $\\longrightarrow$ **increases** as $r$ increases."
+    },
+    {
+      "id": "ex-8-35",
+      "num": "8.35",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Six point masses of mass m each are at the vertices of a regular hexagon of side l. Calculate the force on any of the masses.",
+      "options": [],
+      "answer": "AB = C F A (AC) = 2 AG = 2.l . = 3l AD = AH + HJ + JD H l l = +l + 2 2 E G B = 2l. AE = AC = 3l , AF = l J Force along AD due to m at F and B D C 1 1  1  1 Gm = Gm 2  2  + Gm 2  2  = 2   l 2 l  2 l Force along AD due to masses at E and C 1 Gm 2 = Gm 2 2 cos ( 30 ) + cos(30°)",
+      "answerText": "AB = C F A (AC) = 2 AG = 2.l . = 3l AD = AH + HJ + JD H l l = +l + 2 2 E G B = 2l. AE = AC = 3l , AF = l J Force along AD due to m at F and B D C 1 1  1  1 Gm = Gm 2  2  + Gm 2  2  = 2   l 2 l  2 l Force along AD due to masses at E and C 1 Gm 2 = Gm 2 2 cos ( 30 ) + cos(30°)",
+      "solution": "Consider the mass $m$ at vertex $A$ of regular hexagon $ABCDEF$ of side $l$. By symmetry, all forces combine along the main diagonal $AD$:\n- **From** $B$ **and** $F$ (distance $l$, each at $60^\\circ$ to $AD$):\n  $$F_1 = 2\\left(\\dfrac{Gm^2}{l^2}\\right)\\cos 60^\\circ = \\dfrac{Gm^2}{l^2}$$\n- **From** $C$ **and** $E$ (distance $\\sqrt{3}l$, each at $30^\\circ$ to $AD$):\n  $$F_2 = 2\\left(\\dfrac{Gm^2}{3l^2}\\right)\\cos 30^\\circ = \\dfrac{2Gm^2}{3l^2}\\cdot\\dfrac{\\sqrt{3}}{2} = \\dfrac{Gm^2}{\\sqrt{3}\\,l^2}$$\n- **From** $D$ (distance $2l$, directly along $AD$):\n  $$F_3 = \\dfrac{Gm^2}{(2l)^2} = \\dfrac{Gm^2}{4l^2}$$\n\nNet force on the mass at $A$ (directed towards the centre along $AD$):\n$$F = F_1 + F_2 + F_3 = \\dfrac{Gm^2}{l^2}\\left(1 + \\dfrac{1}{\\sqrt{3}} + \\dfrac{1}{4}\\right) = \\dfrac{Gm^2}{l^2}\\left(\\dfrac{5}{4} + \\dfrac{1}{\\sqrt{3}}\\right)$$"
+    },
+    {
+      "id": "ex-8-36",
+      "num": "8.36",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A satellite is to be placed in equatorial geostationary orbit around earth for communication. (a) Calculate height of such a satellite. (b) Find out the minimum number of satellites that are needed to cover entire earth so that at least one satellites is visible from any point on the equator. [M = $6 \\times 10^{24}$ kg, R = 6400 km, T = 24h, G = $6.67 \\times 10^{-11}$ SI units]",
+      "options": [],
+      "answer": "(a) r =    4 π2  GMT 2 3 ∴h= –R 4 π2 = $4.23 \\times 10^{7}$ – $6.4 \\times 10^{6}$ = $3.59 \\times 10^{7}$ m. R (b) θ = cos –1 R+h q –1 = cos E 1+ h r = cos –1 1+5.61 = 81o18 ′ ∴ 2θ=162o 36' 360o ≈ 2.21; Hence minimum number = 3. 2θ",
+      "answerText": "(a) r =    4 π2  GMT 2 3 ∴h= –R 4 π2 = $4.23 \\times 10^{7}$ – $6.4 \\times 10^{6}$ = $3.59 \\times 10^{7}$ m. R (b) θ = cos –1 R+h q –1 = cos E 1+ h r = cos –1 1+5.61 = 81o18 ′ ∴ 2θ=162o 36' 360o ≈ 2.21; Hence minimum number = 3. 2θ",
+      "solution": "**(a) Height of geostationary satellite:**\nGiven $M = 6 \\times 10^{24}\\text{ kg}$, $R = 6.4 \\times 10^6\\text{ m}$, $T = 24\\text{ h} = 86400\\text{ s}$, and $G = 6.67 \\times 10^{-11}\\text{ SI}$.\n$$r = \\left(\\dfrac{GMT^2}{4\\pi^2}\\right)^{1/3} = \\left(\\dfrac{6.67 \\times 10^{-11} \\times 6 \\times 10^{24} \\times 86400^2}{4\\pi^2}\\right)^{1/3} = (7.567 \\times 10^{22})^{1/3} \\approx 4.23 \\times 10^7\\text{ m}$$\n$$h = r - R = 4.23 \\times 10^7 - 0.64 \\times 10^7 = 3.59 \\times 10^7\\text{ m} \\approx 35{,}900\\text{ km}$$\n\n**(b) Minimum number of satellites to cover the equator:**\nHalf-angle $\\theta$ subtended at Earth's centre by the visible equatorial arc of one satellite:\n$$\\cos\\theta = \\dfrac{R}{R + h} = \\dfrac{6.4 \\times 10^6}{4.23 \\times 10^7} \\approx 0.1513 \\implies \\theta \\approx 81.3^\\circ$$\nTotal longitude covered by one satellite $= 2\\theta \\approx 162.6^\\circ$.\nSince $2 \\times 162.6^\\circ = 325.2^\\circ < 360^\\circ$ and $3 \\times 162.6^\\circ = 487.8^\\circ > 360^\\circ$, a minimum of **3 satellites** is required.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMjEwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iaW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj4KPC9kZWZzPgogIDxjaXJjbGUgY3g9IjEzMCIgY3k9IjEwNSIgcj0iMjgiIGZpbGw9IiNiYWU2ZmQiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGNpcmNsZSBjeD0iMTMwIiBjeT0iMTA1IiByPSI4MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPGNpcmNsZSBjeD0iMTMwIiBjeT0iMjMiIHI9IjQuNSIgZmlsbD0iI2RjMjYyNiIvPgogIDxjaXJjbGUgY3g9IjIwMSIgY3k9IjE0NiIgcj0iNC41IiBmaWxsPSIjZGMyNjI2Ii8+CiAgPGNpcmNsZSBjeD0iNTkiIGN5PSIxNDYiIHI9IjQuNSIgZmlsbD0iI2RjMjYyNiIvPgogIDxsaW5lIHgxPSIxMzAiIHkxPSIyMyIgeDI9IjEwMyIgeTI9Ijk2IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz4KICA8bGluZSB4MT0iMTMwIiB5MT0iMjMiIHgyPSIxNTciIHkyPSI5NiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWRhc2hhcnJheT0iMywyIi8+CiAgPHRleHQgeD0iMTE2IiB5PSIxMDkiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkVhcnRoPC90ZXh0PgogIDx0ZXh0IHg9IjEzOCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPlPigoE8L3RleHQ+CiAgPHRleHQgeD0iMjA4IiB5PSIxNTIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPlPigoI8L3RleHQ+CiAgPHRleHQgeD0iMzgiIHk9IjE1MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+U+KCgzwvdGV4dD4KICA8dGV4dCB4PSIzMiIgeT0iMjAyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjQ3NDhiIj5FYWNoIGNvdmVycyB+MTYyLjbCsCDih5IgMyBzYXRlbGxpdGVzIGNvdmVyIDM2MMKwPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-8-37",
+      "num": "8.37",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Earth’s orbit is an ellipse with eccentricity 0.0167. Thus, earth’s distance from the sun and speed as it moves around the sun varies from day to day. This means that the length of the solar day is not constant through the year. Assume that earth’s spin axis is normal to its orbital plane and find out the length of the shortest and the longest day. A day should be taken from noon to noon. Does this explain variation of length of the day during the year?",
+      "options": [],
+      "answer": "Angular momentem and areal velocity are constant as earth orbits the sun. 2 2 At perigee rp ωp = ra ωa at apogee. If ‘a’ is the semi-major axis of earth’s orbit, then rp = a (1 - e ) and ra = a (1 + e ) . ωp  1 + e  , e = 0.0167 ∴ =  ωa  1 - e  ωp ∴ = 1.0691 ωa Let ω be angular speed which is geometric mean of ωp and ωa and corresponds to mean solar day,  ω  ω  ∴  p   = 1.0691  ω   ωa  ωp ω",
+      "answerText": "Angular momentem and areal velocity are constant as earth orbits the sun. 2 2 At perigee rp ωp = ra ωa at apogee. If ‘a’ is the semi-major axis of earth’s orbit, then rp = a (1 - e ) and ra = a (1 + e ) . ωp  1 + e  , e = 0.0167 ∴ =  ωa  1 - e  ωp ∴ = 1.0691 ωa Let ω be angular speed which is geometric mean of ωp and ωa and corresponds to mean solar day,  ω  ω  ∴  p   = 1.0691  ω   ωa  ωp ω",
+      "solution": "Given eccentricity $e = 0.0167$. By conservation of angular momentum, $r_p^2\\omega_p = r_a^2\\omega_a$, where $r_p = a(1 - e)$ and $r_a = a(1 + e)$:\n$$\\dfrac{\\omega_p}{\\omega_a} = \\left(\\dfrac{1 + e}{1 - e}\\right)^2 = \\left(\\dfrac{1.0167}{0.9833}\\right)^2 \\approx 1.0691$$\n\nOn an average day, Earth orbits through $\\Delta\\theta_{\\text{avg}} \\approx 1^\\circ$ ($\\approx 4\\text{ min}$ extra spin).\n- At **perihelion** (fastest orbital motion): $\\Delta\\theta_p \\approx 1.034^\\circ \\implies$ extra time $\\approx 4.14\\text{ min}$ (**longest solar day** $\\approx 24\\text{ h } 0\\text{ min } 8\\text{ s}$ longer than mean, i.e., $+8\\text{ s}$).\n- At **aphelion** (slowest orbital motion): $\\Delta\\theta_a \\approx 0.967^\\circ \\implies$ extra time $\\approx 3.87\\text{ min}$ (**shortest solar day** $\\approx 23\\text{ h } 59\\text{ min } 52\\text{ s}$, i.e., $-8\\text{ s}$).\n\n**Does this explain the variation of daylight length during the year? No.** The variation in solar day length due to eccentricity is only $\\pm 8\\text{ s}$. The large seasonal variation in daylight hours is caused by the $23.5^\\circ$ **tilt (obliquity)** of Earth's spin axis relative to its orbital plane."
+    },
+    {
+      "id": "ex-8-38",
+      "num": "8.38",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A satellite is in an elliptic orbit around the earth with aphelion of 6R and perihelion of 2 R where R= 6400 km is the radius of the earth. Find eccentricity of the orbit. Find the velocity of the satellite at apogee and perigee. What should be done if this satellite has to be transferred to a circular orbit of radius 6R ? [G = $6.67 \\times 10^{-11}$ SI units and M = $6 \\times 10^{24}$ kg]",
+      "options": [],
+      "answer": "ra = a (1 + e ) = 6R rp = a (1 – e ) = 2R ⇒e = Conservation of angular momentum: angular momentum at perigee = angular momentum at apogee ∴ mv prp = mv a ra va 1 ∴ = . vp 3 Conservation of Energy: Energy at perigee = Energy at apogee 1 GMm 1 GMm mv p 2 – = mva 2 – 2 rp 2 ra 1 1  1 1  ∴ v p 2 1 –  = –2GM  –  = 2GM  –   9  ra rp   ra rp  1/ 2 1 1  2GM  1 1  ",
+      "answerText": "ra = a (1 + e ) = 6R rp = a (1 – e ) = 2R ⇒e = Conservation of angular momentum: angular momentum at perigee = angular momentum at apogee ∴ mv prp = mv a ra va 1 ∴ = . vp 3 Conservation of Energy: Energy at perigee = Energy at apogee 1 GMm 1 GMm mv p 2 – = mva 2 – 2 rp 2 ra 1 1  1 1  ∴ v p 2 1 –  = –2GM  –  = 2GM  –   9  ra rp   ra rp  1/ 2 1 1  2GM  1 1  ",
+      "solution": "Given $r_a = 6R$, $r_p = 2R$, $R = 6.4 \\times 10^6\\text{ m}$, $M = 6 \\times 10^{24}\\text{ kg}$, and $G = 6.67 \\times 10^{-11}\\text{ SI}$.\n\n**Eccentricity** $e$:\n$$a = \\dfrac{r_a + r_p}{2} = 4R, \\qquad e = \\dfrac{r_a - r_p}{r_a + r_p} = \\dfrac{6R - 2R}{6R + 2R} = \\dfrac{4}{8} = 0.5$$\n\n**Velocities at perigee and apogee:**\nBy conservation of angular momentum ($v_p r_p = v_a r_a \\implies v_a = \\dfrac{v_p}{3}$) and mechanical energy:\n$$\\dfrac{1}{2}v_p^2 - \\dfrac{GM}{2R} = \\dfrac{1}{2}\\left(\\dfrac{v_p}{3}\\right)^2 - \\dfrac{GM}{6R} \\implies \\dfrac{4}{9}v_p^2 = \\dfrac{GM}{3R} \\implies v_p = \\sqrt{\\dfrac{3GM}{4R}}$$\n$$v_p = \\sqrt{\\dfrac{3(6.67 \\times 10^{-11})(6 \\times 10^{24})}{4(6.4 \\times 10^6)}} = \\sqrt{4.690 \\times 10^7} \\approx 6.85 \\times 10^3\\text{ m s}^{-1} = 6.85\\text{ km s}^{-1}$$\n$$v_a = \\dfrac{v_p}{3} \\approx 2.28\\text{ km s}^{-1}$$\n\n**Transfer to circular orbit of radius** $6R$:\nRequired circular orbital speed at $r = 6R$:\n$$v_c = \\sqrt{\\dfrac{GM}{6R}} = \\sqrt{\\dfrac{(6.67 \\times 10^{-11})(6 \\times 10^{24})}{6(6.4 \\times 10^6)}} \\approx 3.23\\text{ km s}^{-1}$$\n\nThus, when the satellite reaches **apogee** ($r = 6R$), its thrusters must be fired tangentially to increase its speed by:\n$$\\Delta v = v_c - v_a = 3.23 - 2.28 = 0.95\\text{ km s}^{-1}$$",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMTk1IiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9InJkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iaW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj4KPC9kZWZzPgogIDxlbGxpcHNlIGN4PSIxNDUiIGN5PSI5OCIgcng9IjEwOCIgcnk9IjYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPGNpcmNsZSBjeD0iOTEiIGN5PSI5OCIgcj0iMTQiIGZpbGw9IiNiYWU2ZmQiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8Y2lyY2xlIGN4PSIzNyIgY3k9Ijk4IiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+CiAgPGNpcmNsZSBjeD0iMjUzIiBjeT0iOTgiIHI9IjQiIGZpbGw9IiM0MzM4Y2EiLz4KICA8bGluZSB4MT0iMzciIHkxPSI5OCIgeDI9IjI1MyIgeTI9Ijk4IiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogIDx0ZXh0IHg9IjgwIiB5PSIxMjQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkVhcnRoPC90ZXh0PgogIDx0ZXh0IHg9IjE2IiB5PSI4OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+UGVyaWdlZSAoMlIpPC90ZXh0PgogIDx0ZXh0IHg9IjIxMCIgeT0iODQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPkFwb2dlZSAoNlIpPC90ZXh0PgogIDx0ZXh0IHg9IjY0IiB5PSIxODIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPmUgPSAwLjUgfCBCb29zdCDOlHYgPSAwLjk0IGttL3MgYXQgYXBvZ2VlPC90ZXh0Pgo8L3N2Zz4="
+    }
+  ]
+}

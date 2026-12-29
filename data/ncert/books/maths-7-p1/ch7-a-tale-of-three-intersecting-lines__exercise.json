@@ -1,0 +1,57 @@
+{
+  "bookId": "maths-7-p1",
+  "chapterId": "ch7-a-tale-of-three-intersecting-lines",
+  "chapterTitle": "A Tale of Three Intersecting Lines",
+  "section": "exercise",
+  "count": 4,
+  "questions": [
+    {
+      "id": "ex-7-1",
+      "num": "7.1",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Construct a triangle ABC with BC = 5 cm, AB = 6 cm, CA = 5 cm. Construct an altitude from A to BC.",
+      "options": [],
+      "answer": "Draw base $BC = 5\\text{ cm}$, intersect arcs of radii $6\\text{ cm}$ (from $B$) and $5\\text{ cm}$ (from $C$) at $A$, then drop a perpendicular from $A$ to $BC$ using a set square or compass.",
+      "answerText": "Draw base $BC = 5\\text{ cm}$, intersect arcs of radii $6\\text{ cm}$ (from $B$) and $5\\text{ cm}$ (from $C$) at $A$, then drop a perpendicular from $A$ to $BC$ using a set square or compass.",
+      "solution": "Check triangle inequality: $5 + 5 = 10 > 6$, so $\\triangle ABC$ exists (it is isosceles with $BC = CA = 5\\text{ cm}$).\n\nConstruction:\n- Draw line segment $BC = 5\\text{ cm}$ with a ruler.\n- With centre $B$ and radius $6\\text{ cm}$, draw an arc above $BC$.\n- With centre $C$ and radius $5\\text{ cm}$, draw an arc cutting the first arc at $A$. Join $AB$ and $AC$.\n- Place a right-angled set square along $BC$ and slide it until its perpendicular edge passes through $A$; draw $AD \\perp BC$ to obtain the altitude $AD$."
+    },
+    {
+      "id": "ex-7-2",
+      "num": "7.2",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Construct a triangle TRY with RY = 4 cm, TR = 7 cm, ∠R = 140°. Construct an altitude from T to RY.",
+      "options": [],
+      "answer": "Draw $RY = 4\\text{ cm}$, construct $\\angle R = 140^\\circ$, mark $RT = 7\\text{ cm}$, join $TY$, extend $YR$ past $R$, and drop perpendicular $TD$ from $T$ to the extended line $YR$ (the altitude lies outside the obtuse triangle).",
+      "answerText": "Draw $RY = 4\\text{ cm}$, construct $\\angle R = 140^\\circ$, mark $RT = 7\\text{ cm}$, join $TY$, extend $YR$ past $R$, and drop perpendicular $TD$ from $T$ to the extended line $YR$.",
+      "solution": "- Draw base $RY = 4\\text{ cm}$.\n- At $R$, use a protractor to draw a ray making $\\angle YRX = 140^\\circ$.\n- Along ray $RX$, cut off $RT = 7\\text{ cm}$ and join $TY$ to complete obtuse $\\triangle TRY$.\n- Since $\\angle R = 140^\\circ > 90^\\circ$, extend side $YR$ backwards beyond $R$ as a dotted line.\n- Using a set square aligned with extended $YR$, draw $TD \\perp YR$ from $T$; segment $TD$ is the altitude from $T$ to $RY$."
+    },
+    {
+      "id": "ex-7-3",
+      "num": "7.3",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Construct a right-angled triangle ΔABC with ∠B = 90°, AC = 5 cm. How many different triangles exist with these measurements?",
+      "options": [],
+      "answer": "Infinitely many different right-angled triangles exist with hypotenuse $AC = 5\\text{ cm}$ and $\\angle B = 90^\\circ$.",
+      "answerText": "Infinitely many different right-angled triangles exist with hypotenuse $AC = 5\\text{ cm}$ and $\\angle B = 90^\\circ$.",
+      "solution": "Only the hypotenuse $AC = 5\\text{ cm}$ and $\\angle B = 90^\\circ$ are fixed; the two acute angles $\\angle A$ and $\\angle C$ can be any positive pair satisfying $\\angle A + \\angle C = 90^\\circ$ (such as $30^\\circ$ & $60^\\circ$, $45^\\circ$ & $45^\\circ$, $20^\\circ$ & $70^\\circ$, etc.).\n\nFor instance, drawing $AC = 5\\text{ cm}$, choosing $\\angle A = 30^\\circ$ and $\\angle C = 60^\\circ$ produces $\\angle B = 90^\\circ$. Because infinitely many pairs $(\\angle A, \\angle C)$ sum to $90^\\circ$, **infinitely many** non-congruent right triangles exist."
+    },
+    {
+      "id": "ex-7-4",
+      "num": "7.4",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Explore if it is possible to construct an equilateral triangle that is (i) right-angled (ii) obtuse-angled. Also state whether an isosceles triangle can be (i) right-angled (ii) obtuse-angled.",
+      "options": [],
+      "answer": "Equilateral triangle: (i) Not possible, (ii) Not possible.\nIsosceles triangle: (i) Possible (angles $90^\\circ, 45^\\circ, 45^\\circ$), (ii) Possible (e.g., angles $120^\\circ, 30^\\circ, 30^\\circ$).",
+      "answerText": "Equilateral triangle: (i) Not possible, (ii) Not possible.\nIsosceles triangle: (i) Possible ($90^\\circ, 45^\\circ, 45^\\circ$), (ii) Possible (e.g., $120^\\circ, 30^\\circ, 30^\\circ$).",
+      "solution": "In any equilateral triangle, all three angles are equal:\n$$\\frac{180^\\circ}{3} = 60^\\circ$$\nSince every angle is strictly $60^\\circ$, an equilateral triangle can **never** be right-angled or obtuse-angled.\n\nIn an isosceles triangle, only two angles need to be equal:\n- **(i) Right-angled isosceles:** Possible with angles $90^\\circ, 45^\\circ, 45^\\circ$ (since $90^\\circ + 45^\\circ + 45^\\circ = 180^\\circ$).\n- **(ii) Obtuse-angled isosceles:** Possible with angles such as $120^\\circ, 30^\\circ, 30^\\circ$ (since $120^\\circ + 30^\\circ + 30^\\circ = 180^\\circ$)."
+    }
+  ]
+}

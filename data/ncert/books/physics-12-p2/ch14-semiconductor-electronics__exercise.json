@@ -1,0 +1,83 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch14-semiconductor-electronics",
+  "chapterTitle": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "section": "exercise",
+  "count": 6,
+  "questions": [
+    {
+      "id": "tb-14-1",
+      "num": "14.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In an n-type silicon, which of the following statement is true: (a) Electrons are majority carriers and trivalent atoms are the dopants. (b) Electrons are minority carriers and pentavalent atoms are the dopants. (c) Holes are minority carriers and pentavalent atoms are the dopants. (d) Holes are majority carriers and trivalent atoms are the dopants.",
+      "options": [],
+      "answer": "(c) Holes are minority carriers and pentavalent atoms are the dopants.",
+      "answerText": "(c) Holes are minority carriers and pentavalent atoms are the dopants.",
+      "solution": "An $n$-type semiconductor is formed by doping intrinsic Si with **pentavalent** (Group 15) donor atoms (such as P, As, Sb), making electrons the majority carriers and **holes the minority carriers**.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "tb-14-2",
+      "num": "14.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Which of the statements given in Exercise 14.1 is true for p-type semiconductos.",
+      "options": [],
+      "answer": "(d) Holes are majority carriers and trivalent atoms are the dopants.",
+      "answerText": "(d) Holes are majority carriers and trivalent atoms are the dopants.",
+      "solution": "A $p$-type semiconductor is formed by doping intrinsic Si with **trivalent** (Group 13) acceptor atoms (such as B, Al, In), making **holes the majority carriers**.\nHence, the correct option is **(d)**."
+    },
+    {
+      "id": "tb-14-3",
+      "num": "14.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Carbon, silicon and germanium have four valence electrons each. These are characterised by valence and conduction bands separated by energy band gaps equal to $(E_g)_\\text{C}$, $(E_g)_\\text{Si}$ and $(E_g)_\\text{Ge}$, respectively. Which of the following statements is true?",
+      "options": [],
+      "answer": "(c) $(E_g)_\\text{C} > (E_g)_\\text{Si} > (E_g)_\\text{Ge}$",
+      "answerText": "(c) $(E_g)_\\text{C} > (E_g)_\\text{Si} > (E_g)_\\text{Ge}$",
+      "solution": "Energy band gaps at room temperature are: Carbon (diamond) $\\approx 5.4\\text{ eV}$ (insulator), Silicon $\\approx 1.1\\text{ eV}$, and Germanium $\\approx 0.7\\text{ eV}$. Thus $(E_g)_\\text{C} > (E_g)_\\text{Si} > (E_g)_\\text{Ge}$.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "tb-14-4",
+      "num": "14.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In an unbiased p-n junction, holes diffuse from the p-region to n-region because (a) free electrons in the n-region attract them. (b) they move across the junction by the potential difference. (c) hole concentration in p-region is more as compared to n-region. (d) All the above.",
+      "options": [],
+      "answer": "(c) hole concentration in $p$-region is more as compared to $n$-region.",
+      "answerText": "(c) hole concentration in $p$-region is more as compared to $n$-region.",
+      "solution": "In an unbiased $p$-$n$ junction, diffusion occurs down the concentration gradient: holes diffuse from the $p$-region (high hole concentration) to the $n$-region (low hole concentration).\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "tb-14-5",
+      "num": "14.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "When a forward bias is applied to a p-n junction, it (a) raises the potential barrier. (b) reduces the majority carrier current to zero. (c) lowers the potential barrier. (d) None of the above.",
+      "options": [],
+      "answer": "(c) lowers the potential barrier.",
+      "answerText": "(c) lowers the potential barrier.",
+      "solution": "Forward bias opposes the built-in electric field across the depletion region, **lowering the potential barrier** from $V_0$ to $V_0 - V$ and narrowing the depletion layer so majority carriers flow easily.\nHence, the correct option is **(c)**.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJwLW4ganVuY3Rpb24gcG90ZW50aWFsIGJhcnJpZXIgdW5kZXIgZm9yd2FyZCBiaWFzIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMDgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPnAtbiBKdW5jdGlvbjogVW5iaWFzZWQgdnMgRm9yd2FyZCBCaWFzIChCYXJyaWVyIExvd2VyZWQpPC90ZXh0PjxyZWN0IHg9IjQ1IiB5PSI1NSIgd2lkdGg9IjEyNSIgaGVpZ2h0PSI3MiIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxyZWN0IHg9IjE3MCIgeT0iNTUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI3MiIgZmlsbD0iI2ZlZjNjNyIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PHJlY3QgeD0iMjMwIiB5PSI1NSIgd2lkdGg9IjEyNSIgaGVpZ2h0PSI3MiIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjEwNyIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPnAtdHlwZSAoaG9sZXMpPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPkRlcGxldGlvbjwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjEwMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+TGF5ZXI8L3RleHQ+PHRleHQgeD0iMjkyIiB5PSI5NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+bi10eXBlIChl4oG7KTwvdGV4dD48cGF0aCBkPSJNIDYwIDE4NSBMIDE1NSAxODUgTCAyNDUgMTQ4IEwgMzQwIDE0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPjxwYXRoIGQ9Ik0gNjAgMTg1IEwgMTY1IDE4NSBMIDIzNSAxNjYgTCAzNDAgMTY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHRleHQgeD0iMzQyIiB5PSIxNDYiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMxZTI5M2IiPlZfMCAodW5iaWFzZWQpPC90ZXh0Pjx0ZXh0IHg9IjM0MiIgeT0iMTgyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5WXzAgLSBWIChmb3J3YXJkIGJpYXMpPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "tb-14-6",
+      "num": "14.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In half-wave rectification, what is the output frequency if the input frequency is 50 Hz. What is the output frequency of a full-wave rectifier for the same input frequency.",
+      "options": [],
+      "answer": "Half-wave rectifier: $50\\text{ Hz}$; full-wave rectifier: $100\\text{ Hz}$.",
+      "answerText": "Half-wave rectifier: $50\\text{ Hz}$; full-wave rectifier: $100\\text{ Hz}$.",
+      "solution": "Given input AC frequency $f_{\\text{in}} = 50\\text{ Hz}$:\n- **Half-wave rectifier**: Only one half-cycle per AC period appears at the output, so the fundamental output ripple frequency equals the input frequency: $50\\text{ Hz}$.\n- **Full-wave rectifier**: Both positive and negative half-cycles produce unidirectional pulses (two pulses per AC period), so the output ripple frequency doubles: $100\\text{ Hz}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJIYWxmLXdhdmUgYW5kIGZ1bGwtd2F2ZSByZWN0aWZpZXIgd2F2ZWZvcm1zIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkhhbGYtV2F2ZSAoNTAgSHopIHZzIEZ1bGwtV2F2ZSAoMTAwIEh6KSBSZWN0aWZpZXIgT3V0cHV0PC90ZXh0Pjx0ZXh0IHg9IjIyIiB5PSI2NSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+SW5wdXQ8L3RleHQ+PGxpbmUgeDE9IjY1IiB5MT0iNjIiIHgyPSIzNjUiIHkyPSI2MiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNIDY1IDYyIFEgOTAgMzYgMTE1IDYyIFEgMTQwIDg4IDE2NSA2MiBRIDE5MCAzNiAyMTUgNjIgUSAyNDAgODggMjY1IDYyIFEgMjkwIDM2IDMxNSA2MiBRIDM0MCA4OCAzNjUgNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjIiIHk9IjEyOCIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+SFdSPC90ZXh0PjxsaW5lIHgxPSI2NSIgeTE9IjEyOCIgeDI9IjM2NSIgeTI9IjEyOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNIDY1IDEyOCBRIDkwIDEwMCAxMTUgMTI4IEwgMTY1IDEyOCBRIDE5MCAxMDAgMjE1IDEyOCBMIDI2NSAxMjggUSAyOTAgMTAwIDMxNSAxMjggTCAzNjUgMTI4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHRleHQgeD0iMzY4IiB5PSIxMTQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPmZfb3V0ID0gNTAgSHo8L3RleHQ+PHRleHQgeD0iMjIiIHk9IjE4OCIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE1ODAzZCI+RldSPC90ZXh0PjxsaW5lIHgxPSI2NSIgeTE9IjE4OCIgeDI9IjM2NSIgeTI9IjE4OCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNIDY1IDE4OCBRIDkwIDE2MCAxMTUgMTg4IFEgMTQwIDE2MCAxNjUgMTg4IFEgMTkwIDE2MCAyMTUgMTg4IFEgMjQwIDE2MCAyNjUgMTg4IFEgMjkwIDE2MCAzMTUgMTg4IFEgMzQwIDE2MCAzNjUgMTg4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHRleHQgeD0iMzY4IiB5PSIxNzQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxNTgwM2QiPmZfb3V0ID0gMTAwIEh6PC90ZXh0PjwvZz48L3N2Zz4="
+    }
+  ]
+}

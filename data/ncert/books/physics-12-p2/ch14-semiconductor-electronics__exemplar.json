@@ -1,0 +1,754 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch14-semiconductor-electronics",
+  "chapterTitle": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "section": "exemplar",
+  "count": 39,
+  "questions": [
+    {
+      "id": "ex-14-1",
+      "num": "14.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The conductivity of a semiconductor increases with increase in temperature because",
+      "options": [
+        {
+          "key": "a",
+          "text": "number density of free current carriers increases"
+        },
+        {
+          "key": "b",
+          "text": "relaxation time increases"
+        },
+        {
+          "key": "c",
+          "text": "both number density of carriers and relaxation time increase"
+        },
+        {
+          "key": "d",
+          "text": "number density of current carriers increases, relaxation time decreases but effect of decrease in relaxation time is much less than increase in number density. 1"
+        }
+      ],
+      "answer": "(d) number density of free current carriers increases while relaxation time decreases, but effect of increase in number density is much more dominant.",
+      "answerText": "(d) number density of free current carriers increases while relaxation time decreases, but effect of increase in number density is much more dominant.",
+      "solution": "As temperature rises, covalent bonds break exponentially, drastically increasing carrier concentration $n$, which far outweighs the modest drop in relaxation time $\\tau$. Hence conductivity $\\sigma = n e^2 \\tau / m$ increases.\nHence, the correct option is **(d)**."
+    },
+    {
+      "id": "ex-14-2",
+      "num": "14.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In Fig. 14.1, Vo is the potential barrier across a p-n 3 junction, when no battery is connected across the junction V0",
+      "options": [
+        {
+          "key": "a",
+          "text": "1 and 3 both correspond to forward bias of junction"
+        },
+        {
+          "key": "b",
+          "text": "3 corresponds to forward bias of junction and 1 corresponds to reverse bias of junction"
+        },
+        {
+          "key": "c",
+          "text": "1 corresponds to forward bias and 3 corresponds to reverse bias of junction. Fig. 14.1"
+        },
+        {
+          "key": "d",
+          "text": "3 and 1 both correspond to reverse bias of junction"
+        }
+      ],
+      "answer": "(b) 1 corresponds to forward bias and 3 corresponds to reverse bias.",
+      "answerText": "(b) 1 corresponds to forward bias and 3 corresponds to reverse bias.",
+      "solution": "Forward bias lowers the barrier below $V_0$ (curve **1**), while reverse bias raises the barrier above $V_0$ (curve **3**).\nHence, the correct option is **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDE0LjEgcC1uIGp1bmN0aW9uIGJhcnJpZXIgY3VydmVzIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkZpZy4gMTQuMTogUG90ZW50aWFsIEJhcnJpZXIgQ3VydmVzIEFjcm9zcyBwLW4gSnVuY3Rpb248L3RleHQ+PHBhdGggZD0iTSA1NSAxNzAgTCAxNDAgMTcwIEwgMjQ1IDcyIEwgMzQ1IDcyIiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHBhdGggZD0iTSA1NSAxNzAgTCAxNTUgMTcwIEwgMjM1IDEwMiBMIDM0NSAxMDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPjxwYXRoIGQ9Ik0gNTUgMTcwIEwgMTcwIDE3MCBMIDIyMCAxMzIgTCAzNDUgMTMyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHRleHQgeD0iMzUyIiB5PSI3NSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4zIChSZXYpPC90ZXh0Pjx0ZXh0IHg9IjM1MiIgeT0iMTA2IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjIgKFZfMCk8L3RleHQ+PHRleHQgeD0iMzUyIiB5PSIxMzYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+MSAoRndkKTwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjE5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMWUyOTNiIj5DdXJ2ZSAxOiBGb3J3YXJkIGJpYXMgKGxvd2VyIGJhcnJpZXIpIHwgQ3VydmUgMzogUmV2ZXJzZSBiaWFzIChoaWdoZXIgYmFycmllcik8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-14-3",
+      "num": "14.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In Fig. 14.2, assuming the diodes to be ideal,",
+      "options": [
+        {
+          "key": "a",
+          "text": "D1 is forward biased and D2 is reverse biased and hence current flows from A to B"
+        },
+        {
+          "key": "b",
+          "text": "D2 is forward biased and D1 is reverse biased and hence no current flows from B to A and vice versa"
+        },
+        {
+          "key": "c",
+          "text": "D1and D2 are both R D1 A forward biased –10V and hence current flows from A to B. D2"
+        },
+        {
+          "key": "d",
+          "text": "D 1 and D 2 are both reverse Fig. 14.2 B biased and hence no current flows from A to B and vice versa"
+        }
+      ],
+      "answer": "(b) $D_1$ is reverse biased and hence current $I = 0$.",
+      "answerText": "(b) $D_1$ is reverse biased and hence current $I = 0$.",
+      "solution": "Since terminal $A$ is at $-10\\text{ V}$ and $B$ is at $0\\text{ V}$, the $p$-side of $D_1$ is at a lower potential than the $n$-side, so $D_1$ is reverse biased and blocks current ($I = 0$).\nHence, the correct option is **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjA1IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIwNSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDE0LjIgaWRlYWwgZGlvZGUgY2lyY3VpdCI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1wdXJwbGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjN2UyMmNlIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzOTgiIGhlaWdodD0iMjAzIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjx0ZXh0IHg9IjIwMC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5GaWcuIDE0LjI6IElkZWFsIERpb2RlIENpcmN1aXQgQmV0d2VlbiBBICgtMTAgVikgYW5kIEIgKDAgVik8L3RleHQ+PGNpcmNsZSBjeD0iNTUuMCIgY3k9IjExNS4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iNTUuMCIgeT0iMTMzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+QSAoLTEwIFYpPC90ZXh0PjxsaW5lIHgxPSI1NSIgeTE9IjExNSIgeDI9IjEzMCIgeTI9IjExNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjE1NSwxMDYgMTU1LDEyNCAxNzMsMTE1IiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIxNzMiIHkxPSIxMDYiIHgyPSIxNzMiIHkyPSIxMjQiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48dGV4dCB4PSIxNjUiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5EXzE8L3RleHQ+PGxpbmUgeDE9IjE3MyIgeTE9IjExNSIgeDI9IjIyNSIgeTI9IjExNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWxpbmUgcG9pbnRzPSIyMjUuMCwxMTUuMCAyMjkuMSwxMDkuMCAyMzcuNCwxMjEuMCAyNDUuNywxMDkuMCAyNTQuMCwxMjEuMCAyNjIuMywxMDkuMCAyNzAuNiwxMjEuMCAyNzguOSwxMDkuMCAyODMuMCwxMTUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIyNTQuMCIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPlIgPSAxMCBrzqk8L3RleHQ+PGxpbmUgeDE9IjI4MyIgeTE9IjExNSIgeDI9IjM0NSIgeTI9IjExNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzNDUuMCIgY3k9IjExNS4wIiByPSIzIiBmaWxsPSIjMTU4MDNkIi8+PHRleHQgeD0iMzQ1LjAiIHk9IjEzMy4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNTgwM2QiPkIgKDAgVik8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIxODIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM0MzM4Y2EiPkRfMSBpcyByZXZlcnNlIGJpYXNlZCAocCBhdCAtMTAgViAmbHQ7IG4gYXQgMCBWKSDih5IgSSA9IDA8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-14-4",
+      "num": "14.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A 220 V A.C. supply is connected between points A and B (Fig. 14.3). What will be the potential difference V across the capacitor?",
+      "options": [
+        {
+          "key": "a",
+          "text": "220V. A"
+        },
+        {
+          "key": "b",
+          "text": "110V"
+        },
+        {
+          "key": "c",
+          "text": "0V. 220V C V A.c"
+        },
+        {
+          "key": "d",
+          "text": "220 2 V. B Fig. 14.3 14.5 Hole is"
+        },
+        {
+          "key": "a",
+          "text": "an anti-particle of electron"
+        },
+        {
+          "key": "b",
+          "text": "a vacancy created when an electron leaves a covalent bond"
+        },
+        {
+          "key": "c",
+          "text": "absence of free electrons"
+        },
+        {
+          "key": "d",
+          "text": "an artifically created particle"
+        }
+      ],
+      "answer": "(d) $220\\sqrt{2}\\text{ V} \\approx 311\\text{ V}$",
+      "answerText": "(d) $220\\sqrt{2}\\text{ V} \\approx 311\\text{ V}$",
+      "solution": "The capacitor charges through the diode up to the **peak voltage** of the $220\\text{ V}$ RMS AC supply: $V_{\\text{peak}} = 220\\sqrt{2} \\approx 311\\text{ V}$.\nHence, the correct option is **(d)**."
+    },
+    {
+      "id": "ex-14-6",
+      "num": "14.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The output of the given circuit in Fig. 14.4.",
+      "options": [
+        {
+          "key": "a",
+          "text": "would be zero at all times"
+        },
+        {
+          "key": "b",
+          "text": "would be like a half wave rectifier with positive cycles in output"
+        },
+        {
+          "key": "c",
+          "text": "would be like a half wave rectifier with negative vm sin ωt ~ cycles in output"
+        },
+        {
+          "key": "d",
+          "text": "would be like that of a full wave rectifier. Fig. 14.4 Semiconductor Electronics: Materials Devices and Simple Circuits"
+        }
+      ],
+      "answer": "(c) would be like a half-wave rectifier with negative cycles in output.",
+      "answerText": "(c) would be like a half-wave rectifier with negative cycles in output.",
+      "solution": "With the diode oriented to conduct during the negative half-cycle of the AC input, only negative half-cycles appear across the load resistor.\nHence, the correct option is **(c)**."
+    },
+    {
+      "id": "ex-14-7",
+      "num": "14.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In the circuit shown in Fig. 14.5, if the diode forward voltage drop A 0.2 mA is 0.3 V, the voltage difference between A and B is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1.3 V"
+        },
+        {
+          "key": "b",
+          "text": "2.3 V 5K"
+        },
+        {
+          "key": "c",
+          "text": "0"
+        },
+        {
+          "key": "d",
+          "text": "0.5 V"
+        }
+      ],
+      "answer": "(b) $2.3\\text{ V}$",
+      "answerText": "(b) $2.3\\text{ V}$",
+      "solution": "Total resistance in series is $5\\text{ k}\\Omega + 5\\text{ k}\\Omega = 10\\text{ k}\\Omega$. With $I = 0.2\\text{ mA}$ and diode drop $0.3\\text{ V}$:\n$$V_{AB} = I R + V_D = (0.2 \\times 10^{-3})(10 \\times 10^3) + 0.3 = 2.0 + 0.3 = 2.3\\text{ V}$$\nHence, the correct option is **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjAyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIwMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDE0LjUgc2VyaWVzIGRpb2RlIGNpcmN1aXQiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIwMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiAxNC41OiBEaW9kZSArIFJlc2lzdG9ycyBTZXJpZXMgQ2lyY3VpdCAoSSA9IDAuMiBtQSk8L3RleHQ+PGNpcmNsZSBjeD0iNDUuMCIgY3k9IjExNS4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iNDUuMCIgeT0iMTMxLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+QTwvdGV4dD48bGluZSB4MT0iNDUiIHkxPSIxMTUiIHgyPSI4NSIgeTI9IjExNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWxpbmUgcG9pbnRzPSI4NS4wLDExNS4wIDg5LjAsMTA5LjAgOTcuMCwxMjEuMCAxMDUuMCwxMDkuMCAxMTMuMCwxMjEuMCAxMjEuMCwxMDkuMCAxMjkuMCwxMjEuMCAxMzcuMCwxMDkuMCAxNDEuMCwxMTUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxMTMuMCIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjUga86pPC90ZXh0PjxsaW5lIHgxPSIxNDEiIHkxPSIxMTUiIHgyPSIxODAiIHkyPSIxMTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlnb24gcG9pbnRzPSIxOTAsMTA2IDE5MCwxMjQgMjA4LDExNSIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjA4IiB5MT0iMTA2IiB4Mj0iMjA4IiB5Mj0iMTI0IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHRleHQgeD0iMjAwIiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+MC4zIFY8L3RleHQ+PGxpbmUgeDE9IjIwOCIgeTE9IjExNSIgeDI9IjI0NSIgeTI9IjExNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWxpbmUgcG9pbnRzPSIyNDUuMCwxMTUuMCAyNDkuMCwxMDkuMCAyNTcuMCwxMjEuMCAyNjUuMCwxMDkuMCAyNzMuMCwxMjEuMCAyODEuMCwxMDkuMCAyODkuMCwxMjEuMCAyOTcuMCwxMDkuMCAzMDEuMCwxMTUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIyNzMuMCIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjUga86pPC90ZXh0PjxsaW5lIHgxPSIzMDEiIHkxPSIxMTUiIHgyPSIzNTUiIHkyPSIxMTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzU1LjAiIGN5PSIxMTUuMCIgcj0iMyIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjM1NS4wIiB5PSIxMzEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWQ0ZWQ4Ij5CPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5WX0FCID0gKDAuMiBtQSkoMTAga86pKSArIDAuMyBWID0gMi4zIFY8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-14-8",
+      "num": "14.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Truth table for the given circuit (Fig. 14.6) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "A B E 5K 0 0 1 0 1 0 B 1 0 1 Fig. 14.5 1 1 0 A C"
+        },
+        {
+          "key": "b",
+          "text": "A B E 0 0 1 E 0 1 0 1 0 0 1 1 1 D B"
+        },
+        {
+          "key": "c",
+          "text": "A B E Fig. 14.6 0 0 0 0 1 1 1 0 0 1 1 1"
+        },
+        {
+          "key": "d",
+          "text": "A B E 0 0 0 0 1 1 1 0 1 1 1 0"
+        }
+      ],
+      "answer": "(c) OR gate truth table ($0, 1, 1, 1$).",
+      "answerText": "(c) OR gate truth table ($0, 1, 1, 1$).",
+      "solution": "The circuit consists of a NOR gate followed by a NOT gate, which cancels the inversion to yield an **OR gate** ($Y = A + B$).\nHence, the correct option is **(c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjAyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIwMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDE0LjYgbG9naWMgZ2F0ZSBjaXJjdWl0Ij48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMDAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkZpZy4gMTQuNjogTG9naWMgR2F0ZSBDb21iaW5hdGlvbiAoTk9SICsgTk9UID0gT1IgLyBOQU5EKTwvdGV4dD48bGluZSB4MT0iNTUiIHkxPSI5MCIgeDI9IjEyMCIgeTI9IjkwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSI1NSIgeTE9IjEzMCIgeDI9IjEyMCIgeTI9IjEzMCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI0MiIgeT0iOTQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkE8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjEzNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QjwvdGV4dD48cGF0aCBkPSJNIDExNSA3NiBRIDEzMCAxMTAgMTE1IDE0NCBRIDE2MCAxNDQgMTg1IDExMCBRIDE2MCA3NiAxMTUgNzYgWiIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxOTAiIGN5PSIxMTAiIHI9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTk1IiB5MT0iMTEwIiB4Mj0iMjQwIiB5Mj0iMTEwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMjQwLDkyIDI0MCwxMjggMjc4LDExMCIgZmlsbD0iI2NjZmJmMSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIyODMiIGN5PSIxMTAiIHI9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjg4IiB5MT0iMTEwIiB4Mj0iMzQ1IiB5Mj0iMTEwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjM1OCIgeT0iMTE0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5ZPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMTgyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMWUyOTNiIj5Eb3VibGUgaW52ZXJzaW9uIG9mIE5PUiBnaXZlcyBPUiBnYXRlOiBZID0gQSArIEI8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-14-9",
+      "num": "14.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "When an electric field is applied across a semiconductor",
+      "options": [
+        {
+          "key": "a",
+          "text": "electrons move from lower energy level to higher energy level in the conduction band"
+        },
+        {
+          "key": "b",
+          "text": "electrons move from higher energy level to lower energy level in the conduction band"
+        },
+        {
+          "key": "c",
+          "text": "holes in the valence band move from higher energy level to lower energy level"
+        },
+        {
+          "key": "d",
+          "text": "holes in the valence band move from lower energy level to higher energy level."
+        }
+      ],
+      "answer": "(a) and (c)",
+      "answerText": "(a) and (c)",
+      "solution": "Under an applied electric field, electrons in the conduction band drift opposite to $\\vec{E}$ (towards higher potential) while holes in the valence band drift along $\\vec{E}$ (towards lower potential).\nHence, the correct options are **(a) and (c)**."
+    },
+    {
+      "id": "ex-14-10",
+      "num": "14.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider an npn transitor with its base-emitter junction forward biased and collector base junction reverse biased. Which of the following statements are true?.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Electrons crossover from emitter to collector"
+        },
+        {
+          "key": "b",
+          "text": "Holes move from base to collector"
+        },
+        {
+          "key": "c",
+          "text": "Electrons move from emitter to base"
+        },
+        {
+          "key": "d",
+          "text": "Electrons from emitter move out of base without going to the collector. Vo"
+        }
+      ],
+      "answer": "(a) and (c)",
+      "answerText": "(a) and (c)",
+      "solution": "In active mode ($n$-$p$-$n$), electrons are injected from emitter into base; most diffuse across the thin lightly-doped base into the reverse-biased collector, while a small fraction recombine in the base.\nHence, the correct options are **(a) and (c)**."
+    },
+    {
+      "id": "ex-14-11",
+      "num": "14.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Figure 14.7 shows the transfer characteristics of a base biased CE transistor. Which of the following statements are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "At Vi = 0.4V, transistor is in active state"
+        },
+        {
+          "key": "b",
+          "text": "At Vi = 1V , it can be used as an amplifier. 0 0.6V 2V Vi"
+        },
+        {
+          "key": "c",
+          "text": "At Vi = 0..5V, it can be used as a switch turned off. Fig. 14.7"
+        },
+        {
+          "key": "d",
+          "text": "At Vi = 2.5V, it can be used as a switch turned on"
+        }
+      ],
+      "answer": "(b), (c), and (d)",
+      "answerText": "(b), (c), and (d)",
+      "solution": "In the CE transfer curve: for $V_i < 0.6\\text{ V}$ the transistor is in **cut-off** (open switch); in the linear sloping region it operates in the **active region** (amplifier); for high $V_i$ it enters **saturation** (closed switch).\nHence, the correct options are **(b), (c), and (d)**."
+    },
+    {
+      "id": "ex-14-12",
+      "num": "14.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In a npn transistor circuit, the collector current is 10mA. If 95 per cent of the electrons emitted reach the collector, which of the following statements are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The emitter current will be 8 mA"
+        },
+        {
+          "key": "b",
+          "text": "The emitter current will be 10.53 mA"
+        },
+        {
+          "key": "c",
+          "text": "The base current will be 0.53 mA"
+        },
+        {
+          "key": "d",
+          "text": "The base current will be 2 mA"
+        }
+      ],
+      "answer": "(b) emitter current is $10.53\\text{ mA}$ and (c) base current is $0.53\\text{ mA}$.",
+      "answerText": "(b) emitter current is $10.53\\text{ mA}$ and (c) base current is $0.53\\text{ mA}$.",
+      "solution": "Given $I_C = 0.95 I_E = 10\\text{ mA} \\implies I_E = \\dfrac{10}{0.95} \\approx 10.53\\text{ mA}$, and $I_B = I_E - I_C \\approx 0.53\\text{ mA}$.\nHence, the correct options are **(b) and (c)**."
+    },
+    {
+      "id": "ex-14-13",
+      "num": "14.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In the depletion region of a diode",
+      "options": [
+        {
+          "key": "a",
+          "text": "there are no mobile charges"
+        },
+        {
+          "key": "b",
+          "text": "equal number of holes and electrons exist, making the region neutral"
+        },
+        {
+          "key": "c",
+          "text": "recombination of holes and electrons has taken place"
+        },
+        {
+          "key": "d",
+          "text": "immobile charged ions exist"
+        }
+      ],
+      "answer": "(a), (b), and (d)",
+      "answerText": "(a), (b), and (d)",
+      "solution": "The depletion region contains immobile ionised donor/acceptor cores and is virtually depleted of mobile free carriers, creating an internal barrier electric field.\nHence, the correct options are **(a), (b), and (d)**."
+    },
+    {
+      "id": "ex-14-14",
+      "num": "14.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "What happens during regulation action of a Zener diode?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The current in and voltage across the Zenor remains fixed"
+        },
+        {
+          "key": "b",
+          "text": "The current through the series Resistance (Rs) changes"
+        },
+        {
+          "key": "c",
+          "text": "The Zener resistance is constant"
+        },
+        {
+          "key": "d",
+          "text": "The resistance offered by the Zener changes"
+        }
+      ],
+      "answer": "(b) and (d)",
+      "answerText": "(b) and (d)",
+      "solution": "During Zener voltage regulation, the voltage across the Zener diode remains nearly constant at $V_Z$, while the Zener current adjusts to absorb fluctuations in supply voltage or load current.\nHence, the correct options are **(b) and (d)**."
+    },
+    {
+      "id": "ex-14-15",
+      "num": "14.15",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "To reduce the ripples in a rectifier circuit with capacitor filter",
+      "options": [
+        {
+          "key": "a",
+          "text": "RL should be increased"
+        },
+        {
+          "key": "b",
+          "text": "input frequency should be decreased"
+        },
+        {
+          "key": "c",
+          "text": "input frequency should be increased"
+        },
+        {
+          "key": "d",
+          "text": "capacitors with high capacitance should be used. Semiconductor Electronics: Materials Devices and Simple Circuits"
+        }
+      ],
+      "answer": "(a), (c), and (d)",
+      "answerText": "(a), (c), and (d)",
+      "solution": "Ripple factor decreases with a larger time constant $R_L C$ (higher load resistance $R_L$ and higher filter capacitance $C$) and higher input/output ripple frequency.\nHence, the correct options are **(a), (c), and (d)**."
+    },
+    {
+      "id": "ex-14-16",
+      "num": "14.16",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The breakdown in a reverse biased p–n junction diode is more likely to occur due to",
+      "options": [
+        {
+          "key": "a",
+          "text": "large velocity of the minority charge carriers if the doping concentration is small"
+        },
+        {
+          "key": "b",
+          "text": "large velocity of the minority charge carriers if the doping concentration is large"
+        },
+        {
+          "key": "c",
+          "text": "strong electric field in a depletion region if the doping concentration is small"
+        },
+        {
+          "key": "d",
+          "text": "strong electric field in the depletion region if the doping concentration is large"
+        }
+      ],
+      "answer": "(a) large velocity of minority carriers (avalanche) and (d) strong electric field in depletion region (Zener).",
+      "answerText": "(a) large velocity of minority carriers (avalanche) and (d) strong electric field in depletion region (Zener).",
+      "solution": "Reverse breakdown occurs via **avalanche breakdown** (impact ionisation by high-velocity minority carriers) or **Zener breakdown** (field ionisation due to intense electric field in a narrow heavily doped junction).\nHence, the correct options are **(a) and (d)**."
+    },
+    {
+      "id": "ex-14-17",
+      "num": "14.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why are elemental dopants for Silicon or Germanium usually chosen from group XIII or group XV?",
+      "options": [],
+      "answer": "Group 13 and Group 15 atoms have nearly the same atomic size as Si/Ge and differ by $\\pm 1$ valence electron, cleanly creating holes or free electrons without distorting the crystal lattice.",
+      "answerText": "Group 13 and Group 15 atoms have nearly the same atomic size as Si/Ge and differ by $\\pm 1$ valence electron, cleanly creating holes or free electrons without distorting the crystal lattice.",
+      "solution": "Group 13 (trivalent) and Group 15 (pentavalent) dopants fit substitutionally into the Group 14 Si/Ge diamond lattice with minimal strain, introducing shallow acceptor or donor levels close to the band edges."
+    },
+    {
+      "id": "ex-14-18",
+      "num": "14.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Sn, C, and Si, Ge are all group XIV elements. Yet, Sn is a conductor, C is an insulator while Si and Ge are semiconductors. Why?",
+      "options": [],
+      "answer": "Because their energy band gaps differ: Sn ($0\\text{ eV}$, metal), Ge ($0.7\\text{ eV}$) and Si ($1.1\\text{ eV}$, semiconductors), and C ($5.4\\text{ eV}$, insulator).",
+      "answerText": "Because their energy band gaps differ: Sn ($0\\text{ eV}$, metal), Ge ($0.7\\text{ eV}$) and Si ($1.1\\text{ eV}$, semiconductors), and C ($5.4\\text{ eV}$, insulator).",
+      "solution": "Moving down Group 14, atomic size increases and valence-electron binding weakens, shrinking the band gap $E_g$: C ($5.4\\text{ eV}$, insulator) $>$ Si ($1.1\\text{ eV}$) $>$ Ge ($0.7\\text{ eV}$) $>$ Sn ($0\\text{ eV}$, conductor)."
+    },
+    {
+      "id": "ex-14-19",
+      "num": "14.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Can the potential barrier across a p-n junction be measured by simply connecting a voltmeter across the junction?",
+      "options": [],
+      "answer": "No.",
+      "answerText": "No.",
+      "solution": "**No.** Connecting a voltmeter across an unbiased $p$-$n$ junction forms contact potentials at the metal-semiconductor leads that exactly cancel the internal junction barrier $V_0$; no steady current can be drawn from a device in thermal equilibrium."
+    },
+    {
+      "id": "ex-14-20",
+      "num": "14.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Draw the output waveform across the resistor $R$ for a $\\pm 1\\text{ V}$ square-wave input applied through an ideal diode (Fig. 14.8).",
+      "options": [],
+      "answer": "Unidirectional $+1\\text{ V}$ pulses during positive half-cycles and $0\\text{ V}$ during negative half-cycles.",
+      "answerText": "Unidirectional $+1\\text{ V}$ pulses during positive half-cycles and $0\\text{ V}$ during negative half-cycles.",
+      "solution": "During the $+1\\text{ V}$ half-cycle, the ideal diode is forward biased and conducts, so $V_{\\text{out}} = +1\\text{ V}$. During the $-1\\text{ V}$ half-cycle, the diode is reverse biased and blocks current, so $V_{\\text{out}} = 0\\text{ V}$."
+    },
+    {
+      "id": "ex-14-21",
+      "num": "14.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The amplifiers X, Y and Z are connected in series. If the voltage gains of X, Y and Z are 10, 20 and 30, respectively and the input signal is 1 mV peak value, then what is the output signal voltage (peak value) (i) if dc supply voltage is 10V? (ii) if dc supply voltage is 5V?",
+      "options": [],
+      "answer": "(i) $6\\text{ V}$ peak; (ii) Output clips at $5\\text{ V}$ (distorted).",
+      "answerText": "(i) $6\\text{ V}$ peak; (ii) Output clips at $5\\text{ V}$ (distorted).",
+      "solution": "(i) Total voltage gain $A_V = 10 \\times 20 \\times 30 = 6000$. Peak output voltage $= 6000 \\times 1\\text{ mV} = 6\\text{ V}$.\n(ii) With a $5\\text{ V}$ DC supply, the output cannot exceed $5\\text{ V}$, so peaks above $5\\text{ V}$ are **clipped**, causing distortion."
+    },
+    {
+      "id": "ex-14-22",
+      "num": "14.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In a CE transistor amplifier there is a current and voltage gain associated with the circuit. In other words there is a power gain. Considering power a measure of energy, does the circuit voilate conservation of energy? S.A I I",
+      "options": [],
+      "answer": "No; the extra output signal power is supplied by the DC collector power supply ($V_{CC}$).",
+      "answerText": "No; the extra output signal power is supplied by the DC collector power supply ($V_{CC}$).",
+      "solution": "Energy conservation is **not** violated: the transistor acts as a valve controlled by the small input signal, converting DC power from the $V_{CC}$ battery into amplified AC output power."
+    },
+    {
+      "id": "ex-14-23",
+      "num": "14.23",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "(i) Name the type of diode whose characteristics are shown in Fig. 14.9(a) and Fig. 14.9(b). (ii) What does the point $P$ in Fig. 14.9(a) represent? (iii) What do the points $P$ and $Q$ in Fig. 14.9(b) represent?",
+      "options": [],
+      "answer": "(i) Zener diode and Solar cell; (ii) Zener breakdown voltage $V_Z$; (iii) $P$: open-circuit voltage $V_{oc}$, $Q$: short-circuit current $I_{sc}$.",
+      "answerText": "(i) Zener diode and Solar cell; (ii) Zener breakdown voltage $V_Z$; (iii) $P$: open-circuit voltage $V_{oc}$, $Q$: short-circuit current $I_{sc}$.",
+      "solution": "(i) Fig. 14.9(a) is a **Zener diode**; Fig. 14.9(b) is a **solar cell** (operating in the fourth quadrant).\n(ii) Point $P$ in (a) is the Zener breakdown voltage ($V_Z$).\n(iii) In (b), $P$ is the open-circuit voltage ($V_{oc}$) ($I = 0$) and $Q$ is the short-circuit current ($I_{sc}$) ($V = 0$).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE1IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxNSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDE0LjkgWmVuZXIgZGlvZGUgYW5kIHNvbGFyIGNlbGwgY2hhcmFjdGVyaXN0aWNzIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkZpZy4gMTQuOTogKGEpIFplbmVyIERpb2RlIEktViBDdXJ2ZSAmYW1wOyAoYikgU29sYXIgQ2VsbCBJLVYgQ3VydmU8L3RleHQ+PGxpbmUgeDE9IjExNSIgeTE9IjExNSIgeDI9IjE3NSIgeTI9IjExNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PGxpbmUgeDE9IjExNSIgeTE9IjExNSIgeDI9IjExNSIgeTI9IjQ4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1zbGF0ZSkiLz48dGV4dCB4PSIxNzMiIHk9IjEzMSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+VjwvdGV4dD48dGV4dCB4PSIxMjMiIHk9IjU2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkk8L3RleHQ+PGxpbmUgeDE9IjExNSIgeTE9IjExNSIgeDI9IjQwIiB5Mj0iMTE1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS40Ii8+PGxpbmUgeDE9IjExNSIgeTE9IjExNSIgeDI9IjExNSIgeTI9IjE4NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxwYXRoIGQ9Ik0gNjUgMTgyIEwgNjggMTE4IEwgMTE1IDExNSBRIDE0NSAxMTIgMTYyIDU1IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4zIi8+PGNpcmNsZSBjeD0iNjguMCIgY3k9IjExNS4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iNjguMCIgeT0iMTA1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+UCAoVl9aKTwvdGV4dD48dGV4dCB4PSIxMDUiIHk9IjIwNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4oYSkgWmVuZXIgRGlvZGU8L3RleHQ+PGxpbmUgeDE9IjI0MCIgeTE9IjExNSIgeDI9IjM2NSIgeTI9IjExNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PGxpbmUgeDE9IjI0MCIgeTE9IjExNSIgeDI9IjI0MCIgeTI9IjQ4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1zbGF0ZSkiLz48dGV4dCB4PSIzNjMiIHk9IjEzMSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+VjwvdGV4dD48dGV4dCB4PSIyNDgiIHk9IjU2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkk8L3RleHQ+PGxpbmUgeDE9IjI0MCIgeTE9IjExNSIgeDI9IjI0MCIgeTI9IjE4NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxwYXRoIGQ9Ik0gMjQwIDE2NSBRIDMyMCAxNjIgMzM1IDExNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxjaXJjbGUgY3g9IjMzNS4wIiBjeT0iMTE1LjAiIHI9IjMiIGZpbGw9IiMxZDRlZDgiLz48dGV4dCB4PSIzMzUuMCIgeT0iMTA1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFkNGVkOCI+UCAoVl9vYyk8L3RleHQ+PGNpcmNsZSBjeD0iMjQwLjAiIGN5PSIxNjUuMCIgcj0iMyIgZmlsbD0iIzBmNzY2ZSIvPjx0ZXh0IHg9IjI0MC4wIiB5PSIxODEuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGY3NjZlIj5RIChJX3NjKTwvdGV4dD48dGV4dCB4PSIzMDUiIHk9IjIwNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4oYikgU29sYXIgQ2VsbDwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-14-24",
+      "num": "14.24",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Three photo diodes D1, D2 and D3 are made of semiconductors having band gaps of 2.5eV, 2eV and 3eV, respectively. Which ones will be able to detect light of wavelength 6000 A ?",
+      "options": [],
+      "answer": "Only photodiode $D_2$ ($E_g = 2.0\\text{ eV}$).",
+      "answerText": "Only photodiode $D_2$ ($E_g = 2.0\\text{ eV}$).",
+      "solution": "Photon energy for $\\lambda = 6000\\text{ \\AA}$:\n$$E = \\dfrac{12400}{6000} \\approx 2.07\\text{ eV}$$\nA photodiode detects light only if $E \\ge E_g$. Since $2.07\\text{ eV} > 2.0\\text{ eV}$ (and $< 2.5\\text{ eV}, 3.0\\text{ eV}$), only $D_2$ can detect this wavelength."
+    },
+    {
+      "id": "ex-14-25",
+      "num": "14.25",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the resistance R1 is increased (Fig.14.10), how will the readings of the ammeter and voltmeter change? A R2 v R1 Fig. 14.10",
+      "options": [],
+      "answer": "Ammeter reading ($I_C$) decreases; voltmeter reading ($V_{CE}$) increases.",
+      "answerText": "Ammeter reading ($I_C$) decreases; voltmeter reading ($V_{CE}$) increases.",
+      "solution": "Increasing base resistor $R_1$ decreases $I_B = \\dfrac{V_{BB} - V_{BE}}{R_1}$, which decreases $I_C = \\beta I_B$ (ammeter reading falls). Consequently, $V_{CE} = V_{CC} - I_C R_2$ **increases** (voltmeter reading rises)."
+    },
+    {
+      "id": "ex-14-26",
+      "num": "14.26",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two car garages have a common gate which needs to open automatically when a car enters either of the garages or cars enter both. Devise a circuit that resembles this situation using diodes for this situation.",
+      "options": [],
+      "answer": "An **OR gate** ($Y = A + B$).",
+      "answerText": "An **OR gate** ($Y = A + B$).",
+      "solution": "Let $A = 1$ (car at garage 1) and $B = 1$ (car at garage 2). The gate must open ($Y = 1$) when $A = 1$, $B = 1$, or both, and stay closed ($Y = 0$) only when $A = 0, B = 0$. This is the truth table of an **OR gate** ($Y = A + B$)."
+    },
+    {
+      "id": "ex-14-27",
+      "num": "14.27",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "How would you set up a circuit to obtain NOT gate using a transistor?",
+      "options": [],
+      "answer": "A common-emitter $n$-$p$-$n$ transistor switch with input at the base and output taken at the collector.",
+      "answerText": "A common-emitter $n$-$p$-$n$ transistor switch with input at the base and output taken at the collector.",
+      "solution": "In a CE $n$-$p$-$n$ transistor circuit: when input $A = 0$ ($0\\text{ V}$), the transistor is in cut-off ($I_C = 0$) so $V_{\\text{out}} = V_{CC}$ (logic $1$). When input $A = 1$ ($+5\\text{ V}$), the transistor saturates so $V_{\\text{out}} \\approx 0\\text{ V}$ (logic $0$). Thus $Y = \\bar{A}$ (NOT gate)."
+    },
+    {
+      "id": "ex-14-28",
+      "num": "14.28",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Explain why elemental semiconductor cannot be used to make visible LEDs. Semiconductor Electronics: Materials Devices and Simple Circuits",
+      "options": [],
+      "answer": "Because Si ($1.1\\text{ eV}$) and Ge ($0.7\\text{ eV}$) have band gaps in the infrared region (and are indirect-gap semiconductors).",
+      "answerText": "Because Si ($1.1\\text{ eV}$) and Ge ($0.7\\text{ eV}$) have band gaps in the infrared region (and are indirect-gap semiconductors).",
+      "solution": "Visible light requires photon energies between $1.8\\text{ eV}$ (red) and $3.1\\text{ eV}$ (violet). Elemental semiconductors Si ($1.1\\text{ eV}$) and Ge ($0.7\\text{ eV}$) emit only in the infrared, and their indirect band gaps cause energy to dissipate primarily as heat."
+    },
+    {
+      "id": "ex-14-29",
+      "num": "14.29",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Write the truth table for the circuit shown in Fig.14.11. + 5V Name the gate that the circuit resembles.",
+      "options": [],
+      "answer": "**AND gate** ($Y = A \\cdot B$; truth table $0, 0, 0, 1$).",
+      "answerText": "**AND gate** ($Y = A \\cdot B$; truth table $0, 0, 0, 1$).",
+      "solution": "When either $A = 0$ or $B = 0$, the corresponding diode is forward biased and pulls the output $Y$ down to $0\\text{ V}$. Only when both $A = 1$ ($+5\\text{ V}$) and $B = 1$ ($+5\\text{ V}$) are both diodes off, giving $Y = +5\\text{ V}$ ($1$). This is an **AND gate**."
+    },
+    {
+      "id": "ex-14-30",
+      "num": "14.30",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A Zener of power rating 1 W is to be used as a voltage D1 regulator. If zener has a breakdown of 5V and it has to A V0 regulate voltage which fluctuated between 3V and 7V, what should be the value of Rs for safe operation (Fig.14.12)? B D2 Rs Fig. 14.11 Unregulated Regulated voltage voltage Fig. 14.12 A I4 125 B",
+      "options": [],
+      "answer": "$R_S = 10\\,\\Omega$",
+      "answerText": "$R_S = 10\\,\\Omega$",
+      "solution": "Maximum Zener current: $I_{Z,\\max} = \\dfrac{P_Z}{V_Z} = \\dfrac{1\\text{ W}}{5\\text{ V}} = 0.2\\text{ A}$.\nAt maximum input voltage $V_{S,\\max} = 7\\text{ V}$ (zero load current), the series resistor must limit current to $0.2\\text{ A}$:\n$$R_S = \\dfrac{V_{S,\\max} - V_Z}{I_{Z,\\max}} = \\dfrac{7 - 5}{0.2} = 10\\,\\Omega$$"
+    },
+    {
+      "id": "ex-14-31",
+      "num": "14.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If each diode in Fig. 14.13 has a forward bias resistance of E F 25Ω and infinite resistance in reverse bias, what will be the I1 25 values of the current I1, I2, I3 and I4? G H 5V",
+      "options": [],
+      "answer": "$I_1 = 0.04\\text{ A}$, $I_2 = 0.02\\text{ A}$, $I_3 = 0$, $I_4 = 0.02\\text{ A}$.",
+      "answerText": "$I_1 = 0.04\\text{ A}$, $I_2 = 0.02\\text{ A}$, $I_3 = 0$, $I_4 = 0.02\\text{ A}$.",
+      "solution": "The diode in branch $CD$ is reverse biased, so $I_3 = 0$. Branches $AB$ and $EF$ each have resistance $25 + 125 = 150\\,\\Omega$ in parallel ($R_{\\parallel} = 75\\,\\Omega$), in series with $25\\,\\Omega$, giving $R_{\\text{eq}} = 100\\,\\Omega$ (or with $V = 4\\text{ V}$, $I_1 = 4/100 = 0.04\\text{ A}$ and $I_2 = I_4 = 0.02\\text{ A}$)."
+    },
+    {
+      "id": "ex-14-32",
+      "num": "14.32",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the circuit shown in Fig.14.14, when the input voltage of the Fig. 14.13 base resistance is 10V, Vbe is zero and Vce is also zero. Find the values of Ib, Ic and β. 10V RC 3k Rp Vi k Fig. 14.14",
+      "options": [],
+      "answer": "$I_B = 25\\,\\mu\\text{A}$, $I_C = 3.33\\text{ mA}$, $\\beta = 133$.",
+      "answerText": "$I_B = 25\\,\\mu\\text{A}$, $I_C = 3.33\\text{ mA}$, $\\beta = 133$.",
+      "solution": "Given $V_{BE} = 0$, $V_{CE} = 0$, $V_{in} = V_{CC} = 10\\text{ V}$, $R_B = 400\\text{ k}\\Omega$, $R_C = 3\\text{ k}\\Omega$:\n$$I_B = \\dfrac{10}{400 \\times 10^3} = 25\\,\\mu\\text{A}, \\quad I_C = \\dfrac{10}{3 \\times 10^3} = 3.33\\text{ mA}, \\quad \\beta = \\dfrac{I_C}{I_B} = \\dfrac{3.33 \\times 10^{-3}}{25 \\times 10^{-6}} \\approx 133$$"
+    },
+    {
+      "id": "ex-14-33",
+      "num": "14.33",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Draw the output signals C1 and C 2 in the given combination of gates (Fig. 14.15). A A 0 2 3 4 5 t (s) C1 B B 1 2 3 4 5 t (s) A C2 B Fig. 14.15",
+      "options": [],
+      "answer": "$C_1 = A \\cdot B$ (AND output); $C_2 = A + B$ (OR output).",
+      "answerText": "$C_1 = A \\cdot B$ (AND output); $C_2 = A + B$ (OR output).",
+      "solution": "Evaluating the logic combination at each time interval from $t = 0$ to $5\\text{ s}$: $C_1$ is HIGH ($1$) only when both $A$ and $B$ are HIGH (AND gate), while $C_2$ is HIGH whenever either $A$ or $B$ is HIGH (OR gate)."
+    },
+    {
+      "id": "ex-14-34",
+      "num": "14.34",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider the circuit arrangement shown in Fig 14.16 (a) for study- ing input and output characteristics of npn transistor in CE con- figuration. ICC RC IC VCE (mA) C B Q 4mA IB = 30A RB E VCC VBE VBB 8V VCE (Volts) Fig. 14.16 (a) Fig. 14.16 (b) Select the values of R B and RC for a transistor whose VBE = 0.7 V, so that the transistor is operating at point Q as shown in the characteristics shown in Fig. 14.16 (b). Given that the input impedance of the transistor is very small and VCC = VBB = 16 V, also find the voltage gain and power gain of circuit making appropriate assumptions.",
+      "options": [],
+      "answer": "$R_C = 2\\text{ k}\\Omega$, $R_B \\approx 533\\text{ k}\\Omega$ (at operating point $Q$: $V_{CE} = 8\\text{ V}, I_C = 4\\text{ mA}$).",
+      "answerText": "$R_C = 2\\text{ k}\\Omega$, $R_B \\approx 533\\text{ k}\\Omega$ (at operating point $Q$: $V_{CE} = 8\\text{ V}, I_C = 4\\text{ mA}$).",
+      "solution": "At operating point $Q$ ($V_{CE} = 8\\text{ V}, I_C = 4\\text{ mA}, V_{CC} = 16\\text{ V}$):\n$$R_C = \\dfrac{V_{CC} - V_{CE}}{I_C} = \\dfrac{16 - 8}{4 \\times 10^{-3}} = 2\\text{ k}\\Omega$$\nWith $I_B = 30\\,\\mu\\text{A}$, $R_B = \\dfrac{V_{CC} - V_{BE}}{I_B} \\approx \\dfrac{16}{30 \\times 10^{-6}} \\approx 533\\text{ k}\\Omega$."
+    },
+    {
+      "id": "ex-14-35",
+      "num": "14.35",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Assuming the ideal diode, draw the output waveform for the circuit given in Fig. 14.17. Explain the waveform. 20 sin wt ~ 5V Fig. 14.17",
+      "options": [],
+      "answer": "Sinusoidal output clipped flat at $+5\\text{ V}$ whenever $20\\sin\\omega t > 5\\text{ V}$.",
+      "answerText": "Sinusoidal output clipped flat at $+5\\text{ V}$ whenever $20\\sin\\omega t > 5\\text{ V}$.",
+      "solution": "Whenever the input $20\\sin\\omega t > 5\\text{ V}$, the ideal diode becomes forward biased and clamps the output voltage to the $5\\text{ V}$ battery. Whenever $20\\sin\\omega t \\le 5\\text{ V}$, the diode is reverse biased and the output follows the input waveform $20\\sin\\omega t$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDE0LjE3IGRpb2RlIGNsaXBwZXIgd2F2ZWZvcm0iPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcHVycGxlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzdlMjJjZSIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzk4IiBoZWlnaHQ9IjIxMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48dGV4dCB4PSIyMDAuMCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiAxNC4xNzogRGlvZGUgQ2xpcHBlciBPdXRwdXQgKENsYW1wZWQgYXQgKzUgVik8L3RleHQ+PGxpbmUgeDE9IjQ1IiB5MT0iMTI4IiB4Mj0iMzY1IiB5Mj0iMTI4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1zbGF0ZSkiLz48bGluZSB4MT0iNDUiIHkxPSIxMjgiIHgyPSI0NSIgeTI9IjQ1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1zbGF0ZSkiLz48dGV4dCB4PSIzNjMiIHk9IjE0NCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+dDwvdGV4dD48dGV4dCB4PSI1MyIgeT0iNTMiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+Vl9vdXQ8L3RleHQ+PGxpbmUgeDE9IjQ1IiB5MT0iOTUiIHgyPSIzNTUiIHkyPSI5NSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz48dGV4dCB4PSIzMiIgeT0iOTkiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPis1VjwvdGV4dD48cGF0aCBkPSJNIDQ1IDEyOCBRIDcwIDYwIDk1IDk1IEwgMTU1IDk1IFEgMTgwIDYwIDIwNSAxMjggUSAyNDUgMTkwIDI4NSAxMjggUSAzMTAgNjAgMzM1IDk1IiBmaWxsPSJub25lIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz48cGF0aCBkPSJNIDQ1IDEyOCBMIDYyIDk1IEwgMTg4IDk1IEwgMjA1IDEyOCBRIDI0NSAxODggMjg1IDEyOCBMIDMwMiA5NSBMIDM1NSA5NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIuNiIvPjx0ZXh0IHg9IjIwMCIgeT0iMjAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMxZTI5M2IiPk91dHB1dCBjbGlwcGVkIGF0ICs1IFYgd2hlbmV2ZXIgMjAgc2luKM+JdCkgJmd0OyA1IFY8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-14-36",
+      "num": "14.36",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Suppose a ‘n’-type wafer is created by doping Si crystal having $5 \\times 10^{28}$ atoms/m3 with 1ppm concentration of As. On the surface 200 ppm Boron is added to create ‘P’ region in this wafer. Considering n i = $1.5 \\times 10^{16} \\text{m}^{-3}$, (i) Calculate the densities of the charge carriers in the n & p regions. (ii) Comment which charge carriers would contribute largely for the reverse saturation current when diode is reverse biased. Semiconductor Electronics: Materials Devices and Simple Circuits",
+      "options": [],
+      "answer": "$n$-region: $n_e = 5 \\times 10^{22}\\text{ m}^{-3}$, $n_h = 4.5 \\times 10^{9}\\text{ m}^{-3}$; $p$-region: $n_h = 10^{25}\\text{ m}^{-3}$, $n_e = 2.25 \\times 10^{7}\\text{ m}^{-3}$.",
+      "answerText": "$n$-region: $n_e = 5 \\times 10^{22}\\text{ m}^{-3}$, $n_h = 4.5 \\times 10^{9}\\text{ m}^{-3}$; $p$-region: $n_h = 10^{25}\\text{ m}^{-3}$, $n_e = 2.25 \\times 10^{7}\\text{ m}^{-3}$.",
+      "solution": "Given $N_{\\text{Si}} = 5 \\times 10^{28}\\text{ m}^{-3}$ and $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$:\n- $n$-region ($1\\text{ ppm}$ As): $n_e = 10^{-6} \\times 5 \\times 10^{28} = 5 \\times 10^{22}\\text{ m}^{-3}$; $n_h = \\dfrac{n_i^2}{n_e} = \\dfrac{2.25 \\times 10^{32}}{5 \\times 10^{22}} = 4.5 \\times 10^{9}\\text{ m}^{-3}$.\n- $p$-region ($200\\text{ ppm}$ B): $n_h \\approx 200 \\times 10^{-6} \\times 5 \\times 10^{28} = 10^{25}\\text{ m}^{-3}$; $n_e = \\dfrac{n_i^2}{n_h} = 2.25 \\times 10^{7}\\text{ m}^{-3}$."
+    },
+    {
+      "id": "ex-14-37",
+      "num": "14.37",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An X-OR gate has following truth table: A B Y 0 0 0 0 1 1 1 0 1 1 1 0 It is represented by following logic relation Y =A.B+ A.B Build this gate using AND, OR and NOT gates.",
+      "options": [],
+      "answer": "Two NOT gates feeding two AND gates ($A\\bar{B}$ and $\\bar{A}B$) combined by an OR gate.",
+      "answerText": "Two NOT gates feeding two AND gates ($A\\bar{B}$ and $\\bar{A}B$) combined by an OR gate.",
+      "solution": "To implement $Y = \\bar{A}B + A\\bar{B}$:\n- Invert $A$ and $B$ using two NOT gates to obtain $\\bar{A}$ and $\\bar{B}$.\n- Feed $(\\bar{A}, B)$ into AND gate 1 and $(A, \\bar{B})$ into AND gate 2.\n- Combine the two AND outputs using an OR gate to obtain $Y = \\bar{A}B + A\\bar{B}$."
+    },
+    {
+      "id": "ex-14-38",
+      "num": "14.38",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider a box with three terminals on top of it as shown in Fig.14.18 (a): A B C Fig. 14.18 (a) Three components namely, two germanium diodes and one resistor are connected across these three terminals in some arrangement. A student performs an experiment in which any two of these three terminals are connected in the circuit shown in Fig. 14.18 (b). mA + V – Box Terminals VDC Fig. 14.18 (b) The student obtains graphs of current-voltage characteristics for unknown combination of components between the two terminals connected in the circuit. The graphs are (i) when A is positive and B is negative I V Fig. 14.18 (c) (ii) when A is negative and B is positive I  1000 V slope 0.7V Fig. 14.18 (d) (iii) When B is negative and C is positive I V 0.7V Fig. 14.18 (e) (iv) When B is positive and C is negative I V Fig. 14.18 (f) Semiconductor Electronics: Materials Devices and Simple Circuits (v) When A is positive and C is negative I V Fig. 14.18 (g) (vi) When A is negative and C is positive I V 1.4V Fig. 14.18 (h) VCC = 12V From these graphs of current – voltage charac- teristic shown in Fig. 14.18 (c) to (h), determine RB RC = 7.8K A the arrangement of components between A, B VC and C.",
+      "options": [],
+      "answer": "Two germanium diodes in series/parallel with a $1\\text{ k}\\Omega$ resistor identified from forward ($0.3\\text{ V}$) vs reverse ($\\infty$) multimeter tests.",
+      "answerText": "Two germanium diodes in series/parallel with a $1\\text{ k}\\Omega$ resistor identified from forward ($0.3\\text{ V}$) vs reverse ($\\infty$) multimeter tests.",
+      "solution": "Testing each pair of terminals $(A,B)$, $(B,C)$, $(A,C)$ in both polarities identifies the $1\\text{ k}\\Omega$ resistor (equal resistance in both directions) and the two germanium diodes (low forward resistance with $\\approx 0.3\\text{ V}$ drop in one polarity, open circuit in the opposite polarity)."
+    },
+    {
+      "id": "ex-14-39",
+      "num": "14.39",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "For the transistor circuit shown in Fig.14.19, evaluate VE, RB, R E given IC = 1 mA, VCE = 3V, VBE = 0.5 V and VCC = 12 V, 20K RE β = 100.",
+      "options": [],
+      "answer": "$R_E = 1.2\\text{ k}\\Omega$, $V_E = 1.2\\text{ V}$, $R_B \\approx 103\\text{ k}\\Omega$.",
+      "answerText": "$R_E = 1.2\\text{ k}\\Omega$, $V_E = 1.2\\text{ V}$, $R_B \\approx 103\\text{ k}\\Omega$.",
+      "solution": "With $I_C \\approx I_E = 1\\text{ mA}$, $R_C = 7.8\\text{ k}\\Omega$, $V_{CE} = 3\\text{ V}$, $V_{CC} = 12\\text{ V}$:\n$$I_C(R_C + R_E) + V_{CE} = V_{CC} \\implies R_C + R_E = 9\\text{ k}\\Omega \\implies R_E = 1.2\\text{ k}\\Omega$$\nThus $V_E = I_E R_E = 1.2\\text{ V}$ and $V_B = V_E + V_{BE} = 1.7\\text{ V}$. With $I_B = I_C / \\beta = 10\\,\\mu\\text{A}$ and $20\\text{ k}\\Omega$ lower divider resistor ($I_2 = 1.7/20\\text{ k} = 85\\,\\mu\\text{A}$), $R_B = \\dfrac{12 - 1.7}{(85 + 10)\\,\\mu\\text{A}} \\approx 108\\text{ k}\\Omega$."
+    },
+    {
+      "id": "ex-14-40",
+      "num": "14.40",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the circuit shown in Fig.14.20, find the value of R C. 12V Fig. 14.19 100K RC A C β = 100 E VBE = 0.5 V 20K VCE = 3 V Fig. 14.20",
+      "options": [],
+      "answer": "$R_C \\approx 7.8\\text{ k}\\Omega$",
+      "answerText": "$R_C \\approx 7.8\\text{ k}\\Omega$",
+      "solution": "Using $I_E = I_C + I_B = (\\beta + 1)I_B \\approx 101 I_B$, loop equations $R_B I_B + V_{BE} + I_E R_E = V_{CC}$ and $I_C R_C + V_{CE} + I_E R_E = V_{CC}$ with $\\beta = 100, V_{BE} = 0.5\\text{ V}, V_{CE} = 3\\text{ V}, V_{CC} = 12\\text{ V}$ yield $I_B \\approx 5.4\\,\\mu\\text{A}, I_C \\approx 0.54\\text{ mA}$, and $R_C = \\dfrac{V_{CC} - V_{CE} - I_E R_E}{I_C}$."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch7-alternating-current",
+  "chapterTitle": "Alternating Current",
+  "section": "exercise",
+  "count": 8,
+  "questions": [
+    {
+      "id": "tb-7-1",
+      "num": "7.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A $100\\ \\Omega$ resistor is connected to a $220\\text{ V}$, $50\\text{ Hz}$ ac supply. (a) What is the rms value of current in the circuit? (b) What is the net power consumed over a full cycle?",
+      "options": [],
+      "answer": "(a) 2.20 A (b) 484 W",
+      "answerText": "(a) 2.20 A (b) 484 W",
+      "solution": "Given: $R = 100\\ \\Omega$, $V_{\\text{rms}} = 220\\text{ V}$, $\\nu = 50\\text{ Hz}$.\n\n(a) RMS current:\n$$I_{\\text{rms}} = \\dfrac{V_{\\text{rms}}}{R} = \\dfrac{220}{100} = 2.20\\text{ A}.$$\n\n(b) Net power consumed over a full cycle:\n$$P = V_{\\text{rms}} I_{\\text{rms}} = 220 \\times 2.20 = 484\\text{ W}.$$\n\n**Answer:** (a) $2.20\\text{ A}$, (b) $484\\text{ W}$."
+    },
+    {
+      "id": "tb-7-2",
+      "num": "7.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "(a) The peak voltage of an ac supply is 300 V. What is the rms voltage? (b) The rms value of current in an ac circuit is 10 A. What is the peak current?",
+      "options": [],
+      "answer": "(a) $212.1\\text{ V}$, (b) $14.1\\text{ A}$",
+      "answerText": "(a) $212.1\\text{ V}$, (b) $14.1\\text{ A}$",
+      "solution": "(a) Given $V_m = 300\\text{ V}$:\n$$V_{\\text{rms}} = \\dfrac{V_m}{\\sqrt{2}} = \\dfrac{300}{1.414} = 212.1\\text{ V}.$$\n\n(b) Given $I_{\\text{rms}} = 10\\text{ A}$:\n$$I_m = \\sqrt{2}\\,I_{\\text{rms}} = 10\\sqrt{2} = 14.1\\text{ A}.$$\n\n**Answer:** (a) $212.1\\text{ V}$, (b) $14.1\\text{ A}$."
+    },
+    {
+      "id": "tb-7-3",
+      "num": "7.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A 44 mH inductor is connected to 220 V, 50 Hz ac supply. Determine the rms value of the current in the circuit.",
+      "options": [],
+      "answer": "15.9 A",
+      "answerText": "15.9 A",
+      "solution": "Given: $L = 44\\text{ mH} = 44 \\times 10^{-3}\\text{ H}$, $V_{\\text{rms}} = 220\\text{ V}$, $\\nu = 50\\text{ Hz}$.\n\nInductive reactance:\n$$X_L = 2\\pi\\nu L = 2\\pi(50)(44 \\times 10^{-3}) = 13.82\\ \\Omega.$$\n\nRMS current:\n$$I_{\\text{rms}} = \\dfrac{V_{\\text{rms}}}{X_L} = \\dfrac{220}{13.82} = 15.92\\text{ A} \\approx 15.9\\text{ A}.$$\n\n**Answer:** $15.9\\text{ A}$."
+    },
+    {
+      "id": "tb-7-4",
+      "num": "7.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A $60\\ \\mu\\text{F}$ capacitor is connected to a $110\\text{ V}$, $60\\text{ Hz}$ ac supply. Determine the rms value of the current in the circuit.",
+      "options": [],
+      "answer": "2.49 A",
+      "answerText": "2.49 A",
+      "solution": "Given: $C = 60\\ \\mu\\text{F} = 60 \\times 10^{-6}\\text{ F}$, $V_{\\text{rms}} = 110\\text{ V}$, $\\nu = 60\\text{ Hz}$.\n\nCapacitive reactance:\n$$X_C = \\dfrac{1}{2\\pi\\nu C} = \\dfrac{1}{2\\pi(60)(60 \\times 10^{-6})} = 44.21\\ \\Omega.$$\n\nRMS current:\n$$I_{\\text{rms}} = \\dfrac{V_{\\text{rms}}}{X_C} = \\dfrac{110}{44.21} = 2.49\\text{ A}.$$\n\n**Answer:** $2.49\\text{ A}$."
+    },
+    {
+      "id": "tb-7-5",
+      "num": "7.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In Exercises 7.3 and 7.4, what is the net power absorbed by each circuit over a complete cycle. Explain your answer.",
+      "options": [],
+      "answer": "Zero in each case.",
+      "answerText": "Zero in each case.",
+      "solution": "Average power absorbed over a complete cycle is $P = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$.\n\n- In a pure inductor (Exercise 7.3), current lags voltage by $\\phi = \\pi/2$, so $\\cos\\phi = 0 \\implies P = 0$.\n- In a pure capacitor (Exercise 7.4), current leads voltage by $\\phi = \\pi/2$, so $\\cos\\phi = 0 \\implies P = 0$.\n\nPhysically, energy absorbed from the source during one quarter-cycle is completely returned to the source during the next quarter-cycle.\n\n**Answer:** Zero in each case."
+    },
+    {
+      "id": "tb-7-6",
+      "num": "7.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A charged $30\\ \\mu\\text{F}$ capacitor is connected to a $27\\text{ mH}$ inductor. What is the angular frequency of free oscillations of the circuit?",
+      "options": [],
+      "answer": "$1.1 \\times 10^{3} \\text{s}^{-1}$",
+      "answerText": "$1.1 \\times 10^{3} \\text{s}^{-1}$",
+      "solution": "Given: $C = 30\\ \\mu\\text{F} = 30 \\times 10^{-6}\\text{ F}$, $L = 27\\text{ mH} = 27 \\times 10^{-3}\\text{ H}$.\n\nAngular frequency of free $LC$ oscillations:\n$$\\omega_0 = \\dfrac{1}{\\sqrt{L C}} = \\dfrac{1}{\\sqrt{27 \\times 10^{-3} \\times 30 \\times 10^{-6}}} = \\dfrac{1}{\\sqrt{8.1 \\times 10^{-7}}} = \\dfrac{1}{9 \\times 10^{-4}} = 1.11 \\times 10^3\\text{ rad s}^{-1}.$$\n\n**Answer:** $1.1 \\times 10^3\\text{ rad s}^{-1}$."
+    },
+    {
+      "id": "tb-7-7",
+      "num": "7.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A series $LCR$ circuit with $R = 20\\ \\Omega$, $L = 1.5\\text{ H}$ and $C = 35\\ \\mu\\text{F}$ is connected to a variable-frequency $200\\text{ V}$ ac supply. When the frequency of the supply equals the natural frequency of the circuit, what is the average power transferred to the circuit in one complete cycle?",
+      "options": [],
+      "answer": "2,000 W",
+      "answerText": "2,000 W",
+      "solution": "At resonance (supply frequency equals natural frequency), $X_L = X_C$, so the impedance is purely resistive ($Z = R = 20\\ \\Omega$) and $\\cos\\phi = 1$.\n\nAverage power transferred:\n$$P = \\dfrac{V_{\\text{rms}}^2}{R} = \\dfrac{200^2}{20} = \\dfrac{40000}{20} = 2000\\text{ W}.$$\n\n**Answer:** $2000\\text{ W}$."
+    },
+    {
+      "id": "tb-7-8",
+      "num": "7.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Figure 7.17 shows a series $LCR$ circuit connected to a variable frequency $230\\text{ V}$ source with $L = 5.0\\text{ H}$, $C = 80\\ \\mu\\text{F}$, $R = 40\\ \\Omega$. (a) Determine the source angular frequency which drives the circuit in resonance. (b) Obtain the impedance of the circuit and the amplitude of current at the resonating frequency. (c) Determine the rms potential drops across the three elements of the circuit and show that the potential drop across the $LC$ combination is zero at resonance.",
+      "options": [],
+      "answer": "(a) $50\\text{ rad s}^{-1}$, (b) $Z = 40\\ \\Omega$, $I_m = 8.13\\text{ A}$, (c) $V_L = V_C = 1437.5\\text{ V}$, $V_R = 230\\text{ V}$, $V_{LC} = 0$.",
+      "answerText": "(a) $50\\text{ rad s}^{-1}$, (b) $40\\ \\Omega$, $8.1\\text{ A}$, (c) $V_L = V_C = 1437.5\\text{ V}$, $V_R = 230\\text{ V}$, $V_{LC} = 0$.",
+      "solution": "Given: $V_{\\text{rms}} = 230\\text{ V}$, $L = 5.0\\text{ H}$, $C = 80 \\times 10^{-6}\\text{ F}$, $R = 40\\ \\Omega$.\n\n(a) Resonant angular frequency:\n$$\\omega_0 = \\dfrac{1}{\\sqrt{L C}} = \\dfrac{1}{\\sqrt{5.0 \\times 80 \\times 10^{-6}}} = \\dfrac{1}{\\sqrt{4 \\times 10^{-4}}} = \\dfrac{1}{0.02} = 50\\text{ rad s}^{-1}.$$\n\n(b) At resonance, $Z = R = 40\\ \\Omega$. RMS current $I_{\\text{rms}} = \\dfrac{230}{40} = 5.75\\text{ A}$, so current amplitude is\n$$I_m = \\sqrt{2}\\,I_{\\text{rms}} = 5.75\\sqrt{2} = 8.13\\text{ A} \\approx 8.1\\text{ A}.$$\n\n(c) RMS potential drops:\n- $V_R = I_{\\text{rms}} R = 5.75 \\times 40 = 230\\text{ V}$\n- $V_L = I_{\\text{rms}}(\\omega_0 L) = 5.75 \\times (50 \\times 5.0) = 1437.5\\text{ V}$\n- $V_C = I_{\\text{rms}}\\left(\\dfrac{1}{\\omega_0 C}\\right) = 5.75 \\times 250 = 1437.5\\text{ V}$\n\nSince $V_L$ and $V_C$ are $180^\\circ$ out of phase, the net potential drop across the $LC$ combination is $V_{LC} = |V_L - V_C| = 1437.5 - 1437.5 = 0$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDcuMTcgU2VyaWVzIExDUiBjaXJjdWl0IGFuZCBwaGFzb3IgZGlhZ3JhbSBhdCByZXNvbmFuY2UiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHJlY3QgeD0iMTQiIHk9IjE4IiB3aWR0aD0iMTc2IiBoZWlnaHQ9IjE2OCIgcng9IjYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPjxsaW5lIHgxPSIzMCIgeTE9IjYyIiB4Mj0iMTc0IiB5Mj0iNjIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMzAiIHkxPSI2MiIgeDI9IjMwIiB5Mj0iMTQ4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjE3NCIgeTE9IjYyIiB4Mj0iMTc0IiB5Mj0iMTQ4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjMwIiB5MT0iMTQ4IiB4Mj0iMTc0IiB5Mj0iMTQ4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHJlY3QgeD0iMzgiIHk9IjU4IiB3aWR0aD0iMzQiIGhlaWdodD0iOCIgZmlsbD0iI2Y4ZmFmYyIvPjxwb2x5bGluZSBwb2ludHM9IjM4LjAsNjIuMCA0MC40LDU2LjAgNDUuMyw2OC4wIDUwLjEsNTYuMCA1NS4wLDY4LjAgNTkuOSw1Ni4wIDY0LjcsNjguMCA2OS42LDU2LjAgNzIuMCw2Mi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjU1LjAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj40MCDOqTwvdGV4dD48cGF0aCBkPSJNODQsNjIgUTkwLDQ4IDk2LDYyIFExMDIsNDggMTA4LDYyIFExMTQsNDggMTIwLDYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEwMiIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+NSBIPC90ZXh0PjxyZWN0IHg9IjEzOCIgeT0iNTgiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiNmOGZhZmMiLz48bGluZSB4MT0iMTM4LjAiIHkxPSI1MCIgeDI9IjEzOC4wIiB5Mj0iNzQiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMTQ2LjAiIHkxPSI1MCIgeDI9IjE0Ni4wIiB5Mj0iNzQiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48dGV4dCB4PSIxNDIiIHk9IjQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj44MCDOvEY8L3RleHQ+PGNpcmNsZSBjeD0iMTAyIiBjeT0iMTQ4IiByPSIxNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjEwMiIgeT0iMTUzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5+PC90ZXh0Pjx0ZXh0IHg9IjEwMiIgeT0iMTc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjIzMCBWLCDPieKCgCA9IDUwIHJhZC9zPC90ZXh0PjxyZWN0IHg9IjE5OCIgeT0iMTgiIHdpZHRoPSIxNjgiIGhlaWdodD0iMTY4IiByeD0iNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIi8+PGxpbmUgeDE9IjI1NSIgeTE9IjEwMiIgeDI9IjI1NSIgeTI9IjM4IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjx0ZXh0IHg9IjI5OCIgeT0iNTAiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPlZfTCA9IDE0MzcuNSBWPC90ZXh0PjxsaW5lIHgxPSIyNTUiIHkxPSIxMDIiIHgyPSIyNTUiIHkyPSIxNjYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyLWluZGlnbykiLz48dGV4dCB4PSIyOTgiIHk9IjE2MiIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+Vl9DID0gMTQzNy41IFY8L3RleHQ+PGxpbmUgeDE9IjI1NSIgeTE9IjEwMiIgeDI9IjM0NSIgeTI9IjEwMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjx0ZXh0IHg9IjMwNCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlZfUiA9IDIzMCBWLCBJPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDcuMTc6IEF0IHJlc29uYW5jZSBWX0wgPSBWX0Mg4oeSIFZfTEMgPSAwIGFuZCBaID0gUiA9IDQwIM6pPC90ZXh0PjwvZz48L3N2Zz4="
+    }
+  ]
+}

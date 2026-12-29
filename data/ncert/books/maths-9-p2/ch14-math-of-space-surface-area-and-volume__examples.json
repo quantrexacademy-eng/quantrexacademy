@@ -1,0 +1,59 @@
+{
+  "bookId": "maths-9-p2",
+  "chapterId": "ch14-math-of-space-surface-area-and-volume",
+  "chapterTitle": "Math of Space: Surface Area and Volume",
+  "section": "examples",
+  "count": 4,
+  "questions": [
+    {
+      "id": "eg-14-1",
+      "num": "14.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two solid objects are made from the same material: Cube A has side 6 cm and Cuboid B has dimensions 9 cm × 6 cm × 4 cm. Compare their volumes and surface areas and determine which object has a greater surface area. How is this useful in a real-life situation? For Cube A, side (a) = 6 cm. Hence its volume is a3 = (6 cm)3 = 216 cm3 and surface area (SA) is 6a = 6 × (6 cm)2 = 216 cm2.",
+      "options": [],
+      "answer": "Both have the same volume ($216\\text{ cm}^3$), so they require the same amount of material. Cube A has surface area $216\\text{ cm}^2$ while Cuboid B has $228\\text{ cm}^2$, so Cuboid B requires more paint.",
+      "answerText": "Both have the same volume ($216\\text{ cm}^3$), so they require the same amount of material. Cube A has surface area $216\\text{ cm}^2$ while Cuboid B has $228\\text{ cm}^2$, so Cuboid B requires more paint.",
+      "solution": "- **Cube A** ($a = 6\\text{ cm}$):\n$$V_A = 6^3 = 216\\text{ cm}^3$$\n$$\text{TSA}_A = 6(6^2) = 216\\text{ cm}^2$$\n- **Cuboid B** ($9 \\times 6 \\times 4\\text{ cm}$):\n$$V_B = 9 \\times 6 \\times 4 = 216\\text{ cm}^3$$\n$$\text{TSA}_B = 2(54 + 24 + 36) = 228\\text{ cm}^2$$\nEqual volumes ($216\\text{ cm}^3$), while Cuboid B has larger surface area ($228 > 216$)."
+    },
+    {
+      "id": "eg-14-2",
+      "num": "14.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A hemispherical bowl has a radius of $3.5\\text{ cm}$. What would be the volume of water it would contain?",
+      "options": [],
+      "answer": "$89.83\\text{ cm}^3$ (approx.)",
+      "answerText": "$89.83\\text{ cm}^3$ (approx.)",
+      "solution": "$$V = \\frac{2}{3}\\pi r^3$$\n$$V = \\frac{2}{3} \\times \\frac{22}{7} \\times 3.5 \\times 3.5 \\times 3.5$$\n$$V = \\frac{269.5}{3} \\approx 89.83\\text{ cm}^3$$"
+    },
+    {
+      "id": "eg-14-3",
+      "num": "14.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Lallan’s golgappa (a small hollow ball made of wheat) stall has a cylindrical vessel with pani (spiced water) in it. The vessel is of radius 10 cm and it has pani up to a height of 50 cm. Estimate the number of golgappas he can serve assuming all golgappas are spheres. Before calculating, make a guess. Can you guess what number this could be — is it in the hundreds, thousands, or more? The number of golgappas that can be served is Total pani in the vessel. Volume of pani in each golgappa",
+      "options": [],
+      "answer": "Number of golgappas $= \\frac{\\text{Volume of pani in vessel}}{\\text{Volume of 1 golgappa}}$ (with $V_{\\text{vessel}} = \\pi (10)^2 h = 100\\pi h\\text{ cm}^3$ and $V_{\\text{ball}} = \\frac{4}{3}\\pi r^3$).",
+      "answerText": "Number of golgappas $= \\frac{\\text{Volume of pani in vessel}}{\\text{Volume of 1 golgappa}}$ (with $V_{\\text{vessel}} = \\pi (10)^2 h = 100\\pi h\\text{ cm}^3$ and $V_{\\text{ball}} = \\frac{4}{3}\\pi r^3$).",
+      "solution": "Volume of spiced water in cylindrical vessel of radius $R = 10\\text{ cm}$ and height $h$:\n$$V_{\\text{pani}} = \\pi R^2 h = 100\\pi h$$\nVolume of one spherical golgappa of radius $r$:\n$$V_{\\text{one}} = \\frac{4}{3}\\pi r^3$$\n$$\text{Number of golgappas} = \\frac{100\\pi h}{\\frac{4}{3}\\pi r^3} = \\frac{75h}{r^3}$$"
+    },
+    {
+      "id": "eg-14-4",
+      "num": "14.6",
+      "tag": "Example 6",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Anirban saw a few tennis balls lying around. He wondered, “How many tennis balls can fit in an empty classroom?”. The classroom is of dimensions 30 ft × 30 ft × 15 ft. Estimate how many tennis balls of radius 3 cm fit in this classroom. Before calculating, make a guess. The volume of × π ×3 ≈ 113 cm3.",
+      "options": [],
+      "answer": "Approximately $2.5 \\times 10^6$ to $3.5 \\times 10^6$ tennis balls (classroom volume $= 13,500\\text{ ft}^3 \\approx 3.82 \\times 10^8\\text{ cm}^3$; 1 tennis ball volume $\\approx 150\\text{ cm}^3$; accounting for $\\sim 64\\%$ random packing efficiency).",
+      "answerText": "Approximately $2.5 \\times 10^6$ to $3.5 \\times 10^6$ tennis balls (classroom volume $= 13,500\\text{ ft}^3 \\approx 3.82 \\times 10^8\\text{ cm}^3$; 1 tennis ball volume $\\approx 150\\text{ cm}^3$; accounting for $\\sim 64\\%$ random packing efficiency).",
+      "solution": "Classroom volume:\n$$V_{\\text{room}} = 30 \\times 30 \\times 15 = 13,500\\text{ ft}^3 \\approx 3.82 \\times 10^8\\text{ cm}^3$$\nStandard tennis ball radius $r \\approx 3.3\\text{ cm}$:\n$$V_{\\text{ball}} = \\frac{4}{3}\\pi (3.3)^3 \\approx 150.5\\text{ cm}^3$$\nWith $\\approx 64\\%$ packing density:\n$$N \\approx 0.64 \\times \\frac{3.82 \\times 10^8}{150.5} \\approx 1.6 \\times 10^6\\text{ to } 2.5 \\times 10^6\\text{ balls}$$",
+      "solutionFigure": "data/ncert/figures/maths-9-p2/fig-14-17.png",
+      "solutionFigureCaption": "Fig. 14.17"
+    }
+  ]
+}

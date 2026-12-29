@@ -1,0 +1,73 @@
+{
+  "bookId": "maths-7-p2",
+  "chapterId": "ch1-geometric-twins",
+  "chapterTitle": "Geometric Twins",
+  "section": "exercise",
+  "count": 5,
+  "questions": [
+    {
+      "id": "ex-1-1",
+      "num": "1.1",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "ΔAIR ≅ ΔFLY. Identify the corresponding vertices, sides and angles.",
+      "options": [],
+      "answer": "Vertices: $A \\leftrightarrow F$, $I \\leftrightarrow L$, $R \\leftrightarrow Y$\nSides: $AI = FL$, $IR = LY$, $AR = FY$\nAngles: $\\angle A = \\angle F$, $\\angle I = \\angle L$, $\\angle R = \\angle Y$",
+      "answerText": "Vertices: $A \\leftrightarrow F$, $I \\leftrightarrow L$, $R \\leftrightarrow Y$\nSides: $AI = FL$, $IR = LY$, $AR = FY$\nAngles: $\\angle A = \\angle F$, $\\angle I = \\angle L$, $\\angle R = \\angle Y$",
+      "solution": "In $\\triangle AIR \\cong \\triangle FLY$, matching letters in order give the correspondence:\n- Corresponding vertices: $A \\leftrightarrow F$, $I \\leftrightarrow L$, $R \\leftrightarrow Y$.\n- Corresponding equal sides: $AI = FL$, $IR = LY$, $AR = FY$.\n- Corresponding equal angles: $\\angle A = \\angle F$, $\\angle I = \\angle L$, $\\angle R = \\angle Y$."
+    },
+    {
+      "id": "ex-1-2",
+      "num": "1.2",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Identify the pairs in which the triangles are congruent, with reason, and express the congruence: (a) AB = DE, BC = EF, CA = DF (b) AB = EF, ∠A = ∠E, AC = ED (c) AB = DF, ∠B = ∠D = 90°, AC = FE (d) ∠A = ∠D, ∠B = ∠E, AC = DF (e) AB = DF, ∠B = ∠F, AC = DE.",
+      "options": [],
+      "answer": "(a) Congruent by SSS: $\\triangle ABC \\cong \\triangle DEF$\n(b) Congruent by SAS: $\\triangle ABC \\cong \\triangle EFD$\n(c) Congruent by RHS: $\\triangle ABC \\cong \\triangle FDE$\n(d) Congruent by AAS: $\\triangle ABC \\cong \\triangle DEF$\n(e) Not necessarily congruent (SSA is not a valid congruence rule)",
+      "answerText": "(a) Congruent (SSS): $\\triangle ABC \\cong \\triangle DEF$\n(b) Congruent (SAS): $\\triangle ABC \\cong \\triangle EFD$\n(c) Congruent (RHS): $\\triangle ABC \\cong \\triangle FDE$\n(d) Congruent (AAS): $\\triangle ABC \\cong \\triangle DEF$\n(e) Not necessarily congruent (SSA)",
+      "solution": "- **(a)** All three pairs of sides are equal $\\Rightarrow \\triangle ABC \\cong \\triangle DEF$ by **SSS**.\n- **(b)** Two sides and their included angle ($\\angle A$ between $AB, AC$; $\\angle E$ between $EF, ED$) are equal $\\Rightarrow \\triangle ABC \\cong \\triangle EFD$ by **SAS**.\n- **(c)** Right angles ($\\angle B = \\angle D = 90^\\circ$), equal hypotenuses ($AC = FE$), and one equal side ($AB = DF$) $\\Rightarrow \\triangle ABC \\cong \\triangle FDE$ by **RHS**.\n- **(d)** Two angles and a corresponding non-included side ($AC = DF$) are equal (hence $\\angle C = \\angle F$ too) $\\Rightarrow \\triangle ABC \\cong \\triangle DEF$ by **AAS**.\n- **(e)** $\\angle B$ and $\\angle F$ are not included between the given sides (SSA condition), which does not guarantee congruence."
+    },
+    {
+      "id": "ex-1-3",
+      "num": "1.3",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "It is given that OB = OC and OA = OD (with segments AD and BC intersecting at O). Show that AB is parallel to CD.",
+      "figure": "assets/ncert-figures/maths-7/p2-ch1-fig3.svg",
+      "figureCaption": "Intersecting segments AD and BC at O with OA = OD and OB = OC",
+      "options": [],
+      "answer": "By SAS congruence, $\\triangle AOB \\cong \\triangle DOC$, giving equal alternate interior angles $\\angle OAB = \\angle ODC$, hence $AB \\parallel CD$.",
+      "answerText": "$\\triangle AOB \\cong \\triangle DOC$ (SAS) $\\Rightarrow \\angle OAB = \\angle ODC \\Rightarrow AB \\parallel CD$.",
+      "solution": "In $\\triangle AOB$ and $\\triangle DOC$:\n- $OA = OD$ (given)\n- $\\angle AOB = \\angle DOC$ (vertically opposite angles)\n- $OB = OC$ (given)\n\nBy SAS congruence:\n$$\\triangle AOB \\cong \\triangle DOC$$\n\nTherefore corresponding angles are equal:\n$$\\angle OAB = \\angle ODC$$\nSince these are equal alternate interior angles formed by transversal $AD$ with lines $AB$ and $CD$, it follows that **$AB \\parallel CD$**."
+    },
+    {
+      "id": "ex-1-4",
+      "num": "1.4",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "ABCD is a square. Show that ΔABC ≅ ΔADC. Is ΔABC also congruent to ΔCDA? Give an example of two triangles congruent in six different ways.",
+      "options": [],
+      "answer": "Yes, $\\triangle ABC \\cong \\triangle ADC$ (SSS) and also $\\triangle ABC \\cong \\triangle CDA$ (SSS). Any two congruent equilateral triangles are congruent in $6$ different ways.",
+      "answerText": "Yes, $\\triangle ABC \\cong \\triangle ADC$ and $\\triangle ABC \\cong \\triangle CDA$ (SSS). Two congruent equilateral triangles are congruent in $6$ ways.",
+      "solution": "In square $ABCD$, all four sides are equal ($AB = BC = CD = DA$) and diagonal $AC$ is common.\n\nIn $\\triangle ABC$ and $\\triangle ADC$: $AB = AD$, $BC = DC$, $AC = AC \\Rightarrow \\triangle ABC \\cong \\triangle ADC$ by SSS.\n\nIn $\\triangle ABC$ and $\\triangle CDA$: $AB = CD$, $BC = DA$, $AC = CA \\Rightarrow \\triangle ABC \\cong \\triangle CDA$ by SSS.\n\nIf $\\triangle PQR$ and $\\triangle XYZ$ are two congruent equilateral triangles, all $3! = 6$ vertex matchings give valid congruences."
+    },
+    {
+      "id": "ex-1-5",
+      "num": "1.5",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find ∠B and ∠C in ΔABC if A is the centre of the circle passing through B and C, and ∠BAC = 120°.",
+      "figure": "assets/ncert-figures/maths-7/p2-ch1-fig5.svg",
+      "figureCaption": "Circle with centre A, chords/radii AB = AC, and ∠BAC = 120°",
+      "options": [],
+      "answer": "$\\angle B = 30^\\circ$ and $\\angle C = 30^\\circ$.",
+      "answerText": "$\\angle B = 30^\\circ$ and $\\angle C = 30^\\circ$.",
+      "solution": "$AB$ and $AC$ are radii of the same circle, so $AB = AC$.\n\nHence $\\triangle ABC$ is isosceles with $\\angle B = \\angle C$.\n\nBy the angle sum property of a triangle:\n$$\\angle A + \\angle B + \\angle C = 180^\\circ$$\n$$120^\\circ + 2\\angle B = 180^\\circ$$\n$$2\\angle B = 60^\\circ \\Rightarrow \\angle B = \\angle C = 30^\\circ$$"
+    }
+  ]
+}

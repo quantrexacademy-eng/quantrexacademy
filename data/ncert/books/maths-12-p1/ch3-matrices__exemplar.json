@@ -1,0 +1,1506 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch3-matrices",
+  "chapterTitle": "Matrices",
+  "section": "exemplar",
+  "count": 101,
+  "questions": [
+    {
+      "id": "ex-3-1",
+      "num": "3.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a matrix has $28$ elements, what are the possible orders it can have? What if it has $13$ elements?",
+      "options": [],
+      "answer": "For $28$: $1\\times 28, 2\\times 14, 4\\times 7, 7\\times 4, 14\\times 2, 28\\times 1$. For $13$: $1\\times 13, 13\\times 1$.",
+      "answerText": "For $28$: $1\\times 28, 2\\times 14, 4\\times 7, 7\\times 4, 14\\times 2, 28\\times 1$. For $13$: $1\\times 13, 13\\times 1$.",
+      "solution": "- Factor pairs of $28$ give possible orders: $1\\times 28$, $2\\times 14$, $4\\times 7$, $7\\times 4$, $14\\times 2$, $28\\times 1$.\n- Since $13$ is prime, the possible orders are $1\\times 13$ and $13\\times 1$."
+    },
+    {
+      "id": "ex-3-2",
+      "num": "3.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In the matrix $A = \\begin{bmatrix} a & 1 & x \\\\ 2 & \\sqrt{3} & x^2 - y \\\\ 0 & 5 & -\\frac{2}{5} \\end{bmatrix}$, write: (i) The order of the matrix $A$, (ii) The number of elements, (iii) Write elements $a_{23}, a_{31}, a_{12}$.",
+      "options": [],
+      "answer": "(i) $3 \\times 3$, (ii) $9$, (iii) $a_{23} = x^2 - y, a_{31} = 0, a_{12} = 1$",
+      "answerText": "(i) $3 \\times 3$, (ii) $9$, (iii) $a_{23} = x^2 - y, a_{31} = 0, a_{12} = 1$",
+      "solution": "**(i)** $A$ has $3$ rows and $3$ columns, so its order is $3 \\times 3$.\n**(ii)** Number of elements $= 3 \\times 3 = 9$.\n**(iii)** $a_{23} = x^2 - y$, $a_{31} = 0$, $a_{12} = 1$."
+    },
+    {
+      "id": "ex-3-3",
+      "num": "3.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Construct a $2 \\times 2$ matrix where: (i) $a_{ij} = \\dfrac{(i - 2j)^2}{2}$ (ii) $a_{ij} = |-2i + 3j|$.",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} 1/2 & 9/2 \\\\ 0 & 2 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 4 \\\\ 1 & 2 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} 1/2 & 9/2 \\\\ 0 & 2 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 4 \\\\ 1 & 2 \\end{bmatrix}$",
+      "solution": "**(i)** $a_{11} = \\dfrac{1}{2}$, $a_{12} = \\dfrac{9}{2}$, $a_{21} = 0$, $a_{22} = 2 \\implies A = \\begin{bmatrix} \\frac{1}{2} & \\frac{9}{2} \\\\ 0 & 2 \\end{bmatrix}$.\n\n**(ii)** $a_{11} = 1$, $a_{12} = 4$, $a_{21} = 1$, $a_{22} = 2 \\implies A = \\begin{bmatrix} 1 & 4 \\\\ 1 & 2 \\end{bmatrix}$."
+    },
+    {
+      "id": "ex-3-4",
+      "num": "3.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Construct a $3 \\times 2$ matrix whose elements are given by $a_{ij} = e^{ix}\\sin jx$.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} e^x\\sin x & e^x\\sin 2x \\\\ e^{2x}\\sin x & e^{2x}\\sin 2x \\\\ e^{3x}\\sin x & e^{3x}\\sin 2x \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} e^x\\sin x & e^x\\sin 2x \\\\ e^{2x}\\sin x & e^{2x}\\sin 2x \\\\ e^{3x}\\sin x & e^{3x}\\sin 2x \\end{bmatrix}$",
+      "solution": "Substituting $i \\in \\{1, 2, 3\\}$ and $j \\in \\{1, 2\\}$ into $a_{ij} = e^{ix}\\sin jx$:\n$$A = \\begin{bmatrix} e^x\\sin x & e^x\\sin 2x \\\\ e^{2x}\\sin x & e^{2x}\\sin 2x \\\\ e^{3x}\\sin x & e^{3x}\\sin 2x \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-5",
+      "num": "3.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find values of $a$ and $b$ if $A = B$, where $A = \\begin{bmatrix} a + 4 & 3b \\\\ 8 & -6 \\end{bmatrix}$ and $B = \\begin{bmatrix} 2a + 2 & b^2 + 2 \\\\ 8 & b^2 - 5b \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$a = 2, b = 2$",
+      "answerText": "$a = 2, b = 2$",
+      "solution": "Equating corresponding entries:\n- $a + 4 = 2a + 2 \\implies a = 2$.\n- $3b = b^2 + 2 \\implies b^2 - 3b + 2 = 0 \\implies b = 1$ or $2$.\n- $-6 = b^2 - 5b \\implies b^2 - 5b + 6 = 0 \\implies b = 2$ or $3$.\n\nThe common value is $b = 2$. Hence $a = 2, b = 2$."
+    },
+    {
+      "id": "ex-3-6",
+      "num": "3.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If possible, find the sum of the matrices $A$ and $B$, where $A = \\begin{bmatrix} \\sqrt{3} & 1 \\\\ 2 & 3 \\end{bmatrix}$ and $B = \\begin{bmatrix} x & y & z \\\\ a & b & 6 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "Not possible.",
+      "answerText": "Not possible.",
+      "solution": "$A$ has order $2 \\times 2$ while $B$ has order $2 \\times 3$. Since their orders differ, $A + B$ is not defined."
+    },
+    {
+      "id": "ex-3-7",
+      "num": "3.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $X = \\begin{bmatrix} 3 & 1 & -1 \\\\ 5 & -2 & -3 \\end{bmatrix}$ and $Y = \\begin{bmatrix} 2 & 1 & -1 \\\\ 7 & 2 & 4 \\end{bmatrix}$, find: (i) $X + Y$, (ii) $2X - 3Y$, (iii) a matrix $Z$ such that $X + Y + Z$ is a zero matrix.",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} 5 & 2 & -2 \\\\ 12 & 0 & 1 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 0 & -1 & 1 \\\\ -11 & -10 & -18 \\end{bmatrix}$, (iii) $\\begin{bmatrix} -5 & -2 & 2 \\\\ -12 & 0 & -1 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} 5 & 2 & -2 \\\\ 12 & 0 & 1 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 0 & -1 & 1 \\\\ -11 & -10 & -18 \\end{bmatrix}$, (iii) $\\begin{bmatrix} -5 & -2 & 2 \\\\ -12 & 0 & -1 \\end{bmatrix}$",
+      "solution": "**(i)** $X + Y = \\begin{bmatrix} 5 & 2 & -2 \\\\ 12 & 0 & 1 \\end{bmatrix}$.\n\n**(ii)** $2X - 3Y = \\begin{bmatrix} 6 & 2 & -2 \\\\ 10 & -4 & -6 \\end{bmatrix} - \\begin{bmatrix} 6 & 3 & -3 \\\\ 21 & 6 & 12 \\end{bmatrix} = \\begin{bmatrix} 0 & -1 & 1 \\\\ -11 & -10 & -18 \\end{bmatrix}$.\n\n**(iii)** $Z = -(X + Y) = \\begin{bmatrix} -5 & -2 & 2 \\\\ -12 & 0 & -1 \\end{bmatrix}$."
+    },
+    {
+      "id": "ex-3-8",
+      "num": "3.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find non-zero values of $x$ satisfying the matrix equation $x\\begin{bmatrix} 2x & 2 \\\\ 3 & x \\end{bmatrix} + 2\\begin{bmatrix} 8 & 5x \\\\ 4 & 4x \\end{bmatrix} = 2\\begin{bmatrix} x^2 + 8 & 24 \\\\ 10 & 6x \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$x = 4$",
+      "answerText": "$x = 4$",
+      "solution": "Comparing the $(1, 2)$ entry: $2x + 10x = 48 \\implies 12x = 48 \\implies x = 4$.\nChecking the $(2, 2)$ entry: $x^2 + 8x = 12x \\implies x^2 - 4x = 0 \\implies x = 0$ or $4$.\nChecking the $(1, 1)$ entry: $2x^2 + 16 = 2x^2 + 16$ (identity) and $(2, 1)$: $3x + 8 = 20 \\implies x = 4$.\nHence the non-zero solution is $x = 4$."
+    },
+    {
+      "id": "ex-3-9",
+      "num": "3.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 1 \\end{bmatrix}$ and $B = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}$, show that $(A + B)(A - B) \\ne A^2 - B^2$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$A + B = \\begin{bmatrix} 0 & 0 \\\\ 2 & 1 \\end{bmatrix}, \\quad A - B = \\begin{bmatrix} 0 & 2 \\\\ 0 & 1 \\end{bmatrix} \\implies (A+B)(A-B) = \\begin{bmatrix} 0 & 0 \\\\ 0 & 5 \\end{bmatrix}$$\nMeanwhile, $A^2 = \\begin{bmatrix} 1 & 1 \\\\ 1 & 2 \\end{bmatrix}$ and $B^2 = \\begin{bmatrix} -1 & 0 \\\\ 0 & -1 \\end{bmatrix}$, so $A^2 - B^2 = \\begin{bmatrix} 2 & 1 \\\\ 1 & 3 \\end{bmatrix} \\ne (A+B)(A-B)$."
+    },
+    {
+      "id": "ex-3-10",
+      "num": "3.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the value of $x$ if $\\begin{bmatrix} 1 & x & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 5 & 1 \\\\ 15 & 3 & 2 \\end{bmatrix}\\begin{bmatrix} 1 \\\\ 2 \\\\ x \\end{bmatrix} = O$.",
+      "options": [],
+      "answer": "$x = -2$ or $x = -14$",
+      "answerText": "$x = -2$ or $x = -14$",
+      "solution": "Multiplying the first two matrices gives $\\begin{bmatrix} 16 + 2x & 6 + 5x & 4 + x \\end{bmatrix}$.\nMultiplying by $\\begin{bmatrix} 1 \\\\ 2 \\\\ x \\end{bmatrix}$:\n$$(16 + 2x) + 2(6 + 5x) + x(4 + x) = 0 \\implies x^2 + 16x + 28 = 0 \\implies (x + 2)(x + 14) = 0$$\nThus $x = -2$ or $x = -14$."
+    },
+    {
+      "id": "ex-3-11",
+      "num": "3.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $A = \\begin{bmatrix} 5 & 3 \\\\ -1 & -2 \\end{bmatrix}$ satisfies the equation $A^2 - 3A - 7I = O$ and hence find $A^{-1}$.",
+      "options": [],
+      "answer": "$A^{-1} = \\dfrac{1}{7}\\begin{bmatrix} 2 & 3 \\\\ -1 & -5 \\end{bmatrix}$",
+      "answerText": "$A^{-1} = \\dfrac{1}{7}\\begin{bmatrix} 2 & 3 \\\\ -1 & -5 \\end{bmatrix}$",
+      "solution": "$$A^2 = \\begin{bmatrix} 22 & 9 \\\\ -3 & 1 \\end{bmatrix} \\implies A^2 - 3A - 7I = \\begin{bmatrix} 22-15-7 & 9-9-0 \\\\ -3+3-0 & 1+6-7 \\end{bmatrix} = O$$\nMultiplying $A^2 - 3A = 7I$ by $A^{-1}$:\n$$A - 3I = 7A^{-1} \\implies A^{-1} = \\dfrac{1}{7}(A - 3I) = \\dfrac{1}{7}\\begin{bmatrix} 2 & 3 \\\\ -1 & -5 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-12",
+      "num": "3.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the matrix $A$ satisfying the matrix equation $\\begin{bmatrix} 2 & 1 \\\\ 3 & 2 \\end{bmatrix} A \\begin{bmatrix} -3 & 2 \\\\ 5 & -3 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$A = \\begin{bmatrix} 1 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+      "answerText": "$A = \\begin{bmatrix} 1 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+      "solution": "Let $P = \\begin{bmatrix} 2 & 1 \\\\ 3 & 2 \\end{bmatrix}$ ($|P| = 1$, $P^{-1} = \\begin{bmatrix} 2 & -1 \\\\ -3 & 2 \\end{bmatrix}$) and $Q = \\begin{bmatrix} -3 & 2 \\\\ 5 & -3 \\end{bmatrix}$ ($|Q| = -1$, $Q^{-1} = \\begin{bmatrix} 3 & 2 \\\\ 5 & 3 \\end{bmatrix}$).\nSince $PAQ = I$, we have:\n$$A = P^{-1}Q^{-1} = \\begin{bmatrix} 2 & -1 \\\\ -3 & 2 \\end{bmatrix}\\begin{bmatrix} 3 & 2 \\\\ 5 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 1 \\\\ 1 & 0 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-13",
+      "num": "3.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $A$, if $\\begin{bmatrix} 4 \\\\ 1 \\\\ 3 \\end{bmatrix} A = \\begin{bmatrix} -4 & 8 & 4 \\\\ -1 & 2 & 1 \\\\ -3 & 6 & 3 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$A = \\begin{bmatrix} -1 & 2 & 1 \\end{bmatrix}$",
+      "answerText": "$A = \\begin{bmatrix} -1 & 2 & 1 \\end{bmatrix}$",
+      "solution": "Since the left factor is $3 \\times 1$ and the product is $3 \\times 3$, $A$ must be $1 \\times 3$. Let $A = \\begin{bmatrix} x & y & z \\end{bmatrix}$.\nFrom row 2: $1\\cdot x = -1, 1\\cdot y = 2, 1\\cdot z = 1$ (consistent with rows 1 and 3). Hence $A = \\begin{bmatrix} -1 & 2 & 1 \\end{bmatrix}$."
+    },
+    {
+      "id": "ex-3-14",
+      "num": "3.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 3 & -4 \\\\ 1 & 1 \\\\ 2 & 0 \\end{bmatrix}$ and $B = \\begin{bmatrix} 2 & 1 & 2 \\\\ 1 & 2 & 4 \\end{bmatrix}$, then verify $(BA)^2 \\ne B^2 A^2$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "Here $B$ is $2 \\times 3$ and $A$ is $3 \\times 2$, so $BA$ is $2 \\times 2$ and $(BA)^2$ is defined:\n$$BA = \\begin{bmatrix} 11 & -7 \\\\ 13 & -2 \\end{bmatrix}, \\qquad (BA)^2 = \\begin{bmatrix} 30 & -63 \\\\ 117 & -87 \\end{bmatrix}$$\nHowever, neither $B^2$ nor $A^2$ is defined (since $B$ and $A$ are non-square matrices). Hence $(BA)^2 \\ne B^2 A^2$."
+    },
+    {
+      "id": "ex-3-15",
+      "num": "3.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If possible, find $BA$ and $AB$, where $A = \\begin{bmatrix} 2 & 1 & 2 \\\\ 1 & 2 & 4 \\end{bmatrix}$ and $B = \\begin{bmatrix} 4 & 1 \\\\ 2 & 3 \\\\ 1 & 2 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$AB = \\begin{bmatrix} 12 & 9 \\\\ 12 & 15 \\end{bmatrix}$, $BA = \\begin{bmatrix} 9 & 6 & 12 \\\\ 7 & 8 & 16 \\\\ 4 & 5 & 10 \\end{bmatrix}$",
+      "answerText": "$AB = \\begin{bmatrix} 12 & 9 \\\\ 12 & 15 \\end{bmatrix}$, $BA = \\begin{bmatrix} 9 & 6 & 12 \\\\ 7 & 8 & 16 \\\\ 4 & 5 & 10 \\end{bmatrix}$",
+      "solution": "Since $A$ is $2 \\times 3$ and $B$ is $3 \\times 2$, both $AB$ ($2 \\times 2$) and $BA$ ($3 \\times 3$) are defined:\n$$AB = \\begin{bmatrix} 8+2+2 & 2+3+4 \\\\ 4+4+4 & 1+6+8 \\end{bmatrix} = \\begin{bmatrix} 12 & 9 \\\\ 12 & 15 \\end{bmatrix}, \\qquad BA = \\begin{bmatrix} 9 & 6 & 12 \\\\ 7 & 8 & 16 \\\\ 4 & 5 & 10 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-16",
+      "num": "3.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show by an example that for $A \\ne O$, $B \\ne O$, $AB = O$.",
+      "options": [],
+      "answer": "Example: $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}, B = \\begin{bmatrix} 0 & 0 \\\\ 0 & 1 \\end{bmatrix}$.",
+      "answerText": "Example: $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}, B = \\begin{bmatrix} 0 & 0 \\\\ 0 & 1 \\end{bmatrix}$.",
+      "solution": "Take $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} \\ne O$ and $B = \\begin{bmatrix} 0 & 0 \\\\ 0 & 1 \\end{bmatrix} \\ne O$. Then:\n$$AB = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}\\begin{bmatrix} 0 & 0 \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix} = O$$"
+    },
+    {
+      "id": "ex-3-17",
+      "num": "3.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given $A = \\begin{bmatrix} 2 & 4 & 0 \\\\ 3 & 9 & 6 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 4 \\\\ 2 & 8 \\\\ 1 & 3 \\end{bmatrix}$. Is $(AB)' = B'A'$?",
+      "options": [],
+      "answer": "Yes, $(AB)' = B'A' = \\begin{bmatrix} 10 & 27 \\\\ 40 & 102 \\end{bmatrix}$.",
+      "answerText": "Yes, $(AB)' = B'A' = \\begin{bmatrix} 10 & 27 \\\\ 40 & 102 \\end{bmatrix}$.",
+      "solution": "$$AB = \\begin{bmatrix} 10 & 40 \\\\ 27 & 102 \\end{bmatrix} \\implies (AB)' = \\begin{bmatrix} 10 & 27 \\\\ 40 & 102 \\end{bmatrix}$$\nAlso $B'A' = \\begin{bmatrix} 1 & 2 & 1 \\\\ 4 & 8 & 3 \\end{bmatrix}\\begin{bmatrix} 2 & 3 \\\\ 4 & 9 \\\\ 0 & 6 \\end{bmatrix} = \\begin{bmatrix} 10 & 27 \\\\ 40 & 102 \\end{bmatrix} = (AB)'$. Yes."
+    },
+    {
+      "id": "ex-3-18",
+      "num": "3.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve for $x$ and $y$: $x\\begin{bmatrix} 2 \\\\ 1 \\end{bmatrix} + y\\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix} + \\begin{bmatrix} -8 \\\\ -11 \\end{bmatrix} = O$.",
+      "options": [],
+      "answer": "$x = 1, y = 2$",
+      "answerText": "$x = 1, y = 2$",
+      "solution": "We obtain $2x + 3y = 8$ and $x + 5y = 11$.\nFrom the second, $x = 11 - 5y$. Substituting into the first: $2(11 - 5y) + 3y = 8 \\implies 7y = 14 \\implies y = 2$, and $x = 11 - 10 = 1$."
+    },
+    {
+      "id": "ex-3-19",
+      "num": "3.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $X$ and $Y$ are $2 \\times 2$ matrices, solve: $2X + 3Y = \\begin{bmatrix} 2 & 3 \\\\ 4 & 0 \\end{bmatrix}$, $3X + 2Y = \\begin{bmatrix} -2 & 2 \\\\ 1 & -5 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$X = \\begin{bmatrix} -2 & 0 \\\\ -1 & -3 \\end{bmatrix}$, $Y = \\begin{bmatrix} 2 & 1 \\\\ 2 & 2 \\end{bmatrix}$",
+      "answerText": "$X = \\begin{bmatrix} -2 & 0 \\\\ -1 & -3 \\end{bmatrix}$, $Y = \\begin{bmatrix} 2 & 1 \\\\ 2 & 2 \\end{bmatrix}$",
+      "solution": "Subtracting $2$(first) from $3$(second):\n$$5X = \\begin{bmatrix} -6 & 6 \\\\ 3 & -15 \\end{bmatrix} - \\begin{bmatrix} 4 & 6 \\\\ 8 & 0 \\end{bmatrix} = \\begin{bmatrix} -10 & 0 \\\\ -5 & -15 \\end{bmatrix} \\implies X = \\begin{bmatrix} -2 & 0 \\\\ -1 & -3 \\end{bmatrix}$$\nThen $3Y = \\begin{bmatrix} 2 & 3 \\\\ 4 & 0 \\end{bmatrix} - 2X = \\begin{bmatrix} 6 & 3 \\\\ 6 & 6 \\end{bmatrix} \\implies Y = \\begin{bmatrix} 2 & 1 \\\\ 2 & 2 \\end{bmatrix}$."
+    },
+    {
+      "id": "ex-3-20",
+      "num": "3.20",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 3 & 5 \\end{bmatrix}$ and $B = \\begin{bmatrix} 7 & 3 \\end{bmatrix}$, then find a non-zero matrix $C$ such that $AC = BC$.",
+      "options": [],
+      "answer": "$C = \\begin{bmatrix} k \\\\ 2k \\end{bmatrix}$ for any $k \\ne 0$ (e.g., $\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$)",
+      "answerText": "$C = \\begin{bmatrix} k \\\\ 2k \\end{bmatrix}$ for any $k \\ne 0$ (e.g., $\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$)",
+      "solution": "$AC = BC \\iff (A - B)C = O$, where $A - B = \\begin{bmatrix} -4 & 2 \\end{bmatrix}$.\nLet $C = \\begin{bmatrix} x \\\\ y \\end{bmatrix}$. Then $-4x + 2y = 0 \\implies y = 2x$.\nTaking $x = k \\ne 0$ gives $C = \\begin{bmatrix} k \\\\ 2k \\end{bmatrix}$ (e.g., $\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$)."
+    },
+    {
+      "id": "ex-3-21",
+      "num": "3.21",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Give an example of matrices $A, B$ and $C$ such that $AB = AC$, where $A$ is a non-zero matrix, but $B \\ne C$.",
+      "options": [],
+      "answer": "Example: $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}, B = \\begin{bmatrix} 1 & 0 \\\\ 0 & 2 \\end{bmatrix}, C = \\begin{bmatrix} 1 & 0 \\\\ 0 & 3 \\end{bmatrix}$.",
+      "answerText": "Example: $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}, B = \\begin{bmatrix} 1 & 0 \\\\ 0 & 2 \\end{bmatrix}, C = \\begin{bmatrix} 1 & 0 \\\\ 0 & 3 \\end{bmatrix}$.",
+      "solution": "Let $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} \\ne O$, $B = \\begin{bmatrix} 1 & 0 \\\\ 0 & 2 \\end{bmatrix}$, and $C = \\begin{bmatrix} 1 & 0 \\\\ 0 & 3 \\end{bmatrix}$.\nThen $AB = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} = AC$, while $B \\ne C$."
+    },
+    {
+      "id": "ex-3-22",
+      "num": "3.22",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 1 & 2 \\\\ -2 & 1 \\end{bmatrix}$, $B = \\begin{bmatrix} 2 & 3 \\\\ 3 & -4 \\end{bmatrix}$ and $C = \\begin{bmatrix} 1 & 0 \\\\ -1 & 0 \\end{bmatrix}$, verify: (i) $(AB)C = A(BC)$, (ii) $A(B + C) = AB + AC$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "**(i)** $AB = \\begin{bmatrix} 8 & -5 \\\\ -1 & -10 \\end{bmatrix} \\implies (AB)C = \\begin{bmatrix} 13 & 0 \\\\ 9 & 0 \\end{bmatrix}$.\n$BC = \\begin{bmatrix} -1 & 0 \\\\ 7 & 0 \\end{bmatrix} \\implies A(BC) = \\begin{bmatrix} 13 & 0 \\\\ 9 & 0 \\end{bmatrix} = (AB)C$.\n\n**(ii)** $B + C = \\begin{bmatrix} 3 & 3 \\\\ 2 & -4 \\end{bmatrix} \\implies A(B+C) = \\begin{bmatrix} 7 & -5 \\\\ -4 & -10 \\end{bmatrix}$.\n$AC = \\begin{bmatrix} -1 & 0 \\\\ -3 & 0 \\end{bmatrix} \\implies AB + AC = \\begin{bmatrix} 7 & -5 \\\\ -4 & -10 \\end{bmatrix} = A(B+C)$."
+    },
+    {
+      "id": "ex-3-23",
+      "num": "3.23",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $P = \\begin{bmatrix} x & 0 & 0 \\\\ 0 & y & 0 \\\\ 0 & 0 & z \\end{bmatrix}$ and $Q = \\begin{bmatrix} a & 0 & 0 \\\\ 0 & b & 0 \\\\ 0 & 0 & c \\end{bmatrix}$, prove that $PQ = \\begin{bmatrix} xa & 0 & 0 \\\\ 0 & yb & 0 \\\\ 0 & 0 & zc \\end{bmatrix} = QP$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Direct multiplication of diagonal matrices multiplies corresponding diagonal entries:\n$$PQ = \\begin{bmatrix} xa & 0 & 0 \\\\ 0 & yb & 0 \\\\ 0 & 0 & zc \\end{bmatrix} = \\begin{bmatrix} ax & 0 & 0 \\\\ 0 & by & 0 \\\\ 0 & 0 & cz \\end{bmatrix} = QP$$"
+    },
+    {
+      "id": "ex-3-24",
+      "num": "3.24",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\begin{bmatrix} 2 & 1 & 3 \\end{bmatrix}\\begin{bmatrix} -1 & 0 & -1 \\\\ -1 & 1 & 0 \\\\ 0 & 1 & 1 \\end{bmatrix}\\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} = A$, find $A$.",
+      "options": [],
+      "answer": "$A = \\begin{bmatrix} -4 \\end{bmatrix}$",
+      "answerText": "$A = \\begin{bmatrix} -4 \\end{bmatrix}$",
+      "solution": "$$\\begin{bmatrix} 2 & 1 & 3 \\end{bmatrix}\\begin{bmatrix} -1 & 0 & -1 \\\\ -1 & 1 & 0 \\\\ 0 & 1 & 1 \\end{bmatrix} = \\begin{bmatrix} -3 & 4 & 1 \\end{bmatrix}$$\n$$A = \\begin{bmatrix} -3 & 4 & 1 \\end{bmatrix}\\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} = \\begin{bmatrix} -3 + 0 - 1 \\end{bmatrix} = \\begin{bmatrix} -4 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-25",
+      "num": "3.25",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 2 & 1 \\end{bmatrix}$, $B = \\begin{bmatrix} 5 & 3 & 4 \\\\ 8 & 7 & 6 \\end{bmatrix}$ and $C = \\begin{bmatrix} -1 & 2 & 1 \\\\ 1 & 0 & 2 \\end{bmatrix}$, verify that $A(B + C) = AB + AC$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "$B + C = \\begin{bmatrix} 4 & 5 & 5 \\\\ 9 & 7 & 8 \\end{bmatrix} \\implies A(B + C) = \\begin{bmatrix} 17 & 17 & 18 \\end{bmatrix}$.\nMeanwhile $AB = \\begin{bmatrix} 18 & 13 & 14 \\end{bmatrix}$ and $AC = \\begin{bmatrix} -1 & 4 & 4 \\end{bmatrix}$, so $AB + AC = \\begin{bmatrix} 17 & 17 & 18 \\end{bmatrix} = A(B + C)$."
+    },
+    {
+      "id": "ex-3-26",
+      "num": "3.26",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 1 & 0 & -1 \\\\ 2 & 1 & 3 \\\\ 0 & 1 & 1 \\end{bmatrix}$, verify that $A^2 + A = A(A + I)$, where $I$ is the $3 \\times 3$ unit matrix.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "$A^2 = \\begin{bmatrix} 1 & -1 & -2 \\\\ 4 & 4 & 4 \\\\ 2 & 2 & 4 \\end{bmatrix} \\implies A^2 + A = \\begin{bmatrix} 2 & -1 & -3 \\\\ 6 & 5 & 7 \\\\ 2 & 3 & 5 \\end{bmatrix}$.\nAlso $A + I = \\begin{bmatrix} 2 & 0 & -1 \\\\ 2 & 2 & 3 \\\\ 0 & 1 & 2 \\end{bmatrix} \\implies A(A + I) = \\begin{bmatrix} 2 & -1 & -3 \\\\ 6 & 5 & 7 \\\\ 2 & 3 & 5 \\end{bmatrix} = A^2 + A$."
+    },
+    {
+      "id": "ex-3-27",
+      "num": "3.27",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 0 & -1 & 2 \\\\ 4 & 3 & -4 \\end{bmatrix}$ and $B = \\begin{bmatrix} 4 & 0 \\\\ 1 & 3 \\\\ 2 & 6 \\end{bmatrix}$, verify that: (i) $(A')' = A$, (ii) $(AB)' = B'A'$, (iii) $(kA)' = kA'$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "**(i)** $A' = \\begin{bmatrix} 0 & 4 \\\\ -1 & 3 \\\\ 2 & -4 \\end{bmatrix} \\implies (A')' = \\begin{bmatrix} 0 & -1 & 2 \\\\ 4 & 3 & -4 \\end{bmatrix} = A$.\n\n**(ii)** $AB = \\begin{bmatrix} 3 & 9 \\\\ 11 & -15 \\end{bmatrix} \\implies (AB)' = \\begin{bmatrix} 3 & 11 \\\\ 9 & -15 \\end{bmatrix} = \\begin{bmatrix} 4 & 1 & 2 \\\\ 0 & 3 & 6 \\end{bmatrix}\\begin{bmatrix} 0 & 4 \\\\ -1 & 3 \\\\ 2 & -4 \\end{bmatrix} = B'A'$.\n\n**(iii)** $(kA)' = \\begin{bmatrix} 0 & 4k \\\\ -k & 3k \\\\ 2k & -4k \\end{bmatrix} = k\\begin{bmatrix} 0 & 4 \\\\ -1 & 3 \\\\ 2 & -4 \\end{bmatrix} = kA'$."
+    },
+    {
+      "id": "ex-3-28",
+      "num": "3.28",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 4 & 1 \\\\ 5 & 6 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 2 \\\\ 6 & 4 \\\\ 7 & 3 \\end{bmatrix}$, verify that: (i) $(2A + B)' = 2A' + B'$, (ii) $(A - B)' = A' - B'$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "**(i)** $2A + B = \\begin{bmatrix} 3 & 6 \\\\ 14 & 6 \\\\ 17 & 15 \\end{bmatrix} \\implies (2A + B)' = \\begin{bmatrix} 3 & 14 & 17 \\\\ 6 & 6 & 15 \\end{bmatrix} = 2A' + B'$.\n\n**(ii)** $A - B = \\begin{bmatrix} 0 & 0 \\\\ -2 & -3 \\\\ -2 & 3 \\end{bmatrix} \\implies (A - B)' = \\begin{bmatrix} 0 & -2 & -2 \\\\ 0 & -3 & 3 \\end{bmatrix} = A' - B'$."
+    },
+    {
+      "id": "ex-3-29",
+      "num": "3.29",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $A'A$ and $AA'$ are both symmetric matrices for any matrix $A$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Using $(XY)' = Y'X'$ and $(A')' = A$:\n$$(A'A)' = A'(A')' = A'A, \\qquad (AA')' = (A')'A' = AA'$$\nHence both $A'A$ and $AA'$ are symmetric matrices."
+    },
+    {
+      "id": "ex-3-30",
+      "num": "3.30",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $A$ and $B$ be square matrices of order $3 \\times 3$. Is $(AB)^2 = A^2 B^2$? Give reasons.",
+      "options": [],
+      "answer": "Not in general; it holds only when $AB = BA$.",
+      "answerText": "Not in general; it holds only when $AB = BA$.",
+      "solution": "$(AB)^2 = (AB)(AB) = A(BA)B$. Since matrix multiplication is not commutative in general, $BA \\ne AB$, so $A(BA)B \\ne A(AB)B = A^2 B^2$. It holds only when $A$ and $B$ commute ($AB = BA$)."
+    },
+    {
+      "id": "ex-3-31",
+      "num": "3.31",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that if $A$ and $B$ are square matrices such that $AB = BA$, then $(A + B)^2 = A^2 + 2AB + B^2$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$(A + B)^2 = (A + B)(A + B) = A^2 + AB + BA + B^2$$\nSince $BA = AB$, this simplifies to $A^2 + 2AB + B^2$."
+    },
+    {
+      "id": "ex-3-32",
+      "num": "3.32",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $A = \\begin{bmatrix} 1 & 2 \\\\ -1 & 3 \\end{bmatrix}$, $B = \\begin{bmatrix} 4 & 0 \\\\ 1 & 5 \\end{bmatrix}$, $C = \\begin{bmatrix} 2 & 0 \\\\ 1 & -2 \\end{bmatrix}$ and $a = 4, b = -2$. Show that: (a) $A + (B + C) = (A + B) + C$, (b) $A(BC) = (AB)C$, (c) $(a + b)B = aB + bB$, (d) $a(C - A) = aC - aA$, (e) $(A')' = A$, (f) $(bA)' = bA'$, (g) $(AB)' = B'A'$, (h) $(A - B)C = AC - BC$, (i) $(A - B)' = A' - B'$.",
+      "options": [],
+      "answer": "All identities verified.",
+      "answerText": "All identities verified.",
+      "solution": "Direct evaluation confirms every identity:\n- **(a)** Both sides equal $\\begin{bmatrix} 7 & 2 \\\\ 1 & 6 \\end{bmatrix}$.\n- **(b)** $BC = \\begin{bmatrix} 8 & 0 \\\\ 7 & -10 \\end{bmatrix}$, $AB = \\begin{bmatrix} 6 & 10 \\\\ -1 & 15 \\end{bmatrix}$; both $A(BC)$ and $(AB)C$ equal $\\begin{bmatrix} 22 & -20 \\\\ 13 & -30 \\end{bmatrix}$.\n- **(c)** $(4-2)B = 2B = \\begin{bmatrix} 8 & 0 \\\\ 2 & 10 \\end{bmatrix} = 4B - 2B$.\n- **(d)** $4(C - A) = 4\\begin{bmatrix} 1 & -2 \\\\ 2 & -5 \\end{bmatrix} = \\begin{bmatrix} 4 & -8 \\\\ 8 & -20 \\end{bmatrix} = 4C - 4A$.\n- **(e)–(f)** $(A')' = A$ and $(-2A)' = \\begin{bmatrix} -2 & 2 \\\\ -4 & -6 \\end{bmatrix} = -2A'$.\n- **(g)** $(AB)' = \\begin{bmatrix} 6 & -1 \\\\ 10 & 15 \\end{bmatrix} = B'A'$.\n- **(h)** $(A - B)C = \\begin{bmatrix} -3 & 2 \\\\ -2 & -2 \\end{bmatrix}\\begin{bmatrix} 2 & 0 \\\\ 1 & -2 \\end{bmatrix} = \\begin{bmatrix} -4 & -4 \\\\ -6 & 4 \\end{bmatrix} = AC - BC$.\n- **(i)** $(A - B)' = \\begin{bmatrix} -3 & -2 \\\\ 2 & -2 \\end{bmatrix} = A' - B'$."
+    },
+    {
+      "id": "ex-3-33",
+      "num": "3.33",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix}$, show that $A^2 = \\begin{bmatrix} \\cos 2\\theta & \\sin 2\\theta \\\\ -\\sin 2\\theta & \\cos 2\\theta \\end{bmatrix}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$A^2 = \\begin{bmatrix} \\cos^2\\theta - \\sin^2\\theta & 2\\sin\\theta\\cos\\theta \\\\ -2\\sin\\theta\\cos\\theta & \\cos^2\\theta - \\sin^2\\theta \\end{bmatrix} = \\begin{bmatrix} \\cos 2\\theta & \\sin 2\\theta \\\\ -\\sin 2\\theta & \\cos 2\\theta \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-34",
+      "num": "3.34",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 0 & -x \\\\ x & 0 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$ and $x^2 = -1$, show that $(A + B)^2 = A^2 + B^2$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$AB = \\begin{bmatrix} -x & 0 \\\\ 0 & x \\end{bmatrix}$ and $BA = \\begin{bmatrix} x & 0 \\\\ 0 & -x \\end{bmatrix}$, so $AB + BA = O$.\nHence $(A + B)^2 = A^2 + AB + BA + B^2 = A^2 + B^2$ (note both equal $2I$ when $x^2 = -1$, $A^2 = \\begin{bmatrix} -x^2 & 0 \\\\ 0 & -x^2 \\end{bmatrix} = I$ and $B^2 = I$, so $A^2 + B^2 = 2I = (A+B)^2$)."
+    },
+    {
+      "id": "ex-3-35",
+      "num": "3.35",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify that $A^2 = I$ when $A = \\begin{bmatrix} 0 & 1 & -1 \\\\ 4 & -3 & 4 \\\\ 3 & -3 & 4 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "$$A^2 = \\begin{bmatrix} 0+4-3 & 0-3+3 & 0+4-4 \\\\ 0-12+12 & 4+9-12 & -4-12+16 \\\\ 0-12+12 & 3+9-12 & -3-12+16 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} = I$$"
+    },
+    {
+      "id": "ex-3-36",
+      "num": "3.36",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by Mathematical Induction that $(A')^n = (A^n)'$, where $n \\in \\mathbb{N}$ for any square matrix $A$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "- Base case ($n = 1$): $(A')^1 = A' = (A^1)'$, true.\n- **Inductive hypothesis:** Assume $(A')^k = (A^k)'$ for some $k \\in \\mathbb{N}$.\n- Inductive step ($n = k + 1$):\n$$(A')^{k+1} = (A')^k A' = (A^k)' A' = (A A^k)' = (A^{k+1})'$$\nBy Mathematical Induction, $(A')^n = (A^n)'$ for all $n \\in \\mathbb{N}$."
+    },
+    {
+      "id": "ex-3-37",
+      "num": "3.37",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find inverse, by elementary row operations (if possible), of: (i) $\\begin{bmatrix} 1 & 3 \\\\ -5 & 7 \\end{bmatrix}$ (ii) $\\begin{bmatrix} 1 & -3 \\\\ -2 & 6 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "(i) $\\dfrac{1}{22}\\begin{bmatrix} 7 & -3 \\\\ 5 & 1 \\end{bmatrix}$, (ii) Inverse does not exist.",
+      "answerText": "(i) $\\dfrac{1}{22}\\begin{bmatrix} 7 & -3 \\\\ 5 & 1 \\end{bmatrix}$, (ii) Inverse does not exist.",
+      "solution": "**(i)** Starting from $A = IA$:\n- $R_2 \\to R_2 + 5R_1$: $\\begin{bmatrix} 1 & 3 \\\\ 0 & 22 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 5 & 1 \\end{bmatrix} A$\n- $R_2 \\to \\dfrac{1}{22}R_2$, then $R_1 \\to R_1 - 3R_2$:\n$$I = \\dfrac{1}{22}\\begin{bmatrix} 7 & -3 \\\\ 5 & 1 \\end{bmatrix} A \\implies A^{-1} = \\dfrac{1}{22}\\begin{bmatrix} 7 & -3 \\\\ 5 & 1 \\end{bmatrix}$$\n\n**(ii)** Applying $R_2 \\to R_2 + 2R_1$ gives $\\begin{bmatrix} 1 & -3 \\\\ 0 & 0 \\end{bmatrix}$. Since a row becomes all zeros, the inverse does not exist."
+    },
+    {
+      "id": "ex-3-38",
+      "num": "3.38",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\begin{bmatrix} xy & 4 \\\\ z + 6 & x + y \\end{bmatrix} = \\begin{bmatrix} 8 & w \\\\ 0 & 6 \\end{bmatrix}$, find values of $x, y, z$ and $w$.",
+      "options": [],
+      "answer": "$x = 2, y = 4$ (or $x = 4, y = 2$), $z = -6, w = 4$",
+      "answerText": "$x = 2, y = 4$ (or $x = 4, y = 2$), $z = -6, w = 4$",
+      "solution": "Equating entries: $w = 4$, $z + 6 = 0 \\implies z = -6$, $xy = 8$, and $x + y = 6$.\nSolving $t^2 - 6t + 8 = 0$ gives $t = 2, 4$, so $(x, y) = (2, 4)$ or $(4, 2)$."
+    },
+    {
+      "id": "ex-3-39",
+      "num": "3.39",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 1 & 5 \\\\ 7 & 12 \\end{bmatrix}$ and $B = \\begin{bmatrix} 9 & 1 \\\\ 7 & 8 \\end{bmatrix}$, find a matrix $C$ such that $3A + 5B + 2C$ is a null matrix.",
+      "options": [],
+      "answer": "$C = \\begin{bmatrix} -24 & -10 \\\\ -28 & -38 \\end{bmatrix}$",
+      "answerText": "$C = \\begin{bmatrix} -24 & -10 \\\\ -28 & -38 \\end{bmatrix}$",
+      "solution": "$$2C = -(3A + 5B) = -\\left(\\begin{bmatrix} 3 & 15 \\\\ 21 & 36 \\end{bmatrix} + \\begin{bmatrix} 45 & 5 \\\\ 35 & 40 \\end{bmatrix}\\right) = -\\begin{bmatrix} 48 & 20 \\\\ 56 & 76 \\end{bmatrix}$$\nDividing by $2$ gives $C = \\begin{bmatrix} -24 & -10 \\\\ -28 & -38 \\end{bmatrix}$."
+    },
+    {
+      "id": "ex-3-40",
+      "num": "3.40",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 3 & -5 \\\\ -4 & 2 \\end{bmatrix}$, find $A^2 - 5A - 14I$. Hence, obtain $A^3$.",
+      "options": [],
+      "answer": "$A^2 - 5A - 14I = O$; $A^3 = \\begin{bmatrix} 187 & -195 \\\\ -156 & 148 \\end{bmatrix}$",
+      "answerText": "$A^2 - 5A - 14I = O$; $A^3 = \\begin{bmatrix} 187 & -195 \\\\ -156 & 148 \\end{bmatrix}$",
+      "solution": "$$A^2 = \\begin{bmatrix} 29 & -25 \\\\ -20 & 24 \\end{bmatrix} \\implies A^2 - 5A - 14I = \\begin{bmatrix} 29-15-14 & -25+25 \\\\ -20+20 & 24-10-14 \\end{bmatrix} = O$$\nThus $A^2 = 5A + 14I$, so:\n$$A^3 = 5A^2 + 14A = 5(5A + 14I) + 14A = 39A + 70I = \\begin{bmatrix} 117+70 & -195 \\\\ -156 & 78+70 \\end{bmatrix} = \\begin{bmatrix} 187 & -195 \\\\ -156 & 148 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-41",
+      "num": "3.41",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the values of $a, b, c$ and $d$, if $3\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix} = \\begin{bmatrix} a & 6 \\\\ -1 & 2d \\end{bmatrix} + \\begin{bmatrix} 4 & a + b \\\\ c + d & 3 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$a = 2, b = 4, c = 1, d = 3$",
+      "answerText": "$a = 2, b = 4, c = 1, d = 3$",
+      "solution": "Equating entries: $3a = a + 4 \\implies a = 2$; $3b = 6 + 2 + b \\implies b = 4$; $3d = 2d + 3 \\implies d = 3$; $3c = -1 + c + 3 \\implies c = 1$."
+    },
+    {
+      "id": "ex-3-42",
+      "num": "3.42",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the matrix $A$ such that $\\begin{bmatrix} 2 & -1 \\\\ 1 & 0 \\\\ -3 & 4 \\end{bmatrix} A = \\begin{bmatrix} -1 & -8 & -10 \\\\ 1 & -2 & -5 \\\\ 9 & 22 & 15 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$A = \\begin{bmatrix} 1 & -2 & -5 \\\\ 3 & 4 & 0 \\end{bmatrix}$",
+      "answerText": "$A = \\begin{bmatrix} 1 & -2 & -5 \\\\ 3 & 4 & 0 \\end{bmatrix}$",
+      "solution": "$A$ must be $2 \\times 3$. Let $A = \\begin{bmatrix} a & b & c \\\\ d & e & f \\end{bmatrix}$.\nFrom row 2 of the product: $a = 1, b = -2, c = -5$.\nFrom row 1 ($2a - d = -1, 2b - e = -8, 2c - f = -10$): $d = 3, e = 4, f = 0$.\nChecking row 3: $-3(1)+4(3)=9$, $-3(-2)+4(4)=22$, $-3(-5)+4(0)=15$. Hence $A = \\begin{bmatrix} 1 & -2 & -5 \\\\ 3 & 4 & 0 \\end{bmatrix}$."
+    },
+    {
+      "id": "ex-3-43",
+      "num": "3.43",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 4 & 1 \\end{bmatrix}$, find $A^2 + 2A + 7I$.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} 18 & 8 \\\\ 16 & 18 \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} 18 & 8 \\\\ 16 & 18 \\end{bmatrix}$",
+      "solution": "$A^2 = \\begin{bmatrix} 9 & 4 \\\\ 8 & 9 \\end{bmatrix}$, so:\n$$A^2 + 2A + 7I = \\begin{bmatrix} 9 & 4 \\\\ 8 & 9 \\end{bmatrix} + \\begin{bmatrix} 2 & 4 \\\\ 8 & 2 \\end{bmatrix} + \\begin{bmatrix} 7 & 0 \\\\ 0 & 7 \\end{bmatrix} = \\begin{bmatrix} 18 & 8 \\\\ 16 & 18 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-44",
+      "num": "3.44",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} \\cos\\alpha & \\sin\\alpha \\\\ -\\sin\\alpha & \\cos\\alpha \\end{bmatrix}$ and $A^{-1} = A'$, find value of $\\alpha$.",
+      "options": [],
+      "answer": "True for all real values of $\\alpha$.",
+      "answerText": "True for all real values of $\\alpha$.",
+      "solution": "$A^{-1} = A' \\iff AA' = I$. Direct multiplication gives:\n$$AA' = \\begin{bmatrix} \\cos^2\\alpha + \\sin^2\\alpha & 0 \\\\ 0 & \\sin^2\\alpha + \\cos^2\\alpha \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I$$\nThis holds identically for all $\\alpha \\in \\mathbb{R}$."
+    },
+    {
+      "id": "ex-3-45",
+      "num": "3.45",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the matrix $\\begin{bmatrix} 0 & a & 3 \\\\ 2 & b & -1 \\\\ c & 1 & 0 \\end{bmatrix}$ is a skew symmetric matrix, find the values of $a, b$ and $c$.",
+      "options": [],
+      "answer": "$a = -2, b = 0, c = -3$",
+      "answerText": "$a = -2, b = 0, c = -3$",
+      "solution": "For a skew symmetric matrix, $a_{ii} = 0$ and $a_{ij} = -a_{ji}$:\n- $b = a_{22} = 0$\n- $a = -a_{21} = -2$\n- $c = -a_{13} = -3$"
+    },
+    {
+      "id": "ex-3-46",
+      "num": "3.46",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $P(x) = \\begin{bmatrix} \\cos x & \\sin x \\\\ -\\sin x & \\cos x \\end{bmatrix}$, show that $P(x)P(y) = P(x + y) = P(y)P(x)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$P(x)P(y) = \\begin{bmatrix} \\cos x\\cos y - \\sin x\\sin y & \\cos x\\sin y + \\sin x\\cos y \\\\ -\\sin x\\cos y - \\cos x\\sin y & -\\sin x\\sin y + \\cos x\\cos y \\end{bmatrix} = \\begin{bmatrix} \\cos(x+y) & \\sin(x+y) \\\\ -\\sin(x+y) & \\cos(x+y) \\end{bmatrix} = P(x+y)$$\nBy symmetry of $x + y = y + x$, $P(y)P(x) = P(y + x) = P(x + y)$."
+    },
+    {
+      "id": "ex-3-47",
+      "num": "3.47",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A$ is a square matrix such that $A^2 = A$, show that $(I + A)^3 = 7A + I$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Since $A^2 = A \\implies A^3 = A$ and $IA = AI = A$:\n$$(I + A)^3 = I + 3A + 3A^2 + A^3 = I + 3A + 3A + A = 7A + I$$"
+    },
+    {
+      "id": "ex-3-48",
+      "num": "3.48",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A, B$ are square matrices of same order and $B$ is a skew-symmetric matrix, show that $A'BA$ is skew symmetric.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Given $B' = -B$:\n$$(A'BA)' = A'B'(A')' = A'(-B)A = -(A'BA)$$\nHence $A'BA$ is skew symmetric."
+    },
+    {
+      "id": "ex-3-49",
+      "num": "3.49",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $AB = BA$ for any two square matrices, prove by mathematical induction that $(AB)^n = A^n B^n$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "First note by induction that $A B^k = B^k A$ (since $AB = BA \\implies AB^{k+1} = (AB^k)B = B^k AB = B^{k+1}A$).\n- Base case ($n = 1$): $(AB)^1 = A^1 B^1$.\n- **Inductive step:** Assume $(AB)^k = A^k B^k$. Then:\n$$(AB)^{k+1} = (AB)^k(AB) = A^k B^k AB = A^k (A B^k) B = A^{k+1} B^{k+1}$$\nHence $(AB)^n = A^n B^n$ for all $n \\in \\mathbb{N}$."
+    },
+    {
+      "id": "ex-3-50",
+      "num": "3.50",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find $x, y, z$ if $A = \\begin{bmatrix} 0 & 2y & z \\\\ x & y & -z \\\\ x & -y & z \\end{bmatrix}$ satisfies $A' = A^{-1}$.",
+      "options": [],
+      "answer": "$x = \\pm\\dfrac{1}{\\sqrt{2}}, y = \\pm\\dfrac{1}{\\sqrt{6}}, z = \\pm\\dfrac{1}{\\sqrt{3}}$",
+      "answerText": "$x = \\pm\\dfrac{1}{\\sqrt{2}}, y = \\pm\\dfrac{1}{\\sqrt{6}}, z = \\pm\\dfrac{1}{\\sqrt{3}}$",
+      "solution": "$A' = A^{-1} \\iff A'A = I$, which yields $\\operatorname{diag}(2x^2, 6y^2, 3z^2) = I$.\nThus $x = \\pm\\dfrac{1}{\\sqrt{2}}$, $y = \\pm\\dfrac{1}{\\sqrt{6}}$, $z = \\pm\\dfrac{1}{\\sqrt{3}}$."
+    },
+    {
+      "id": "ex-3-51",
+      "num": "3.51",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If possible, using elementary row transformations, find the inverse of: (i) $\\begin{bmatrix} 2 & -1 & 3 \\\\ -5 & 3 & 1 \\\\ -3 & 2 & 3 \\end{bmatrix}$ (ii) $\\begin{bmatrix} 2 & 3 & -3 \\\\ -1 & -2 & 2 \\\\ 1 & 1 & -1 \\end{bmatrix}$ (iii) $\\begin{bmatrix} 2 & 0 & -1 \\\\ 5 & 1 & 0 \\\\ 0 & 1 & 3 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} -7 & -9 & 10 \\\\ -12 & -15 & 17 \\\\ 1 & 1 & -1 \\end{bmatrix}$, (ii) Inverse does not exist, (iii) $\\begin{bmatrix} 3 & -1 & 1 \\\\ -15 & 6 & -5 \\\\ 5 & -2 & 2 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} -7 & -9 & 10 \\\\ -12 & -15 & 17 \\\\ 1 & 1 & -1 \\end{bmatrix}$, (ii) Inverse does not exist, (iii) $\\begin{bmatrix} 3 & -1 & 1 \\\\ -15 & 6 & -5 \\\\ 5 & -2 & 2 \\end{bmatrix}$",
+      "solution": "**(i)** Reducing $[A \\mid I]$ by elementary row operations ($|A| = -1 \\ne 0$) yields:\n$$A^{-1} = \\begin{bmatrix} -7 & -9 & 10 \\\\ -12 & -15 & 17 \\\\ 1 & 1 & -1 \\end{bmatrix}$$\n\n**(ii)** Applying $R_1 \\to R_1 - 2R_3$ and $R_2 \\to R_2 + R_3$ gives $\\begin{bmatrix} 0 & 1 & -1 \\\\ 0 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix}$, and $R_2 \\to R_2 + R_1$ produces an all-zero row. Hence the inverse does not exist.\n\n**(iii)** Reducing $[A \\mid I]$ by row operations ($|A| = 1 \\ne 0$) gives:\n$$A^{-1} = \\begin{bmatrix} 3 & -1 & 1 \\\\ -15 & 6 & -5 \\\\ 5 & -2 & 2 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-52",
+      "num": "3.52",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Express the matrix $\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & -1 & 2 \\\\ 4 & 1 & 2 \\end{bmatrix}$ as the sum of a symmetric and a skew symmetric matrix.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} 2 & 2 & 5/2 \\\\ 2 & -1 & 3/2 \\\\ 5/2 & 3/2 & 2 \\end{bmatrix} + \\begin{bmatrix} 0 & 1 & -3/2 \\\\ -1 & 0 & 1/2 \\\\ 3/2 & -1/2 & 0 \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} 2 & 2 & 5/2 \\\\ 2 & -1 & 3/2 \\\\ 5/2 & 3/2 & 2 \\end{bmatrix} + \\begin{bmatrix} 0 & 1 & -3/2 \\\\ -1 & 0 & 1/2 \\\\ 3/2 & -1/2 & 0 \\end{bmatrix}$",
+      "solution": "With $P = \\dfrac{1}{2}(A + A')$ (symmetric) and $Q = \\dfrac{1}{2}(A - A')$ (skew symmetric):\n$$A = \\begin{bmatrix} 2 & 2 & \\frac{5}{2} \\\\ 2 & -1 & \\frac{3}{2} \\\\ \\frac{5}{2} & \\frac{3}{2} & 2 \\end{bmatrix} + \\begin{bmatrix} 0 & 1 & -\\frac{3}{2} \\\\ -1 & 0 & \\frac{1}{2} \\\\ \\frac{3}{2} & -\\frac{1}{2} & 0 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-53",
+      "num": "3.53",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The matrix $P = \\begin{bmatrix} 0 & 0 & 4 \\\\ 0 & 4 & 0 \\\\ 4 & 0 & 0 \\end{bmatrix}$ is a",
+      "options": [
+        {
+          "key": "a",
+          "text": "square matrix"
+        },
+        {
+          "key": "b",
+          "text": "diagonal matrix"
+        },
+        {
+          "key": "c",
+          "text": "unit matrix"
+        },
+        {
+          "key": "d",
+          "text": "none"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) square matrix",
+      "solution": "**Correct Answer:** (A) square matrix\n\n$P$ has order $3 \\times 3$ (square), but non-zero entries lie on the anti-diagonal, not the main diagonal, so it is neither diagonal nor a unit matrix."
+    },
+    {
+      "id": "ex-3-54",
+      "num": "3.54",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Total number of possible matrices of order $3 \\times 3$ with each entry $2$ or $0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$9$"
+        },
+        {
+          "key": "b",
+          "text": "$27$"
+        },
+        {
+          "key": "c",
+          "text": "$81$"
+        },
+        {
+          "key": "d",
+          "text": "$512$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $512$",
+      "solution": "**Correct Answer:** (D) $512$\n\nThere are $9$ entries, each with $2$ choices ($2$ or $0$), giving $2^9 = 512$ matrices."
+    },
+    {
+      "id": "ex-3-55",
+      "num": "3.55",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\begin{bmatrix} 2x + y & 4x \\\\ 5x - 7 & 4x \\end{bmatrix} = \\begin{bmatrix} 7 & 7y - 13 \\\\ y & x + 6 \\end{bmatrix}$, then the values of $x$ and $y$ are",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x = 3, y = 1$"
+        },
+        {
+          "key": "b",
+          "text": "$x = 2, y = 3$"
+        },
+        {
+          "key": "c",
+          "text": "$x = 2, y = 4$"
+        },
+        {
+          "key": "d",
+          "text": "$x = 3, y = 3$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $x = 2, y = 3$",
+      "solution": "**Correct Answer:** (B) $x = 2, y = 3$\n\nFrom $4x = x + 6 \\implies 3x = 6 \\implies x = 2$. Then $2x + y = 7 \\implies y = 3$ (consistent with $5x - 7 = 3 = y$ and $7y - 13 = 8 = 4x$)."
+    },
+    {
+      "id": "ex-3-56",
+      "num": "3.56",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A = \\dfrac{1}{\\pi}\\begin{bmatrix} \\sin^{-1}(x\\pi) & \\tan^{-1}\\left(\\frac{x}{\\pi}\\right) \\\\ \\sin^{-1}\\left(\\frac{x}{\\pi}\\right) & \\cot^{-1}(\\pi x) \\end{bmatrix}$ and $B = \\dfrac{1}{\\pi}\\begin{bmatrix} -\\cos^{-1}(x\\pi) & \\tan^{-1}\\left(\\frac{x}{\\pi}\\right) \\\\ \\sin^{-1}\\left(\\frac{x}{\\pi}\\right) & -\\tan^{-1}(\\pi x) \\end{bmatrix}$, then $A - B$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$I$"
+        },
+        {
+          "key": "b",
+          "text": "$O$"
+        },
+        {
+          "key": "c",
+          "text": "$2I$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{2}I$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $\\dfrac{1}{2}I$",
+      "solution": "**Correct Answer:** (D) $\\dfrac{1}{2}I$\n\nUsing $\\sin^{-1} u + \\cos^{-1} u = \\dfrac{\\pi}{2}$ and $\\cot^{-1} u + \\tan^{-1} u = \\dfrac{\\pi}{2}$:\n$$A - B = \\dfrac{1}{\\pi}\\begin{bmatrix} \\pi/2 & 0 \\\\ 0 & \\pi/2 \\end{bmatrix} = \\dfrac{1}{2}I$$"
+    },
+    {
+      "id": "ex-3-57",
+      "num": "3.57",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are two matrices of the order $3 \\times m$ and $3 \\times n$, respectively, and $m = n$, then the order of matrix $(5A - 2B)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$m \\times 3$"
+        },
+        {
+          "key": "b",
+          "text": "$3 \\times 3$"
+        },
+        {
+          "key": "c",
+          "text": "$m \\times n$"
+        },
+        {
+          "key": "d",
+          "text": "$3 \\times n$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $3 \\times n$",
+      "solution": "**Correct Answer:** (D) $3 \\times n$\n\nSince $m = n$, both $A$ and $B$ have order $3 \\times n$, so $5A - 2B$ also has order $3 \\times n$."
+    },
+    {
+      "id": "ex-3-58",
+      "num": "3.58",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$, then $A^2$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\begin{bmatrix} 1 & 0 \\\\ 1 & 0 \\end{bmatrix}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\begin{bmatrix} 0 & 1 \\\\ 0 & 1 \\end{bmatrix}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+      "solution": "**Correct Answer:** (D) $\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$\n\n$$A^2 = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$$"
+    },
+    {
+      "id": "ex-3-59",
+      "num": "3.59",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If matrix $A = [a_{ij}]_{2\\times 2}$, where $a_{ij} = 1$ if $i \\ne j$ and $0$ if $i = j$, then $A^2$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$I$"
+        },
+        {
+          "key": "b",
+          "text": "$A$"
+        },
+        {
+          "key": "c",
+          "text": "$O$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $I$",
+      "solution": "**Correct Answer:** (A) $I$\n\nHere $A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$, so $A^2 = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I$."
+    },
+    {
+      "id": "ex-3-60",
+      "num": "3.60",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The matrix $\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}$ is a",
+      "options": [
+        {
+          "key": "a",
+          "text": "identity matrix"
+        },
+        {
+          "key": "b",
+          "text": "symmetric matrix"
+        },
+        {
+          "key": "c",
+          "text": "skew symmetric matrix"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) symmetric matrix",
+      "solution": "**Correct Answer:** (B) symmetric matrix\n\nSince $A' = A$ (every diagonal matrix is symmetric) and diagonal entries are not all $1$, it is a symmetric matrix."
+    },
+    {
+      "id": "ex-3-61",
+      "num": "3.61",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The matrix $\\begin{bmatrix} 0 & -5 & 8 \\\\ 5 & 0 & 12 \\\\ -8 & -12 & 0 \\end{bmatrix}$ is a",
+      "options": [
+        {
+          "key": "a",
+          "text": "diagonal matrix"
+        },
+        {
+          "key": "b",
+          "text": "symmetric matrix"
+        },
+        {
+          "key": "c",
+          "text": "skew symmetric matrix"
+        },
+        {
+          "key": "d",
+          "text": "scalar matrix"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) skew symmetric matrix",
+      "solution": "**Correct Answer:** (C) skew symmetric matrix\n\nHere $A' = -A$ with all diagonal entries zero, so it is a skew symmetric matrix."
+    },
+    {
+      "id": "ex-3-62",
+      "num": "3.62",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ is a matrix of order $m \\times n$ and $B$ is a matrix such that $AB'$ and $B'A$ are both defined, then order of matrix $B$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$m \\times m$"
+        },
+        {
+          "key": "b",
+          "text": "$n \\times n$"
+        },
+        {
+          "key": "c",
+          "text": "$n \\times m$"
+        },
+        {
+          "key": "d",
+          "text": "$m \\times n$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $m \\times n$",
+      "solution": "**Correct Answer:** (D) $m \\times n$\n\nLet $B$ have order $p \\times q$, so $B'$ has order $q \\times p$.\n- $AB'$ defined $\\implies q = n$.\n- $B'A$ defined $\\implies p = m$.\nThus $B$ has order $m \\times n$."
+    },
+    {
+      "id": "ex-3-63",
+      "num": "3.63",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are matrices of same order, then $(AB' - BA')$ is a",
+      "options": [
+        {
+          "key": "a",
+          "text": "skew symmetric matrix"
+        },
+        {
+          "key": "b",
+          "text": "null matrix"
+        },
+        {
+          "key": "c",
+          "text": "symmetric matrix"
+        },
+        {
+          "key": "d",
+          "text": "unit matrix"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) skew symmetric matrix",
+      "solution": "**Correct Answer:** (A) skew symmetric matrix\n\n$$(AB' - BA')' = (B')'A' - (A')'B' = BA' - AB' = -(AB' - BA')$$\nHence it is a skew symmetric matrix."
+    },
+    {
+      "id": "ex-3-64",
+      "num": "3.64",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ is a square matrix such that $A^2 = I$, then $(A - I)^3 + (A + I)^3 - 7A$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$A$"
+        },
+        {
+          "key": "b",
+          "text": "$I - A$"
+        },
+        {
+          "key": "c",
+          "text": "$I + A$"
+        },
+        {
+          "key": "d",
+          "text": "$3A$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $A$",
+      "solution": "**Correct Answer:** (A) $A$\n\n$$(A - I)^3 + (A + I)^3 - 7A = 2A^3 + 6A - 7A = 2(A^2)A - A = 2IA - A = A$$"
+    },
+    {
+      "id": "ex-3-65",
+      "num": "3.65",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For any two matrices $A$ and $B$, we have",
+      "options": [
+        {
+          "key": "a",
+          "text": "$AB = BA$"
+        },
+        {
+          "key": "b",
+          "text": "$AB \\ne BA$"
+        },
+        {
+          "key": "c",
+          "text": "$AB = O$"
+        },
+        {
+          "key": "d",
+          "text": "None of the above"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) None of the above",
+      "solution": "**Correct Answer:** (D) None of the above\n\nIn general, $AB$ may equal $BA$, may not equal $BA$, or may not even be defined. None of (A), (B), (C) holds for all pairs of matrices."
+    },
+    {
+      "id": "ex-3-66",
+      "num": "3.66",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "On using elementary column operation $C_2 \\to C_2 - 2C_1$ in the matrix equation $\\begin{bmatrix} 1 & -3 \\\\ 2 & 4 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 3 & 1 \\\\ 2 & 4 \\end{bmatrix}$, we have:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\begin{bmatrix} 1 & -5 \\\\ 0 & 4 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ -2 & 2 \\end{bmatrix}\\begin{bmatrix} 3 & -5 \\\\ 2 & 0 \\end{bmatrix}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\begin{bmatrix} 1 & -5 \\\\ 0 & 4 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 3 & -5 \\\\ 0 & 2 \\end{bmatrix}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\begin{bmatrix} 1 & -5 \\\\ 2 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & -3 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 3 & 1 \\\\ -2 & 4 \\end{bmatrix}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\begin{bmatrix} 1 & -5 \\\\ 2 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 3 & -5 \\\\ 2 & 0 \\end{bmatrix}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "**Correct Answer:** (D)\n\nIn $X = AB$, an elementary column operation applies to $X$ and the second factor $B$ (leaving $A$ unchanged). Applying $C_2 \\to C_2 - 2C_1$ gives $\\begin{bmatrix} 1 & -5 \\\\ 2 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 3 & -5 \\\\ 2 & 0 \\end{bmatrix}$."
+    },
+    {
+      "id": "ex-3-67",
+      "num": "3.67",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "On using elementary row operation $R_1 \\to R_1 - 3R_2$ in the matrix equation $\\begin{bmatrix} 4 & 2 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}\\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$, we have:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\begin{bmatrix} -5 & -7 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & -7 \\\\ 0 & 3 \\end{bmatrix}\\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\begin{bmatrix} -5 & -7 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}\\begin{bmatrix} -1 & -3 \\\\ 1 & 1 \\end{bmatrix}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\begin{bmatrix} -5 & -7 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 \\\\ 1 & -7 \\end{bmatrix}\\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\begin{bmatrix} 4 & 2 \\\\ -5 & -7 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 \\\\ -3 & -3 \\end{bmatrix}\\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A)\n\nIn $X = AB$, an elementary row operation applies to $X$ and the first factor $A$ (leaving $B$ unchanged). Applying $R_1 \\to R_1 - 3R_2$ gives $\\begin{bmatrix} -5 & -7 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & -7 \\\\ 0 & 3 \\end{bmatrix}\\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$."
+    },
+    {
+      "id": "ex-3-68",
+      "num": "3.68",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "_________ matrix is both symmetric and skew symmetric matrix.",
+      "options": [],
+      "answer": "Null matrix",
+      "answerText": "Null matrix",
+      "solution": "$A' = A$ and $A' = -A \\implies A = -A \\implies A = O$ (null matrix)."
+    },
+    {
+      "id": "ex-3-69",
+      "num": "3.69",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Sum of two skew symmetric matrices is always _________ matrix.",
+      "options": [],
+      "answer": "Skew symmetric",
+      "answerText": "Skew symmetric",
+      "solution": "If $A' = -A$ and $B' = -B$, then $(A + B)' = A' + B' = -(A + B)$, so $A + B$ is skew symmetric."
+    },
+    {
+      "id": "ex-3-70",
+      "num": "3.70",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The negative of a matrix is obtained by multiplying it by _________.",
+      "options": [],
+      "answer": "$-1$",
+      "answerText": "$-1$",
+      "solution": "By definition, $-A = (-1)A$."
+    },
+    {
+      "id": "ex-3-71",
+      "num": "3.71",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The product of any matrix by the scalar _________ is the null matrix.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "For any matrix $A$, $0 \\cdot A = O$."
+    },
+    {
+      "id": "ex-3-72",
+      "num": "3.72",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A matrix which is not a square matrix is called a _________ matrix.",
+      "options": [],
+      "answer": "Rectangular",
+      "answerText": "Rectangular",
+      "solution": "A matrix of order $m \\times n$ with $m \\ne n$ is called a rectangular matrix."
+    },
+    {
+      "id": "ex-3-73",
+      "num": "3.73",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Matrix multiplication is _________ over addition.",
+      "options": [],
+      "answer": "Distributive",
+      "answerText": "Distributive",
+      "solution": "For conformable matrices, $A(B + C) = AB + AC$ and $(A + B)C = AC + BC$, so multiplication is distributive over addition."
+    },
+    {
+      "id": "ex-3-74",
+      "num": "3.74",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ is a symmetric matrix, then $A^3$ is a _________ matrix.",
+      "options": [],
+      "answer": "Symmetric",
+      "answerText": "Symmetric",
+      "solution": "$(A^3)' = (A')^3 = A^3$, so $A^3$ is symmetric."
+    },
+    {
+      "id": "ex-3-75",
+      "num": "3.75",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ is a skew symmetric matrix, then $A^2$ is a _________.",
+      "options": [],
+      "answer": "Symmetric matrix",
+      "answerText": "Symmetric matrix",
+      "solution": "$(A^2)' = (A')^2 = (-A)^2 = A^2$, so $A^2$ is a symmetric matrix."
+    },
+    {
+      "id": "ex-3-76",
+      "num": "3.76",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are square matrices of the same order, then: (i) $(AB)' = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$, (ii) $(kA)' = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$ ($k$ is any scalar), (iii) $[k(A - B)]' = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "(i) $B'A'$, (ii) $kA'$, (iii) $k(A' - B')$",
+      "answerText": "(i) $B'A'$, (ii) $kA'$, (iii) $k(A' - B')$",
+      "solution": "By transpose properties: (i) $(AB)' = B'A'$, (ii) $(kA)' = kA'$, (iii) $[k(A - B)]' = k(A' - B')$."
+    },
+    {
+      "id": "ex-3-77",
+      "num": "3.77",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ is skew symmetric, then $kA$ is a _________. ($k$ is any scalar)",
+      "options": [],
+      "answer": "Skew symmetric matrix",
+      "answerText": "Skew symmetric matrix",
+      "solution": "$(kA)' = kA' = k(-A) = -(kA)$, so $kA$ is skew symmetric."
+    },
+    {
+      "id": "ex-3-78",
+      "num": "3.78",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are symmetric matrices, then: (i) $AB - BA$ is a _________, (ii) $BA - 2AB$ is a _________.",
+      "options": [],
+      "answer": "(i) Skew symmetric matrix, (ii) neither symmetric nor skew symmetric matrix",
+      "answerText": "(i) Skew symmetric matrix, (ii) neither symmetric nor skew symmetric matrix",
+      "solution": "**(i)** $(AB - BA)' = BA - AB = -(AB - BA)$ (skew symmetric).\n**(ii)** $(BA - 2AB)' = AB - 2BA$, which in general equals neither $BA - 2AB$ nor $-(BA - 2AB)$."
+    },
+    {
+      "id": "ex-3-79",
+      "num": "3.79",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ is a symmetric matrix, then $B'AB$ is _________.",
+      "options": [],
+      "answer": "Symmetric matrix",
+      "answerText": "Symmetric matrix",
+      "solution": "$(B'AB)' = B'A'(B')' = B'AB$, so $B'AB$ is symmetric."
+    },
+    {
+      "id": "ex-3-80",
+      "num": "3.80",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are symmetric matrices of same order, then $AB$ is symmetric if and only if _________.",
+      "options": [],
+      "answer": "$AB = BA$",
+      "answerText": "$AB = BA$",
+      "solution": "$(AB)' = B'A' = BA$, so $(AB)' = AB \\iff AB = BA$."
+    },
+    {
+      "id": "ex-3-81",
+      "num": "3.81",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In applying one or more row operations while finding $A^{-1}$ by elementary row operations, if we obtain all zeros in one or more rows, then $A^{-1}$ _________.",
+      "options": [],
+      "answer": "does not exist",
+      "answerText": "does not exist",
+      "solution": "An all-zero row implies $\\det(A) = 0$ (singular matrix), so $A^{-1}$ does not exist."
+    },
+    {
+      "id": "ex-3-82",
+      "num": "3.82",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: A matrix denotes a number.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** A matrix is a rectangular array of numbers/functions, not a single numerical value."
+    },
+    {
+      "id": "ex-3-83",
+      "num": "3.83",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Matrices of any order can be added.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** Only matrices of the exact same order can be added."
+    },
+    {
+      "id": "ex-3-84",
+      "num": "3.84",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Two matrices are equal if they have same number of rows and same number of columns.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** Equal matrices must have the same order and every pair of corresponding entries must also be equal."
+    },
+    {
+      "id": "ex-3-85",
+      "num": "3.85",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Matrices of different order cannot be subtracted.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Subtraction is defined only for matrices of identical order."
+    },
+    {
+      "id": "ex-3-86",
+      "num": "3.86",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Matrix addition is associative as well as commutative.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** For matrices of the same order, $A + B = B + A$ and $(A + B) + C = A + (B + C)$."
+    },
+    {
+      "id": "ex-3-87",
+      "num": "3.87",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Matrix multiplication is commutative.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** In general, $AB \\ne BA$ for matrices."
+    },
+    {
+      "id": "ex-3-88",
+      "num": "3.88",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: A square matrix where every element is unity is called an identity matrix.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** In an identity matrix, diagonal entries are $1$ and all off-diagonal entries are $0$."
+    },
+    {
+      "id": "ex-3-89",
+      "num": "3.89",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $A$ and $B$ are two square matrices of the same order, then $A + B = B + A$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Matrix addition is commutative."
+    },
+    {
+      "id": "ex-3-90",
+      "num": "3.90",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $A$ and $B$ are two matrices of the same order, then $A - B = B - A$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** $A - B = -(B - A)$, which differs from $B - A$ unless $A = B$."
+    },
+    {
+      "id": "ex-3-91",
+      "num": "3.91",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If matrix $AB = O$, then $A = O$ or $B = O$ or both $A$ and $B$ are null matrices.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** Two non-zero matrices can multiply to give the zero matrix, e.g. $\\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}\\begin{bmatrix} 0 & 0 \\\\ 0 & 1 \\end{bmatrix} = O$."
+    },
+    {
+      "id": "ex-3-92",
+      "num": "3.92",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Transpose of a column matrix is a column matrix.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** The transpose of an $m \\times 1$ column matrix is a $1 \\times m$ row matrix."
+    },
+    {
+      "id": "ex-3-93",
+      "num": "3.93",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $A$ and $B$ are two square matrices of the same order, then $AB = BA$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** Square matrices of the same order need not commute."
+    },
+    {
+      "id": "ex-3-94",
+      "num": "3.94",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If each of the three matrices of the same order are symmetric, then their sum is a symmetric matrix.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** $(A + B + C)' = A' + B' + C' = A + B + C$."
+    },
+    {
+      "id": "ex-3-95",
+      "num": "3.95",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $A$ and $B$ are any two matrices of the same order, then $(AB)' = A'B'$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** The reversal law gives $(AB)' = B'A'$, not $A'B'$."
+    },
+    {
+      "id": "ex-3-96",
+      "num": "3.96",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $(AB)' = B'A'$, where $A$ and $B$ are not square matrices, then number of rows in $A$ is equal to number of columns in $B$ and number of columns in $A$ is equal to number of rows in $B$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** For $AB$ to be defined, columns of $A$ must equal rows of $B$ (and in the NCERT Exemplar statement referring to $AB$ and $BA$ both defined, rows of $A$ = columns of $B$; official NCERT answer: True)."
+    },
+    {
+      "id": "ex-3-97",
+      "num": "3.97",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $A, B$ and $C$ are square matrices of same order, then $AB = AC$ always implies that $B = C$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** Cancellation holds only when $A$ is invertible ($|A| \\ne 0$)."
+    },
+    {
+      "id": "ex-3-98",
+      "num": "3.98",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $AA'$ is always a symmetric matrix for any matrix $A$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** $(AA')' = (A')'A' = AA'$."
+    },
+    {
+      "id": "ex-3-99",
+      "num": "3.99",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $A = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$ and $B = \\begin{bmatrix} 2 & 3 & -1 \\\\ 4 & 2 & 5 \\end{bmatrix}$, then $AB$ and $BA$ are defined and equal.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** $A$ is $2 \\times 2$ and $B$ is $2 \\times 3$, so $AB$ is defined ($2 \\times 3$), while $BA$ is not even defined."
+    },
+    {
+      "id": "ex-3-100",
+      "num": "3.100",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $A$ is a skew symmetric matrix, then $A^2$ is a symmetric matrix.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** $(A^2)' = (A')^2 = (-A)^2 = A^2$."
+    },
+    {
+      "id": "ex-3-101",
+      "num": "3.101",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $(AB)^{-1} = A^{-1} B^{-1}$, where $A$ and $B$ are invertible matrices satisfying commutative property with respect to multiplication.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Since $AB = BA$, we have $(AB)^{-1} = B^{-1}A^{-1} = (BA)^{-1} = A^{-1}B^{-1}$."
+    }
+  ]
+}

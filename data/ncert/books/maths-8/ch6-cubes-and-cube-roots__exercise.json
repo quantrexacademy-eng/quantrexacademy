@@ -1,0 +1,81 @@
+{
+  "bookId": "maths-8",
+  "chapterId": "ch6-cubes-and-cube-roots",
+  "chapterTitle": "Cubes and Cube Roots",
+  "section": "exercise",
+  "count": 6,
+  "questions": [
+    {
+      "id": "ex-6-1",
+      "num": "6.1.1",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Which of the following numbers are not perfect cubes?\n(i) 216\n(ii) 128\n(iii) 1000\n(iv) 100\n(v) 46656",
+      "options": [],
+      "answer": "(ii) 128 and (iv) 100 are not perfect cubes.",
+      "answerText": "(ii) 128 and (iv) 100 are not perfect cubes.",
+      "solution": "- (i) $216 = 6^3$ (perfect cube)\n- (ii) $128 = 2^7 = 2^6 \\times 2$ (**not** a perfect cube)\n- (iii) $1000 = 10^3$ (perfect cube)\n- (iv) $100 = 2^2 \\times 5^2$ (**not** a perfect cube)\n- (v) $46656 = 2^6 \\times 3^6 = 36^3$ (perfect cube)"
+    },
+    {
+      "id": "ex-6-2",
+      "num": "6.1.2",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the smallest number by which each of the following numbers must be multiplied to obtain a perfect cube:\n(i) 243  (ii) 256  (iii) 72  (iv) 675  (v) 100",
+      "options": [],
+      "answer": "(i) 3  (ii) 2  (iii) 3  (iv) 5  (v) 10",
+      "answerText": "(i) 3  (ii) 2  (iii) 3  (iv) 5  (v) 10",
+      "solution": "Complete each prime triplet:\n- (i) $243 = 3^5$ → multiply by **$3$**\n- (ii) $256 = 2^8$ → multiply by **$2$**\n- (iii) $72 = 2^3 \\times 3^2$ → multiply by **$3$**\n- (iv) $675 = 3^3 \\times 5^2$ → multiply by **$5$**\n- (v) $100 = 2^2 \\times 5^2$ → multiply by $2 \\times 5 =$ **$10$**"
+    },
+    {
+      "id": "ex-6-3",
+      "num": "6.1.3",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the smallest number by which each of the following numbers must be divided to obtain a perfect cube:\n(i) 81  (ii) 128  (iii) 135  (iv) 192  (v) 704",
+      "options": [],
+      "answer": "(i) 3  (ii) 2  (iii) 5  (iv) 3  (v) 11",
+      "answerText": "(i) 3  (ii) 2  (iii) 5  (iv) 3  (v) 11",
+      "solution": "Divide out the extra factors outside triplets:\n- (i) $81 = 3^3 \\times 3$ → divide by **$3$**\n- (ii) $128 = 2^6 \\times 2$ → divide by **$2$**\n- (iii) $135 = 3^3 \\times 5$ → divide by **$5$**\n- (iv) $192 = 2^6 \\times 3$ → divide by **$3$**\n- (v) $704 = 2^6 \\times 11$ → divide by **$11$**"
+    },
+    {
+      "id": "ex-6-4",
+      "num": "6.1.4",
+      "tag": "Exercise 6.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Parikshit makes a cuboid of plasticine of sides 5 cm, 2 cm, 5 cm. How many such cuboids will he need to form a cube?",
+      "options": [],
+      "answer": "$20$ cuboids",
+      "answerText": "$20$ cuboids",
+      "solution": "Volume of one cuboid $= 5 \\times 2 \\times 5 = 5^2 \\times 2\\text{ cm}^3$.\nTo make a perfect cube, we need one more $5$ and two more $2$'s:\n$$5 \\times 2 \\times 2 = 20\\text{ cuboids}$$"
+    },
+    {
+      "id": "ex-6-5",
+      "num": "6.2.1",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the cube root of each of the following numbers by prime factorisation method:\n(i) 64  (ii) 512  (iii) 10648  (iv) 27000  (v) 15625  (vi) 13824  (vii) 110592  (viii) 46656  (ix) 175616  (x) 91125",
+      "options": [],
+      "answer": "(i) 4  (ii) 8  (iii) 22  (iv) 30  (v) 25\n(vi) 24  (vii) 48  (viii) 36  (ix) 56  (x) 45",
+      "answerText": "(i) 4  (ii) 8  (iii) 22  (iv) 30  (v) 25\n(vi) 24  (vii) 48  (viii) 36  (ix) 56  (x) 45",
+      "solution": "- (i) $64 = 2^6 \\implies \\sqrt[3]{64} = 4$\n- (ii) $512 = 2^9 \\implies \\sqrt[3]{512} = 8$\n- (iii) $10648 = 2^3 \\times 11^3 \\implies 22$\n- (iv) $27000 = 2^3 \\times 3^3 \\times 5^3 \\implies 30$\n- (v) $15625 = 5^6 \\implies 25$\n- (vi) $13824 = 2^9 \\times 3^3 \\implies 24$\n- (vii) $110592 = 2^{12} \\times 3^3 \\implies 48$\n- (viii) $46656 = 2^6 \\times 3^6 \\implies 36$\n- (ix) $175616 = 2^9 \\times 7^3 \\implies 56$\n- (x) $91125 = 3^6 \\times 5^3 \\implies 45$"
+    },
+    {
+      "id": "ex-6-6",
+      "num": "6.2.2",
+      "tag": "Exercise 6.2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "State true or false:\n(i) Cube of any odd number is even.\n(ii) A perfect cube does not end with two zeros.\n(iii) If square of a number ends with 5, then its cube ends with 25.\n(iv) There is no perfect cube which ends with 8.\n(v) The cube of a two digit number may be a three digit number.\n(vi) The cube of a two digit number may have seven or more digits.\n(vii) The cube of a single digit number may be a single digit number.",
+      "options": [],
+      "answer": "(i) False  (ii) True  (iii) False  (iv) False\n(v) False  (vi) False  (vii) True",
+      "answerText": "(i) False  (ii) True  (iii) False  (iv) False\n(v) False  (vi) False  (vii) True",
+      "solution": "- **(i) False:** Cube of an odd number is always odd (e.g., $3^3 = 27$).\n- **(ii) True:** A perfect cube ends in a multiple of $3$ zeros.\n- **(iii) False:** $15^2 = 225$, but $15^3 = 3375$ (ends in $75$, not $25$).\n- **(iv) False:** $2^3 = 8$, $12^3 = 1728$ end in $8$.\n- **(v) False:** Smallest 2-digit cube is $10^3 = 1000$ ($4$ digits).\n- **(vi) False:** Largest 2-digit cube is $99^3 = 970299$ ($6$ digits).\n- **(vii) True:** $1^3 = 1$ and $2^3 = 8$ are single-digit numbers."
+    }
+  ]
+}

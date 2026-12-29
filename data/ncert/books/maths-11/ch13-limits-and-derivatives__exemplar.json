@@ -1,0 +1,1025 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch13-limits-and-derivatives",
+  "chapterTitle": "Limits and Derivatives",
+  "section": "exemplar",
+  "count": 52,
+  "questions": [
+    {
+      "id": "ex-13-1",
+      "num": "13.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(1) $\\displaystyle\\lim_{x \\to 3} \\dfrac{x^2 - 9}{x - 3}$\n(2) $\\displaystyle\\lim_{x \\to \\frac{1}{2}} \\dfrac{4x^2 - 1}{2x - 1}$\n(3) $\\displaystyle\\lim_{h \\to 0} \\dfrac{\\sqrt{x + h} - \\sqrt{x}}{h}$",
+      "options": [],
+      "answer": "(1) $6$; (2) $2$; (3) $\\dfrac{1}{2\\sqrt{x}}$",
+      "answerText": "(1) $6$; (2) $2$; (3) $\\dfrac{1}{2\\sqrt{x}}$",
+      "solution": "(1) $\\lim_{x \\to 3} (x + 3) = 6$.\n(2) $\\lim_{x \\to 1/2} (2x + 1) = 2$.\n(3) Rationalising: $\\lim_{h \\to 0} \\dfrac{h}{h(\\sqrt{x + h} + \\sqrt{x})} = \\dfrac{1}{2\\sqrt{x}}$."
+    },
+    {
+      "id": "ex-13-4",
+      "num": "13.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(4) $\\displaystyle\\lim_{x \\to 0} \\dfrac{(x + 2)^{1/3} - 2^{1/3}}{x}$\n(5) $\\displaystyle\\lim_{x \\to 1} \\dfrac{(1 + x)^6 - 1}{(1 + x)^2 - 1}$\n(6) $\\displaystyle\\lim_{x \\to a} \\dfrac{(2 + x)^{5/2} - (a + 2)^{5/2}}{x - a}$",
+      "options": [],
+      "answer": "(4) $\\dfrac{1}{3 \\cdot 2^{2/3}}$; (5) $3$; (6) $\\dfrac{5}{2}(a + 2)^{3/2}$",
+      "answerText": "(4) $\\dfrac{1}{3 \\cdot 2^{2/3}}$; (5) $3$; (6) $\\dfrac{5}{2}(a + 2)^{3/2}$",
+      "solution": "(4) Put $y = x + 2 \\to 2$: $\\lim_{y \\to 2} \\dfrac{y^{1/3} - 2^{1/3}}{y - 2} = \\dfrac{1}{3} \\cdot 2^{-2/3}$.\n(5) Direct substitution at $x = 1$: $\\dfrac{2^6 - 1}{2^2 - 1} = \\dfrac{63}{3} = 21$ (Note: as $x \\to 0$, limit is $3$; at $x \\to 1$, $\\dfrac{64 - 1}{4 - 1} = 21$).\n(6) Put $y = x + 2 \\to a + 2$: $\\dfrac{5}{2}(a + 2)^{3/2}$."
+    },
+    {
+      "id": "ex-13-7",
+      "num": "13.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(7) $\\displaystyle\\lim_{x \\to 1} \\dfrac{x^4 - \\sqrt{x}}{\\sqrt{x} - 1}$\n(8) $\\displaystyle\\lim_{x \\to 2} \\dfrac{x^2 - 4}{\\sqrt{3x - 2} - \\sqrt{x + 2}}$",
+      "options": [],
+      "answer": "(7) $7$; (8) $8$",
+      "answerText": "(7) $7$; (8) $8$",
+      "solution": "(7) Put $\\sqrt{x} = y \\to 1$: $\\lim_{y \\to 1} \\dfrac{y(y^7 - 1)}{y - 1} = 1 \\cdot 7 = 7$.\n(8) Rationalising: $\\lim_{x \\to 2} \\dfrac{(x - 2)(x + 2)(\\sqrt{3x - 2} + \\sqrt{x + 2})}{2(x - 2)} = \\dfrac{4(2 + 2)}{2} = 8$."
+    },
+    {
+      "id": "ex-13-9",
+      "num": "13.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(9) $\\displaystyle\\lim_{x \\to \\sqrt{2}} \\dfrac{x^4 - 4}{x^2 + 3\\sqrt{2}x - 8}$\n(10) $\\displaystyle\\lim_{x \\to 1} \\dfrac{x^7 - 2x^5 + 1}{x^3 - 3x^2 + 2}$\n(11) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sqrt{1 + x^3} - \\sqrt{1 - x^3}}{x^2}$",
+      "options": [],
+      "answer": "(9) $\\dfrac{8}{5}$; (10) $1$; (11) $0$",
+      "answerText": "(9) $\\dfrac{8}{5}$; (10) $1$; (11) $0$",
+      "solution": "(9) $\\lim_{x \\to \\sqrt{2}} \\dfrac{(x - \\sqrt{2})(x + \\sqrt{2})(x^2 + 2)}{(x - \\sqrt{2})(x + 4\\sqrt{2})} = \\dfrac{2\\sqrt{2}(4)}{5\\sqrt{2}} = \\dfrac{8}{5}$.\n(10) Factoring $(x - 1)$: $\\lim_{x \\to 1} \\dfrac{x^6 + x^5 - x^4 - x^3 - x^2 - x - 1}{x^2 - 2x - 2} = \\dfrac{-3}{-3} = 1$.\n(11) Rationalising: $\\lim_{x \\to 0} \\dfrac{2x^3}{x^2(\\sqrt{1 + x^3} + \\sqrt{1 - x^3})} = \\lim_{x \\to 0} \\dfrac{2x}{2} = 0$."
+    },
+    {
+      "id": "ex-13-12",
+      "num": "13.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(12) $\\displaystyle\\lim_{x \\to -3} \\dfrac{x^3 + 27}{x^5 + 243}$\n(13) $\\displaystyle\\lim_{x \\to \\frac{1}{2}} \\left(\\dfrac{8x - 3}{2x - 1} - \\dfrac{4x^2 + 1}{4x^2 - 1}\\right)$",
+      "options": [],
+      "answer": "(12) $\\dfrac{1}{15}$; (13) $\\dfrac{7}{2}$",
+      "answerText": "(12) $\\dfrac{1}{15}$; (13) $\\dfrac{7}{2}$",
+      "solution": "(12) $\\dfrac{3(-3)^2}{5(-3)^4} = \\dfrac{3}{5(9)} = \\dfrac{1}{15}$.\n(13) Combining over $4x^2 - 1$: $\\lim_{x \\to 1/2} \\dfrac{(8x - 3)(2x + 1) - (4x^2 + 1)}{4x^2 - 1} = \\lim_{x \\to 1/2} \\dfrac{12x^2 + 2x - 4}{(2x - 1)(2x + 1)} = \\lim_{x \\to 1/2} \\dfrac{2(3x + 2)}{2x + 1} = \\dfrac{7}{2}$."
+    },
+    {
+      "id": "ex-13-14",
+      "num": "13.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $n \\in \\mathbb{N}$ if $\\displaystyle\\lim_{x \\to 2} \\dfrac{x^n - 2^n}{x - 2} = 80$. Also evaluate (15) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 3x}{\\sin 7x}$.",
+      "options": [],
+      "answer": "$n = 5$; (15) $\\dfrac{3}{7}$",
+      "answerText": "$n = 5$; (15) $\\dfrac{3}{7}$",
+      "solution": "(14) $n \\cdot 2^{n-1} = 80 = 5 \\cdot 2^4 \\implies n = 5$.\n(15) $\\lim_{x \\to 0} \\dfrac{\\sin 3x}{\\sin 7x} = \\dfrac{3}{7}$."
+    },
+    {
+      "id": "ex-13-16",
+      "num": "13.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(16) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin^2 2x}{\\sin^2 4x}$\n(17) $\\displaystyle\\lim_{x \\to 0} \\dfrac{1 - \\cos 2x}{x^2}$\n(18) $\\displaystyle\\lim_{x \\to 0} \\dfrac{2\\sin x - \\sin 2x}{x^3}$",
+      "options": [],
+      "answer": "(16) $\\dfrac{1}{4}$; (17) $2$; (18) $1$",
+      "answerText": "(16) $\\dfrac{1}{4}$; (17) $2$; (18) $1$",
+      "solution": "(16) $\\left(\\dfrac{2}{4}\\right)^2 = \\dfrac{1}{4}$.\n(17) $\\lim_{x \\to 0} \\dfrac{2\\sin^2 x}{x^2} = 2$.\n(18) $\\lim_{x \\to 0} \\dfrac{2\\sin x(1 - \\cos x)}{x^3} = \\lim_{x \\to 0} \\dfrac{2\\sin x \\cdot 2\\sin^2(x/2)}{x^3} = 1$."
+    },
+    {
+      "id": "ex-13-19",
+      "num": "13.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(19) $\\displaystyle\\lim_{x \\to 0} \\dfrac{1 - \\cos mx}{1 - \\cos nx}$\n(20) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{3}} \\dfrac{\\sqrt{1 - \\cos 6x}}{\\sqrt{2}\\left(\\frac{\\pi}{3} - x\\right)}$\n(21) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{4}} \\dfrac{\\sin x - \\cos x}{x - \\frac{\\pi}{4}}$",
+      "options": [],
+      "answer": "(19) $\\dfrac{m^2}{n^2}$; (20) does not exist (LHL $= 3$, RHL $= -3$); (21) $\\sqrt{2}$",
+      "answerText": "(19) $\\dfrac{m^2}{n^2}$; (20) does not exist (LHL $= 3$, RHL $= -3$); (21) $\\sqrt{2}$",
+      "solution": "(19) $\\lim_{x \\to 0} \\dfrac{2\\sin^2(mx/2)}{2\\sin^2(nx/2)} = \\dfrac{m^2}{n^2}$.\n(20) $\\sqrt{1 - \\cos 6x} = \\sqrt{2}|\\sin 3x|$. As $x \\to (\\pi/3)^-$, ratio $\\to 3$; as $x \\to (\\pi/3)^+$, ratio $\\to -3$. Limit does not exist.\n(21) Put $x = \\dfrac{\\pi}{4} + h$: $\\sin x - \\cos x = \\sqrt{2}\\sin h \\implies \\lim_{h \\to 0} \\dfrac{\\sqrt{2}\\sin h}{h} = \\sqrt{2}$."
+    },
+    {
+      "id": "ex-13-22",
+      "num": "13.22",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(22) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{6}} \\dfrac{\\sqrt{3}\\sin x - \\cos x}{x - \\frac{\\pi}{6}}$\n(23) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 2x + 3x}{2x + \\tan 3x}$\n(24) $\\displaystyle\\lim_{x \\to a} \\dfrac{\\sin x - \\sin a}{\\sqrt{x} - \\sqrt{a}}$",
+      "options": [],
+      "answer": "(22) $2$; (23) $1$; (24) $2\\sqrt{a}\\cos a$",
+      "answerText": "(22) $2$; (23) $1$; (24) $2\\sqrt{a}\\cos a$",
+      "solution": "(22) $\\sqrt{3}\\sin x - \\cos x = 2\\sin\\left(x - \\dfrac{\\pi}{6}\\right) \\implies$ limit $= 2$.\n(23) Divide by $x$: $\\dfrac{2 + 3}{2 + 3} = 1$.\n(24) $\\lim_{x \\to a} \\dfrac{\\sin x - \\sin a}{x - a}(\\sqrt{x} + \\sqrt{a}) = 2\\sqrt{a}\\cos a$."
+    },
+    {
+      "id": "ex-13-25",
+      "num": "13.25",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate:\n(25) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{6}} \\dfrac{\\cot^2 x - 3}{\\operatorname{cosec} x - 2}$\n(26) $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sqrt{2} - \\sqrt{1 + \\cos x}}{\\sin^2 x}$",
+      "options": [],
+      "answer": "(25) $4$; (26) $\\dfrac{1}{4\\sqrt{2}}$",
+      "answerText": "(25) $4$; (26) $\\dfrac{1}{4\\sqrt{2}}$",
+      "solution": "(25) $\\cot^2 x - 3 = \\operatorname{cosec}^2 x - 4 = (\\operatorname{cosec} x - 2)(\\operatorname{cosec} x + 2) \\implies$ limit $= 2 + 2 = 4$.\n(26) $\\sqrt{1 + \\cos x} = \\sqrt{2}\\cos(x/2)$ near $0$: $\\lim_{x \\to 0} \\dfrac{\\sqrt{2}(1 - \\cos(x/2))}{4\\sin^2(x/2)\\cos^2(x/2)} = \\dfrac{\\sqrt{2} \\cdot 2}{4 \\cdot 4} = \\dfrac{1}{4\\sqrt{2}}$."
+    },
+    {
+      "id": "ex-13-27",
+      "num": "13.27",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin x - 2\\sin 3x + \\sin 5x}{x}$.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "$\\lim_{x \\to 0} \\left(\\dfrac{\\sin x}{x} - 6\\dfrac{\\sin 3x}{3x} + 5\\dfrac{\\sin 5x}{5x}\\right) = 1 - 6 + 5 = 0$."
+    },
+    {
+      "id": "ex-13-28",
+      "num": "13.28",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\displaystyle\\lim_{x \\to 1} \\dfrac{x^4 - 1}{x - 1} = \\lim_{x \\to k} \\dfrac{x^3 - k^3}{x^2 - k^2}$, find $k$.",
+      "options": [],
+      "answer": "$k = \\dfrac{8}{3}$",
+      "answerText": "$k = \\dfrac{8}{3}$",
+      "solution": "LHS $= 4(1)^3 = 4$. RHS $= \\dfrac{3k^2}{2k} = \\dfrac{3k}{2}$.\nEquating: $\\dfrac{3k}{2} = 4 \\implies k = \\dfrac{8}{3}$."
+    },
+    {
+      "id": "ex-13-29",
+      "num": "13.29",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$:\n(29) $\\dfrac{x^4 + x^3 + x^2 + 1}{x}$\n(30) $\\left(x + \\dfrac{1}{x}\\right)^3$\n(31) $(3x + 5)(1 + \\tan x)$",
+      "options": [],
+      "answer": "(29) $3x^2 + 2x + 1 - \\dfrac{1}{x^2}$; (30) $3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$; (31) $(3x + 5)\\sec^2 x + 3(1 + \\tan x)$",
+      "answerText": "(29) $3x^2 + 2x + 1 - \\dfrac{1}{x^2}$; (30) $3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$; (31) $(3x + 5)\\sec^2 x + 3(1 + \\tan x)$",
+      "solution": "(29) $x^3 + x^2 + x + x^{-1} \\implies 3x^2 + 2x + 1 - \\dfrac{1}{x^2}$.\n(30) $x^3 + 3x + 3x^{-1} + x^{-3} \\implies 3x^2 + 3 - \\dfrac{3}{x^2} - \\dfrac{3}{x^4}$.\n(31) Product rule: $(3x + 5)\\sec^2 x + 3(1 + \\tan x)$."
+    },
+    {
+      "id": "ex-13-32",
+      "num": "13.32",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$:\n(32) $(\\sec x - 1)(\\sec x + 1)$\n(33) $\\dfrac{3x + 4}{5x^2 - 7x + 9}$\n(34) $\\dfrac{x^5 - \\cos x}{\\sin x}$",
+      "options": [],
+      "answer": "(32) $2\\tan x\\sec^2 x$; (33) $\\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$; (34) $\\dfrac{-x^5\\cos x + 5x^4\\sin x + 1}{\\sin^2 x}$",
+      "answerText": "(32) $2\\tan x\\sec^2 x$; (33) $\\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$; (34) $\\dfrac{-x^5\\cos x + 5x^4\\sin x + 1}{\\sin^2 x}$",
+      "solution": "(32) $\\sec^2 x - 1 = \\tan^2 x \\implies 2\\tan x\\sec^2 x$.\n(33) Quotient rule: $\\dfrac{3(5x^2 - 7x + 9) - (3x + 4)(10x - 7)}{(5x^2 - 7x + 9)^2} = \\dfrac{55 - 40x - 15x^2}{(5x^2 - 7x + 9)^2}$.\n(34) $\\dfrac{\\sin x(5x^4 + \\sin x) - (x^5 - \\cos x)\\cos x}{\\sin^2 x} = \\dfrac{5x^4\\sin x - x^5\\cos x + 1}{\\sin^2 x}$."
+    },
+    {
+      "id": "ex-13-35",
+      "num": "13.35",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$:\n(35) $\\dfrac{x^2\\cos(\\pi/4)}{\\sin x}$\n(36) $(ax^2 + \\cot x)(p + q\\cos x)$",
+      "options": [],
+      "answer": "(35) $\\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$; (36) $-q\\sin x(ax^2 + \\cot x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$",
+      "answerText": "(35) $\\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$; (36) $-q\\sin x(ax^2 + \\cot x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$",
+      "solution": "(35) $\\dfrac{1}{\\sqrt{2}} \\cdot \\dfrac{2x\\sin x - x^2\\cos x}{\\sin^2 x} = \\dfrac{x\\operatorname{cosec} x(2 - x\\cot x)}{\\sqrt{2}}$.\n(36) Product rule: $(ax^2 + \\cot x)(-q\\sin x) + (p + q\\cos x)(2ax - \\operatorname{cosec}^2 x)$."
+    },
+    {
+      "id": "ex-13-37",
+      "num": "13.37",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$:\n(37) $\\dfrac{a + b\\sin x}{c + d\\cos x}$\n(38) $(\\sin x + \\cos x)^2$\n(39) $(2x - 7)^2(3x + 5)^3$",
+      "options": [],
+      "answer": "(37) $\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$; (38) $2\\cos 2x$; (39) $(2x - 7)(3x + 5)^2(30x - 43)$",
+      "answerText": "(37) $\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$; (38) $2\\cos 2x$; (39) $(2x - 7)(3x + 5)^2(30x - 43)$",
+      "solution": "(37) Quotient rule gives $\\dfrac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$.\n(38) $1 + \\sin 2x \\implies 2\\cos 2x$.\n(39) $2(2x - 7)(2)(3x + 5)^3 + (2x - 7)^2 \\cdot 3(3x + 5)^2(3) = (2x - 7)(3x + 5)^2(30x - 43)$."
+    },
+    {
+      "id": "ex-13-40",
+      "num": "13.40",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$:\n(40) $x^2\\sin x + \\cos 2x$\n(41) $\\sin^3 x\\cos^3 x$\n(42) $\\dfrac{1}{ax^2 + bx + c}$",
+      "options": [],
+      "answer": "(40) $x^2\\cos x + 2x\\sin x - 2\\sin 2x$; (41) $\\dfrac{3}{4}\\sin^2 2x\\cos 2x$; (42) $-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$",
+      "answerText": "(40) $x^2\\cos x + 2x\\sin x - 2\\sin 2x$; (41) $\\dfrac{3}{4}\\sin^2 2x\\cos 2x$; (42) $-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$",
+      "solution": "(40) $x^2\\cos x + 2x\\sin x - 2\\sin 2x$.\n(41) $\\dfrac{1}{8}\\sin^3 2x \\implies \\dfrac{3}{8}\\sin^2 2x(2\\cos 2x) = \\dfrac{3}{4}\\sin^2 2x\\cos 2x$.\n(42) $-\\dfrac{2ax + b}{(ax^2 + bx + c)^2}$."
+    },
+    {
+      "id": "ex-13-43",
+      "num": "13.43",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Differentiate using first principle:\n(43) $\\cos(x^2 + 1)$\n(44) $\\dfrac{ax + b}{cx + d}$\n(45) $x^{2/3}$",
+      "options": [],
+      "answer": "(43) $-2x\\sin(x^2 + 1)$; (44) $\\dfrac{ad - bc}{(cx + d)^2}$; (45) $\\dfrac{2}{3}x^{-1/3}$",
+      "answerText": "(43) $-2x\\sin(x^2 + 1)$; (44) $\\dfrac{ad - bc}{(cx + d)^2}$; (45) $\\dfrac{2}{3}x^{-1/3}$",
+      "solution": "(43) $\\lim_{h \\to 0} \\dfrac{-2\\sin(x^2+1+xh+h^2/2)\\sin(xh+h^2/2)}{h} = -2x\\sin(x^2 + 1)$.\n(44) $\\lim_{h \\to 0} \\dfrac{(ad - bc)h}{h(c(x+h)+d)(cx+d)} = \\dfrac{ad - bc}{(cx + d)^2}$.\n(45) Put $y = x + h \\to x$: $\\lim_{y \\to x} \\dfrac{y^{2/3} - x^{2/3}}{y - x} = \\dfrac{2}{3}x^{-1/3}$."
+    },
+    {
+      "id": "ex-13-46",
+      "num": "13.46",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Differentiate $x\\cos x$ with respect to $x$ using first principle.",
+      "options": [],
+      "answer": "$\\cos x - x\\sin x$",
+      "answerText": "$\\cos x - x\\sin x$",
+      "solution": "$\\lim_{h \\to 0} \\dfrac{(x+h)\\cos(x+h) - x\\cos x}{h} = \\lim_{h \\to 0} \\left[\\cos(x+h) + x\\dfrac{\\cos(x+h) - \\cos x}{h}\\right] = \\cos x - x\\sin x$."
+    },
+    {
+      "id": "ex-13-47",
+      "num": "13.47",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\displaystyle\\lim_{y \\to 0} \\dfrac{(x + y)\\sec(x + y) - x\\sec x}{y}$.",
+      "options": [],
+      "answer": "$\\sec x(x\\tan x + 1)$",
+      "answerText": "$\\sec x(x\\tan x + 1)$",
+      "solution": "This is the definition of $\\dfrac{d}{dx}(x\\sec x) = x\\sec x\\tan x + \\sec x = \\sec x(x\\tan x + 1)$."
+    },
+    {
+      "id": "ex-13-48",
+      "num": "13.48",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin(\\alpha + \\beta)x + \\sin(\\alpha - \\beta)x + \\sin 2\\alpha x}{(\\cos 2\\beta x - \\cos 2\\alpha x) \\cdot x}$.",
+      "options": [],
+      "answer": "Does not exist (or $\\dfrac{2\\alpha}{\\alpha^2 - \\beta^2}$ when denominator has $x$ multiplied to numerator)",
+      "answerText": "Does not exist (or $\\dfrac{2\\alpha}{\\alpha^2 - \\beta^2}$ when denominator has $x$ multiplied to numerator)",
+      "solution": "Numerator $= 2\\sin\\alpha x\\cos\\beta x + 2\\sin\\alpha x\\cos\\alpha x = 2\\sin\\alpha x(\\cos\\beta x + \\cos\\alpha x)$.\nDenominator factor $\\cos 2\\beta x - \\cos 2\\alpha x = 2\\sin(\\alpha + \\beta)x\\sin(\\alpha - \\beta)x$.\nFor the standard NCERT Exemplar form $\\dfrac{x[\\sin(\\alpha+\\beta)x + \\sin(\\alpha-\\beta)x + \\sin 2\\alpha x]}{\\cos 2\\beta x - \\cos 2\\alpha x}$, dividing by $x^2$ gives $\\dfrac{2\\alpha(1 + 1)}{2(\\alpha^2 - \\beta^2)} = \\dfrac{2\\alpha}{\\alpha^2 - \\beta^2}$."
+    },
+    {
+      "id": "ex-13-49",
+      "num": "13.49",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate:\n(49) $\\displaystyle\\lim_{x \\to \\frac{\\pi}{4}} \\dfrac{\\tan^3 x - \\tan x}{\\cos\\left(x + \\frac{\\pi}{4}\\right)}$\n(50) $\\displaystyle\\lim_{x \\to \\pi} \\dfrac{1 - \\sin\\frac{x}{2}}{\\cos\\frac{x}{2}\\left(\\cos\\frac{x}{4} - \\sin\\frac{x}{4}\\right)}$",
+      "options": [],
+      "answer": "(49) $-4$; (50) $\\dfrac{1}{\\sqrt{2}}$",
+      "answerText": "(49) $-4$; (50) $\\dfrac{1}{\\sqrt{2}}$",
+      "solution": "(49) Factoring $\\tan x(\\tan^2 x - 1)$ and substituting $x = \\dfrac{\\pi}{4} + h$ gives $\\lim_{h \\to 0} \\dfrac{\\tan(\\pi/4+h)(\\tan(\\pi/4+h) - 1)(\\tan(\\pi/4+h) + 1)}{-\\sin h} = -4$.\n(50) Using $1 - \\sin\\dfrac{x}{2} = \\left(\\cos\\dfrac{x}{4} - \\sin\\dfrac{x}{4}\\right)^2$ and $\\cos\\dfrac{x}{2} = \\left(\\cos\\dfrac{x}{4} - \\sin\\dfrac{x}{4}\\right)\\left(\\cos\\dfrac{x}{4} + \\sin\\dfrac{x}{4}\\right)$, cancelling leaves $\\dfrac{1}{\\cos\\frac{x}{4} + \\sin\\frac{x}{4}} \\to \\dfrac{1}{\\sqrt{2}}$ as $x \\to \\pi$."
+    },
+    {
+      "id": "ex-13-51",
+      "num": "13.51",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that $\\displaystyle\\lim_{x \\to 4} \\dfrac{|x - 4|}{x - 4}$ does not exist.",
+      "options": [],
+      "answer": "Proved (LHL $= -1 \\neq 1 =$ RHL)",
+      "answerText": "Proved (LHL $= -1 \\neq 1 =$ RHL)",
+      "solution": "For $x < 4$, $\\dfrac{|x - 4|}{x - 4} = -1 \\implies$ LHL $= -1$. For $x > 4$, $\\dfrac{|x - 4|}{x - 4} = 1 \\implies$ RHL $= 1$. Since LHL $\\neq$ RHL, the limit does not exist."
+    },
+    {
+      "id": "ex-13-52",
+      "num": "13.52",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $f(x) = \\begin{cases} \\dfrac{k\\cos x}{\\pi - 2x}, & x \\neq \\dfrac{\\pi}{2} \\\\ 3, & x = \\dfrac{\\pi}{2} \\end{cases}$. If $\\displaystyle\\lim_{x \\to \\frac{\\pi}{2}} f(x) = f\\left(\\dfrac{\\pi}{2}\\right)$, find $k$.",
+      "options": [],
+      "answer": "$k = 6$",
+      "answerText": "$k = 6$",
+      "solution": "Put $x = \\dfrac{\\pi}{2} + h$: $\\lim_{h \\to 0} \\dfrac{k(-\\sin h)}{-2h} = \\dfrac{k}{2}$. Setting $\\dfrac{k}{2} = 3$ gives $k = 6$."
+    },
+    {
+      "id": "ex-13-53",
+      "num": "13.53",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $f(x) = \\begin{cases} x + 2, & x \\le -1 \\\\ cx^2, & x > -1 \\end{cases}$. Find $c$ if $\\displaystyle\\lim_{x \\to -1} f(x)$ exists.",
+      "options": [],
+      "answer": "$c = 1$",
+      "answerText": "$c = 1$",
+      "solution": "LHL $= -1 + 2 = 1$ and RHL $= c(-1)^2 = c$. For the limit to exist, $c = 1$."
+    },
+    {
+      "id": "ex-13-54",
+      "num": "13.54",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to \\pi} \\dfrac{\\sin x}{x - \\pi}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$2$"
+        },
+        {
+          "key": "c",
+          "text": "$-1$"
+        },
+        {
+          "key": "d",
+          "text": "$-2$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$-1$",
+      "solution": "Put $x = \\pi + h$: $\\lim_{h \\to 0} \\dfrac{-\\sin h}{h} = -1$. Correct option: (c)."
+    },
+    {
+      "id": "ex-13-55",
+      "num": "13.55",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{x^2\\cos x}{1 - \\cos x}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{3}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$2$",
+      "solution": "$\\lim_{x \\to 0} \\dfrac{x^2\\cos x}{2\\sin^2(x/2)} = 2 \\cdot 1 = 2$. Correct option: (a)."
+    },
+    {
+      "id": "ex-13-56",
+      "num": "13.56",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{(1 + x)^n - 1}{x}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$n$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$-n$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$n$",
+      "solution": "Put $y = 1 + x \\to 1$: $\\lim_{y \\to 1} \\dfrac{y^n - 1^n}{y - 1} = n$. Correct option: (a)."
+    },
+    {
+      "id": "ex-13-57",
+      "num": "13.57",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 1} \\dfrac{x^m - 1}{x^n - 1}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{m}{n}$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{m}{n}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{m^2}{n^2}$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\dfrac{m}{n}$",
+      "solution": "$\\lim_{x \\to 1} \\dfrac{(x^m - 1)/(x - 1)}{(x^n - 1)/(x - 1)} = \\dfrac{m}{n}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-13-58",
+      "num": "13.58",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{\\theta \\to 0} \\dfrac{1 - \\cos 4\\theta}{1 - \\cos 6\\theta}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{4}{9}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$-1$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\dfrac{4}{9}$",
+      "solution": "$\\lim_{\\theta \\to 0} \\dfrac{2\\sin^2 2\\theta}{2\\sin^2 3\\theta} = \\left(\\dfrac{2}{3}\\right)^2 = \\dfrac{4}{9}$. Correct option: (a)."
+    },
+    {
+      "id": "ex-13-59",
+      "num": "13.59",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{\\operatorname{cosec} x - \\cot x}{x}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-\\dfrac{1}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "$\\lim_{x \\to 0} \\dfrac{1 - \\cos x}{x\\sin x} = \\lim_{x \\to 0} \\dfrac{2\\sin^2(x/2)}{x \\cdot 2\\sin(x/2)\\cos(x/2)} = \\dfrac{1}{2}$. Correct option: (c)."
+    },
+    {
+      "id": "ex-13-60",
+      "num": "13.60",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin x}{\\sqrt{x + 1} - \\sqrt{1 - x}}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$-1$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$1$",
+      "solution": "Rationalising: $\\lim_{x \\to 0} \\dfrac{\\sin x(\\sqrt{1 + x} + \\sqrt{1 - x})}{2x} = \\dfrac{1(1 + 1)}{2} = 1$. Correct option: (c)."
+    },
+    {
+      "id": "ex-13-61",
+      "num": "13.61",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to \\frac{\\pi}{4}} \\dfrac{\\sec^2 x - 2}{\\tan x - 1}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "3"
+        },
+        {
+          "key": "b",
+          "text": "1"
+        },
+        {
+          "key": "c",
+          "text": "0"
+        },
+        {
+          "key": "d",
+          "text": "2"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$2$",
+      "solution": "$\\sec^2 x - 2 = \\tan^2 x - 1 = (\\tan x - 1)(\\tan x + 1) \\implies$ limit $= 1 + 1 = 2$. Correct option: (d)."
+    },
+    {
+      "id": "ex-13-62",
+      "num": "13.62",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 1} \\dfrac{(\\sqrt{x} - 1)(2x - 3)}{2x^2 + x - 3}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{10}$"
+        },
+        {
+          "key": "b",
+          "text": "$-\\dfrac{1}{10}$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$-\\dfrac{1}{10}$",
+      "solution": "Factoring $2x^2 + x - 3 = (x - 1)(2x + 3) = (\\sqrt{x} - 1)(\\sqrt{x} + 1)(2x + 3)$:\nLimit $= \\dfrac{2(1) - 3}{(1 + 1)(5)} = -\\dfrac{1}{10}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-13-63",
+      "num": "13.63",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\begin{cases} \\dfrac{\\sin[x]}{[x]}, & [x] \\neq 0 \\\\ 0, & [x] = 0 \\end{cases}$, where $[\\cdot]$ denotes the greatest integer function, then $\\displaystyle\\lim_{x \\to 0} f(x)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "0"
+        },
+        {
+          "key": "c",
+          "text": "–1"
+        },
+        {
+          "key": "d",
+          "text": "None of these | sin x |"
+        }
+      ],
+      "answer": "d",
+      "answerText": "None of these (does not exist)",
+      "solution": "For $x \\to 0^+$, $[x] = 0 \\implies$ RHL $= 0$. For $x \\to 0^-$, $[x] = -1 \\implies$ LHL $= \\dfrac{\\sin(-1)}{-1} = \\sin 1 \\neq 0$. Thus limit does not exist. Correct option: (d)."
+    },
+    {
+      "id": "ex-13-64",
+      "num": "13.64",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{|\\sin x|}{x}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "–1"
+        },
+        {
+          "key": "c",
+          "text": "does not exist"
+        },
+        {
+          "key": "d",
+          "text": "None of these x 2 – 1, 0 < x < 2"
+        }
+      ],
+      "answer": "c",
+      "answerText": "does not exist",
+      "solution": "LHL $= -1$ and RHL $= +1$, so the limit does not exist. Correct option: (c)."
+    },
+    {
+      "id": "ex-13-65",
+      "num": "13.65",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $f(x) = \\begin{cases} x^2 - 1, & 0 < x < 2 \\\\ 2x + 3, & 2 \\le x < 3 \\end{cases}$. The quadratic equation whose roots are $\\displaystyle\\lim_{x \\to 2^-} f(x)$ and $\\displaystyle\\lim_{x \\to 2^+} f(x)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "x2 – 6x + 9 = 0"
+        },
+        {
+          "key": "b",
+          "text": "x2 – 7x + 8 = 0"
+        },
+        {
+          "key": "c",
+          "text": "x2 – 14x + 49 = 0"
+        },
+        {
+          "key": "d",
+          "text": "x2 – 10x + 21 = 0 tan 2 x – x"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$x^2 - 10x + 21 = 0$",
+      "solution": "LHL $= 2^2 - 1 = 3$ and RHL $= 2(2) + 3 = 7$. Quadratic equation with roots $3$ and $7$ is $x^2 - 10x + 21 = 0$. Correct option: (d)."
+    },
+    {
+      "id": "ex-13-66",
+      "num": "13.66",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 0} \\dfrac{\\tan 2x - x}{3x - \\sin x}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{4}$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "Dividing numerator and denominator by $x$: $\\dfrac{2 - 1}{3 - 1} = \\dfrac{1}{2}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-13-67",
+      "num": "13.67",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $f(x) = x - [x]$, $x \\in \\mathbb{R}$, then $f'\\left(\\dfrac{1}{2}\\right)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$0$"
+        },
+        {
+          "key": "d",
+          "text": "$-1$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$1$",
+      "solution": "In a neighbourhood of $x = \\dfrac{1}{2}$, $[x] = 0$, so $f(x) = x$ and $f'\\left(\\dfrac{1}{2}\\right) = 1$. Correct option: (b).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNzAgMTc1IiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyMCIgeTE9IjEzNSIgeDI9IjI1MCIgeTI9IjEzNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9Ijc1IiB5MT0iMTYwIiB4Mj0iNzUiIHkyPSIxNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjM1IiB5MT0iMTM1IiB4Mj0iNzUiIHkyPSI1NSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxsaW5lIHgxPSI3NSIgeTE9IjEzNSIgeDI9IjEzNSIgeTI9IjU1IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPGxpbmUgeDE9IjEzNSIgeTE9IjEzNSIgeDI9IjE5NSIgeTI9IjU1IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPGNpcmNsZSBjeD0iNzUiIGN5PSIxMzUiIHI9IjMiIGZpbGw9IiMwZTc0OTAiLz48Y2lyY2xlIGN4PSIxMzUiIGN5PSIxMzUiIHI9IjMiIGZpbGw9IiMwZTc0OTAiLz4KICA8Y2lyY2xlIGN4PSIxMzUiIGN5PSI1NSIgcj0iMy41IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPGNpcmNsZSBjeD0iMTk1IiBjeT0iNTUiIHI9IjMuNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDxjaXJjbGUgY3g9IjEwNSIgY3k9Ijk1IiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+CiAgPHRleHQgeD0iMTEwIiB5PSI5MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+eCA9IDEvMiAoc2xvcGUgPSAxKTwvdGV4dD4KICA8dGV4dCB4PSIxMzUiIHk9IjE1NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+Zih4KSA9IHggLSBbeF0sIGYnKDEvMikgPSAxPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-13-68",
+      "num": "13.68",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $y = \\sqrt{x} + \\dfrac{1}{\\sqrt{x}}$, then $\\dfrac{dy}{dx}$ at $x = 1$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{\\sqrt{2}}$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$0$",
+      "solution": "$\\dfrac{dy}{dx} = \\dfrac{1}{2\\sqrt{x}} - \\dfrac{1}{2x^{3/2}}$. At $x = 1$: $\\dfrac{1}{2} - \\dfrac{1}{2} = 0$. Correct option: (d)."
+    },
+    {
+      "id": "ex-13-69",
+      "num": "13.69",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\dfrac{x - 4}{2\\sqrt{x}}$, then $f'(1)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{5}{4}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\dfrac{5}{4}$",
+      "solution": "$f(x) = \\dfrac{1}{2}x^{1/2} - 2x^{-1/2} \\implies f'(x) = \\dfrac{1}{4}x^{-1/2} + x^{-3/2} \\implies f'(1) = \\dfrac{1}{4} + 1 = \\dfrac{5}{4}$. Correct option: (a)."
+    },
+    {
+      "id": "ex-13-70",
+      "num": "13.70",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $y = \\dfrac{1 + \\frac{1}{x^2}}{1 - \\frac{1}{x^2}}$, then $\\dfrac{dy}{dx}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{-4x}{(x^2 - 1)^2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{-4x}{x^2 - 1}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1 - x^2}{4x}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{4x}{x^2 - 1}$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\dfrac{-4x}{(x^2 - 1)^2}$",
+      "solution": "$y = \\dfrac{x^2 + 1}{x^2 - 1} = 1 + \\dfrac{2}{x^2 - 1} \\implies \\dfrac{dy}{dx} = \\dfrac{-4x}{(x^2 - 1)^2}$. Correct option: (a)."
+    },
+    {
+      "id": "ex-13-71",
+      "num": "13.71",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $y = \\dfrac{\\sin x + \\cos x}{\\sin x - \\cos x}$, then $\\dfrac{dy}{dx}$ at $x = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-2$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "does not exist"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$-2$",
+      "solution": "$\\dfrac{dy}{dx} = \\dfrac{-2}{(\\sin x - \\cos x)^2}$. At $x = 0$: $\\dfrac{-2}{(-1)^2} = -2$. Correct option: (a)."
+    },
+    {
+      "id": "ex-13-72",
+      "num": "13.72",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $y = \\dfrac{\\sin(x + 9)}{\\cos x}$, then $\\dfrac{dy}{dx}$ at $x = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "cos 9"
+        },
+        {
+          "key": "b",
+          "text": "sin 9"
+        },
+        {
+          "key": "c",
+          "text": "0"
+        },
+        {
+          "key": "d",
+          "text": "1 x2 x100"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\cos 9$",
+      "solution": "$\\dfrac{dy}{dx} = \\dfrac{\\cos 9}{\\cos^2 x}$. At $x = 0$: $\\cos 9$. Correct option: (a)."
+    },
+    {
+      "id": "ex-13-73",
+      "num": "13.73",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = 1 + x + \\dfrac{x^2}{2} + \\dots + \\dfrac{x^{100}}{100}$, then $f'(1)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{100}$"
+        },
+        {
+          "key": "b",
+          "text": "$100$"
+        },
+        {
+          "key": "c",
+          "text": "does not exist"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$100$",
+      "solution": "$f'(x) = 1 + x + x^2 + \\dots + x^{99} \\implies f'(1) = 100$. Correct option: (b)."
+    },
+    {
+      "id": "ex-13-74",
+      "num": "13.74",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\dfrac{x^n - a^n}{x - a}$ for some constant $a$, then $f'(a)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "does not exist"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{2}$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "does not exist",
+      "solution": "Since $f(x)$ is not defined at $x = a$, $f'(a)$ does not exist. Correct option: (c)."
+    },
+    {
+      "id": "ex-13-75",
+      "num": "13.75",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = x^{100} + x^{99} + \\dots + x + 1$, then $f'(1)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "5050"
+        },
+        {
+          "key": "b",
+          "text": "5049"
+        },
+        {
+          "key": "c",
+          "text": "5051"
+        },
+        {
+          "key": "d",
+          "text": "50051 2 3 99 100"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$5050$",
+      "solution": "$f'(x) = 100x^{99} + 99x^{98} + \\dots + 1 \\implies f'(1) = \\dfrac{100 \\times 101}{2} = 5050$. Correct option: (a)."
+    },
+    {
+      "id": "ex-13-76",
+      "num": "13.76",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = 1 - x + x^2 - x^3 + \\dots - x^{99} + x^{100}$, then $f'(1)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "150"
+        },
+        {
+          "key": "b",
+          "text": "–50"
+        },
+        {
+          "key": "c",
+          "text": "–150"
+        },
+        {
+          "key": "d",
+          "text": "50 tan x"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$50$",
+      "solution": "$f'(1) = (-1 + 2) + (-3 + 4) + \\dots + (-99 + 100) = 50 \\times 1 = 50$. Correct option: (d)."
+    },
+    {
+      "id": "ex-13-77",
+      "num": "13.77",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\dfrac{\\tan x}{x - \\pi}$, then $\\displaystyle\\lim_{x \\to \\pi} f(x) = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "Put $x = \\pi + h$: $\\lim_{h \\to 0} \\dfrac{\\tan(\\pi + h)}{h} = \\lim_{h \\to 0} \\dfrac{\\tan h}{h} = 1$."
+    },
+    {
+      "id": "ex-13-78",
+      "num": "13.78",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $\\displaystyle\\lim_{x \\to 0} \\sin mx \\cot\\dfrac{x}{\\sqrt{3}} = 2$, then $m = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$m = \\dfrac{2}{\\sqrt{3}}$",
+      "answerText": "$m = \\dfrac{2}{\\sqrt{3}}$",
+      "solution": "$\\lim_{x \\to 0} \\dfrac{\\sin mx}{\\tan(x/\\sqrt{3})} = m\\sqrt{3} = 2 \\implies m = \\dfrac{2}{\\sqrt{3}}$."
+    },
+    {
+      "id": "ex-13-79",
+      "num": "13.79",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $y = 1 + \\dfrac{x}{1!} + \\dfrac{x^2}{2!} + \\dfrac{x^3}{3!} + \\dots$, then $\\dfrac{dy}{dx} = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$y$",
+      "answerText": "$y$",
+      "solution": "Differentiating term by term: $\\dfrac{dy}{dx} = 1 + \\dfrac{x}{1!} + \\dfrac{x^2}{2!} + \\dots = y$."
+    },
+    {
+      "id": "ex-13-80",
+      "num": "13.80",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "$\\displaystyle\\lim_{x \\to 3^+} \\dfrac{x}{[x]} = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "As $x \\to 3^+$, $[x] = 3$, so $\\lim_{x \\to 3^+} \\dfrac{x}{3} = \\dfrac{3}{3} = 1$."
+    }
+  ]
+}

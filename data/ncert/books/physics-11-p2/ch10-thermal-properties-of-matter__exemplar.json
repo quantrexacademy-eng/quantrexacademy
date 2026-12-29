@@ -1,0 +1,572 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch10-thermal-properties-of-matter",
+  "chapterTitle": "Thermal Properties of Matter",
+  "section": "exemplar",
+  "count": 27,
+  "questions": [
+    {
+      "id": "ex-11-1",
+      "num": "11.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A bimetallic strip is made of aluminium and steel (α Al > αsteel ) . On heating, the strip will",
+      "options": [
+        {
+          "key": "a",
+          "text": "remain straight"
+        },
+        {
+          "key": "b",
+          "text": "get twisted"
+        },
+        {
+          "key": "c",
+          "text": "will bend with aluminium on concave side"
+        },
+        {
+          "key": "d",
+          "text": "will bend with steel on concave side"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Since $\\alpha_{\\text{Al}} > \\alpha_{\\text{steel}}$, on heating aluminium expands more than steel. To accommodate its greater length, aluminium forms the outer (convex) arc and steel forms the inner (**concave**) side. Correct option: **(d)**."
+    },
+    {
+      "id": "ex-11-2",
+      "num": "11.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A uniform metallic rod rotates about its perpendicular bisector with constant angular speed. If it is heated uniformly to raise its temperature slightly",
+      "options": [
+        {
+          "key": "a",
+          "text": "its speed of rotation increases"
+        },
+        {
+          "key": "b",
+          "text": "its speed of rotation decreases"
+        },
+        {
+          "key": "c",
+          "text": "its speed of rotation remains same"
+        },
+        {
+          "key": "d",
+          "text": "its speed increases because its moment of inertia increases"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "On heating, the length $L$ of the rod increases, so its moment of inertia $I = \\dfrac{1}{12}ML^2$ increases. Since no external torque acts on the rod, angular momentum $L_{\\text{ang}} = I\\omega$ is conserved; hence its angular speed $\\omega$ **decreases**. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-11-3",
+      "num": "11.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The graph between two temperature scales A and B is shown in Fig. 11.1. Between upper fixed point and lower fixed point there are $150$ equal divisions on scale A and $100$ on scale B. The relationship for conversion between the two scales is given by: (a) $\\dfrac{t_A - 180}{100} = \\dfrac{t_B}{150}$ (b) $\\dfrac{t_A - 30}{150} = \\dfrac{t_B}{100}$ (c) $\\dfrac{t_B - 180}{150} = \\dfrac{t_A}{100}$ (d) $\\dfrac{t_B - 40}{100} = \\dfrac{t_A}{180}$.",
+      "options": [
+        {
+          "key": "a",
+          "text": "= B 100 150 t A – 30 t"
+        },
+        {
+          "key": "b",
+          "text": "= B 150 100 t B – 180 t"
+        },
+        {
+          "key": "c",
+          "text": "= A 150 100 t B – 40 t"
+        },
+        {
+          "key": "d",
+          "text": "= A 100 180 Fig. 11.1"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "From Fig. 11.1, the lower fixed point is $t_A = 30$, $t_B = 0$ and the upper fixed point is $t_A = 180$, $t_B = 100$. Equating the fractional scale readings:\n$$\\dfrac{t_A - 30}{180 - 30} = \\dfrac{t_B - 0}{100 - 0} \\implies \\dfrac{t_A - 30}{150} = \\dfrac{t_B}{100}$$\n\nCorrect option: **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDExLjE6IFJlbGF0aW9uIEJldHdlZW4gVGVtcGVyYXR1cmUgU2NhbGVzIEEgJmFtcDsgQjwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2MCIgeTE9IjE4NSIgeDI9IjMzNSIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjAiIHkxPSIxODUiIHgyPSI2MCIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjE5OCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5UZW1wZXJhdHVyZSBvbiBzY2FsZSBCICh0X0IpPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlNjYWxlIEEgKHRfQSk8L3RleHQ+CiAgICA8bGluZSB4MT0iNjAiIHkxPSIxNTUiIHgyPSIyOTAiIHkyPSI1NSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPGNpcmNsZSBjeD0iNjAiIGN5PSIxNTUiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPgogICAgPGNpcmNsZSBjeD0iMjkwIiBjeT0iNTUiIHI9IjMuNSIgZmlsbD0iIzA1OTY2OSIvPgogICAgPGxpbmUgeDE9IjI5MCIgeTE9IjU1IiB4Mj0iMjkwIiB5Mj0iMTg1IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPGxpbmUgeDE9IjYwIiB5MT0iNTUiIHgyPSIyOTAiIHkyPSI1NSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICAgIDx0ZXh0IHg9IjUzIiB5PSIxNTkiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+MzA8L3RleHQ+CiAgICA8dGV4dCB4PSI1MyIgeT0iNTkiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+MTgwPC90ZXh0PgogICAgPHRleHQgeD0iNjAiIHk9IjE5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij4wPC90ZXh0PgogICAgPHRleHQgeD0iMjkwIiB5PSIxOTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+MTAwPC90ZXh0PgogICAgPHRleHQgeD0iMTk1IiB5PSIxMjgiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzI1NjNlYiI+KHRfQSDiiJIgMzApIC8gMTUwID0gdF9CIC8gMTAwPC90ZXh0PgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDExLjE6IFJlbGF0aW9uIEJldHdlZW4gVGVtcGVyYXR1cmUgU2NhbGVzIEEgJmFtcDsgQjwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2MCIgeTE9IjE4NSIgeDI9IjMzNSIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjAiIHkxPSIxODUiIHgyPSI2MCIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjE5OCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5UZW1wZXJhdHVyZSBvbiBzY2FsZSBCICh0X0IpPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlNjYWxlIEEgKHRfQSk8L3RleHQ+CiAgICA8bGluZSB4MT0iNjAiIHkxPSIxNTUiIHgyPSIyOTAiIHkyPSI1NSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPGNpcmNsZSBjeD0iNjAiIGN5PSIxNTUiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPgogICAgPGNpcmNsZSBjeD0iMjkwIiBjeT0iNTUiIHI9IjMuNSIgZmlsbD0iIzA1OTY2OSIvPgogICAgPGxpbmUgeDE9IjI5MCIgeTE9IjU1IiB4Mj0iMjkwIiB5Mj0iMTg1IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPGxpbmUgeDE9IjYwIiB5MT0iNTUiIHgyPSIyOTAiIHkyPSI1NSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICAgIDx0ZXh0IHg9IjUzIiB5PSIxNTkiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+MzA8L3RleHQ+CiAgICA8dGV4dCB4PSI1MyIgeT0iNTkiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+MTgwPC90ZXh0PgogICAgPHRleHQgeD0iNjAiIHk9IjE5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij4wPC90ZXh0PgogICAgPHRleHQgeD0iMjkwIiB5PSIxOTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+MTAwPC90ZXh0PgogICAgPHRleHQgeD0iMTk1IiB5PSIxMjgiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzI1NjNlYiI+KHRfQSDiiJIgMzApIC8gMTUwID0gdF9CIC8gMTAwPC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-11-4",
+      "num": "11.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An aluminium sphere is dipped into water. Which of the following is true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Buoyancy will be less in water at 0°C than that in water at 4°C"
+        },
+        {
+          "key": "b",
+          "text": "Buoyancy will be more in water at 0°C than that in water at 4°C"
+        },
+        {
+          "key": "c",
+          "text": "Buoyancy in water at 0°C will be same as that in water at 4°C"
+        },
+        {
+          "key": "d",
+          "text": "Buoyancy may be more or less in water at 4°C depending on the radius of the sphere"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Water has its maximum density at $4^\\circ\\text{C}$, so $\\rho_w(0^\\circ\\text{C}) < \\rho_w(4^\\circ\\text{C})$. Since the buoyant force is $F_B = V\\rho_w g$ (and the thermal expansion of aluminium between $0^\\circ\\text{C}$ and $4^\\circ\\text{C}$ is negligible compared to water's density change), buoyancy is less in water at $0^\\circ\\text{C}$ than at $4^\\circ\\text{C}$. Correct option: **(a)**."
+    },
+    {
+      "id": "ex-11-5",
+      "num": "11.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "As the temperature is increased, the time period of a pendulum",
+      "options": [
+        {
+          "key": "a",
+          "text": "increases as its effective length increases even though its centre of mass still remains at the centre of the bob"
+        },
+        {
+          "key": "b",
+          "text": "decreases as its effective length increases even though its centre of mass still remains at the centre of the bob"
+        },
+        {
+          "key": "c",
+          "text": "increases as its effective length increases due to shifting of centre of mass below the centre of the bob"
+        },
+        {
+          "key": "d",
+          "text": "decreases as its effective length remains same but the centre of mass shifts above the centre of the bob"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "As temperature increases, the pendulum rod expands, increasing its effective length $l$ while the bob remains symmetric so its centre of mass stays at the centre of the bob. Since $T = 2\\pi\\sqrt{l/g}$, the time period **increases**. Correct option: **(a)**."
+    },
+    {
+      "id": "ex-11-6",
+      "num": "11.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Heat is associated with",
+      "options": [
+        {
+          "key": "a",
+          "text": "kinetic energy of random motion of molecules"
+        },
+        {
+          "key": "b",
+          "text": "kinetic energy of orderly motion of molecules"
+        },
+        {
+          "key": "c",
+          "text": "total kinetic energy of random and orderly motion of molecules"
+        },
+        {
+          "key": "d",
+          "text": "kinetic energy of random motion in some cases and kinetic energy of orderly motion in other"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Thermal energy (heat) is associated with the **disordered (random) kinetic energy** of molecules, not orderly bulk motion. Correct option: **(a)**."
+    },
+    {
+      "id": "ex-11-7",
+      "num": "11.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The radius of a metal sphere at room temperature T is R, and the coefficient of linear expansion of the metal is α . The sphere is heated a little by a temperature ∆T so that its new temperature is T + ∆T . The increase in the volume of the sphere is approximately",
+      "options": [
+        {
+          "key": "a",
+          "text": "2 π R α ∆ T"
+        },
+        {
+          "key": "b",
+          "text": "π R 2 α ∆ T"
+        },
+        {
+          "key": "c",
+          "text": "4π R 3α ∆T /3"
+        },
+        {
+          "key": "d",
+          "text": "4π R 3α ∆T"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d) Original volume Vo = π R3 Coeff of linear expansion = α ∴ Coeff of volume expansion  3α 1 dV ∴ = 3α V dT ⇒ dV = 3V α dT  4 π R 3 α ∆ T",
+      "solution": "Volume of the sphere is $V = \\dfrac{4}{3}\\pi R^3$, and coefficient of volume expansion is $\\gamma = 3\\alpha$. Therefore:\n$$\\Delta V = V \\gamma \\Delta T = \\left(\\dfrac{4}{3}\\pi R^3\\right)(3\\alpha)\\Delta T = 4\\pi R^3 \\alpha \\Delta T$$\n\nCorrect option: **(d)**."
+    },
+    {
+      "id": "ex-11-8",
+      "num": "11.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A sphere, a cube and a thin circular plate, all of same material and same mass are initially heated to same high temperature.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Plate will cool fastest and cube the slowest"
+        },
+        {
+          "key": "b",
+          "text": "Sphere will cool fastest and cube the slowest"
+        },
+        {
+          "key": "c",
+          "text": "Plate will cool fastest and sphere the slowest"
+        },
+        {
+          "key": "d",
+          "text": "Cube will cool fastest and plate the slowest"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Rate of cooling is proportional to surface area $A$ (for same material, mass, and initial temperature). For a given volume, a **sphere** has the minimum surface area (cools slowest) while a **thin circular plate** has the maximum surface area (cools fastest). Correct option: **(c)**."
+    },
+    {
+      "id": "ex-11-9",
+      "num": "11.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Mark the correct options:",
+      "options": [
+        {
+          "key": "a",
+          "text": "A system X is in thermal equilibrium with Y but not with Z. System Y and Z may be in thermal equilibrium with each other"
+        },
+        {
+          "key": "b",
+          "text": "A system X is in thermal equilibrium with Y but not with Z. Systems Y and Z are not in thermal equilibrium with each other"
+        },
+        {
+          "key": "c",
+          "text": "A system X is neither in thermal equilibrium with Y nor with Z. The systems Y and Z must be in thermal equilibrium with each other"
+        },
+        {
+          "key": "d",
+          "text": "A system X is neither in thermal equilibrium with Y nor with Z. The system Y and Z may be in thermal equilibrium with each other"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "By the Zeroth Law of Thermodynamics:\n- If $X$ is in thermal equilibrium with $Y$ ($T_X = T_Y$) and not with $Z$ ($T_X \\neq T_Z$), then $T_Y \\neq T_Z$, so $Y$ and $Z$ are **not** in thermal equilibrium $\\implies$ **(b)** is true.\n- If $X$ is neither in equilibrium with $Y$ nor with $Z$ ($T_X \\neq T_Y$ and $T_X \\neq T_Z$), it is still possible that $T_Y = T_Z$, so $Y$ and $Z$ **may** be in thermal equilibrium $\\implies$ **(d)** is true.\n\nCorrect options: **(b), (d)**."
+    },
+    {
+      "id": "ex-11-10",
+      "num": "11.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "‘Gulab Jamuns’ (assumed to be spherical) are to be heated in an oven. They are available in two sizes, one twice bigger (in radius) than the other. Pizzas (assumed to be discs) are also to be heated in oven. They are also in two sizes, one twice big (in radius) than the other. All four are put together to be heated to oven temperature. Choose the correct option from the following:",
+      "options": [
+        {
+          "key": "a",
+          "text": "Both size gulab jamuns will get heated in the same time"
+        },
+        {
+          "key": "b",
+          "text": "Smaller gulab jamuns are heated before bigger ones"
+        },
+        {
+          "key": "c",
+          "text": "Smaller pizzas are heated before bigger ones"
+        },
+        {
+          "key": "d",
+          "text": "Bigger pizzas are heated before smaller ones"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Rate of temperature rise is proportional to the surface-area-to-volume ratio ($A/V$). For spheres (gulab jamuns), $A/V = 3/R$, so the **smaller** gulab jamun has twice the $A/V$ ratio and heats up faster $\\implies$ **(b)** is true. (For thin flat discs of the same thickness $h$, $A/V \\approx 2/h$ is nearly independent of radius, so both pizzas heat in roughly the same time.)\n\nCorrect option: **(b)**."
+    },
+    {
+      "id": "ex-11-11",
+      "num": "11.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Refer to the plot of temperature versus time (Fig. 11.2) showing the changes in the state of ice on heating (not to scale). Which of the following is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The region AB represents ice and water in thermal C equilibrium"
+        },
+        {
+          "key": "b",
+          "text": "At B water starts boiling. A B"
+        },
+        {
+          "key": "c",
+          "text": "At C all the water gets converted into steam. O tm time (min)"
+        },
+        {
+          "key": "d",
+          "text": "C to D represents water and steam in equilibrium at boiling point. Fig. 11.2"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "From the heating curve of ice (Fig. 11.2):\n- **AB** is the horizontal plateau at $0^\\circ\\text{C}$ where ice melts, so ice and water coexist in thermal equilibrium $\\implies$ **(a)** is true.\n- **CD** is the horizontal plateau at $100^\\circ\\text{C}$ where water boils, so water and steam coexist in thermal equilibrium $\\implies$ **(d)** is true.\n\nCorrect options: **(a), (d)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDExLjI6IEhlYXRpbmcgQ3VydmUgb2YgSWNlIOKGkiBXYXRlciDihpIgU3RlYW08L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iNTUiIHkxPSIxODUiIHgyPSIzNDUiIHkyPSIxODUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTg1IiB4Mj0iNTUiIHkyPSIzMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIyMDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSI+VGltZSAobWluKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjIwIiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAyMCAxMDgpIj5UZW1wICjCsEMpPC90ZXh0PgogICAgPCEtLSBIZWF0aW5nIGN1cnZlOiBPKDU1LDE3MCkgLT4gQSg4MCwxNDUpIC0+IEIoMTUwLDE0NSkgLT4gQygyMTUsNzUpIC0+IEQoMjk1LDc1KSAtPiBFKDMzNSw0NSkgLS0+CiAgICA8cG9seWxpbmUgcG9pbnRzPSI1NSwxNzIgODAsMTQ1IDE1MCwxNDUgMjE1LDc1IDI5NSw3NSAzMzUsNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgIDxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNDUiIHI9IjMiIGZpbGw9IiNkYzI2MjYiLz4KICAgIDxjaXJjbGUgY3g9IjIxNSIgY3k9Ijc1IiByPSIzIiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8Y2lyY2xlIGN4PSIyOTUiIGN5PSI3NSIgcj0iMyIgZmlsbD0iIzA1OTY2OSIvPgogICAgPHRleHQgeD0iNDgiIHk9IjE0OSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+MMKwPC90ZXh0PgogICAgPHRleHQgeD0iNDgiIHk9Ijc5IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5Ij4xMDDCsDwvdGV4dD4KICAgIDx0ZXh0IHg9IjgwIiB5PSIxMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE1MCIgeT0iMTM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkI8L3RleHQ+CiAgICA8dGV4dCB4PSIyMTUiIHk9IjY3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPkM8L3RleHQ+CiAgICA8dGV4dCB4PSIyOTUiIHk9IjY3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPkQ8L3RleHQ+CiAgICA8dGV4dCB4PSIzMzgiIHk9IjQ0IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyNTYzZWIiPkU8L3RleHQ+CiAgICA8dGV4dCB4PSIxMTUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiNkYzI2MjYiPkljZSArIFdhdGVyPC90ZXh0PgogICAgPHRleHQgeD0iMjU1IiB5PSI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiMwNTk2NjkiPldhdGVyICsgU3RlYW08L3RleHQ+CiAgICAKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDExLjI6IEhlYXRpbmcgQ3VydmUgb2YgSWNlIOKGkiBXYXRlciDihpIgU3RlYW08L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iNTUiIHkxPSIxODUiIHgyPSIzNDUiIHkyPSIxODUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTg1IiB4Mj0iNTUiIHkyPSIzMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIyMDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSI+VGltZSAobWluKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjIwIiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAyMCAxMDgpIj5UZW1wICjCsEMpPC90ZXh0PgogICAgPCEtLSBIZWF0aW5nIGN1cnZlOiBPKDU1LDE3MCkgLT4gQSg4MCwxNDUpIC0+IEIoMTUwLDE0NSkgLT4gQygyMTUsNzUpIC0+IEQoMjk1LDc1KSAtPiBFKDMzNSw0NSkgLS0+CiAgICA8cG9seWxpbmUgcG9pbnRzPSI1NSwxNzIgODAsMTQ1IDE1MCwxNDUgMjE1LDc1IDI5NSw3NSAzMzUsNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgIDxjaXJjbGUgY3g9IjgwIiBjeT0iMTQ1IiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNDUiIHI9IjMiIGZpbGw9IiNkYzI2MjYiLz4KICAgIDxjaXJjbGUgY3g9IjIxNSIgY3k9Ijc1IiByPSIzIiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8Y2lyY2xlIGN4PSIyOTUiIGN5PSI3NSIgcj0iMyIgZmlsbD0iIzA1OTY2OSIvPgogICAgPHRleHQgeD0iNDgiIHk9IjE0OSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+MMKwPC90ZXh0PgogICAgPHRleHQgeD0iNDgiIHk9Ijc5IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5Ij4xMDDCsDwvdGV4dD4KICAgIDx0ZXh0IHg9IjgwIiB5PSIxMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE1MCIgeT0iMTM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkI8L3RleHQ+CiAgICA8dGV4dCB4PSIyMTUiIHk9IjY3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPkM8L3RleHQ+CiAgICA8dGV4dCB4PSIyOTUiIHk9IjY3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPkQ8L3RleHQ+CiAgICA8dGV4dCB4PSIzMzgiIHk9IjQ0IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyNTYzZWIiPkU8L3RleHQ+CiAgICA8dGV4dCB4PSIxMTUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiNkYzI2MjYiPkljZSArIFdhdGVyPC90ZXh0PgogICAgPHRleHQgeD0iMjU1IiB5PSI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiMwNTk2NjkiPldhdGVyICsgU3RlYW08L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-11-12",
+      "num": "11.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A glass full of hot milk is poured on the table. It begins to cool gradually. Which of the following is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The rate of cooling is constant till milk attains the temperature of the surrounding"
+        },
+        {
+          "key": "b",
+          "text": "The temperature of milk falls off exponentially with time"
+        },
+        {
+          "key": "c",
+          "text": "While cooling, there is a flow of heat from milk to the surrounding as well as from surrounding to the milk but the net flow of heat is from milk to the surounding and that is why it cools"
+        },
+        {
+          "key": "d",
+          "text": "All three phenomenon, conduction, convection and radiation are responsible for the loss of heat from milk to the surroundings"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "answerText": "(b), (c), (d)",
+      "solution": "By Newton's law of cooling, $\\dfrac{dT}{dt} = -k(T - T_s)$, so temperature falls off **exponentially** with time $\\implies$ **(b)** is true. At any finite temperature, heat flows both ways by radiation/molecular exchange, with a net outward flow from the hotter milk to the cooler surroundings $\\implies$ **(c)** is true. Heat is lost via conduction (to the table/glass), convection (to surrounding air), and radiation $\\implies$ **(d)** is true.\n\nCorrect options: **(b), (c), (d)**."
+    },
+    {
+      "id": "ex-11-13",
+      "num": "11.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is the bulb of a thermometer made of diathermic or adiabatic wall?",
+      "options": [],
+      "answer": "Diathermic",
+      "answerText": "Diathermic",
+      "solution": "The bulb of a thermometer is made of a **diathermic** (heat-conducting) wall so that heat can flow rapidly between the system and the thermometric fluid to establish thermal equilibrium quickly."
+    },
+    {
+      "id": "ex-11-14",
+      "num": "11.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A student records the initial length $l$, change in temperature $\\Delta T$ and change in length $\\Delta l$ of a rod as follows: (1) $l = 2\\ \\text{m}$, $\\Delta T = 10^\\circ\\text{C}$, $\\Delta l = 4 \\times 10^{-4}\\ \\text{m}$; (2) $l = 1\\ \\text{m}$, $\\Delta T = 10^\\circ\\text{C}$, $\\Delta l = 4 \\times 10^{-4}\\ \\text{m}$; (3) $l = 2\\ \\text{m}$, $\\Delta T = 20^\\circ\\text{C}$, $\\Delta l = 2 \\times 10^{-4}\\ \\text{m}$; (4) $l = 3\\ \\text{m}$, $\\Delta T = 10^\\circ\\text{C}$, $\\Delta l = 6 \\times 10^{-4}\\ \\text{m}$. If the first observation is correct, what can you say about observations 2, 3 and 4?",
+      "options": [],
+      "answer": "2 and 3 are wrong, 4th is correct.",
+      "answerText": "2 and 3 are wrong, 4th is correct.",
+      "solution": "From observation 1, $\\alpha = \\dfrac{\\Delta l}{l\\Delta T} = \\dfrac{4 \\times 10^{-4}}{2 \\times 10} = 2 \\times 10^{-5}\\ ^\\circ\\text{C}^{-1}$.\n\nChecking $\\Delta l = \\alpha l \\Delta T$ for the remaining observations:\n- Obs. 2: $\\Delta l$ should be $(2 \\times 10^{-5})(1)(10) = 2 \\times 10^{-4}\\ \\text{m} \\neq 4 \\times 10^{-4}\\ \\text{m}$ (**wrong**).\n- Obs. 3: $\\Delta l$ should be $(2 \\times 10^{-5})(2)(20) = 8 \\times 10^{-4}\\ \\text{m} \\neq 2 \\times 10^{-4}\\ \\text{m}$ (**wrong**).\n- Obs. 4: $\\Delta l = (2 \\times 10^{-5})(3)(10) = 6 \\times 10^{-4}\\ \\text{m}$ (**correct**)."
+    },
+    {
+      "id": "ex-11-15",
+      "num": "11.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why does a metal bar appear hotter than a wooden bar at the same temperature? Equivalently, it also appears cooler than wooden bar if they are both colder than room temperature.",
+      "options": [],
+      "answer": "Due to difference in conductivity, metals having high conductivity compared to wood. On touch with a finger, heat from the surrounding flows faster to the finger from metals and so one feels the heat. Similarly, when one touches a cold metal the heat from the finger flows away to the surroundings faster.",
+      "answerText": "Due to difference in conductivity, metals having high conductivity compared to wood. On touch with a finger, heat from the surrounding flows faster to the finger from metals and so one feels the heat. Similarly, when one touches a cold metal the heat from the finger flows away to the surroundings faster.",
+      "solution": "Metals have a much higher thermal conductivity than wood. When both are hotter than body temperature, the metal conducts heat rapidly into the fingers and feels hotter. When both are colder than body temperature, the metal conducts heat rapidly away from the fingers and feels colder."
+    },
+    {
+      "id": "ex-11-16",
+      "num": "11.16",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Calculate the temperature which has same numeral value on celsius and Fahrenheit scale.",
+      "options": [],
+      "answer": "$-40^\\circ\\text{C} = -40^\\circ\\text{F}$",
+      "answerText": "$-40^\\circ\\text{C} = -40^\\circ\\text{F}$",
+      "solution": "Setting $t_C = t_F = x$ in $t_F = \\dfrac{9}{5}t_C + 32$:\n$$x = \\dfrac{9}{5}x + 32 \\implies -\\dfrac{4}{5}x = 32 \\implies x = -40$$\n\nThus, $-40^\\circ\\text{C} = -40^\\circ\\text{F}$."
+    },
+    {
+      "id": "ex-11-17",
+      "num": "11.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "These days people use steel utensils with copper bottom. This is supposed to be good for uniform heating of food. Explain this effect using the fact that copper is the better conductor.",
+      "options": [],
+      "answer": "Since Cu has a high conductivity Cu compard to steel, the junction of Cu and Junction steel gets heated quickly but steel does Flame not conduct as quickly, thereby allowing food inside to get heated uniformly.",
+      "answerText": "Since Cu has a high conductivity Cu compard to steel, the junction of Cu and Junction steel gets heated quickly but steel does Flame not conduct as quickly, thereby allowing food inside to get heated uniformly.",
+      "solution": "Copper has a much higher thermal conductivity than stainless steel. Heat from the flame spreads very rapidly across the entire copper base, bringing the whole copper–steel interface to a nearly uniform temperature. Steel then conducts this heat evenly upward into the food, preventing hot spots and ensuring uniform cooking."
+    },
+    {
+      "id": "ex-11-18",
+      "num": "11.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find out the increase in moment of inertia I of a uniform rod (coefficient of linear expansion α ) about its perpendicular bisector when its temperature is slightly increased by ∆T.",
+      "options": [],
+      "answer": "$\\Delta I = 2\\alpha I \\Delta T$",
+      "answerText": "$\\Delta I = 2\\alpha I \\Delta T$",
+      "solution": "Initial moment of inertia of the rod of mass $M$ and length $l$ about its perpendicular bisector is $I = \\dfrac{1}{12}Ml^2$.\n\nWhen temperature rises by $\\Delta T$, the new length is $l' = l(1 + \\alpha\\Delta T)$. Neglecting the $(\\alpha\\Delta T)^2$ term:\n$$I' = \\dfrac{1}{12}M l'^2 = \\dfrac{1}{12}M l^2 (1 + \\alpha\\Delta T)^2 \\approx I(1 + 2\\alpha\\Delta T)$$\n$$\\Delta I = I' - I = 2\\alpha I \\Delta T$$"
+    },
+    {
+      "id": "ex-11-19",
+      "num": "11.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "During summers in India, one of the common practice to keep cool is to make ice balls of crushed ice, dip it in flavoured sugar syrup and sip it. For this a stick is inserted into crushed ice and is squeezed in the palm to make it into the ball. Equivalently in winter, in those areas where it snows, people make snow balls and throw around. Explain the formation of ball out of crushed ice or snow in the light of P–T diagram of water.",
+      "options": [],
+      "answer": "Regelation: pressure lowers the melting point of ice (negative slope of the fusion curve in water's $P$–$T$ diagram), melting contact points which refreeze when pressure is released.",
+      "answerText": "Regelation due to the negative slope of water's fusion curve.",
+      "solution": "In the $P$–$T$ phase diagram of water, the solid–liquid (fusion) curve has a **negative slope**, meaning the melting point of ice decreases with increasing pressure.\n\nWhen crushed ice or snow is squeezed in the palm, the pressure at points of contact increases, pushing ice across the fusion curve into the liquid state so a thin layer melts. When pressure is released, the melting point rises back to $0^\\circ\\text{C}$ and the water immediately refreezes (**regelation**), binding all the ice flakes together into a solid ball.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5Q4oCTVCBQaGFzZSBEaWFncmFtIG9mIFdhdGVyIChSZWdlbGF0aW9uKTwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2MCIgeTE9IjE4NSIgeDI9IjM0MCIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjAiIHkxPSIxODUiIHgyPSI2MCIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjIwMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5UZW1wZXJhdHVyZSBUPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlByZXNzdXJlIFAgKGF0bSk8L3RleHQ+CiAgICA8IS0tIFRyaXBsZSBwb2ludCAoMTkwLCAxNDUpIC0tPgogICAgPCEtLSBTdWJsaW1hdGlvbiBjdXJ2ZSAtLT4KICAgIDxwYXRoIGQ9Ik0gODUgMTc4IFEgMTQwIDE2NSAxOTAgMTQ1IiBmaWxsPSJub25lIiBzdHJva2U9IiM3YzNhZWQiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8IS0tIEZ1c2lvbiBjdXJ2ZSAoTkVHQVRJVkUgc2xvcGUgZm9yIHdhdGVyISkgLS0+CiAgICA8cGF0aCBkPSJNIDE5MCAxNDUgTCAxNTIgNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDwhLS0gVmFwb3Jpc2F0aW9uIGN1cnZlIC0tPgogICAgPHBhdGggZD0iTSAxOTAgMTQ1IFEgMjU1IDEyMCAzMTUgNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxjaXJjbGUgY3g9IjE5MCIgY3k9IjE0NSIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+CiAgICA8IS0tIFZlcnRpY2FsIGRvdWJsZSBhcnJvdyBjcm9zc2luZyBmdXNpb24gbGluZSBhdCAwwrBDIC0tPgogICAgPGxpbmUgeDE9IjE3MCIgeTE9IjEyNSIgeDI9IjE3MCIgeTI9IjYyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLXN0YXJ0PSJ1cmwoI2Fyci1yZWQpIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+CiAgICA8dGV4dCB4PSIxMTUiIHk9Ijk1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWU0MGFmIj5TT0xJRCAoSWNlKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjIyOCIgeT0iODgiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPkxJUVVJRDwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1NSIgeT0iMTYwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjN2MzYWVkIj5WQVBPVVI8L3RleHQ+CiAgICA8dGV4dCB4PSIyMDAiIHk9IjE1NiIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiNkYzI2MjYiPlRyaXBsZSBQdDwvdGV4dD4KICAgIDx0ZXh0IHg9IjE3OCIgeT0iNjgiIGZvbnQtc2l6ZT0iOS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjZGMyNjI2Ij7ihpEgUCBtZWx0cyBpY2U8L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-11-20",
+      "num": "11.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$100\\ \\text{g}$ of water is supercooled to $-10^\\circ\\text{C}$. At this point, due to some disturbance mechanised or otherwise, some of it suddenly freezes to ice. What will be the temperature of the resultant mixture and how much mass would freeze? ($S_w = 1\\ \\text{cal g}^{-1}\\ ^\\circ\\text{C}^{-1}$ and $L_f = 80\\ \\text{cal g}^{-1}$.)",
+      "options": [],
+      "answer": "Temperature $= 0^\\circ\\text{C}$; mass of ice formed $= 12.5\\ \\text{g}$.",
+      "answerText": "$0^\\circ\\text{C}$; $12.5\\ \\text{g}$ of ice.",
+      "solution": "Since both water and ice coexist after partial freezing, the final temperature of the mixture is $0^\\circ\\text{C}$.\n\nThe latent heat released by freezing mass $m$ of ice warms all $100\\ \\text{g}$ of supercooled water from $-10^\\circ\\text{C}$ to $0^\\circ\\text{C}$:\n$$m L_f = M S_w \\Delta T \\implies m(80) = 100 \\times 1 \\times [0 - (-10)] = 1000$$\n$$m = \\dfrac{1000}{80} = 12.5\\ \\text{g}$$"
+    },
+    {
+      "id": "ex-11-21",
+      "num": "11.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "One day in the morning, Ramesh filled up $1/3$ bucket of hot water from geyser, to take bath. Remaining $2/3$ was to be filled by cold water (at room temperature) to bring mixture to a comfortable temperature. Suddenly Ramesh had to attend to something which would take some time, say $5\\text{–}10$ minutes, before he could take bath. Now he had two options: (i) fill the remaining bucket completely by cold water and then go, or (ii) first attend to the work and fill the remaining bucket just before taking bath. Which option do you think would have kept water warmer? Explain.",
+      "options": [],
+      "answer": "The first option would have kept water warmer because according to Newton’s law of cooling, the rate of loss of heat is directly proportional to the difference of temperature of the body and the surrounding and in the first case the temperature difference is less, so rate of loss of heat will be less.",
+      "answerText": "The first option would have kept water warmer because according to Newton’s law of cooling, the rate of loss of heat is directly proportional to the difference of temperature of the body and the surrounding and in the first case the temperature difference is less, so rate of loss of heat will be less.",
+      "solution": "**Option (i)** (mixing the cold water before leaving) will keep the water warmer.\n\nBy Newton's law of cooling, the rate of heat loss is proportional to the temperature excess above the surroundings, $(T - T_s)$. Mixing cold water immediately lowers $(T - T_s)$, so the bucket loses much less heat during the $5\\text{–}10$ minute wait than leaving the very hot $1/3$ bucket exposed."
+    },
+    {
+      "id": "ex-11-22",
+      "num": "11.22",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "We would like to prepare a scale whose length does not change with temperature. It is proposed to prepare a unit scale of this type whose length remains, say 10 cm. We can use a bimetallic strip made of brass and iron each of different length whose length (both components) would change in such a way that difference between their lengths remain constant. If αiron = $1.2 \\times 10^{-5}$ / K and αbrass = $1.8 \\times 10^{-5}$ / K , what should we take as length of each strip?",
+      "options": [],
+      "answer": "$l_{\\text{iron}} = 30\\ \\text{cm}$, $l_{\\text{brass}} = 20\\ \\text{cm}$",
+      "answerText": "$l_{\\text{iron}} = 30\\ \\text{cm}$, $l_{\\text{brass}} = 20\\ \\text{cm}$",
+      "solution": "For the difference in lengths $l_i - l_b = 10\\ \\text{cm}$ to remain constant at all temperatures, their thermal expansions must be equal:\n$$l_i \\alpha_i \\Delta T = l_b \\alpha_b \\Delta T \\implies \\dfrac{l_i}{l_b} = \\dfrac{\\alpha_b}{\\alpha_i} = \\dfrac{1.8 \\times 10^{-5}}{1.2 \\times 10^{-5}} = \\dfrac{3}{2}$$\n\nSubstituting $l_i = 1.5\\,l_b$ into $l_i - l_b = 10\\ \\text{cm}$:\n$$0.5\\,l_b = 10 \\implies l_b = 20\\ \\text{cm}, \\qquad l_i = 30\\ \\text{cm}$$"
+    },
+    {
+      "id": "ex-11-23",
+      "num": "11.23",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "We would like to make a vessel whose volume does not change with temperature (take a hint from the problem above). We can use brass and iron ( βvbrass = $6 \\times 10^{-5}$/K and βviron = $3.55 \\times 10^{-5}$/ K) to create a volume of 100 cc. How do you think you can achieve this.",
+      "options": [],
+      "answer": "An iron vessel of internal volume $244.9\\ \\text{cm}^3$ containing a solid brass block of volume $144.9\\ \\text{cm}^3$.",
+      "answerText": "$V_{\\text{iron}} = 244.9\\ \\text{cm}^3$, $V_{\\text{brass}} = 144.9\\ \\text{cm}^3$",
+      "solution": "Place a solid brass piece of volume $V_b$ inside an iron vessel of internal volume $V_i$ so the remaining empty volume is $V_i - V_b = 100\\ \\text{cm}^3$.\n\nFor the empty volume to stay constant with temperature, the volume expansions must match:\n$$V_i \\beta_i = V_b \\beta_b \\implies \\dfrac{V_i}{V_b} = \\dfrac{\\beta_b}{\\beta_i} = \\dfrac{6.0 \\times 10^{-5}}{3.55 \\times 10^{-5}} = 1.6901$$\n\nSolving with $V_i - V_b = 100\\ \\text{cm}^3$:\n$$0.6901\\,V_b = 100 \\implies V_b = 144.9\\ \\text{cm}^3, \\qquad V_i = 244.9\\ \\text{cm}^3$$"
+    },
+    {
+      "id": "ex-11-24",
+      "num": "11.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Calculate the stress developed inside a tooth cavity filled with copper when hot tea at temperature of $57^\\circ\\text{C}$ is drunk. Take body (tooth) temperature to be $37^\\circ\\text{C}$, $\\alpha = 1.7 \\times 10^{-5}\\ ^\\circ\\text{C}^{-1}$, and bulk modulus for copper $= 140 \\times 10^{9}\\ \\text{N m}^{-2}$.",
+      "options": [],
+      "answer": "$1.43 \\times 10^{8}\\ \\text{N m}^{-2}$",
+      "answerText": "$1.43 \\times 10^{8}\\ \\text{N m}^{-2}$",
+      "solution": "Given: $\\Delta T = 57 - 37 = 20^\\circ\\text{C}$, $\\alpha = 1.7 \\times 10^{-5}\\ ^\\circ\\text{C}^{-1} \\implies \\gamma = 3\\alpha = 5.1 \\times 10^{-5}\\ ^\\circ\\text{C}^{-1}$, $B = 140 \\times 10^{9}\\ \\text{N m}^{-2}$.\n\nVolume strain prevented by the rigid tooth cavity: $\\dfrac{\\Delta V}{V} = \\gamma\\Delta T = 3\\alpha\\Delta T$.\nCompressive thermal stress developed:\n$$\\text{Stress} = B\\dfrac{\\Delta V}{V} = (140 \\times 10^{9})(3 \\times 1.7 \\times 10^{-5})(20) = 1.428 \\times 10^{8}\\ \\text{N m}^{-2} \\approx 1.43 \\times 10^{8}\\ \\text{N m}^{-2}$$"
+    },
+    {
+      "id": "ex-11-25",
+      "num": "11.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A rail track made of steel having length $10\\ \\text{m}$ is clamped on a railway line at its two ends (Fig. 11.3). On a summer day due to rise in temperature by $20^\\circ\\text{C}$, it is deformed as shown in figure. Find $x$ (displacement of the centre) if $\\alpha_{\\text{steel}} = 1.2 \\times 10^{-5}\\ ^\\circ\\text{C}^{-1}$.",
+      "options": [],
+      "answer": "$0.11\\ \\text{m}$ (or $11\\ \\text{cm}$)",
+      "answerText": "$0.11\\ \\text{m}$ ($11\\ \\text{cm}$)",
+      "solution": "Given: $L = 10\\ \\text{m}$, $\\Delta T = 20^\\circ\\text{C}$, $\\alpha = 1.2 \\times 10^{-5}\\ ^\\circ\\text{C}^{-1}$.\n\nThe expanded length is $L + \\Delta L$ where $\\Delta L = L\\alpha\\Delta T$. From the right triangle formed by half the buckled rail (hypotenuse $\\dfrac{L + \\Delta L}{2}$, base $\\dfrac{L}{2}$, height $x$):\n$$x^2 = \\left(\\dfrac{L + \\Delta L}{2}\\right)^2 - \\left(\\dfrac{L}{2}\\right)^2 = \\dfrac{2L\\,\\Delta L + (\\Delta L)^2}{4} \\approx \\dfrac{L\\,\\Delta L}{2} = \\dfrac{L^2 \\alpha \\Delta T}{2}$$\n\nTaking the square root:\n$$x \\approx \\dfrac{L}{2}\\sqrt{2\\alpha\\Delta T} = 5\\sqrt{2 \\times 1.2 \\times 10^{-5} \\times 20} = 5\\sqrt{4.8 \\times 10^{-4}} \\approx 0.11\\ \\text{m} = 11\\ \\text{cm}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDExLjM6IFRoZXJtYWwgQnVja2xpbmcgb2YgQ2xhbXBlZCBSYWlsPC90ZXh0PgogIAogICAgPCEtLSBDbGFtcHMgLS0+CiAgICA8cmVjdCB4PSI0MCIgeT0iMTE1IiB3aWR0aD0iMTQiIGhlaWdodD0iNTAiIGZpbGw9IiM5NGEzYjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxyZWN0IHg9IjMyNiIgeT0iMTE1IiB3aWR0aD0iMTQiIGhlaWdodD0iNTAiIGZpbGw9IiM5NGEzYjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDwhLS0gT3JpZ2luYWwgcmFpbCBkYXNoZWQgLS0+CiAgICA8bGluZSB4MT0iNTQiIHkxPSIxNDAiIHgyPSIzMjYiIHkyPSIxNDAiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPgogICAgPHRleHQgeD0iMTkwIiB5PSIxNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPkwgPSAxMCBtPC90ZXh0PgogICAgPCEtLSBCdWNrbGVkIHJhaWwgLS0+CiAgICA8bGluZSB4MT0iNTQiIHkxPSIxNDAiIHgyPSIxOTAiIHkyPSI4NSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuNiIvPgogICAgPGxpbmUgeDE9IjE5MCIgeTE9Ijg1IiB4Mj0iMzI2IiB5Mj0iMTQwIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi42Ii8+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iODUiIHgyPSIxOTAiIHkyPSIxNDAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIxMTYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPng8L3RleHQ+CiAgICA8dGV4dCB4PSIxMTUiIHk9IjEwMiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMjU2M2ViIj4oTCArIM6UTCkvMjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPngg4omIIChMLzIpIOKImigyzrEgzpRUKSDiiYggMTEgY208L3RleHQ+CiAgICAKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDExLjM6IFRoZXJtYWwgQnVja2xpbmcgb2YgQ2xhbXBlZCBSYWlsPC90ZXh0PgogIAogICAgPCEtLSBDbGFtcHMgLS0+CiAgICA8cmVjdCB4PSI0MCIgeT0iMTE1IiB3aWR0aD0iMTQiIGhlaWdodD0iNTAiIGZpbGw9IiM5NGEzYjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxyZWN0IHg9IjMyNiIgeT0iMTE1IiB3aWR0aD0iMTQiIGhlaWdodD0iNTAiIGZpbGw9IiM5NGEzYjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDwhLS0gT3JpZ2luYWwgcmFpbCBkYXNoZWQgLS0+CiAgICA8bGluZSB4MT0iNTQiIHkxPSIxNDAiIHgyPSIzMjYiIHkyPSIxNDAiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPgogICAgPHRleHQgeD0iMTkwIiB5PSIxNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPkwgPSAxMCBtPC90ZXh0PgogICAgPCEtLSBCdWNrbGVkIHJhaWwgLS0+CiAgICA8bGluZSB4MT0iNTQiIHkxPSIxNDAiIHgyPSIxOTAiIHkyPSI4NSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuNiIvPgogICAgPGxpbmUgeDE9IjE5MCIgeTE9Ijg1IiB4Mj0iMzI2IiB5Mj0iMTQwIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi42Ii8+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iODUiIHgyPSIxOTAiIHkyPSIxNDAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIxMTYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPng8L3RleHQ+CiAgICA8dGV4dCB4PSIxMTUiIHk9IjEwMiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMjU2M2ViIj4oTCArIM6UTCkvMjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPngg4omIIChMLzIpIOKImigyzrEgzpRUKSDiiYggMTEgY208L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-11-26",
+      "num": "11.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A thin rod having length L0 at 0°C and coefficient of linear expansion α has its two ends maintained at temperatures θ1 and θ2, respectively. Find its new length.",
+      "options": [],
+      "answer": "$L = L_0\\left[1 + \\alpha\\left(\\dfrac{\\theta_1 + \\theta_2}{2}\\right)\\right]$",
+      "answerText": "$L = L_0\\left[1 + \\alpha\\left(\\dfrac{\\theta_1 + \\theta_2}{2}\\right)\\right]$",
+      "solution": "In steady state, temperature varies linearly along the rod from $\\theta_1$ at $x = 0$ to $\\theta_2$ at $x = L_0$:\n$$\\theta(x) = \\theta_1 + \\dfrac{\\theta_2 - \\theta_1}{L_0}x$$\n\nAn infinitesimal element of length $dx$ at position $x$ expands to $dL = [1 + \\alpha\\theta(x)]\\,dx$. Integrating from $0$ to $L_0$:\n$$L = \\int_0^{L_0} \\left[1 + \\alpha\\theta_1 + \\alpha\\dfrac{\\theta_2 - \\theta_1}{L_0}x\\right]dx = L_0 + \\alpha L_0\\theta_1 + \\alpha\\dfrac{\\theta_2 - \\theta_1}{L_0}\\cdot\\dfrac{L_0^2}{2}$$\n$$L = L_0\\left[1 + \\alpha\\left(\\dfrac{\\theta_1 + \\theta_2}{2}\\right)\\right]$$"
+    },
+    {
+      "id": "ex-11-27",
+      "num": "11.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "According to Stefan's law of radiation, a black body radiates energy $\\sigma T^4$ from its unit surface area every second, where $\\sigma = 5.67 \\times 10^{-8}\\ \\text{W m}^{-2}\\text{ K}^{-4}$. A nuclear weapon may be thought of as a ball of radius $0.5\\ \\text{m}$. When detonated, it reaches a temperature of $10^{6}\\ \\text{K}$ and can be treated as a black body. (a) Estimate the power it radiates. (b) If the surrounding has water at $30^\\circ\\text{C}$, how much water can $10\\%$ of the energy produced evaporate in $1\\ \\text{s}$? ($S_w = 4186\\ \\text{J kg}^{-1}\\text{ K}^{-1}$ and $L_v = 22.6 \\times 10^{5}\\ \\text{J kg}^{-1}$.) (c) If all this energy $U$ is in the form of radiation, corresponding momentum is $p = U/c$. How much momentum per unit time does it impart on unit area at a distance of $1\\ \\text{km}$?",
+      "options": [],
+      "answer": "(a) $1.78 \\times 10^{17}\\ \\text{W}$  (b) $7.0 \\times 10^{9}\\ \\text{kg}$  (c) $47.3\\ \\text{N m}^{-2}$",
+      "answerText": "(a) $1.78 \\times 10^{17}\\ \\text{W}$; (b) $7.0 \\times 10^{9}\\ \\text{kg}$; (c) $47.3\\ \\text{N m}^{-2}$",
+      "solution": "(a) Surface area $A = 4\\pi r^2 = 4\\pi (0.5)^2 = \\pi\\ \\text{m}^2$. Radiated power:\n$$P = \\sigma A T^4 = (5.67 \\times 10^{-8})(\\pi)(10^{6})^4 = 1.78 \\times 10^{17}\\ \\text{W}$$\n\n(b) Energy available in $1\\ \\text{s}$ ($10\\%$ of $P$): $E = 0.10 \\times 1.78 \\times 10^{17} = 1.78 \\times 10^{16}\\ \\text{J}$.\nEnergy required per kg of water to heat from $30^\\circ\\text{C}$ to $100^\\circ\\text{C}$ and evaporate:\n$$q = S_w(100 - 30) + L_v = 4186(70) + 22.6 \\times 10^{5} = 2.93 \\times 10^{5} + 22.6 \\times 10^{5} = 2.553 \\times 10^{6}\\ \\text{J kg}^{-1}$$\n$$m = \\dfrac{E}{q} = \\dfrac{1.78 \\times 10^{16}}{2.553 \\times 10^{6}} \\approx 7.0 \\times 10^{9}\\ \\text{kg}$$\n\n(c) Momentum per unit time per unit area (radiation pressure) at distance $R = 1\\ \\text{km} = 10^{3}\\ \\text{m}$:\n$$p_{\\text{rad}} = \\dfrac{P}{4\\pi R^2 c} = \\dfrac{1.78 \\times 10^{17}}{4\\pi (10^{3})^2 (3 \\times 10^{8})} \\approx 47.3\\ \\text{N m}^{-2}$$"
+    }
+  ]
+}

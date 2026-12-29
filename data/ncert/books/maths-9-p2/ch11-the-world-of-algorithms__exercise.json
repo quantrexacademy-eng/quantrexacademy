@@ -1,0 +1,131 @@
+{
+  "bookId": "maths-9-p2",
+  "chapterId": "ch11-the-world-of-algorithms",
+  "chapterTitle": "The World of Algorithms",
+  "section": "exercise",
+  "count": 10,
+  "questions": [
+    {
+      "id": "ex-11-1",
+      "num": "11.1.1",
+      "tag": "Exercise 11.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Add two 4-digit numbers using the steps we have written down. Make sure you follow the steps precisely; do not perform any action that is not explicitly mentioned. Are you able to obtain the correct result?",
+      "options": [],
+      "answer": "Follow the column-addition algorithm strictly from rightmost (ones) column to leftmost (thousands) column, writing the unit digit of each column sum and carrying the tens digit left.",
+      "answerText": "Follow the column-addition algorithm strictly from rightmost (ones) column to leftmost (thousands) column, writing the unit digit of each column sum and carrying the tens digit left.",
+      "solution": "Example: $3748 + 2586$:\n- Ones: $8 + 6 = 14$ → write $4$, carry $1$\n- Tens: $4 + 8 + 1 = 13$ → write $3$, carry $1$\n- Hundreds: $7 + 5 + 1 = 13$ → write $3$, carry $1$\n- Thousands: $3 + 2 + 1 = 6$ → write $6$\nResult: **$6334$**."
+    },
+    {
+      "id": "ex-11-2",
+      "num": "11.1.2",
+      "tag": "Exercise 11.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What happens if you add a 5-digit number to a 3-digit number. Do our steps handle this situation correctly?",
+      "options": [],
+      "answer": "Yes, provided the two numbers are right-aligned (ones under ones) and missing leading digits of the 3-digit number are treated as 0.",
+      "answerText": "Yes, provided the two numbers are right-aligned (ones under ones) and missing leading digits of the 3-digit number are treated as 0.",
+      "solution": "When adding e.g. $45218 + 394$, pad $394$ with leading zeros as $00394$ so place values match (ones, tens, hundreds, thousands, ten-thousands); then the exact same column-addition steps produce $45612$."
+    },
+    {
+      "id": "ex-11-3",
+      "num": "11.1.3",
+      "tag": "Exercise 11.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why is it important to align the columns from right to left?",
+      "options": [],
+      "answer": "Right-to-left alignment ensures digits of the same place value (ones, tens, hundreds) are added together and carries flow naturally from smaller place values to the next larger place value.",
+      "answerText": "Right-to-left alignment ensures digits of the same place value (ones, tens, hundreds) are added together and carries flow naturally from smaller place values to the next larger place value.",
+      "solution": "Adding from left to right fails when a later column generates a carry that would force us to go back and change already-written digits. Right-to-left alignment guarantees every column's carry is already known before moving left."
+    },
+    {
+      "id": "ex-11-4",
+      "num": "11.1.4",
+      "tag": "Exercise 11.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In Step 3, why cannot the value of carry be more than 1?",
+      "options": [],
+      "answer": "Because $9+9+1=19$, so the carry is at most 1.",
+      "answerText": "Because $9+9+1=19$, so the carry is at most 1.",
+      "solution": "In one column we add two digits and a carry from the previous column.\n\nEach digit is at most 9, and the previous carry is at most 1.\n\n$$9 + 9 + 1 = 19$$\n\nSo the new carry is at most 1. It cannot be more than 1."
+    },
+    {
+      "id": "ex-11-5",
+      "num": "11.1.5",
+      "tag": "Exercise 11.1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "What happens if we do not include the fifth step in the algorithm above? Give examples where the algorithm will work correctly and where it will fail to work. There is also an important assumption in this algorithm, namely, that we know how to add single digit numbers without counting them out. Typically, any algorithm is built using such basic steps that we assume we can perform directly. The main advantage of this algorithm is that it is much faster than counting explicitly. For instance, if we move from adding 3-digit numbers to adding 4-digit numbers, we have 10 times as many dots to draw and count. On the other hand, if we add the digits right to left, as in the algorithm above, we only have to add 1 more column. Likewise, 5-digit numbers would generate 100 times as many dots as 3-digit numbers, but only 2 more columns to be added. The World of Algorithms In concrete terms, suppose we can count one dot per second. To count the dots in 33 + 27 would take a minute, to count 334 + 272 would take about ten minutes, while 3347 + 2729 would take over one hour and forty minutes. On the other hand, suppose we work slowly and carefully and take 15 seconds to add two single digit numbers with a carry. Adding 33 + 27 would take about half a minute, while 334 + 272 would take about 45 seconds, while 3347 + 2729 would take about one minute. Whenever we provide an algorithm, we also have to justify why it works. Combining the dots and counting the sum is how addition is defined. Why does adding individual digits from right to left result in the sum of the two numbers? The key idea is that we are grouping each number into units, tens, hundreds, … and adding each group separately. Whenever a smaller group, say units, generates a large group of ten, we carry over the newly formed ten to the tens group. Think and Reflect\n1. See if you can complete the argument about grouping by units, tens, hundreds, … to justify why the addition algorithm works.\n2. How would you modify the algorithm to add two decimal fractions? In the rest of this chapter, we will explore the idea of an algorithm in more detail and in some other contexts.",
+      "options": [],
+      "answer": "Without writing down the final carry (step 5), the algorithm works whenever the leftmost column produces no carry (e.g., $231 + 145 = 376$), and fails whenever it produces a carry (e.g., $650 + 520$ would wrongly give $170$ instead of $1170$).",
+      "answerText": "Without writing down the final carry (step 5), the algorithm works whenever the leftmost column produces no carry (e.g., $231 + 145 = 376$), and fails whenever it produces a carry (e.g., $650 + 520$ would wrongly give $170$ instead of $1170$).",
+      "solution": "The final step writes any remaining carry as a new leftmost digit.\n- **Works without it:** $234 + 312 = 546$ (final carry $= 0$).\n- **Fails without it:** $780 + 450 = 1230$ (drops the leading $1$, giving wrong answer $230$)."
+    },
+    {
+      "id": "ex-11-6",
+      "num": "11.2.1",
+      "tag": "Exercise 11.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose List 1 and List 2 are two lists of numbers in increasing order.\n(i) Write an algorithm to find elements in List 1 that are not present in List 2.\n(ii) Write an algorithm to find elements in List 2 that are not present in List 1.",
+      "options": [],
+      "answer": "Compare the ordered lists from left to right and record the unmatched elements.",
+      "answerText": "Compare the ordered lists from left to right and record the unmatched elements.",
+      "solution": "(i) Elements in List 1 that are not in List 2:\nStart at the first element of each list.\nIf the List 1 element is smaller, it is not in List 2. Record it and move to the next element of List 1.\nIf the List 2 element is smaller, move to the next element of List 2.\nIf they are equal, move forward in both lists.\nWhen List 2 ends, record every remaining element of List 1.\n\n(ii) Do the same with the two lists exchanged."
+    },
+    {
+      "id": "ex-11-7",
+      "num": "11.2.2",
+      "tag": "Exercise 11.2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Describe an algorithm to compute the least common multiple (lcm) of two numbers. *3. Divisors occur in pairs. For instance, the divisors of 18 are (1, 18), (2, 9) and (3, 6).\n(i) If we write out divisors in pairs, how many numbers do we have to examine between 1 and n to find all the divisors of n?\n(ii) If we list out the divisors in pairs, will our gcd algorithm still work in the manner we have described?\n11.3.1 Improving the Algorithm Compute both lists of divisors together In the algorithm above, we first check all numbers between 1 and m to find the divisors of m. Then we start again with 1 and check all numbers between 1 and n to find the divisors of n. This means we have to scan m + n possible divisors. We can combine these two scans into one. Let max(m, n) be the maximum of m and n. We run through each j from 1 to max(m, n).\n• If j divides m we add j to the list of divisors of m.\n• If j divides n we add j to the list of divisors of n. This reduces the number of possible divisors to be checked from m + n to max(m, n). Directly compute the list of common divisors If we combine the scans, we can directly compute the list of common divisors, instead of first computing the divisors of each number and then combining the lists.\n• For each number j from 1 to max(m, n), if j divides both m and n, add j to the list of common divisors. In fact, a common divisor cannot be larger than the smaller of the two numbers, so we can check for common divisors up to the minimum of m and n rather than the maximum.\n• For each number j from 1 to min(m, n), if j divides both m and n, add j to the list of common divisors. Do away with lists Do we need to maintain the list of all common divisors? Each time we find a larger common divisor, the ones that we have found earlier are useless! The World of Algorithms Let us keep track of a quantity called most-recent-common-divisor. We know that 1 is always a common divisor, so we can start with most-recent-common-divisor set to 1. We then scan all numbers from 2 to min(m, n).\n• For each k from 2 to min(m, n), if k divides both m and n, update most-recent-common-divisor to k. Example: Let m = 6, n = 12. – min(6, 12) = 6 – Initially set most-recent-common-divisor to 1 – k = 2 divides both 6 and 12. Update: most-recent-common-divisor to 2. – k = 3 divides both 6 and 12. Update: most-recent-common-divisor to 3. – k = 4 doesnot divide 6. most-recent-common-divisor remains 3. – k = 5 doesnot divide 6. most-recent-common-divisor remains 3. – k = 6 divides both 6 and 12. Update: most-recent-common-divisor to 6. Scan complete. gcd(6, 12) = 6 At the end of this scan, most-recent-common-divisor directly gives us the gcd.",
+      "options": [],
+      "answer": "Compute $\\gcd(a, b)$ using Euclid's algorithm, then return $\\text{lcm}(a, b) = \\frac{a \\times b}{\\gcd(a, b)}$.",
+      "answerText": "Compute $\\gcd(a, b)$ using Euclid's algorithm, then return $\\text{lcm}(a, b) = \\frac{a \\times b}{\\gcd(a, b)}$.",
+      "solution": "**Algorithm for $\\text{lcm}(a, b)$:**\n1. Find $g = \\gcd(a, b)$ using Euclid's algorithm.\n2. Compute $L = (a \\div g) \\times b$.\n3. Output $L$.\n*(Alternative: scan multiples of $\\max(a, b)$ until finding the first one divisible by $\\min(a, b)$.)*"
+    },
+    {
+      "id": "ex-11-8",
+      "num": "11.3.1",
+      "tag": "Exercise 11.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "How would our original algorithm change if we computed the divisors of n by examining the numbers from 1 to n in reverse order, from n down to 1?",
+      "options": [],
+      "answer": "The same divisors are found, but in reverse order.",
+      "answerText": "The same divisors are found, but in reverse order.",
+      "solution": "The divisors would be found in decreasing order, from $n$ down to 1, instead of from 1 up to $n$.\n\nThe set of divisors stays the same. Only the order of listing changes.\n\nIf the algorithm stops at the first divisor, it would now find the largest divisor first, which is $n$ itself."
+    },
+    {
+      "id": "ex-11-9",
+      "num": "11.3.2",
+      "tag": "Exercise 11.3",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "What about the last algorithm described above? What happens when we look at common divisors starting from min(m, n) and work backwards to 1?\n11.3.2 Analysing these Algorithms We started with a very basic algorithm. Since this was derived directly from the definition of gcd, it is easy to justify that the result it computes is actually the gcd. Each successive refinement that we have proposed improves the efficiency but does not substantially change what is being computed. Hence, we can argue that all of the algorithms we have seen so far compute the correct value. How efficient are these algorithms? Even in the final version, where we eliminated lists, we had to examine all numbers from 1 to min(m, n). This is similar to what we saw when adding numbers by counting. If the smaller number goes from 3 digits to 4 digits, we have to scan 10 times as many values to find the common divisors. If we go from 3 digits to 5 digits, the work grows by a factor of 100. As we did for adding, can we find an algorithm for gcd where the effort is proportional to the number of digits in the number, rather than the value of the number?\n11.3.3 Euclid’s Subtraction Algorithm An elegant solution to achieve this was written down by Euclid, in his book Elements. Historians believe that other Greek mathematicians knew of this algorithm before Euclid, but he was the first to put it down in writing. Reducing a problem to a simpler one The original version of Euclid’s algorithm makes use of the following observation. Let us assume that m ≥ n. Then, gcd(m, n) is the same as gcd(n, m – n). Why is this the case?\n• Let d be a common divisor of m and n. Then we can write m as ad and n as bd, where a and b are natural numbers. This means that m – n = ad – bd = (a – b)d, so d is also a divisor of m – n.\n• On the other hand, if d divides both n and m – n, then n = xd and m – n = yd for some natural numbers x and y. This means that n + (m – n) = m = xd + yd = (x + y)d, so d also divides m. This is shown visually below. If we can ‘tile’ m and n using blocks of size d, we can also tile m – n by blocks of the same size. In fact, Euclid used a similar pictorial proof to justify his algorithm. m................. d d d d d...... n d d d...... d d d d m–n\nFig. 11.1: Justification for Euclid’s gcd algorithm This observation tells us that any common divisor of m and n is also a common divisor of n and m – n, and the converse is also true. Hence the set of common divisors are the same in both cases, which means that gcd(m, n) = gcd(n, m – n). Euclid’s algorithm reduces the problem of finding gcd(m, n) to that of finding gcd(n, m – n). The second problem involves smaller numbers, so it should be a simpler problem to solve. The World of Algorithms How do we solve it? We apply the same strategy: reduce it to gcd(x, y) where x = min(n, m – n) and y is the difference between n and m – n. When do we stop? Suppose we compute the gcd of a number with itself, say gcd(23, 23). The answer should clearly be 23. When we reduce this we get gcd(23, 0). In other words, if we reach gcd(m, 0), the answer is m. Euclid’s algorithm for gcd(m,n)\n1. If m < n, reverse the numbers and compute gcd(n,m)\n2. If n = 0, report the answer as m",
+      "options": [],
+      "answer": "Starting from $\\min(m, n)$ and counting down to $1$, the very first number that divides both $m$ and $n$ is guaranteed to be $\\gcd(m, n)$ — allowing early exit, though worst-case still takes $\\min(m, n)$ steps (e.g., when coprime).",
+      "answerText": "Starting from $\\min(m, n)$ and counting down to $1$, the very first number that divides both $m$ and $n$ is guaranteed to be $\\gcd(m, n)$ — allowing early exit, though worst-case still takes $\\min(m, n)$ steps (e.g., when coprime).",
+      "solution": "Checking $d = \\min(m, n), \\min(m, n) - 1, \\dots, 1$ finds the largest common divisor immediately on the first hit and stops. It is faster than scanning $1$ to $\\min(m, n)$ when $\\gcd$ is large, but still slow for large coprime numbers compared to Euclid's algorithm.",
+      "figure": "data/ncert/figures/maths-9-p2/fig-11-1.png",
+      "figureCaption": "Fig. 11.1"
+    },
+    {
+      "id": "ex-11-10",
+      "num": "11.3.3",
+      "tag": "Exercise 11.3",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Otherwise, reduce the problem to compute gcd(n,m-n) Let us apply this algorithm to gcd(375, 825), the problem that we saw before.\n• Since 375 < 825, Step 1 asks us to reverse the numbers and compute gcd(825, 375).\n• Since 825 – 375 = 450, Step 3 asks us to reduce the problem to computing gcd(375, 450).\n• \u0007Since 375 < 450, Step 1 asks us to reverse the numbers and compute gcd(450, 375).\n• Step 3 asks us to reduce the problem to computing gcd(375, 75).\n• Step 3 asks us to reduce the problem to computing gcd(75, 300).\n• \u0007Since 75 < 300, Step 1 asks us to reverse the numbers and compute gcd(300, 75).\n• Step 3 asks us to reduce the problem to computing gcd(75, 225).\n• \u0007Since 75 < 225, Step 1 asks us to reverse the numbers and compute gcd(225, 75).\n• Step 3 asks us to reduce the problem to computing gcd(75, 150).\n• \u0007Since 75 < 150, Step 1 asks us to reverse the numbers and compute gcd(150, 75).\n• Step 3 asks us to reduce the problem to computing gcd(75, 75).\n• Step 3 asks us to reduce the problem to computing gcd(75, 0).\n• Since n = 0, Step 2 tells us the answer is 75. In the example above, we reduced the problem 7 times before finding the answer. Are we close to our original goal of finding an algorithm where the effort is proportional to the number of digits? Unfortunately, no. Consider gcd(99, 2). This will reduce successively to gcd(97, 2), gcd(95, 2), gcd(93, 2), …, gcd(5, 2), gcd(3, 2), gcd(2, 1), gcd(1, 1), and gcd(1, 0) eventually giving us the answer 1. In general, if we start with an odd number 2k + 1, gcd(2k + 1, 2) will require about k reductions before we get the answer 1. This means the number of steps is proportional to the value we start with, rather than the number of digits used to write down the value.\n11.3.4 Āryabhaṭa’s Division Algorithm In Indian treatises like Āryabhaṭa’s Āryabhaṭīya (499 CE), we see the “long division” method for finding GCD using Indian place value numerals. It makes an efficient use of repeated “division by remainder” in place of repeated subtraction. For example, when one starts with 99 and subtracts 2 repeatedly, what remains, once one cannot subtract 2 anymore, is the remainder when 99 is divided by 2. Hence, to improve the performance of Euclid’s algorithm, we can change the reduction step: instead of reducing gcd(m, n) to gcd(n, m – n), we reduce it to gcd(n, m mod n), where m mod n stands for the remainder when m is divided by n. For example, 17 mod 5 is 2 and 33 mod 7 is 5. We saw earlier that a divisor d ‘tiles’ both m and n if and only if it ‘tiles’ both n and m – n. In a similar way, we can argue that d ‘tiles’ m and n if and only if it tiles m and m mod n. This justifies reducing gcd(m, n) to gcd(n, m mod n). Here is the modified algorithm. Notice that the only change is in the third statement. The stopping condition is the same as before.\n1. If m < n, reverse the numbers and compute gcd(n,m)\n2. If n = 0, report the answer as m\n3. Otherwise, reduce the problem to computing gcd(n, m mod n) Consider the earlier example gcd(99, 2) that took a long time to converge. Here is what happens when we execute the improved algorithm.\n• Step 3 asks us to reduce the problem to computing gcd(2, 1).\n• Step 3 asks us to reduce the problem to computing gcd(1, 0).\n• Since n = 0, Step 2 tells us the answer is 1. In other words, we needed only two reduction steps to get to the final answer. Check that this would happen for any similar problem of the form gcd(2k + 1, 2). The World of Algorithms The above modified algorithm can be carried out concisely using the “long division” method given by Indians at least from the time of Āryabhaṭa. We illustrate the method through the following examples—\n1. gcd(99, 2) 2)99(49 gcd(2, 1) 1)2(2 gcd 375)825(2 75)375(5 gcd(375, 75) gcd\n2. gcd(825, 375) Here is another example—\n3. gcd(60, 16) gcd(16, 12) gcd(12, 4) 16)60(3 12)16(1 4)12(3 gcd In fact, it can be shown that the number of reductions needed in Āryabhaṭa’s division algorithm is now proportional to the number of digits in m and n. Unfortunately, the justification for this fact is too involved to present here, but you will learn about it in future grades. A Pinch of History The influential Persian mathematician Al-Khwārizmī (780–850 CE), a scholar at the “House of Wisdom” in Baghdad, developed a great liking for Indian mathematics. He learnt Sanskrit, and around 820 CE wrote a detailed treatise expounding the Indian place value number system and the Indian procedures for the four fundamental operations — addition, subtraction, multiplication, and division. His original is lost, but its 12th-century Latin translation, Liber Algorismi de numero Indorum (“The Book of Al-Khwārizmī on Indian Numerals”), survives and played a major role in spreading Indian arithmetic through medieval Europe. Al-Khwārizmī’s name became so closely tied to these methods that the word algorismus — from Algoritmi, the Latin form of his name — came to mean any Indian method for numerical computation; it later contracted to algorism and then algorithm. Etymologically, then, “algorithm” originally denoted an Indian method of arithmetic, before it broadened to mean any well-defined, step-by-step systematic procedure for solving a class of problems. End-of-Chapter Exercises\n1. Compute the following using the improved version of Euclid’s algorithm.\n(i) gcd(375, 825)\n(ii) gcd(51000, 81000)\n(iii) gcd(1789287, 237656)\n(iv) gcd(2587392, 157656)\n2. Assume that m ≥ n. Verify that d divides m and n if and only if d divides both n and m mod n.\n3. Write an algorithm prime(n) to check if n is prime. \u0007(Hint: A prime number p has exactly two distinct factors, 1 and p. Can you make use of divisors(n) to write out prime(n)?) *4. Write an algorithm primedivisors(n) to compute the list of divisors of n that are prime numbers. \u0007(Hint: Compute divisors(n) and then filter out the primes in this list.) *5. We can also find the gcd of two numbers by computing prime factorisation of both the numbers. Try to write an algorithm to compute the prime factorisation of a number.\n(i) The prime factorisation of 180 is 2 × 3 × 5. How would you represent this?\n(ii) How would you compare the prime factorisations of two numbers? Chapter Summary\n• An algorithm is a systematic procedure to solve a problem.\n• Algorithms consist of basic steps that we know how to execute.\n• We may execute the same step a number of times; for instance, for each j in 1, 2,..., n, check if j is a divisor of n.\n• A step in an algorithm may be conditional; for instance, add j to the list of divisors of n only if j divides n.\n• When we describe an algorithm to solve a problem, we need to justify that it is correct.\n• We can also analyse how many steps an algorithm takes, in terms of the size of its input, and decide how efficient it is.",
+      "options": [],
+      "answer": "$\\gcd(375, 825) = 75$",
+      "answerText": "$\\gcd(375, 825) = 75$",
+      "solution": "Apply repeated subtraction $\\gcd(m, n) = \\gcd(n, m - n)$:\n- $\\gcd(825, 375) = \\gcd(450, 375)$\n- $= \\gcd(375, 75)$\n- $= \\gcd(300, 75) = \\gcd(225, 75) = \\gcd(150, 75) = \\gcd(75, 75) = 75$"
+    }
+  ]
+}

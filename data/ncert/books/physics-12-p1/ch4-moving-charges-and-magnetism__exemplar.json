@@ -1,0 +1,565 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch4-moving-charges-and-magnetism",
+  "chapterTitle": "Moving Charges and Magnetism",
+  "section": "exemplar",
+  "count": 28,
+  "questions": [
+    {
+      "id": "ex-4-1",
+      "num": "4.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two charged particles traverse identical helical paths in a completely opposite sense in a uniform magnetic field B = B0 $\\hat{k}$ .",
+      "options": [
+        {
+          "key": "a",
+          "text": "They have equal $z$-components of momenta"
+        },
+        {
+          "key": "b",
+          "text": "They must have equal charges"
+        },
+        {
+          "key": "c",
+          "text": "They necessarily represent a particle-antiparticle pair"
+        },
+        {
+          "key": "d",
+          "text": "The charge-to-mass ratios satisfy $\\left(\\dfrac{e}{m}\\right)_1 + \\left(\\dfrac{e}{m}\\right)_2 = 0$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Identical helical paths in completely opposite senses in the same magnetic field $\\vec{B} = B_0\\hat{k}$ require equal and opposite cyclotron frequencies ($\\omega_1 = -\\omega_2$), which means $(q/m)_1 = -(q/m)_2$, i.e., $(q/m)_1 + (q/m)_2 = 0$.\n\n**Correct Answer:** (d)"
+    },
+    {
+      "id": "ex-4-2",
+      "num": "4.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Biot-Savart law indicates that the moving electrons (velocity v) produce a magnetic field B such that",
+      "options": [
+        {
+          "key": "a",
+          "text": "B ⊥ v"
+        },
+        {
+          "key": "b",
+          "text": "B ||v"
+        },
+        {
+          "key": "c",
+          "text": "it obeys inverse cube law"
+        },
+        {
+          "key": "d",
+          "text": "it is along the line joining the electron and point of observation."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "By Biot-Savart law for a moving charge, $\\vec{B} = \\dfrac{\\mu_0}{4\\pi}\\dfrac{q(\\vec{v} \\times \\vec{r})}{r^3}$, so $\\vec{B}$ is always perpendicular to $\\vec{v}$ (and to $\\vec{r}$).\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-4-3",
+      "num": "4.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A current carrying circular loop of radius R is placed in the x-y plane with centre at the origin. Half of the loop with x > 0 is now bent so that it now lies in the y-z plane.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The magnitude of magnetic moment now diminishes"
+        },
+        {
+          "key": "b",
+          "text": "The magnetic moment does not change"
+        },
+        {
+          "key": "c",
+          "text": "The magnitude of B at (0.0.z), z >>R increases"
+        },
+        {
+          "key": "d",
+          "text": "The magnitude of B at (0.0.z), z >>R is unchanged"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Initially the magnetic moment is $\\vec{m}_0 = I(\\pi R^2)\\hat{k}$. After bending the $x > 0$ semicircle into the $yz$-plane, the two semicircular halves have perpendicular magnetic moments $\\vec{m}_1 = \\tfrac{1}{2}I\\pi R^2\\hat{k}$ and $\\vec{m}_2 = \\tfrac{1}{2}I\\pi R^2\\hat{i}$.\n\nThe new magnitude is $m = \\sqrt{m_1^2 + m_2^2} = \\dfrac{m_0}{\\sqrt{2}} < m_0$, so the magnetic moment **diminishes**.\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-4-4",
+      "num": "4.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An electron is projected with uniform velocity along the axis of a current carrying long solenoid. Which of the following is true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The electron will be accelerated along the axis"
+        },
+        {
+          "key": "b",
+          "text": "The electron path will be circular about the axis"
+        },
+        {
+          "key": "c",
+          "text": "The electron will experience a force at 45° to the axis and hence execute a helical path"
+        },
+        {
+          "key": "d",
+          "text": "The electron will continue to move with uniform velocity along the axis of the solenoid"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Inside a long solenoid, $\\vec{B}$ is uniform and directed along the axis. Since the electron moves along the axis ($\\theta = 0^\\circ$ or $180^\\circ$), $\\vec{F} = -e(\\vec{v} \\times \\vec{B}) = \\vec{0}$, so it continues with **uniform velocity along the axis**.\n\n**Correct Answer:** (d)"
+    },
+    {
+      "id": "ex-4-5",
+      "num": "4.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a cyclotron, a charged particle",
+      "options": [
+        {
+          "key": "a",
+          "text": "undergoes acceleration all the time"
+        },
+        {
+          "key": "b",
+          "text": "speeds up between the dees because of the magnetic field"
+        },
+        {
+          "key": "c",
+          "text": "speeds up in a dee"
+        },
+        {
+          "key": "d",
+          "text": "slows down within a dee and speeds up between dees"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "In a cyclotron, the charged particle is accelerated linearly by the electric field in the gap between the dees, and undergoes centripetal acceleration ($v^2/r$) due to the magnetic field inside each dee—so it **undergoes acceleration all the time**.\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-4-6",
+      "num": "4.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A circular current loop of magnetic moment M is in an arbitrary orientation in an external magnetic field B. The work done to rotate the loop by 30° about an axis perpendicular to its plane is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$MB$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\sqrt{3}}{2}MB$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{MB}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "zero"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Rotating a circular loop about an axis perpendicular to its plane (its own symmetry axis) does not change the direction of its magnetic moment $\\vec{M}$ relative to $\\vec{B}$. Since $U = -\\vec{M}\\cdot\\vec{B}$ is unchanged, the work done is **zero**.\n\n**Correct Answer:** (d)"
+    },
+    {
+      "id": "ex-4-7",
+      "num": "4.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The gyro-magnetic ratio of an electron in an H-atom, according to Bohr model, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "independent of which orbit it is in"
+        },
+        {
+          "key": "b",
+          "text": "negative"
+        },
+        {
+          "key": "c",
+          "text": "positive"
+        },
+        {
+          "key": "d",
+          "text": "increases with the quantum number n."
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(a), (b)",
+      "solution": "For an electron of charge $-e$ and mass $m_e$ in any Bohr orbit, the gyromagnetic ratio is $\\dfrac{\\mu_l}{L} = -\\dfrac{e}{2 m_e}$, which is **negative** and independent of the orbit number $n$.\n\n**Correct Answer:** (a), (b)"
+    },
+    {
+      "id": "ex-4-8",
+      "num": "4.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider a wire carrying a steady current, I placed in a uniform magnetic field B perpendicular to its length. Consider the charges inside the wire. It is known that magnetic forces do no work. This implies that,",
+      "options": [
+        {
+          "key": "a",
+          "text": "motion of charges inside the conductor is unaffected by B since they do not absorb energy"
+        },
+        {
+          "key": "b",
+          "text": "some charges inside the wire move to the surface as a result of B"
+        },
+        {
+          "key": "c",
+          "text": "if the wire moves under the influence of B, no work is done by the force"
+        },
+        {
+          "key": "d",
+          "text": "if the wire moves under the influence of B, no work is done by the magnetic force on the ions, assumed fixed within the wire"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "- The magnetic Lorentz force deflects drifting electrons sideways until surface charges build up on opposite sides of the wire (Hall effect) — **(b)** is true.\n- When the wire moves under the magnetic force, the work is done by the Hall electric field on the lattice ions (supplied by the battery maintaining the current), while the magnetic force itself does zero work — **(d)** is true.\n\n**Correct Answer:** (b), (d)"
+    },
+    {
+      "id": "ex-4-9",
+      "num": "4.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Two identical current carrying coaxial loops, carry current I in an opposite sense. A simple amperian loop passes through both of them once. Calling the loop as C,",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\oint_C \\vec{B}\\cdot d\\vec{l} = \\pm 2\\mu_0 I$"
+        },
+        {
+          "key": "b",
+          "text": "the value of $\\oint_C \\vec{B}\\cdot d\\vec{l}$ is independent of the sense of $C$"
+        },
+        {
+          "key": "c",
+          "text": "there may be a point on $C$ where $\\vec{B}$ and $d\\vec{l}$ are perpendicular"
+        },
+        {
+          "key": "d",
+          "text": "$\\vec{B}$ vanishes everywhere on $C$"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "Since the Amperian loop $C$ encloses equal and opposite currents ($+I$ and $-I$), $I_{\\text{enc}} = 0$, so $\\oint_C \\vec{B}\\cdot d\\vec{l} = 0$, which is independent of the sense of $C$ — **(b)** is true. Also $\\vec{B}$ is not identically zero on $C$, so for the integral to vanish there must be points where $\\vec{B}\\cdot d\\vec{l}$ changes sign and passes through zero ($\\vec{B} \\perp d\\vec{l}$) — **(c)** is true.\n\n**Correct Answer:** (b), (c)"
+    },
+    {
+      "id": "ex-4-10",
+      "num": "4.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A cubical region of space is filled with some uniform electric and magnetic fields. An electron enters the cube across one of its faces with velocity v and a positron enters via opposite face with velocity - v. At this instant,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the electric forces on both the particles cause identical accelerations"
+        },
+        {
+          "key": "b",
+          "text": "the magnetic forces on both the particles cause equal accelerations"
+        },
+        {
+          "key": "c",
+          "text": "both particles gain or loose energy at the same rate"
+        },
+        {
+          "key": "d",
+          "text": "the motion of the centre of mass (CM) is determined by B alone"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "answerText": "(b), (c), (d)",
+      "solution": "Electron ($q = -e$, velocity $\\vec{v}$) and positron ($q = +e$, velocity $-\\vec{v}$) have equal mass $m$:\n- Electric forces are $-e\\vec{E}$ and $+e\\vec{E}$ (opposite, summing to zero), so (a) is false.\n- Magnetic forces are $(-e)(\\vec{v} \\times \\vec{B})$ and $(+e)((-\\vec{v}) \\times \\vec{B}) = -e(\\vec{v} \\times \\vec{B})$ — **equal**, giving equal accelerations (**b** is true).\n- Power from electric field: $P_{e^-} = (-e\\vec{E})\\cdot\\vec{v}$ and $P_{e^+} = (+e\\vec{E})\\cdot(-\\vec{v}) = -e\\vec{E}\\cdot\\vec{v}$ — **same rate** (**c** is true).\n- Total force on the pair is $\\vec{F}_{\\text{net}} = -2e(\\vec{v} \\times \\vec{B})$ (electric forces cancel), so CM motion is determined by $\\vec{B}$ alone (**d** is true).\n\n**Correct Answer:** (b), (c), (d)"
+    },
+    {
+      "id": "ex-4-11",
+      "num": "4.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A charged particle would continue to move with a constant velocity in a region wherein,",
+      "options": [
+        {
+          "key": "a",
+          "text": "E = 0, B ≠ 0"
+        },
+        {
+          "key": "b",
+          "text": "E ≠ 0, B ≠ 0"
+        },
+        {
+          "key": "c",
+          "text": "E ≠ 0, B = 0"
+        },
+        {
+          "key": "d",
+          "text": "E = 0, B = 0."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "answerText": "(a), (b), (d)",
+      "solution": "Net Lorentz force $\\vec{F} = q(\\vec{E} + \\vec{v} \\times \\vec{B}) = \\vec{0}$ is possible when:\n- (a) $\\vec{E} = \\vec{0}, \\vec{B} \\ne \\vec{0}$ (if $\\vec{v} \\parallel \\vec{B}$),\n- (b) $\\vec{E} \\ne \\vec{0}, \\vec{B} \\ne \\vec{0}$ (velocity selector $\\vec{E} = -\\vec{v} \\times \\vec{B}$),\n- (d) $\\vec{E} = \\vec{0}, \\vec{B} = \\vec{0}$.\nOnly (c) ($\\vec{E} \\ne \\vec{0}, \\vec{B} = \\vec{0}$) always gives nonzero force $q\\vec{E}$.\n\n**Correct Answer:** (a), (b), (d)"
+    },
+    {
+      "id": "ex-4-12",
+      "num": "4.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Verify that the cyclotron frequency ω = eB/m has the correct dimensions of [T]–1.",
+      "options": [],
+      "answer": "$[eB/m] = [T^{-1}]$",
+      "answerText": "$[eB/m] = [T^{-1}]$",
+      "solution": "From $F = e v B$, we have $[B] = \\dfrac{[F]}{[e][v]} = \\dfrac{[M L T^{-2}]}{[e][L T^{-1}]} = \\dfrac{[M T^{-1}]}{[e]}$.\n\nTherefore,\n$$\\left[\\dfrac{e B}{m}\\right] = \\dfrac{[e] \\cdot ([M T^{-1}]/[e])}{[M]} = [T^{-1}],$$\nwhich is the exact dimension of angular frequency $\\omega$."
+    },
+    {
+      "id": "ex-4-13",
+      "num": "4.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that a force that does no work must be a velocity dependent force.",
+      "options": [],
+      "answer": "$dW = \\vec{F}\\cdot\\vec{v}\\,dt = 0 \\implies \\vec{F} \\perp \\vec{v}$ at all times, so $\\vec{F}$ must change direction with $\\vec{v}$ and hence depends on velocity.",
+      "answerText": "$\\vec{F}\\cdot\\vec{v} = 0$ for all $\\vec{v}$ implies $\\vec{F}$ must always stay perpendicular to $\\vec{v}$, so $\\vec{F}$ is velocity-dependent.",
+      "solution": "For a force doing zero work along any displacement $d\\vec{l} = \\vec{v}\\,dt$:\n$$dW = \\vec{F}\\cdot d\\vec{l} = (\\vec{F}\\cdot\\vec{v})\\,dt = 0 \\implies \\vec{F}\\cdot\\vec{v} = 0.$$\nThus $\\vec{F}$ must always remain perpendicular to $\\vec{v}$ regardless of the direction of $\\vec{v}$. Whenever the direction of $\\vec{v}$ changes, the direction of $\\vec{F}$ must adjust accordingly—proving that $\\vec{F}$ must be **velocity-dependent** (such as $\\vec{F} = q\\vec{v} \\times \\vec{B}$)."
+    },
+    {
+      "id": "ex-4-14",
+      "num": "4.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The magnetic force depends on v which depends on the inertial frame of reference. Does then the magnetic force differ from inertial frame to frame? Is it reasonable that the net acceleration has a different value in different frames of reference?",
+      "options": [],
+      "answer": "Magnetic force is frame dependent. Net acceleraton arising from this is however frame independent (non - relativistic physics)for inertial frames.",
+      "answerText": "Magnetic force is frame dependent. Net acceleraton arising from this is however frame independent (non - relativistic physics)for inertial frames.",
+      "solution": "Yes, the magnetic force $q\\vec{v} \\times \\vec{B}$ **does differ** from one inertial frame to another because $\\vec{v}$ is frame-dependent. However, in a moving inertial frame an induced electric field $\\vec{E}' = \\vec{E} + \\vec{v}_0 \\times \\vec{B}$ appears as well, such that the **total Lorentz force** (and hence the net acceleration $\\vec{a}$) remains **invariant** across all inertial frames (in non-relativistic physics)."
+    },
+    {
+      "id": "ex-4-15",
+      "num": "4.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Describe the motion of a charged particle in a cyclotron if the frequency of the radio frequency (rf) field were doubled.",
+      "options": [],
+      "answer": "Particle will accelerate and decelerate altenatively. So the radius of path in the Dee’s will remain unchanged.",
+      "answerText": "Particle will accelerate and decelerate altenatively. So the radius of path in the Dee’s will remain unchanged.",
+      "solution": "Normally, the rf period matches the particle's cyclotron period so it is accelerated every time it crosses the gap (each half-turn). If the rf frequency is doubled, the electric field completes a full cycle during each half-revolution, so the particle is **accelerated on one crossing and decelerated on the next** (or remains out of phase). Consequently, it gains no net energy and its orbital radius inside the dees remains unchanged."
+    },
+    {
+      "id": "ex-4-16",
+      "num": "4.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two long wires carrying currents $I_1$ and $I_2$ are arranged as shown in Fig. 4.1. Wire 1 carrying $I_1$ lies along the $x$-axis; wire 2 carrying $I_2$ lies parallel to the $y$-axis along $x = 0, z = d$. Find the force exerted at $O_2(0, 0, d)$ because of wire 1.",
+      "options": [],
+      "answer": "Zero",
+      "answerText": "Zero",
+      "solution": "By the right-hand thumb rule, at $O_2(0, 0, d)$ directly above wire 1 (along $+x$), the magnetic field $\\vec{B}_1$ due to $I_1$ points along the $-y$-axis (parallel to wire 2).\n\nSince wire 2 carries current $I_2$ along the $y$-axis, $d\\vec{l}_2 \\parallel \\vec{B}_1$, so the magnetic force element $d\\vec{F} = I_2(d\\vec{l}_2 \\times \\vec{B}_1) = \\vec{0}$.\n\n**Answer:** Zero."
+    },
+    {
+      "id": "ex-4-17",
+      "num": "4.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A current carrying loop consists of 3 identical quarter circles of radius R, lying in the positive quadrants of the x-y, y-z and z-x planes with their centres at the origin, joined together. Find the direction and magnitude of B at the origin.",
+      "options": [],
+      "answer": "$\\vec{B} = \\dfrac{\\mu_0 I}{8 R}(\\hat{i} + \\hat{j} + \\hat{k})$, magnitude $\\dfrac{\\sqrt{3}\\,\\mu_0 I}{8 R}$",
+      "answerText": "$\\vec{B} = \\dfrac{\\mu_0 I}{8 R}(\\hat{i} + \\hat{j} + \\hat{k})$, $|\\vec{B}| = \\dfrac{\\sqrt{3}\\,\\mu_0 I}{8R}$",
+      "solution": "Each quarter-circle of radius $R$ contributes a magnetic field of magnitude $\\dfrac{1}{4}\\left(\\dfrac{\\mu_0 I}{2R}\\right) = \\dfrac{\\mu_0 I}{8R}$ at the origin:\n- Quarter-circle in $xy$-plane: $\\vec{B}_1 = \\dfrac{\\mu_0 I}{8R}\\hat{k}$\n- Quarter-circle in $yz$-plane: $\\vec{B}_2 = \\dfrac{\\mu_0 I}{8R}\\hat{i}$\n- Quarter-circle in $zx$-plane: $\\vec{B}_3 = \\dfrac{\\mu_0 I}{8R}\\hat{j}$\n\nNet magnetic field at the origin:\n$$\\vec{B} = \\dfrac{\\mu_0 I}{8R}(\\hat{i} + \\hat{j} + \\hat{k}), \\qquad |\\vec{B}| = \\dfrac{\\sqrt{3}\\,\\mu_0 I}{8R}$$\ndirected equally inclined to all three positive coordinate axes."
+    },
+    {
+      "id": "ex-4-18",
+      "num": "4.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A charged particle of charge e and mass m is moving in an electric field E and magnetic field B. Construct dimensionless quantities and quantities of dimension [T ]–1.",
+      "options": [],
+      "answer": "No dimensionless quantity can be formed; quantity with dimension $[T^{-1}]$ is $\\dfrac{eB}{m}$.",
+      "answerText": "No dimensionless quantity; $[T^{-1}]$ quantity is $eB/m$.",
+      "solution": "Using $[e] = [AT]$, $[m] = [M]$, $[E] = [M L T^{-3} A^{-1}]$, $[B] = [M T^{-2} A^{-1}]$, let $e^a m^b E^c B^d = [M^0 L^0 T^0 A^0]$.\n\nThe length dimension $L$ appears **only** in $E$, so $c = 0$. Then $[M]: b + d = 0$, $[A]: a - d = 0$, $[T]: a - 2d = 0 \\implies a = b = c = d = 0$. Hence **no dimensionless quantity** can be formed.\n\nFor dimension $[T^{-1}]$: $c = 0$, $a = d$, $b = -d$, and $a - 2d = -1 \\implies d = 1, a = 1, b = -1$, giving the cyclotron angular frequency\n$$\\omega = \\dfrac{e B}{m}.$$"
+    },
+    {
+      "id": "ex-4-19",
+      "num": "4.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An electron enters with a velocity v = v0i into a cubical region (faces parallel to coordinate planes) in which there are uniform electric and magnetic fields. The orbit of the electron is found to spiral down inside the cube in plane parallel to the x-y plane. Suggest a configuration of fields E and B that can lead to it.",
+      "options": [],
+      "answer": "$\\vec{B} = B_0 \\hat{k}$ (perpendicular to $xy$-plane) and $\\vec{E} = E_0 \\hat{i}$ ($E_0 > 0$, opposing the electron's motion so it loses speed and spirals inward), or $\\vec{B}$ along $z$ with a retarding $\\vec{E}$ in the $xy$-plane.",
+      "answerText": "$\\vec{B} = B_0 \\hat{k}$ and $\\vec{E} = E_0 \\hat{i}$ ($E_0 > 0$) (or a weak retarding electric field).",
+      "solution": "To keep the electron's orbit confined to a plane parallel to the $xy$-plane, the magnetic field must be perpendicular to that plane: $\\vec{B} = B_0\\hat{k}$ (producing circular motion in the $xy$-plane).\n\nFor the orbit to spiral **down** (along $-z$, helical spiral) or shrink, if a uniform electric field $\\vec{E} = E_0\\hat{k}$ ($E_0 > 0$) is applied along $+z$, the negative electron accelerates along $-z$ while circling in the $xy$-plane, spiralling downward; alternatively, a retarding $\\vec{E} = E_0\\hat{i}$ ($E_0 > 0$) slows the electron as it enters along $+\\hat{i}$."
+    },
+    {
+      "id": "ex-4-20",
+      "num": "4.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Do magnetic forces between two current elements obey Newton's third law? Verify for two current elements $d\\vec{l}_1 = dl\\,\\hat{i}$ located at the origin and $d\\vec{l}_2 = dl\\,\\hat{j}$ located at $(0, R, 0)$, both carrying current $I$.",
+      "options": [],
+      "answer": "No; force on $d\\vec{l}_1$ due to $d\\vec{l}_2$ is zero, while force on $d\\vec{l}_2$ due to $d\\vec{l}_1$ is non-zero ($-\\dfrac{\\mu_0 I^2 (dl)^2}{4\\pi R^2}\\hat{i}$).",
+      "answerText": "No: $d\\vec{F}_{12} = \\vec{0}$ while $d\\vec{F}_{21} \\ne \\vec{0}$.",
+      "solution": "Consider $d\\vec{l}_1 = dl\\,\\hat{i}$ at $(0,0,0)$ and $d\\vec{l}_2 = dl\\,\\hat{j}$ at $(0, R, 0)$:\n\n- Force on $d\\vec{l}_1$ due to $d\\vec{l}_2$: Position vector from $2$ to $1$ is $\\vec{r}_{21} = -R\\hat{j}$, parallel to $d\\vec{l}_2 = dl\\,\\hat{j}$. Thus $d\\vec{B}_2 \\propto d\\vec{l}_2 \\times \\vec{r}_{21} = \\vec{0}$, so $d\\vec{F}_{12} = \\vec{0}$.\n- Force on $d\\vec{l}_2$ due to $d\\vec{l}_1$: Position vector from $1$ to $2$ is $\\vec{r}_{12} = R\\hat{j}$. By Biot-Savart law,\n$$d\\vec{B}_1 = \\dfrac{\\mu_0 I}{4\\pi}\\dfrac{(dl\\,\\hat{i}) \\times (R\\hat{j})}{R^3} = \\dfrac{\\mu_0 I\\,dl}{4\\pi R^2}\\hat{k}.$$\nForce on $d\\vec{l}_2$:\n$$d\\vec{F}_{21} = I (dl\\,\\hat{j}) \\times d\\vec{B}_1 = \\dfrac{\\mu_0 I^2 (dl)^2}{4\\pi R^2}\\hat{i} \\ne \\vec{0}.$$\n\nSince $d\\vec{F}_{12} \\ne -d\\vec{F}_{21}$, magnetic forces between isolated current elements do **not** obey Newton's third law (though complete closed circuits do)."
+    },
+    {
+      "id": "ex-4-22",
+      "num": "4.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A long straight wire carrying current of $25\\text{ A}$ rests on a table as shown in Fig. 4.3. Another wire $PQ$ of length $1\\text{ m}$ and mass $2.5\\text{ g}$ carries the same current in the opposite direction. Wire $PQ$ is free to slide up and down. To what height will $PQ$ rise?",
+      "options": [],
+      "answer": "$5.1\\text{ mm}$",
+      "answerText": "$5.1\\text{ mm}$",
+      "solution": "Given: $I = 25\\text{ A}$, $l = 1\\text{ m}$, $m = 2.5\\text{ g} = 2.5 \\times 10^{-3}\\text{ kg}$, $g = 9.8\\text{ m/s}^2$.\n\nBecause the currents are in opposite directions, the lower wire repels $PQ$ upward with force $F = \\dfrac{\\mu_0 I^2 l}{2\\pi h}$. At equilibrium height $h$, $F = mg$:\n$$h = \\dfrac{\\mu_0 I^2 l}{2\\pi m g} = \\dfrac{2 \\times 10^{-7} \\times 25^2 \\times 1}{2.5 \\times 10^{-3} \\times 9.8} = \\dfrac{1.25 \\times 10^{-4}}{2.45 \\times 10^{-2}} = 5.10 \\times 10^{-3}\\text{ m} = 5.1\\text{ mm}.$$\n\n**Answer:** $5.1\\text{ mm}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDQuMyBXaXJlIFBRIGxldml0YXRpbmcgYXQgaGVpZ2h0IGggYWJvdmUgZml4ZWQgd2lyZSBjYXJyeWluZyBvcHBvc2l0ZSBjdXJyZW50Ij48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjEyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxsaW5lIHgxPSI0NSIgeTE9IjE1OCIgeDI9IjMzNSIgeTI9IjE1OCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iNzAiIHkxPSIxNTAiIHgyPSIzMTAiIHkyPSIxNTAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyLXJlZCkiLz48dGV4dCB4PSIxOTAiIHk9IjE3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+Rml4ZWQgd2lyZSBvbiB0YWJsZSAoSSA9IDI1IEEg4oaSKTwvdGV4dD48bGluZSB4MT0iMzEwIiB5MT0iODgiIHgyPSI3MCIgeTI9Ijg4IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi42IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1ibHVlKSIvPjx0ZXh0IHg9IjE5MCIgeT0iNzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPldpcmUgUFEgKEkgPSAyNSBBIOKGkCwgbSA9IDIuNSBnKTwvdGV4dD48bGluZSB4MT0iMTkwIiB5MT0iODgiIHgyPSIxOTAiIHkyPSI0OCIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+PHRleHQgeD0iMjM1IiB5PSI1OCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5GX0IgKHJlcHVsc2l2ZSDihpEpPC90ZXh0PjxsaW5lIHgxPSIxOTAiIHkxPSI4OCIgeDI9IjE5MCIgeTI9IjEyOCIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItYW1iZXIpIi8+PHRleHQgeD0iMjE1IiB5PSIxMjQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+bWcg4oaTPC90ZXh0PjxsaW5lIHgxPSI5NSIgeTE9Ijg4IiB4Mj0iOTUiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPjx0ZXh0IHg9IjEwOCIgeT0iMTIyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5oID0gNS4xIG1tPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDQuMzogRXF1aWxpYnJpdW0gzrzigoBJwrJsIC8gKDLPgGgpID0gbWcg4oeSIGggPSA1LjEgbW08L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-4-23",
+      "num": "4.23",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A $100$-turn rectangular coil $ABCD$ (in the $xy$-plane) is hung from one arm of a balance (Fig. 4.4). A mass $500\\text{ g}$ is added to the other arm to balance the weight of the coil. A current $4.9\\text{ A}$ passes through the coil and a constant magnetic field of $0.2\\text{ T}$ acting inward is switched on such that only arm $CD$ of length $1\\text{ cm}$ lies in the field. How much additional mass $m$ must be added to regain the balance?",
+      "options": [],
+      "answer": "$100\\text{ g}$ ($0.1\\text{ kg}$)",
+      "answerText": "$100\\text{ g}$",
+      "solution": "Given: $N = 100$, $I = 4.9\\text{ A}$, $B = 0.2\\text{ T}$, $L = 1\\text{ cm} = 0.01\\text{ m}$, $g = 9.8\\text{ m/s}^2$.\n\nWhen the magnetic field is switched on, arm $CD$ experiences a downward magnetic force $F = N I L B$. To restore balance on equal-arm lever, the additional weight $mg$ must equal $F$:\n$$m g = N I L B \\implies m = \\dfrac{100 \\times 4.9 \\times 0.01 \\times 0.2}{9.8} = \\dfrac{0.98}{9.8} = 0.1\\text{ kg} = 100\\text{ g}.$$\n\n**Answer:** $100\\text{ g}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDQuNCBCYWxhbmNlIHdpdGggMTAwLXR1cm4gY29pbCBBQkNEIGFuZCBhcm0gQ0QgaW4gbWFnbmV0aWMgZmllbGQiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjgwIiB5MT0iNDIiIHgyPSIzMDAiIHkyPSI0MiIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwb2x5Z29uIHBvaW50cz0iMTkwLDQyIDE4MCw2MiAyMDAsNjIiIGZpbGw9IiMxZTI5M2IiLz48bGluZSB4MT0iOTUiIHkxPSI0MiIgeDI9Ijk1IiB5Mj0iOTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cmVjdCB4PSI2OCIgeT0iOTUiIHdpZHRoPSI1NCIgaGVpZ2h0PSIzMiIgcng9IjQiIGZpbGw9IiNmZWYzYzciIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSI5NSIgeT0iMTE1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPjUwMGcgKyBtPC90ZXh0PjxsaW5lIHgxPSIyODUiIHkxPSI0MiIgeDI9IjI4NSIgeTI9Ijc1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHJlY3QgeD0iMjU1IiB5PSI3NSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjgyIiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHRleHQgeD0iMjQ3IiB5PSI4NCIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+QTwvdGV4dD48dGV4dCB4PSIzMjAiIHk9Ijg0IiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj5CPC90ZXh0Pjx0ZXh0IHg9IjI0NyIgeT0iMTYwIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj5EPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMTYwIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj5DPC90ZXh0PjxyZWN0IHg9IjI0MCIgeT0iMTM4IiB3aWR0aD0iOTAiIGhlaWdodD0iMzQiIHJ4PSI0IiBmaWxsPSIjY2NmYmYxIiBmaWxsLW9wYWNpdHk9IjAuNTUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48dGV4dCB4PSIyNTAiIHk9IjE2OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmNzY2ZSI+4oqXPC90ZXh0Pjx0ZXh0IHg9IjI2OCIgeT0iMTY4IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGY3NjZlIj7iipc8L3RleHQ+PHRleHQgeD0iMjg2IiB5PSIxNjgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjc2NmUiPuKKlzwvdGV4dD48dGV4dCB4PSIzMDQiIHk9IjE2OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmNzY2ZSI+4oqXPC90ZXh0Pjx0ZXh0IHg9IjMyMiIgeT0iMTY4IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGY3NjZlIj7iipc8L3RleHQ+PHRleHQgeD0iMjg1IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+QiA9IDAuMiBUIG9uIENEICgxIGNtKTwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+RmlnLiA0LjQ6IG1nID0gTklCTCDih5IgbSA9IDEwMCBnPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-4-24",
+      "num": "4.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A rectangular conducting loop consists of two wires on two opposite sides of length $l$ joined together by low-resistance rods of length $d$. The wires are of the same material with cross-sections differing by a factor of $2$, the thicker wire having resistance $R$. The rods are connected to a constant voltage source $V_0$, and the loop is placed in a uniform magnetic field $B$ at $45^\\circ$ to its plane. Find the torque $\\tau$ exerted by the magnetic field on the loop about an axis through the centres of the rods.",
+      "options": [],
+      "answer": "$\\tau = \\dfrac{V_0 A B}{4\\sqrt{2}\\,R}$ (where $A = ld$)",
+      "answerText": "$\\tau = \\dfrac{V_0 A B}{4\\sqrt{2}\\,R}$",
+      "solution": "The two parallel wires of length $l$ have resistances $R_1 = R$ (thicker) and $R_2 = 2R$ (thinner), carrying currents $I_1 = \\dfrac{V_0}{R}$ and $I_2 = \\dfrac{V_0}{2R}$ in the same direction.\n\nMagnetic forces on the two wires are $F_1 = I_1 l B = \\dfrac{V_0 l B}{R}$ and $F_2 = I_2 l B = \\dfrac{V_0 l B}{2R}$, both perpendicular to the wires and to $\\vec{B}$. Since $\\vec{B}$ makes $45^\\circ$ with the plane of the loop, the lever arm of each force about the central axis is $\\dfrac{d}{2}\\cos 45^\\circ = \\dfrac{d}{2\\sqrt{2}}$, producing opposing torques:\n$$\\tau = \\tau_1 - \\tau_2 = (F_1 - F_2)\\dfrac{d}{2\\sqrt{2}} = \\left(\\dfrac{V_0 l B}{R} - \\dfrac{V_0 l B}{2R}\\right)\\dfrac{d}{2\\sqrt{2}} = \\dfrac{V_0 l d B}{4\\sqrt{2}\\,R} = \\dfrac{V_0 A B}{4\\sqrt{2}\\,R}.$$"
+    },
+    {
+      "id": "ex-4-25",
+      "num": "4.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An electron and a positron are released from $(0, 0, 0)$ and $(0, 0, 1.5R)$ respectively, in a uniform magnetic field $\\vec{B} = B_0\\hat{i}$, each with equal momentum magnitude $p = e B_0 R$. Under what conditions on the direction of momentum will the orbits be non-intersecting circles?",
+      "options": [],
+      "answer": "Both momenta lie in the $yz$-plane (perpendicular to $\\vec{B}$) with the distance between orbit centres $> 2R$ (e.g. if $\\vec{p}_1$ makes angle $\\theta$ with $y$-axis and $\\vec{p}_2 = -\\vec{p}_1$, then $|\\sin\\theta| < \\tfrac{1}{4}$ or centres separated by $> 2R$).",
+      "answerText": "Momenta in $yz$-plane such that the distance between the two orbit centres exceeds $2R$.",
+      "solution": "For circular orbits in $\\vec{B} = B_0\\hat{i}$, both momenta $\\vec{p}_1$ (electron) and $\\vec{p}_2$ (positron) must lie in the $yz$-plane (zero $x$-component), giving circular orbits of radius $r = \\dfrac{p}{eB_0} = R$.\n\nIf $\\vec{p}_1 = p(\\cos\\theta_1\\hat{j} + \\sin\\theta_1\\hat{k})$ and $\\vec{p}_2 = p(\\cos\\theta_2\\hat{j} + \\sin\\theta_2\\hat{k})$, the orbit centres are:\n- Electron (starts at $(0,0,0)$): $C_1 = (0, -R\\sin\\theta_1, R\\cos\\theta_1)$.\n- Positron (starts at $(0,0,1.5R)$): $C_2 = (0, R\\sin\\theta_2, 1.5R - R\\cos\\theta_2)$.\n\nTwo circles of radius $R$ in the same plane do not intersect iff the distance between their centres satisfies $|C_1 C_2| > 2R$:\n$$R^2(\\sin\\theta_1 + \\sin\\theta_2)^2 + R^2\\big(1.5 - \\cos\\theta_1 - \\cos\\theta_2\\big)^2 > 4R^2.$$\n(In particular, if $\\vec{p}_1$ and $\\vec{p}_2$ are parallel, $\\theta_1 = \\theta_2 = \\theta$, this simplifies to $\\cos\\theta < -\\tfrac{1}{4}$, e.g. both pointing along $-\\hat{j}$ gives $|C_1 C_2| = 3.5R > 2R$.)"
+    },
+    {
+      "id": "ex-4-26",
+      "num": "4.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A uniform conducting wire of length 12a and resistance R is wound up as a current carrying coil in the shape of (i) an equilateral triangle of side a; (ii) a square of sides a and, (iii) a regular hexagon of sides a. The coil is connected to a voltage source V0. Find the magnetic moment of the coils in each case.",
+      "options": [],
+      "answer": "(i) $\\sqrt{3}\\,I a^2$, (ii) $3 I a^2$, (iii) $3\\sqrt{3}\\,I a^2$ (geometric progression with ratio $\\sqrt{3}$)",
+      "answerText": "(i) $\\sqrt{3}\\,Ia^2$, (ii) $3Ia^2$, (iii) $3\\sqrt{3}\\,Ia^2$",
+      "solution": "Total wire length is $12a$ and current is $I = V_0 / R$ in all three cases.\n\n- (i) Equilateral triangle (side $a$, perimeter $3a$): Number of turns $n = \\dfrac{12a}{3a} = 4$, area $A = \\dfrac{\\sqrt{3}}{4}a^2$:\n$$m_1 = n I A = 4 I \\left(\\dfrac{\\sqrt{3}}{4}a^2\\right) = \\sqrt{3}\\,I a^2.$$\n- (ii) Square (side $a$, perimeter $4a$): Number of turns $n = \\dfrac{12a}{4a} = 3$, area $A = a^2$:\n$$m_2 = n I A = 3 I a^2.$$\n- (iii) Regular hexagon (side $a$, perimeter $6a$): Number of turns $n = \\dfrac{12a}{6a} = 2$, area $A = \\dfrac{3\\sqrt{3}}{2}a^2$:\n$$m_3 = n I A = 2 I \\left(\\dfrac{3\\sqrt{3}}{2}a^2\\right) = 3\\sqrt{3}\\,I a^2.$$\n\n**Answer:** (i) $\\sqrt{3}\\,I a^2$, (ii) $3 I a^2$, (iii) $3\\sqrt{3}\\,I a^2$."
+    },
+    {
+      "id": "ex-4-27",
+      "num": "4.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider a circular current-carrying loop of radius $R$ in the $xy$-plane with centre at origin. Consider the line integral $\\mathcal{I}(L) = \\int_{-L}^{L} \\vec{B}\\cdot d\\vec{l}$ taken along the $z$-axis. (a) Show that $\\mathcal{I}(L)$ monotonically increases with $L$. (b) Use an appropriate Amperian loop to show that $\\mathcal{I}(\\infty) = \\mu_0 I$. (c) Verify directly. (d) What happens if the circular coil is replaced by a square coil of side $R$ carrying the same current $I$?",
+      "options": [],
+      "answer": "(b),(c) $\\mathcal{I}(\\infty) = \\mu_0 I$; (d) $\\mathcal{I}(L)$ changes for finite $L$, while $\\mathcal{I}(\\infty) = \\mu_0 I$ remains unchanged.",
+      "answerText": "$\\mathcal{I}(\\infty) = \\mu_0 I$; for square coil, $\\mathcal{I}(L)$ differs for finite $L$ but $\\mathcal{I}(\\infty) = \\mu_0 I$ remains unchanged.",
+      "solution": "(a) Along the $z$-axis, $\\vec{B}(z) = \\dfrac{\\mu_0 I R^2}{2(R^2 + z^2)^{3/2}}\\hat{k}$ is strictly positive for all $z$, so $\\dfrac{d\\mathcal{I}}{dL} = 2 B(L) > 0$: $\\mathcal{I}(L)$ monotonically increases with $L$.\n\n(b) Close the segment $[-L, L]$ along the $z$-axis with a large semicircle of radius $L$ in the $xz$-plane passing once through the current loop. Since $B \\sim 1/L^3$ at large $L$, the semicircular integral vanishes as $\\sim 1/L^2 \\to 0$ when $L \\to \\infty$. By Ampere's circuital law, $\\mathcal{I}(\\infty) = \\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I$.\n\n(c) Direct verification (putting $z = R\\tan\\theta$, $dz = R\\sec^2\\theta\\,d\\theta$):\n$$\\mathcal{I}(\\infty) = \\int_{-\\infty}^{\\infty} \\dfrac{\\mu_0 I R^2}{2(R^2 + z^2)^{3/2}}\\,dz = \\dfrac{\\mu_0 I}{2}\\int_{-\\pi/2}^{\\pi/2} \\cos\\theta\\,d\\theta = \\dfrac{\\mu_0 I}{2}[2] = \\mu_0 I.$$\n\n(d) For a square coil of side $R$ carrying current $I$, $\\mathcal{I}(L)$ changes for finite $L$, but by Ampere's law $\\mathcal{I}(\\infty) = \\mu_0 I$ remains **exact and unchanged**."
+    },
+    {
+      "id": "ex-4-28",
+      "num": "4.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A multirange current meter can be constructed by using a galvanometer circuit as shown in Fig. 4.5. We want a current meter that can measure $10\\text{ mA}$, $100\\text{ mA}$ and $1\\text{ A}$ using a galvanometer of resistance $10\\ \\Omega$ that produces full-scale deflection for $1\\text{ mA}$. Find $S_1$, $S_2$ and $S_3$.",
+      "options": [],
+      "answer": "$S_1 = 1\\ \\Omega$, $S_2 = 0.1\\ \\Omega$, $S_3 = 0.011\\ \\Omega$ ($1/90\\ \\Omega$)",
+      "answerText": "$S_1 = 1\\ \\Omega$, $S_2 = 0.1\\ \\Omega$, $S_3 = 0.011\\ \\Omega$",
+      "solution": "Given: $G = 10\\ \\Omega$, $I_g = 1\\text{ mA}$. Let $S = S_1 + S_2 + S_3$.\n\n- For $10\\text{ mA}$ range: $I_g G = (10 - 1)I_g (S_1 + S_2 + S_3) \\implies S_1 + S_2 + S_3 = \\dfrac{10}{9}\\ \\Omega \\approx 1.111\\ \\Omega$.\n- For $100\\text{ mA}$ range: $I_g (G + S_1) = (100 - 1)I_g (S_2 + S_3) \\implies 10 + S_1 = 99(S - S_1) \\implies 100 S_1 = 99\\left(\\dfrac{10}{9}\\right) - 10 = 100 \\implies S_1 = 1\\ \\Omega$.\n- For $1\\text{ A}$ ($1000\\text{ mA}$) range: $I_g (G + S_1 + S_2) = 999 I_g S_3 \\implies 10 + S = 1000 S_3 \\implies S_3 = \\dfrac{10 + 10/9}{1000} = \\dfrac{1}{90}\\ \\Omega \\approx 0.011\\ \\Omega$.\n- Finally, $S_2 = S - S_1 - S_3 = \\dfrac{10}{9} - 1 - \\dfrac{1}{90} = \\dfrac{1}{10} = 0.1\\ \\Omega$.\n\n**Answer:** $S_1 = 1\\ \\Omega$, $S_2 = 0.1\\ \\Omega$, $S_3 = 0.011\\ \\Omega$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDQuNSBNdWx0aXJhbmdlIGFtbWV0ZXIgY2lyY3VpdCB3aXRoIHNodW50cyBTMSwgUzIsIFMzIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjIwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU2IiByPSIxNiIgZmlsbD0iI2RjZmNlNyIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxOTAiIHk9IjYxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5HPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzFlMjkzYiI+Ul9HID0gMTAgzqksIElfZyA9IDEgbUE8L3RleHQ+PHBvbHlsaW5lIHBvaW50cz0iNzUsMTM1IDc1LDU2IDE3NCw1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwb2x5bGluZSBwb2ludHM9IjIwNiw1NiAzMDUsNTYgMzA1LDEzNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI3NSIgeTE9IjEzNSIgeDI9IjMwNSIgeTI9IjEzNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxyZWN0IHg9IjkyIiB5PSIxMzEiIHdpZHRoPSI1MiIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlsaW5lIHBvaW50cz0iOTIuMCwxMzUuMCA5NS43LDEyOS4wIDEwMy4xLDE0MS4wIDExMC42LDEyOS4wIDExOC4wLDE0MS4wIDEyNS40LDEyOS4wIDEzMi45LDE0MS4wIDE0MC4zLDEyOS4wIDE0NC4wLDEzNS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjExOC4wIiB5PSIxMjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPlPigoE9MSDOqTwvdGV4dD48cmVjdCB4PSIxNjQiIHk9IjEzMSIgd2lkdGg9IjUyIiBoZWlnaHQ9IjgiIGZpbGw9IiNmZmZmZmYiLz48cG9seWxpbmUgcG9pbnRzPSIxNjQuMCwxMzUuMCAxNjcuNywxMjkuMCAxNzUuMSwxNDEuMCAxODIuNiwxMjkuMCAxOTAuMCwxNDEuMCAxOTcuNCwxMjkuMCAyMDQuOSwxNDEuMCAyMTIuMywxMjkuMCAyMTYuMCwxMzUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxOTAuMCIgeT0iMTI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5T4oKCPTAuMSDOqTwvdGV4dD48cmVjdCB4PSIyMzYiIHk9IjEzMSIgd2lkdGg9IjUyIiBoZWlnaHQ9IjgiIGZpbGw9IiNmZmZmZmYiLz48cG9seWxpbmUgcG9pbnRzPSIyMzYuMCwxMzUuMCAyMzkuNywxMjkuMCAyNDcuMSwxNDEuMCAyNTQuNiwxMjkuMCAyNjIuMCwxNDEuMCAyNjkuNCwxMjkuMCAyNzYuOSwxNDEuMCAyODQuMywxMjkuMCAyODguMCwxMzUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIyNjIuMCIgeT0iMTI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5T4oKDPTAuMDExIM6pPC90ZXh0PjxsaW5lIHgxPSI3NSIgeTE9IjEzNSIgeDI9Ijc1IiB5Mj0iMTcyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iNzUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xMCBtQTwvdGV4dD48bGluZSB4MT0iMTU0IiB5MT0iMTM1IiB4Mj0iMTU0IiB5Mj0iMTcyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMTU0IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+MTAwIG1BPC90ZXh0PjxsaW5lIHgxPSIyMjYiIHkxPSIxMzUiIHgyPSIyMjYiIHkyPSIxNzIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIyMjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xIEE8L3RleHQ+PGxpbmUgeDE9IjMwNSIgeTE9IjEzNSIgeDI9IjMwNSIgeTI9IjE3MiIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjMwNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkNvbW1vbjwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDQuNTogTXVsdGlyYW5nZSBhbW1ldGVyIHNodW50IHJlc2lzdG9ycyBT4oKBLCBT4oKCLCBT4oKDPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-4-29",
+      "num": "4.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Five long wires $A, B, C, D$ and $E$, each carrying current $I$ out of the plane of the paper, are arranged along the edges of a regular pentagonal prism (Fig. 4.6) at distance $R$ from the axis $O$. (a) What is the magnetic field at $O$? (b) What is the field if current in wire $A$ is switched off? (c) What if current in wire $A$ is reversed?",
+      "options": [],
+      "answer": "(a) Zero; (b) $\\dfrac{\\mu_0 I}{2\\pi R}$ perpendicular to $AO$ towards the right (opposite to wire $A$'s field); (c) $\\dfrac{\\mu_0 I}{\\pi R}$ in the same direction.",
+      "answerText": "(a) $0$, (b) $\\dfrac{\\mu_0 I}{2\\pi R}$ perpendicular to $AO$, (c) $\\dfrac{\\mu_0 I}{\\pi R}$ perpendicular to $AO$.",
+      "solution": "(a) By five-fold rotational symmetry, the five equal magnetic field vectors of magnitude $B_0 = \\dfrac{\\mu_0 I}{2\\pi R}$ at $72^\\circ$ intervals sum to **zero**: $\\vec{B}_O = \\vec{0}$.\n\n(b) Switching off wire $A$ is equivalent to superposing an opposite current $-I$ (into the page) at $A$. Hence the net field at $O$ has magnitude\n$$B = \\dfrac{\\mu_0 I}{2\\pi R},$$\ndirected perpendicular to $AO$ (opposite to the field originally produced by $+I$ at $A$).\n\n(c) Reversing the current in wire $A$ is equivalent to superposing $-2I$ at $A$. Hence\n$$B = \\dfrac{\\mu_0 (2I)}{2\\pi R} = \\dfrac{\\mu_0 I}{\\pi R}$$\nin the same direction perpendicular to $AO$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE2IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDQuNiBGaXZlIHBhcmFsbGVsIGN1cnJlbnQtY2Fycnlpbmcgd2lyZXMgb24gZWRnZXMgb2YgcGVudGFnb25hbCBwcmlzbSI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxNCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48cG9seWdvbiBwb2ludHM9IjE5MC4wLDQwLjAgMjUyLjgsODUuNiAyMjguOCwxNTkuNCAxNTEuMiwxNTkuNCAxMjcuMiw4NS42IiBmaWxsPSIjZGJlYWZlIiBmaWxsLW9wYWNpdHk9IjAuMiIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTA2IiByPSI0IiBmaWxsPSIjMWUyOTNiIi8+PHRleHQgeD0iMjAyIiB5PSIxMTAiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPk88L3RleHQ+PGNpcmNsZSBjeD0iMTkwLjAiIGN5PSI0MC4wIiByPSI4IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGNpcmNsZSBjeD0iMTkwLjAiIGN5PSI0MC4wIiByPSIyLjUiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSIxOTAuMCIgeT0iMjUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+QTwvdGV4dD48Y2lyY2xlIGN4PSIyNTIuOCIgY3k9Ijg1LjYiIHI9IjgiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48Y2lyY2xlIGN4PSIyNTIuOCIgY3k9Ijg1LjYiIHI9IjIuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjI3MC44IiB5PSI4MS42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5CPC90ZXh0PjxjaXJjbGUgY3g9IjIyOC44IiBjeT0iMTU5LjQiIHI9IjgiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48Y2lyY2xlIGN4PSIyMjguOCIgY3k9IjE1OS40IiByPSIyLjUiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSIyNDQuOCIgeT0iMTc3LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkM8L3RleHQ+PGNpcmNsZSBjeD0iMTUxLjIiIGN5PSIxNTkuNCIgcj0iOCIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxjaXJjbGUgY3g9IjE1MS4yIiBjeT0iMTU5LjQiIHI9IjIuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjEzNS4yIiB5PSIxNzcuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RDwvdGV4dD48Y2lyY2xlIGN4PSIxMjcuMiIgY3k9Ijg1LjYiIHI9IjgiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48Y2lyY2xlIGN4PSIxMjcuMiIgY3k9Ijg1LjYiIHI9IjIuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjEwOS4yIiB5PSI4MS42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5FPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjA0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDQuNjogRml2ZSB3aXJlcyBjYXJyeWluZyBjdXJyZW50IEkgb3V0IG9mIHBhZ2UgKOKKmSkgYXQgZGlzdGFuY2UgUiBmcm9tIE88L3RleHQ+PC9nPjwvc3ZnPg=="
+    }
+  ]
+}

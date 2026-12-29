@@ -1,0 +1,833 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch12-introduction-to-three-dimensional-geometry",
+  "chapterTitle": "Introduction to Three Dimensional Geometry",
+  "section": "exemplar",
+  "count": 50,
+  "questions": [
+    {
+      "id": "ex-12-1",
+      "num": "12.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Locate the following points: (i) (1, – 1, 3), (ii) (– 1, 2, 4) (iii) (– 2, – 4, –7) (iv) (– 4, 2, – 5).",
+      "options": [],
+      "answer": "(i) IV octant; (ii) II octant; (iii) VII octant; (iv) VI octant",
+      "answerText": "(i) IV octant; (ii) II octant; (iii) VII octant; (iv) VI octant",
+      "solution": "Starting from origin $O(0, 0, 0)$, move along $x, y, z$ axes by the signed coordinates:\n- (i) $(1, -1, 3)$: $+1$ along $x$, $-1$ along $y$, $+3$ along $z$ (IV octant).\n- (ii) $(-1, 2, 4)$: $-1$ along $x$, $+2$ along $y$, $+4$ along $z$ (II octant).\n- (iii) $(-2, -4, -7)$: all negative (VII octant).\n- (iv) $(-4, 2, -5)$: $-4$ along $x$, $+2$ along $y$, $-5$ along $z$ (VI octant).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNzAgMjAwIiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIxMjUiIHkxPSIxMTAiIHgyPSIyNDUiIHkyPSIxMTAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogIDxsaW5lIHgxPSIxMjUiIHkxPSIxMTAiIHgyPSIxMjUiIHkyPSIxOCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjEyNSIgeTE9IjExMCIgeDI9IjQ4IiB5Mj0iMTc4IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICA8bGluZSB4MT0iMTI1IiB5MT0iMTEwIiB4Mj0iMjAiIHkyPSIxMTAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPGxpbmUgeDE9IjEyNSIgeTE9IjExMCIgeDI9IjEyNSIgeTI9IjE5MCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz4KICA8bGluZSB4MT0iMTI1IiB5MT0iMTEwIiB4Mj0iMTk1IiB5Mj0iNDgiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPHRleHQgeD0iMjQ4IiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPlk8L3RleHQ+CiAgPHRleHQgeD0iMTMwIiB5PSIyMiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+WjwvdGV4dD4KICA8dGV4dCB4PSIzNiIgeT0iMTg1IiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5YPC90ZXh0PgogIDxjaXJjbGUgY3g9IjEyNSIgY3k9IjExMCIgcj0iMyIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjEzMSIgeT0iMTI0IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj5PKDAsMCwwKTwvdGV4dD4KICA8dGV4dCB4PSIxNzUiIHk9Ijc1IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj5PY3RhbnQgSSAoKywrLCspPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-12-2",
+      "num": "12.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Name the octant in which each of the following points lies. (i) (1, 2, 3), (ii) (4, – 2, 3), (iii) (4, –2, –5) (iv) (4, 2, –5) (v) (– 4, 2, 5) (vi) (–3, –1, 6) (vii) (2, – 4, – 7) (viii) (– 4, 2, – 5).",
+      "options": [],
+      "answer": "(i) I, (ii) IV, (iii) VIII, (iv) V, (v) II, (vi) III, (vii) VIII, (viii) VI",
+      "answerText": "(i) I, (ii) IV, (iii) VIII, (iv) V, (v) II, (vi) III, (vii) VIII, (viii) VI",
+      "solution": "Checking signs of $(x, y, z)$:\n(i) $(+,+,+)$: I; (ii) $(+,-,+)$: IV; (iii) $(+,-,-)$: VIII; (iv) $(+,+,-)$: V; (v) $(-,+,+)$: II; (vi) $(-,-,+)$: III; (vii) $(+,-,-)$: VIII; (viii) $(-,+,-)$: VI."
+    },
+    {
+      "id": "ex-12-3",
+      "num": "12.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $A, B, C$ be the feet of perpendiculars from a point $P$ on the $x, y, z$-axes respectively. Find the coordinates of $A, B, C$ when $P$ is: (i) $(3, 4, 2)$, (ii) $(-5, 3, 7)$, (iii) $(4, -3, -5)$.",
+      "options": [],
+      "answer": "(i) $(3,0,0), (0,4,0), (0,0,2)$; (ii) $(-5,0,0), (0,3,0), (0,0,7)$; (iii) $(4,0,0), (0,-3,0), (0,0,-5)$",
+      "answerText": "(i) $(3,0,0), (0,4,0), (0,0,2)$; (ii) $(-5,0,0), (0,3,0), (0,0,7)$; (iii) $(4,0,0), (0,-3,0), (0,0,-5)$",
+      "solution": "Feet of perpendiculars from $(x, y, z)$ on the $x, y, z$-axes are $(x, 0, 0), (0, y, 0), (0, 0, z)$:\n(i) $(3, 0, 0), (0, 4, 0), (0, 0, 2)$.\n(ii) $(-5, 0, 0), (0, 3, 0), (0, 0, 7)$.\n(iii) $(4, 0, 0), (0, -3, 0), (0, 0, -5)$."
+    },
+    {
+      "id": "ex-12-4",
+      "num": "12.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let A, B, C be the feet of perpendiculars from a point P on the xy, yz and zx- planes respectively. Find the coordinates of A, B, C in each of the following where the point P is (i) (3, 4, 5) (ii) (–5, 3, 7) (iii) (4, – 3, – 5).",
+      "options": [],
+      "answer": "(i) $(3,4,0), (0,4,5), (3,0,5)$; (ii) $(-5,3,0), (0,3,7), (-5,0,7)$; (iii) $(4,-3,0), (0,-3,-5), (4,0,-5)$",
+      "answerText": "(i) $(3,4,0), (0,4,5), (3,0,5)$; (ii) $(-5,3,0), (0,3,7), (-5,0,7)$; (iii) $(4,-3,0), (0,-3,-5), (4,0,-5)$",
+      "solution": "Feet of perpendiculars from $(x, y, z)$ on $xy, yz, zx$-planes are $(x, y, 0), (0, y, z), (x, 0, z)$:\n(i) $(3, 4, 0), (0, 4, 5), (3, 0, 5)$.\n(ii) $(-5, 3, 0), (0, 3, 7), (-5, 0, 7)$.\n(iii) $(4, -3, 0), (0, -3, -5), (4, 0, -5)$."
+    },
+    {
+      "id": "ex-12-5",
+      "num": "12.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "How far apart are the points (2, 0, 0) and (–3, 0, 0)?",
+      "options": [],
+      "answer": "$5$ units",
+      "answerText": "$5$ units",
+      "solution": "Distance $= \\sqrt{(-3 - 2)^2 + 0 + 0} = |-5| = 5$ units."
+    },
+    {
+      "id": "ex-12-6",
+      "num": "12.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the distance from the origin to (6, 6, 7).",
+      "options": [],
+      "answer": "$11$ units",
+      "answerText": "$11$ units",
+      "solution": "Distance from $(0, 0, 0)$ to $(6, 6, 7)$ is $\\sqrt{36 + 36 + 49} = \\sqrt{121} = 11$ units."
+    },
+    {
+      "id": "ex-12-7",
+      "num": "12.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that if $x^2 + y^2 \\le 1$, then the point $\\left(x, y, \\sqrt{1 - x^2 - y^2}\\right)$ is at a distance $1$ unit from the origin.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Distance from origin $= \\sqrt{x^2 + y^2 + (1 - x^2 - y^2)} = \\sqrt{1} = 1$ unit."
+    },
+    {
+      "id": "ex-12-8",
+      "num": "12.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the point A (1, – 1, 3), B (2, – 4, 5) and (5, – 13, 11) are collinear.",
+      "options": [],
+      "answer": "Proved ($AB + BC = AC$)",
+      "answerText": "Proved ($AB + BC = AC$)",
+      "solution": "$AB = \\sqrt{1 + 9 + 4} = \\sqrt{14}$, $BC = \\sqrt{9 + 81 + 36} = 3\\sqrt{14}$, $AC = \\sqrt{16 + 144 + 64} = 4\\sqrt{14}$. Since $AB + BC = AC$, the points are collinear."
+    },
+    {
+      "id": "ex-12-9",
+      "num": "12.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three consecutive vertices of a parallelogram $ABCD$ are $A(6, -2, 4)$, $B(2, 4, -8)$, $C(-2, 2, 4)$. Find the coordinates of the fourth vertex $D$.",
+      "options": [],
+      "answer": "$(2, -4, 16)$",
+      "answerText": "$(2, -4, 16)$",
+      "solution": "Using $D = A + C - B$: $D = (6 - 2 - 2, -2 + 2 - 4, 4 + 4 - (-8)) = (2, -4, 16)$."
+    },
+    {
+      "id": "ex-12-10",
+      "num": "12.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the triangle ABC with vertices A (0, 4, 1), B (2, 3, – 1) and C (4, 5, 0) is right angled.",
+      "options": [],
+      "answer": "Proved ($AB^2 + BC^2 = AC^2$)",
+      "answerText": "Proved ($AB^2 + BC^2 = AC^2$)",
+      "solution": "$AB^2 = 4 + 1 + 4 = 9$, $BC^2 = 4 + 4 + 1 = 9$, $AC^2 = 16 + 1 + 1 = 18$. Since $AB^2 + BC^2 = AC^2$, $\\triangle ABC$ is right-angled at $B$."
+    },
+    {
+      "id": "ex-12-11",
+      "num": "12.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the third vertex of triangle whose centroid is origin and two vertices are (2, 4, 6) and (0, –2, –5).",
+      "options": [],
+      "answer": "$(-2, -2, -1)$",
+      "answerText": "$(-2, -2, -1)$",
+      "solution": "From $\\dfrac{x + 2 + 0}{3} = 0$, $\\dfrac{y + 4 - 2}{3} = 0$, $\\dfrac{z + 6 - 5}{3} = 0$: third vertex is $(-2, -2, -1)$."
+    },
+    {
+      "id": "ex-12-12",
+      "num": "12.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the centroid of a triangle, the mid-point of whose sides are D (1, 2, – 3), E (3, 0, 1) and F (– 1, 1, – 4).",
+      "options": [],
+      "answer": "$(1, 1, -2)$",
+      "answerText": "$(1, 1, -2)$",
+      "solution": "The centroid of $\\triangle ABC$ coincides with the centroid of $\\triangle DEF$:\n$G = \\left(\\dfrac{1 + 3 - 1}{3}, \\dfrac{2 + 0 + 1}{3}, \\dfrac{-3 + 1 - 4}{3}\\right) = (1, 1, -2)$."
+    },
+    {
+      "id": "ex-12-13",
+      "num": "12.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The mid-points of the sides of a triangle are (5, 7, 11), (0, 8, 5) and (2, 3, – 1). Find its vertices.",
+      "options": [],
+      "answer": "$(-3, 4, -7)$, $(7, 2, 5)$ and $(3, 12, 17)$",
+      "answerText": "$(-3, 4, -7)$, $(7, 2, 5)$ and $(3, 12, 17)$",
+      "solution": "If midpoints are $D(5, 7, 11), E(0, 8, 5), F(2, 3, -1)$, the vertices are $E + F - D$, $F + D - E$, $D + E - F$:\n- $A = (0 + 2 - 5, 8 + 3 - 7, 5 - 1 - 11) = (-3, 4, -7)$,\n- $B = (2 + 5 - 0, 3 + 7 - 8, -1 + 11 - 5) = (7, 2, 5)$,\n- $C = (5 + 0 - 2, 7 + 8 - 3, 11 + 5 + 1) = (3, 12, 17)$."
+    },
+    {
+      "id": "ex-12-14",
+      "num": "12.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three vertices of a Parallelogram ABCD are A (1, 2, 3), B (– 1, – 2, – 1) and C (2, 3, 2). Find the fourth vertex D.",
+      "options": [],
+      "answer": "$(4, 7, 6)$",
+      "answerText": "$(4, 7, 6)$",
+      "solution": "Using $D = A + C - B$: $D = (1 + 2 - (-1), 2 + 3 - (-2), 3 + 2 - (-1)) = (4, 7, 6)$."
+    },
+    {
+      "id": "ex-12-15",
+      "num": "12.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the coordinate of the points which trisect the line segment joining the points A (2, 1, – 3) and B (5, – 8, 3).",
+      "options": [],
+      "answer": "$(3, -2, -1)$ and $(4, -5, 1)$",
+      "answerText": "$(3, -2, -1)$ and $(4, -5, 1)$",
+      "solution": "Point dividing $AB$ in ratio $1 : 2$: $\\left(\\dfrac{5 + 4}{3}, \\dfrac{-8 + 2}{3}, \\dfrac{3 - 6}{3}\\right) = (3, -2, -1)$.\nPoint dividing $AB$ in ratio $2 : 1$: $\\left(\\dfrac{10 + 2}{3}, \\dfrac{-16 + 1}{3}, \\dfrac{6 - 3}{3}\\right) = (4, -5, 1)$."
+    },
+    {
+      "id": "ex-12-16",
+      "num": "12.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the origin is the centriod of a triangle ABC having vertices A (a, 1, 3), B (– 2, b, – 5) and C (4, 7, c), find the values of a, b, c.",
+      "options": [],
+      "answer": "$a = -2, b = -8, c = 2$",
+      "answerText": "$a = -2, b = -8, c = 2$",
+      "solution": "Setting centroid $= (0, 0, 0)$: $a - 2 + 4 = 0 \\implies a = -2$; $1 + b + 7 = 0 \\implies b = -8$; $3 - 5 + c = 0 \\implies c = 2$."
+    },
+    {
+      "id": "ex-12-17",
+      "num": "12.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let A (2, 2, – 3), B (5, 6, 9) and C (2, 7, 9) be the vertices of a triangle. The internal bisector of the angle A meets BC at the point D. Find the coordinates of D.",
+      "options": [],
+      "answer": "$\\left(\\dfrac{7}{2}, \\dfrac{13}{2}, 9\\right)$",
+      "answerText": "$\\left(\\dfrac{7}{2}, \\dfrac{13}{2}, 9\\right)$",
+      "solution": "$AB = \\sqrt{9 + 16 + 144} = 13$ and $AC = \\sqrt{0 + 25 + 144} = 13$.\nBy the angle-bisector theorem, $D$ divides $BC$ in ratio $AB : AC = 1 : 1$, so $D$ is the midpoint of $BC$: $\\left(\\dfrac{7}{2}, \\dfrac{13}{2}, 9\\right)$."
+    },
+    {
+      "id": "ex-12-18",
+      "num": "12.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the three points A (2, 3, 4), B (–1, 2, – 3) and C (– 4, 1, – 10) are collinear and find the ratio in which C divides AB.",
+      "options": [],
+      "answer": "Collinear; $C$ divides $AB$ externally in ratio $2 : 1$",
+      "answerText": "Collinear; $C$ divides $AB$ externally in ratio $2 : 1$",
+      "solution": "Suppose $C$ divides $AB$ in ratio $k : 1$: $\\dfrac{-k + 2}{k + 1} = -4 \\implies k = -2$.\nChecking $y, z$: $\\dfrac{2(-2) + 3}{-2 + 1} = 1$ and $\\dfrac{-3(-2) + 4}{-2 + 1} = -10$, which match $C(-4, 1, -10)$.\nHence $A, B, C$ are collinear and $C$ divides $AB$ externally in ratio $2 : 1$."
+    },
+    {
+      "id": "ex-12-19",
+      "num": "12.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The mid-point of the sides of a triangle are (1, 5, – 1), (0, 4, – 2) and (2, 3, 4). Find its vertices. Also find the centriod of the triangle.",
+      "options": [],
+      "answer": "Vertices $(3, 4, 5), (-1, 6, -7), (1, 2, 3)$; centroid $\\left(1, 4, \\dfrac{1}{3}\\right)$",
+      "answerText": "Vertices $(3, 4, 5), (-1, 6, -7), (1, 2, 3)$; centroid $\\left(1, 4, \\dfrac{1}{3}\\right)$",
+      "solution": "With midpoints $D(1, 5, -1), E(0, 4, -2), F(2, 3, 4)$:\n- $A = D + F - E = (3, 4, 5)$,\n- $B = D + E - F = (-1, 6, -7)$,\n- $C = E + F - D = (1, 2, 3)$.\nCentroid $= \\left(\\dfrac{1 + 0 + 2}{3}, \\dfrac{5 + 4 + 3}{3}, \\dfrac{-1 - 2 + 4}{3}\\right) = \\left(1, 4, \\dfrac{1}{3}\\right)$."
+    },
+    {
+      "id": "ex-12-20",
+      "num": "12.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that the points (0, – 1, – 7), (2, 1, – 9) and (6, 5, – 13) are collinear. Find the ratio in which the first point divides the join of the other two.",
+      "options": [],
+      "answer": "Collinear; ratio $1 : 3$ externally",
+      "answerText": "Collinear; ratio $1 : 3$ externally",
+      "solution": "Let $P(0, -1, -7)$ divide $Q(2, 1, -9)$ and $R(6, 5, -13)$ in ratio $k : 1$.\nFrom $x$-coordinate: $\\dfrac{6k + 2}{k + 1} = 0 \\implies k = -\\dfrac{1}{3}$.\nChecking $y, z$: $\\dfrac{5(-1/3) + 1}{2/3} = -1$ and $\\dfrac{-13(-1/3) - 9}{2/3} = -7$. Both match, so the points are collinear and $P$ divides $QR$ externally in ratio $1 : 3$."
+    },
+    {
+      "id": "ex-12-21",
+      "num": "12.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "What are the coordinates of the vertices of a cube whose edge is $2$ units, one of whose vertices coincides with the origin and the three edges passing through the origin coincide with the positive directions of the axes?",
+      "options": [],
+      "answer": "$(0,0,0), (2,0,0), (0,2,0), (0,0,2), (2,2,0), (0,2,2), (2,0,2), (2,2,2)$",
+      "answerText": "$(0,0,0), (2,0,0), (0,2,0), (0,0,2), (2,2,0), (0,2,2), (2,0,2), (2,2,2)$",
+      "solution": "Each coordinate of a vertex is either $0$ or $2$, giving the $8$ vertices: $(0,0,0), (2,0,0), (0,2,0), (0,0,2), (2,2,0), (0,2,2), (2,0,2), (2,2,2)$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNzAgMjA1IiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjIwNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSI5NSIgeTE9IjEzMCIgeDI9IjIzNSIgeTI9IjEzMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9Ijk1IiB5MT0iMTMwIiB4Mj0iOTUiIHkyPSIxNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9Ijk1IiB5MT0iMTMwIiB4Mj0iMzAiIHkyPSIxODgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogIDwhLS0gQ3ViZSBlZGdlcyAtLT4KICA8cG9seWdvbiBwb2ludHM9Ijk1LDU1IDE3NSw1NSAxNzUsMTMwIDk1LDEzMCIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMDcpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHBvbHlnb24gcG9pbnRzPSI1NSw5MCAxMzUsOTAgMTM1LDE2NSA1NSwxNjUiIGZpbGw9InJnYmEoNjcsNTYsMjAyLDAuMDgpIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPGxpbmUgeDE9Ijk1IiB5MT0iNTUiIHgyPSI1NSIgeTI9IjkwIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPGxpbmUgeDE9IjE3NSIgeTE9IjU1IiB4Mj0iMTM1IiB5Mj0iOTAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8bGluZSB4MT0iMTc1IiB5MT0iMTMwIiB4Mj0iMTM1IiB5Mj0iMTY1IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPGxpbmUgeDE9Ijk1IiB5MT0iMTMwIiB4Mj0iNTUiIHkyPSIxNjUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPgogIDx0ZXh0IHg9IjE3OCIgeT0iMTQ0IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzBmMTcyYSI+KDAsMiwwKTwvdGV4dD4KICA8dGV4dCB4PSI5OCIgeT0iNTAiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjMGYxNzJhIj4oMCwwLDIpPC90ZXh0PgogIDx0ZXh0IHg9IjE4IiB5PSIxNzAiIGZvbnQtc2l6ZT0iOS41IiBmaWxsPSIjMGYxNzJhIj4oMiwwLDApPC90ZXh0PgogIDx0ZXh0IHg9IjEzOSIgeT0iODgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPigyLDIsMik8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTM1IiBjeT0iOTAiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-12-22",
+      "num": "12.22",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The distance of point P(3, 4, 5) from the yz-plane is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$3$ units"
+        },
+        {
+          "key": "b",
+          "text": "$4$ units"
+        },
+        {
+          "key": "c",
+          "text": "$5$ units"
+        },
+        {
+          "key": "d",
+          "text": "$5\\sqrt{2}$ units"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$3$ units",
+      "solution": "Distance of $(x, y, z)$ from the $yz$-plane is $|x| = 3$ units. Correct option: (a)."
+    },
+    {
+      "id": "ex-12-23",
+      "num": "12.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "What is the length of foot of perpendicular drawn from the point P (3, 4, 5) on y-axis",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sqrt{41}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sqrt{34}$"
+        },
+        {
+          "key": "c",
+          "text": "$5$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\sqrt{34}$",
+      "solution": "Foot of perpendicular from $(3, 4, 5)$ on $y$-axis is $(0, 4, 0)$. Distance $= \\sqrt{3^2 + 0 + 5^2} = \\sqrt{34}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-12-24",
+      "num": "12.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Distance of the point (3, 4, 5) from the origin (0, 0, 0) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sqrt{50}$"
+        },
+        {
+          "key": "b",
+          "text": "$3$"
+        },
+        {
+          "key": "c",
+          "text": "$4$"
+        },
+        {
+          "key": "d",
+          "text": "$5$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\sqrt{50}$",
+      "solution": "Distance $= \\sqrt{3^2 + 4^2 + 5^2} = \\sqrt{50}$. Correct option: (a)."
+    },
+    {
+      "id": "ex-12-25",
+      "num": "12.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the distance between the points $(a, 0, 1)$ and $(0, 1, 2)$ is $\\sqrt{27}$, then the value of $a$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "5"
+        },
+        {
+          "key": "b",
+          "text": "± 5"
+        },
+        {
+          "key": "c",
+          "text": "– 5"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\pm 5$",
+      "solution": "$a^2 + 1^2 + 1^2 = 27 \\implies a^2 = 25 \\implies a = \\pm 5$. Correct option: (b)."
+    },
+    {
+      "id": "ex-12-26",
+      "num": "12.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "x-axis is the intersection of two planes",
+      "options": [
+        {
+          "key": "a",
+          "text": "xy and xz"
+        },
+        {
+          "key": "b",
+          "text": "yz and zx"
+        },
+        {
+          "key": "c",
+          "text": "xy and yz"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$xy$ and $xz$",
+      "solution": "The $x$-axis has $y = 0$ ($xz$-plane) and $z = 0$ ($xy$-plane), so it is the intersection of the $xy$ and $xz$-planes. Correct option: (a)."
+    },
+    {
+      "id": "ex-12-27",
+      "num": "12.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equation of y-axis is considered as",
+      "options": [
+        {
+          "key": "a",
+          "text": "x = 0, y = 0"
+        },
+        {
+          "key": "b",
+          "text": "y = 0, z = 0"
+        },
+        {
+          "key": "c",
+          "text": "z = 0, x = 0"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$z = 0, x = 0$",
+      "solution": "Every point on the $y$-axis has $x = 0$ and $z = 0$. Correct option: (c)."
+    },
+    {
+      "id": "ex-12-28",
+      "num": "12.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The point (–2, –3, –4) lies in the",
+      "options": [
+        {
+          "key": "a",
+          "text": "First octant"
+        },
+        {
+          "key": "b",
+          "text": "Seventh octant"
+        },
+        {
+          "key": "c",
+          "text": "Second octant"
+        },
+        {
+          "key": "d",
+          "text": "Eighth octant"
+        }
+      ],
+      "answer": "b",
+      "answerText": "Seventh octant",
+      "solution": "All three coordinates are negative $(-,-,-)$, which is the seventh octant. Correct option: (b)."
+    },
+    {
+      "id": "ex-12-29",
+      "num": "12.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A plane is parallel to yz-plane so it is perpendicular to:",
+      "options": [
+        {
+          "key": "a",
+          "text": "x-axis"
+        },
+        {
+          "key": "b",
+          "text": "y-axis"
+        },
+        {
+          "key": "c",
+          "text": "z-axis"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$x$-axis",
+      "solution": "The $yz$-plane (and any plane parallel to it) is perpendicular to the $x$-axis. Correct option: (a)."
+    },
+    {
+      "id": "ex-12-30",
+      "num": "12.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The locus of a point for which y = 0, z = 0 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "equation of x-axis"
+        },
+        {
+          "key": "b",
+          "text": "equation of y-axis"
+        },
+        {
+          "key": "c",
+          "text": "equation at z-axis"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "equation of $x$-axis",
+      "solution": "Points with $y = 0$ and $z = 0$ form the $x$-axis. Correct option: (a)."
+    },
+    {
+      "id": "ex-12-31",
+      "num": "12.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The locus of a point for which x = 0 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "xy-plane"
+        },
+        {
+          "key": "b",
+          "text": "yz-plane"
+        },
+        {
+          "key": "c",
+          "text": "zx-plane"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$yz$-plane",
+      "solution": "The set of all points with $x = 0$ is the $yz$-plane. Correct option: (b)."
+    },
+    {
+      "id": "ex-12-32",
+      "num": "12.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If a parallelopiped is formed by planes drawn through the points (5, 8, 10) and (3, 6, 8) parallel to the coordinate planes, then the length of diagonal of the parallelopiped is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2\\sqrt{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$3\\sqrt{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$2$"
+        },
+        {
+          "key": "d",
+          "text": "$3$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$2\\sqrt{3}$",
+      "solution": "Edge lengths are $|5 - 3| = 2$, $|8 - 6| = 2$, $|10 - 8| = 2$. Diagonal $= \\sqrt{2^2 + 2^2 + 2^2} = 2\\sqrt{3}$. Correct option: (a).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNzAgMTg1IiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHBvbHlnb24gcG9pbnRzPSI1NSw2NSAxODUsNjUgMTg1LDE0NSA1NSwxNDUiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjA3KSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDxwb2x5Z29uIHBvaW50cz0iNTUsNjUgMTAwLDMyIDIzMCwzMiAxODUsNjUiIGZpbGw9InJnYmEoNjcsNTYsMjAyLDAuMDcpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHBvbHlnb24gcG9pbnRzPSIxODUsNjUgMjMwLDMyIDIzMCwxMTIgMTg1LDE0NSIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMTIpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPGxpbmUgeDE9IjEwMCIgeTE9IjMyIiB4Mj0iMTAwIiB5Mj0iMTEyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogIDxsaW5lIHgxPSIxMDAiIHkxPSIxMTIiIHgyPSI1NSIgeTI9IjE0NSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz4KICA8bGluZSB4MT0iMTAwIiB5MT0iMTEyIiB4Mj0iMjMwIiB5Mj0iMTEyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjE0NSIgeDI9IjIzMCIgeTI9IjMyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPGNpcmNsZSBjeD0iNTUiIGN5PSIxNDUiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPgogIDxjaXJjbGUgY3g9IjIzMCIgY3k9IjMyIiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz4KICA8dGV4dCB4PSIxMjAiIHk9IjE2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj5EaWFnb25hbCBkID0g4oiaKGzCsiArIGLCsiArIGjCsik8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-12-33",
+      "num": "12.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "L is the foot of the perpendicular drawn from a point P (3, 4, 5) on the xy-plane. The coordinates of point L are",
+      "options": [
+        {
+          "key": "a",
+          "text": "(3, 0, 0)"
+        },
+        {
+          "key": "b",
+          "text": "(0, 4, 5)"
+        },
+        {
+          "key": "c",
+          "text": "(3, 0, 5)"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "d",
+      "answerText": "None of these (actual coordinates $(3, 4, 0)$)",
+      "solution": "Foot of perpendicular from $(3, 4, 5)$ on the $xy$-plane is $(3, 4, 0)$, which is not listed in (a)–(c). Correct option: (d)."
+    },
+    {
+      "id": "ex-12-34",
+      "num": "12.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "L is the foot of the perpendicular drawn from a point (3, 4, 5) on x-axis. The coordinates of L are",
+      "options": [
+        {
+          "key": "a",
+          "text": "(3, 0, 0)"
+        },
+        {
+          "key": "b",
+          "text": "(0, 4, 0)"
+        },
+        {
+          "key": "c",
+          "text": "(0, 0, 5)"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$(3, 0, 0)$",
+      "solution": "Foot of perpendicular from $(3, 4, 5)$ on the $x$-axis is $(3, 0, 0)$. Correct option: (a)."
+    },
+    {
+      "id": "ex-12-35",
+      "num": "12.35",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The three axes OX, OY, OZ determine ________.",
+      "options": [],
+      "answer": "three coordinate planes",
+      "answerText": "three coordinate planes",
+      "solution": "Taken in pairs, the axes $OX, OY, OZ$ determine three coordinate planes ($XY, YZ, ZX$)."
+    },
+    {
+      "id": "ex-12-36",
+      "num": "12.36",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The three planes determine a rectangular parallelopiped which has ________ of rectangular faces.",
+      "options": [],
+      "answer": "three pairs",
+      "answerText": "three pairs",
+      "solution": "A rectangular parallelopiped has $6$ rectangular faces arranged in three parallel opposite pairs."
+    },
+    {
+      "id": "ex-12-37",
+      "num": "12.37",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The coordinates of a point are the perpendicular distance from the ________ on the respectives axes.",
+      "options": [],
+      "answer": "origin to the feet of perpendiculars from the given point",
+      "answerText": "origin to the feet of perpendiculars from the given point",
+      "solution": "The coordinates of a point $P$ are the signed distances from the origin to the feet of perpendiculars drawn from the given point on the respective axes."
+    },
+    {
+      "id": "ex-12-38",
+      "num": "12.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The three coordinate planes divide the space into ________ parts.",
+      "options": [],
+      "answer": "eight",
+      "answerText": "eight",
+      "solution": "The three mutually perpendicular coordinate planes divide 3D space into eight octants."
+    },
+    {
+      "id": "ex-12-39",
+      "num": "12.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a point P lies in yz-plane, then the coordinates of a point on yz-plane is of the form ________.",
+      "options": [],
+      "answer": "$(0, y, z)$",
+      "answerText": "$(0, y, z)$",
+      "solution": "On the $yz$-plane, $x = 0$, so coordinates have the form $(0, y, z)$."
+    },
+    {
+      "id": "ex-12-40",
+      "num": "12.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of yz-plane is ________.",
+      "options": [],
+      "answer": "$x = 0$",
+      "answerText": "$x = 0$",
+      "solution": "The equation of the $yz$-plane is $x = 0$."
+    },
+    {
+      "id": "ex-12-41",
+      "num": "12.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the point P lies on z-axis, then coordinates of P are of the form ________.",
+      "options": [],
+      "answer": "$(0, 0, z)$",
+      "answerText": "$(0, 0, z)$",
+      "solution": "On the $z$-axis, $x = 0$ and $y = 0$, so coordinates are $(0, 0, z)$."
+    },
+    {
+      "id": "ex-12-42",
+      "num": "12.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of z-axis, are ________.",
+      "options": [],
+      "answer": "$x = 0, y = 0$",
+      "answerText": "$x = 0, y = 0$",
+      "solution": "The $z$-axis is the intersection of $x = 0$ and $y = 0$."
+    },
+    {
+      "id": "ex-12-43",
+      "num": "12.43",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A line is parallel to xy-plane if all the points on the line have equal ________.",
+      "options": [],
+      "answer": "$z$-coordinates",
+      "answerText": "$z$-coordinates",
+      "solution": "Every point on a line parallel to the $xy$-plane lies at the same signed height from it, so all points have equal $z$-coordinates."
+    },
+    {
+      "id": "ex-12-44",
+      "num": "12.44",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A line is parallel to x-axis if all the points on the line have equal ________.",
+      "options": [],
+      "answer": "$y$ and $z$-coordinates",
+      "answerText": "$y$ and $z$-coordinates",
+      "solution": "A line parallel to the $x$-axis has constant $y$- and $z$-coordinates."
+    },
+    {
+      "id": "ex-12-45",
+      "num": "12.45",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "x = a represent a plane parallel to ________.",
+      "options": [],
+      "answer": "$yz$-plane",
+      "answerText": "$yz$-plane",
+      "solution": "The plane $x = a$ is at constant distance $|a|$ from $x = 0$, so it is parallel to the $yz$-plane."
+    },
+    {
+      "id": "ex-12-46",
+      "num": "12.46",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The plane parallel to yz - plane is perpendicular to ________.",
+      "options": [],
+      "answer": "$x$-axis",
+      "answerText": "$x$-axis",
+      "solution": "Any plane parallel to the $yz$-plane is perpendicular to the $x$-axis."
+    },
+    {
+      "id": "ex-12-47",
+      "num": "12.47",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The length of the longest piece of a string that can be stretched straight in a rectangular room whose dimensions are 10, 13 and 8 units are ______.",
+      "options": [],
+      "answer": "$\\sqrt{333}$ units",
+      "answerText": "$\\sqrt{333}$ units",
+      "solution": "The longest straight string is the space diagonal of the room: $\\sqrt{10^2 + 13^2 + 8^2} = \\sqrt{100 + 169 + 64} = \\sqrt{333}$ units."
+    },
+    {
+      "id": "ex-12-48",
+      "num": "12.48",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the distance between the points (a, 2, 1) and (1, –1, 1) is 5, then a _______.",
+      "options": [],
+      "answer": "$a = 5$ or $-3$",
+      "answerText": "$a = 5$ or $-3$",
+      "solution": "$(a - 1)^2 + (2 + 1)^2 + (1 - 1)^2 = 25 \\implies (a - 1)^2 = 16 \\implies a - 1 = \\pm 4 \\implies a = 5$ or $-3$."
+    },
+    {
+      "id": "ex-12-49",
+      "num": "12.49",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the mid-points of the sides of a triangle AB; BC; CA are D (1, 2, – 3), E (3, 0, 1) and F (–1, 1, – 4), then the centriod of the triangle ABC is ________.",
+      "options": [],
+      "answer": "$(1, 1, -2)$",
+      "answerText": "$(1, 1, -2)$",
+      "solution": "Centroid of $\\triangle ABC$ equals centroid of $\\triangle DEF$: $\\left(\\dfrac{1 + 3 - 1}{3}, \\dfrac{2 + 0 + 1}{3}, \\dfrac{-3 + 1 - 4}{3}\\right) = (1, 1, -2)$."
+    },
+    {
+      "id": "ex-12-50",
+      "num": "12.50",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Match each item given under the column C1 to its correct answer given under column C2. Column C1 Column C2 (a) In xy-plane (i) Ist octant (b) Point (2, 3,4) lies in the (ii) yz-plane (c) Locus of the points having x (iii) z-coordinate is zero coordinate 0 is (d) A line is parallel to x-axis if and only (iv) z-axis (e) If x = 0, y = 0 taken together will (v) plane parallel to xy-plane represent the (f) z = c represent the plane (vi) if all the points on the line have equal y and z-coordinates. (g) Planes x = a, y = b represent the line (vii) from the point on the respective (h) Coordinates of a point are the (viii) parallel to z - axis. distances from the origin to the feet of perpendiculars (i) A ball is the solid region in the space (ix) disc enclosed by a (j) Region in the plane enclosed by a circle is (x) sphere known as a",
+      "options": [],
+      "answer": "(a)$\\leftrightarrow$(iii), (b)$\\leftrightarrow$(i), (c)$\\leftrightarrow$(ii), (d)$\\leftrightarrow$(vi), (e)$\\leftrightarrow$(iv), (f)$\\leftrightarrow$(v), (g)$\\leftrightarrow$(viii), (h)$\\leftrightarrow$(vii), (i)$\\leftrightarrow$(x), (j)$\\leftrightarrow$(ix)",
+      "answerText": "(a)$\\leftrightarrow$(iii), (b)$\\leftrightarrow$(i), (c)$\\leftrightarrow$(ii), (d)$\\leftrightarrow$(vi), (e)$\\leftrightarrow$(iv), (f)$\\leftrightarrow$(v), (g)$\\leftrightarrow$(viii), (h)$\\leftrightarrow$(vii), (i)$\\leftrightarrow$(x), (j)$\\leftrightarrow$(ix)",
+      "solution": "- (a) In $xy$-plane $\\implies z = 0$ (iii).\n- (b) $(2, 3, 4) \\to$ Ist octant (i).\n- (c) $x = 0 \\to yz$-plane (ii).\n- (d) Line $\\parallel x$-axis $\\implies$ equal $y, z$-coordinates (vi).\n- (e) $x = 0, y = 0 \\to z$-axis (iv).\n- (f) $z = c \\to$ plane $\\parallel xy$-plane (v).\n- (g) $x = a, y = b \\to$ line $\\parallel z$-axis (viii).\n- (h) Coordinates $\\to$ distances to feet of perpendiculars from the point on respective axes (vii).\n- (i) Ball $\\to$ enclosed by a sphere (x).\n- (j) Plane region enclosed by circle $\\to$ disc (ix)."
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch6-electromagnetic-induction",
+  "chapterTitle": "Electromagnetic Induction",
+  "section": "exemplar",
+  "count": 29,
+  "questions": [
+    {
+      "id": "ex-6-1",
+      "num": "6.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A square of side L meters lies in the x-y plane in a region, where the magnetic field is given by B = Bo (2 $\\hat{i}$ + 3$\\hat{j}$ + 4 $\\hat{k}$ ) T, where B is o constant. The magnitude of flux passing through the square is",
+      "options": [
+        {
+          "key": "a",
+          "text": "2 B o L2 Wb"
+        },
+        {
+          "key": "b",
+          "text": "3 B o L2 Wb"
+        },
+        {
+          "key": "c",
+          "text": "4 B o L2 Wb"
+        },
+        {
+          "key": "d",
+          "text": "29 Bo L2 Wb"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "The square of side $L$ lies in the $xy$-plane, so its area vector is $\\vec{A} = L^2\\hat{k}$.\n$$\\Phi = \\vec{B}\\cdot\\vec{A} = B_0(2\\hat{i} + 3\\hat{j} + 4\\hat{k})\\cdot(L^2\\hat{k}) = 4 B_0 L^2\\text{ Wb}.$$\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-6-2",
+      "num": "6.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A loop, made of straight edges has six corners at A(0,0,0), B(L,O,0) C(L,L,0), D(0,L,0) E(0,L,L) and F(0,0,L). A magnetic field B = Bo ($\\hat{i}$ + $\\hat{k}$ ) T is present in the region. The flux passing through the loop ABCDEFA (in that order) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "Bo L2 Wb"
+        },
+        {
+          "key": "b",
+          "text": "2 B o L2 Wb"
+        },
+        {
+          "key": "c",
+          "text": "2 Bo L Wb"
+        },
+        {
+          "key": "d",
+          "text": "4 Bo L2 Wb."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "The loop $ABCDEFA$ consists of two perpendicular square faces joined along $AD$: $ABCD$ in the $xy$-plane (area vector $+L^2\\hat{k}$) and $ADEFA$ in the $yz$-plane (area vector $+L^2\\hat{i}$). Total vector area $\\vec{A} = L^2(\\hat{i} + \\hat{k})$.\n$$\\Phi = \\vec{B}\\cdot\\vec{A} = B_0(\\hat{i} + \\hat{k})\\cdot L^2(\\hat{i} + \\hat{k}) = 2 B_0 L^2\\text{ Wb}.$$\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-6-3",
+      "num": "6.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A cylindrical bar magnet is rotated about its axis (Fig. 6.1). A wire is connected from the axis and is made to touch the cylindrical surface through a contact. Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "a direct current flows in the ammeter $A$"
+        },
+        {
+          "key": "b",
+          "text": "no current flows through the ammeter $A$"
+        },
+        {
+          "key": "c",
+          "text": "an alternating sinusoidal current flows through the ammeter $A$ with time period $T = 2\\pi/\\omega$"
+        },
+        {
+          "key": "d",
+          "text": "a time varying non-sinusoidal current flows through the ammeter $A$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "When the conducting cylindrical magnet rotates about its symmetry axis in its own axial magnetic field, free electrons inside the rotating cylinder experience a radial Lorentz force $q(\\vec{v} \\times \\vec{B})$, creating a steady motional emf between the axis and the cylindrical surface (Faraday unipolar dynamo). Hence a steady **direct current** flows through the ammeter $A$.\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-6-4",
+      "num": "6.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "There are two coils $A$ and $B$ as shown in Fig. 6.2. A current starts flowing in $B$ when $A$ is moved towards $B$ and stops when $A$ stops moving. The current in $B$ is counterclockwise while $B$ is kept stationary. We can infer that",
+      "options": [
+        {
+          "key": "a",
+          "text": "there is a constant current in the clockwise direction in $A$"
+        },
+        {
+          "key": "b",
+          "text": "there is a varying current in $A$"
+        },
+        {
+          "key": "c",
+          "text": "there is no current in $A$"
+        },
+        {
+          "key": "d",
+          "text": "there is a constant current in the counterclockwise direction in $A$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "Since current in $B$ stops as soon as $A$ stops moving, the current in $A$ must be **constant** (not time-varying). As $A$ moves towards $B$, Lenz's law requires the induced current in $B$ to repel $A$—meaning the facing sides of $A$ and $B$ have opposite/repelling current sense; in the NCERT Fig. 6.2 viewing convention, this corresponds to a constant counterclockwise current in $A$.\n\n**Correct Answer:** (d)"
+    },
+    {
+      "id": "ex-6-5",
+      "num": "6.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Same as Problem 6.4 except coil $A$ is made to rotate about a vertical axis (Fig. 6.3). No current flows in $B$ if $A$ is at rest. The current in coil $A$, when the current in $B$ (at $t = 0$) is counterclockwise and coil $A$ is as shown at $t = 0$, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "constant current clockwise"
+        },
+        {
+          "key": "b",
+          "text": "varying current clockwise"
+        },
+        {
+          "key": "c",
+          "text": "varying current counterclockwise"
+        },
+        {
+          "key": "d",
+          "text": "constant current counterclockwise"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Since no current flows in $B$ when $A$ is at rest, the current in $A$ is **constant**. By Lenz's law for the rotation shown in Fig. 6.3, to induce a counterclockwise current in $B$ at $t = 0$, coil $A$ must carry a **constant clockwise current**.\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-6-6",
+      "num": "6.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The self inductance L of a solenoid of length l and area of cross- section A, with a fixed number of turns N increases as",
+      "options": [
+        {
+          "key": "a",
+          "text": "l and A increase"
+        },
+        {
+          "key": "b",
+          "text": "l decreases and A increases"
+        },
+        {
+          "key": "c",
+          "text": "l increases and A decreases"
+        },
+        {
+          "key": "d",
+          "text": "both l and A decrease"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Self-inductance of a solenoid is $L = \\dfrac{\\mu_0 N^2 A}{l}$. For fixed $N$, $L$ increases when $l$ decreases and $A$ increases.\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-6-7",
+      "num": "6.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A metal plate is getting heated. It can be because",
+      "options": [
+        {
+          "key": "a",
+          "text": "a direct current is passing through the plate"
+        },
+        {
+          "key": "b",
+          "text": "it is placed in a time varying magnetic field."
+        },
+        {
+          "key": "c",
+          "text": "it is placed in a space varying magnetic field, but does not vary with time"
+        },
+        {
+          "key": "d",
+          "text": "a current (either direct or alternating) is passing through the plate"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "answerText": "(a), (b), (d)",
+      "solution": "A metal plate heats up due to Joule heating when either a direct or alternating current passes through it (**a**, **d**), or due to eddy currents induced by a **time-varying magnetic field** (**b**). A static spatially varying field induces no current in a stationary plate, so (c) is false.\n\n**Correct Answer:** (a), (b), (d)"
+    },
+    {
+      "id": "ex-6-8",
+      "num": "6.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "An e.m.f is produced in a coil, which is not connected to an external voltage source. This can be due to",
+      "options": [
+        {
+          "key": "a",
+          "text": "the coil being in a time varying magnetic field"
+        },
+        {
+          "key": "b",
+          "text": "the coil moving in a time varying magnetic field"
+        },
+        {
+          "key": "c",
+          "text": "the coil moving in a constant magnetic field"
+        },
+        {
+          "key": "d",
+          "text": "the coil is stationary in external spatially varying magnetic field, which does not change with time"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerText": "(a), (b), (c)",
+      "solution": "An emf is induced whenever magnetic flux through the coil changes with time—which occurs in (a), (b), and (c) (e.g., rotating or moving a coil out of a constant field). A stationary coil in a time-independent field has constant flux ($\\varepsilon = 0$), so (d) is false.\n\n**Correct Answer:** (a), (b), (c)"
+    },
+    {
+      "id": "ex-6-9",
+      "num": "6.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The mutual inductance M 12 of coil 1 with respect to coil 2",
+      "options": [
+        {
+          "key": "a",
+          "text": "increases when they are brought nearer"
+        },
+        {
+          "key": "b",
+          "text": "depends on the current passing through the coils"
+        },
+        {
+          "key": "c",
+          "text": "increases when one of them is rotated about an axis"
+        },
+        {
+          "key": "d",
+          "text": "is the same as M21 of coil 2 with respect to coil 1"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Mutual inductance $M_{12}$ depends only on geometry and relative orientation (not on current), **increases when the coils are brought closer** (**a**), and satisfies the reciprocity theorem $M_{12} = M_{21}$ (**d**).\n\n**Correct Answer:** (a), (d)"
+    },
+    {
+      "id": "ex-6-10",
+      "num": "6.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A circular coil expands radially in a region of magnetic field and no electromotive force is produced in the coil. This can be because",
+      "options": [
+        {
+          "key": "a",
+          "text": "the magnetic field is constant"
+        },
+        {
+          "key": "b",
+          "text": "the magnetic field is in the same plane as the circular coil and it may or may not vary"
+        },
+        {
+          "key": "c",
+          "text": "the magnetic field has a perpendicular (to the plane of the coil) component whose magnitude is decreasing suitably"
+        },
+        {
+          "key": "d",
+          "text": "there is a constant magnetic field in the perpendicular (to the plane of the coil) direction"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "Zero induced emf means $\\dfrac{d\\Phi}{dt} = 0$ even as area $A$ increases. This happens if:\n- $\\vec{B}$ lies in the plane of the coil so $\\Phi = 0$ always — **(b)**,\n- $B_\\perp$ decreases in exact inverse proportion to $A$ so that $\\Phi = B_\\perp A$ remains constant — **(c)**.\n\n**Correct Answer:** (b), (c)"
+    },
+    {
+      "id": "ex-6-11",
+      "num": "6.11",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider a magnet surrounded by a wire with an on/off switch $S$ (Fig. 6.4). If the switch is thrown from the off position (open circuit) to the on position (closed circuit), will a current flow in the circuit? Explain.",
+      "options": [],
+      "answer": "No; neither the magnet nor the wire moves, so magnetic flux through the loop does not change with time.",
+      "answerText": "No; magnetic flux does not change with time.",
+      "solution": "**No.** Closing the switch does not move the wire (motional emf $= 0$) and does not change the stationary magnet's field ($\\partial\\vec{B}/\\partial t = 0$). Since magnetic flux through the loop does not change with time, no emf or current is induced."
+    },
+    {
+      "id": "ex-6-12",
+      "num": "6.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A wire in the form of a tightly wound solenoid is connected to a DC source, and carries a current. If the coil is stretched so that there are gaps between successive elements of the spiral coil, will the ring current increase or decrease? Explain.",
+      "options": [],
+      "answer": "Current increases momentarily.",
+      "answerText": "Current increases momentarily.",
+      "solution": "When the tightly wound solenoid is stretched, gaps appear between turns, allowing magnetic flux to leak out (self-inductance $L = \\mu_0 N^2 A / l$ decreases and flux drops). By Lenz's law, an induced emf acts in the direction of the existing current to oppose this decrease in flux, so the **current momentarily increases**."
+    },
+    {
+      "id": "ex-6-13",
+      "num": "6.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A solenoid is connected to a battery so that a steady current flows through it. If an iron core is inserted into the solenoid, will the current increase or decrease? Explain.",
+      "options": [],
+      "answer": "Current decreases momentarily.",
+      "answerText": "Current decreases momentarily.",
+      "solution": "Inserting a ferromagnetic iron core sharply increases the magnetic field and magnetic flux through the solenoid. By Lenz's law, an opposing back emf is induced to resist this increase in flux, causing the **current to momentarily decrease**."
+    },
+    {
+      "id": "ex-6-14",
+      "num": "6.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider a metal ring kept on top of a fixed solenoid (say on a cardboard) (Fig. 6.5). The centre of the ring coincides with the axis of the solenoid. If the current is suddenly switched on, the metal ring jumps up. Explain.",
+      "options": [],
+      "answer": "Induced current in the ring flows opposite to the solenoid current (Lenz's law), creating a repulsive upward magnetic force that makes the ring jump.",
+      "answerText": "Opposing induced current creates an upward repulsive force (Lenz's law).",
+      "solution": "When the solenoid current is switched on, magnetic flux through the metal ring suddenly increases from zero. By Lenz's law, an induced current is set up in the ring in the **opposite sense** to the solenoid current (creating an opposing like-pole facing the solenoid). The resulting **upward repulsive magnetic force** exceeds the weight of the ring, making it jump up."
+    },
+    {
+      "id": "ex-6-15",
+      "num": "6.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider a metal ring kept (supported by a cardboard) on top of a Fig. 6.5 fixed solenoid carrying a current I (see Fig 6.5). The centre of the ring coincides with the axis of the solenoid. If the current in the solenoid is switched off, what will happen to the ring?",
+      "options": [],
+      "answer": "Induced current flows in the same sense as the solenoid current, creating a downward attractive force that presses the ring against the cardboard.",
+      "answerText": "Downward attractive force presses the ring against the cardboard (it does not jump).",
+      "solution": "When the solenoid current is switched off, the magnetic flux through the ring decreases rapidly. By Lenz's law, the induced current in the ring flows in the **same sense** as the solenoid current to oppose the drop in flux. Parallel currents in the same sense attract each other, producing a **downward force** that presses the ring onto the cardboard—so it does not jump."
+    },
+    {
+      "id": "ex-6-16",
+      "num": "6.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider a metallic pipe with an inner radius of $1\\text{ cm}$. If a cylindrical bar magnet of radius $0.8\\text{ cm}$ is dropped through the pipe, it takes more time to come down than it takes for a similar unmagnetised cylindrical iron bar dropped through the metallic pipe. Explain.",
+      "options": [],
+      "answer": "Eddy currents induced in the metallic pipe oppose the magnet's fall (Lenz's law), reducing its downward acceleration below $g$, whereas the unmagnetised bar falls freely with acceleration $g$.",
+      "answerText": "Eddy currents in the pipe oppose the falling magnet, reducing its acceleration below $g$.",
+      "solution": "As the bar magnet falls through the metallic pipe, the changing magnetic flux induces **eddy currents** in the walls of the pipe. By Lenz's law, these eddy currents exert an upward retarding magnetic force opposing the magnet's motion, so its downward acceleration is strictly less than $g$ and it takes longer to fall. No eddy currents are induced by the unmagnetised iron bar, which falls freely with acceleration $g$."
+    },
+    {
+      "id": "ex-6-18",
+      "num": "6.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider a closed loop $C$ in a magnetic field (Fig. 6.7). If we choose two different surfaces $S_1$ and $S_2$ having $C$ as their common boundary, would we get the same value for magnetic flux through both? Justify your answer.",
+      "options": [],
+      "answer": "Yes; since $\\oint \\vec{B}\\cdot d\\vec{S} = 0$ (no magnetic monopoles), the closed surface formed by $S_1$ and $S_2$ has zero net flux, so $\\Phi_{S_1} = \\Phi_{S_2}$.",
+      "answerText": "Yes, by Gauss's law for magnetism ($\\oint \\vec{B}\\cdot d\\vec{S} = 0$), $\\Phi_{S_1} = \\Phi_{S_2}$.",
+      "solution": "**Yes**, both surfaces yield the exact same magnetic flux.\n\nThe two open surfaces $S_1$ and $S_2$ sharing the boundary $C$ together form a closed surface $S = S_1 \\cup S_2$. Because magnetic field lines are continuous closed loops (no magnetic monopoles), Gauss's law for magnetism gives\n$$\\oint_S \\vec{B}\\cdot d\\vec{S} = \\Phi_{S_1} - \\Phi_{S_2} = 0 \\implies \\Phi_{S_1} = \\Phi_{S_2}$$\n(every field line entering through $S_1$ must exit through $S_2$)."
+    },
+    {
+      "id": "ex-6-20",
+      "num": "6.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A current vs time graph of the current passing through a solenoid is shown in Fig. 6.9. For which time interval is the back emf ($u$) maximum? If the back emf at $t = 3\\text{ s}$ is $e$, find the back emf at $t = 7\\text{ s}$, $15\\text{ s}$ and $40\\text{ s}$. ($OA$, $AB$, and $BC$ are straight line segments.)",
+      "options": [],
+      "answer": "Maximum in $5\\text{ s} < t < 10\\text{ s}$; at $t = 7\\text{ s}$: $-2e$; at $t = 15\\text{ s}$: $+e/4$; at $t = 40\\text{ s}$: $0$.",
+      "answerText": "Max in $5\\text{ s} < t < 10\\text{ s}$; $u(7\\text{ s}) = -2e$, $u(15\\text{ s}) = +e/4$, $u(40\\text{ s}) = 0$.",
+      "solution": "Back emf is $u = -L\\dfrac{dI}{dt}$ (magnitude proportional to the slope $|dI/dt|$ of the $I$–$t$ graph):\n- On $OA$ ($0 < t < 5\\text{ s}$): slope $= \\dfrac{1 - 0}{5 - 0} = +\\dfrac{1}{5}\\text{ A/s}$. Given $u(3\\text{ s}) = e \\implies L/5 = |e|$.\n- On $AB$ ($5 < t < 10\\text{ s}$): slope $= \\dfrac{-1 - 1}{10 - 5} = -\\dfrac{2}{5}\\text{ A/s}$ — **steepest slope**, so back emf is maximum in $5\\text{ s} < t < 10\\text{ s}$, with $u(7\\text{ s}) = -2e$.\n- On $BC$ ($10 < t < 30\\text{ s}$): slope $= \\dfrac{0 - (-1)}{30 - 10} = +\\dfrac{1}{20}\\text{ A/s}$, so $u(15\\text{ s}) = \\dfrac{1/20}{1/5}e = +\\dfrac{e}{4}$.\n- Beyond $C$ ($t > 30\\text{ s}$): $I = 0$ (constant), slope $= 0$, so $u(40\\text{ s}) = 0$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDYuOSBDdXJyZW50IHZlcnN1cyB0aW1lIGdyYXBoIGZvciBzb2xlbm9pZCI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iNDgiIHkxPSIxMDUiIHgyPSIzNTIiIHkyPSIxMDUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSI0OCIgeTE9IjE3OCIgeDI9IjQ4IiB5Mj0iMjUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjM1OCIgeT0iMTA5IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj50KHMpPC90ZXh0Pjx0ZXh0IHg9IjQyIiB5PSIzMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+SShBKTwvdGV4dD48cG9seWxpbmUgcG9pbnRzPSI0OCwxMDUgODQsNjAgMTIwLDE1MCAyNjQsMTA1IDMzNiwxMDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48Y2lyY2xlIGN4PSI4NCIgY3k9IjYwIiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSI4NCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QSg1LCAxKTwvdGV4dD48Y2lyY2xlIGN4PSIxMjAiIGN5PSIxNTAiIHI9IjMuNSIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjEyMCIgeT0iMTY4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPkIoMTAsIOKIkjEpPC90ZXh0PjxjaXJjbGUgY3g9IjI2NCIgY3k9IjEwNSIgcj0iMy41IiBmaWxsPSIjMTU4MDNkIi8+PHRleHQgeD0iMjY0IiB5PSI5NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5DKDMwLCAwKTwvdGV4dD48dGV4dCB4PSIzMzYiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+NDA8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyMDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gNi45OiBNYXggfGRJL2R0fCBvbiBBQiAoNeKAkzEwIHMpIOKHkiBtYXggYmFjayBlbWY8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-6-21",
+      "num": "6.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "There are two coils A and B seperated by some distance. If a current of 2 A flows through A, a magnetic flux of $10^{-2}$ Wb passes through B (no current through B). If no current passes through A and a current of 1 A passes through B, what is the flux through A?",
+      "options": [],
+      "answer": "$5 \\times 10^{-3}\\text{ Wb}$",
+      "answerText": "$5 \\times 10^{-3}\\text{ Wb}$",
+      "solution": "Mutual inductance between coils $A$ and $B$:\n$$M = \\dfrac{\\Phi_B}{I_A} = \\dfrac{10^{-2}\\text{ Wb}}{2\\text{ A}} = 5 \\times 10^{-3}\\text{ H}.$$\n\nBy reciprocity ($M_{AB} = M_{BA} = M$), when $I_B = 1\\text{ A}$ flows through $B$, the flux through $A$ is\n$$\\Phi_A = M I_B = (5 \\times 10^{-3})(1) = 5 \\times 10^{-3}\\text{ Wb}.$$\n\n**Answer:** $5 \\times 10^{-3}\\text{ Wb}$."
+    },
+    {
+      "id": "ex-6-22",
+      "num": "6.22",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A magnetic field $\\vec{B} = B_0 \\sin(\\omega t)\\hat{k}$ covers a large region where a wire $AB$ (of length $d$ and resistance $R$) slides smoothly at constant velocity $v\\hat{i}$ over two parallel negligible-resistance conductors separated by distance $d$ in the $xy$-plane (Fig. 6.10). Find the current in the circuit and the external force needed to keep $AB$ moving at constant velocity.",
+      "options": [],
+      "answer": "$I = \\dfrac{B_0 d v}{R}\\big[\\sin(\\omega t) + \\omega t\\cos(\\omega t)\\big]$ (clockwise); $F = \\dfrac{B_0^2 d^2 v}{R}\\sin(\\omega t)\\big[\\sin(\\omega t) + \\omega t\\cos(\\omega t)\\big]$ along $+\\hat{i}$.",
+      "answerText": "$I = \\dfrac{B_0 d v}{R}[\\sin(\\omega t) + \\omega t\\cos(\\omega t)]$; $F = I d B_0 \\sin(\\omega t)$ along $+\\hat{i}$.",
+      "solution": "At time $t$, wire $AB$ is at $x(t) = vt$, so the area of the loop is $A(t) = d v t$ and the magnetic flux is\n$$\\Phi(t) = B(t) A(t) = B_0 d v t \\sin(\\omega t).$$\n\nBy Faraday's law, the induced emf magnitude is\n$$\\varepsilon = \\dfrac{d\\Phi}{dt} = B_0 d v\\big[\\sin(\\omega t) + \\omega t\\cos(\\omega t)\\big].$$\nInduced current (clockwise):\n$$I(t) = \\dfrac{\\varepsilon}{R} = \\dfrac{B_0 d v}{R}\\big[\\sin(\\omega t) + \\omega t\\cos(\\omega t)\\big].$$\n\nExternal force required to balance the opposing magnetic force $I d B(t)$ and maintain constant velocity $v$:\n$$F = I d B(t) = \\dfrac{B_0^2 d^2 v}{R}\\sin(\\omega t)\\big[\\sin(\\omega t) + \\omega t\\cos(\\omega t)\\big]\\text{ along }+\\hat{i}.$$"
+    },
+    {
+      "id": "ex-6-23",
+      "num": "6.23",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A conducting wire $XY$ of mass $m$ and negligible resistance slides smoothly on two parallel conducting rails separated by $l$ (Fig. 6.11). The closed circuit has resistance $R$ in arm $AC$, and $\\vec{B} = B(t)\\hat{k}$. (i) Write the equation for the acceleration of wire $XY$. (ii) If $B$ is independent of time, obtain $v(t)$ assuming $v(0) = u_0$. (iii) For (ii), show that the decrease in kinetic energy of $XY$ equals the heat lost in $R$.",
+      "options": [],
+      "answer": "(i) $m\\dfrac{dv}{dt} = -\\dfrac{B l^2}{R}\\left(x\\dfrac{dB}{dt} + B v\\right)$; (ii) $v(t) = u_0 e^{-B^2 l^2 t / (m R)}$; (iii) $H = \\dfrac{1}{2} m u_0^2 = \\Delta K$.",
+      "answerText": "(i) $m a = -\\dfrac{Bl^2}{R}(x\\dot{B} + Bv)$; (ii) $v(t) = u_0 e^{-B^2 l^2 t / mR}$; (iii) $H = \\tfrac{1}{2}m u_0^2$.",
+      "solution": "(i) Magnetic flux through the loop at position $x(t)$ is $\\Phi = B(t) l x(t)$. Induced emf:\n$$\\varepsilon = -\\dfrac{d\\Phi}{dt} = -l\\left(x\\dfrac{dB}{dt} + B v\\right), \\qquad I = \\dfrac{\\varepsilon}{R}.$$\nThe magnetic force on $XY$ opposes the motion: $F = I l B$, giving the equation of motion:\n$$m\\dfrac{dv}{dt} = -\\dfrac{B l^2}{R}\\left(x\\dfrac{dB}{dt} + B v\\right).$$\n\n(ii) If $B$ is constant ($dB/dt = 0$):\n$$\\dfrac{dv}{dt} = -\\dfrac{B^2 l^2}{m R} v \\implies v(t) = u_0 \\exp\\!\\left(-\\dfrac{B^2 l^2}{m R} t\\right).$$\n\n(iii) Total Joule heat dissipated in $R$ from $t = 0$ to $\\infty$:\n$$H = \\int_0^{\\infty} I^2 R\\,dt = \\int_0^{\\infty} \\dfrac{B^2 l^2 u_0^2}{R} e^{-2 B^2 l^2 t / (m R)}\\,dt = \\dfrac{B^2 l^2 u_0^2}{R}\\cdot\\dfrac{m R}{2 B^2 l^2} = \\dfrac{1}{2} m u_0^2 = K_i - K_f.$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDYuMTEgU2xpZGluZyB3aXJlIFhZIG9uIHBhcmFsbGVsIGNvbmR1Y3RpbmcgcmFpbHMgaW4gbWFnbmV0aWMgZmllbGQiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iNjUiIHk9IjQ2IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGY3NjZlIiBvcGFjaXR5PSIwLjUiPuKKmTwvdGV4dD48dGV4dCB4PSI2NSIgeT0iOTAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjY1IiB5PSIxMzQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjY1IiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjExNyIgeT0iNDYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjExNyIgeT0iOTAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjExNyIgeT0iMTM0IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGY3NjZlIiBvcGFjaXR5PSIwLjUiPuKKmTwvdGV4dD48dGV4dCB4PSIxMTciIHk9IjE3OCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmNzY2ZSIgb3BhY2l0eT0iMC41Ij7iipk8L3RleHQ+PHRleHQgeD0iMTY5IiB5PSI0NiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmNzY2ZSIgb3BhY2l0eT0iMC41Ij7iipk8L3RleHQ+PHRleHQgeD0iMTY5IiB5PSI5MCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmNzY2ZSIgb3BhY2l0eT0iMC41Ij7iipk8L3RleHQ+PHRleHQgeD0iMTY5IiB5PSIxMzQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjE2OSIgeT0iMTc4IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGY3NjZlIiBvcGFjaXR5PSIwLjUiPuKKmTwvdGV4dD48dGV4dCB4PSIyMjEiIHk9IjQ2IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGY3NjZlIiBvcGFjaXR5PSIwLjUiPuKKmTwvdGV4dD48dGV4dCB4PSIyMjEiIHk9IjkwIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGY3NjZlIiBvcGFjaXR5PSIwLjUiPuKKmTwvdGV4dD48dGV4dCB4PSIyMjEiIHk9IjEzNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmNzY2ZSIgb3BhY2l0eT0iMC41Ij7iipk8L3RleHQ+PHRleHQgeD0iMjIxIiB5PSIxNzgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjI3MyIgeT0iNDYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjI3MyIgeT0iOTAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjI3MyIgeT0iMTM0IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGY3NjZlIiBvcGFjaXR5PSIwLjUiPuKKmTwvdGV4dD48dGV4dCB4PSIyNzMiIHk9IjE3OCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmNzY2ZSIgb3BhY2l0eT0iMC41Ij7iipk8L3RleHQ+PHRleHQgeD0iMzI1IiB5PSI0NiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmNzY2ZSIgb3BhY2l0eT0iMC41Ij7iipk8L3RleHQ+PHRleHQgeD0iMzI1IiB5PSI5MCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmNzY2ZSIgb3BhY2l0eT0iMC41Ij7iipk8L3RleHQ+PHRleHQgeD0iMzI1IiB5PSIxMzQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiIG9wYWNpdHk9IjAuNSI+4oqZPC90ZXh0Pjx0ZXh0IHg9IjMyNSIgeT0iMTc4IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGY3NjZlIiBvcGFjaXR5PSIwLjUiPuKKmTwvdGV4dD48bGluZSB4MT0iNzUiIHkxPSI1OCIgeDI9IjMyNSIgeTI9IjU4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9Ijc1IiB5MT0iMTUyIiB4Mj0iMzI1IiB5Mj0iMTUyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMi4yIi8+PGxpbmUgeDE9Ijc1IiB5MT0iNTgiIHgyPSI3NSIgeTI9IjE1MiIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIuNiIvPjx0ZXh0IHg9IjU4IiB5PSIxMDgiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+UjwvdGV4dD48bGluZSB4MT0iMjMwIiB5MT0iNTIiIHgyPSIyMzAiIHkyPSIxNTgiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIzLjQiLz48dGV4dCB4PSIyMzAiIHk9IjQyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5YPC90ZXh0Pjx0ZXh0IHg9IjIzMCIgeT0iMTc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5ZPC90ZXh0PjxsaW5lIHgxPSIyMzYiIHkxPSIxMDUiIHgyPSIyODgiIHkyPSIxMDUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjIiIG1hcmtlci1lbmQ9InVybCgjYXJyLWluZGlnbykiLz48dGV4dCB4PSIyNjUiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj52KHQpPC90ZXh0Pjx0ZXh0IHg9IjE1MiIgeT0iMTY4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMxZTI5M2IiPngodCk8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyMDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gNi4xMTogU2xpZGluZyByb2QgWFkgb24gcmFpbHMgd2l0aCByZXNpc3RvciBSIGluIEIodClrzII8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-6-24",
+      "num": "6.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "$ODBAC$ is a fixed rectangular conductor of negligible resistance ($CO$ is not connected, $OD = OC = l$, $BD = AC = l$) and $OP$ is a conducting rod rotating clockwise with angular velocity $\\omega$ in a uniform normal magnetic field $B$ (Fig. 6.12). The rotating rod has resistance $\\lambda$ per unit length. Find the current in $OP$ as it rotates by $180^\\circ$.",
+      "options": [],
+      "answer": "$I = \\dfrac{B \\omega l}{2\\lambda \\cos\\theta}$ for $0 \\le \\theta < \\pi/4$; $I = \\dfrac{B \\omega l}{2\\lambda \\sin\\theta}$ for $\\pi/4 \\le \\theta < 3\\pi/4$; $I = -\\dfrac{B \\omega l}{2\\lambda \\cos\\theta}$ for $3\\pi/4 \\le \\theta \\le \\pi$ (where $\\theta = \\omega t$).",
+      "answerText": "$I = \\dfrac{B\\omega l}{2\\lambda \\cos\\theta}$ ($0 \\le \\theta < \\pi/4$), $\\dfrac{B\\omega l}{2\\lambda \\sin\\theta}$ ($\\pi/4 \\le \\theta < 3\\pi/4$), $\\dfrac{B\\omega l}{2\\lambda |\\cos\\theta|}$ ($3\\pi/4 \\le \\theta \\le \\pi$).",
+      "solution": "Let $\\theta = \\omega t$ be the angle made by $OP$ with $OD$, and let $r(\\theta)$ be the active length of $OP$ from $O$ to the point of contact on the frame.\n\nThe motional emf along the rotating segment of length $r$ is $\\varepsilon = \\dfrac{1}{2} B \\omega r^2$, and its resistance is $R = \\lambda r$, so the current is simply\n$$I(\\theta) = \\dfrac{\\varepsilon}{R} = \\dfrac{B \\omega r(\\theta)}{2\\lambda}.$$\n\n- For $0 \\le \\theta < \\pi/4$ (contact on $BD$): $r(\\theta) = \\dfrac{l}{\\cos\\theta} \\implies I = \\dfrac{B \\omega l}{2\\lambda \\cos\\theta}$.\n- For $\\pi/4 \\le \\theta < 3\\pi/4$ (contact on $AB$): $r(\\theta) = \\dfrac{l}{\\sin\\theta} \\implies I = \\dfrac{B \\omega l}{2\\lambda \\sin\\theta}$.\n- For $3\\pi/4 \\le \\theta \\le \\pi$ (contact on $AC$): $r(\\theta) = \\dfrac{l}{|\\cos\\theta|} \\implies I = \\dfrac{B \\omega l}{2\\lambda |\\cos\\theta|}$."
+    },
+    {
+      "id": "ex-6-25",
+      "num": "6.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider an infinitely long wire carrying a current $I(t)$ with $\\dfrac{dI}{dt} = \\lambda = \\text{constant}$. Find the current produced in the rectangular loop $ABCD$ of length $l$, width $x$, nearest edge at distance $x_0$ from the wire, and resistance $R$ (Fig. 6.13).",
+      "options": [],
+      "answer": "$I_{\\text{ind}} = \\dfrac{\\mu_0 \\lambda l}{2\\pi R}\\ln\\!\\left(1 + \\dfrac{x}{x_0}\\right)$",
+      "answerText": "$I_{\\text{ind}} = \\dfrac{\\mu_0 \\lambda l}{2\\pi R}\\ln\\!\\left(\\dfrac{x_0 + x}{x_0}\\right)$",
+      "solution": "At distance $r$ from the long straight wire, $B(r) = \\dfrac{\\mu_0 I(t)}{2\\pi r}$. Integrating over strips of width $dr$ and length $l$ from $r = x_0$ to $r = x_0 + x$:\n$$\\Phi(t) = \\int_{x_0}^{x_0 + x} \\dfrac{\\mu_0 I(t)}{2\\pi r}\\,l\\,dr = \\dfrac{\\mu_0 l I(t)}{2\\pi}\\ln\\!\\left(\\dfrac{x_0 + x}{x_0}\\right).$$\n\nInduced emf and current (with $dI/dt = \\lambda$):\n$$\\varepsilon = \\dfrac{d\\Phi}{dt} = \\dfrac{\\mu_0 \\lambda l}{2\\pi}\\ln\\!\\left(1 + \\dfrac{x}{x_0}\\right), \\qquad I_{\\text{ind}} = \\dfrac{\\varepsilon}{R} = \\dfrac{\\mu_0 \\lambda l}{2\\pi R}\\ln\\!\\left(1 + \\dfrac{x}{x_0}\\right).$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDYuMTMgUmVjdGFuZ3VsYXIgbG9vcCBBQkNEIG5lYXIgbG9uZyBzdHJhaWdodCBjdXJyZW50LWNhcnJ5aW5nIHdpcmUiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjY1IiB5MT0iMzAiIHgyPSI2NSIgeTI9IjE4OCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuOCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjx0ZXh0IHg9IjQ4IiB5PSIxMTAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+SSh0KTwvdGV4dD48cmVjdCB4PSIxNDUiIHk9IjU1IiB3aWR0aD0iMTQ1IiBoZWlnaHQ9Ijk1IiBmaWxsPSIjZGJlYWZlIiBmaWxsLW9wYWNpdHk9IjAuMjIiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48cmVjdCB4PSIyMDAiIHk9IjU1IiB3aWR0aD0iMTQiIGhlaWdodD0iOTUiIGZpbGw9IiNjY2ZiZjEiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48dGV4dCB4PSIyMDciIHk9IjQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5kcjwvdGV4dD48dGV4dCB4PSIxMzYiIHk9IjU1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5BPC90ZXh0Pjx0ZXh0IHg9IjI5NiIgeT0iNTUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkI8L3RleHQ+PHRleHQgeD0iMjk2IiB5PSIxNTYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkM8L3RleHQ+PHRleHQgeD0iMTM2IiB5PSIxNTYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkQ8L3RleHQ+PHRleHQgeD0iMTA1IiB5PSIxNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzFlMjkzYiI+eOKCgDwvdGV4dD48dGV4dCB4PSIyMTgiIHk9IjE3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMWUyOTNiIj54ICh3aWR0aCk8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyMDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gNi4xMzogzqYgPSAozrzigoAgSSBsIC8gMs+AKSBsbigoeOKCgCArIHgpL3jigoApPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-6-26",
+      "num": "6.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A rectangular loop of wire $ABCD$ (length $L_1$, width $L_2$, nearest edge at distance $x$ from the wire, resistance $R$) is kept close to an infinitely long wire carrying current $I(t) = I_0(1 - t/T)$ for $0 \\le t \\le T$ and $I(t) = 0$ for $t > T$ (Fig. 6.14). Find the total charge passing through a given point in the loop in time $T$.",
+      "options": [],
+      "answer": "$Q = \\dfrac{\\mu_0 I_0 L_1}{2\\pi R}\\ln\\!\\left(\\dfrac{L_2 + x}{x}\\right)$",
+      "answerText": "$Q = \\dfrac{\\mu_0 I_0 L_1}{2\\pi R}\\ln\\!\\left(1 + \\dfrac{L_2}{x}\\right)$",
+      "solution": "Total induced charge depends only on the net change in magnetic flux: $Q = \\int_0^T I_{\\text{ind}}\\,dt = \\dfrac{|\\Delta\\Phi|}{R}$.\n\nInitial flux at $t = 0$ (when $I = I_0$) is\n$$\\Phi_i = \\int_x^{x + L_2} \\dfrac{\\mu_0 I_0}{2\\pi r}\\,L_1\\,dr = \\dfrac{\\mu_0 I_0 L_1}{2\\pi}\\ln\\!\\left(\\dfrac{L_2 + x}{x}\\right),$$\nand final flux at $t = T$ (when $I = 0$) is $\\Phi_f = 0$. Therefore,\n$$Q = \\dfrac{\\Phi_i - \\Phi_f}{R} = \\dfrac{\\mu_0 I_0 L_1}{2\\pi R}\\ln\\!\\left(\\dfrac{L_2 + x}{x}\\right).$$"
+    },
+    {
+      "id": "ex-6-28",
+      "num": "6.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A rod of mass $m$, length $d$ and resistance $R$ slides smoothly over two parallel perfectly conducting rails sloping at angle $\\theta$ to the horizontal (Fig. 6.15), closed at the top, in a constant vertical magnetic field $B$. If the rod starts from rest, find its velocity $v(t)$ as a function of time.",
+      "options": [],
+      "answer": "$v(t) = \\dfrac{m g R \\sin\\theta}{B^2 d^2 \\cos^2\\theta}\\left[1 - \\exp\\!\\left(-\\dfrac{B^2 d^2 \\cos^2\\theta}{m R}t\\right)\\right]$",
+      "answerText": "$v(t) = \\dfrac{mgR\\sin\\theta}{B^2 d^2\\cos^2\\theta}\\left(1 - e^{-B^2 d^2\\cos^2\\theta\\,t/(mR)}\\right)$",
+      "solution": "The component of the vertical field $\\vec{B}$ perpendicular to the inclined plane is $B_\\perp = B\\cos\\theta$. As the rod slides down the incline with speed $v$, the induced emf and current are\n$$\\varepsilon = B_\\perp d v = (B\\cos\\theta) d v, \\qquad I = \\dfrac{B d v \\cos\\theta}{R}.$$\nThe horizontal magnetic force is $F_B = I d B$, whose component opposing motion up the incline is $F_B\\cos\\theta = \\dfrac{B^2 d^2 \\cos^2\\theta}{R} v$.\n\nEquation of motion down the incline:\n$$m\\dfrac{dv}{dt} = m g \\sin\\theta - \\dfrac{B^2 d^2 \\cos^2\\theta}{R} v.$$\nSolving with initial condition $v(0) = 0$ (and terminal velocity $v_T = \\dfrac{m g R \\sin\\theta}{B^2 d^2 \\cos^2\\theta}$):\n$$v(t) = \\dfrac{m g R \\sin\\theta}{B^2 d^2 \\cos^2\\theta}\\left[1 - \\exp\\!\\left(-\\dfrac{B^2 d^2 \\cos^2\\theta}{m R} t\\right)\\right].$$"
+    },
+    {
+      "id": "ex-6-29",
+      "num": "6.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the current in the sliding rod $AB$ (length $d$, resistance $R$) moving at constant velocity $v$ on parallel resistanceless rails connected to a capacitor $C$ in a uniform normal magnetic field $B$ (Fig. 6.16), if switch $S$ is closed at $t = 0$.",
+      "options": [],
+      "answer": "$I(t) = \\dfrac{v B d}{R} e^{-t / (RC)}$",
+      "answerText": "$I(t) = \\dfrac{vBd}{R} e^{-t/RC}$",
+      "solution": "The sliding rod generates a constant motional emf $\\varepsilon = v B d$. Applying Kirchhoff's loop rule after $S$ is closed at $t = 0$ (with charge $Q(t)$ on $C$ and $I = dQ/dt$):\n$$v B d - I R - \\dfrac{Q}{C} = 0 \\implies R\\dfrac{dQ}{dt} + \\dfrac{Q}{C} = v B d.$$\n\nSolving with $Q(0) = 0$ gives $Q(t) = C v B d\\left(1 - e^{-t/(RC)}\\right)$, and differentiating gives the current:\n$$I(t) = \\dfrac{dQ}{dt} = \\dfrac{v B d}{R} e^{-t/(RC)}.$$"
+    },
+    {
+      "id": "ex-6-30",
+      "num": "6.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the current in the sliding rod $AB$ (length $d$, resistance $R$) moving at constant velocity $v$ on parallel resistanceless rails connected to an inductor $L$ in a uniform normal magnetic field $B$ (Fig. 6.17), if switch $S$ is closed at $t = 0$.",
+      "options": [],
+      "answer": "$I(t) = \\dfrac{v B d}{R}\\left(1 - e^{-Rt/L}\\right)$",
+      "answerText": "$I(t) = \\dfrac{vBd}{R}(1 - e^{-Rt/L})$",
+      "solution": "With constant motional emf $\\varepsilon = v B d$, Kirchhoff's loop rule for the $LR$ circuit gives\n$$v B d - L\\dfrac{dI}{dt} - I R = 0 \\implies L\\dfrac{dI}{dt} + I R = v B d.$$\n\nSolving with initial condition $I(0) = 0$:\n$$I(t) = \\dfrac{v B d}{R}\\left(1 - e^{-R t / L}\\right).$$"
+    },
+    {
+      "id": "ex-6-31",
+      "num": "6.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A metallic ring of mass m and radius l (ring being horizontal) is falling under gravity in a region having a magnetic field. If z is the vertical direction, the z-component of magnetic field is B z = Bo (1+λ z). If R is the resistance of the ring and if the ring falls with a velocity v, find the energy lost in the resistance. If the ring has reached a constant velocity, use the conservation of energy to determine v in terms of m, B, λ and acceleration due to gravity g.",
+      "options": [],
+      "answer": "Rate of energy loss $P = \\dfrac{(\\pi l^2 \\lambda B_0 v)^2}{R}$; terminal velocity $v = \\dfrac{m g R}{(\\pi l^2 \\lambda B_0)^2}$.",
+      "answerText": "$P = \\dfrac{(\\pi l^2 \\lambda B_0 v)^2}{R}$; $v = \\dfrac{mgR}{(\\pi l^2 \\lambda B_0)^2}$.",
+      "solution": "Flux through the horizontal ring of area $A = \\pi l^2$ at height $z$ is $\\Phi = \\pi l^2 B_0 (1 + \\lambda z)$.\n\nAs the ring falls with speed $v = |dz/dt|$, the induced emf and current are\n$$\\varepsilon = \\left|\\dfrac{d\\Phi}{dt}\\right| = \\pi l^2 B_0 \\lambda v, \\qquad I = \\dfrac{\\pi l^2 B_0 \\lambda v}{R}.$$\nRate of Joule energy lost in resistance $R$:\n$$P = I^2 R = \\dfrac{(\\pi l^2 B_0 \\lambda v)^2}{R}.$$\n\nAt constant terminal velocity $v$, kinetic energy is constant, so the rate of loss of gravitational potential energy ($mgv$) equals the rate of Joule heating ($P$):\n$$m g v = \\dfrac{(\\pi l^2 B_0 \\lambda)^2 v^2}{R} \\implies v = \\dfrac{m g R}{(\\pi l^2 B_0 \\lambda)^2}.$$"
+    },
+    {
+      "id": "ex-6-32",
+      "num": "6.32",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A long solenoid ‘S’ has ‘n’ turns per meter, with diameter ‘a’. At the centre of this coil we place a smaller coil of ‘N’ turns and diameter ‘b’ (where b < a). If the current in the solenoid increases linearly, with time, what is the induced emf appearing in the smaller coil. Plot graph showing nature of variation in emf, if current varies as a function of mt2 + C.",
+      "options": [],
+      "answer": "For linear $I(t)$: constant emf $|\\varepsilon| = \\dfrac{\\pi}{4}\\mu_0 n N b^2 \\dfrac{dI}{dt}$; for $I(t) = mt^2 + C$: $|\\varepsilon(t)| = \\dfrac{\\pi}{2}\\mu_0 n N b^2 m t$ (straight line through origin).",
+      "answerText": "$|\\varepsilon| = \\dfrac{\\pi}{4}\\mu_0 n N b^2 (dI/dt)$; for $I = mt^2 + C$, $|\\varepsilon| = \\dfrac{\\pi}{2}\\mu_0 n N b^2 m t$.",
+      "solution": "Magnetic field inside the solenoid is $B = \\mu_0 n I$. Flux linked with the smaller coaxial coil of $N$ turns and area $A = \\dfrac{\\pi b^2}{4}$ is\n$$\\Phi = N B A = \\dfrac{\\pi}{4}\\mu_0 n N b^2 I.$$\n\nInduced emf:\n$$\\varepsilon = -\\dfrac{d\\Phi}{dt} = -\\dfrac{\\pi}{4}\\mu_0 n N b^2 \\dfrac{dI}{dt}.$$\n- If $I(t)$ increases linearly ($dI/dt = k = \\text{const}$), $\\varepsilon$ is **constant**: $|\\varepsilon| = \\dfrac{\\pi}{4}\\mu_0 n N b^2 k$.\n- If $I(t) = m t^2 + C$, then $dI/dt = 2mt$, so $|\\varepsilon(t)| = \\dfrac{\\pi}{2}\\mu_0 n N b^2 m t$—a **straight line through the origin** (shown in the graph).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJMaW5lYXIgdmFyaWF0aW9uIG9mIGluZHVjZWQgZW1mIG1hZ25pdHVkZSB3aXRoIHRpbWUgZm9yIHF1YWRyYXRpYyBjdXJyZW50Ij48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjEwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxsaW5lIHgxPSI1MiIgeTE9IjE2OCIgeDI9IjM0MiIgeTI9IjE2OCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PGxpbmUgeDE9IjUyIiB5MT0iMTY4IiB4Mj0iNTIiIHkyPSIyOCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PHRleHQgeD0iMzQ4IiB5PSIxNzIiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPnQ8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjM0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj58zrV8PC90ZXh0PjxsaW5lIHgxPSI1MiIgeTE9IjE2OCIgeDI9IjMxMCIgeTI9IjQ4IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHRleHQgeD0iMjAwIiB5PSI5MiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij58zrV8ID0gKMK9IM+AIM684oKAIG4gTiBiwrIgbSkgdDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+Rm9yIEkodCkgPSBtdMKyICsgQywgZEkvZHQgPSAybXQg4oeSIHzOtSh0KXwgaW5jcmVhc2VzIGxpbmVhcmx5IHdpdGggdDwvdGV4dD48L2c+PC9zdmc+"
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch4-principle-of-mathematical-induction",
+  "chapterTitle": "Principle of Mathematical Induction",
+  "section": "exemplar",
+  "count": 30,
+  "questions": [
+    {
+      "id": "ex-4-1",
+      "num": "4.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Give an example of a statement P(n) which is true for all n ≥ 4 but P(1), P(2) and P(3) are not true. Justify your answer.",
+      "options": [],
+      "answer": "$P(n): 2^n < n!$ (false for $n = 1, 2, 3$ and true for all $n \\ge 4$).",
+      "answerText": "$P(n): 2^n < n!$ (false for $n = 1, 2, 3$ and true for all $n \\ge 4$).",
+      "solution": "Take $P(n): 2^n < n!$.\n\nFor $n = 1, 2, 3$: $2 < 1$, $4 < 2$, $8 < 6$ are all false. For $n = 4$: $16 < 24$ is true, and if $2^k < k!$ ($k \\ge 4$), then $2^{k+1} < 2\\cdot k! < (k+1)k! = (k+1)!$. Hence true for all $n \\ge 4$."
+    },
+    {
+      "id": "ex-4-2",
+      "num": "4.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Give an example of a statement $P(n)$ which is true for all $n \\in \\mathbb{N}$. Justify your answer.",
+      "options": [],
+      "answer": "$P(n): 1 + 2 + 3 + \\dots + n = \\dfrac{n(n+1)}{2}$.",
+      "answerText": "$P(n): 1 + 2 + 3 + \\dots + n = \\dfrac{n(n+1)}{2}$.",
+      "solution": "Take $P(n): 1 + 2 + \\dots + n = \\dfrac{n(n+1)}{2}$. For $n = 1$, $1 = \\dfrac{1\\cdot 2}{2}$. Assuming $P(k)$, adding $k+1$ gives $\\dfrac{k(k+1)}{2} + (k+1) = \\dfrac{(k+1)(k+2)}{2}$. Hence true for all $n \\in \\mathbb{N}$ by PMI."
+    },
+    {
+      "id": "ex-4-3",
+      "num": "4.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $4^n - 1$ is divisible by $3$ for each $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $4^1 - 1 = 3$, divisible by $3$. Assume $4^k - 1 = 3m$. Then $4^{k+1} - 1 = 4(3m + 1) - 1 = 12m + 3 = 3(4m + 1)$, divisible by $3$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-4",
+      "num": "4.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $2^{3n} - 1$ is divisible by $7$ for all $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $2^3 - 1 = 7$. Assume $2^{3k} - 1 = 7m$. Then $2^{3(k+1)} - 1 = 8(7m + 1) - 1 = 7(8m + 1)$, divisible by $7$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-5",
+      "num": "4.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $n^3 - 7n + 3$ is divisible by $3$ for all $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $1 - 7 + 3 = -3$, divisible by $3$. Assume $k^3 - 7k + 3 = 3m$. Then:\n$$(k+1)^3 - 7(k+1) + 3 = (k^3 - 7k + 3) + 3k^2 + 3k - 6 = 3(m + k^2 + k - 2)$$\nDivisible by $3$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-6",
+      "num": "4.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $3^{2n} - 1$ is divisible by $8$ for all $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $3^2 - 1 = 8$. Assume $3^{2k} - 1 = 8m$. Then $3^{2k+2} - 1 = 9(8m + 1) - 1 = 8(9m + 1)$, divisible by $8$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-7",
+      "num": "4.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: For any natural number $n$, $7^n - 2^n$ is divisible by $5$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $7 - 2 = 5$. Assume $7^k - 2^k = 5m$. Then $7^{k+1} - 2^{k+1} = 7(7^k - 2^k) + 5\\cdot 2^k = 5(7m + 2^k)$, divisible by $5$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-8",
+      "num": "4.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: For any natural number $n$, $x^n - y^n$ is divisible by $x - y$ ($x \\ne y$).",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $x - y$ is divisible by $x - y$. Assume $x^k - y^k = (x - y)q$. Then $x^{k+1} - y^{k+1} = x(x^k - y^k) + y^k(x - y) = (x - y)(xq + y^k)$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-9",
+      "num": "4.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $n^3 - n$ is divisible by $6$ for each natural number $n \\ge 2$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 2$: $8 - 2 = 6$. Assume $k^3 - k = 6m$. Then $(k+1)^3 - (k+1) = (k^3 - k) + 3k(k+1)$. Since $k(k+1)$ is always even, $3k(k+1)$ is divisible by $6$, so $(k+1)^3 - (k+1)$ is divisible by $6$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-10",
+      "num": "4.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $n(n^2 + 5)$ is divisible by $6$ for each natural number $n$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $1(6) = 6$. Assume $k(k^2 + 5) = 6m$. Then $(k+1)((k+1)^2 + 5) = k(k^2 + 5) + 3k(k+1) + 6$. Since $k(k+1)$ is even, $3k(k+1) + 6$ is divisible by $6$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-11",
+      "num": "4.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $n^2 < 2^n$ for all natural numbers $n \\ge 5$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 5$: $25 < 32$. Assume $k^2 < 2^k$ ($k \\ge 5$). Since $k \\ge 5$, $2k + 1 < k^2$, so:\n$$(k+1)^2 = k^2 + 2k + 1 < 2k^2 < 2\\cdot 2^k = 2^{k+1}$$\nHence proved by PMI."
+    },
+    {
+      "id": "ex-4-12",
+      "num": "4.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $2n < (n + 2)!$ for all natural numbers $n$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $2 < 3! = 6$. Assume $2k < (k + 2)!$. Then $2(k+1) = 2k + 2 < (k+2)! + (k+2)! = 2(k+2)! < (k+3)(k+2)! = (k+3)!$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-13",
+      "num": "4.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $\\sqrt{n} < \\dfrac{1}{\\sqrt{1}} + \\dfrac{1}{\\sqrt{2}} + \\dots + \\dfrac{1}{\\sqrt{n}}$ for all natural numbers $n \\ge 2$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 2$: $\\sqrt{2} \\approx 1.414 < 1 + 0.707 = 1.707$. Assume $P(k)$ holds. Adding $\\dfrac{1}{\\sqrt{k+1}}$:\n$$\\sqrt{k} + \\dfrac{1}{\\sqrt{k+1}} = \\dfrac{\\sqrt{k(k+1)} + 1}{\\sqrt{k+1}} > \\dfrac{\\sqrt{k^2} + 1}{\\sqrt{k+1}} = \\dfrac{k + 1}{\\sqrt{k+1}} = \\sqrt{k+1}$$\nHence proved by PMI."
+    },
+    {
+      "id": "ex-4-14",
+      "num": "4.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $2 + 4 + 6 + \\dots + 2n = n^2 + n$ for all natural numbers $n$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $2 = 1^2 + 1$. Assume $P(k)$ holds. Adding $2(k+1)$: $k^2 + k + 2k + 2 = (k+1)^2 + (k+1)$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-15",
+      "num": "4.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $1 + 2 + 2^2 + \\dots + 2^n = 2^{n+1} - 1$ for all natural numbers $n$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $1 + 2 = 3 = 2^2 - 1$. Assume $P(k)$ holds. Adding $2^{k+1}$: $(2^{k+1} - 1) + 2^{k+1} = 2^{k+2} - 1$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-16",
+      "num": "4.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove by PMI: $1 + 5 + 9 + \\dots + (4n - 3) = n(2n - 1)$ for all natural numbers $n$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $1 = 1(1)$. Assume $P(k)$ holds. Adding $4k + 1$: $2k^2 - k + 4k + 1 = 2k^2 + 3k + 1 = (k+1)(2k+1)$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-17",
+      "num": "4.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A sequence $a_1, a_2, a_3, \\dots$ is defined by $a_1 = 3$ and $a_k = 7a_{k-1}$ for $k \\ge 2$. Show by PMI that $a_n = 3 \\cdot 7^{n-1}$ for all $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $a_1 = 3 = 3\\cdot 7^0$. Assume $a_k = 3\\cdot 7^{k-1}$. Then $a_{k+1} = 7a_k = 7(3\\cdot 7^{k-1}) = 3\\cdot 7^k$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-18",
+      "num": "4.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A sequence $b_0, b_1, b_2, \\dots$ is defined by $b_0 = 5$ and $b_k = 4 + b_{k-1}$ for $k \\ge 1$. Show by PMI that $b_n = 5 + 4n$ for all $n \\ge 0$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 0$: $b_0 = 5 = 5 + 4(0)$. Assume $b_k = 5 + 4k$. Then $b_{k+1} = 4 + b_k = 4 + 5 + 4k = 5 + 4(k+1)$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-19",
+      "num": "4.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A sequence $d_1, d_2, d_3, \\dots$ is defined by $d_1 = 2$ and $d_k = \\dfrac{d_{k-1}}{k}$ for $k \\ge 2$. Show by PMI that $d_n = \\dfrac{2}{n!}$ for all $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $d_1 = 2 = \\dfrac{2}{1!}$. Assume $d_k = \\dfrac{2}{k!}$. Then $d_{k+1} = \\dfrac{d_k}{k+1} = \\dfrac{2}{(k+1)k!} = \\dfrac{2}{(k+1)!}$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-20",
+      "num": "4.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove by PMI for all $n \\in \\mathbb{N}$: $\\cos\\alpha + \\cos(\\alpha+\\beta) + \\dots + \\cos(\\alpha + (n-1)\\beta) = \\dfrac{\\cos\\left(\\alpha + \\frac{n-1}{2}\\beta\\right)\\sin\\frac{n\\beta}{2}}{\\sin\\frac{\\beta}{2}}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: RHS $= \\cos\\alpha =$ LHS. Assume $P(k)$ holds. Adding $\\cos(\\alpha + k\\beta)$ and using $2\\cos A\\sin B = \\sin(A+B) - \\sin(A-B)$:\n$$\\dfrac{\\cos\\left(\\alpha + \\frac{k-1}{2}\\beta\\right)\\sin\\frac{k\\beta}{2} + \\cos(\\alpha + k\\beta)\\sin\\frac{\\beta}{2}}{\\sin\\frac{\\beta}{2}} = \\dfrac{\\sin\\left(\\alpha + \\left(k + \\frac{1}{2}\\right)\\beta\\right) - \\sin\\left(\\alpha - \\frac{\\beta}{2}\\right)}{2\\sin\\frac{\\beta}{2}} = \\dfrac{\\cos\\left(\\alpha + \\frac{k}{2}\\beta\\right)\\sin\\frac{(k+1)\\beta}{2}}{\\sin\\frac{\\beta}{2}}$$\nHence proved by PMI."
+    },
+    {
+      "id": "ex-4-21",
+      "num": "4.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove by PMI for all $n \\in \\mathbb{N}$: $\\cos\\theta\\cos 2\\theta\\cos 2^2\\theta\\cdots\\cos 2^{n-1}\\theta = \\dfrac{\\sin 2^n\\theta}{2^n\\sin\\theta}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: RHS $= \\dfrac{\\sin 2\\theta}{2\\sin\\theta} = \\cos\\theta =$ LHS. Assume $P(k)$ holds. Multiplying by $\\cos 2^k\\theta$:\n$$\\dfrac{\\sin 2^k\\theta\\cos 2^k\\theta}{2^k\\sin\\theta} = \\dfrac{\\sin 2^{k+1}\\theta}{2^{k+1}\\sin\\theta}$$\nHence proved by PMI."
+    },
+    {
+      "id": "ex-4-22",
+      "num": "4.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove by PMI for all $n \\in \\mathbb{N}$: $\\sin\\theta + \\sin 2\\theta + \\dots + \\sin n\\theta = \\dfrac{\\sin\\frac{n\\theta}{2}\\sin\\frac{(n+1)\\theta}{2}}{\\sin\\frac{\\theta}{2}}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: RHS $= \\sin\\theta =$ LHS. Assume $P(k)$ holds. Adding $\\sin(k+1)\\theta = 2\\sin\\dfrac{(k+1)\\theta}{2}\\cos\\dfrac{(k+1)\\theta}{2}$:\n$$\\dfrac{\\sin\\frac{(k+1)\\theta}{2}\\left(\\sin\\frac{k\\theta}{2} + 2\\cos\\frac{(k+1)\\theta}{2}\\sin\\frac{\\theta}{2}\\right)}{\\sin\\frac{\\theta}{2}} = \\dfrac{\\sin\\frac{(k+1)\\theta}{2}\\sin\\frac{(k+2)\\theta}{2}}{\\sin\\frac{\\theta}{2}}$$\nHence proved by PMI."
+    },
+    {
+      "id": "ex-4-23",
+      "num": "4.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show by PMI that $\\dfrac{n^5}{5} + \\dfrac{n^3}{3} + \\dfrac{7n}{15}$ is a natural number for all $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: $\\dfrac{1}{5} + \\dfrac{1}{3} + \\dfrac{7}{15} = 1 \\in \\mathbb{N}$. Assume $P(k)$ is a natural number. Then:\n$$P(k+1) - P(k) = \\dfrac{(k+1)^5 - k^5}{5} + \\dfrac{(k+1)^3 - k^3}{3} + \\dfrac{7}{15} = (k^4 + 2k^3 + 2k^2 + k) + (k^2 + k) + 1 \\in \\mathbb{N}$$\nHence $P(k+1) \\in \\mathbb{N}$, proved by PMI."
+    },
+    {
+      "id": "ex-4-24",
+      "num": "4.24",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove by PMI that $\\dfrac{1}{n+1} + \\dfrac{1}{n+2} + \\dots + \\dfrac{1}{2n} > \\dfrac{13}{24}$ for all natural numbers $n > 1$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 2$: $\\dfrac{1}{3} + \\dfrac{1}{4} = \\dfrac{7}{12} = \\dfrac{14}{24} > \\dfrac{13}{24}$. Assume $S_k > \\dfrac{13}{24}$. Then:\n$$S_{k+1} - S_k = \\dfrac{1}{2k+1} + \\dfrac{1}{2k+2} - \\dfrac{1}{k+1} = \\dfrac{1}{2k+1} - \\dfrac{1}{2k+2} > 0$$\nThus $S_{k+1} > S_k > \\dfrac{13}{24}$. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-25",
+      "num": "4.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove by PMI that the number of subsets of a set containing $n$ distinct elements is $2^n$ for all $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "Proved by PMI.",
+      "answerText": "Proved by PMI.",
+      "solution": "For $n = 1$: a singleton $\\{a_1\\}$ has $2 = 2^1$ subsets ($\\emptyset$ and $\\{a_1\\}$). Assume any $k$-element set has $2^k$ subsets. For a $(k+1)$-element set, each subset either excludes $a_{k+1}$ ($2^k$ subsets) or includes $a_{k+1}$ ($2^k$ subsets), giving $2^k + 2^k = 2^{k+1}$ subsets. Hence proved by PMI."
+    },
+    {
+      "id": "ex-4-26",
+      "num": "4.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $10^n + 3 \\cdot 4^{n+2} + k$ is divisible by $9$ for all $n \\in \\mathbb{N}$, then the least positive integral value of $k$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$5$"
+        },
+        {
+          "key": "b",
+          "text": "$3$"
+        },
+        {
+          "key": "c",
+          "text": "$7$"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "For $n = 1$: $10 + 3(64) + k = 202 + k = 9(22) + (4 + k)$. For divisibility by $9$, the least positive integer is $k = 5$. Option (a)."
+    },
+    {
+      "id": "ex-4-27",
+      "num": "4.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For all $n \\in \\mathbb{N}$, $3 \\cdot 5^{2n+1} + 2^{3n+1}$ is divisible by",
+      "options": [
+        {
+          "key": "a",
+          "text": "$19$"
+        },
+        {
+          "key": "b",
+          "text": "$17$"
+        },
+        {
+          "key": "c",
+          "text": "$23$"
+        },
+        {
+          "key": "d",
+          "text": "$25$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "For $n = 1$: $3(125) + 16 = 391 = 17 \\times 23$. For $n = 2$: $3(3125) + 128 = 9503 = 17 \\times 559$ (not divisible by $23$). Hence divisible by $17$, option (b)."
+    },
+    {
+      "id": "ex-4-28",
+      "num": "4.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $x^n - 1$ is divisible by $x - k$, then the least positive integral value of $k$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "3"
+        },
+        {
+          "key": "d",
+          "text": "4"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "By the factor theorem, $x - k$ divides $x^n - 1$ for all $n \\in \\mathbb{N}$ iff $k^n - 1 = 0$, giving $k = 1$. Option (a)."
+    },
+    {
+      "id": "ex-4-29",
+      "num": "4.29",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $P(n): 2^n < n!$, $n \\in \\mathbb{N}$, then $P(n)$ is true for all $n \\ge$ ________.",
+      "options": [],
+      "answer": "4",
+      "answerText": "4",
+      "solution": "Checking $n = 1, 2, 3$: $2 < 1$, $4 < 2$, $8 < 6$ (false). For $n = 4$: $16 < 24$ (true), and holds for all $n \\ge 4$ by induction."
+    },
+    {
+      "id": "ex-4-30",
+      "num": "4.30",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let P(n) be a statement and let P(k) ⇒ P(k + 1), for some natural number k, then P(n) is true for all n ∈ N.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Mathematical induction also requires the base case $P(1)$ to be true; $P(k) \\implies P(k+1)$ alone does not guarantee $P(n)$ holds for all $n \\in \\mathbb{N}$ (e.g., $n = n + 1$)."
+    }
+  ]
+}

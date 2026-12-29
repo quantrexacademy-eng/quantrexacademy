@@ -1,0 +1,584 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch8-binomial-theorem",
+  "chapterTitle": "Binomial Theorem",
+  "section": "exemplar",
+  "count": 40,
+  "questions": [
+    {
+      "id": "ex-8-1",
+      "num": "8.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the term independent of $x$ ($x \\ne 0$) in $\\left(\\dfrac{3}{2}x^2 - \\dfrac{1}{3x}\\right)^{15}$.",
+      "options": [],
+      "answer": "${}^{15}C_{10}\\cdot\\dfrac{1}{2^5\\cdot 3^5}$",
+      "answerText": "${}^{15}C_{10}\\cdot\\dfrac{1}{2^5\\cdot 3^5}$",
+      "solution": "General term $T_{r+1} = {}^{15}C_r \\left(\\dfrac{3}{2}\\right)^{15-r}\\left(-\\dfrac{1}{3}\\right)^r x^{30-3r}$. Setting $30 - 3r = 0 \\implies r = 10$ gives ${}^{15}C_{10}\\left(\\dfrac{3}{2}\\right)^5\\left(-\\dfrac{1}{3}\\right)^{10} = \\dfrac{{}^{15}C_{10}}{6^5}$."
+    },
+    {
+      "id": "ex-8-2",
+      "num": "8.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the term free from $x$ in $\\left(\\sqrt{x} - \\dfrac{k}{x^2}\\right)^{10}$ is $405$, find $k$.",
+      "options": [],
+      "answer": "k = ± 3",
+      "answerText": "k = ± 3",
+      "solution": "$T_{r+1} = {}^{10}C_r (-k)^r x^{(10-r)/2 - 2r}$. Setting $5 - \\dfrac{5r}{2} = 0 \\implies r = 2$. Then ${}^{10}C_2 k^2 = 45k^2 = 405 \\implies k^2 = 9 \\implies k = \\pm 3$."
+    },
+    {
+      "id": "ex-8-3",
+      "num": "8.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the coefficient of x in the expansion of (1 – 3x + 7x2) (1 – x)16.",
+      "options": [],
+      "answer": "–19",
+      "answerText": "–19",
+      "solution": "Coefficient of $x$ in $(1 - 3x + 7x^2)(1 - 16x + \\dots)$ is $1(-16) + (-3)(1) = -19$."
+    },
+    {
+      "id": "ex-8-4",
+      "num": "8.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the term independent of $x$ in $\\left(3x - \\dfrac{2}{x^2}\\right)^{15}$.",
+      "options": [],
+      "answer": "$-3003 \\cdot 3^{10} \\cdot 2^5$",
+      "answerText": "$-3003 \\cdot 3^{10} \\cdot 2^5$",
+      "solution": "$T_{r+1} = {}^{15}C_r 3^{15-r}(-2)^r x^{15-3r}$. Setting $15 - 3r = 0 \\implies r = 5$ gives $-{}^{15}C_5\\,3^{10}\\,2^5 = -3003\\cdot 3^{10}\\cdot 2^5$."
+    },
+    {
+      "id": "ex-8-5",
+      "num": "8.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the middle term(s) in: (i) $\\left(\\dfrac{x}{a} - \\dfrac{a}{x}\\right)^{10}$, (ii) $\\left(3x - \\dfrac{x^3}{6}\\right)^9$.",
+      "options": [],
+      "answer": "(i) $-252$; (ii) $\\dfrac{189}{8}x^{17}$ and $-\\dfrac{21}{16}x^{19}$",
+      "answerText": "(i) $-252$; (ii) $\\dfrac{189}{8}x^{17}$ and $-\\dfrac{21}{16}x^{19}$",
+      "solution": "- (i) Even $n = 10$: middle term is $T_6 = {}^{10}C_5(-1)^5 = -252$.\n- (ii) Odd $n = 9$: middle terms are $T_5 = {}^9C_4(3x)^5\\left(-\\dfrac{x^3}{6}\\right)^4 = \\dfrac{189}{8}x^{17}$ and $T_6 = {}^9C_5(3x)^4\\left(-\\dfrac{x^3}{6}\\right)^5 = -\\dfrac{21}{16}x^{19}$."
+    },
+    {
+      "id": "ex-8-6",
+      "num": "8.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the coefficient of x15 in the expansion of (x – x2)10. 1 1",
+      "options": [],
+      "answer": "$-252$",
+      "answerText": "$-252$",
+      "solution": "$T_{r+1} = {}^{10}C_r (-1)^r x^{10+r}$. For $x^{15}$, $r = 5$, giving $-{}^{10}C_5 = -252$."
+    },
+    {
+      "id": "ex-8-7",
+      "num": "8.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the coefficient of $\\dfrac{1}{x^{17}}$ in $\\left(x^4 - \\dfrac{1}{x^3}\\right)^{15}$.",
+      "options": [],
+      "answer": "$-1365$",
+      "answerText": "$-1365$",
+      "solution": "$T_{r+1} = {}^{15}C_r (-1)^r x^{60 - 7r}$. Setting $60 - 7r = -17 \\implies r = 11$, giving $-{}^{15}C_{11} = -1365$."
+    },
+    {
+      "id": "ex-8-8",
+      "num": "8.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the sixth term of $\\left(y^{1/2} + x^{1/3}\\right)^n$ if the binomial coefficient of the third term from the end is $45$.",
+      "options": [],
+      "answer": "$252\\, y^{5/2} x^{5/3}$",
+      "answerText": "$252\\, y^{5/2} x^{5/3}$",
+      "solution": "Third term from end has coefficient ${}^nC_2 = 45 \\implies n(n - 1) = 90 \\implies n = 10$. Hence $T_6 = {}^{10}C_5 (y^{1/2})^5 (x^{1/3})^5 = 252\\,y^{5/2}x^{5/3}$."
+    },
+    {
+      "id": "ex-8-9",
+      "num": "8.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the value of r, if the coefficients of (2r + 4)th and (r – 2)th terms in the expansion of (1 + x)18 are equal.",
+      "options": [],
+      "answer": "r = 6",
+      "answerText": "r = 6",
+      "solution": "${}^{18}C_{2r+3} = {}^{18}C_{r-3}$. Since $2r + 3 \\ne r - 3$ for $r > 0$, $(2r + 3) + (r - 3) = 18 \\implies 3r = 18 \\implies r = 6$."
+    },
+    {
+      "id": "ex-8-10",
+      "num": "8.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the coefficient of second, third and fourth terms in the expansion of (1 + x)2n are in A.P. Show that 2n2 – 9n + 7 = 0.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$2\\cdot{}^{2n}C_2 = {}^{2n}C_1 + {}^{2n}C_3 \\implies 2n(2n - 1) = 2n + \\dfrac{2n(2n-1)(2n-2)}{6}$.\n\nDividing by $2n$ and multiplying by $3$: $3(2n - 1) = 3 + (2n - 1)(n - 1) \\implies 2n^2 - 9n + 7 = 0$."
+    },
+    {
+      "id": "ex-8-11",
+      "num": "8.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the coefficient of x4 in the expansion of (1 + x + x2 + x3)11. p",
+      "options": [],
+      "answer": "990",
+      "answerText": "990",
+      "solution": "$(1 + x + x^2 + x^3)^{11} = (1 + x)^{11}(1 + x^2)^{11}$.\n\nCoefficient of $x^4$ is ${}^{11}C_4\\cdot{}^{11}C_0 + {}^{11}C_2\\cdot{}^{11}C_1 + {}^{11}C_0\\cdot{}^{11}C_2 = 330 + 605 + 55 = 990$."
+    },
+    {
+      "id": "ex-8-12",
+      "num": "8.12",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $p \\in \\mathbb{R}$ and the middle term in $\\left(\\dfrac{p}{2} + 2\\right)^8$ is $1120$, find $p$.",
+      "options": [],
+      "answer": "p = ± 2",
+      "answerText": "p = ± 2",
+      "solution": "$T_5 = {}^8C_4\\left(\\dfrac{p}{2}\\right)^4 2^4 = 70p^4 = 1120 \\implies p^4 = 16 \\implies p = \\pm 2$."
+    },
+    {
+      "id": "ex-8-13",
+      "num": "8.13",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the middle term in $\\left(x - \\dfrac{1}{x}\\right)^{2n}$ is $\\dfrac{1 \\cdot 3 \\cdot 5 \\cdots (2n - 1)}{n!}(-2)^n$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$T_{n+1} = {}^{2n}C_n (-1)^n = \\dfrac{(2n)!}{(n!)^2}(-1)^n = \\dfrac{\\big(1\\cdot 3\\cdots(2n-1)\\big)\\cdot 2^n n!}{(n!)^2}(-1)^n = \\dfrac{1\\cdot 3\\cdot 5\\cdots(2n-1)}{n!}(-2)^n$."
+    },
+    {
+      "id": "ex-8-14",
+      "num": "8.14",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find $n$ in $\\left(2^{1/3} + \\dfrac{1}{3^{1/3}}\\right)^n$ if the ratio of the $7$th term from the beginning to the $7$th term from the end is $\\dfrac{1}{6}$.",
+      "options": [],
+      "answer": "n = 9",
+      "answerText": "n = 9",
+      "solution": "$\\dfrac{T_7}{T_{n-5}} = \\dfrac{{}^nC_6\\, 2^{(n-6)/3}\\, 3^{-6/3}}{{}^nC_{n-6}\\, 2^{6/3}\\, 3^{-(n-6)/3}} = 6^{(n-12)/3} = 6^{-1} \\implies \\dfrac{n - 12}{3} = -1 \\implies n = 9$."
+    },
+    {
+      "id": "ex-8-15",
+      "num": "8.15",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the expansion of (x + a)n if the sum of odd terms is denoted by O and the sum of even term by E. Then prove that (i) O2 – E2 = (x2 – a2)n (ii) 4OE = (x + a)2n – (x – a)2n 2n 2 1 p",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Here $(x + a)^n = O + E$ and $(x - a)^n = O - E$.\n\n- (i) $O^2 - E^2 = (O + E)(O - E) = (x + a)^n(x - a)^n = (x^2 - a^2)^n$.\n- (ii) $4OE = (O + E)^2 - (O - E)^2 = (x + a)^{2n} - (x - a)^{2n}$."
+    },
+    {
+      "id": "ex-8-16",
+      "num": "8.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $x^p$ occurs in $\\left(x^2 + \\dfrac{1}{x}\\right)^{2n}$, prove that its coefficient is $\\dfrac{(2n)!}{\\left(\\frac{4n-p}{3}\\right)!\\left(\\frac{2n+p}{3}\\right)!}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$T_{r+1} = {}^{2n}C_r x^{4n - 3r}$. Setting $4n - 3r = p \\implies r = \\dfrac{4n - p}{3}$ and $2n - r = \\dfrac{2n + p}{3}$, giving ${}^{2n}C_r = \\dfrac{(2n)!}{\\left(\\frac{4n-p}{3}\\right)!\\left(\\frac{2n+p}{3}\\right)!}$."
+    },
+    {
+      "id": "ex-8-17",
+      "num": "8.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the term independent of $x$ in $(1 + x + 2x^3)\\left(\\dfrac{3}{2}x^2 - \\dfrac{1}{3x}\\right)^9$.",
+      "options": [],
+      "answer": "$\\dfrac{17}{54}$",
+      "answerText": "$\\dfrac{17}{54}$",
+      "solution": "General term of $\\left(\\dfrac{3}{2}x^2 - \\dfrac{1}{3x}\\right)^9$ is ${}^9C_r\\left(\\dfrac{3}{2}\\right)^{9-r}\\left(-\\dfrac{1}{3}\\right)^r x^{18-3r}$.\n\n- $x^0$ ($r = 6$): $1 \\cdot {}^9C_6 \\dfrac{3^3}{2^3}\\cdot\\dfrac{1}{3^6} = \\dfrac{7}{18}$.\n- $x^{-3}$ ($r = 7$): $2 \\cdot {}^9C_7 \\dfrac{3^2}{2^2}\\left(-\\dfrac{1}{3^7}\\right) = -\\dfrac{2}{27}$.\n\nTotal $= \\dfrac{7}{18} - \\dfrac{2}{27} = \\dfrac{17}{54}$."
+    },
+    {
+      "id": "ex-8-18",
+      "num": "8.18",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The total number of terms in the expansion of (x + a)100 + (x – a)100 after simplification is (A) 50 (B) 202 (C) 51 (D) none of these",
+      "options": [],
+      "answer": "(C) $51$",
+      "answerText": "(C) $51$",
+      "solution": "Odd-indexed terms cancel; even-indexed terms ($r = 0, 2, 4, \\dots, 100$) survive, giving $\\dfrac{100}{2} + 1 = 51$ terms. Option (C)."
+    },
+    {
+      "id": "ex-8-19",
+      "num": "8.19",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Given the integers r > 1, n > 2, and coefficients of (3r) and (r + 2)nd terms in th the binomial expansion of (1 + x)2n are equal, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "n = 2r"
+        },
+        {
+          "key": "b",
+          "text": "n = 3r"
+        },
+        {
+          "key": "c",
+          "text": "n = 2r + 1"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "${}^{2n}C_{3r-1} = {}^{2n}C_{r+1}$. Since $r > 1$, $3r - 1 \\ne r + 1$, so $(3r - 1) + (r + 1) = 2n \\implies n = 2r$. Option (a)."
+    },
+    {
+      "id": "ex-8-20",
+      "num": "8.20",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The two successive terms in the expansion of (1 + x)24 whose coefficients are in the ratio 1:4 are",
+      "options": [
+        {
+          "key": "a",
+          "text": "3rd and 4th"
+        },
+        {
+          "key": "b",
+          "text": "4th and 5th"
+        },
+        {
+          "key": "c",
+          "text": "5th and 6th"
+        },
+        {
+          "key": "d",
+          "text": "6th and 7th"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$\\dfrac{{}^{24}C_r}{{}^{24}C_{r+1}} = \\dfrac{r + 1}{24 - r} = \\dfrac{1}{4} \\implies 4r + 4 = 24 - r \\implies r = 4$, i.e., $5$th and $6$th terms. Option (c)."
+    },
+    {
+      "id": "ex-8-21",
+      "num": "8.21",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The coefficient of xn in the expansion of (1 + x)2n and (1 + x)2n – 1 are in the ratio.",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1 : 2$"
+        },
+        {
+          "key": "b",
+          "text": "$1 : 3$"
+        },
+        {
+          "key": "c",
+          "text": "$3 : 1$"
+        },
+        {
+          "key": "d",
+          "text": "$2 : 1$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$\\dfrac{{}^{2n}C_n}{{}^{2n-1}C_n} = \\dfrac{2n}{n} = 2 : 1$. Option (d)."
+    },
+    {
+      "id": "ex-8-22",
+      "num": "8.22",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If the coefficients of 2nd, 3rd and the 4th terms in the expansion of (1 + x)n are in A.P., then value of n is (A) 2 (B) 7 (c) 11 (D) 14 n n n 2 [Hint: 2 C2 = C1 + C3 ⇒ n – 9n + 14 = 0 ⇒ n = 2 or 7]",
+      "options": [],
+      "answer": "(B)",
+      "answerText": "(B)",
+      "solution": "$2\\cdot{}^nC_2 = {}^nC_1 + {}^nC_3 \\implies n^2 - 9n + 14 = 0 \\implies n = 7$ (since $n \\ge 3$ for 4th term). Option (B)."
+    },
+    {
+      "id": "ex-8-23",
+      "num": "8.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If A and B are coefficient of xn in the expansions of (1 + x)2n and (1 + x)2n – 1 A respectively, then equals B 1 1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$2$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{n}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$\\dfrac{A}{B} = \\dfrac{{}^{2n}C_n}{{}^{2n-1}C_n} = 2$. Option (b)."
+    },
+    {
+      "id": "ex-8-24",
+      "num": "8.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the middle term of $\\left(\\dfrac{1}{x} + x\\sin x\\right)^{10}$ is equal to $7\\dfrac{7}{8}$, then the value of $x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2n\\pi + \\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "b",
+          "text": "$n\\pi + \\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "c",
+          "text": "$n\\pi + (-1)^n\\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "d",
+          "text": "$n\\pi + (-1)^n\\dfrac{\\pi}{3}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$T_6 = {}^{10}C_5\\sin^5 x = 252\\sin^5 x = \\dfrac{63}{8} \\implies \\sin^5 x = \\dfrac{1}{32} \\implies \\sin x = \\dfrac{1}{2} \\implies x = n\\pi + (-1)^n\\dfrac{\\pi}{6}$. Option (c)."
+    },
+    {
+      "id": "ex-8-25",
+      "num": "8.25",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The largest coefficient in the expansion of (1 + x)30 is _________________.",
+      "options": [],
+      "answer": "${}^{30}C_{15}$",
+      "answerText": "${}^{30}C_{15}$",
+      "solution": "For even $n = 30$, the largest binomial coefficient is the middle coefficient ${}^{30}C_{15}$."
+    },
+    {
+      "id": "ex-8-26",
+      "num": "8.26",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The number of terms in the expansion of (x + y + z)n _________________. [Hint: (x + y + z)n = [x + (y + z)]n]",
+      "options": [],
+      "answer": "$\\dfrac{(n + 1)(n + 2)}{2}$",
+      "answerText": "$\\dfrac{(n + 1)(n + 2)}{2}$",
+      "solution": "Expanding $[x + (y + z)]^n$ gives $1 + 2 + \\dots + (n + 1) = \\dfrac{(n + 1)(n + 2)}{2}$ terms."
+    },
+    {
+      "id": "ex-8-27",
+      "num": "8.27",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In the expansion of $\\left(x^2 - \\dfrac{1}{x^2}\\right)^{16}$, the value of the constant term is _______.",
+      "options": [],
+      "answer": "${}^{16}C_8 = 12870$",
+      "answerText": "${}^{16}C_8 = 12870$",
+      "solution": "$T_{r+1} = {}^{16}C_r (-1)^r x^{32 - 4r}$. For $x^0$, $r = 8$, giving ${}^{16}C_8 (-1)^8 = {}^{16}C_8 = 12870$."
+    },
+    {
+      "id": "ex-8-28",
+      "num": "8.28",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the $7$th terms from the beginning and the end in $\\left(2^{1/3} + \\dfrac{1}{3^{1/3}}\\right)^n$ are equal, then $n =$ _______.",
+      "options": [],
+      "answer": "$12$",
+      "answerText": "$12$",
+      "solution": "Ratio of $T_7$ to $T_{n-5}$ is $6^{(n-12)/3} = 1 \\implies n - 12 = 0 \\implies n = 12$."
+    },
+    {
+      "id": "ex-8-29",
+      "num": "8.29",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The coefficient of $a^{-6} b^4$ in $\\left(\\dfrac{1}{a} - \\dfrac{2b}{3}\\right)^{10}$ is _______.",
+      "options": [],
+      "answer": "$\\dfrac{1120}{27}$",
+      "answerText": "$\\dfrac{1120}{27}$",
+      "solution": "$T_5 = {}^{10}C_4 \\left(\\dfrac{1}{a}\\right)^6 \\left(-\\dfrac{2b}{3}\\right)^4 = 210 \\cdot \\dfrac{16}{81} a^{-6} b^4 = \\dfrac{1120}{27} a^{-6} b^4$."
+    },
+    {
+      "id": "ex-8-30",
+      "num": "8.30",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Middle term in the expansion of (a3 + ba)28 is _________.",
+      "options": [],
+      "answer": "${}^{28}C_{14}\\, a^{56} b^{14}$",
+      "answerText": "${}^{28}C_{14}\\, a^{56} b^{14}$",
+      "solution": "Middle term is $T_{15} = {}^{28}C_{14}(a^3)^{14}(ba)^{14} = {}^{28}C_{14}\\, a^{56} b^{14}$."
+    },
+    {
+      "id": "ex-8-31",
+      "num": "8.31",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The ratio of the coefficients of xp and xq in the expansion of (1 + x)p + q is_________ [Hint: p + qCp = p + qCq] x 3",
+      "options": [],
+      "answer": "1",
+      "answerText": "1",
+      "solution": "Since ${}^{p+q}C_p = {}^{p+q}C_q$, their ratio is $1$."
+    },
+    {
+      "id": "ex-8-32",
+      "num": "8.32",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The position of the term independent of $x$ in $\\left(\\sqrt{\\dfrac{x}{3}} + \\dfrac{3}{2x^2}\\right)^{10}$ is _______.",
+      "options": [],
+      "answer": "Third term",
+      "answerText": "Third term",
+      "solution": "$T_{r+1}$ has $x^{(10-r)/2 - 2r} = x^{5 - 5r/2}$. Setting $5 - \\dfrac{5r}{2} = 0 \\implies r = 2$, which is the $3$rd term."
+    },
+    {
+      "id": "ex-8-33",
+      "num": "8.33",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If 2515 is divided by 13, the reminder is _________. State which of the statement in Exercises 34 to 40 is True or False. 10 20 20 C10",
+      "options": [],
+      "answer": "12",
+      "answerText": "12",
+      "solution": "$25^{15} = (26 - 1)^{15} \\equiv (-1)^{15} = -1 \\equiv 12 \\pmod{13}$. Remainder $= 12$."
+    },
+    {
+      "id": "ex-8-34",
+      "num": "8.34",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $\\sum_{r=0}^{10} {}^{20}C_r = 2^{19} + \\dfrac{{}^{20}C_{10}}{2}$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Since $\\sum_{r=0}^{20} {}^{20}C_r = 2^{20}$ and $\\sum_{r=0}^{9} {}^{20}C_r = \\sum_{r=11}^{20} {}^{20}C_r$, we have $2\\sum_{r=0}^{9} {}^{20}C_r + {}^{20}C_{10} = 2^{20} \\implies \\sum_{r=0}^{10} {}^{20}C_r = 2^{19} + \\dfrac{{}^{20}C_{10}}{2}$."
+    },
+    {
+      "id": "ex-8-35",
+      "num": "8.35",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The expression 79 + 97 is divisible by 64. Hint: 79 + 97 = (1 + 8)7 – (1 – 8)9",
+      "options": [],
+      "answer": "T",
+      "answerText": "T",
+      "solution": "True. $7^9 + 9^7 = (8 - 1)^9 + (8 + 1)^7 \\equiv (9\\cdot 8 - 1) + (7\\cdot 8 + 1) = 128 \\equiv 0 \\pmod{64}$."
+    },
+    {
+      "id": "ex-8-36",
+      "num": "8.36",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The number of terms in the expansion of [(2x + y3)4]7 is 8",
+      "options": [],
+      "answer": "F",
+      "answerText": "F",
+      "solution": "False. $[(2x + y^3)^4]^7 = (2x + y^3)^{28}$ has $28 + 1 = 29$ terms, not $8$."
+    },
+    {
+      "id": "ex-8-37",
+      "num": "8.37",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The sum of coefficients of the two middle terms in the expansion of (1 + x)2n – 1 is equal to 2n – 1Cn.",
+      "options": [],
+      "answer": "F",
+      "answerText": "F",
+      "solution": "False. The two middle terms are ${}^{2n-1}C_{n-1}$ and ${}^{2n-1}C_n$, whose sum is ${}^{2n}C_n$ (by Pascal's identity), not ${}^{2n-1}C_n$."
+    },
+    {
+      "id": "ex-8-38",
+      "num": "8.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The last two digits of the numbers 3400 are 01. 2n",
+      "options": [],
+      "answer": "T",
+      "answerText": "T",
+      "solution": "True. $3^{400} = (3^4)^{100} = (81)^{100} = (1 + 80)^{100} = 1 + 100(80) + \\dots \\equiv 1 \\pmod{100}$, so last two digits are $01$."
+    },
+    {
+      "id": "ex-8-39",
+      "num": "8.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $\\left(x - \\dfrac{1}{x^2}\\right)^{2n}$ contains a term independent of $x$, then $n$ is a multiple of $2$.",
+      "options": [],
+      "answer": "F",
+      "answerText": "F",
+      "solution": "False. $x^{2n - 3r} = x^0 \\implies 2n = 3r$, so $n$ must be a multiple of $3$, not $2$."
+    },
+    {
+      "id": "ex-8-40",
+      "num": "8.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Number of terms in the expansion of (a + b)n where n ∈ N is one less than the power n.",
+      "options": [],
+      "answer": "F",
+      "answerText": "F",
+      "solution": "False. The expansion of $(a + b)^n$ has $n + 1$ terms (one more than $n$), not $n - 1$."
+    }
+  ]
+}

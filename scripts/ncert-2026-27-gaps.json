@@ -1,0 +1,1284 @@
+{
+  "audit_rows": 260,
+  "status_counts": {
+    "present": 139,
+    "dropped_old_chapter_still_shown": 20,
+    "numbering_mismatch": 48,
+    "old_edition_chapter_not_in_current_book": 26,
+    "official_current_chapter_missing_on_site": 27
+  },
+  "relabelled_exercise_questions": 1110,
+  "marked_removed_exercise_questions": 1,
+  "placeholder_chapters_added": 27,
+  "books": 26,
+  "gaps": [
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "maths-11",
+      "site_ch": "4",
+      "site_title": "Principle of Mathematical Induction",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "numbering_mismatch",
+      "site_book": "maths-11",
+      "site_ch": "10",
+      "official_ch": "9",
+      "site_title": "Straight Lines",
+      "missing_items": "Exemplar Q57 (match columns) missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "maths-11",
+      "site_ch": "14",
+      "site_title": "Mathematical Reasoning",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "present",
+      "site_book": "maths-12-p1",
+      "site_ch": "2",
+      "official_ch": "2",
+      "site_title": "Inverse Trigonometric Functions",
+      "missing_items": "Exemplar Q23, Q31, Q32 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-12-p1",
+      "site_ch": "4",
+      "official_ch": "4",
+      "site_title": "Determinants",
+      "missing_items": "Exercise 4.1 Q1 missing; Exemplar Q27 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-12-p2",
+      "site_ch": "7",
+      "official_ch": "7",
+      "site_title": "Integrals",
+      "missing_items": "161 of 261 numbered exercise questions missing across Ex 7.1-7.10 and Miscellaneous; Exemplar: 21 of 63 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-12-p2",
+      "site_ch": "9",
+      "official_ch": "9",
+      "site_title": "Differential Equations",
+      "missing_items": "Exercise 9.5 Q18 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-11-p1",
+      "site_ch": "3",
+      "official_ch": "3",
+      "site_title": "Motion in a Plane",
+      "missing_items": "Exemplar 4.32 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-11-p1",
+      "site_ch": "5",
+      "official_ch": "5",
+      "site_title": "Work, Energy and Power",
+      "missing_items": "Exemplar 6.33 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-11-p2",
+      "site_ch": "11",
+      "official_ch": "11",
+      "site_title": "Thermodynamics",
+      "missing_items": "Exemplar 12.9 and 12.23 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-11-p2",
+      "site_ch": "12",
+      "official_ch": "12",
+      "site_title": "Kinetic Theory",
+      "missing_items": "Exemplar 13.10 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-12-p1",
+      "site_ch": "1",
+      "official_ch": "1",
+      "site_title": "Electric Charges and Fields",
+      "missing_items": "Exemplar 1.20, 1.23, 1.28 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-12-p1",
+      "site_ch": "4",
+      "official_ch": "4",
+      "site_title": "Moving Charges and Magnetism",
+      "missing_items": "Exemplar 4.21 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-12-p1",
+      "site_ch": "6",
+      "official_ch": "6",
+      "site_title": "Electromagnetic Induction",
+      "missing_items": "Exemplar 6.17, 6.19 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-12-p1",
+      "site_ch": "8",
+      "official_ch": "8",
+      "site_title": "Electromagnetic Waves",
+      "missing_items": "Exemplar 8.28, 8.30 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-12-p2",
+      "site_ch": "9",
+      "official_ch": "9",
+      "site_title": "Ray Optics and Optical Instruments",
+      "missing_items": "Exemplar 9.32 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-12-p2",
+      "site_ch": "11",
+      "official_ch": "11",
+      "site_title": "Dual Nature of Radiation and Matter",
+      "missing_items": "Exemplar 11.20 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-12-p2",
+      "site_ch": "13",
+      "official_ch": "13",
+      "site_title": "Nuclei",
+      "missing_items": "Exemplar 13.13 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "physics-12-p2",
+      "site_ch": "14",
+      "official_ch": "14",
+      "site_title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "missing_items": "Exemplar 14.5 missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "physics-12-p2",
+      "site_ch": "15",
+      "site_title": "Communication Systems",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "present",
+      "site_book": "chemistry-11-p1",
+      "site_ch": "4",
+      "official_ch": "4",
+      "site_title": "Chemical Bonding and Molecular Structure",
+      "missing_items": "About 25 of 40 official exercises missing; site has 15 records, a subset",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-11-p1",
+      "site_ch": "5",
+      "site_title": "States of Matter",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-11-p2",
+      "site_ch": "9",
+      "site_title": "Hydrogen",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-11-p2",
+      "site_ch": "10",
+      "site_title": "The s-Block Elements",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-11-p2",
+      "site_ch": "11",
+      "site_title": "The p-Block Elements",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "numbering_mismatch",
+      "site_book": "chemistry-11-p2",
+      "site_ch": "12",
+      "official_ch": "8",
+      "site_title": "Organic Chemistry – Some Basic Principles and Techniques",
+      "missing_items": "About 28 of 40 official exercises missing; site has 12 records, a subset",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-11-p2",
+      "site_ch": "14",
+      "site_title": "Environmental Chemistry",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-12-p1",
+      "site_ch": "1",
+      "site_title": "The Solid State",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "numbering_mismatch",
+      "site_book": "chemistry-12-p1",
+      "site_ch": "2",
+      "official_ch": "1",
+      "site_title": "Solutions",
+      "missing_items": "Site splits official 1.3 into two records and still includes dropped question 2.37 (acetone/chloroform vapour pressure)",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-12-p1",
+      "site_ch": "5",
+      "site_title": "Surface Chemistry",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-12-p1",
+      "site_ch": "6",
+      "site_title": "General Principles and Processes of Isolation of Elements",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-12-p1",
+      "site_ch": "7",
+      "site_title": "The p-Block Elements",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-12-p2",
+      "site_ch": "15",
+      "site_title": "Polymers",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "chemistry-12-p2",
+      "site_ch": "16",
+      "site_title": "Chemistry in Everyday Life",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "present",
+      "site_book": "biology-11",
+      "site_ch": "4",
+      "official_ch": "4",
+      "site_title": "Animal Kingdom",
+      "missing_items": "Exemplar missing VSA 15 and all 13 Short Answer questions (14 missing)",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "biology-11",
+      "site_ch": "8",
+      "official_ch": "8",
+      "site_title": "Cell: The Unit of Life",
+      "missing_items": "Exemplar missing all 8 Short Answer and all 10 Long Answer questions (18 missing)",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "biology-11",
+      "site_ch": "11",
+      "site_title": "Transport in Plants",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "biology-11",
+      "site_ch": "12",
+      "site_title": "Mineral Nutrition",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "biology-11",
+      "site_ch": "16",
+      "site_title": "Digestion and Absorption",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Exemplar missing all 5 Long Answer questions; SA 8-10 are grouped inside one site record"
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "biology-12",
+      "site_ch": "1",
+      "site_title": "Reproduction in Organisms",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "biology-12",
+      "site_ch": "9",
+      "site_title": "Strategies for Enhancement in Food Production",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "numbering_mismatch",
+      "site_book": "biology-12",
+      "site_ch": "13",
+      "official_ch": "11",
+      "site_title": "Organisms and Populations",
+      "missing_items": "Exemplar Short Answer 10 (age pyramid) missing",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "dropped_old_chapter_still_shown",
+      "site_book": "biology-12",
+      "site_ch": "16",
+      "site_title": "Environmental Issues",
+      "action": "kept_and_marked_removed",
+      "missing_items": ""
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p1",
+      "site_ch": "1",
+      "official_ch": "1",
+      "site_title": "Large Numbers Around Us",
+      "missing_items": "End Figure it Out has 14; site 9. Missing official 9, 11, 12, 13, 14",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p1",
+      "site_ch": "2",
+      "official_ch": "2",
+      "site_title": "Arithmetic Expressions",
+      "missing_items": "End Figure it Out has 6; site 5. Missing official 6",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p1",
+      "site_ch": "3",
+      "official_ch": "3",
+      "site_title": "A Peek Beyond the Point",
+      "missing_items": "End Figure it Out has 16; site 11. Missing official 3, 6, 10, 15, 16",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p1",
+      "site_ch": "4",
+      "official_ch": "4",
+      "site_title": "Expressions using Letter-Numbers",
+      "missing_items": "End Figure it Out has 15; site 5. Missing official 5 and 7-15",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p1",
+      "site_ch": "5",
+      "official_ch": "5",
+      "site_title": "Parallel and Intersecting Lines",
+      "missing_items": "End Figure it Out has 6; site has official 5 and 6 plus 2 questions not in that end set. Missing official 1-4",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p1",
+      "site_ch": "6",
+      "official_ch": "6",
+      "site_title": "Number Play",
+      "missing_items": "End Figure it Out has 11; site 10. Missing official 3",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p1",
+      "site_ch": "7",
+      "official_ch": "7",
+      "site_title": "A Tale of Three Intersecting Lines",
+      "missing_items": "End Figure it Out has 4; site 4. Match",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p1",
+      "site_ch": "8",
+      "official_ch": "8",
+      "site_title": "Working with Fractions",
+      "missing_items": "End Figure it Out has 12; site 9. Missing official 10, 11, 12",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p2",
+      "site_ch": "1",
+      "official_ch": "1",
+      "site_title": "Geometric Twins",
+      "missing_items": "End Figure it Out has 6; site 5. Missing official 6",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p2",
+      "site_ch": "2",
+      "official_ch": "2",
+      "site_title": "Operations with Integers",
+      "missing_items": "End Figure it Out has 16; site 8. Missing official 5, 7, 11-16",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p2",
+      "site_ch": "3",
+      "official_ch": "3",
+      "site_title": "Finding Common Ground",
+      "missing_items": "End Figure it Out has 13; site 8. Missing official 1, 9, 10, 12, 13",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p2",
+      "site_ch": "4",
+      "official_ch": "4",
+      "site_title": "Another Peek Beyond the Point",
+      "missing_items": "End Figure it Out has 11; site 7. Missing official 2, 7, 9, 10",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p2",
+      "site_ch": "5",
+      "official_ch": "5",
+      "site_title": "Connecting the Dots...",
+      "missing_items": "End Figure it Out has 13 including projects; site 4. Missing official 1 and 6-13",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p2",
+      "site_ch": "6",
+      "official_ch": "6",
+      "site_title": "Constructions and Tilings",
+      "missing_items": "No single numbered end exercise; site has 4 activity-style questions. Not counted question-by-question",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-7-p2",
+      "site_ch": "7",
+      "official_ch": "7",
+      "site_title": "Finding the Unknown",
+      "missing_items": "End Figure it Out has 20; site 9. Missing official 3, 4, 5, 8, 14-20",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-7",
+      "site_ch": "10",
+      "official_ch": "10",
+      "site_title": "Life Processes in Plants",
+      "missing_items": "Missing official Q10: Photosynthesis and respiration are essential to maintain balance in nature. Discuss.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "1",
+      "site_title": "Rational Numbers",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "2",
+      "site_title": "Linear Equations in One Variable",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "3",
+      "site_title": "Understanding Quadrilaterals",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "4",
+      "site_title": "Data Handling",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "5",
+      "site_title": "Squares and Square Roots",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "6",
+      "site_title": "Cubes and Cube Roots",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "7",
+      "site_title": "Comparing Quantities",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "8",
+      "site_title": "Algebraic Expressions and Identities",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "9",
+      "site_title": "Mensuration",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "10",
+      "site_title": "Exponents and Powers",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "11",
+      "site_title": "Direct and Inverse Proportions",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "12",
+      "site_title": "Factorisation",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "maths-8",
+      "site_ch": "13",
+      "site_title": "Introduction to Graphs",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "1",
+      "site_title": "Crop Production and Management",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "2",
+      "site_title": "Microorganisms: Friend and Foe",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "3",
+      "site_title": "Coal and Petroleum",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "4",
+      "site_title": "Combustion and Flame",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "5",
+      "site_title": "Conservation of Plants and Animals",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "6",
+      "site_title": "Reproduction in Animals",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "7",
+      "site_title": "Reaching the Age of Adolescence",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "8",
+      "site_title": "Force and Pressure",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "9",
+      "site_title": "Friction",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "10",
+      "site_title": "Sound",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "11",
+      "site_title": "Chemical Effects of Electric Current",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "12",
+      "site_title": "Some Natural Phenomena",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "old_edition_chapter_not_in_current_book",
+      "site_book": "science-8",
+      "site_ch": "13",
+      "site_title": "Light",
+      "action": "kept_and_marked_removed",
+      "missing_items": "Current official chapter set is different"
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "1",
+      "official_title": "A Square and A Cube (Part I)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "2",
+      "official_title": "Power Play (Part I)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "3",
+      "official_title": "A Story of Numbers (Part I)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "4",
+      "official_title": "Quadrilaterals (Part I)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "5",
+      "official_title": "Number Play (Part I)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "6",
+      "official_title": "We Distribute, Yet Things Multiply (Part I)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "7",
+      "official_title": "Proportional Reasoning-1 (Part I)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "1",
+      "official_title": "Fractions in Disguise (Part II)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "2",
+      "official_title": "The Baudhayana-Pythagoras Theorem (Part II)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "3",
+      "official_title": "Proportional Reasoning-2 (Part II)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "4",
+      "official_title": "Exploring Some Geometric Themes (Part II)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "5",
+      "official_title": "Tales by Dots and Lines (Part II)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "6",
+      "official_title": "Algebra Play (Part II)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Mathematics",
+      "official_book": "Class VIII Ganita Prakash Part I/II, Reprint 2026-27",
+      "official_ch": "7",
+      "official_title": "Area (Part II)",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "1",
+      "official_title": "Exploring the Investigative World of Science",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "2",
+      "official_title": "The Invisible Living World: Beyond Our Naked Eye",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "3",
+      "official_title": "Health: The Ultimate Treasure",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "4",
+      "official_title": "Electricity: Magnetic and Heating Effects",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "5",
+      "official_title": "Exploring Forces",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "6",
+      "official_title": "Pressure, Winds, Storms, and Cyclones",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "7",
+      "official_title": "Particulate Nature of Matter",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "8",
+      "official_title": "Nature of Matter: Elements, Compounds, and Mixtures",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "9",
+      "official_title": "The Amazing World of Solutes, Solvents, and Solutions",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "10",
+      "official_title": "Light: Mirrors and Lenses",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "11",
+      "official_title": "Keeping Time with the Skies",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "12",
+      "official_title": "How Nature Works in Harmony",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "official_current_chapter_missing_on_site",
+      "class_num": "8",
+      "subject": "Science",
+      "official_book": "Class VIII Curiosity, Reprint 2026-27",
+      "official_ch": "13",
+      "official_title": "Our Home: Earth, a Unique Life Sustaining Planet",
+      "action": "placeholder_catalog_entry",
+      "needs": "Official question content. Not copied from NCERT PDFs."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p1",
+      "site_ch": "1",
+      "official_ch": "1",
+      "site_title": "Orienting Yourself: The Use of Coordinates",
+      "missing_items": "Exercise sets 1.1 and 1.2 present (8). All 16 End-of-Chapter Exercises missing.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p1",
+      "site_ch": "2",
+      "official_ch": "2",
+      "site_title": "Introduction to Linear Polynomials",
+      "missing_items": "Exercise sets present and End-of-Chapter 1-5 present. Starred End-of-Chapter 6-14 missing (9).",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p1",
+      "site_ch": "3",
+      "official_ch": "3",
+      "site_title": "The World of Numbers",
+      "missing_items": "End-of-Chapter Exercises absent. Also missing Exercise Set 3.1 Q4-Q5 and Exercise Set 3.5 Q4.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p1",
+      "site_ch": "4",
+      "official_ch": "4",
+      "site_title": "Exploring Algebraic Identities",
+      "missing_items": "End-of-Chapter Exercises absent (13). Site also stores two explanatory passages as exercise records.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p1",
+      "site_ch": "5",
+      "official_ch": "5",
+      "site_title": "I'm Up and Down, and Round and Round",
+      "missing_items": "End-of-Chapter Exercises absent (26).",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p1",
+      "site_ch": "6",
+      "official_ch": "6",
+      "site_title": "Measuring Space: Perimeter and Area",
+      "missing_items": "Exercise sets and End-of-Chapter questions are present, including later items embedded in records. No confirmed missing exercise.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p1",
+      "site_ch": "7",
+      "official_ch": "7",
+      "site_title": "The Mathematics of Maybe: Introduction to Probability",
+      "missing_items": "Exercise Set 7.1 Q2 missing. End-of-Chapter questions are embedded through *16.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p1",
+      "site_ch": "8",
+      "official_ch": "8",
+      "site_title": "Predicting What Comes Next: Exploring Sequences and Progressions",
+      "missing_items": "Exercise sets present. End-of-Chapter questions embedded, including starred items.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p2",
+      "site_ch": "9",
+      "official_ch": "9",
+      "site_title": "Propositions and their Converses",
+      "missing_items": "Missing starred Exercise Set 9.1 Q3. No separate End-of-Chapter section.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p2",
+      "site_ch": "10",
+      "official_ch": "10",
+      "site_title": "How Quantities Combine: Understanding Data",
+      "missing_items": "Most sets and End-of-Chapter present. Some set items were not confirmed one-by-one because of grouping.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p2",
+      "site_ch": "11",
+      "official_ch": "11",
+      "site_title": "The World of Algorithms",
+      "missing_items": "Exercise sets and End-of-Chapter present, including starred items embedded.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p2",
+      "site_ch": "12",
+      "official_ch": "12",
+      "site_title": "Quadrilaterals",
+      "missing_items": "Exercise sets and End-of-Chapter present, including items embedded in records.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p2",
+      "site_ch": "13",
+      "official_ch": "13",
+      "site_title": "Two Variables, One Line",
+      "missing_items": "Exercise sets and End-of-Chapter present, including items embedded in records.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-9-p2",
+      "site_ch": "14",
+      "official_ch": "14",
+      "site_title": "Math of Space: Surface Area and Volume",
+      "missing_items": "Exercise sets present. All 22 End-of-Chapter Exercises missing.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-9",
+      "site_ch": "2",
+      "official_ch": "2",
+      "site_title": "Cell: The Building Block of Life",
+      "missing_items": "Official Revise has 16. Site stores 8 activity steps plus official revise 9, 10, 12-16. Missing revise 1-8 and 11.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-10",
+      "site_ch": "8",
+      "official_ch": "8",
+      "site_title": "Introduction to Trigonometry",
+      "missing_items": "Exercise 8.1 Q8 missing. Official Q3 is inside site 8.1.2 and official Q5 is inside site 8.1.6.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "maths-10",
+      "site_ch": "12",
+      "official_ch": "12",
+      "site_title": "Surface Areas and Volumes",
+      "missing_items": "Exercise 12.2 (8 questions on combination of solids) missing. Site has only Exercise 12.1 (9).",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-10",
+      "site_ch": "1",
+      "official_ch": "1",
+      "site_title": "Chemical Reactions and Equations",
+      "missing_items": "Intext QUESTIONS: official 8, site 3. End exercises 20 match.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-10",
+      "site_ch": "2",
+      "official_ch": "2",
+      "site_title": "Acids, Bases and Salts",
+      "missing_items": "Intext QUESTIONS: official 18, site 15. End exercises 15 match.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-10",
+      "site_ch": "3",
+      "official_ch": "3",
+      "site_title": "Metals and Non-metals",
+      "missing_items": "Intext QUESTIONS: official 15, site 3. End exercises 16 match.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-10",
+      "site_ch": "4",
+      "official_ch": "4",
+      "site_title": "Carbon and its Compounds",
+      "missing_items": "Intext QUESTIONS: official 18, site 11. End exercises 15 match.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-10",
+      "site_ch": "5",
+      "official_ch": "5",
+      "site_title": "Life Processes",
+      "missing_items": "Intext QUESTIONS: official 17, site 16. End exercises 13 match.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-10",
+      "site_ch": "6",
+      "official_ch": "6",
+      "site_title": "Control and Coordination",
+      "missing_items": "Intext QUESTIONS: official 16, site 10. End exercises 12 match.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    },
+    {
+      "status": "present",
+      "site_book": "science-10",
+      "site_ch": "13",
+      "official_ch": "13",
+      "site_title": "Our Environment",
+      "missing_items": "Intext QUESTIONS: official 7, site 0. End exercises 9 match.",
+      "action": "listed_missing_content",
+      "needs": "Question records are not in the repo snapshot. Official text was not added."
+    }
+  ]
+}

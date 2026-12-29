@@ -1,0 +1,649 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch2-electrostatic-potential-and-capacitance",
+  "chapterTitle": "Electrostatic Potential and Capacitance",
+  "section": "exemplar",
+  "count": 33,
+  "questions": [
+    {
+      "id": "ex-2-1",
+      "num": "2.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A capacitor of $4\\ \\mu\\text{F}$ is connected as shown in the circuit (Fig. 2.1). The internal resistance of the battery is $0.5\\ \\Omega$. The amount of charge on the capacitor plates will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$4\\ \\mu\\text{C}$"
+        },
+        {
+          "key": "c",
+          "text": "$16\\ \\mu\\text{C}$"
+        },
+        {
+          "key": "d",
+          "text": "$8\\ \\mu\\text{C}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "In steady state, no current flows through the branch containing the $4\\ \\mu\\text{F}$ capacitor and $10\\ \\Omega$ resistor. Current flows only through the $2\\ \\Omega$ resistor and the $2.5\\text{ V}$ battery ($r = 0.5\\ \\Omega$):\n$$I = \\dfrac{E}{R + r} = \\dfrac{2.5}{2 + 0.5} = 1\\text{ A}.$$\nThe potential difference across the $2\\ \\Omega$ resistor (and hence across the capacitor) is $V = I R = 1 \\times 2 = 2\\text{ V}$.\n\nCharge on the capacitor:\n$$q = C V = (4\\ \\mu\\text{F})(2\\text{ V}) = 8\\ \\mu\\text{C}.$$\n\n**Correct Answer:** (d)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDIuMSBSQyBjaXJjdWl0IHdpdGggNCB1RiBjYXBhY2l0b3IsIDEwIG9obSwgMiBvaG0sIGFuZCAyLjUgViBjZWxsIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjIwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxsaW5lIHgxPSI2MCIgeTE9IjQ4IiB4Mj0iMzIwIiB5Mj0iNDgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNjAiIHkxPSI0OCIgeDI9IjYwIiB5Mj0iMTc4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjMyMCIgeTE9IjQ4IiB4Mj0iMzIwIiB5Mj0iMTc4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjEzMS4wIiB5MT0iMzQiIHgyPSIxMzEuMCIgeTI9IjYyIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGxpbmUgeDE9IjEzOS4wIiB5MT0iMzQiIHgyPSIxMzkuMCIgeTI9IjYyIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHRleHQgeD0iMTM1IiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+NCDOvEY8L3RleHQ+PHJlY3QgeD0iMTMxIiB5PSI0NSIgd2lkdGg9IjgiIGhlaWdodD0iNiIgZmlsbD0iI2ZmZmZmZiIvPjxsaW5lIHgxPSIxMzEuMCIgeTE9IjM0IiB4Mj0iMTMxLjAiIHkyPSI2MiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSIxMzkuMCIgeTE9IjM0IiB4Mj0iMTM5LjAiIHkyPSI2MiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuNiIvPjxwb2x5bGluZSBwb2ludHM9IjIxMC4wLDQ4LjAgMjE0LjEsNDIuMCAyMjIuNCw1NC4wIDIzMC43LDQyLjAgMjM5LjAsNTQuMCAyNDcuMyw0Mi4wIDI1NS42LDU0LjAgMjYzLjksNDIuMCAyNjguMCw0OC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjIzOS4wIiB5PSIzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+MTAgzqk8L3RleHQ+PHJlY3QgeD0iMjEwIiB5PSI0NSIgd2lkdGg9IjU4IiBoZWlnaHQ9IjYiIGZpbGw9IiNmZmZmZmYiLz48cG9seWxpbmUgcG9pbnRzPSIyMTAuMCw0OC4wIDIxNC4xLDQyLjAgMjIyLjQsNTQuMCAyMzAuNyw0Mi4wIDIzOS4wLDU0LjAgMjQ3LjMsNDIuMCAyNTUuNiw1NC4wIDI2My45LDQyLjAgMjY4LjAsNDguMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48bGluZSB4MT0iNjAiIHkxPSIxMTIiIHgyPSIxNjAiIHkyPSIxMTIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cG9seWxpbmUgcG9pbnRzPSIxNjAuMCwxMTIuMCAxNjQuMywxMDYuMCAxNzIuOSwxMTguMCAxODEuNCwxMDYuMCAxOTAuMCwxMTguMCAxOTguNiwxMDYuMCAyMDcuMSwxMTguMCAyMTUuNywxMDYuMCAyMjAuMCwxMTIuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxOTAuMCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj4yIM6pPC90ZXh0PjxsaW5lIHgxPSIyMjAiIHkxPSIxMTIiIHgyPSIzMjAiIHkyPSIxMTIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNjAiIHkxPSIxNzgiIHgyPSIxNzYiIHkyPSIxNzgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMTc2IiB5MT0iMTY0IiB4Mj0iMTc2IiB5Mj0iMTkyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGxpbmUgeDE9IjE4NiIgeTE9IjE3MSIgeDI9IjE4NiIgeTI9IjE4NSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjMuNiIvPjxsaW5lIHgxPSIxODYiIHkxPSIxNzgiIHgyPSIzMjAiIHkyPSIxNzgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIxOTAiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnLiAyLjE6IDIuNSBWLCByID0gMC41IM6pIOKHkiBJID0gMSBBLCBWX0MgPSAyIFYsIFEgPSA4IM68QzwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-2-2",
+      "num": "2.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A positively charged particle is released from rest in an uniform electric field. The electric potential energy of the charge",
+      "options": [
+        {
+          "key": "a",
+          "text": "remains a constant because the electric field is uniform"
+        },
+        {
+          "key": "b",
+          "text": "increases because the charge moves along the electric field"
+        },
+        {
+          "key": "c",
+          "text": "decreases because the charge moves along the electric field"
+        },
+        {
+          "key": "d",
+          "text": "decreases because the charge moves opposite to the electric field"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "A positive charge released from rest experiences a force $\\vec{F} = q\\vec{E}$ along the electric field and accelerates in the direction of $\\vec{E}$ (from higher to lower potential). As its kinetic energy increases, its electric potential energy $U = qV$ **decreases**.\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-2-3",
+      "num": "2.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Figure 2.2 shows some equipotential lines distributed in space. A charged object is moved from point $A$ to point $B$.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The work done in Fig. (i) is the greatest"
+        },
+        {
+          "key": "b",
+          "text": "The work done in Fig. (ii) is least"
+        },
+        {
+          "key": "c",
+          "text": "The work done is the same in Fig. (i), Fig. (ii) and Fig. (iii)"
+        },
+        {
+          "key": "d",
+          "text": "The work done in Fig. (iii) is greater than Fig. (ii)but equal to that in Fig. (i)"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Work done in moving a charge $q$ from $A$ to $B$ in an electrostatic field depends only on the end-point potentials: $W = q(V_B - V_A)$.\n\nIn all three figures, $V_A = 20\\text{ V}$ and $V_B = 40\\text{ V}$, so $V_B - V_A = 20\\text{ V}$ is identical in all three cases.\n\n**Correct Answer:** (c)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA2IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwNiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDIuMiBUaHJlZSBlcXVpcG90ZW50aWFsIGNvbmZpZ3VyYXRpb25zIHdpdGggQSBhdCAyMCBWIGFuZCBCIGF0IDQwIFYiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDQiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHJlY3QgeD0iMTQiIHk9IjIyIiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjE0NSIgcng9IjYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPjx0ZXh0IHg9IjY5IiB5PSIxNTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnIChpKTwvdGV4dD48cmVjdCB4PSIxMzYiIHk9IjIyIiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjE0NSIgcng9IjYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPjx0ZXh0IHg9IjE5MSIgeT0iMTU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkZpZyAoaWkpPC90ZXh0PjxyZWN0IHg9IjI1OCIgeT0iMjIiIHdpZHRoPSIxMTAiIGhlaWdodD0iMTQ1IiByeD0iNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIi8+PHRleHQgeD0iMzEzIiB5PSIxNTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnIChpaWkpPC90ZXh0PjxsaW5lIHgxPSIzMCIgeTE9IjM0IiB4Mj0iMzAiIHkyPSIxMzYiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48bGluZSB4MT0iNTAiIHkxPSIzNCIgeDI9IjUwIiB5Mj0iMTM2IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS4zIi8+PGxpbmUgeDE9IjcwIiB5MT0iMzQiIHgyPSI3MCIgeTI9IjEzNiIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxsaW5lIHgxPSI5MCIgeTE9IjM0IiB4Mj0iOTAiIHkyPSIxMzYiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48Y2lyY2xlIGN4PSI1MCIgY3k9Ijg1IiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iNTAiIHk9Ijc3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5BKDIwVik8L3RleHQ+PGNpcmNsZSBjeD0iOTAiIGN5PSI4NSIgcj0iNCIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjkwIiB5PSIxMDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPkIoNDBWKTwvdGV4dD48bGluZSB4MT0iMTQ4IiB5MT0iMzQiIHgyPSIxNjIiIHkyPSIxMzYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48bGluZSB4MT0iMTY4IiB5MT0iMzQiIHgyPSIxODIiIHkyPSIxMzYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48bGluZSB4MT0iMTg4IiB5MT0iMzQiIHgyPSIyMDIiIHkyPSIxMzYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48bGluZSB4MT0iMjA4IiB5MT0iMzQiIHgyPSIyMjIiIHkyPSIxMzYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48Y2lyY2xlIGN4PSIxNzUiIGN5PSI4NSIgcj0iNCIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjE3NSIgeT0iNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkEoMjBWKTwvdGV4dD48Y2lyY2xlIGN4PSIyMTUiIGN5PSI4NSIgcj0iNCIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjIxNSIgeT0iMTAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5CKDQwVik8L3RleHQ+PHBhdGggZD0iTTI3MiwzNCBRMjgyLDg1IDI3MiwxMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cGF0aCBkPSJNMjkyLDM0IFEzMDIsODUgMjkyLDEzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0zMTIsMzQgUTMyMiw4NSAzMTIsMTM2IiBmaWxsPSJub25lIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHBhdGggZD0iTTMzMiwzNCBRMzQyLDg1IDMzMiwxMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48Y2lyY2xlIGN4PSIyOTciIGN5PSI4NSIgcj0iNCIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjI5NyIgeT0iNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkEoMjBWKTwvdGV4dD48Y2lyY2xlIGN4PSIzMzciIGN5PSI4NSIgcj0iNCIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjMzNyIgeT0iMTAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5CKDQwVik8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIxOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gMi4yOiBWX0Ig4oiSIFZfQSA9IDIwIFYgaW4gYWxsIHRocmVlIOKHkiBXID0gcShWX0Ig4oiSIFZfQSkgaXMgaWRlbnRpY2FsPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-2-4",
+      "num": "2.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The electrostatic potential on the surface of a charged conducting sphere is 100V. Two statments are made in this regard: S1 : At any point inside the sphere, electric intensity is zero. S2 : At any point inside the sphere, the electrostatic potential is 100V. Which of the following is a correct statement?",
+      "options": [
+        {
+          "key": "a",
+          "text": "S1 is true but S2 is false"
+        },
+        {
+          "key": "b",
+          "text": "Both S1 & S2 are false"
+        },
+        {
+          "key": "c",
+          "text": "S1 is true, S2 is also true and S1 is the cause of S2"
+        },
+        {
+          "key": "d",
+          "text": "S1 is true, S2 is also true but the statements are independant"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Inside a charged conducting sphere in electrostatic equilibrium, the electric field is zero ($S_1$ is true). Because $E = -\\dfrac{dV}{dr} = 0$ everywhere inside, the potential $V$ must be constant throughout the interior and equal to its value on the surface, $100\\text{ V}$ ($S_2$ is true, and $S_1$ is the cause of $S_2$).\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-2-5",
+      "num": "2.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equipotentials at a great distance from a collection of charges whose total sum is not zero are approximately",
+      "options": [
+        {
+          "key": "a",
+          "text": "spheres"
+        },
+        {
+          "key": "b",
+          "text": "planes"
+        },
+        {
+          "key": "c",
+          "text": "paraboloids"
+        },
+        {
+          "key": "d",
+          "text": "ellipsoids."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "At distances much larger than the dimensions of the charge distribution, a collection of charges with nonzero total charge $Q$ behaves like a single point charge $Q$, for which $V \\approx \\dfrac{Q}{4\\pi\\varepsilon_0 r}$. Surfaces of constant $V$ (constant $r$) are **spheres**.\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-2-6",
+      "num": "2.6",
+      "tag": "MCQ I",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A parallel plate capacitor is made of two dielectric blocks in series. One of the blocks has thickness $d_1$ and dielectric constant $k_1$ and the other has thickness $d_2$ and dielectric constant $k_2$ as shown in Fig. 2.3. This arrangement can be thought of as a dielectric slab of thickness $d = d_1 + d_2$ and effective dielectric constant $k$. Then $k$ is: (a) $\\dfrac{k_1 d_1 + k_2 d_2}{d_1 + d_2}$ (b) $\\dfrac{k_1 d_1 + k_2 d_2}{k_1 + k_2}$ (c) $\\dfrac{k_1 k_2 (d_1 + d_2)}{k_1 d_2 + k_2 d_1}$ (d) $\\dfrac{2 k_1 k_2}{k_1 + k_2}$",
+      "options": [],
+      "answer": "(c) $\\dfrac{k_1 k_2 (d_1 + d_2)}{k_1 d_2 + k_2 d_1}$",
+      "answerText": "(c) $\\dfrac{k_1 k_2 (d_1 + d_2)}{k_1 d_2 + k_2 d_1}$",
+      "solution": "The two dielectric slabs act as two capacitors $C_1 = \\dfrac{k_1 \\varepsilon_0 A}{d_1}$ and $C_2 = \\dfrac{k_2 \\varepsilon_0 A}{d_2}$ in series:\n$$\\dfrac{1}{C_{\\text{eq}}} = \\dfrac{1}{C_1} + \\dfrac{1}{C_2} \\implies \\dfrac{d_1 + d_2}{k \\varepsilon_0 A} = \\dfrac{d_1}{k_1 \\varepsilon_0 A} + \\dfrac{d_2}{k_2 \\varepsilon_0 A} = \\dfrac{k_2 d_1 + k_1 d_2}{k_1 k_2 \\varepsilon_0 A}.$$\nSolving for $k$:\n$$k = \\dfrac{k_1 k_2 (d_1 + d_2)}{k_1 d_2 + k_2 d_1}.$$\n\n**Correct Answer:** (c)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDIuMyBQYXJhbGxlbCBwbGF0ZSBjYXBhY2l0b3Igd2l0aCB0d28gZGllbGVjdHJpYyBzbGFicyBrMSwgZDEgYW5kIGsyLCBkMiBpbiBzZXJpZXMiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHJlY3QgeD0iOTUiIHk9IjM0IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMWUyOTNiIi8+PHJlY3QgeD0iOTUiIHk9IjQ0IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjU4IiBmaWxsPSIjY2NmYmYxIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iOTUiIHk9IjEwMiIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI2OCIgZmlsbD0iI2ZlZjNjNyIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9Ijk1IiB5PSIxNzAiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTAiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSIxOTAiIHk9Ijc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5r4oKBICh0aGlja25lc3MgZOKCgSk8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIxNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPmvigoIgKHRoaWNrbmVzcyBk4oKCKTwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+RmlnLiAyLjM6IFR3byBkaWVsZWN0cmljIHNsYWJzIGluIHNlcmllcyDih5IgMS9DID0gMS9D4oKBICsgMS9D4oKCPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-2-7",
+      "num": "2.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider a uniform electric field in the $\\hat{z}$ direction. The potential is a constant",
+      "options": [
+        {
+          "key": "a",
+          "text": "in all space"
+        },
+        {
+          "key": "b",
+          "text": "for any x for a given z"
+        },
+        {
+          "key": "c",
+          "text": "for any y for a given z"
+        },
+        {
+          "key": "d",
+          "text": "on the x-y plane for a given z"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "answerText": "(b), (c), (d)",
+      "solution": "Since $\\vec{E} = E\\hat{z}$, $dV = -\\vec{E}\\cdot d\\vec{r} = -E\\,dz$. Thus $V$ depends only on $z$ and is constant for a given $z$—for any $x$, any $y$, and everywhere on the $x$-$y$ plane at that $z$.\n\n**Correct Answer:** (b), (c), (d)"
+    },
+    {
+      "id": "ex-2-8",
+      "num": "2.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Equipotential surfaces",
+      "options": [
+        {
+          "key": "a",
+          "text": "are closer in regions of large electric fields compared to regions of lower electric fields"
+        },
+        {
+          "key": "b",
+          "text": "will be more crowded near sharp edges of a conductor"
+        },
+        {
+          "key": "c",
+          "text": "will be more crowded near regions of large charge densities"
+        },
+        {
+          "key": "d",
+          "text": "will always be equally spaced"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerText": "(a), (b), (c)",
+      "solution": "Since $E = -\\dfrac{dV}{dr}$, for a fixed potential step $\\Delta V$, the spacing between equipotential surfaces is $\\Delta r \\propto \\dfrac{1}{E}$.\n- Where $E$ is large (such as near sharp edges or high surface charge density $\\sigma = \\varepsilon_0 E$), equipotential surfaces are crowded closer together.\n- Hence (a), (b), and (c) are correct, while (d) is false.\n\n**Correct Answer:** (a), (b), (c)"
+    },
+    {
+      "id": "ex-2-9",
+      "num": "2.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The work done to move a charge along an equipotential from A to B B",
+      "options": [
+        {
+          "key": "a",
+          "text": "cannot be defined as $-\\int_A^B \\vec{E}\\cdot d\\vec{l}$"
+        },
+        {
+          "key": "b",
+          "text": "must be defined as $-\\int_A^B \\vec{E}\\cdot d\\vec{l}$"
+        },
+        {
+          "key": "c",
+          "text": "is zero"
+        },
+        {
+          "key": "d",
+          "text": "can have a non-zero value"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "Work done by an external agent per unit charge from $A$ to $B$ is $W/q = V_B - V_A = -\\int_A^B \\vec{E}\\cdot d\\vec{l}$. Along an equipotential surface, $\\vec{E} \\perp d\\vec{l}$ and $V_A = V_B$, so the work done is **zero**.\n\n**Correct Answer:** (b), (c)"
+    },
+    {
+      "id": "ex-2-10",
+      "num": "2.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In a region of constant potential",
+      "options": [
+        {
+          "key": "a",
+          "text": "the electric field is uniform"
+        },
+        {
+          "key": "b",
+          "text": "the electric field is zero"
+        },
+        {
+          "key": "c",
+          "text": "there can be no charge inside the region"
+        },
+        {
+          "key": "d",
+          "text": "the electric field shall necessarily change if a charge is placed outside the region"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "In a region where potential $V$ is constant:\n- $\\vec{E} = -\\nabla V = \\vec{0}$ — **(b)** is true.\n- By Gauss's law, $\\vec{E} = \\vec{0}$ everywhere in the region implies zero enclosed charge inside — **(c)** is true.\n- Placing a charge outside does not necessarily change $\\vec{E}$ inside if the region is shielded by a conductor, so (d) is false.\n\n**Correct Answer:** (b), (c)"
+    },
+    {
+      "id": "ex-2-11",
+      "num": "2.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In the circuit shown in Fig. 2.4, initially key $K_1$ is closed and key $K_2$ is open. Then $K_1$ is opened and $K_2$ is closed (order is important). [Take $Q_1'$ and $Q_2'$ as charges on $C_1$ and $C_2$ and $V_1$ and $V_2$ as voltages respectively.] Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "charge on $C_1$ gets redistributed such that $V_1 = V_2$"
+        },
+        {
+          "key": "b",
+          "text": "charge on $C_1$ gets redistributed such that $Q_1' = Q_2'$"
+        },
+        {
+          "key": "c",
+          "text": "charge on $C_1$ gets redistributed such that $C_1 V_1 + C_2 V_2 = C_1 E$"
+        },
+        {
+          "key": "d",
+          "text": "charge on $C_1$ gets redistributed such that $Q_1' + Q_2' = Q$"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Initially $C_1$ charges to $Q = C_1 E$. After $K_1$ is opened (disconnecting the battery) and $K_2$ is closed, $C_1$ and $C_2$ are connected in parallel:\n- Charge flows until both reach the same potential: $V_1 = V_2$ — **(a)** is true.\n- By conservation of charge on the isolated pair, $Q_1' + Q_2' = Q$ — **(d)** is true (note: $C_1 V_1 + C_2 V_2 = C_1 E$ is also identical to (d), while NCERT Exemplar key lists (a) and (d)).\n\n**Correct Answer:** (a), (d)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDIuNCBCYXR0ZXJ5IEUsIGtleXMgSzEgYW5kIEsyLCBhbmQgY2FwYWNpdG9ycyBDMSBhbmQgQzIiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjYwIiB5MT0iNTUiIHgyPSIzMjAiIHkyPSI1NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI2MCIgeTE9IjE2NSIgeDI9IjMyMCIgeTI9IjE2NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI2MCIgeTE9IjU1IiB4Mj0iNjAiIHkyPSIxMDQiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNDYiIHkxPSIxMDQiIHgyPSI3NCIgeTI9IjEwNCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSI1MyIgeTE9IjExNCIgeDI9IjY3IiB5Mj0iMTE0IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PGxpbmUgeDE9IjYwIiB5MT0iMTE0IiB4Mj0iNjAiIHkyPSIxNjUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIzOCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5FPC90ZXh0PjxjaXJjbGUgY3g9IjExNSIgY3k9IjU1IiByPSI0IiBmaWxsPSIjMTU4MDNkIi8+PHRleHQgeD0iMTE1IiB5PSI0MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE1ODAzZCI+S+KCgTwvdGV4dD48bGluZSB4MT0iMTg1IiB5MT0iNTUiIHgyPSIxODUiIHkyPSIxMDQiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMTY5IiB5MT0iMTA0IiB4Mj0iMjAxIiB5Mj0iMTA0IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGxpbmUgeDE9IjE2OSIgeTE9IjExNCIgeDI9IjIwMSIgeTI9IjExNCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSIxODUiIHkxPSIxMTQiIHgyPSIxODUiIHkyPSIxNjUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIyMTAiIHk9IjExNCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+Q+KCgTwvdGV4dD48Y2lyY2xlIGN4PSIyNTUiIGN5PSI1NSIgcj0iNCIgZmlsbD0iI2I0NTMwOSIvPjx0ZXh0IHg9IjI1NSIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPkvigoI8L3RleHQ+PGxpbmUgeDE9IjMyMCIgeTE9IjU1IiB4Mj0iMzIwIiB5Mj0iMTA0IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjMwNCIgeTE9IjEwNCIgeDI9IjMzNiIgeTI9IjEwNCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSIzMDQiIHkxPSIxMTQiIHgyPSIzMzYiIHkyPSIxMTQiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMzIwIiB5MT0iMTE0IiB4Mj0iMzIwIiB5Mj0iMTY1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMzQ0IiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPkPigoI8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIxOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gMi40OiBDaGFyZ2UgY29uc2VydmVkIChR4oKB4oCyICsgUeKCguKAsiA9IFEpLCBjb21tb24gdm9sdGFnZSBW4oKBID0gVuKCgjwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-2-12",
+      "num": "2.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "If a conductor has a potential V ≠ 0 and there are no charges anywhere else outside, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "there must be charges on the surface or inside itself"
+        },
+        {
+          "key": "b",
+          "text": "there cannot be any charge in the body of the conductor"
+        },
+        {
+          "key": "c",
+          "text": "there must be charges only on the surface"
+        },
+        {
+          "key": "d",
+          "text": "there must be charges inside the surface"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(a), (b)",
+      "solution": "Since there are no external charges and $V \\ne 0$, the conductor itself must carry a net charge — **(a)** is true. In electrostatic equilibrium, no excess charge can exist in the interior bulk of a conductor; all excess charge resides on its surface — **(b)** is true.\n\n**Correct Answer:** (a), (b)"
+    },
+    {
+      "id": "ex-2-13",
+      "num": "2.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A parallel plate capacitor is connected to a battery as shown in Fig. 2.5. Consider two situations: A: Key $K$ is kept closed and plates of the capacitor are moved apart using an insulating handle. B: Key $K$ is opened and plates of the capacitor are moved apart using an insulating handle. Choose the correct option(s).",
+      "options": [
+        {
+          "key": "a",
+          "text": "In A: $Q$ remains same but $C$ changes"
+        },
+        {
+          "key": "b",
+          "text": "In B: $V$ remains same but $C$ changes"
+        },
+        {
+          "key": "c",
+          "text": "In A: $V$ remains same and hence $Q$ changes"
+        },
+        {
+          "key": "d",
+          "text": "In B: $Q$ remains same and hence $V$ changes"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c) and (d)",
+      "solution": "Moving the plates apart increases $d$, which decreases $C = \\varepsilon_0 A / d$.\n- **In A (key closed):** Battery keeps $V = E$ constant, so $Q = CV$ decreases — **(c)** is true.\n- **In B (key open):** Capacitor is isolated, so $Q$ remains constant and $V = Q/C$ increases — **(d)** is true.\n\n**Correct Answer:** (c), (d)"
+    },
+    {
+      "id": "ex-2-14",
+      "num": "2.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider two conducting spheres of radii R1 and R2 with R1 > R2. If the two are at the same potential, the larger sphere has more charge than the smaller sphere. State whether the charge density of the smaller sphere is more or less than that of the larger one.",
+      "options": [],
+      "answer": "More.",
+      "answerText": "More.",
+      "solution": "For a conducting sphere of radius $R$ at potential $V$, $q = 4\\pi\\varepsilon_0 R V$, so the surface charge density is\n$$\\sigma = \\dfrac{q}{4\\pi R^2} = \\dfrac{\\varepsilon_0 V}{R} \\propto \\dfrac{1}{R}.$$\nSince $R_2 < R_1$ and both are at the same potential $V$, $\\sigma_2 > \\sigma_1$.\n\n**Answer:** More (the smaller sphere has greater surface charge density)."
+    },
+    {
+      "id": "ex-2-15",
+      "num": "2.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Do free electrons travel to region of higher potential or lower potential?",
+      "options": [],
+      "answer": "Higher potential.",
+      "answerText": "Higher potential.",
+      "solution": "Free electrons carry negative charge ($q = -e < 0$). They experience a force opposite to the electric field $\\vec{E}$, i.e., in the direction of increasing potential.\n\n**Answer:** Region of higher potential."
+    },
+    {
+      "id": "ex-2-16",
+      "num": "2.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Can there be a potential difference between two adjacent conductors carrying the same charge?",
+      "options": [],
+      "answer": "Yes, if the sizes are different.",
+      "answerText": "Yes, if the sizes are different.",
+      "solution": "Yes. The potential of a conductor depends on both its charge and its capacitance ($V = Q/C$), where $C$ depends on its size and shape. Two conductors carrying the same charge $Q$ but having different sizes/capacitances will be at different potentials.\n\n**Answer:** Yes, if their sizes (capacitances) are different."
+    },
+    {
+      "id": "ex-2-17",
+      "num": "2.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Can the potential function have a maximum or minimum in free space?",
+      "options": [],
+      "answer": "No.",
+      "answerText": "No.",
+      "solution": "**No.** If $V$ had a strict local maximum (or minimum) at a point $P$ in charge-free space, the electric field $\\vec{E} = -\\nabla V$ would point outward (or inward) everywhere on a small closed sphere surrounding $P$. By Gauss's law, this would require a nonzero net charge inside the sphere, contradicting the assumption of free space (Earnshaw's theorem).\n\n**Answer:** No."
+    },
+    {
+      "id": "ex-2-18",
+      "num": "2.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A test charge $q$ is made to move in the electric field of a point charge $Q$ along two different closed paths (Fig. 2.6). The first path has sections along and perpendicular to lines of electric field. The second path is a rectangular loop of the same area as the first loop. How does the work done compare in the two cases?",
+      "options": [],
+      "answer": "As electric field is conservative, work done will be zero in both the cases.",
+      "answerText": "As electric field is conservative, work done will be zero in both the cases.",
+      "solution": "The electrostatic field is **conservative**, meaning the line integral $\\oint \\vec{E}\\cdot d\\vec{l} = 0$ around any closed path, regardless of its shape or area.\n\nHence the work done is **zero in both cases**.\n\n**Answer:** Work done is zero in both cases."
+    },
+    {
+      "id": "ex-2-19",
+      "num": "2.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Prove that a closed equipotential surface with no charge within itself must enclose an equipotential volume.",
+      "options": [],
+      "answer": "Any potential difference inside would create an electric field and nonzero net flux, requiring enclosed charge—contradiction.",
+      "answerText": "Any potential difference inside would create an electric field and nonzero net flux, requiring enclosed charge—contradiction.",
+      "solution": "Suppose the potential inside the closed equipotential surface $S$ (at potential $V_0$) is not constant. Then $V$ must attain a maximum or minimum value at some interior point $P$ with $V(P) \\ne V_0$.\n\nNear a local maximum (or minimum), $\\vec{E} = -\\nabla V$ points strictly outward (or inward) across a small closed surface surrounding $P$, giving a nonzero net electric flux. By Gauss's law, this requires a nonzero charge inside $S$, contradicting the given condition that $S$ encloses no charge.\n\nHence $V = V_0$ everywhere inside—the enclosed volume is equipotential."
+    },
+    {
+      "id": "ex-2-20",
+      "num": "2.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A capacitor has some dielectric between its plates, and the capacitor is connected to a DC source. The battery is now disconnected and then the dielectric is removed. State whether the capacitance, the energy stored in it, electric field, charge stored and the voltage will increase, decrease or remain constant.",
+      "options": [],
+      "answer": "C decreases; Q remains constant; V, E, and U all increase.",
+      "answerText": "C decreases; Q remains constant; V, E, and U all increase.",
+      "solution": "Since the battery is disconnected first, the capacitor is isolated, so:\n- Charge $Q$: Remains constant.\n- Capacitance $C$: Decreases by factor $K$ ($C = C_0/K$).\n- Voltage $V = Q/C$: Increases by factor $K$.\n- Electric field $E = V/d$: Increases by factor $K$.\n- Energy stored $U = \\dfrac{Q^2}{2C}$: Increases by factor $K$ (the extra energy equals the mechanical work done in pulling out the dielectric)."
+    },
+    {
+      "id": "ex-2-21",
+      "num": "2.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Prove that, if an insulated, uncharged conductor is placed near a charged conductor and no other conductors are present, the uncharged body must be intermediate in potential between that of the charged body and that of infinity.",
+      "options": [],
+      "answer": "Field lines go from the charged conductor to the uncharged conductor and from the uncharged conductor to infinity, so potential decreases monotonically: V_charged > V_uncharged > 0 (for positive charge).",
+      "answerText": "Field lines go from the charged conductor to the uncharged conductor and from the uncharged conductor to infinity, so V_uncharged lies strictly between V_charged and V_infinity.",
+      "solution": "Without loss of generality, suppose the charged conductor $A$ has positive potential $V_A > 0$ (relative to $V_\\infty = 0$).\n\nWhen an insulated uncharged conductor $B$ is placed near $A$, electric field lines from $A$ induce negative charge on the near side of $B$ and positive charge on the far side. Therefore:\n- Some field lines run from $A$ to $B$. Since potential decreases along field lines, $V_A > V_B$.\n- Field lines leave the positively charged far side of $B$ and go to infinity, so $V_B > V_\\infty = 0$.\n\nCombining both inequalities gives $V_A > V_B > V_\\infty$ (and reversed for negative charge). Thus $V_B$ is strictly intermediate between $V_A$ and $V_\\infty$."
+    },
+    {
+      "id": "ex-2-22",
+      "num": "2.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Calculate potential energy of a point charge $-q$ placed along the axis due to a charge $+Q$ uniformly distributed along a ring of radius $R$. Sketch potential energy as a function of axial distance $z$ from the centre of the ring. Looking at the graph, what happens if $-q$ is displaced slightly from the centre of the ring along the axis?",
+      "options": [],
+      "answer": "$U(z) = -\\dfrac{Qq}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}}$; the charge $-q$ oscillates about $z = 0$ (SHM for $z \\ll R$).",
+      "answerText": "$U(z) = -\\dfrac{Qq}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}}$; $-q$ oscillates about $z = 0$.",
+      "solution": "Every charge element $dQ$ on the ring is at the same distance $r = \\sqrt{R^2 + z^2}$ from a point on the axis at distance $z$ from the centre. Hence the axial potential is $V(z) = \\dfrac{Q}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}}$, and the potential energy of $-q$ is\n$$U(z) = -q V(z) = -\\dfrac{Q q}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}}.$$\n\nThe graph of $U(z)$ vs $z$ is a symmetric potential well with a minimum $U_{\\min} = -\\dfrac{Qq}{4\\pi\\varepsilon_0 R}$ at $z = 0$, approaching $0$ as $|z| \\to \\infty$.\n\nBecause $z = 0$ is a stable equilibrium minimum, displacing $-q$ slightly along the axis causes it to **oscillate** back and forth about the centre (executing SHM for small displacements $z \\ll R$).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQb3RlbnRpYWwgZW5lcmd5IFUoeikgb2YgLXEgb24gYXhpcyBvZiB1bmlmb3JtbHkgY2hhcmdlZCByaW5nICtRIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjE2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxsaW5lIHgxPSI0MCIgeTE9IjU1IiB4Mj0iMzQ1IiB5Mj0iNTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSIxOTAiIHkxPSIxOTAiIHgyPSIxOTAiIHkyPSIyNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PHRleHQgeD0iMzUyIiB5PSI1OSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+ejwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjMwIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5VKHopPC90ZXh0PjxwYXRoIGQ9Ik01MCw3NCBRMTIwLDg2IDE1NSwxMzUgUTE5MCwxNzUgMjI1LDEzNSBRMjYwLDg2IDMzMCw3NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE1NSIgcj0iNC41IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTkwIiB5PSIxODIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlVfbWluID0g4oiSUXEgLyAoNM+AzrXigoBSKSBhdCB6ID0gMDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5TeW1tZXRyaWMgcG90ZW50aWFsIHdlbGw6IOKIknEgb3NjaWxsYXRlcyBhYm91dCB6ID0gMCAoU0hNIGZvciB6IOKJqiBSKTwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-2-23",
+      "num": "2.23",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Calculate potential on the axis of a ring due to charge Q uniformly distributed along the ring of radius R.",
+      "options": [],
+      "answer": "$V = \\dfrac{Q}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}}$",
+      "answerText": "$V = \\dfrac{Q}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}}$",
+      "solution": "Consider a small element $dq$ on the ring of radius $R$. Every element on the ring is at the same distance $r = \\sqrt{R^2 + z^2}$ from an axial point $P$ at distance $z$ from the centre.\n\nSince potential is a scalar, integrating around the ring gives\n$$V = \\int \\dfrac{dq}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}} = \\dfrac{1}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}} \\int dq = \\dfrac{Q}{4\\pi\\varepsilon_0 \\sqrt{R^2 + z^2}}.$$"
+    },
+    {
+      "id": "ex-2-24",
+      "num": "2.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the equipotentials for an infinite cylinder of radius $r_0$, carrying charge of linear density $\\lambda$.",
+      "options": [],
+      "answer": "$r = r_0 \\exp\\!\\left[-\\dfrac{2\\pi\\varepsilon_0 (V(r) - V(r_0))}{\\lambda}\\right]$ (coaxial cylindrical surfaces $r = \\text{constant}$).",
+      "answerText": "Coaxial cylinders $r = r_0 \\exp\\!\\left[-\\dfrac{2\\pi\\varepsilon_0 (V(r) - V(r_0))}{\\lambda}\\right]$.",
+      "solution": "By Gauss's law, the radial electric field at distance $r \\ge r_0$ from the axis of an infinite cylinder of linear charge density $\\lambda$ is\n$$E(r) = \\dfrac{\\lambda}{2\\pi\\varepsilon_0 r}.$$\n\nIntegrating $dV = -E\\,dr$ from $r_0$ to $r$:\n$$V(r) - V(r_0) = -\\int_{r_0}^{r} \\dfrac{\\lambda}{2\\pi\\varepsilon_0 r'}\\,dr' = -\\dfrac{\\lambda}{2\\pi\\varepsilon_0}\\ln\\!\\left(\\dfrac{r}{r_0}\\right).$$\n\nSolving for $r$ gives the equation of the equipotential surfaces (coaxial cylinders of constant radius $r$):\n$$r = r_0 \\exp\\!\\left[-\\dfrac{2\\pi\\varepsilon_0 \\big(V(r) - V(r_0)\\big)}{\\lambda}\\right].$$"
+    },
+    {
+      "id": "ex-2-25",
+      "num": "2.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two point charges of magnitude $+q$ and $-q$ are placed at $(-d/2, 0, 0)$ and $(d/2, 0, 0)$, respectively. Find the equation of the equipotential surface where the potential is zero.",
+      "options": [],
+      "answer": "$x = 0$ (the $yz$-plane)",
+      "answerText": "$x = 0$ (the $yz$-plane)",
+      "solution": "Let $P(x, y, z)$ be any point where the potential is zero:\n$$V = \\dfrac{1}{4\\pi\\varepsilon_0}\\left[\\dfrac{q}{\\sqrt{(x + d/2)^2 + y^2 + z^2}} - \\dfrac{q}{\\sqrt{(x - d/2)^2 + y^2 + z^2}}\\right] = 0.$$\n\nEquating the denominators and squaring:\n$$(x + d/2)^2 + y^2 + z^2 = (x - d/2)^2 + y^2 + z^2 \\implies 2xd = 0 \\implies x = 0.$$\n\n**Answer:** The $yz$-plane ($x = 0$)."
+    },
+    {
+      "id": "ex-2-26",
+      "num": "2.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A parallel plate capacitor is filled by a dielectric whose relative permittivity varies with the applied voltage ($U$) as $\\varepsilon_r = \\alpha U$, where $\\alpha = 2\\text{ V}^{-1}$. A similar capacitor with no dielectric is charged to $U_0 = 78\\text{ V}$. It is then connected to the uncharged capacitor with the dielectric. Find the final voltage on the capacitors.",
+      "options": [],
+      "answer": "$6\\text{ V}$",
+      "answerText": "$6\\text{ V}$",
+      "solution": "Let $C$ be the capacitance of the air capacitor and $U$ be the final common voltage after connection.\n\nInitial charge on the air capacitor is $Q_0 = C U_0$. After connection, the charge on the air capacitor is $Q_1 = C U$ and on the dielectric-filled capacitor is $Q_2 = (\\varepsilon_r C) U = (\\alpha U C) U = \\alpha C U^2$.\n\nBy conservation of charge, $Q_1 + Q_2 = Q_0$:\n$$C U + \\alpha C U^2 = C U_0 \\implies \\alpha U^2 + U - U_0 = 0.$$\nSubstituting $\\alpha = 2\\text{ V}^{-1}$ and $U_0 = 78\\text{ V}$:\n$$2U^2 + U - 78 = 0 \\implies (2U + 13)(U - 6) = 0 \\implies U = 6\\text{ V} \\quad (U > 0).$$\n\n**Answer:** $6\\text{ V}$."
+    },
+    {
+      "id": "ex-2-27",
+      "num": "2.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A capacitor is made of two circular plates of radius $R$ each, separated by a distance $d \\ll R$. The capacitor is connected to a constant voltage. A thin conducting disc of radius $r \\ll R$ and thickness $t \\ll r$ is placed at the centre of the bottom plate. Find the minimum voltage required to lift the disc if the mass of the disc is $m$.",
+      "options": [],
+      "answer": "$V = \\sqrt{\\dfrac{2 m g d^2}{\\pi \\varepsilon_0 r^2}}$",
+      "answerText": "$V = \\sqrt{\\dfrac{2 m g d^2}{\\pi \\varepsilon_0 r^2}}$",
+      "solution": "The uniform electric field between the plates is $E = V/d$. When the thin conducting disc rests on the bottom plate, its upper surface acquires the same surface charge density as the plate: $\\sigma = \\varepsilon_0 E = \\dfrac{\\varepsilon_0 V}{d}$, so the charge on the disc is $q' = \\sigma (\\pi r^2) = \\dfrac{\\varepsilon_0 \\pi r^2 V}{d}$.\n\nThe upward electrostatic force on a surface charge element on a conductor is $F = \\dfrac{1}{2} q' E$ (since the field acting on the surface charge itself is the average $\\tfrac{1}{2}E$):\n$$F = \\dfrac{1}{2}\\varepsilon_0 E^2 (\\pi r^2) = \\dfrac{\\pi \\varepsilon_0 r^2 V^2}{2 d^2}.$$\nTo just lift the disc, $F = mg$:\n$$\\dfrac{\\pi \\varepsilon_0 r^2 V^2}{2 d^2} = mg \\implies V = \\sqrt{\\dfrac{2 m g d^2}{\\pi \\varepsilon_0 r^2}}.$$"
+    },
+    {
+      "id": "ex-2-28",
+      "num": "2.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(a) In a quark model of elementary particles, a neutron is made of one up quark [charge $+(2/3)e$] and two down quarks [charges $-(1/3)e$]. Assume that they have an equilateral triangle configuration with side length $r = 10^{-15}\\text{ m}$. Calculate the electrostatic potential energy of the neutron and compare it with its mass energy $939\\text{ MeV}$. (b) Repeat the above exercise for a proton which is made of two up and one down quark.",
+      "options": [],
+      "answer": "(a) Neutron: $-0.48\\text{ MeV}$ ($\\approx 5.1 \\times 10^{-4}$ of $939\\text{ MeV}$); (b) Proton: $0\\text{ MeV}$.",
+      "answerText": "(a) $-0.48\\text{ MeV}$ ($5.1 \\times 10^{-4}$ of $939\\text{ MeV}$); (b) $0$.",
+      "solution": "(a) Neutron ($u, d, d$): Charges are $q_1 = +\\frac{2}{3}e$, $q_2 = -\\frac{1}{3}e$, $q_3 = -\\frac{1}{3}e$ at mutual distance $r = 10^{-15}\\text{ m}$:\n$$U_n = \\dfrac{1}{4\\pi\\varepsilon_0 r}(q_1 q_2 + q_1 q_3 + q_2 q_3) = \\dfrac{k e^2}{r}\\left(-\\dfrac{2}{9} - \\dfrac{2}{9} + \\dfrac{1}{9}\\right) = -\\dfrac{1}{3}\\dfrac{k e^2}{r}.$$\nIn $\\text{MeV}$ (dividing by $e = 1.6 \\times 10^{-19}\\text{ J/eV}$ and $10^6$):\n$$U_n = -\\dfrac{1}{3}\\times \\dfrac{9 \\times 10^9 \\times 1.6 \\times 10^{-19}}{10^{-15} \\times 10^6} = -0.48\\text{ MeV}.$$\nRatio to rest mass energy: $\\dfrac{|U_n|}{939\\text{ MeV}} = \\dfrac{0.48}{939} \\approx 5.1 \\times 10^{-4}$ (electrostatic energy is a tiny fraction of the neutron mass).\n\n(b) Proton ($u, u, d$): Charges are $+\\frac{2}{3}e, +\\frac{2}{3}e, -\\frac{1}{3}e$:\n$$U_p = \\dfrac{k e^2}{r}\\left(\\dfrac{4}{9} - \\dfrac{2}{9} - \\dfrac{2}{9}\\right) = 0.$$"
+    },
+    {
+      "id": "ex-2-29",
+      "num": "2.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two metal spheres, one of radius $R$ and the other of radius $2R$, both have the same surface charge density $\\sigma$. They are brought in contact and separated. What will be the new surface charge densities on them?",
+      "options": [],
+      "answer": "$\\sigma_1' = \\dfrac{5}{3}\\sigma$, $\\sigma_2' = \\dfrac{5}{6}\\sigma$",
+      "answerText": "$\\sigma_1' = \\dfrac{5}{3}\\sigma$, $\\sigma_2' = \\dfrac{5}{6}\\sigma$",
+      "solution": "Initial charges on the spheres:\n$$Q_1 = \\sigma (4\\pi R^2), \\qquad Q_2 = \\sigma (4\\pi (2R)^2) = 4 Q_1.$$\nTotal charge $Q = Q_1 + Q_2 = 5 Q_1 = 20\\pi R^2 \\sigma$.\n\nAfter contact, both spheres reach the same potential: $\\dfrac{Q_1'}{R} = \\dfrac{Q_2'}{2R} \\implies Q_2' = 2 Q_1'$. Since $Q_1' + Q_2' = 5 Q_1$, we get\n$$Q_1' = \\dfrac{5}{3} Q_1, \\qquad Q_2' = \\dfrac{10}{3} Q_1.$$\n\nNew surface charge densities:\n$$\\sigma_1' = \\dfrac{Q_1'}{4\\pi R^2} = \\dfrac{5}{3}\\sigma, \\qquad \\sigma_2' = \\dfrac{Q_2'}{4\\pi (2R)^2} = \\dfrac{10}{12}\\sigma = \\dfrac{5}{6}\\sigma.$$\n\n**Answer:** $\\sigma_1' = \\dfrac{5}{3}\\sigma$, $\\sigma_2' = \\dfrac{5}{6}\\sigma$."
+    },
+    {
+      "id": "ex-2-30",
+      "num": "2.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the circuit shown in Fig. 2.7, initially $K_1$ is closed and $K_2$ is open. What are the charges on each capacitor? Then $K_1$ is opened and $K_2$ is closed (order is important). What will be the charge on each capacitor now? [$C = 1\\ \\mu\\text{F}$, $C_1 = 6C$, $C_2 = 3C$, $C_3 = 3C$, $E = 9\\text{ V}$]",
+      "options": [],
+      "answer": "Initially: $Q_1 = 18\\ \\mu\\text{C}$, $Q_2 = 18\\ \\mu\\text{C}$, $Q_3 = 0$; Finally: $Q_1 = 18\\ \\mu\\text{C}$, $Q_2' = 9\\ \\mu\\text{C}$, $Q_3' = 9\\ \\mu\\text{C}$.",
+      "answerText": "Initially: $Q_1 = Q_2 = 18\\ \\mu\\text{C}$, $Q_3 = 0$; Finally: $Q_1 = 18\\ \\mu\\text{C}$, $Q_2' = Q_3' = 9\\ \\mu\\text{C}$.",
+      "solution": "Initially ($K_1$ closed, $K_2$ open): $C_1 = 6\\ \\mu\\text{F}$ and $C_2 = 3\\ \\mu\\text{F}$ are in series across $E = 9\\text{ V}$, while $C_3$ is disconnected:\n$$C_{\\text{eq}} = \\dfrac{C_1 C_2}{C_1 + C_2} = \\dfrac{6 \\times 3}{6 + 3} = 2\\ \\mu\\text{F}.$$\nTherefore $Q_1 = Q_2 = C_{\\text{eq}} E = 2 \\times 9 = 18\\ \\mu\\text{C}$ (with $V_1 = 3\\text{ V}$, $V_2 = 6\\text{ V}$), and $Q_3 = 0$.\n\nAfter $K_1$ is opened and $K_2$ is closed: $C_1$ is left open-circuited, so its charge remains $Q_1 = 18\\ \\mu\\text{C}$. Meanwhile $C_2 = 3\\ \\mu\\text{F}$ and $C_3 = 3\\ \\mu\\text{F}$ are connected in parallel, sharing $Q_2 = 18\\ \\mu\\text{C}$ equally:\n$$Q_2' = Q_3' = \\dfrac{18\\ \\mu\\text{C}}{2} = 9\\ \\mu\\text{C}.$$\n\n**Answer:** Initially $Q_1 = 18\\ \\mu\\text{C}, Q_2 = 18\\ \\mu\\text{C}, Q_3 = 0$; finally $Q_1 = 18\\ \\mu\\text{C}, Q_2' = 9\\ \\mu\\text{C}, Q_3' = 9\\ \\mu\\text{C}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDIuNyBDYXBhY2l0b3IgY2lyY3VpdCB3aXRoIDkgViBiYXR0ZXJ5LCBLMSwgSzIsIEMxPTZDLCBDMj0zQywgQzM9M0MiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjU1IiB5MT0iNTAiIHgyPSIzMjUiIHkyPSI1MCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI1NSIgeTE9IjE2OCIgeDI9IjMyNSIgeTI9IjE2OCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI1NSIgeTE9IjUwIiB4Mj0iNTUiIHkyPSIxMDQiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNDIiIHkxPSIxMDQiIHgyPSI2OCIgeTI9IjEwNCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSI0OCIgeTE9IjExNCIgeDI9IjYyIiB5Mj0iMTE0IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PGxpbmUgeDE9IjU1IiB5MT0iMTE0IiB4Mj0iNTUiIHkyPSIxNjgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIzNiIgeT0iMTEyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj45IFY8L3RleHQ+PGNpcmNsZSBjeD0iOTUiIGN5PSI1MCIgcj0iNCIgZmlsbD0iIzE1ODAzZCIvPjx0ZXh0IHg9Ijk1IiB5PSIzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5L4oKBPC90ZXh0PjxyZWN0IHg9IjE0MSIgeT0iNDciIHdpZHRoPSI4IiBoZWlnaHQ9IjYiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTQxLjAiIHkxPSIzNyIgeDI9IjE0MS4wIiB5Mj0iNjMiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMTQ5LjAiIHkxPSIzNyIgeDI9IjE0OS4wIiB5Mj0iNjMiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48dGV4dCB4PSIxNDUiIHk9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5D4oKBID0gNiDOvEY8L3RleHQ+PGxpbmUgeDE9IjIwNSIgeTE9IjUwIiB4Mj0iMjA1IiB5Mj0iMTA0IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjE5MSIgeTE9IjEwNCIgeDI9IjIxOSIgeTI9IjEwNCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSIxOTEiIHkxPSIxMTQiIHgyPSIyMTkiIHkyPSIxMTQiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMjA1IiB5MT0iMTE0IiB4Mj0iMjA1IiB5Mj0iMTY4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjI0IiB5PSIxMTMiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPkPigoI9MyDOvEY8L3RleHQ+PGNpcmNsZSBjeD0iMjY4IiBjeT0iNTAiIHI9IjQiIGZpbGw9IiNiNDUzMDkiLz48dGV4dCB4PSIyNjgiIHk9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiNDUzMDkiPkvigoI8L3RleHQ+PGxpbmUgeDE9IjMyNSIgeTE9IjUwIiB4Mj0iMzI1IiB5Mj0iMTA0IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjMxMSIgeTE9IjEwNCIgeDI9IjMzOSIgeTI9IjEwNCIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSIzMTEiIHkxPSIxMTQiIHgyPSIzMzkiIHkyPSIxMTQiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMzI1IiB5MT0iMTE0IiB4Mj0iMzI1IiB5Mj0iMTY4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMzQ0IiB5PSIxMTMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+Q+KCgzwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDIuNzogSW5pdGlhbGx5IFHigoE9UeKCgj0xOCDOvEMsIFHigoM9MDsgdGhlbiBR4oKBPTE4IM68QywgUeKCguKAsj1R4oKD4oCyPTkgzrxDPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-2-31",
+      "num": "2.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Calculate potential on the axis of a disc of radius $R$ due to a charge $Q$ uniformly distributed on its surface.",
+      "options": [],
+      "answer": "$V = \\dfrac{Q}{2\\pi\\varepsilon_0 R^2}\\left(\\sqrt{R^2 + z^2} - |z|\\right)$",
+      "answerText": "$V = \\dfrac{Q}{2\\pi\\varepsilon_0 R^2}\\left(\\sqrt{R^2 + z^2} - |z|\\right)$",
+      "solution": "Surface charge density of the disc is $\\sigma = \\dfrac{Q}{\\pi R^2}$. Divide the disc into concentric rings of radius $r$ and width $dr$, carrying charge $dq = \\sigma (2\\pi r\\,dr)$.\n\nPotential at an axial point at distance $z$ ($z > 0$) from the centre due to one ring:\n$$dV = \\dfrac{\\sigma (2\\pi r\\,dr)}{4\\pi\\varepsilon_0 \\sqrt{r^2 + z^2}} = \\dfrac{\\sigma}{2\\varepsilon_0}\\dfrac{r\\,dr}{\\sqrt{r^2 + z^2}}.$$\n\nIntegrating from $r = 0$ to $r = R$:\n$$V = \\dfrac{\\sigma}{2\\varepsilon_0}\\Big[\\sqrt{r^2 + z^2}\\Big]_0^R = \\dfrac{\\sigma}{2\\varepsilon_0}\\left(\\sqrt{R^2 + z^2} - z\\right) = \\dfrac{Q}{2\\pi\\varepsilon_0 R^2}\\left(\\sqrt{R^2 + z^2} - |z|\\right).$$"
+    },
+    {
+      "id": "ex-2-32",
+      "num": "2.32",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two charges $q_1$ and $q_2$ are placed at $(0, 0, d)$ and $(0, 0, -d)$ respectively. Find the locus of points where the potential is zero.",
+      "options": [],
+      "answer": "For $q_1 q_2 < 0$ and $|q_1| \\ne |q_2|$: a sphere of centre $\\left(0, 0, d\\dfrac{q_1^2 + q_2^2}{q_1^2 - q_2^2}\\right)$ and radius $\\dfrac{2 d |q_1 q_2|}{|q_1^2 - q_2^2|}$; for $q_1 = -q_2$: the plane $z = 0$.",
+      "answerText": "Sphere $x^2 + y^2 + \\left(z - d\\dfrac{q_1^2+q_2^2}{q_1^2-q_2^2}\\right)^2 = \\left(\\dfrac{2d q_1 q_2}{q_1^2-q_2^2}\\right)^2$ (or plane $z = 0$ if $q_1 = -q_2$).",
+      "solution": "Zero potential exists only when $q_1$ and $q_2$ have opposite signs ($q_1 q_2 < 0$). Setting $V(x, y, z) = 0$:\n$$\\dfrac{q_1}{\\sqrt{x^2 + y^2 + (z - d)^2}} + \\dfrac{q_2}{\\sqrt{x^2 + y^2 + (z + d)^2}} = 0.$$\n\nSquaring and rearranging:\n$$q_1^2\\big[x^2 + y^2 + (z + d)^2\\big] = q_2^2\\big[x^2 + y^2 + (z - d)^2\\big]$$\n$$(q_1^2 - q_2^2)(x^2 + y^2 + z^2 + d^2) + 2dz(q_1^2 + q_2^2) = 0.$$\n\n- If $|q_1| = |q_2|$ (i.e. $q_1 = -q_2$): this reduces to $z = 0$ (the $xy$-plane).\n- If $|q_1| \\ne |q_2|$: dividing by $(q_1^2 - q_2^2)$ and completing the square in $z$ yields a **sphere** centred at $\\left(0, 0, -d\\dfrac{q_1^2 + q_2^2}{q_1^2 - q_2^2}\\right)$ with radius $R = \\dfrac{2 d |q_1 q_2|}{|q_1^2 - q_2^2|}$."
+    },
+    {
+      "id": "ex-2-33",
+      "num": "2.33",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two charges $-q$ each are separated by distance $2d$. A third charge $+q$ is kept at mid-point $O$. Find the potential energy of $+q$ as a function of small distance $x$ from $O$ along the line joining the charges. Sketch $U$ vs $x$ and show that the charge at $O$ is in unstable equilibrium.",
+      "options": [],
+      "answer": "$U(x) = -\\dfrac{q^2 d}{2\\pi\\varepsilon_0 (d^2 - x^2)} \\approx -\\dfrac{q^2}{2\\pi\\varepsilon_0 d}\\left(1 + \\dfrac{x^2}{d^2}\\right)$; local maximum at $x = 0$ implies unstable equilibrium.",
+      "answerText": "$U(x) = -\\dfrac{q^2 d}{2\\pi\\varepsilon_0 (d^2 - x^2)}$; local maximum at $x = 0$ ⇒ unstable equilibrium.",
+      "solution": "At displacement $x$ from $O$ along the line joining the two $-q$ charges, the distances from the two charges are $(d - x)$ and $(d + x)$. The potential energy of $+q$ is\n$$U(x) = \\dfrac{1}{4\\pi\\varepsilon_0}\\left(\\dfrac{-q^2}{d - x} + \\dfrac{-q^2}{d + x}\\right) = -\\dfrac{q^2 d}{2\\pi\\varepsilon_0 (d^2 - x^2)}.$$\n\nFor small $x \\ll d$, expanding $(1 - x^2/d^2)^{-1} \\approx 1 + x^2/d^2$:\n$$U(x) \\approx -\\dfrac{q^2}{2\\pi\\varepsilon_0 d}\\left(1 + \\dfrac{x^2}{d^2}\\right).$$\n\nDifferentiating with respect to $x$:\n$$\\dfrac{dU}{dx}\\Big|_{x=0} = 0, \\qquad \\dfrac{d^2 U}{dx^2}\\Big|_{x=0} = -\\dfrac{q^2}{\\pi\\varepsilon_0 d^3} < 0.$$\n\nBecause $U(x)$ has a **local maximum** at $x = 0$ (curving downward as shown), any slight displacement along the line moves $+q$ towards the nearer $-q$ charge, confirming **unstable equilibrium**.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQb3RlbnRpYWwgZW5lcmd5IFUoeCkgb2YgK3EgYmV0d2VlbiB0d28gLXEgY2hhcmdlcyBzaG93aW5nIGxvY2FsIG1heGltdW0gYXQgTyI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iNDAiIHkxPSI0NSIgeDI9IjM0NSIgeTI9IjQ1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1zbGF0ZSkiLz48bGluZSB4MT0iMTkwIiB5MT0iMTk1IiB4Mj0iMTkwIiB5Mj0iMjIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjM1MiIgeT0iNDkiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPng8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIyOCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+VSh4KTwvdGV4dD48bGluZSB4MT0iOTUiIHkxPSI0NSIgeDI9Ijk1IiB5Mj0iMTg4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz48bGluZSB4MT0iMjg1IiB5MT0iNDUiIHgyPSIyODUiIHkyPSIxODgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPjx0ZXh0IHg9Ijk1IiB5PSIzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWQ0ZWQ4Ij7iiJJkPC90ZXh0Pjx0ZXh0IHg9IjI4NSIgeT0iMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFkNGVkOCI+K2Q8L3RleHQ+PHBhdGggZD0iTTEwOCwxODUgUTE0NSw5NSAxOTAsOTUgUTIzNSw5NSAyNzIsMTg1IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iMTkwIiBjeT0iOTUiIHI9IjQuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjE5MCIgeT0iODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+TG9jYWwgbWF4aW11bSBhdCB4ID0gMDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5kwrJVL2R4wrIgJmx0OyAwIGF0IE8g4oeSIHVuc3RhYmxlIGVxdWlsaWJyaXVtIGFsb25nIHRoZSBsaW5lPC90ZXh0PjwvZz48L3N2Zz4="
+    }
+  ]
+}

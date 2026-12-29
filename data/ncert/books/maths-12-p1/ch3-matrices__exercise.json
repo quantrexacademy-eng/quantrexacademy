@@ -1,0 +1,871 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch3-matrices",
+  "chapterTitle": "Matrices",
+  "section": "exercise",
+  "count": 56,
+  "questions": [
+    {
+      "id": "tb-3-1-1",
+      "num": "3.1.1",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In the matrix $A = \\begin{bmatrix} 2 & 5 & 19 & -7 \\\\ 35 & -2 & \\frac{5}{2} & 12 \\\\ \\sqrt{3} & 1 & -5 & 17 \\end{bmatrix}$, write: (i) The order of the matrix, (ii) The number of elements, (iii) Write the elements $a_{13}, a_{21}, a_{33}, a_{24}, a_{23}$.",
+      "options": [],
+      "answer": "(i) $3 \\times 4$, (ii) $12$, (iii) $a_{13} = 19, a_{21} = 35, a_{33} = -5, a_{24} = 12, a_{23} = \\dfrac{5}{2}$",
+      "answerText": "(i) $3 \\times 4$, (ii) $12$, (iii) $a_{13} = 19, a_{21} = 35, a_{33} = -5, a_{24} = 12, a_{23} = \\dfrac{5}{2}$",
+      "solution": "**(i)** The matrix $A$ has $3$ rows and $4$ columns, so its order is $3 \\times 4$.\n\n**(ii)** Number of elements $= 3 \\times 4 = 12$.\n\n**(iii)** Reading entry $a_{ij}$ (row $i$, column $j$):\n- $a_{13} = 19$\n- $a_{21} = 35$\n- $a_{33} = -5$\n- $a_{24} = 12$\n- $a_{23} = \\dfrac{5}{2}$"
+    },
+    {
+      "id": "tb-3-1-2",
+      "num": "3.1.2",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a matrix has $24$ elements, what are the possible orders it can have? What, if it has $13$ elements?",
+      "options": [],
+      "answer": "For $24$ elements: $1\\times 24, 2\\times 12, 3\\times 8, 4\\times 6, 6\\times 4, 8\\times 3, 12\\times 2, 24\\times 1$. For $13$ elements: $1\\times 13, 13\\times 1$.",
+      "answerText": "For $24$ elements: $1\\times 24, 2\\times 12, 3\\times 8, 4\\times 6, 6\\times 4, 8\\times 3, 12\\times 2, 24\\times 1$. For $13$ elements: $1\\times 13, 13\\times 1$.",
+      "solution": "A matrix of order $m \\times n$ has $mn$ elements.\n- For $mn = 24$, all ordered factor pairs $(m, n)$ give orders: $1 \\times 24$, $2 \\times 12$, $3 \\times 8$, $4 \\times 6$, $6 \\times 4$, $8 \\times 3$, $12 \\times 2$, and $24 \\times 1$.\n- For $mn = 13$ (prime), the possible orders are $1 \\times 13$ and $13 \\times 1$."
+    },
+    {
+      "id": "tb-3-1-3",
+      "num": "3.1.3",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a matrix has $18$ elements, what are the possible orders it can have? What, if it has $5$ elements?",
+      "options": [],
+      "answer": "For $18$ elements: $1\\times 18, 2\\times 9, 3\\times 6, 6\\times 3, 9\\times 2, 18\\times 1$. For $5$ elements: $1\\times 5, 5\\times 1$.",
+      "answerText": "For $18$ elements: $1\\times 18, 2\\times 9, 3\\times 6, 6\\times 3, 9\\times 2, 18\\times 1$. For $5$ elements: $1\\times 5, 5\\times 1$.",
+      "solution": "- For $18$ elements, all ordered factor pairs of $18$ give orders: $1 \\times 18$, $2 \\times 9$, $3 \\times 6$, $6 \\times 3$, $9 \\times 2$, and $18 \\times 1$.\n- For $5$ elements (prime), the possible orders are $1 \\times 5$ and $5 \\times 1$."
+    },
+    {
+      "id": "tb-3-1-4",
+      "num": "3.1.4",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Construct a $2 \\times 2$ matrix, $A = [a_{ij}]$, whose elements are given by: (i) $a_{ij} = \\dfrac{(i + j)^2}{2}$ (ii) $a_{ij} = \\dfrac{i}{j}$ (iii) $a_{ij} = \\dfrac{(i + 2j)^2}{2}$",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} 2 & 9/2 \\\\ 9/2 & 8 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 1/2 \\\\ 2 & 1 \\end{bmatrix}$, (iii) $\\begin{bmatrix} 9/2 & 25/2 \\\\ 8 & 18 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} 2 & 9/2 \\\\ 9/2 & 8 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 1/2 \\\\ 2 & 1 \\end{bmatrix}$, (iii) $\\begin{bmatrix} 9/2 & 25/2 \\\\ 8 & 18 \\end{bmatrix}$",
+      "solution": "For $A = \\begin{bmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{bmatrix}$:\n\n**(i)** $a_{ij} = \\dfrac{(i + j)^2}{2}$: $a_{11} = 2$, $a_{12} = \\dfrac{9}{2}$, $a_{21} = \\dfrac{9}{2}$, $a_{22} = 8$.\n$$A = \\begin{bmatrix} 2 & \\dfrac{9}{2} \\\\ \\dfrac{9}{2} & 8 \\end{bmatrix}$$\n\n**(ii)** $a_{ij} = \\dfrac{i}{j}$: $a_{11} = 1$, $a_{12} = \\dfrac{1}{2}$, $a_{21} = 2$, $a_{22} = 1$.\n$$A = \\begin{bmatrix} 1 & \\dfrac{1}{2} \\\\ 2 & 1 \\end{bmatrix}$$\n\n**(iii)** $a_{ij} = \\dfrac{(i + 2j)^2}{2}$: $a_{11} = \\dfrac{9}{2}$, $a_{12} = \\dfrac{25}{2}$, $a_{21} = 8$, $a_{22} = 18$.\n$$A = \\begin{bmatrix} \\dfrac{9}{2} & \\dfrac{25}{2} \\\\ 8 & 18 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-3-1-5",
+      "num": "3.1.5",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Construct a $3 \\times 4$ matrix, whose elements are given by: (i) $a_{ij} = \\dfrac{1}{2}|-3i + j|$ (ii) $a_{ij} = 2i - j$",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} 1 & 1/2 & 0 & 1/2 \\\\ 5/2 & 2 & 3/2 & 1 \\\\ 4 & 7/2 & 3 & 5/2 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 0 & -1 & -2 \\\\ 3 & 2 & 1 & 0 \\\\ 5 & 4 & 3 & 2 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} 1 & 1/2 & 0 & 1/2 \\\\ 5/2 & 2 & 3/2 & 1 \\\\ 4 & 7/2 & 3 & 5/2 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 0 & -1 & -2 \\\\ 3 & 2 & 1 & 0 \\\\ 5 & 4 & 3 & 2 \\end{bmatrix}$",
+      "solution": "**(i)** Computing $a_{ij} = \\dfrac{1}{2}|-3i + j|$ for $i = 1, 2, 3$ and $j = 1, 2, 3, 4$:\n$$A = \\begin{bmatrix} 1 & \\dfrac{1}{2} & 0 & \\dfrac{1}{2} \\\\ \\dfrac{5}{2} & 2 & \\dfrac{3}{2} & 1 \\\\ 4 & \\dfrac{7}{2} & 3 & \\dfrac{5}{2} \\end{bmatrix}$$\n\n**(ii)** Computing $a_{ij} = 2i - j$ for $i = 1, 2, 3$ and $j = 1, 2, 3, 4$:\n$$A = \\begin{bmatrix} 1 & 0 & -1 & -2 \\\\ 3 & 2 & 1 & 0 \\\\ 5 & 4 & 3 & 2 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-3-1-6",
+      "num": "3.1.6",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the values of $x, y$ and $z$ from the following equations: (i) $\\begin{bmatrix} 4 & 3 \\\\ x & 5 \\end{bmatrix} = \\begin{bmatrix} y & z \\\\ 1 & 5 \\end{bmatrix}$ (ii) $\\begin{bmatrix} x + y & 2 \\\\ 5 + z & xy \\end{bmatrix} = \\begin{bmatrix} 6 & 2 \\\\ 5 & 8 \\end{bmatrix}$ (iii) $\\begin{bmatrix} x + y + z \\\\ x + z \\\\ y + z \\end{bmatrix} = \\begin{bmatrix} 9 \\\\ 5 \\\\ 7 \\end{bmatrix}$",
+      "options": [],
+      "answer": "(i) $x = 1, y = 4, z = 3$; (ii) $x = 4, y = 2, z = 0$ or $x = 2, y = 4, z = 0$; (iii) $x = 2, y = 4, z = 3$",
+      "answerText": "(i) $x = 1, y = 4, z = 3$; (ii) $x = 4, y = 2, z = 0$ or $x = 2, y = 4, z = 0$; (iii) $x = 2, y = 4, z = 3$",
+      "solution": "Equating corresponding entries of equal matrices:\n\n**(i)** $y = 4$, $z = 3$, $x = 1$.\n\n**(ii)** $x + y = 6$, $5 + z = 5 \\implies z = 0$, and $xy = 8$.\nSolving $x(6 - x) = 8 \\implies x^2 - 6x + 8 = 0 \\implies (x - 4)(x - 2) = 0$.\nThus $x = 4, y = 2, z = 0$ or $x = 2, y = 4, z = 0$.\n\n**(iii)** $x + y + z = 9$, $x + z = 5$, $y + z = 7$.\n- $y = (x + y + z) - (x + z) = 9 - 5 = 4$\n- $x = (x + y + z) - (y + z) = 9 - 7 = 2$\n- $z = 5 - x = 3$"
+    },
+    {
+      "id": "tb-3-1-7",
+      "num": "3.1.7",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the value of $a, b, c$ and $d$ from the equation $\\begin{bmatrix} a - b & 2a + c \\\\ 2a - b & 3c + d \\end{bmatrix} = \\begin{bmatrix} -1 & 5 \\\\ 0 & 13 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$a = 1, b = 2, c = 3, d = 4$",
+      "answerText": "$a = 1, b = 2, c = 3, d = 4$",
+      "solution": "Equating corresponding entries:\n$$a - b = -1, \\quad 2a - b = 0, \\quad 2a + c = 5, \\quad 3c + d = 13$$\nSubtracting the first equation from the second gives $a = 1$.\nThen $b = 2a = 2$, $c = 5 - 2(1) = 3$, and $d = 13 - 3(3) = 4$."
+    },
+    {
+      "id": "tb-3-1-8",
+      "num": "3.1.8",
+      "tag": "Exercise 3.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$A = [a_{ij}]_{m \\times n}$ is a square matrix, if",
+      "options": [
+        {
+          "key": "a",
+          "text": "$m < n$"
+        },
+        {
+          "key": "b",
+          "text": "$m > n$"
+        },
+        {
+          "key": "c",
+          "text": "$m = n$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $m = n$",
+      "solution": "**Correct Answer:** (C) $m = n$\n\nBy definition, a matrix is a square matrix if and only if the number of rows equals the number of columns, i.e., $m = n$."
+    },
+    {
+      "id": "tb-3-1-9",
+      "num": "3.1.9",
+      "tag": "Exercise 3.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the given values of $x$ and $y$ make the following pair of matrices equal: $\\begin{bmatrix} 3x + 7 & 5 \\\\ y + 1 & 2 - 3x \\end{bmatrix}, \\begin{bmatrix} 0 & y - 2 \\\\ 8 & 4 \\end{bmatrix}$?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x = -\\dfrac{1}{3}, y = 7$"
+        },
+        {
+          "key": "b",
+          "text": "Not possible to find"
+        },
+        {
+          "key": "c",
+          "text": "$y = 7, x = -\\dfrac{2}{3}$"
+        },
+        {
+          "key": "d",
+          "text": "$x = -\\dfrac{1}{3}, y = -\\dfrac{2}{3}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) Not possible to find",
+      "solution": "**Correct Answer:** (B) Not possible to find\n\nEquating entries gives $3x + 7 = 0 \\implies x = -\\dfrac{7}{3}$, whereas $2 - 3x = 4 \\implies x = -\\dfrac{2}{3}$. Since $x$ cannot take two different values simultaneously, no such $x, y$ exist."
+    },
+    {
+      "id": "tb-3-1-10",
+      "num": "3.1.10",
+      "tag": "Exercise 3.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The number of all possible matrices of order $3 \\times 3$ with each entry $0$ or $1$ is:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$27$"
+        },
+        {
+          "key": "b",
+          "text": "$18$"
+        },
+        {
+          "key": "c",
+          "text": "$81$"
+        },
+        {
+          "key": "d",
+          "text": "$512$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $512$",
+      "solution": "**Correct Answer:** (D) $512$\n\nA $3 \\times 3$ matrix has $9$ entries, and each entry has $2$ choices ($0$ or $1$). Total matrices $= 2^9 = 512$."
+    },
+    {
+      "id": "tb-3-2-1",
+      "num": "3.2.1",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let $A = \\begin{bmatrix} 2 & 4 \\\\ 3 & 2 \\end{bmatrix}$, $B = \\begin{bmatrix} 1 & 3 \\\\ -2 & 5 \\end{bmatrix}$, $C = \\begin{bmatrix} -2 & 5 \\\\ 3 & 4 \\end{bmatrix}$. Find: (i) $A + B$ (ii) $A - B$ (iii) $3A - C$ (iv) $AB$ (v) $BA$",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} 3 & 7 \\\\ 1 & 7 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 1 \\\\ 5 & -3 \\end{bmatrix}$, (iii) $\\begin{bmatrix} 8 & 7 \\\\ 6 & 2 \\end{bmatrix}$, (iv) $\\begin{bmatrix} -6 & 26 \\\\ -1 & 19 \\end{bmatrix}$, (v) $\\begin{bmatrix} 11 & 10 \\\\ 11 & 2 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} 3 & 7 \\\\ 1 & 7 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 1 \\\\ 5 & -3 \\end{bmatrix}$, (iii) $\\begin{bmatrix} 8 & 7 \\\\ 6 & 2 \\end{bmatrix}$, (iv) $\\begin{bmatrix} -6 & 26 \\\\ -1 & 19 \\end{bmatrix}$, (v) $\\begin{bmatrix} 11 & 10 \\\\ 11 & 2 \\end{bmatrix}$",
+      "solution": "**(i)** $A + B = \\begin{bmatrix} 2+1 & 4+3 \\\\ 3-2 & 2+5 \\end{bmatrix} = \\begin{bmatrix} 3 & 7 \\\\ 1 & 7 \\end{bmatrix}$\n\n**(ii)** $A - B = \\begin{bmatrix} 2-1 & 4-3 \\\\ 3-(-2) & 2-5 \\end{bmatrix} = \\begin{bmatrix} 1 & 1 \\\\ 5 & -3 \\end{bmatrix}$\n\n**(iii)** $3A - C = \\begin{bmatrix} 6 & 12 \\\\ 9 & 6 \\end{bmatrix} - \\begin{bmatrix} -2 & 5 \\\\ 3 & 4 \\end{bmatrix} = \\begin{bmatrix} 8 & 7 \\\\ 6 & 2 \\end{bmatrix}$\n\n**(iv)** $AB = \\begin{bmatrix} 2(1)+4(-2) & 2(3)+4(5) \\\\ 3(1)+2(-2) & 3(3)+2(5) \\end{bmatrix} = \\begin{bmatrix} -6 & 26 \\\\ -1 & 19 \\end{bmatrix}$\n\n**(v)** $BA = \\begin{bmatrix} 1(2)+3(3) & 1(4)+3(2) \\\\ (-2)(2)+5(3) & (-2)(4)+5(2) \\end{bmatrix} = \\begin{bmatrix} 11 & 10 \\\\ 11 & 2 \\end{bmatrix}$"
+    },
+    {
+      "id": "tb-3-2-2",
+      "num": "3.2.2",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Compute the following: (i) $\\begin{bmatrix} a & b \\\\ -b & a \\end{bmatrix} + \\begin{bmatrix} a & b \\\\ b & a \\end{bmatrix}$ (ii) $\\begin{bmatrix} a^2+b^2 & b^2+c^2 \\\\ a^2+c^2 & a^2+b^2 \\end{bmatrix} + \\begin{bmatrix} 2ab & 2bc \\\\ -2ac & -2ab \\end{bmatrix}$ (iii) $\\begin{bmatrix} -1 & 4 & -6 \\\\ 8 & 5 & 16 \\\\ 2 & 8 & 5 \\end{bmatrix} + \\begin{bmatrix} 12 & 7 & 6 \\\\ 8 & 0 & 5 \\\\ 3 & 2 & 4 \\end{bmatrix}$ (iv) $\\begin{bmatrix} \\cos^2 x & \\sin^2 x \\\\ \\sin^2 x & \\cos^2 x \\end{bmatrix} + \\begin{bmatrix} \\sin^2 x & \\cos^2 x \\\\ \\cos^2 x & \\sin^2 x \\end{bmatrix}$",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} 2a & 2b \\\\ 0 & 2a \\end{bmatrix}$, (ii) $\\begin{bmatrix} (a+b)^2 & (b+c)^2 \\\\ (a-c)^2 & (a-b)^2 \\end{bmatrix}$, (iii) $\\begin{bmatrix} 11 & 11 & 0 \\\\ 16 & 5 & 21 \\\\ 5 & 10 & 9 \\end{bmatrix}$, (iv) $\\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} 2a & 2b \\\\ 0 & 2a \\end{bmatrix}$, (ii) $\\begin{bmatrix} (a+b)^2 & (b+c)^2 \\\\ (a-c)^2 & (a-b)^2 \\end{bmatrix}$, (iii) $\\begin{bmatrix} 11 & 11 & 0 \\\\ 16 & 5 & 21 \\\\ 5 & 10 & 9 \\end{bmatrix}$, (iv) $\\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}$",
+      "solution": "Adding corresponding entries:\n\n**(i)** $\\begin{bmatrix} a+a & b+b \\\\ -b+b & a+a \\end{bmatrix} = \\begin{bmatrix} 2a & 2b \\\\ 0 & 2a \\end{bmatrix}$\n\n**(ii)** $\\begin{bmatrix} a^2+b^2+2ab & b^2+c^2+2bc \\\\ a^2+c^2-2ac & a^2+b^2-2ab \\end{bmatrix} = \\begin{bmatrix} (a+b)^2 & (b+c)^2 \\\\ (a-c)^2 & (a-b)^2 \\end{bmatrix}$\n\n**(iii)** $\\begin{bmatrix} 11 & 11 & 0 \\\\ 16 & 5 & 21 \\\\ 5 & 10 & 9 \\end{bmatrix}$\n\n**(iv)** Using $\\cos^2 x + \\sin^2 x = 1$, each entry equals $1$: $\\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}$."
+    },
+    {
+      "id": "tb-3-2-3",
+      "num": "3.2.3",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Compute the indicated products: (i) $\\begin{bmatrix} a & b \\\\ -b & a \\end{bmatrix}\\begin{bmatrix} a & -b \\\\ b & a \\end{bmatrix}$ (ii) $\\begin{bmatrix} 1 \\\\ 2 \\\\ 3 \\end{bmatrix}\\begin{bmatrix} 2 & 3 & 4 \\end{bmatrix}$ (iii) $\\begin{bmatrix} 1 & -2 \\\\ 2 & 3 \\end{bmatrix}\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}$ (iv) $\\begin{bmatrix} 2 & 3 & 4 \\\\ 3 & 4 & 5 \\\\ 4 & 5 & 6 \\end{bmatrix}\\begin{bmatrix} 1 & -3 & 5 \\\\ 0 & 2 & 4 \\\\ 3 & 0 & 5 \\end{bmatrix}$ (v) $\\begin{bmatrix} 2 & 1 \\\\ 3 & 2 \\\\ -1 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 0 & 1 \\\\ -1 & 2 & 1 \\end{bmatrix}$ (vi) $\\begin{bmatrix} 3 & -1 & 3 \\\\ -1 & 0 & 2 \\end{bmatrix}\\begin{bmatrix} 2 & -3 \\\\ 1 & 0 \\\\ 3 & 1 \\end{bmatrix}$",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} a^2+b^2 & 0 \\\\ 0 & a^2+b^2 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 2 & 3 & 4 \\\\ 4 & 6 & 8 \\\\ 6 & 9 & 12 \\end{bmatrix}$, (iii) $\\begin{bmatrix} -3 & -4 & 1 \\\\ 8 & 13 & 9 \\end{bmatrix}$, (iv) $\\begin{bmatrix} 14 & 0 & 42 \\\\ 18 & -1 & 56 \\\\ 22 & -2 & 70 \\end{bmatrix}$, (v) $\\begin{bmatrix} 1 & 2 & 3 \\\\ 1 & 4 & 5 \\\\ -2 & 2 & 0 \\end{bmatrix}$, (vi) $\\begin{bmatrix} 14 & -6 \\\\ 4 & 5 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} a^2+b^2 & 0 \\\\ 0 & a^2+b^2 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 2 & 3 & 4 \\\\ 4 & 6 & 8 \\\\ 6 & 9 & 12 \\end{bmatrix}$, (iii) $\\begin{bmatrix} -3 & -4 & 1 \\\\ 8 & 13 & 9 \\end{bmatrix}$, (iv) $\\begin{bmatrix} 14 & 0 & 42 \\\\ 18 & -1 & 56 \\\\ 22 & -2 & 70 \\end{bmatrix}$, (v) $\\begin{bmatrix} 1 & 2 & 3 \\\\ 1 & 4 & 5 \\\\ -2 & 2 & 0 \\end{bmatrix}$, (vi) $\\begin{bmatrix} 14 & -6 \\\\ 4 & 5 \\end{bmatrix}$",
+      "solution": "**(i)** $\\begin{bmatrix} a^2+b^2 & -ab+ba \\\\ -ba+ab & b^2+a^2 \\end{bmatrix} = \\begin{bmatrix} a^2+b^2 & 0 \\\\ 0 & a^2+b^2 \\end{bmatrix}$\n\n**(ii)** $\\begin{bmatrix} 2 & 3 & 4 \\\\ 4 & 6 & 8 \\\\ 6 & 9 & 12 \\end{bmatrix}$\n\n**(iii)** $\\begin{bmatrix} 1-4 & 2-6 & 3-2 \\\\ 2+6 & 4+9 & 6+3 \\end{bmatrix} = \\begin{bmatrix} -3 & -4 & 1 \\\\ 8 & 13 & 9 \\end{bmatrix}$\n\n**(iv)** $\\begin{bmatrix} 2+0+12 & -6+6+0 & 10+12+20 \\\\ 3+0+15 & -9+8+0 & 15+16+25 \\\\ 4+0+18 & -12+10+0 & 20+20+30 \\end{bmatrix} = \\begin{bmatrix} 14 & 0 & 42 \\\\ 18 & -1 & 56 \\\\ 22 & -2 & 70 \\end{bmatrix}$\n\n**(v)** $\\begin{bmatrix} 2-1 & 0+2 & 2+1 \\\\ 3-2 & 0+4 & 3+2 \\\\ -1-1 & 0+2 & -1+1 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 & 3 \\\\ 1 & 4 & 5 \\\\ -2 & 2 & 0 \\end{bmatrix}$\n\n**(vi)** $\\begin{bmatrix} 6-1+9 & -9+0+3 \\\\ -2+0+6 & 3+0+2 \\end{bmatrix} = \\begin{bmatrix} 14 & -6 \\\\ 4 & 5 \\end{bmatrix}$"
+    },
+    {
+      "id": "tb-3-2-4",
+      "num": "3.2.4",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} 1 & 2 & -3 \\\\ 5 & 0 & 2 \\\\ 1 & -1 & 1 \\end{bmatrix}$, $B = \\begin{bmatrix} 3 & -1 & 2 \\\\ 4 & 2 & 5 \\\\ 2 & 0 & 3 \\end{bmatrix}$ and $C = \\begin{bmatrix} 4 & 1 & 2 \\\\ 0 & 3 & 2 \\\\ 1 & -2 & 3 \\end{bmatrix}$, then compute $(A + B)$ and $(B - C)$. Also, verify that $A + (B - C) = (A + B) - C$.",
+      "options": [],
+      "answer": "$A + B = \\begin{bmatrix} 4 & 1 & -1 \\\\ 9 & 2 & 7 \\\\ 3 & -1 & 4 \\end{bmatrix}$, $B - C = \\begin{bmatrix} -1 & -2 & 0 \\\\ 4 & -1 & 3 \\\\ 1 & 2 & 0 \\end{bmatrix}$; Verified.",
+      "answerText": "$A + B = \\begin{bmatrix} 4 & 1 & -1 \\\\ 9 & 2 & 7 \\\\ 3 & -1 & 4 \\end{bmatrix}$, $B - C = \\begin{bmatrix} -1 & -2 & 0 \\\\ 4 & -1 & 3 \\\\ 1 & 2 & 0 \\end{bmatrix}$; Verified.",
+      "solution": "$$A + B = \\begin{bmatrix} 4 & 1 & -1 \\\\ 9 & 2 & 7 \\\\ 3 & -1 & 4 \\end{bmatrix}, \\qquad B - C = \\begin{bmatrix} -1 & -2 & 0 \\\\ 4 & -1 & 3 \\\\ 1 & 2 & 0 \\end{bmatrix}$$\n\nNow verify both sides:\n$$A + (B - C) = \\begin{bmatrix} 1 & 2 & -3 \\\\ 5 & 0 & 2 \\\\ 1 & -1 & 1 \\end{bmatrix} + \\begin{bmatrix} -1 & -2 & 0 \\\\ 4 & -1 & 3 \\\\ 1 & 2 & 0 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 & -3 \\\\ 9 & -1 & 5 \\\\ 2 & 1 & 1 \\end{bmatrix}$$\n$$(A + B) - C = \\begin{bmatrix} 4 & 1 & -1 \\\\ 9 & 2 & 7 \\\\ 3 & -1 & 4 \\end{bmatrix} - \\begin{bmatrix} 4 & 1 & 2 \\\\ 0 & 3 & 2 \\\\ 1 & -2 & 3 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 & -3 \\\\ 9 & -1 & 5 \\\\ 2 & 1 & 1 \\end{bmatrix}$$\nHence $A + (B - C) = (A + B) - C$."
+    },
+    {
+      "id": "tb-3-2-5",
+      "num": "3.2.5",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} \\frac{2}{3} & 1 & \\frac{5}{3} \\\\ \\frac{1}{3} & \\frac{2}{3} & \\frac{4}{3} \\\\ \\frac{7}{3} & 2 & \\frac{2}{3} \\end{bmatrix}$ and $B = \\begin{bmatrix} \\frac{2}{5} & \\frac{3}{5} & 1 \\\\ \\frac{1}{5} & \\frac{2}{5} & \\frac{4}{5} \\\\ \\frac{7}{5} & \\frac{6}{5} & \\frac{2}{5} \\end{bmatrix}$, then compute $3A - 5B$.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$",
+      "solution": "$$3A = \\begin{bmatrix} 2 & 3 & 5 \\\\ 1 & 2 & 4 \\\\ 7 & 6 & 2 \\end{bmatrix}, \\qquad 5B = \\begin{bmatrix} 2 & 3 & 5 \\\\ 1 & 2 & 4 \\\\ 7 & 6 & 2 \\end{bmatrix}$$\nTherefore, $3A - 5B = \\begin{bmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix} = O$."
+    },
+    {
+      "id": "tb-3-2-6",
+      "num": "3.2.6",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Simplify $\\cos\\theta\\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix} + \\sin\\theta\\begin{bmatrix} \\sin\\theta & -\\cos\\theta \\\\ \\cos\\theta & \\sin\\theta \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+      "solution": "$$\\begin{bmatrix} \\cos^2\\theta & \\cos\\theta\\sin\\theta \\\\ -\\sin\\theta\\cos\\theta & \\cos^2\\theta \\end{bmatrix} + \\begin{bmatrix} \\sin^2\\theta & -\\sin\\theta\\cos\\theta \\\\ \\sin\\theta\\cos\\theta & \\sin^2\\theta \\end{bmatrix} = \\begin{bmatrix} \\cos^2\\theta + \\sin^2\\theta & 0 \\\\ 0 & \\cos^2\\theta + \\sin^2\\theta \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-3-2-7",
+      "num": "3.2.7",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $X$ and $Y$, if (i) $X + Y = \\begin{bmatrix} 7 & 0 \\\\ 2 & 5 \\end{bmatrix}$ and $X - Y = \\begin{bmatrix} 3 & 0 \\\\ 0 & 3 \\end{bmatrix}$ (ii) $2X + 3Y = \\begin{bmatrix} 2 & 3 \\\\ 4 & 0 \\end{bmatrix}$ and $3X + 2Y = \\begin{bmatrix} 2 & -2 \\\\ -1 & 5 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "(i) $X = \\begin{bmatrix} 5 & 0 \\\\ 1 & 4 \\end{bmatrix}, Y = \\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$; (ii) $X = \\begin{bmatrix} 2/5 & -12/5 \\\\ -11/5 & 3 \\end{bmatrix}, Y = \\begin{bmatrix} 2/5 & 13/5 \\\\ 14/5 & -2 \\end{bmatrix}$",
+      "answerText": "(i) $X = \\begin{bmatrix} 5 & 0 \\\\ 1 & 4 \\end{bmatrix}, Y = \\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$; (ii) $X = \\begin{bmatrix} 2/5 & -12/5 \\\\ -11/5 & 3 \\end{bmatrix}, Y = \\begin{bmatrix} 2/5 & 13/5 \\\\ 14/5 & -2 \\end{bmatrix}$",
+      "solution": "**(i)** Adding and subtracting the two equations:\n$$2X = \\begin{bmatrix} 10 & 0 \\\\ 2 & 8 \\end{bmatrix} \\implies X = \\begin{bmatrix} 5 & 0 \\\\ 1 & 4 \\end{bmatrix}, \\qquad 2Y = \\begin{bmatrix} 4 & 0 \\\\ 2 & 2 \\end{bmatrix} \\implies Y = \\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$$\n\n**(ii)** Multiply the first by $3$ and the second by $2$, then subtract:\n$$5Y = \\begin{bmatrix} 6 & 9 \\\\ 12 & 0 \\end{bmatrix} - \\begin{bmatrix} 4 & -4 \\\\ -2 & 10 \\end{bmatrix} = \\begin{bmatrix} 2 & 13 \\\\ 14 & -10 \\end{bmatrix} \\implies Y = \\begin{bmatrix} \\dfrac{2}{5} & \\dfrac{13}{5} \\\\ \\dfrac{14}{5} & -2 \\end{bmatrix}$$\nMultiply the second by $3$ and the first by $2$, then subtract:\n$$5X = \\begin{bmatrix} 6 & -6 \\\\ -3 & 15 \\end{bmatrix} - \\begin{bmatrix} 4 & 6 \\\\ 8 & 0 \\end{bmatrix} = \\begin{bmatrix} 2 & -12 \\\\ -11 & 15 \\end{bmatrix} \\implies X = \\begin{bmatrix} \\dfrac{2}{5} & -\\dfrac{12}{5} \\\\ -\\dfrac{11}{5} & 3 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-3-2-8",
+      "num": "3.2.8",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $X$, if $Y = \\begin{bmatrix} 3 & 2 \\\\ 1 & 4 \\end{bmatrix}$ and $2X + Y = \\begin{bmatrix} 1 & 0 \\\\ -3 & 2 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} -1 & -1 \\\\ -2 & -1 \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} -1 & -1 \\\\ -2 & -1 \\end{bmatrix}$",
+      "solution": "$$2X = \\begin{bmatrix} 1 & 0 \\\\ -3 & 2 \\end{bmatrix} - \\begin{bmatrix} 3 & 2 \\\\ 1 & 4 \\end{bmatrix} = \\begin{bmatrix} -2 & -2 \\\\ -4 & -2 \\end{bmatrix} \\implies X = \\begin{bmatrix} -1 & -1 \\\\ -2 & -1 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-3-2-9",
+      "num": "3.2.9",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $x$ and $y$, if $2\\begin{bmatrix} 1 & 3 \\\\ 0 & x \\end{bmatrix} + \\begin{bmatrix} y & 0 \\\\ 1 & 2 \\end{bmatrix} = \\begin{bmatrix} 5 & 6 \\\\ 1 & 8 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$x = 3, y = 3$",
+      "answerText": "$x = 3, y = 3$",
+      "solution": "$$\\begin{bmatrix} 2 + y & 6 \\\\ 1 & 2x + 2 \\end{bmatrix} = \\begin{bmatrix} 5 & 6 \\\\ 1 & 8 \\end{bmatrix}$$\nEquating entries: $2 + y = 5 \\implies y = 3$ and $2x + 2 = 8 \\implies x = 3$."
+    },
+    {
+      "id": "tb-3-2-10",
+      "num": "3.2.10",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the equation for $x, y, z$ and $t$, if $2\\begin{bmatrix} x & z \\\\ y & t \\end{bmatrix} + 3\\begin{bmatrix} 1 & -1 \\\\ 0 & 2 \\end{bmatrix} = 3\\begin{bmatrix} 3 & 5 \\\\ 4 & 6 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$x = 3, y = 6, z = 9, t = 6$",
+      "answerText": "$x = 3, y = 6, z = 9, t = 6$",
+      "solution": "$$\\begin{bmatrix} 2x + 3 & 2z - 3 \\\\ 2y & 2t + 6 \\end{bmatrix} = \\begin{bmatrix} 9 & 15 \\\\ 12 & 18 \\end{bmatrix}$$\nEquating corresponding entries: $2x + 3 = 9 \\implies x = 3$, $2z - 3 = 15 \\implies z = 9$, $2y = 12 \\implies y = 6$, and $2t + 6 = 18 \\implies t = 6$."
+    },
+    {
+      "id": "tb-3-2-11",
+      "num": "3.2.11",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $x\\begin{bmatrix} 2 \\\\ 3 \\end{bmatrix} + y\\begin{bmatrix} -1 \\\\ 1 \\end{bmatrix} = \\begin{bmatrix} 10 \\\\ 5 \\end{bmatrix}$, find the values of $x$ and $y$.",
+      "options": [],
+      "answer": "$x = 3, y = -4$",
+      "answerText": "$x = 3, y = -4$",
+      "solution": "From $\\begin{bmatrix} 2x - y \\\\ 3x + y \\end{bmatrix} = \\begin{bmatrix} 10 \\\\ 5 \\end{bmatrix}$, we get $2x - y = 10$ and $3x + y = 5$.\nAdding gives $5x = 15 \\implies x = 3$, and then $y = 5 - 3(3) = -4$."
+    },
+    {
+      "id": "tb-3-2-12",
+      "num": "3.2.12",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given $3\\begin{bmatrix} x & y \\\\ z & w \\end{bmatrix} = \\begin{bmatrix} x & 6 \\\\ -1 & 2w \\end{bmatrix} + \\begin{bmatrix} 4 & x + y \\\\ z + w & 3 \\end{bmatrix}$, find the values of $x, y, z$ and $w$.",
+      "options": [],
+      "answer": "$x = 2, y = 4, z = 1, w = 3$",
+      "answerText": "$x = 2, y = 4, z = 1, w = 3$",
+      "solution": "Equating entries:\n- $3x = x + 4 \\implies 2x = 4 \\implies x = 2$\n- $3y = 6 + x + y \\implies 2y = 8 \\implies y = 4$\n- $3w = 2w + 3 \\implies w = 3$\n- $3z = -1 + z + w \\implies 2z = 2 \\implies z = 1$"
+    },
+    {
+      "id": "tb-3-2-13",
+      "num": "3.2.13",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $F(x) = \\begin{bmatrix} \\cos x & -\\sin x & 0 \\\\ \\sin x & \\cos x & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$, show that $F(x)F(y) = F(x + y)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$F(x)F(y) = \\begin{bmatrix} \\cos x\\cos y - \\sin x\\sin y & -\\cos x\\sin y - \\sin x\\cos y & 0 \\\\ \\sin x\\cos y + \\cos x\\sin y & -\\sin x\\sin y + \\cos x\\cos y & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} = \\begin{bmatrix} \\cos(x+y) & -\\sin(x+y) & 0 \\\\ \\sin(x+y) & \\cos(x+y) & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} = F(x + y)$$"
+    },
+    {
+      "id": "tb-3-2-14",
+      "num": "3.2.14",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that: (i) $\\begin{bmatrix} 5 & -1 \\\\ 6 & 7 \\end{bmatrix}\\begin{bmatrix} 2 & 1 \\\\ 3 & 4 \\end{bmatrix} \\ne \\begin{bmatrix} 2 & 1 \\\\ 3 & 4 \\end{bmatrix}\\begin{bmatrix} 5 & -1 \\\\ 6 & 7 \\end{bmatrix}$ (ii) $\\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 0 \\\\ 1 & 1 & 0 \\end{bmatrix}\\begin{bmatrix} -1 & 1 & 0 \\\\ 0 & -1 & 1 \\\\ 2 & 3 & 4 \\end{bmatrix} \\ne \\begin{bmatrix} -1 & 1 & 0 \\\\ 0 & -1 & 1 \\\\ 2 & 3 & 4 \\end{bmatrix}\\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 0 \\\\ 1 & 1 & 0 \\end{bmatrix}$",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "**(i)** $\\text{LHS} = \\begin{bmatrix} 7 & 1 \\\\ 33 & 34 \\end{bmatrix}$ while $\\text{RHS} = \\begin{bmatrix} 16 & 5 \\\\ 39 & 25 \\end{bmatrix}$. Clearly $\\text{LHS} \\ne \\text{RHS}$.\n\n**(ii)** $\\text{LHS} = \\begin{bmatrix} 5 & 8 & 14 \\\\ 0 & -1 & 1 \\\\ -1 & 0 & 1 \\end{bmatrix}$ while $\\text{RHS} = \\begin{bmatrix} -1 & -1 & -3 \\\\ 1 & 0 & 0 \\\\ 6 & 11 & 6 \\end{bmatrix}$. Clearly $\\text{LHS} \\ne \\text{RHS}$."
+    },
+    {
+      "id": "tb-3-2-15",
+      "num": "3.2.15",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $A^2 - 5A + 6I$, if $A = \\begin{bmatrix} 2 & 0 & 1 \\\\ 2 & 1 & 3 \\\\ 1 & -1 & 0 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} 1 & -1 & -3 \\\\ -1 & -1 & -10 \\\\ -5 & 4 & 4 \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} 1 & -1 & -3 \\\\ -1 & -1 & -10 \\\\ -5 & 4 & 4 \\end{bmatrix}$",
+      "solution": "First compute $A^2$:\n$$A^2 = \\begin{bmatrix} 5 & -1 & 2 \\\\ 9 & -2 & 5 \\\\ 0 & -1 & -2 \\end{bmatrix}$$\nNow evaluate $A^2 - 5A + 6I$:\n$$A^2 - 5A + 6I = \\begin{bmatrix} 5 & -1 & 2 \\\\ 9 & -2 & 5 \\\\ 0 & -1 & -2 \\end{bmatrix} - \\begin{bmatrix} 10 & 0 & 5 \\\\ 10 & 5 & 15 \\\\ 5 & -5 & 0 \\end{bmatrix} + \\begin{bmatrix} 6 & 0 & 0 \\\\ 0 & 6 & 0 \\\\ 0 & 0 & 6 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 & -3 \\\\ -1 & -1 & -10 \\\\ -5 & 4 & 4 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-3-2-16",
+      "num": "3.2.16",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 1 & 0 & 2 \\\\ 0 & 2 & 1 \\\\ 2 & 0 & 3 \\end{bmatrix}$, prove that $A^3 - 6A^2 + 7A + 2I = O$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Computing $A^2$ and $A^3$:\n$$A^2 = \\begin{bmatrix} 5 & 0 & 8 \\\\ 2 & 4 & 5 \\\\ 8 & 0 & 13 \\end{bmatrix}, \\qquad A^3 = A^2 A = \\begin{bmatrix} 21 & 0 & 34 \\\\ 12 & 8 & 23 \\\\ 34 & 0 & 55 \\end{bmatrix}$$\nSubstituting into the LHS:\n$$A^3 - 6A^2 + 7A + 2I = \\begin{bmatrix} 21 & 0 & 34 \\\\ 12 & 8 & 23 \\\\ 34 & 0 & 55 \\end{bmatrix} - \\begin{bmatrix} 30 & 0 & 48 \\\\ 12 & 24 & 30 \\\\ 48 & 0 & 78 \\end{bmatrix} + \\begin{bmatrix} 7 & 0 & 14 \\\\ 0 & 14 & 7 \\\\ 14 & 0 & 21 \\end{bmatrix} + \\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix} = O$$"
+    },
+    {
+      "id": "tb-3-2-17",
+      "num": "3.2.17",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 3 & -2 \\\\ 4 & -2 \\end{bmatrix}$ and $I = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$, find $k$ so that $A^2 = kA - 2I$.",
+      "options": [],
+      "answer": "$k = 1$",
+      "answerText": "$k = 1$",
+      "solution": "$$A^2 = \\begin{bmatrix} 3 & -2 \\\\ 4 & -2 \\end{bmatrix}\\begin{bmatrix} 3 & -2 \\\\ 4 & -2 \\end{bmatrix} = \\begin{bmatrix} 1 & -2 \\\\ 4 & -4 \\end{bmatrix}$$\nEquating $A^2 = kA - 2I$:\n$$\\begin{bmatrix} 1 & -2 \\\\ 4 & -4 \\end{bmatrix} = \\begin{bmatrix} 3k - 2 & -2k \\\\ 4k & -2k - 2 \\end{bmatrix} \\implies 4k = 4 \\implies k = 1$$\nAll entries match for $k = 1$."
+    },
+    {
+      "id": "tb-3-2-18",
+      "num": "3.2.18",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 0 & -\\tan\\frac{\\alpha}{2} \\\\ \\tan\\frac{\\alpha}{2} & 0 \\end{bmatrix}$ and $I$ is the identity matrix of order $2$, show that $I + A = (I - A)\\begin{bmatrix} \\cos\\alpha & -\\sin\\alpha \\\\ \\sin\\alpha & \\cos\\alpha \\end{bmatrix}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $t = \\tan\\dfrac{\\alpha}{2}$, so $\\cos\\alpha = \\dfrac{1 - t^2}{1 + t^2}$ and $\\sin\\alpha = \\dfrac{2t}{1 + t^2}$.\n$$\\text{LHS} = I + A = \\begin{bmatrix} 1 & -t \\\\ t & 1 \\end{bmatrix}$$\n$$\\text{RHS} = \\begin{bmatrix} 1 & t \\\\ -t & 1 \\end{bmatrix}\\dfrac{1}{1+t^2}\\begin{bmatrix} 1-t^2 & -2t \\\\ 2t & 1-t^2 \\end{bmatrix} = \\dfrac{1}{1+t^2}\\begin{bmatrix} 1+t^2 & -t(1+t^2) \\\\ t(1+t^2) & 1+t^2 \\end{bmatrix} = \\begin{bmatrix} 1 & -t \\\\ t & 1 \\end{bmatrix} = \\text{LHS}$$"
+    },
+    {
+      "id": "tb-3-2-19",
+      "num": "3.2.19",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A trust fund has Rs. $30,000$ that must be invested in two different types of bonds. The first bond pays $5\\%$ interest per year, and the second bond pays $7\\%$ interest per year. Using matrix multiplication, determine how to divide Rs. $30,000$ among the two types of bonds if the trust fund must obtain an annual total interest of: (a) Rs. $1800$ (b) Rs. $2000$.",
+      "options": [],
+      "answer": "(a) Rs. $15,000$ and Rs. $15,000$; (b) Rs. $5,000$ and Rs. $25,000$",
+      "answerText": "(a) Rs. $15,000$ and Rs. $15,000$; (b) Rs. $5,000$ and Rs. $25,000$",
+      "solution": "Let Rs. $x$ be invested in the first bond and Rs. $(30000 - x)$ in the second bond. Annual interest is:\n$$\\begin{bmatrix} x & 30000 - x \\end{bmatrix}\\begin{bmatrix} 0.05 \\\\ 0.07 \\end{bmatrix} = [0.05x + 0.07(30000 - x)] = [2100 - 0.02x]$$\n\n**(a)** $2100 - 0.02x = 1800 \\implies 0.02x = 300 \\implies x = 15000$.\nThus Rs. $15,000$ in each bond.\n\n**(b)** $2100 - 0.02x = 2000 \\implies 0.02x = 100 \\implies x = 5000$.\nThus Rs. $5,000$ in the first bond and Rs. $25,000$ in the second bond."
+    },
+    {
+      "id": "tb-3-2-20",
+      "num": "3.2.20",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The bookshop of a particular school has $10$ dozen chemistry books, $8$ dozen physics books, $10$ dozen economics books. Their selling prices are Rs. $80$, Rs. $60$ and Rs. $40$ each respectively. Find the total amount the bookshop will receive from selling all the books using matrix algebra.",
+      "options": [],
+      "answer": "Rs. $20,160$",
+      "answerText": "Rs. $20,160$",
+      "solution": "Quantities in numbers: $120$ chemistry, $96$ physics, $120$ economics books.\nTotal amount received:\n$$\\begin{bmatrix} 120 & 96 & 120 \\end{bmatrix}\\begin{bmatrix} 80 \\\\ 60 \\\\ 40 \\end{bmatrix} = [120(80) + 96(60) + 120(40)] = [9600 + 5760 + 4800] = [20160]$$\nHence the bookshop receives Rs. $20,160$."
+    },
+    {
+      "id": "tb-3-2-21",
+      "num": "3.2.21",
+      "tag": "Exercise 3.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Assume $X, Y, Z, W$ and $P$ are matrices of order $2 \\times n$, $3 \\times k$, $2 \\times p$, $n \\times 3$ and $p \\times k$, respectively. The restriction on $n, k$ and $p$ so that $PY + WY$ will be defined are:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$k = 3, p = n$"
+        },
+        {
+          "key": "b",
+          "text": "$k$ is arbitrary, $p = 2$"
+        },
+        {
+          "key": "c",
+          "text": "$p$ is arbitrary, $k = 3$"
+        },
+        {
+          "key": "d",
+          "text": "$k = 2, p = 3$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $k = 3, p = n$",
+      "solution": "**Correct Answer:** (A) $k = 3, p = n$\n\n- $PY$ is defined ($P_{p \\times k} Y_{3 \\times k}$) when $k = 3$, giving order $p \\times k$.\n- $WY$ ($W_{n \\times 3} Y_{3 \\times k}$) is defined with order $n \\times k$.\n- For $PY + WY$ to be defined, their orders must match: $p = n$. Hence $k = 3, p = n$."
+    },
+    {
+      "id": "tb-3-2-22",
+      "num": "3.2.22",
+      "tag": "Exercise 3.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Assume $X, Y, Z, W$ and $P$ are matrices of order $2 \\times n$, $3 \\times k$, $2 \\times p$, $n \\times 3$ and $p \\times k$, respectively. If $n = p$, then the order of the matrix $7X - 5Z$ is:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$p \\times 2$"
+        },
+        {
+          "key": "b",
+          "text": "$2 \\times n$"
+        },
+        {
+          "key": "c",
+          "text": "$n \\times 3$"
+        },
+        {
+          "key": "d",
+          "text": "$p \\times n$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $2 \\times n$",
+      "solution": "**Correct Answer:** (B) $2 \\times n$\n\n$X$ has order $2 \\times n$ and $Z$ has order $2 \\times p$. Since $n = p$, both have order $2 \\times n$, so $7X - 5Z$ has order $2 \\times n$."
+    },
+    {
+      "id": "tb-3-3-1",
+      "num": "3.3.1",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the transpose of each of the following matrices: (i) $\\begin{bmatrix} 5 \\\\ \\frac{1}{2} \\\\ -1 \\end{bmatrix}$ (ii) $\\begin{bmatrix} 1 & -1 \\\\ 2 & 3 \\end{bmatrix}$ (iii) $\\begin{bmatrix} -1 & 5 & 6 \\\\ \\sqrt{3} & 5 & 6 \\\\ 2 & 3 & -1 \\end{bmatrix}$",
+      "options": [],
+      "answer": "(i) $\\begin{bmatrix} 5 & 1/2 & -1 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 2 \\\\ -1 & 3 \\end{bmatrix}$, (iii) $\\begin{bmatrix} -1 & \\sqrt{3} & 2 \\\\ 5 & 5 & 3 \\\\ 6 & 6 & -1 \\end{bmatrix}$",
+      "answerText": "(i) $\\begin{bmatrix} 5 & 1/2 & -1 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 2 \\\\ -1 & 3 \\end{bmatrix}$, (iii) $\\begin{bmatrix} -1 & \\sqrt{3} & 2 \\\\ 5 & 5 & 3 \\\\ 6 & 6 & -1 \\end{bmatrix}$",
+      "solution": "Interchanging rows and columns:\n\n**(i)** $\\begin{bmatrix} 5 & \\dfrac{1}{2} & -1 \\end{bmatrix}$\n\n**(ii)** $\\begin{bmatrix} 1 & 2 \\\\ -1 & 3 \\end{bmatrix}$\n\n**(iii)** $\\begin{bmatrix} -1 & \\sqrt{3} & 2 \\\\ 5 & 5 & 3 \\\\ 6 & 6 & -1 \\end{bmatrix}$"
+    },
+    {
+      "id": "tb-3-3-2",
+      "num": "3.3.2",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} -1 & 2 & 3 \\\\ 5 & 7 & 9 \\\\ -2 & 1 & 1 \\end{bmatrix}$ and $B = \\begin{bmatrix} -4 & 1 & -5 \\\\ 1 & 2 & 0 \\\\ 1 & 3 & 1 \\end{bmatrix}$, then verify that (i) $(A + B)' = A' + B'$, (ii) $(A - B)' = A' - B'$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "**(i)** $A + B = \\begin{bmatrix} -5 & 3 & -2 \\\\ 6 & 9 & 9 \\\\ -1 & 4 & 2 \\end{bmatrix} \\implies (A + B)' = \\begin{bmatrix} -5 & 6 & -1 \\\\ 3 & 9 & 4 \\\\ -2 & 9 & 2 \\end{bmatrix}$.\nAlso $A' + B' = \\begin{bmatrix} -1 & 5 & -2 \\\\ 2 & 7 & 1 \\\\ 3 & 9 & 1 \\end{bmatrix} + \\begin{bmatrix} -4 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ -5 & 0 & 1 \\end{bmatrix} = \\begin{bmatrix} -5 & 6 & -1 \\\\ 3 & 9 & 4 \\\\ -2 & 9 & 2 \\end{bmatrix} = (A + B)'$.\n\n**(ii)** $A - B = \\begin{bmatrix} 3 & 1 & 8 \\\\ 4 & 5 & 9 \\\\ -3 & -2 & 0 \\end{bmatrix} \\implies (A - B)' = \\begin{bmatrix} 3 & 4 & -3 \\\\ 1 & 5 & -2 \\\\ 8 & 9 & 0 \\end{bmatrix} = A' - B'$."
+    },
+    {
+      "id": "tb-3-3-3",
+      "num": "3.3.3",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A' = \\begin{bmatrix} 3 & 4 \\\\ -1 & 2 \\\\ 0 & 1 \\end{bmatrix}$ and $B = \\begin{bmatrix} -1 & 2 & 1 \\\\ 1 & 2 & 3 \\end{bmatrix}$, then verify that (i) $(A + B)' = A' + B'$, (ii) $(A - B)' = A' - B'$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "We have $A = (A')' = \\begin{bmatrix} 3 & -1 & 0 \\\\ 4 & 2 & 1 \\end{bmatrix}$ and $B' = \\begin{bmatrix} -1 & 1 \\\\ 2 & 2 \\\\ 1 & 3 \\end{bmatrix}$.\n\n**(i)** $A + B = \\begin{bmatrix} 2 & 1 & 1 \\\\ 5 & 4 & 4 \\end{bmatrix} \\implies (A + B)' = \\begin{bmatrix} 2 & 5 \\\\ 1 & 4 \\\\ 1 & 4 \\end{bmatrix} = A' + B'$.\n\n**(ii)** $A - B = \\begin{bmatrix} 4 & -3 & -1 \\\\ 3 & 0 & -2 \\end{bmatrix} \\implies (A - B)' = \\begin{bmatrix} 4 & 3 \\\\ -3 & 0 \\\\ -1 & -2 \\end{bmatrix} = A' - B'$."
+    },
+    {
+      "id": "tb-3-3-4",
+      "num": "3.3.4",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A' = \\begin{bmatrix} -2 & 3 \\\\ 1 & 2 \\end{bmatrix}$ and $B = \\begin{bmatrix} -1 & 0 \\\\ 1 & 2 \\end{bmatrix}$, then find $(A + 2B)'$.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} -4 & 5 \\\\ 1 & 6 \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} -4 & 5 \\\\ 1 & 6 \\end{bmatrix}$",
+      "solution": "Using $(A + 2B)' = A' + 2B'$ where $B' = \\begin{bmatrix} -1 & 1 \\\\ 0 & 2 \\end{bmatrix}$:\n$$(A + 2B)' = \\begin{bmatrix} -2 & 3 \\\\ 1 & 2 \\end{bmatrix} + \\begin{bmatrix} -2 & 2 \\\\ 0 & 4 \\end{bmatrix} = \\begin{bmatrix} -4 & 5 \\\\ 1 & 6 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-3-3-5",
+      "num": "3.3.5",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "For the matrices $A$ and $B$, verify that $(AB)' = B'A'$, where (i) $A = \\begin{bmatrix} 1 \\\\ -4 \\\\ 3 \\end{bmatrix}, B = \\begin{bmatrix} -1 & 2 & 1 \\end{bmatrix}$ (ii) $A = \\begin{bmatrix} 0 \\\\ 1 \\\\ 2 \\end{bmatrix}, B = \\begin{bmatrix} 1 & 5 & 7 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "**(i)** $AB = \\begin{bmatrix} -1 & 2 & 1 \\\\ 4 & -8 & -4 \\\\ -3 & 6 & 3 \\end{bmatrix} \\implies (AB)' = \\begin{bmatrix} -1 & 4 & -3 \\\\ 2 & -8 & 6 \\\\ 1 & -4 & 3 \\end{bmatrix}$.\nAlso $B'A' = \\begin{bmatrix} -1 \\\\ 2 \\\\ 1 \\end{bmatrix}\\begin{bmatrix} 1 & -4 & 3 \\end{bmatrix} = \\begin{bmatrix} -1 & 4 & -3 \\\\ 2 & -8 & 6 \\\\ 1 & -4 & 3 \\end{bmatrix} = (AB)'$.\n\n**(ii)** $AB = \\begin{bmatrix} 0 & 0 & 0 \\\\ 1 & 5 & 7 \\\\ 2 & 10 & 14 \\end{bmatrix} \\implies (AB)' = \\begin{bmatrix} 0 & 1 & 2 \\\\ 0 & 5 & 10 \\\\ 0 & 7 & 14 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 5 \\\\ 7 \\end{bmatrix}\\begin{bmatrix} 0 & 1 & 2 \\end{bmatrix} = B'A'$."
+    },
+    {
+      "id": "tb-3-3-6",
+      "num": "3.3.6",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify that $A'A = I$ if: (i) $A = \\begin{bmatrix} \\cos\\alpha & \\sin\\alpha \\\\ -\\sin\\alpha & \\cos\\alpha \\end{bmatrix}$ (ii) $A = \\begin{bmatrix} \\sin\\alpha & \\cos\\alpha \\\\ -\\cos\\alpha & \\sin\\alpha \\end{bmatrix}$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "**(i)** $A'A = \\begin{bmatrix} \\cos\\alpha & -\\sin\\alpha \\\\ \\sin\\alpha & \\cos\\alpha \\end{bmatrix}\\begin{bmatrix} \\cos\\alpha & \\sin\\alpha \\\\ -\\sin\\alpha & \\cos\\alpha \\end{bmatrix} = \\begin{bmatrix} \\cos^2\\alpha+\\sin^2\\alpha & 0 \\\\ 0 & \\sin^2\\alpha+\\cos^2\\alpha \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I$.\n\n**(ii)** $A'A = \\begin{bmatrix} \\sin\\alpha & -\\cos\\alpha \\\\ \\cos\\alpha & \\sin\\alpha \\end{bmatrix}\\begin{bmatrix} \\sin\\alpha & \\cos\\alpha \\\\ -\\cos\\alpha & \\sin\\alpha \\end{bmatrix} = \\begin{bmatrix} \\sin^2\\alpha+\\cos^2\\alpha & 0 \\\\ 0 & \\cos^2\\alpha+\\sin^2\\alpha \\end{bmatrix} = I$."
+    },
+    {
+      "id": "tb-3-3-7",
+      "num": "3.3.7",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "(i) Show that $A = \\begin{bmatrix} 1 & -1 & 5 \\\\ -1 & 2 & 1 \\\\ 5 & 1 & 3 \\end{bmatrix}$ is a symmetric matrix. (ii) Show that $A = \\begin{bmatrix} 0 & 1 & -1 \\\\ -1 & 0 & 1 \\\\ 1 & -1 & 0 \\end{bmatrix}$ is a skew symmetric matrix.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "**(i)** $A' = \\begin{bmatrix} 1 & -1 & 5 \\\\ -1 & 2 & 1 \\\\ 5 & 1 & 3 \\end{bmatrix} = A$, so $A$ is symmetric.\n\n**(ii)** $A' = \\begin{bmatrix} 0 & -1 & 1 \\\\ 1 & 0 & -1 \\\\ -1 & 1 & 0 \\end{bmatrix} = -A$, so $A$ is skew symmetric."
+    },
+    {
+      "id": "tb-3-3-8",
+      "num": "3.3.8",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For the matrix $A = \\begin{bmatrix} 1 & 5 \\\\ 6 & 7 \\end{bmatrix}$, verify that (i) $(A + A')$ is a symmetric matrix, (ii) $(A - A')$ is a skew symmetric matrix.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "We have $A' = \\begin{bmatrix} 1 & 6 \\\\ 5 & 7 \\end{bmatrix}$.\n\n**(i)** $A + A' = \\begin{bmatrix} 2 & 11 \\\\ 11 & 14 \\end{bmatrix} = (A + A')'$, so $A + A'$ is symmetric.\n\n**(ii)** $A - A' = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}$ and $(A - A')' = \\begin{bmatrix} 0 & 1 \\\\ -1 & 0 \\end{bmatrix} = -(A - A')$, so $A - A'$ is skew symmetric."
+    },
+    {
+      "id": "tb-3-3-9",
+      "num": "3.3.9",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{1}{2}(A + A')$ and $\\dfrac{1}{2}(A - A')$, when $A = \\begin{bmatrix} 0 & a & b \\\\ -a & 0 & c \\\\ -b & -c & 0 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}(A+A') = O$, $\\dfrac{1}{2}(A-A') = A$",
+      "answerText": "$\\dfrac{1}{2}(A+A') = O$, $\\dfrac{1}{2}(A-A') = A$",
+      "solution": "Since $A' = -A$ ($A$ is already skew symmetric):\n$$\\dfrac{1}{2}(A + A') = \\dfrac{1}{2}(A - A) = \\begin{bmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}, \\qquad \\dfrac{1}{2}(A - A') = \\dfrac{1}{2}(2A) = \\begin{bmatrix} 0 & a & b \\\\ -a & 0 & c \\\\ -b & -c & 0 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-3-3-10",
+      "num": "3.3.10",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Express the following matrices as the sum of a symmetric and a skew symmetric matrix: (i) $\\begin{bmatrix} 3 & 5 \\\\ 1 & -1 \\end{bmatrix}$ (ii) $\\begin{bmatrix} 6 & -2 & 2 \\\\ -2 & 3 & -1 \\\\ 2 & -1 & 3 \\end{bmatrix}$ (iii) $\\begin{bmatrix} 3 & 3 & -1 \\\\ -2 & -2 & 1 \\\\ -4 & -5 & 2 \\end{bmatrix}$ (iv) $\\begin{bmatrix} 1 & 5 \\\\ -1 & 2 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "Expressed as $A = P + Q$ with $P = \\frac{1}{2}(A+A')$ symmetric and $Q = \\frac{1}{2}(A-A')$ skew symmetric.",
+      "answerText": "Expressed as $A = P + Q$ with $P = \\frac{1}{2}(A+A')$ symmetric and $Q = \\frac{1}{2}(A-A')$ skew symmetric.",
+      "solution": "Using $A = P + Q$ where $P = \\dfrac{1}{2}(A + A')$ (symmetric) and $Q = \\dfrac{1}{2}(A - A')$ (skew symmetric):\n\n**(i)** $A = \\begin{bmatrix} 3 & 3 \\\\ 3 & -1 \\end{bmatrix} + \\begin{bmatrix} 0 & 2 \\\\ -2 & 0 \\end{bmatrix}$\n\n**(ii)** Since $A$ is already symmetric: $A = \\begin{bmatrix} 6 & -2 & 2 \\\\ -2 & 3 & -1 \\\\ 2 & -1 & 3 \\end{bmatrix} + \\begin{bmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$\n\n**(iii)** $A = \\begin{bmatrix} 3 & \\frac{1}{2} & -\\frac{5}{2} \\\\ \\frac{1}{2} & -2 & -2 \\\\ -\\frac{5}{2} & -2 & 2 \\end{bmatrix} + \\begin{bmatrix} 0 & \\frac{5}{2} & \\frac{3}{2} \\\\ -\\frac{5}{2} & 0 & 3 \\\\ -\\frac{3}{2} & -3 & 0 \\end{bmatrix}$\n\n**(iv)** $A = \\begin{bmatrix} 1 & 2 \\\\ 2 & 2 \\end{bmatrix} + \\begin{bmatrix} 0 & 3 \\\\ -3 & 0 \\end{bmatrix}$"
+    },
+    {
+      "id": "tb-3-3-11",
+      "num": "3.3.11",
+      "tag": "Exercise 3.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A, B$ are symmetric matrices of same order, then $AB - BA$ is a",
+      "options": [
+        {
+          "key": "a",
+          "text": "Skew symmetric matrix"
+        },
+        {
+          "key": "b",
+          "text": "Symmetric matrix"
+        },
+        {
+          "key": "c",
+          "text": "Zero matrix"
+        },
+        {
+          "key": "d",
+          "text": "Identity matrix"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) Skew symmetric matrix",
+      "solution": "**Correct Answer:** (A) Skew symmetric matrix\n\nGiven $A' = A$ and $B' = B$:\n$$(AB - BA)' = (AB)' - (BA)' = B'A' - A'B' = BA - AB = -(AB - BA)$$\nHence $AB - BA$ is skew symmetric."
+    },
+    {
+      "id": "tb-3-3-12",
+      "num": "3.3.12",
+      "tag": "Exercise 3.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} \\cos\\alpha & -\\sin\\alpha \\\\ \\sin\\alpha & \\cos\\alpha \\end{bmatrix}$, and $A + A' = I$, then the value of $\\alpha$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\pi$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3\\pi}{2}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{\\pi}{3}$",
+      "solution": "**Correct Answer:** (B) $\\dfrac{\\pi}{3}$\n\n$$A + A' = \\begin{bmatrix} 2\\cos\\alpha & 0 \\\\ 0 & 2\\cos\\alpha \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} \\implies \\cos\\alpha = \\dfrac{1}{2} \\implies \\alpha = \\dfrac{\\pi}{3}$$"
+    },
+    {
+      "id": "tb-3-4-1",
+      "num": "3.4.1",
+      "tag": "Exercise 3.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Matrices $A$ and $B$ will be inverse of each other only if: (A) $AB = BA$ (B) $AB = BA = O$ (C) $AB = O, BA = I$ (D) $AB = BA = I$",
+      "options": [],
+      "answer": "(D) $AB = BA = I$",
+      "answerText": "(D) $AB = BA = I$",
+      "solution": "**Correct Answer:** (D) $AB = BA = I$\n\nBy definition of the inverse of a square matrix, $B$ is the inverse of $A$ (and vice versa) if and only if $AB = BA = I$."
+    },
+    {
+      "id": "tb-3-M-1",
+      "num": "3.M.1",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$ and $B$ are symmetric matrices, prove that $AB - BA$ is a skew symmetric matrix.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Since $A$ and $B$ are symmetric, $A' = A$ and $B' = B$. Taking the transpose of $AB - BA$:\n$$(AB - BA)' = (AB)' - (BA)' = B'A' - A'B' = BA - AB = -(AB - BA)$$\nHence $AB - BA$ is a skew symmetric matrix."
+    },
+    {
+      "id": "tb-3-M-2",
+      "num": "3.M.2",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the matrix $B'AB$ is symmetric or skew symmetric according as $A$ is symmetric or skew symmetric.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Taking the transpose of $B'AB$:\n$$(B'AB)' = B' A' (B')' = B' A' B$$\n- If $A$ is symmetric ($A' = A$), then $(B'AB)' = B'AB$, so $B'AB$ is symmetric.\n- If $A$ is skew symmetric ($A' = -A$), then $(B'AB)' = B'(-A)B = -(B'AB)$, so $B'AB$ is skew symmetric."
+    },
+    {
+      "id": "tb-3-M-3",
+      "num": "3.M.3",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the values of $x, y, z$ if the matrix $A = \\begin{bmatrix} 0 & 2y & z \\\\ x & y & -z \\\\ x & -y & z \\end{bmatrix}$ satisfies the equation $A'A = I$.",
+      "options": [],
+      "answer": "$x = \\pm\\dfrac{1}{\\sqrt{2}}, y = \\pm\\dfrac{1}{\\sqrt{6}}, z = \\pm\\dfrac{1}{\\sqrt{3}}$",
+      "answerText": "$x = \\pm\\dfrac{1}{\\sqrt{2}}, y = \\pm\\dfrac{1}{\\sqrt{6}}, z = \\pm\\dfrac{1}{\\sqrt{3}}$",
+      "solution": "Computing $A'A = I$:\n$$\\begin{bmatrix} 0 & x & x \\\\ 2y & y & -y \\\\ z & -z & z \\end{bmatrix}\\begin{bmatrix} 0 & 2y & z \\\\ x & y & -z \\\\ x & -y & z \\end{bmatrix} = \\begin{bmatrix} 2x^2 & 0 & 0 \\\\ 0 & 6y^2 & 0 \\\\ 0 & 0 & 3z^2 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$$\nEquating diagonal entries: $2x^2 = 1 \\implies x = \\pm\\dfrac{1}{\\sqrt{2}}$, $6y^2 = 1 \\implies y = \\pm\\dfrac{1}{\\sqrt{6}}$, and $3z^2 = 1 \\implies z = \\pm\\dfrac{1}{\\sqrt{3}}$."
+    },
+    {
+      "id": "tb-3-M-4",
+      "num": "3.M.4",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "For what values of $x$: $\\begin{bmatrix} 1 & 2 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 2 & 0 \\\\ 2 & 0 & 1 \\\\ 1 & 0 & 2 \\end{bmatrix}\\begin{bmatrix} 0 \\\\ 2 \\\\ x \\end{bmatrix} = O$?",
+      "options": [],
+      "answer": "$x = -1$",
+      "answerText": "$x = -1$",
+      "solution": "First multiply the first two matrices:\n$$\\begin{bmatrix} 1 & 2 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 2 & 0 \\\\ 2 & 0 & 1 \\\\ 1 & 0 & 2 \\end{bmatrix} = \\begin{bmatrix} 6 & 2 & 4 \\end{bmatrix}$$\nThen:\n$$\\begin{bmatrix} 6 & 2 & 4 \\end{bmatrix}\\begin{bmatrix} 0 \\\\ 2 \\\\ x \\end{bmatrix} = [0 + 4 + 4x] = [0] \\implies 4 + 4x = 0 \\implies x = -1$$"
+    },
+    {
+      "id": "tb-3-M-5",
+      "num": "3.M.5",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A = \\begin{bmatrix} 3 & 1 \\\\ -1 & 2 \\end{bmatrix}$, show that $A^2 - 5A + 7I = O$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$A^2 = \\begin{bmatrix} 3 & 1 \\\\ -1 & 2 \\end{bmatrix}\\begin{bmatrix} 3 & 1 \\\\ -1 & 2 \\end{bmatrix} = \\begin{bmatrix} 8 & 5 \\\\ -5 & 3 \\end{bmatrix}$$\n$$A^2 - 5A + 7I = \\begin{bmatrix} 8 & 5 \\\\ -5 & 3 \\end{bmatrix} - \\begin{bmatrix} 15 & 5 \\\\ -5 & 10 \\end{bmatrix} + \\begin{bmatrix} 7 & 0 \\\\ 0 & 7 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix} = O$$"
+    },
+    {
+      "id": "tb-3-M-6",
+      "num": "3.M.6",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find $x$, if $\\begin{bmatrix} x & -5 & -1 \\end{bmatrix}\\begin{bmatrix} 1 & 0 & 2 \\\\ 0 & 2 & 1 \\\\ 2 & 0 & 3 \\end{bmatrix}\\begin{bmatrix} x \\\\ 4 \\\\ 1 \\end{bmatrix} = O$.",
+      "options": [],
+      "answer": "$x = \\pm 4\\sqrt{3}$",
+      "answerText": "$x = \\pm 4\\sqrt{3}$",
+      "solution": "Multiplying the first two matrices gives $\\begin{bmatrix} x - 2 & -10 & 2x - 8 \\end{bmatrix}$.\nMultiplying by $\\begin{bmatrix} x \\\\ 4 \\\\ 1 \\end{bmatrix}$:\n$$x(x - 2) - 40 + (2x - 8) = 0 \\implies x^2 - 48 = 0 \\implies x = \\pm\\sqrt{48} = \\pm 4\\sqrt{3}$$"
+    },
+    {
+      "id": "tb-3-M-7",
+      "num": "3.M.7",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A manufacturer produces three products $x, y, z$ which he sells in two markets. Annual sales: Market I: $10,000, 2,000, 18,000$; Market II: $6,000, 20,000, 8,000$. (a) If unit sale prices of $x, y, z$ are Rs. $2.50$, Rs. $1.50$ and Rs. $1.00$, find the total revenue in each market. (b) If unit costs are Rs. $2.00$, Rs. $1.00$ and $50$ paise, find the gross profit.",
+      "options": [],
+      "answer": "(a) Market I: Rs. $46,000$, Market II: Rs. $53,000$; (b) Market I: Rs. $15,000$, Market II: Rs. $17,000$ (Total Rs. $32,000$)",
+      "answerText": "(a) Market I: Rs. $46,000$, Market II: Rs. $53,000$; (b) Market I: Rs. $15,000$, Market II: Rs. $17,000$ (Total Rs. $32,000$)",
+      "solution": "Let sales matrix $S = \\begin{bmatrix} 10000 & 2000 & 18000 \\\\ 6000 & 20000 & 8000 \\end{bmatrix}$.\n\n**(a)** Total revenue:\n$$S\\begin{bmatrix} 2.50 \\\\ 1.50 \\\\ 1.00 \\end{bmatrix} = \\begin{bmatrix} 25000 + 3000 + 18000 \\\\ 15000 + 30000 + 8000 \\end{bmatrix} = \\begin{bmatrix} 46000 \\\\ 53000 \\end{bmatrix}$$\nRevenue: Market I = Rs. $46,000$, Market II = Rs. $53,000$.\n\n**(b)** Total cost:\n$$S\\begin{bmatrix} 2.00 \\\\ 1.00 \\\\ 0.50 \\end{bmatrix} = \\begin{bmatrix} 20000 + 2000 + 9000 \\\\ 12000 + 20000 + 4000 \\end{bmatrix} = \\begin{bmatrix} 31000 \\\\ 36000 \\end{bmatrix}$$\nGross profit $= \\begin{bmatrix} 46000 - 31000 \\\\ 53000 - 36000 \\end{bmatrix} = \\begin{bmatrix} 15000 \\\\ 17000 \\end{bmatrix}$ (Rs. $15,000$ in Market I, Rs. $17,000$ in Market II; total Rs. $32,000$)."
+    },
+    {
+      "id": "tb-3-M-8",
+      "num": "3.M.8",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the matrix $X$ so that $X\\begin{bmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{bmatrix} = \\begin{bmatrix} -7 & -8 & -9 \\\\ 2 & 4 & 6 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$X = \\begin{bmatrix} 1 & -2 \\\\ 2 & 0 \\end{bmatrix}$",
+      "answerText": "$X = \\begin{bmatrix} 1 & -2 \\\\ 2 & 0 \\end{bmatrix}$",
+      "solution": "Since the product is $2 \\times 3$ and the right factor is $2 \\times 3$, $X$ must be $2 \\times 2$. Let $X = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$:\n$$\\begin{bmatrix} a + 4b & 2a + 5b & 3a + 6b \\\\ c + 4d & 2c + 5d & 3c + 6d \\end{bmatrix} = \\begin{bmatrix} -7 & -8 & -9 \\\\ 2 & 4 & 6 \\end{bmatrix}$$\n- Solving $a + 4b = -7$ and $2a + 5b = -8$ gives $b = -2, a = 1$ (checking: $3(1) + 6(-2) = -9$).\n- Solving $c + 4d = 2$ and $2c + 5d = 4$ gives $d = 0, c = 2$ (checking: $3(2) + 6(0) = 6$).\n\nHence $X = \\begin{bmatrix} 1 & -2 \\\\ 2 & 0 \\end{bmatrix}$."
+    },
+    {
+      "id": "tb-3-M-9",
+      "num": "3.M.9",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} \\alpha & \\beta \\\\ \\gamma & -\\alpha \\end{bmatrix}$ is such that $A^2 = I$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1 + \\alpha^2 + \\beta\\gamma = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$1 - \\alpha^2 + \\beta\\gamma = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$1 - \\alpha^2 - \\beta\\gamma = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$1 + \\alpha^2 - \\beta\\gamma = 0$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $1 - \\alpha^2 - \\beta\\gamma = 0$",
+      "solution": "**Correct Answer:** (C) $1 - \\alpha^2 - \\beta\\gamma = 0$\n\n$$A^2 = \\begin{bmatrix} \\alpha^2 + \\beta\\gamma & 0 \\\\ 0 & \\beta\\gamma + \\alpha^2 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} \\implies \\alpha^2 + \\beta\\gamma = 1 \\implies 1 - \\alpha^2 - \\beta\\gamma = 0$$"
+    },
+    {
+      "id": "tb-3-M-10",
+      "num": "3.M.10",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the matrix $A$ is both symmetric and skew symmetric, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$A$ is a diagonal matrix"
+        },
+        {
+          "key": "b",
+          "text": "$A$ is a zero matrix"
+        },
+        {
+          "key": "c",
+          "text": "$A$ is a square matrix"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $A$ is a zero matrix",
+      "solution": "**Correct Answer:** (B) $A$ is a zero matrix\n\nSince $A$ is both symmetric ($A' = A$) and skew symmetric ($A' = -A$), we have $A = -A \\implies 2A = O \\implies A = O$."
+    },
+    {
+      "id": "tb-3-M-11",
+      "num": "3.M.11",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ is a square matrix such that $A^2 = A$, then $(I + A)^3 - 7A$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$A$"
+        },
+        {
+          "key": "b",
+          "text": "$I - A$"
+        },
+        {
+          "key": "c",
+          "text": "$I$"
+        },
+        {
+          "key": "d",
+          "text": "$3A$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $I$",
+      "solution": "**Correct Answer:** (C) $I$\n\nSince $IA = AI = A$ and $A^2 = A \\implies A^3 = A^2 A = A$:\n$$(I + A)^3 - 7A = I + 3A + 3A^2 + A^3 - 7A = I + 3A + 3A + A - 7A = I$$"
+    }
+  ]
+}

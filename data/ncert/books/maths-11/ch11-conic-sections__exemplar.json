@@ -1,0 +1,940 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch11-conic-sections",
+  "chapterTitle": "Conic Sections",
+  "section": "exemplar",
+  "count": 59,
+  "questions": [
+    {
+      "id": "ex-11-1",
+      "num": "11.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the circle which touches both axes in the first quadrant and whose radius is $a$.",
+      "options": [],
+      "answer": "$x^2 + y^2 - 2ax - 2ay + a^2 = 0$",
+      "answerText": "$x^2 + y^2 - 2ax - 2ay + a^2 = 0$",
+      "solution": "Centre is $(a, a)$ and radius is $a$.\nEquation: $(x - a)^2 + (y - a)^2 = a^2 \\implies x^2 + y^2 - 2ax - 2ay + a^2 = 0$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMzAgMTk1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyNSIgeTE9IjE1NSIgeDI9IjIxMCIgeTI9IjE1NSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjU1IiB5MT0iMTgwIiB4Mj0iNTUiIHkyPSIxNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGNpcmNsZSBjeD0iMTE1IiBjeT0iOTUiIHI9IjYwIiBmaWxsPSJyZ2JhKDE0LDExNiwxNDQsMC4wOSkiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICA8bGluZSB4MT0iMTE1IiB5MT0iOTUiIHgyPSIxMTUiIHkyPSIxNTUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPgogIDxsaW5lIHgxPSIxMTUiIHkxPSI5NSIgeDI9IjU1IiB5Mj0iOTUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPgogIDxjaXJjbGUgY3g9IjExNSIgY3k9Ijk1IiByPSIzLjUiIGZpbGw9IiM0MzM4Y2EiLz48dGV4dCB4PSIxMjEiIHk9IjkyIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPkMoYSwgYSk8L3RleHQ+CiAgPHRleHQgeD0iODAiIHk9IjkwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj5hPC90ZXh0PgogIDx0ZXh0IHg9IjEyMCIgeT0iMTMwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj5hPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-11-2",
+      "num": "11.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the point $(x, y)$ given by $x = \\dfrac{2at}{1 + t^2}$ and $y = \\dfrac{a(1 - t^2)}{1 + t^2}$ lies on a circle for all real values of $t$ such that $-1 < t < 1$, where $a$ is any given real number.",
+      "options": [],
+      "answer": "Proved (lies on $x^2 + y^2 = a^2$)",
+      "answerText": "Proved (lies on $x^2 + y^2 = a^2$)",
+      "solution": "$x^2 + y^2 = \\dfrac{4a^2 t^2 + a^2(1 - t^2)^2}{(1 + t^2)^2} = \\dfrac{a^2(1 + 2t^2 + t^4)}{(1 + t^2)^2} = \\dfrac{a^2(1 + t^2)^2}{(1 + t^2)^2} = a^2$.\nThus $(x, y)$ always lies on the circle $x^2 + y^2 = a^2$."
+    },
+    {
+      "id": "ex-11-3",
+      "num": "11.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a circle passes through the point (0, 0) (a, 0), (0, b) then find the coordinates of its centre.",
+      "options": [],
+      "answer": "$\\left(\\dfrac{a}{2}, \\dfrac{b}{2}\\right)$",
+      "answerText": "$\\left(\\dfrac{a}{2}, \\dfrac{b}{2}\\right)$",
+      "solution": "Since $(0, 0), (a, 0), (0, b)$ form a right triangle at $(0, 0)$, the hypotenuse joining $(a, 0)$ and $(0, b)$ is a diameter.\nIts midpoint is the centre $\\left(\\dfrac{a}{2}, \\dfrac{b}{2}\\right)$."
+    },
+    {
+      "id": "ex-11-4",
+      "num": "11.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the circle which touches x-axis and whose centre is (1, 2).",
+      "options": [],
+      "answer": "$x^2 + y^2 - 2x - 4y + 1 = 0$",
+      "answerText": "$x^2 + y^2 - 2x - 4y + 1 = 0$",
+      "solution": "Since the circle touches the $x$-axis and has centre $(1, 2)$, its radius is $r = |2| = 2$.\nEquation: $(x - 1)^2 + (y - 2)^2 = 4 \\implies x^2 + y^2 - 2x - 4y + 1 = 0$."
+    },
+    {
+      "id": "ex-11-5",
+      "num": "11.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the lines $3x - 4y + 4 = 0$ and $6x - 8y - 7 = 0$ are tangents to a circle, then find the radius of the circle.",
+      "options": [],
+      "answer": "$\\dfrac{3}{4}$",
+      "answerText": "$\\dfrac{3}{4}$",
+      "solution": "The two tangent lines $3x - 4y + 4 = 0$ and $3x - 4y - \\dfrac{7}{2} = 0$ are parallel.\nDiameter $= \\dfrac{|4 - (-7/2)|}{\\sqrt{9 + 16}} = \\dfrac{15/2}{5} = \\dfrac{3}{2} \\implies$ radius $r = \\dfrac{3}{4}$."
+    },
+    {
+      "id": "ex-11-6",
+      "num": "11.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a circle which touches both the axes and the line $3x - 4y + 8 = 0$ and lies in the third quadrant.",
+      "options": [],
+      "answer": "$x^2 + y^2 + 4x + 4y + 4 = 0$",
+      "answerText": "$x^2 + y^2 + 4x + 4y + 4 = 0$",
+      "solution": "Let radius be $a > 0$, so centre in the third quadrant is $(-a, -a)$. Distance to $3x - 4y + 8 = 0$ equals $a$:\n$\\dfrac{|-3a + 4a + 8|}{5} = a \\implies a + 8 = 5a \\implies a = 2$ (taking the positive sign since centre lies on the positive side).\nEquation: $(x + 2)^2 + (y + 2)^2 = 4 \\implies x^2 + y^2 + 4x + 4y + 4 = 0$."
+    },
+    {
+      "id": "ex-11-7",
+      "num": "11.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If one end of a diameter of the circle x2 + y2 – 4x – 6y + 11 = 0 is (3, 4), then find the coordinate of the other end of the diameter.",
+      "options": [],
+      "answer": "$(1, 2)$",
+      "answerText": "$(1, 2)$",
+      "solution": "Centre of $x^2 + y^2 - 4x - 6y + 11 = 0$ is $(2, 3)$. Let the other end be $(x, y)$.\nThen $\\dfrac{x + 3}{2} = 2 \\implies x = 1$, and $\\dfrac{y + 4}{2} = 3 \\implies y = 2$. Other end: $(1, 2)$."
+    },
+    {
+      "id": "ex-11-8",
+      "num": "11.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the circle having $(1, -2)$ as its centre and passing through the intersection of $3x + y = 14$ and $2x + 5y = 18$.",
+      "options": [],
+      "answer": "$x^2 + y^2 - 2x + 4y - 20 = 0$",
+      "answerText": "$x^2 + y^2 - 2x + 4y - 20 = 0$",
+      "solution": "Solving $3x + y = 14$ and $2x + 5y = 18$ gives $(4, 2)$.\nRadius squared $r^2 = (4 - 1)^2 + (2 + 2)^2 = 9 + 16 = 25$.\nEquation: $(x - 1)^2 + (y + 2)^2 = 25 \\implies x^2 + y^2 - 2x + 4y - 20 = 0$."
+    },
+    {
+      "id": "ex-11-9",
+      "num": "11.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the line $y = \\sqrt{3}x + k$ touches the circle $x^2 + y^2 = 16$, then find the value of $k$.",
+      "options": [],
+      "answer": "$k = \\pm 8$",
+      "answerText": "$k = \\pm 8$",
+      "solution": "Perpendicular distance from centre $(0, 0)$ to $\\sqrt{3}x - y + k = 0$ equals radius $4$:\n$\\dfrac{|k|}{\\sqrt{3 + 1}} = 4 \\implies |k| = 8 \\implies k = \\pm 8$."
+    },
+    {
+      "id": "ex-11-10",
+      "num": "11.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a circle concentric with the circle $x^2 + y^2 - 6x + 12y + 15 = 0$ and having double its area.",
+      "options": [],
+      "answer": "$x^2 + y^2 - 6x + 12y - 15 = 0$",
+      "answerText": "$x^2 + y^2 - 6x + 12y - 15 = 0$",
+      "solution": "Given circle: $(x - 3)^2 + (y + 6)^2 = 30$, so centre is $(3, -6)$ and $r_1^2 = 30$.\nDouble area means $r_2^2 = 2r_1^2 = 60$.\nEquation: $(x - 3)^2 + (y + 6)^2 = 60 \\implies x^2 + y^2 - 6x + 12y - 15 = 0$."
+    },
+    {
+      "id": "ex-11-11",
+      "num": "11.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the latus rectum of an ellipse is equal to half of minor axis, then find its eccentricity.",
+      "options": [],
+      "answer": "$e = \\dfrac{\\sqrt{3}}{2}$",
+      "answerText": "$e = \\dfrac{\\sqrt{3}}{2}$",
+      "solution": "Given $\\dfrac{2b^2}{a} = \\dfrac{2b}{2} = b \\implies 2b = a \\implies \\dfrac{b}{a} = \\dfrac{1}{2}$.\nEccentricity $e = \\sqrt{1 - \\dfrac{b^2}{a^2}} = \\sqrt{1 - \\dfrac{1}{4}} = \\dfrac{\\sqrt{3}}{2}$."
+    },
+    {
+      "id": "ex-11-12",
+      "num": "11.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given the ellipse with equation 9x2 + 25y2 = 225, find the eccentricity and foci.",
+      "options": [],
+      "answer": "$e = \\dfrac{4}{5}$, foci $(\\pm 4, 0)$",
+      "answerText": "$e = \\dfrac{4}{5}$, foci $(\\pm 4, 0)$",
+      "solution": "$\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1 \\implies a = 5, b = 3, c = \\sqrt{25 - 9} = 4$.\nEccentricity $e = \\dfrac{c}{a} = \\dfrac{4}{5}$, foci $(\\pm 4, 0)$."
+    },
+    {
+      "id": "ex-11-13",
+      "num": "11.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the eccentricity of an ellipse is $\\dfrac{5}{8}$ and the distance between its foci is $10$, then find latus rectum of the ellipse.",
+      "options": [],
+      "answer": "$\\dfrac{39}{4}$",
+      "answerText": "$\\dfrac{39}{4}$",
+      "solution": "Here $2ae = 10 \\implies a \\cdot \\dfrac{5}{8} = 5 \\implies a = 8$.\n$b^2 = a^2(1 - e^2) = 64\\left(1 - \\dfrac{25}{64}\\right) = 39$.\nLatus rectum $= \\dfrac{2b^2}{a} = \\dfrac{78}{8} = \\dfrac{39}{4}$."
+    },
+    {
+      "id": "ex-11-14",
+      "num": "11.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of ellipse whose eccentricity is $\\dfrac{2}{3}$, latus rectum is $5$ and the centre is $(0, 0)$.",
+      "options": [],
+      "answer": "$\\dfrac{4x^2}{81} + \\dfrac{4y^2}{45} = 1$",
+      "answerText": "$\\dfrac{4x^2}{81} + \\dfrac{4y^2}{45} = 1$",
+      "solution": "Given $\\dfrac{2b^2}{a} = 5$ and $b^2 = a^2\\left(1 - \\dfrac{4}{9}\\right) = \\dfrac{5}{9}a^2$.\nThen $\\dfrac{10}{9}a = 5 \\implies a = \\dfrac{9}{2}$, so $a^2 = \\dfrac{81}{4}$ and $b^2 = \\dfrac{45}{4}$.\nEquation: $\\dfrac{4x^2}{81} + \\dfrac{4y^2}{45} = 1$ (or $\\dfrac{4x^2}{45} + \\dfrac{4y^2}{81} = 1$)."
+    },
+    {
+      "id": "ex-11-15",
+      "num": "11.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the distance between the directrices of the ellipse $\\dfrac{x^2}{36} + \\dfrac{y^2}{20} = 1$.",
+      "options": [],
+      "answer": "$18$",
+      "answerText": "$18$",
+      "solution": "Here $a = 6, b^2 = 20 \\implies c = \\sqrt{36 - 20} = 4 \\implies e = \\dfrac{4}{6} = \\dfrac{2}{3}$.\nDistance between directrices $= \\dfrac{2a}{e} = \\dfrac{12}{2/3} = 18$."
+    },
+    {
+      "id": "ex-11-16",
+      "num": "11.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the coordinates of a point on the parabola y2 = 8x whose focal distance is 4.",
+      "options": [],
+      "answer": "$(2, 4)$ and $(2, -4)$",
+      "answerText": "$(2, 4)$ and $(2, -4)$",
+      "solution": "For $y^2 = 8x$, $a = 2$. Focal distance of $(x, y)$ is $x + a = 4 \\implies x = 2$.\nThen $y^2 = 16 \\implies y = \\pm 4$. Points: $(2, 4)$ and $(2, -4)$."
+    },
+    {
+      "id": "ex-11-17",
+      "num": "11.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the length of the line-segment joining the vertex of the parabola y2 = 4ax and a point on the parabola where the line-segment makes an angle θ to the x- axis.",
+      "options": [],
+      "answer": "$\\dfrac{4a\\cos\\theta}{\\sin^2\\theta}$",
+      "answerText": "$\\dfrac{4a\\cos\\theta}{\\sin^2\\theta}$",
+      "solution": "Let the segment have length $l$, so the point on $y^2 = 4ax$ is $(l\\cos\\theta, l\\sin\\theta)$.\nSubstituting: $l^2\\sin^2\\theta = 4a l\\cos\\theta \\implies l = \\dfrac{4a\\cos\\theta}{\\sin^2\\theta}$."
+    },
+    {
+      "id": "ex-11-18",
+      "num": "11.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the points (0, 4) and (0, 2) are respectively the vertex and focus of a parabola, then find the equation of the parabola.",
+      "options": [],
+      "answer": "$x^2 + 8y = 32$",
+      "answerText": "$x^2 + 8y = 32$",
+      "solution": "Vertex $V(0, 4)$ and focus $F(0, 2)$ lie on the $y$-axis, so the parabola opens downward with $a = 4 - 2 = 2$.\nEquation: $(x - 0)^2 = -4(2)(y - 4) \\implies x^2 = -8y + 32 \\implies x^2 + 8y = 32$."
+    },
+    {
+      "id": "ex-11-19",
+      "num": "11.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the line $y = mx + 1$ is tangent to the parabola $y^2 = 4x$, then find the value of $m$.",
+      "options": [],
+      "answer": "$m = 1$",
+      "answerText": "$m = 1$",
+      "solution": "Substituting $y = mx + 1$ into $y^2 = 4x$ gives $m^2 x^2 + (2m - 4)x + 1 = 0$.\nFor tangency, discriminant $D = 0$: $(2m - 4)^2 - 4m^2 = 0 \\implies 16 - 16m = 0 \\implies m = 1$."
+    },
+    {
+      "id": "ex-11-20",
+      "num": "11.20",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the distance between the foci of a hyperbola is $16$ and its eccentricity is $\\sqrt{2}$, then obtain the equation of the hyperbola.",
+      "options": [],
+      "answer": "$x^2 - y^2 = 32$",
+      "answerText": "$x^2 - y^2 = 32$",
+      "solution": "Here $2ae = 16 \\implies a\\sqrt{2} = 8 \\implies a^2 = 32$.\n$b^2 = a^2(e^2 - 1) = 32(2 - 1) = 32$. Equation: $x^2 - y^2 = 32$."
+    },
+    {
+      "id": "ex-11-21",
+      "num": "11.21",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the eccentricity of the hyperbola 9y2 – 4x2 = 36.",
+      "options": [],
+      "answer": "$e = \\dfrac{\\sqrt{13}}{2}$",
+      "answerText": "$e = \\dfrac{\\sqrt{13}}{2}$",
+      "solution": "Rewriting as $\\dfrac{y^2}{4} - \\dfrac{x^2}{9} = 1$: $a^2 = 4, b^2 = 9 \\implies c = \\sqrt{13}$.\nEccentricity $e = \\dfrac{c}{a} = \\dfrac{\\sqrt{13}}{2}$."
+    },
+    {
+      "id": "ex-11-22",
+      "num": "11.22",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the hyperbola with eccentricity $\\dfrac{3}{2}$ and foci at $(\\pm 2, 0)$.",
+      "options": [],
+      "answer": "$\\dfrac{x^2}{4} - \\dfrac{y^2}{5} = \\dfrac{4}{9}$",
+      "answerText": "$\\dfrac{x^2}{4} - \\dfrac{y^2}{5} = \\dfrac{4}{9}$",
+      "solution": "Here $ae = 2$ and $e = \\dfrac{3}{2} \\implies a = \\dfrac{4}{3}$, so $a^2 = \\dfrac{16}{9}$.\n$b^2 = c^2 - a^2 = 4 - \\dfrac{16}{9} = \\dfrac{20}{9}$.\nEquation: $\\dfrac{9x^2}{16} - \\dfrac{9y^2}{20} = 1 \\implies \\dfrac{x^2}{4} - \\dfrac{y^2}{5} = \\dfrac{4}{9}$."
+    },
+    {
+      "id": "ex-11-23",
+      "num": "11.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If the lines 2x – 3y = 5 and 3x – 4y = 7 are the diameters of a circle of area 154 square units, then obtain the equation of the circle.",
+      "options": [],
+      "answer": "$x^2 + y^2 - 2x + 2y = 47$",
+      "answerText": "$x^2 + y^2 - 2x + 2y = 47$",
+      "solution": "Solving diameters $2x - 3y = 5$ and $3x - 4y = 7$ gives centre $(1, -1)$.\nArea $= \\pi r^2 = 154 \\implies \\dfrac{22}{7}r^2 = 154 \\implies r^2 = 49$.\nEquation: $(x - 1)^2 + (y + 1)^2 = 49 \\implies x^2 + y^2 - 2x + 2y = 47$."
+    },
+    {
+      "id": "ex-11-24",
+      "num": "11.24",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the circle which passes through the points (2, 3) and (4, 5) and the centre lies on the straight line y – 4x + 3 = 0.",
+      "options": [],
+      "answer": "$x^2 + y^2 - 4x - 10y + 25 = 0$",
+      "answerText": "$x^2 + y^2 - 4x - 10y + 25 = 0$",
+      "solution": "Equating distances from centre $(h, k)$ to $(2, 3)$ and $(4, 5)$ gives $h + k = 7$.\nSolving with $k - 4h + 3 = 0$ gives $h = 2, k = 5$, and $r^2 = (2 - 2)^2 + (5 - 3)^2 = 4$.\nEquation: $(x - 2)^2 + (y - 5)^2 = 4 \\implies x^2 + y^2 - 4x - 10y + 25 = 0$."
+    },
+    {
+      "id": "ex-11-25",
+      "num": "11.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of a circle whose centre is $(3, -1)$ and which cuts off a chord of length $6$ units on the line $2x - 5y + 18 = 0$.",
+      "options": [],
+      "answer": "$(x - 3)^2 + (y + 1)^2 = 38$",
+      "answerText": "$(x - 3)^2 + (y + 1)^2 = 38$",
+      "solution": "Perpendicular distance from $(3, -1)$ to $2x - 5y + 18 = 0$ is $d = \\dfrac{|6 + 5 + 18|}{\\sqrt{4 + 25}} = \\sqrt{29}$.\nHalf-chord $= 3$, so $r^2 = d^2 + 3^2 = 29 + 9 = 38$.\nEquation: $(x - 3)^2 + (y + 1)^2 = 38$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTAgMTkwIiB3aWR0aD0iMjUwIiBoZWlnaHQ9IjE5MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGNpcmNsZSBjeD0iMTI1IiBjeT0iOTUiIHI9IjY1IiBmaWxsPSJyZ2JhKDE0LDExNiwxNDQsMC4wOCkiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICA8bGluZSB4MT0iNTUiIHkxPSIxMzAiIHgyPSIxOTUiIHkyPSIxMzAiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjEyNSIgeTE9Ijk1IiB4Mj0iMTI1IiB5Mj0iMTMwIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPGxpbmUgeDE9IjEyNSIgeTE9Ijk1IiB4Mj0iMTgwIiB5Mj0iMTMwIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz4KICA8Y2lyY2xlIGN4PSIxMjUiIGN5PSI5NSIgcj0iMy41IiBmaWxsPSIjNDMzOGNhIi8+PHRleHQgeD0iMTMxIiB5PSI5MCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+QygzLC0xKTwvdGV4dD4KICA8dGV4dCB4PSIxMzAiIHk9IjExNyIgZm9udC1zaXplPSI5LjUiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI2MDAiPmQ94oiaMjk8L3RleHQ+CiAgPHRleHQgeD0iMTUwIiB5PSIxNDQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPjM8L3RleHQ+CiAgPHRleHQgeD0iMTU4IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPnI94oiaMzg8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-11-26",
+      "num": "11.26",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of a circle of radius 5 which is touching another circle x2 + y2 – 2x – 4y – 20 = 0 at (5, 5).",
+      "options": [],
+      "answer": "$x^2 + y^2 - 18x - 16y + 120 = 0$",
+      "answerText": "$x^2 + y^2 - 18x - 16y + 120 = 0$",
+      "solution": "Given circle has centre $C_1(1, 2)$ and radius $r_1 = \\sqrt{1 + 4 + 20} = 5$.\nSince the new circle also has radius $5$ and touches externally at $(5, 5)$, $(5, 5)$ is the midpoint of $C_1 C_2$, giving $C_2(9, 8)$.\nEquation: $(x - 9)^2 + (y - 8)^2 = 25 \\implies x^2 + y^2 - 18x - 16y + 120 = 0$."
+    },
+    {
+      "id": "ex-11-27",
+      "num": "11.27",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of a circle passing through the point (7, 3) having radius 3 units and whose centre lies on the line y = x – 1.",
+      "options": [],
+      "answer": "$x^2 + y^2 - 8x - 6y + 16 = 0$ or $x^2 + y^2 - 14x - 12y + 76 = 0$",
+      "answerText": "$x^2 + y^2 - 8x - 6y + 16 = 0$ or $x^2 + y^2 - 14x - 12y + 76 = 0$",
+      "solution": "Let centre be $(h, h - 1)$. Using $r = 3$ and point $(7, 3)$:\n$(h - 7)^2 + (h - 4)^2 = 9 \\implies 2h^2 - 22h + 56 = 0 \\implies (h - 4)(h - 7) = 0 \\implies h = 4$ or $7$.\n- Centre $(4, 3)$: $x^2 + y^2 - 8x - 6y + 16 = 0$.\n- Centre $(7, 6)$: $x^2 + y^2 - 14x - 12y + 76 = 0$."
+    },
+    {
+      "id": "ex-11-28",
+      "num": "11.28",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of each of the following parabolas (a) Directrix x = 0, focus at (6, 0) (b) Vertex at (0, 4), focus at (0, 2) (c) Focus at (–1, –2), directrix x – 2y + 3 = 0",
+      "options": [],
+      "answer": "(a) $y^2 = 12x - 36$; (b) $x^2 = 32 - 8y$; (c) $4x^2 + 4xy + y^2 + 4x + 32y + 16 = 0$",
+      "answerText": "(a) $y^2 = 12x - 36$; (b) $x^2 = 32 - 8y$; (c) $4x^2 + 4xy + y^2 + 4x + 32y + 16 = 0$",
+      "solution": "(a) $(x - 6)^2 + y^2 = x^2 \\implies y^2 = 12x - 36$.\n(b) Vertex $(0, 4)$, focus $(0, 2) \\implies a = 2$ downward: $x^2 = -8(y - 4) = 32 - 8y$.\n(c) $(x + 1)^2 + (y + 2)^2 = \\dfrac{(x - 2y + 3)^2}{5} \\implies 4x^2 + 4xy + y^2 + 4x + 32y + 16 = 0$."
+    },
+    {
+      "id": "ex-11-29",
+      "num": "11.29",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the set of all points the sum of whose distances from the points (3, 0) and (9, 0) is 12.",
+      "options": [],
+      "answer": "$3x^2 + 4y^2 - 36x = 0$",
+      "answerText": "$3x^2 + 4y^2 - 36x = 0$",
+      "solution": "This is an ellipse with foci $(3, 0)$ and $(9, 0)$, so centre is $(6, 0)$, $c = 3$, $2a = 12 \\implies a = 6$, and $b^2 = 36 - 9 = 27$.\nEquation: $\\dfrac{(x - 6)^2}{36} + \\dfrac{y^2}{27} = 1 \\implies 3(x - 6)^2 + 4y^2 = 108 \\implies 3x^2 + 4y^2 - 36x = 0$."
+    },
+    {
+      "id": "ex-11-30",
+      "num": "11.30",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the set of all points whose distances from $(0, 4)$ are $\\dfrac{2}{3}$ of their distances from the line $y = 9$.",
+      "options": [],
+      "answer": "$9x^2 + 5y^2 = 180$",
+      "answerText": "$9x^2 + 5y^2 = 180$",
+      "solution": "Given $\\sqrt{x^2 + (y - 4)^2} = \\dfrac{2}{3}|y - 9|$.\nSquaring: $9(x^2 + y^2 - 8y + 16) = 4(y^2 - 18y + 81) \\implies 9x^2 + 5y^2 = 180$."
+    },
+    {
+      "id": "ex-11-31",
+      "num": "11.31",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the set of all points such that the difference of their distances from (4, 0) and (– 4, 0) is always equal to 2 represent a hyperbola.",
+      "options": [],
+      "answer": "Proved ($15x^2 - y^2 = 15$)",
+      "answerText": "Proved ($15x^2 - y^2 = 15$)",
+      "solution": "Here $2c = 8 \\implies c = 4$ and $2a = 2 \\implies a = 1$, so $b^2 = c^2 - a^2 = 15$.\nEquation: $\\dfrac{x^2}{1} - \\dfrac{y^2}{15} = 1 \\implies 15x^2 - y^2 = 15$, which is a hyperbola."
+    },
+    {
+      "id": "ex-11-32",
+      "num": "11.32",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the hyperbola with: (a) Vertices $(\\pm 5, 0)$, foci $(\\pm 7, 0)$; (b) Vertices $(0, \\pm 7)$, $e = \\dfrac{4}{3}$; (c) Foci $(0, \\pm\\sqrt{10})$, passing through $(2, 3)$.",
+      "options": [],
+      "answer": "(a) $\\dfrac{x^2}{25} - \\dfrac{y^2}{24} = 1$; (b) $9y^2 - 7x^2 = 343$; (c) $y^2 - x^2 = 5$",
+      "answerText": "(a) $\\dfrac{x^2}{25} - \\dfrac{y^2}{24} = 1$; (b) $9y^2 - 7x^2 = 343$; (c) $y^2 - x^2 = 5$",
+      "solution": "(a) $a = 5, c = 7 \\implies b^2 = 24 \\implies \\dfrac{x^2}{25} - \\dfrac{y^2}{24} = 1$.\n(b) $a = 7, c = \\dfrac{28}{3} \\implies b^2 = \\dfrac{343}{9} \\implies \\dfrac{y^2}{49} - \\dfrac{9x^2}{343} = 1 \\implies 7y^2 - 9x^2 = 343$.\n(c) $\\dfrac{y^2}{a^2} - \\dfrac{x^2}{10 - a^2} = 1$ through $(2, 3)$ gives $a^2 = 5, b^2 = 5 \\implies y^2 - x^2 = 5$."
+    },
+    {
+      "id": "ex-11-33",
+      "num": "11.33",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The line x + 3y = 0 is a diameter of the circle x2 + y2 + 6x + 2y = 0.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Centre of $x^2 + y^2 + 6x + 2y = 0$ is $(-3, -1)$. Substituting in $x + 3y = -3 - 3 = -6 \\neq 0$, so it is not a diameter."
+    },
+    {
+      "id": "ex-11-34",
+      "num": "11.34",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The shortest distance from the point $(2, -7)$ to the circle $x^2 + y^2 - 14x - 10y - 151 = 0$ is equal to $5$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Centre is $C(7, 5)$ and radius $r = \\sqrt{49 + 25 + 151} = 15$. Distance $CP = \\sqrt{5^2 + 12^2} = 13 < 15$, so shortest distance $= r - CP = 15 - 13 = 2 \\neq 5$."
+    },
+    {
+      "id": "ex-11-35",
+      "num": "11.35",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the line $lx + my = 1$ is a tangent to the circle $x^2 + y^2 = a^2$, then the point $(l, m)$ lies on a circle.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Tangency gives $\\dfrac{1}{\\sqrt{l^2 + m^2}} = a \\implies l^2 + m^2 = \\dfrac{1}{a^2}$, so $(l, m)$ lies on a circle of radius $\\dfrac{1}{a}$."
+    },
+    {
+      "id": "ex-11-36",
+      "num": "11.36",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The point (1, 2) lies inside the circle x2 + y2 – 2x + 6y + 1 = 0.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Substituting $(1, 2)$ in $x^2 + y^2 - 2x + 6y + 1$: $1 + 4 - 2 + 12 + 1 = 16 > 0$, so the point lies outside the circle."
+    },
+    {
+      "id": "ex-11-37",
+      "num": "11.37",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The line $lx + my + n = 0$ will touch the parabola $y^2 = 4ax$ if $ln = am^2$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Eliminating $x$ gives $ly^2 + 4amy + 4an = 0$. Discriminant $= 0 \\implies 16a^2 m^2 - 16aln = 0 \\implies ln = am^2$."
+    },
+    {
+      "id": "ex-11-38",
+      "num": "11.38",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $P$ is a point on the ellipse $\\dfrac{x^2}{16} + \\dfrac{y^2}{25} = 1$ whose foci are $S$ and $S'$, then $PS + PS' = 8$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Here major axis is along the $y$-axis with $a = 5$, so $PS + PS' = 2a = 10 \\neq 8$."
+    },
+    {
+      "id": "ex-11-39",
+      "num": "11.39",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The line $2x + 3y = 12$ touches the ellipse $\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 2$ at the point $(3, 2)$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. The tangent at $(x_1, y_1) = (3, 2)$ to $\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 2$ is $\\dfrac{3x}{9} + \\dfrac{2y}{4} = 2 \\implies 2x + 3y = 12$."
+    },
+    {
+      "id": "ex-11-40",
+      "num": "11.40",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The locus of the point of intersection of lines $\\sqrt{3}x - y - 4\\sqrt{3}k = 0$ and $\\sqrt{3}kx + ky - 4\\sqrt{3} = 0$ for different values of $k$ is a hyperbola whose eccentricity is $2$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. From the first equation, $k = \\dfrac{\\sqrt{3}x - y}{4\\sqrt{3}}$. Substituting in the second gives $3x^2 - y^2 = 48 \\implies \\dfrac{x^2}{16} - \\dfrac{y^2}{48} = 1$, a hyperbola with $e = \\sqrt{1 + \\dfrac{48}{16}} = 2$."
+    },
+    {
+      "id": "ex-11-41",
+      "num": "11.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of the circle having centre at $(3, -4)$ and touching the line $5x + 12y - 12 = 0$ is ________________.",
+      "options": [],
+      "answer": "$(x - 3)^2 + (y + 4)^2 = \\left(\\dfrac{45}{13}\\right)^2$",
+      "answerText": "$(x - 3)^2 + (y + 4)^2 = \\left(\\dfrac{45}{13}\\right)^2$",
+      "solution": "Radius $r = \\dfrac{|5(3) + 12(-4) - 12|}{\\sqrt{25 + 144}} = \\dfrac{45}{13}$.\nEquation: $(x - 3)^2 + (y + 4)^2 = \\left(\\dfrac{45}{13}\\right)^2$."
+    },
+    {
+      "id": "ex-11-42",
+      "num": "11.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of the circle circumscribing the triangle whose sides are the lines y = x + 2, 3y = 4x, 2y = 3x is ________________.",
+      "options": [],
+      "answer": "$x^2 + y^2 - 46x + 22y = 0$",
+      "answerText": "$x^2 + y^2 - 46x + 22y = 0$",
+      "solution": "Vertices of the triangle are $(0, 0)$, $(6, 8)$, and $(4, 6)$. Substituting in $x^2 + y^2 + 2gx + 2fy = 0$:\n$100 + 12g + 16f = 0$ and $52 + 8g + 12f = 0 \\implies g = -23, f = 11$.\nEquation: $x^2 + y^2 - 46x + 22y = 0$."
+    },
+    {
+      "id": "ex-11-43",
+      "num": "11.43",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An ellipse is described by using an endless string which is passed over two pins. If the axes are 6 cm and 4 cm, the length of the string and distance between the pins are ____________.",
+      "options": [],
+      "answer": "$6 + 2\\sqrt{5}\\text{ cm}$ and $2\\sqrt{5}\\text{ cm}$",
+      "answerText": "$6 + 2\\sqrt{5}\\text{ cm}$ and $2\\sqrt{5}\\text{ cm}$",
+      "solution": "Here $2a = 6 \\implies a = 3$ and $2b = 4 \\implies b = 2$, so $c = \\sqrt{9 - 4} = \\sqrt{5}$.\nDistance between pins $= 2c = 2\\sqrt{5}\\text{ cm}$; total endless string length $= 2a + 2c = 6 + 2\\sqrt{5}\\text{ cm}$."
+    },
+    {
+      "id": "ex-11-44",
+      "num": "11.44",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of the ellipse having foci (0, 1), (0, –1) and minor axis of length 1 is ________________.",
+      "options": [],
+      "answer": "$4x^2 + \\dfrac{4y^2}{5} = 1$",
+      "answerText": "$4x^2 + \\dfrac{4y^2}{5} = 1$",
+      "solution": "Foci $(0, \\pm 1) \\implies c = 1$ along $y$-axis; minor axis $2b = 1 \\implies b = \\dfrac{1}{2}$.\nThen $a^2 = b^2 + c^2 = \\dfrac{5}{4}$. Equation: $\\dfrac{x^2}{1/4} + \\dfrac{y^2}{5/4} = 1 \\implies 4x^2 + \\dfrac{4y^2}{5} = 1$."
+    },
+    {
+      "id": "ex-11-45",
+      "num": "11.45",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of the parabola having focus at (–1, –2) and the directrix x – 2y + 3 = 0 is ________________.",
+      "options": [],
+      "answer": "$4x^2 + 4xy + y^2 + 4x + 32y + 16 = 0$",
+      "answerText": "$4x^2 + 4xy + y^2 + 4x + 32y + 16 = 0$",
+      "solution": "Using $(x + 1)^2 + (y + 2)^2 = \\dfrac{(x - 2y + 3)^2}{5}$ and simplifying gives $4x^2 + 4xy + y^2 + 4x + 32y + 16 = 0$."
+    },
+    {
+      "id": "ex-11-46",
+      "num": "11.46",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of the hyperbola with vertices at $(0, \\pm 6)$ and eccentricity $\\dfrac{5}{3}$ is ______________ and its foci are ________________.",
+      "options": [],
+      "answer": "$\\dfrac{y^2}{36} - \\dfrac{x^2}{64} = 1$; foci $(0, \\pm 10)$",
+      "answerText": "$\\dfrac{y^2}{36} - \\dfrac{x^2}{64} = 1$; foci $(0, \\pm 10)$",
+      "solution": "Here $a = 6, e = \\dfrac{5}{3} \\implies c = ae = 10$, and $b^2 = 100 - 36 = 64$.\nEquation: $\\dfrac{y^2}{36} - \\dfrac{x^2}{64} = 1$; foci: $(0, \\pm 10)$."
+    },
+    {
+      "id": "ex-11-47",
+      "num": "11.47",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the circle centred at (1, 2) and passing through (4, 6) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "5π"
+        },
+        {
+          "key": "b",
+          "text": "10π"
+        },
+        {
+          "key": "c",
+          "text": "25π"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$25\\pi$",
+      "solution": "Radius $r = \\sqrt{(4 - 1)^2 + (6 - 2)^2} = 5$, so area $= \\pi r^2 = 25\\pi$. Correct option: (c)."
+    },
+    {
+      "id": "ex-11-48",
+      "num": "11.48",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equation of a circle which passes through (3, 6) and touches the axes is",
+      "options": [
+        {
+          "key": "a",
+          "text": "x2 + y2 + 6x + 6y + 3 = 0"
+        },
+        {
+          "key": "b",
+          "text": "x 2 + y2 – 6x – 6y – 9 = 0"
+        },
+        {
+          "key": "c",
+          "text": "x2 + y2 – 6x – 6y + 9 = 0"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$x^2 + y^2 - 6x - 6y + 9 = 0$",
+      "solution": "Let $(x - a)^2 + (y - a)^2 = a^2$ pass through $(3, 6)$: $(3 - a)^2 + (6 - a)^2 = a^2 \\implies a^2 - 18a + 45 = 0 \\implies a = 3$ or $15$.\nFor $a = 3$: $x^2 + y^2 - 6x - 6y + 9 = 0$. Correct option: (c)."
+    },
+    {
+      "id": "ex-11-49",
+      "num": "11.49",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equation of the circle with centre on the y-axis and passing through the origin and the point (2, 3) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x^2 + y^2 + 13y = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$3x^2 + 3y^2 + 13y + 3 = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$6x^2 + 6y^2 - 13y = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$x^2 + y^2 + 13x + 3 = 0$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$6x^2 + 6y^2 - 13y = 0$",
+      "solution": "Centre $(0, k)$ and passing through $(0, 0)$ gives $x^2 + y^2 - 2ky = 0$.\nPassing through $(2, 3)$: $4 + 9 - 6k = 0 \\implies k = \\dfrac{13}{6}$, giving $6x^2 + 6y^2 - 13y = 0$. Correct option: (c)."
+    },
+    {
+      "id": "ex-11-50",
+      "num": "11.50",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The equation of a circle with origin as centre and passing through the vertices of an equilateral triangle whose median is of length 3a is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x^2 + y^2 = 9a^2$"
+        },
+        {
+          "key": "b",
+          "text": "$x^2 + y^2 = 16a^2$"
+        },
+        {
+          "key": "c",
+          "text": "$x^2 + y^2 = 4a^2$"
+        },
+        {
+          "key": "d",
+          "text": "$x^2 + y^2 = a^2$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$x^2 + y^2 = 4a^2$",
+      "solution": "In an equilateral triangle, circumradius $= \\dfrac{2}{3} \\times \\text{median} = \\dfrac{2}{3}(3a) = 2a$.\nEquation: $x^2 + y^2 = 4a^2$. Correct option: (c)."
+    },
+    {
+      "id": "ex-11-51",
+      "num": "11.51",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the focus of a parabola is (0, –3) and its directrix is y = 3, then its equation is",
+      "options": [
+        {
+          "key": "a",
+          "text": "x2 = –12y"
+        },
+        {
+          "key": "b",
+          "text": "x 2 = 12y"
+        },
+        {
+          "key": "c",
+          "text": "y2 = –12x"
+        },
+        {
+          "key": "d",
+          "text": "y2 = 12x"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$x^2 = -12y$",
+      "solution": "Vertex is $(0, 0)$ and focus $(0, -3)$ gives $a = 3$ along $-y$-axis: $x^2 = -12y$. Correct option: (a)."
+    },
+    {
+      "id": "ex-11-52",
+      "num": "11.52",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the parabola $y^2 = 4ax$ passes through the point $(3, 2)$, then the length of its latus rectum is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{2}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "d",
+          "text": "$4$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\dfrac{4}{3}$",
+      "solution": "Substituting $(3, 2)$ in $y^2 = 4ax$: $4 = 4a(3) \\implies 4a = \\dfrac{4}{3}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-11-53",
+      "num": "11.53",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the vertex of the parabola is the point (–3, 0) and the directrix is the line x + 5 = 0, then its equation is",
+      "options": [
+        {
+          "key": "a",
+          "text": "y2 = 8 (x + 3)"
+        },
+        {
+          "key": "b",
+          "text": "x2 = 8 (y + 3)"
+        },
+        {
+          "key": "c",
+          "text": "y2 = – 8 (x + 3)"
+        },
+        {
+          "key": "d",
+          "text": "y2 = 8 (x + 5)"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$y^2 = 8(x + 3)$",
+      "solution": "Vertex $(-3, 0)$ and directrix $x = -5$ give $a = 2$ opening right: $y^2 = 8(x + 3)$. Correct option: (a)."
+    },
+    {
+      "id": "ex-11-54",
+      "num": "11.54",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The equation of the ellipse whose focus is $(1, -1)$, the directrix is $x - y - 3 = 0$ and eccentricity is $\\dfrac{1}{2}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "7x2 + 2xy + 7y2 – 10x + 10y + 7 = 0"
+        },
+        {
+          "key": "b",
+          "text": "7x2 + 2xy + 7y2 + 7 = 0"
+        },
+        {
+          "key": "c",
+          "text": "7x2 + 2xy + 7y2 + 10x – 10y – 7 = 0"
+        },
+        {
+          "key": "d",
+          "text": "none"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$7x^2 + 2xy + 7y^2 - 10x + 10y + 7 = 0$",
+      "solution": "$(x - 1)^2 + (y + 1)^2 = \\dfrac{1}{4} \\cdot \\dfrac{(x - y - 3)^2}{2} \\implies 8(x^2 + y^2 - 2x + 2y + 2) = x^2 + y^2 - 2xy - 6x + 6y + 9 \\implies 7x^2 + 2xy + 7y^2 - 10x + 10y + 7 = 0$. Correct option: (a)."
+    },
+    {
+      "id": "ex-11-55",
+      "num": "11.55",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The length of the latus rectum of the ellipse 3x2 + y2 = 12 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$4$"
+        },
+        {
+          "key": "b",
+          "text": "$3$"
+        },
+        {
+          "key": "c",
+          "text": "$8$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{4}{\\sqrt{3}}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$\\dfrac{4}{\\sqrt{3}}$",
+      "solution": "$\\dfrac{x^2}{4} + \\dfrac{y^2}{12} = 1 \\implies b = 2, a = 2\\sqrt{3}$. Latus rectum $= \\dfrac{2b^2}{a} = \\dfrac{8}{2\\sqrt{3}} = \\dfrac{4}{\\sqrt{3}}$. Correct option: (d)."
+    },
+    {
+      "id": "ex-11-56",
+      "num": "11.56",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $e$ is the eccentricity of the ellipse $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$ ($a < b$), then",
+      "options": [
+        {
+          "key": "a",
+          "text": "b2 = a2 (1 – e2)"
+        },
+        {
+          "key": "b",
+          "text": "a2 = b2 (1 – e2)"
+        },
+        {
+          "key": "c",
+          "text": "a2 = b2 (e2 – 1)"
+        },
+        {
+          "key": "d",
+          "text": "b2 = a2 (e2 – 1)"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$a^2 = b^2(1 - e^2)$",
+      "solution": "When $a < b$, $b$ is the semi-major axis, so $a^2 = b^2(1 - e^2)$. Correct option: (b)."
+    },
+    {
+      "id": "ex-11-57",
+      "num": "11.57",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The eccentricity of the hyperbola whose latus rectum is $8$ and conjugate axis is equal to half of the distance between the foci is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{4}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{\\sqrt{3}}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2}{\\sqrt{3}}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$\\dfrac{2}{\\sqrt{3}}$",
+      "solution": "Given $2b = ae \\implies b = \\dfrac{ae}{2}$. Using $b^2 = a^2(e^2 - 1)$: $\\dfrac{e^2}{4} = e^2 - 1 \\implies \\dfrac{3}{4}e^2 = 1 \\implies e = \\dfrac{2}{\\sqrt{3}}$. Correct option: (c)."
+    },
+    {
+      "id": "ex-11-58",
+      "num": "11.58",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The distance between the foci of a hyperbola is $16$ and its eccentricity is $\\sqrt{2}$. Its equation is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x^2 - y^2 = 32$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{x^2}{4} - \\dfrac{y^2}{9} = 1$"
+        },
+        {
+          "key": "c",
+          "text": "$2x^2 - 3y^2 = 7$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$x^2 - y^2 = 32$",
+      "solution": "$2ae = 16 \\implies a = 4\\sqrt{2}, a^2 = 32$, $b^2 = 32(2 - 1) = 32 \\implies x^2 - y^2 = 32$. Correct option: (a)."
+    },
+    {
+      "id": "ex-11-59",
+      "num": "11.59",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equation of the hyperbola with eccentricity $\\dfrac{3}{2}$ and foci at $(\\pm 2, 0)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{x^2}{4} - \\dfrac{y^2}{5} = \\dfrac{4}{9}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{x^2}{9} - \\dfrac{y^2}{9} = \\dfrac{4}{9}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{x^2}{4} - \\dfrac{y^2}{9} = 1$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\dfrac{x^2}{4} - \\dfrac{y^2}{5} = \\dfrac{4}{9}$",
+      "solution": "$ae = 2 \\implies a = \\dfrac{4}{3}, a^2 = \\dfrac{16}{9}, b^2 = \\dfrac{20}{9} \\implies \\dfrac{x^2}{4} - \\dfrac{y^2}{5} = \\dfrac{4}{9}$. Correct option: (a)."
+    }
+  ]
+}

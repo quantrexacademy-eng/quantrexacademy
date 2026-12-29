@@ -1,0 +1,71 @@
+{
+  "bookId": "maths-10",
+  "chapterId": "ch2-polynomials",
+  "chapterTitle": "Polynomials",
+  "section": "examples",
+  "count": 5,
+  "questions": [
+    {
+      "id": "eg-2-1",
+      "num": "2.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Look at the graphs in Fig. 2.9 given below. Each is the graph of $y = p(x)$, where $p(x)$ is a polynomial. For each of the graphs, find the number of zeroes of $p(x)$.",
+      "options": [],
+      "answer": "(i) $1$\n(ii) $2$\n(iii) $3$\n(iv) $1$\n(v) $1$\n(vi) $4$",
+      "answerText": "(i) $1$\n(ii) $2$\n(iii) $3$\n(iv) $1$\n(v) $1$\n(vi) $4$",
+      "solution": "The number of zeroes of $y = p(x)$ equals the number of distinct points where the graph intersects or touches the $x$-axis.\n\n**(i)** The graph cuts the $x$-axis at $1$ point, so the number of zeroes is $1$.\n\n**(ii)** The graph cuts the $x$-axis at $2$ distinct points, so the number of zeroes is $2$.\n\n**(iii)** The graph cuts the $x$-axis at $3$ distinct points, so the number of zeroes is $3$.\n\n**(iv)** The graph cuts the $x$-axis at $1$ point, so the number of zeroes is $1$.\n\n**(v)** The graph touches the $x$-axis at $1$ point only, so the number of zeroes is $1$.\n\n**(vi)** The graph cuts the $x$-axis at $4$ distinct points, so the number of zeroes is $4$.",
+      "figure": "data/ncert/figures/maths-10/fig-2-9.png",
+      "figureCaption": "Fig. 2.9"
+    },
+    {
+      "id": "eg-2-2",
+      "num": "2.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the zeroes of the quadratic polynomial $x^2 + 7x + 10$, and verify the relationship between the zeroes and the coefficients.",
+      "options": [],
+      "answer": "Zeroes are $-2$ and $-5$; relationships verified.",
+      "answerText": "Zeroes are $-2$ and $-5$; relationships verified.",
+      "solution": "Factorise the polynomial:\n$$x^2 + 7x + 10 = x^2 + 2x + 5x + 10 = (x + 2)(x + 5)$$\n\nSetting $(x + 2)(x + 5) = 0$ gives $x = -2$ or $x = -5$.\nSo the zeroes are $\\alpha = -2$ and $\\beta = -5$.\n\nComparing $x^2 + 7x + 10$ with $ax^2 + bx + c$: $a = 1$, $b = 7$, $c = 10$.\n\nSum of zeroes:\n$$\\alpha + \\beta = -2 + (-5) = -7 = -\\frac{7}{1} = -\\frac{b}{a}$$\n\nProduct of zeroes:\n$$\\alpha\\beta = (-2)(-5) = 10 = \\frac{10}{1} = \\frac{c}{a}$$"
+    },
+    {
+      "id": "eg-2-3",
+      "num": "2.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the zeroes of the polynomial $x^2 - 3$ and verify the relationship between the zeroes and the coefficients.",
+      "options": [],
+      "answer": "Zeroes are $\\sqrt{3}$ and $-\\sqrt{3}$; relationships verified.",
+      "answerText": "Zeroes are $\\sqrt{3}$ and $-\\sqrt{3}$; relationships verified.",
+      "solution": "Using $a^2 - b^2 = (a - b)(a + b)$:\n$$x^2 - 3 = (x - \\sqrt{3})(x + \\sqrt{3})$$\n\nSetting $(x - \\sqrt{3})(x + \\sqrt{3}) = 0$ gives $x = \\sqrt{3}$ or $x = -\\sqrt{3}$.\nComparing $x^2 + 0x - 3$ with $ax^2 + bx + c$: $a = 1$, $b = 0$, $c = -3$.\n\nSum of zeroes:\n$$\\sqrt{3} + (-\\sqrt{3}) = 0 = -\\frac{0}{1} = -\\frac{b}{a}$$\n\nProduct of zeroes:\n$$(\\sqrt{3})(-\\sqrt{3}) = -3 = \\frac{-3}{1} = \\frac{c}{a}$$"
+    },
+    {
+      "id": "eg-2-4",
+      "num": "2.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find a quadratic polynomial, the sum and product of whose zeroes are $-3$ and $2$, respectively.",
+      "options": [],
+      "answer": "$x^2 + 3x + 2$",
+      "answerText": "$x^2 + 3x + 2$",
+      "solution": "Let the zeroes of the quadratic polynomial $ax^2 + bx + c$ be $\\alpha$ and $\\beta$.\n$$\\alpha + \\beta = -3 = -\\frac{b}{a}, \\qquad \\alpha\\beta = 2 = \\frac{c}{a}$$\n\nTaking $a = 1$, we get $b = 3$ and $c = 2$.\nHence, a required quadratic polynomial is:\n$$x^2 + 3x + 2$$"
+    },
+    {
+      "id": "eg-2-5",
+      "num": "2.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify that $3, -1, -\\dfrac{1}{3}$ are the zeroes of the cubic polynomial $p(x) = 3x^3 - 5x^2 - 11x - 3$, and then verify the relationship between the zeroes and the coefficients.",
+      "options": [],
+      "answer": "$p(3) = p(-1) = p\\!\\left(-\\dfrac{1}{3}\\right) = 0$; all three relationships verified.",
+      "answerText": "$p(3) = p(-1) = p\\!\\left(-\\dfrac{1}{3}\\right) = 0$; all three relationships verified.",
+      "solution": "Comparing $p(x) = 3x^3 - 5x^2 - 11x - 3$ with $ax^3 + bx^2 + cx + d$: $a = 3, b = -5, c = -11, d = -3$.\n\nCheck each value:\n$$p(3) = 3(3)^3 - 5(3)^2 - 11(3) - 3 = 81 - 45 - 33 - 3 = 0$$\n$$p(-1) = 3(-1)^3 - 5(-1)^2 - 11(-1) - 3 = -3 - 5 + 11 - 3 = 0$$\n$$p\\!\\left(-\\frac{1}{3}\\right) = 3\\!\\left(-\\frac{1}{27}\\right) - 5\\!\\left(\\frac{1}{9}\\right) - 11\\!\\left(-\\frac{1}{3}\\right) - 3 = -\\frac{1}{9} - \\frac{5}{9} + \\frac{11}{3} - 3 = -\\frac{2}{3} + \\frac{2}{3} = 0$$\n\nSo $\\alpha = 3$, $\\beta = -1$, $\\gamma = -\\dfrac{1}{3}$ are the zeroes.\n\nVerification with coefficients:\n$$\\alpha + \\beta + \\gamma = 3 - 1 - \\frac{1}{3} = \\frac{5}{3} = -\\frac{(-5)}{3} = -\\frac{b}{a}$$\n$$\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = (3)(-1) + (-1)\\!\\left(-\\frac{1}{3}\\right) + \\left(-\\frac{1}{3}\\right)(3) = -3 + \\frac{1}{3} - 1 = -\\frac{11}{3} = \\frac{c}{a}$$\n$$\\alpha\\beta\\gamma = (3)(-1)\\!\\left(-\\frac{1}{3}\\right) = 1 = -\\frac{(-3)}{3} = -\\frac{d}{a}$$"
+    }
+  ]
+}

@@ -1,0 +1,913 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch5-complex-numbers-and-quadratic-equations",
+  "chapterTitle": "Complex Numbers and Quadratic Equations",
+  "section": "exemplar",
+  "count": 50,
+  "questions": [
+    {
+      "id": "ex-5-1",
+      "num": "5.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For a positive integer $n$, find the value of $(1 - i)^n\\left(1 - \\dfrac{1}{i}\\right)^n$.",
+      "options": [],
+      "answer": "2n",
+      "answerText": "2n",
+      "solution": "Since $-\\dfrac{1}{i} = i$, $(1 - i)^n(1 + i)^n = (1 - i^2)^n = 2^n$."
+    },
+    {
+      "id": "ex-5-2",
+      "num": "5.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate $\\sum_{n=1}^{13} (i^n + i^{n+1})$, where $n \\in \\mathbb{N}$.",
+      "options": [],
+      "answer": "–1 + i",
+      "answerText": "–1 + i",
+      "solution": "$\\sum_{n=1}^{13} i^n(1 + i) = (1 + i)\\sum_{n=1}^{13} i^n$. Since every $4$ consecutive powers of $i$ sum to $0$, $\\sum_{n=1}^{13} i^n = i^{13} = i$.\n\nHence the sum is $(1 + i)i = -1 + i$."
+    },
+    {
+      "id": "ex-5-3",
+      "num": "5.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\left(\\dfrac{1 + i}{1 - i}\\right)^3 - \\left(\\dfrac{1 - i}{1 + i}\\right)^3 = x + iy$, find $(x, y)$.",
+      "options": [],
+      "answer": "(0, – 2)",
+      "answerText": "(0, – 2)",
+      "solution": "$\\dfrac{1 + i}{1 - i} = i$ and $\\dfrac{1 - i}{1 + i} = -i$, so $i^3 - (-i)^3 = -i - i = -2i = 0 - 2i$. Hence $(x, y) = (0, -2)$."
+    },
+    {
+      "id": "ex-5-4",
+      "num": "5.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\dfrac{(1 + i)^2}{2 - i} = x + iy$, find the value of $x + y$.",
+      "options": [],
+      "answer": "$\\dfrac{2}{5}$",
+      "answerText": "$\\dfrac{2}{5}$",
+      "solution": "$\\dfrac{2i}{2 - i} = \\dfrac{2i(2 + i)}{5} = -\\dfrac{2}{5} + \\dfrac{4}{5}i$, so $x + y = -\\dfrac{2}{5} + \\dfrac{4}{5} = \\dfrac{2}{5}$."
+    },
+    {
+      "id": "ex-5-5",
+      "num": "5.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\left(\\dfrac{1 - i}{1 + i}\\right)^{100} = a + ib$, find $(a, b)$.",
+      "options": [],
+      "answer": "(1, 0)",
+      "answerText": "(1, 0)",
+      "solution": "$\\dfrac{1 - i}{1 + i} = -i$, so $(-i)^{100} = (i^4)^{25} = 1 = 1 + 0i$. Hence $(a, b) = (1, 0)$."
+    },
+    {
+      "id": "ex-5-6",
+      "num": "5.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $a = \\cos\\theta + i\\sin\\theta$, find the value of $\\dfrac{1 + a}{1 - a}$.",
+      "options": [],
+      "answer": "$i\\cot\\dfrac{\\theta}{2}$",
+      "answerText": "$i\\cot\\dfrac{\\theta}{2}$",
+      "solution": "$\\dfrac{1 + \\cos\\theta + i\\sin\\theta}{1 - \\cos\\theta - i\\sin\\theta} = \\dfrac{2\\cos\\frac{\\theta}{2}\\left(\\cos\\frac{\\theta}{2} + i\\sin\\frac{\\theta}{2}\\right)}{2\\sin\\frac{\\theta}{2}\\left(\\sin\\frac{\\theta}{2} - i\\cos\\frac{\\theta}{2}\\right)} = \\dfrac{\\cos\\frac{\\theta}{2}}{-i\\sin\\frac{\\theta}{2}} = i\\cot\\dfrac{\\theta}{2}$."
+    },
+    {
+      "id": "ex-5-7",
+      "num": "5.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $(1 + i)z = (1 - i)\\bar{z}$, show that $z = -i\\bar{z}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$z = \\dfrac{1 - i}{1 + i}\\bar{z} = \\dfrac{(1 - i)^2}{2}\\bar{z} = -i\\bar{z}$."
+    },
+    {
+      "id": "ex-5-8",
+      "num": "5.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $z = x + iy$, show that $z\\bar{z} + 2(z + \\bar{z}) + b = 0$ ($b \\in \\mathbb{R}$) represents a circle.",
+      "options": [],
+      "answer": "Proved: $(x + 2)^2 + y^2 = 4 - b$.",
+      "answerText": "Proved: $(x + 2)^2 + y^2 = 4 - b$.",
+      "solution": "Since $z\\bar{z} = x^2 + y^2$ and $z + \\bar{z} = 2x$, the equation becomes $x^2 + y^2 + 4x + b = 0 \\implies (x + 2)^2 + y^2 = 4 - b$, a circle centred at $(-2, 0)$ of radius $\\sqrt{4 - b}$ (for $b < 4$)."
+    },
+    {
+      "id": "ex-5-9",
+      "num": "5.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\text{Re}\\left(\\dfrac{z + 2}{z - 1}\\right) = 4$, show that the locus of $z$ in the complex plane is a circle.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $z = x + iy$. Then $\\text{Re}\\left(\\dfrac{(x+2)+iy}{(x-1)+iy}\\right) = \\dfrac{(x+2)(x-1) + y^2}{(x-1)^2 + y^2} = 4$.\n\nSimplifying: $x^2 + x - 2 + y^2 = 4x^2 - 8x + 4 + 4y^2 \\implies 3x^2 + 3y^2 - 9x + 6 = 0 \\implies x^2 + y^2 - 3x + 2 = 0$, a circle centred at $\\left(\\dfrac{3}{2}, 0\\right)$ of radius $\\dfrac{1}{2}$ (excluding $z = 1$)."
+    },
+    {
+      "id": "ex-5-10",
+      "num": "5.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the complex number $z$ satisfying $\\arg\\left(\\dfrac{z - 1}{z + 1}\\right) = \\dfrac{\\pi}{4}$ lies on a circle.",
+      "options": [],
+      "answer": "Proved: $x^2 + (y - 1)^2 = 2$.",
+      "answerText": "Proved: $x^2 + (y - 1)^2 = 2$.",
+      "solution": "For $z = x + iy$: $\\dfrac{z - 1}{z + 1} = \\dfrac{(x^2 + y^2 - 1) + 2iy}{(x + 1)^2 + y^2}$.\n\nSince $\\arg = \\dfrac{\\pi}{4}$, $\\tan\\dfrac{\\pi}{4} = 1 = \\dfrac{2y}{x^2 + y^2 - 1} \\implies x^2 + y^2 - 2y - 1 = 0 \\implies x^2 + (y - 1)^2 = 2$ (with $y > 0$), which lies on a circle centred at $(0, 1)$ of radius $\\sqrt{2}$."
+    },
+    {
+      "id": "ex-5-11",
+      "num": "5.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the equation $|z| = z + 1 + 2i$.",
+      "options": [],
+      "answer": "$z = \\dfrac{3}{2} - 2i$",
+      "answerText": "$z = \\dfrac{3}{2} - 2i$",
+      "solution": "Let $z = x + iy$. Then $\\sqrt{x^2 + y^2} = (x + 1) + i(y + 2)$. Equating imaginary parts: $y + 2 = 0 \\implies y = -2$.\n\nEquating real parts: $\\sqrt{x^2 + 4} = x + 1 \\implies x^2 + 4 = x^2 + 2x + 1 \\implies x = \\dfrac{3}{2}$. Hence $z = \\dfrac{3}{2} - 2i$."
+    },
+    {
+      "id": "ex-5-12",
+      "num": "5.12",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $|z + 1| = z + 2(1 + i)$, find $z$.",
+      "options": [],
+      "answer": "$z = \\dfrac{1}{2} - 2i$",
+      "answerText": "$z = \\dfrac{1}{2} - 2i$",
+      "solution": "Let $z = x + iy$. Then $\\sqrt{(x+1)^2 + y^2} = (x + 2) + i(y + 2) \\implies y = -2$ and $(x+1)^2 + 4 = (x+2)^2 \\implies 2x + 5 = 4x + 4 \\implies x = \\dfrac{1}{2}$. Hence $z = \\dfrac{1}{2} - 2i$."
+    },
+    {
+      "id": "ex-5-13",
+      "num": "5.13",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If arg (z – 1) = arg (z + 3i), then find x – 1: y. where z = x + iy z–2",
+      "options": [],
+      "answer": "1:3",
+      "answerText": "1:3",
+      "solution": "$\\arg(z - 1) = \\arg(z + 3i) \\implies \\dfrac{y}{x - 1} = \\dfrac{y + 3}{x} \\implies xy = xy + 3x - y - 3 \\implies 3(x - 1) = y$.\n\nHence $(x - 1) : y = 1 : 3$."
+    },
+    {
+      "id": "ex-5-14",
+      "num": "5.14",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that $\\left|\\dfrac{z - 2}{z - 3}\\right| = 2$ represents a circle. Find its centre and radius.",
+      "options": [],
+      "answer": "Centre $= \\left(\\dfrac{10}{3}, 0\\right)$, Radius $= \\dfrac{2}{3}$.",
+      "answerText": "Centre $= \\left(\\dfrac{10}{3}, 0\\right)$, Radius $= \\dfrac{2}{3}$.",
+      "solution": "Squaring $|z - 2| = 2|z - 3|$ with $z = x + iy$:\n$$(x - 2)^2 + y^2 = 4\\big((x - 3)^2 + y^2\\big) \\implies 3x^2 + 3y^2 - 20x + 32 = 0 \\implies \\left(x - \\dfrac{10}{3}\\right)^2 + y^2 = \\dfrac{4}{9}$$\nThis is a circle with centre $\\left(\\dfrac{10}{3}, 0\\right)$ and radius $\\dfrac{2}{3}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjAwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBcmdhbmQgcGxhbmUgY2lyY2xlIGNlbnRyZWQgYXQgKDEwLzMsIDApIHdpdGggcmFkaXVzIDIvMyI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxOTgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5Mb2N1cyB8KHogLSAyKS8oeiAtIDMpfCA9IDIgKEFyZ2FuZCBQbGFuZSk8L3RleHQ+CiAgICA8bGluZSB4MT0iMzUiIHkxPSIxMTYiIHgyPSIzNTUiIHkyPSIxMTYiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjQwIiB4Mj0iNTUiIHkyPSIxOTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgIDxjaXJjbGUgY3g9IjI3MS43IiBjeT0iMTE2IiByPSI0My4zIiBmaWxsPSIjY2NmYmYxIiBmaWxsLW9wYWNpdHk9IjAuNTUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxjaXJjbGUgY3g9IjI3MS43IiBjeT0iMTE2IiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz4KICAgIDxjaXJjbGUgY3g9IjE4NSIgY3k9IjExNiIgcj0iMyIgZmlsbD0iIzQzMzhjYSIvPjx0ZXh0IHg9IjE4NSIgeT0iMTMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM0MzM4Y2EiPjI8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIyNTAiIGN5PSIxMTYiIHI9IjMiIGZpbGw9IiM0MzM4Y2EiLz48dGV4dCB4PSIyNDYiIHk9IjEzMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNDMzOGNhIj4zPC90ZXh0PgogICAgPHRleHQgeD0iMjcxLjciIHk9IjEwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4oMTAvMywgMCk8L3RleHQ+CiAgICA8bGluZSB4MT0iMjcxLjciIHkxPSIxMTYiIHgyPSIzMTUuMCIgeTI9IjExNiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPHRleHQgeD0iMjkzLjUiIHk9IjEzMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+ciA9IDIvMzwvdGV4dD4KICAgIDx0ZXh0IHg9IjM1MCIgeT0iMTEwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPlJlKHopPC90ZXh0PgogICAgPHRleHQgeD0iNjIiIHk9IjQ2IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPkltKHopPC90ZXh0PgogIDwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-5-15",
+      "num": "5.15",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\dfrac{z - 1}{z + 1}$ is purely imaginary ($z \\ne -1$), find $|z|$.",
+      "options": [],
+      "answer": "1",
+      "answerText": "1",
+      "solution": "$\\text{Re}\\left(\\dfrac{z - 1}{z + 1}\\right) = \\dfrac{x^2 + y^2 - 1}{(x + 1)^2 + y^2} = 0 \\implies x^2 + y^2 = 1 \\implies |z| = 1$."
+    },
+    {
+      "id": "ex-5-16",
+      "num": "5.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $|z_1| = |z_2|$ and $\\arg(z_1) + \\arg(z_2) = \\pi$, show that $z_1 = -\\bar{z}_2$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $z_1 = r(\\cos\\theta + i\\sin\\theta)$. Then $\\arg(z_2) = \\pi - \\theta$, so $z_2 = r(-\\cos\\theta + i\\sin\\theta) \\implies \\bar{z}_2 = r(-\\cos\\theta - i\\sin\\theta) = -z_1$. Hence $z_1 = -\\bar{z}_2$."
+    },
+    {
+      "id": "ex-5-17",
+      "num": "5.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $|z_1| = 1$ ($z_1 \\ne -1$) and $z_2 = \\dfrac{z_1 - 1}{z_1 + 1}$, show that $\\text{Re}(z_2) = 0$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Since $z_1\\bar{z}_1 = 1$, $\\bar{z}_2 = \\dfrac{\\bar{z}_1 - 1}{\\bar{z}_1 + 1} = \\dfrac{\\frac{1}{z_1} - 1}{\\frac{1}{z_1} + 1} = \\dfrac{1 - z_1}{1 + z_1} = -z_2$. Thus $z_2 + \\bar{z}_2 = 0 \\implies \\text{Re}(z_2) = 0$."
+    },
+    {
+      "id": "ex-5-18",
+      "num": "5.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $z_1, z_2$ and $z_3, z_4$ are two pairs of conjugate complex numbers, find $\\arg\\left(\\dfrac{z_1}{z_4}\\right) + \\arg\\left(\\dfrac{z_2}{z_3}\\right)$.",
+      "options": [],
+      "answer": "0 3 3",
+      "answerText": "0 3 3",
+      "solution": "Here $z_2 = \\bar{z}_1$ and $z_4 = \\bar{z}_3$, so $\\dfrac{z_1}{z_4}\\cdot\\dfrac{z_2}{z_3} = \\dfrac{|z_1|^2}{|z_3|^2} > 0$ (positive real). Hence the sum of arguments is $0$."
+    },
+    {
+      "id": "ex-5-19",
+      "num": "5.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $|z_1| = |z_2| = \\dots = |z_n| = 1$, show that $|z_1 + z_2 + \\dots + z_n| = \\left|\\dfrac{1}{z_1} + \\dfrac{1}{z_2} + \\dots + \\dfrac{1}{z_n}\\right|$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Since $|z_k| = 1$, $\\dfrac{1}{z_k} = \\bar{z}_k$. Hence $\\left|\\sum \\dfrac{1}{z_k}\\right| = \\left|\\sum \\bar{z}_k\\right| = \\left|\\overline{\\sum z_k}\\right| = \\left|\\sum z_k\\right|$."
+    },
+    {
+      "id": "ex-5-20",
+      "num": "5.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\arg(z_1) - \\arg(z_2) = 0$, show that $|z_1 - z_2| = \\big||z_1| - |z_2|\\big|$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $z_1 = r_1 e^{i\\theta}$ and $z_2 = r_2 e^{i\\theta}$ (same argument $\\theta$). Then $|z_1 - z_2| = |(r_1 - r_2)e^{i\\theta}| = |r_1 - r_2| = \\big||z_1| - |z_2|\\big|$."
+    },
+    {
+      "id": "ex-5-21",
+      "num": "5.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve the system of equations $\\text{Re}(z^2) = 0$, $|z| = 2$.",
+      "options": [],
+      "answer": "$z = \\pm\\sqrt{2} \\pm i\\sqrt{2}$",
+      "answerText": "$z = \\pm\\sqrt{2} \\pm i\\sqrt{2}$",
+      "solution": "For $z = x + iy$: $x^2 - y^2 = 0$ and $x^2 + y^2 = 4$. Adding gives $2x^2 = 4 \\implies x = \\pm\\sqrt{2}$, and $y = \\pm\\sqrt{2}$. Hence the four solutions are $\\sqrt{2} \\pm i\\sqrt{2}$ and $-\\sqrt{2} \\pm i\\sqrt{2}$."
+    },
+    {
+      "id": "ex-5-22",
+      "num": "5.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the complex number satisfying $z + \\sqrt{2}|z + 1| + i = 0$.",
+      "options": [],
+      "answer": "–2 – i 5π 5π",
+      "answerText": "–2 – i 5π 5π",
+      "solution": "Let $z = x + iy$. Equating imaginary parts: $y + 1 = 0 \\implies y = -1$. Real part: $x + \\sqrt{2}\\sqrt{(x+1)^2 + 1} = 0 \\implies x \\le 0$ and $x^2 = 2(x^2 + 2x + 2) \\implies (x + 2)^2 = 0 \\implies x = -2$. Hence $z = -2 - i$."
+    },
+    {
+      "id": "ex-5-23",
+      "num": "5.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Write the complex number $z = \\dfrac{1 - i}{\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}}$ in polar form.",
+      "options": [],
+      "answer": "$\\sqrt{2}\\left(\\cos\\dfrac{5\\pi}{12} + i\\sin\\dfrac{5\\pi}{12}\\right)$ (note: for $1 - i$, $\\arg = -\\frac{\\pi}{4} - \\frac{\\pi}{3} = -\\frac{7\\pi}{12}$; NCERT key uses $1 + i$ which gives $\\frac{\\pi}{4} - \\frac{\\pi}{3} = -\\frac{\\pi}{12}$ or $i - 1$ giving $\\frac{5\\pi}{12}$).",
+      "answerText": "$\\sqrt{2}\\left(\\cos\\dfrac{5\\pi}{12} + i\\sin\\dfrac{5\\pi}{12}\\right)$ (note: for $1 - i$, $\\arg = -\\frac{\\pi}{4} - \\frac{\\pi}{3} = -\\frac{7\\pi}{12}$; NCERT key uses $1 + i$ which gives $\\frac{\\pi}{4} - \\frac{\\pi}{3} = -\\frac{\\pi}{12}$ or $i - 1$ giving $\\frac{5\\pi}{12}$).",
+      "solution": "For $z = \\dfrac{1 - i}{\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}}$: $|z| = \\dfrac{\\sqrt{2}}{1} = \\sqrt{2}$ and $\\arg(z) = -\\dfrac{\\pi}{4} - \\dfrac{\\pi}{3} = -\\dfrac{7\\pi}{12}$, giving $\\sqrt{2}\\left(\\cos\\left(-\\dfrac{7\\pi}{12}\\right) + i\\sin\\left(-\\dfrac{7\\pi}{12}\\right)\\right)$ (if numerator is $i - 1$, $\\arg = \\dfrac{3\\pi}{4} - \\dfrac{\\pi}{3} = \\dfrac{5\\pi}{12}$)."
+    },
+    {
+      "id": "ex-5-24",
+      "num": "5.24",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $|zw| = 1$ and $\\arg(z) - \\arg(w) = \\dfrac{\\pi}{2}$, show that $\\bar{z}w = -i$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $z = r_1 e^{i\\theta_1}$, $w = r_2 e^{i\\theta_2}$ with $r_1 r_2 = 1$ and $\\theta_1 - \\theta_2 = \\dfrac{\\pi}{2}$. Then $\\bar{z}w = r_1 r_2 e^{i(\\theta_2 - \\theta_1)} = e^{-i\\pi/2} = -i$."
+    },
+    {
+      "id": "ex-5-25",
+      "num": "5.25",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Fill in the blanks: (i) $|az_1 - bz_2|^2 + |bz_1 + az_2|^2 = \\dots$ (ii) $\\sqrt{-25} \\times \\sqrt{-9} = \\dots$ (iii) $\\dfrac{(1-i)^3}{1-i^3} = \\dots$ (iv) $i + i^2 + \\dots + i^{1000} = \\dots$ (v) Multiplicative inverse of $1 + i$ (vi) If $z_1 + z_2 \\in \\mathbb{R}$, $z_2 = \\dots$ (vii) $\\arg(z) + \\arg(\\bar{z}) = \\dots$ (viii) If $|z + 4| \\le 3$, max & min of $|z + 1|$ (ix) $\\arg\\left(\\frac{z-2}{z+2}\\right) = \\frac{\\pi}{6}$ locus (x) $|z|=4, \\arg(z) = \\frac{5\\pi}{6} \\implies z = \\dots$",
+      "options": [],
+      "answer": "(i) $(a^2+b^2)(|z_1|^2+|z_2|^2)$ (ii) $-15$ (iii) $-2$ (iv) $0$ (v) $\\frac{1}{2} - \\frac{1}{2}i$ (vi) $\\bar{z}_1$ (vii) $0$ (viii) $6, 0$ (ix) circle (x) $-2\\sqrt{3} + 2i$",
+      "answerText": "(i) $(a^2+b^2)(|z_1|^2+|z_2|^2)$ (ii) $-15$ (iii) $-2$ (iv) $0$ (v) $\\frac{1}{2} - \\frac{1}{2}i$ (vi) $\\bar{z}_1$ (vii) $0$ (viii) $6, 0$ (ix) circle (x) $-2\\sqrt{3} + 2i$",
+      "solution": "- (i) Cross terms cancel, leaving $(a^2 + b^2)(|z_1|^2 + |z_2|^2)$.\n- (ii) $(5i)(3i) = -15$.\n- (iii) $\\dfrac{-2 - 2i}{1 + i} = -2$.\n- (iv) $250$ complete blocks of $4$ consecutive powers sum to $0$.\n- (v) $\\dfrac{1 - i}{2} = \\dfrac{1}{2} - \\dfrac{1}{2}i$.\n- (vi) $z_2 = \\bar{z}_1$ (or $\\bar{z}_1 + k$, $k \\in \\mathbb{R}$).\n- (vii) $\\theta + (-\\theta) = 0$.\n- (viii) $|z + 1| = |(z + 4) - 3| \\in [0, 3 + 3] = [0, 6]$; max $= 6$, min $= 0$.\n- (ix) A circle (arc of a circle).\n- (x) $4\\left(-\\dfrac{\\sqrt{3}}{2} + \\dfrac{1}{2}i\\right) = -2\\sqrt{3} + 2i$."
+    },
+    {
+      "id": "ex-5-26",
+      "num": "5.26",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "State True or False for the following: (i) The order relation is defined on the set of complex numbers. (ii) Multiplication of a non zero complex number by – i rotates the point about origin through a right angle in the anti-clockwise direction. (iii) For any complex number z the minimum value of z + z – 1 is 1. (iv) The locus represented by z – 1 = z – i is a line perpendicular to the join of (1, 0) and (0, 1). (v) If z is a complex number such that z ≠ 0 and Re (z) = 0, then Im (z2) = 0. (vi) The inequality z – 4 < z – 2 represents the region given by x > 3. (vii) Let z1 and z2 be two complex numbers such that z1 + z2 = z1 + z2, then arg (z1 – z2) = 0. (viii) 2 is not a complex number.",
+      "options": [],
+      "answer": "(i) F (ii) F (iii) T (iv) T (v) T (vi) T (vii) F (viii) F",
+      "answerText": "(i) F (ii) F (iii) T (iv) T (v) T (vi) T (vii) F (viii) F",
+      "solution": "- (i) False — $\\mathbb{C}$ is not an ordered field.\n- (ii) False — multiplying by $-i = e^{-i\\pi/2}$ rotates clockwise by $90^\\circ$.\n- (iii) True — by triangle inequality, $|z| + |z - 1| \\ge |z - (z - 1)| = 1$.\n- (iv) True — perpendicular bisector of segment joining $(1, 0)$ and $(0, 1)$.\n- (v) True — $z = iy \\implies z^2 = -y^2 \\implies \\text{Im}(z^2) = 0$.\n- (vi) True — $(x - 4)^2 < (x - 2)^2 \\implies x > 3$.\n- (vii) False — equality holds when $\\arg(z_1) = \\arg(z_2)$, not $\\arg(z_1 - z_2) = 0$.\n- (viii) False — $2 = 2 + 0i \\in \\mathbb{C}$."
+    },
+    {
+      "id": "ex-5-27",
+      "num": "5.27",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Match the statements of Column A and Column B. Column A Column B (a) The polar form of i + 3 is (i) Perpendicular bisector of segment joining (– 2, 0) and (2, 0) (b) The amplitude of –1 + – 3 is (ii) On or outside the circle having centre at (0, – 4) and radius 3. 2π (c) If z + 2 = z – 2, then (iii) locus of z is (d) If z + 2i = z – 2i, then (iv) Perpendicular bisector of segment locus of z is joining (0, – 2) and (0, 2). π π (e) Region represented by (v) 2 cos + i sin 6 6 z + 4 i ≥ 3 is (f) Region represented by (vi) On or inside the circle having centre z + 4 ≤ 3 is (– 4, 0) and radius 3 units. 1+ 2i (g) Conjugate of lies in (vii) First quadrant 1– i (h) Reciprocal of 1 – i lies in (viii) Third quadrant 2–i",
+      "options": [],
+      "answer": "(a) ↔ (v), (b) ↔ (iii), (c) ↔ (i), (d) ↔ (iv), (e) ↔ (ii), (f) ↔ (vi), (g) ↔ (viii) and (h) ↔ (vii) –2 11 (a 2 + 1) 4",
+      "answerText": "(a) ↔ (v), (b) ↔ (iii), (c) ↔ (i), (d) ↔ (iv), (e) ↔ (ii), (f) ↔ (vi), (g) ↔ (viii) and (h) ↔ (vii) –2 11 (a 2 + 1) 4",
+      "solution": "- (a) $\\sqrt{3} + i = 2(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}) \\leftrightarrow$ (v).\n- (b) $-1 + i\\sqrt{3}$ lies in Quadrant II with $\\arg = \\dfrac{2\\pi}{3} \\leftrightarrow$ (iii).\n- (c) $|z+2| = |z-2|$ is perpendicular bisector of $(-2,0)$ and $(2,0) \\leftrightarrow$ (i).\n- (d) $|z+2i| = |z-2i|$ is perpendicular bisector of $(0,-2)$ and $(0,2) \\leftrightarrow$ (iv).\n- (e) $|z + 4i| \\ge 3$: on/outside circle centred at $(0,-4)$, radius $3 \\leftrightarrow$ (ii).\n- (f) $|z + 4| \\le 3$: on/inside circle centred at $(-4,0)$, radius $3 \\leftrightarrow$ (vi).\n- (g) $\\dfrac{1+2i}{1-i} = -\\dfrac{1}{2} + \\dfrac{3}{2}i$; conjugate $-\\dfrac{1}{2} - \\dfrac{3}{2}i$ lies in Quadrant III $\\leftrightarrow$ (viii).\n- (h) $\\dfrac{1}{1-i} = \\dfrac{1+i}{2}$ lies in Quadrant I $\\leftrightarrow$ (vii)."
+    },
+    {
+      "id": "ex-5-28",
+      "num": "5.28",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "What is the conjugate of $\\dfrac{2 - i}{(1 - 2i)^2}$?",
+      "options": [],
+      "answer": "$-\\dfrac{2}{25} - \\dfrac{11}{25}i$",
+      "answerText": "$-\\dfrac{2}{25} - \\dfrac{11}{25}i$",
+      "solution": "$\\dfrac{2 - i}{-3 - 4i} = \\dfrac{(2 - i)(-3 + 4i)}{25} = \\dfrac{-2 + 11i}{25}$. Its conjugate is $-\\dfrac{2}{25} - \\dfrac{11}{25}i$."
+    },
+    {
+      "id": "ex-5-29",
+      "num": "5.29",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $|z_1| = |z_2|$, is it necessary that $z_1 = z_2$?",
+      "options": [],
+      "answer": "No",
+      "answerText": "No",
+      "solution": "No. For example, $z_1 = 1$ and $z_2 = -1$ have $|z_1| = |z_2| = 1$, yet $z_1 \\ne z_2$."
+    },
+    {
+      "id": "ex-5-30",
+      "num": "5.30",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\dfrac{(a^2 + 1)^2}{2a - i} = x + iy$, what is the value of $x^2 + y^2$?",
+      "options": [],
+      "answer": "$\\dfrac{(a^2 + 1)^4}{4a^2 + 1}$",
+      "answerText": "$\\dfrac{(a^2 + 1)^4}{4a^2 + 1}$",
+      "solution": "$x^2 + y^2 = |x + iy|^2 = \\dfrac{|(a^2+1)^2|^2}{|2a - i|^2} = \\dfrac{(a^2 + 1)^4}{4a^2 + 1}$."
+    },
+    {
+      "id": "ex-5-31",
+      "num": "5.31",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find $z$ if $|z| = 4$ and $\\arg(z) = \\dfrac{5\\pi}{6}$.",
+      "options": [],
+      "answer": "$-2\\sqrt{3} + 2i$",
+      "answerText": "$-2\\sqrt{3} + 2i$",
+      "solution": "$z = 4\\left(\\cos\\dfrac{5\\pi}{6} + i\\sin\\dfrac{5\\pi}{6}\\right) = 4\\left(-\\dfrac{\\sqrt{3}}{2} + \\dfrac{1}{2}i\\right) = -2\\sqrt{3} + 2i$."
+    },
+    {
+      "id": "ex-5-32",
+      "num": "5.32",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find $\\left|\\dfrac{(1 + i)(2 + i)}{3 + i}\\right|$.",
+      "options": [],
+      "answer": "1",
+      "answerText": "1",
+      "solution": "$\\dfrac{|1 + i|\\,|2 + i|}{|3 + i|} = \\dfrac{\\sqrt{2} \\cdot \\sqrt{5}}{\\sqrt{10}} = 1$."
+    },
+    {
+      "id": "ex-5-33",
+      "num": "5.33",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the principal argument of $(1 + i\\sqrt{3})^2$.",
+      "options": [],
+      "answer": "$\\dfrac{2\\pi}{3}$",
+      "answerText": "$\\dfrac{2\\pi}{3}$",
+      "solution": "$\\arg(1 + i\\sqrt{3}) = \\dfrac{\\pi}{3}$, so $\\arg\\big((1 + i\\sqrt{3})^2\\big) = 2\\cdot\\dfrac{\\pi}{3} = \\dfrac{2\\pi}{3}$."
+    },
+    {
+      "id": "ex-5-34",
+      "num": "5.34",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Where does $z$ lie if $\\left|\\dfrac{z - 5i}{z + 5i}\\right| = 1$?",
+      "options": [],
+      "answer": "Real axis ($x$-axis)",
+      "answerText": "Real axis ($x$-axis)",
+      "solution": "$|z - 5i| = |z + 5i|$ is the perpendicular bisector of $(0, 5)$ and $(0, -5)$, which is the real axis ($y = 0$)."
+    },
+    {
+      "id": "ex-5-35",
+      "num": "5.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "sinx + i cos 2x and cos x – i sin 2x are conjugate to each other for: 1 π",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x = n\\pi$"
+        },
+        {
+          "key": "b",
+          "text": "$x = \\left(n + \\dfrac{1}{2}\\right)\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$x = 0$"
+        },
+        {
+          "key": "d",
+          "text": "No value of $x$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "Requires $\\sin x = \\cos x \\implies \\tan x = 1$ and $\\cos 2x = \\sin 2x \\implies \\tan 2x = 1$. However $\\tan x = 1 \\implies \\cos 2x = 0$, contradicting $\\tan 2x = 1$. Hence no value of $x$. Option (d)."
+    },
+    {
+      "id": "ex-5-36",
+      "num": "5.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The real value of $\\alpha$ for which $\\dfrac{1 - i\\sin\\alpha}{1 + 2i\\sin\\alpha}$ is purely real is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(n+1)\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$(2n+1)\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$n\\pi$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Imaginary part is $\\dfrac{-3\\sin\\alpha}{1 + 4\\sin^2\\alpha} = 0 \\implies \\sin\\alpha = 0 \\implies \\alpha = n\\pi$. Option (c)."
+    },
+    {
+      "id": "ex-5-37",
+      "num": "5.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $z = x + iy$ lies in the third quadrant, then $\\dfrac{\\bar{z}}{z}$ also lies in the third quadrant if",
+      "options": [
+        {
+          "key": "a",
+          "text": "x > y > 0"
+        },
+        {
+          "key": "b",
+          "text": "x < y < 0"
+        },
+        {
+          "key": "c",
+          "text": "y < x < 0"
+        },
+        {
+          "key": "d",
+          "text": "y > x > 0"
+        }
+      ],
+      "answer": "c",
+      "answerText": "c",
+      "solution": "$\\dfrac{\\bar{z}}{z} = \\dfrac{(x^2 - y^2) - 2ixy}{x^2 + y^2}$. Since $x < 0, y < 0$, $-2xy < 0$. For third quadrant we also need $x^2 - y^2 < 0 \\implies |x| < |y| \\implies y < x < 0$ (wait: $x < 0, y < 0$ and $x^2 < y^2 \\implies -x < -y \\implies y < x < 0$; note NCERT key prints option (b) $x < y < 0$, while mathematically $x^2 - y^2 < 0$ with $x, y < 0$ gives $y < x < 0$, option (c))."
+    },
+    {
+      "id": "ex-5-38",
+      "num": "5.38",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $(z + 3)(\\bar{z} + 3)$ is equivalent to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$|z + 3|^2$"
+        },
+        {
+          "key": "b",
+          "text": "$|z - 3|$"
+        },
+        {
+          "key": "c",
+          "text": "$z^2 + 3$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$(z + 3)(\\bar{z} + 3) = (z + 3)\\overline{(z + 3)} = |z + 3|^2$. Option (a)."
+    },
+    {
+      "id": "ex-5-39",
+      "num": "5.39",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\left(\\dfrac{1 + i}{1 - i}\\right)^x = 1$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "x = 2n+1"
+        },
+        {
+          "key": "b",
+          "text": "x = 4n"
+        },
+        {
+          "key": "c",
+          "text": "x = 2n"
+        },
+        {
+          "key": "d",
+          "text": "x = 4n + 1, where n ∈N 3 – 4ix"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$i^x = 1 \\implies x = 4n,\\ n \\in \\mathbb{N}$. Option (b)."
+    },
+    {
+      "id": "ex-5-40",
+      "num": "5.40",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A real value of $x$ satisfies $\\dfrac{3 - 4ix}{3 + 4ix} = \\alpha - i\\beta$ ($\\alpha, \\beta \\in \\mathbb{R}$) if $\\alpha^2 + \\beta^2 =$",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "– 1"
+        },
+        {
+          "key": "c",
+          "text": "2"
+        },
+        {
+          "key": "d",
+          "text": "– 2"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "Taking modulus: $\\sqrt{\\alpha^2 + \\beta^2} = \\dfrac{|3 - 4ix|}{|3 + 4ix|} = 1 \\implies \\alpha^2 + \\beta^2 = 1$. Option (a)."
+    },
+    {
+      "id": "ex-5-41",
+      "num": "5.41",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is correct for any two complex numbers z1 and z2?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$|z_1 z_2| = |z_1|\\,|z_2|$"
+        },
+        {
+          "key": "b",
+          "text": "$\\arg(z_1 z_2) = \\arg(z_1)\\cdot\\arg(z_2)$"
+        },
+        {
+          "key": "c",
+          "text": "$|z_1 + z_2| = |z_1| + |z_2|$"
+        },
+        {
+          "key": "d",
+          "text": "$|z_1 + z_2| \\ge |z_1| - |z_2|$ (for all $z_1, z_2$)"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "For all complex numbers $z_1, z_2$, $|z_1 z_2| = |z_1|\\,|z_2|$ always holds. Option (a)."
+    },
+    {
+      "id": "ex-5-42",
+      "num": "5.42",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The point represented by $2 - i$ is rotated about the origin through an angle $\\dfrac{\\pi}{2}$ in the clockwise direction; the new position is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1 + 2i"
+        },
+        {
+          "key": "b",
+          "text": "–1 – 2i"
+        },
+        {
+          "key": "c",
+          "text": "2 + i"
+        },
+        {
+          "key": "d",
+          "text": "–1 + 2 i"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "Clockwise rotation by $\\dfrac{\\pi}{2}$ multiplies by $-i$: $(2 - i)(-i) = -2i + i^2 = -1 - 2i$. Option (b).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjAyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDbG9ja3dpc2Ugcm90YXRpb24gb2YgMiAtIGkgYnkgOTAgZGVncmVlcyB0byAtMSAtIDJpIj48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIwMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkNsb2Nrd2lzZSBSb3RhdGlvbiBvZiB6ID0gMiAtIGkgYnkgz4AvMjwvdGV4dD4KICAgIDxsaW5lIHgxPSI1MCIgeTE9IjEwNCIgeDI9IjMzMCIgeTI9IjEwNCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPGxpbmUgeDE9IjE5MCIgeTE9IjM0IiB4Mj0iMTkwIiB5Mj0iMTkyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iMTA0IiB4Mj0iMjc0IiB5Mj0iMTQwIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iMTA0IiB4Mj0iMTQ4IiB5Mj0iMTc2IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8Y2lyY2xlIGN4PSIyNzQiIGN5PSIxNDAiIHI9IjQiIGZpbGw9IiMwZjc2NmUiLz48dGV4dCB4PSIyODIiIHk9IjE0NCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+MiAtIGk8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIxNDgiIGN5PSIxNzYiIHI9IjQiIGZpbGw9IiM0MzM4Y2EiLz48dGV4dCB4PSIxNDAiIHk9IjE4MCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+LTEgLSAyaTwvdGV4dD4KICAgIDxwYXRoIGQ9Ik0gMjI1LjcsMTE5LjEyIEEgMzgsMzggMCAwLDEgMTcyLjM2LDEzNC42IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8dGV4dCB4PSIyMDYiIHk9IjE1MCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij45MMKwIENXICjDlyAtaSk8L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-5-43",
+      "num": "5.43",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let x, y ∈ R, then x + iy is a non real complex number if:",
+      "options": [
+        {
+          "key": "a",
+          "text": "x = 0"
+        },
+        {
+          "key": "b",
+          "text": "y = 0"
+        },
+        {
+          "key": "c",
+          "text": "x ≠ 0"
+        },
+        {
+          "key": "d",
+          "text": "y ≠ 0"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$x + iy$ is non-real iff its imaginary part is non-zero, i.e., $y \\ne 0$. Option (d)."
+    },
+    {
+      "id": "ex-5-44",
+      "num": "5.44",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $|a + ib| = |c + id|$ (or $a + ib = c + id$), then",
+      "options": [
+        {
+          "key": "a",
+          "text": "a2 + c2 = 0"
+        },
+        {
+          "key": "b",
+          "text": "b2 + c2 = 0"
+        },
+        {
+          "key": "c",
+          "text": "b2 + d2 = 0"
+        },
+        {
+          "key": "d",
+          "text": "a2 + b2 = c2 + d2 i+z"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$a = c, b = d \\implies a^2 + b^2 = c^2 + d^2$. Option (d)."
+    },
+    {
+      "id": "ex-5-45",
+      "num": "5.45",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The complex number $z$ satisfying $\\left|\\dfrac{i + z}{i - z}\\right| = 1$ lies on",
+      "options": [
+        {
+          "key": "a",
+          "text": "circle x2 + y2 = 1"
+        },
+        {
+          "key": "b",
+          "text": "the x-axis"
+        },
+        {
+          "key": "c",
+          "text": "the y-axis"
+        },
+        {
+          "key": "d",
+          "text": "the line x + y = 1."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$|z + i| = |z - i|$ is the perpendicular bisector of $(0, -1)$ and $(0, 1)$, which is the $x$-axis. Option (b)."
+    },
+    {
+      "id": "ex-5-46",
+      "num": "5.46",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If z is a complex number, then 2 2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$|z^2| > |z|^2$"
+        },
+        {
+          "key": "b",
+          "text": "$|z^2| = |z|^2$"
+        },
+        {
+          "key": "c",
+          "text": "$|z^2| < |z|^2$"
+        },
+        {
+          "key": "d",
+          "text": "$|z^2| \\ge |z|^2$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "By the multiplicative property of modulus, $|z^2| = |z \\cdot z| = |z|\\,|z| = |z|^2$. Option (b)."
+    },
+    {
+      "id": "ex-5-47",
+      "num": "5.47",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$|z_1 + z_2| = |z_1| + |z_2|$ is possible if",
+      "options": [
+        {
+          "key": "a",
+          "text": "z2 = z1"
+        },
+        {
+          "key": "b",
+          "text": "z2 = z"
+        },
+        {
+          "key": "c",
+          "text": "arg (z1) = arg (z2)"
+        },
+        {
+          "key": "d",
+          "text": "z1 = z2 + θ"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Equality in the triangle inequality holds iff $z_1$ and $z_2$ lie on the same ray from the origin, i.e., $\\arg(z_1) = \\arg(z_2)$. Option (c)."
+    },
+    {
+      "id": "ex-5-48",
+      "num": "5.48",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The real value of $\\theta$ for which $\\dfrac{1 + i\\cos\\theta}{1 - 2i\\cos\\theta}$ is a real number is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$n\\pi + \\dfrac{\\pi}{4}$"
+        },
+        {
+          "key": "b",
+          "text": "$n\\pi + (-1)^n\\dfrac{\\pi}{4}$"
+        },
+        {
+          "key": "c",
+          "text": "$2n\\pi \\pm \\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Imaginary part is $\\dfrac{3\\cos\\theta}{1 + 4\\cos^2\\theta} = 0 \\implies \\cos\\theta = 0 \\implies \\theta = 2n\\pi \\pm \\dfrac{\\pi}{2}$. Option (c)."
+    },
+    {
+      "id": "ex-5-49",
+      "num": "5.49",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of arg (x) when x < 0 is:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\pi$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "A negative real number $x < 0$ lies on the negative real axis, so its principal argument is $\\pi$. Option (c)."
+    },
+    {
+      "id": "ex-5-50",
+      "num": "5.50",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(z) = \\dfrac{7 - z}{1 - z^2}$, where $z = 1 + 2i$, then $|f(z)|$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{|z|}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$|z|$"
+        },
+        {
+          "key": "c",
+          "text": "$2|z|$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$z^2 = -3 + 4i$, so $1 - z^2 = 4 - 4i$ and $7 - z = 6 - 2i$. Thus $|f(z)| = \\dfrac{\\sqrt{40}}{\\sqrt{32}} = \\dfrac{\\sqrt{5}}{2} = \\dfrac{|z|}{2}$. Option (a)."
+    }
+  ]
+}

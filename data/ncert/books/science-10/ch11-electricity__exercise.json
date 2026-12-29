@@ -1,0 +1,385 @@
+{
+  "bookId": "science-10",
+  "chapterId": "ch11-electricity",
+  "chapterTitle": "Electricity",
+  "section": "exercise",
+  "count": 25,
+  "questions": [
+    {
+      "id": "ex-11-1",
+      "num": "Intext 1.1",
+      "tag": "Intext Set 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Draw a schematic diagram of a circuit consisting of a battery of three cells of 2 V each, a 5 Ω resistor, an 8 Ω resistor, and a 12 Ω resistor, and a plug key, all connected in series.",
+      "options": [],
+      "answer": "A single closed series loop containing a $6\\text{ V}$ battery (three $2\\text{ V}$ cells in series), $5\\,\\Omega$, $8\\,\\Omega$, and $12\\,\\Omega$ resistors, and a plug key.",
+      "answerText": "A single closed series loop containing a $6\\text{ V}$ battery (three $2\\text{ V}$ cells in series), $5\\,\\Omega$, $8\\,\\Omega$, and $12\\,\\Omega$ resistors, and a plug key.",
+      "solution": "Connect three $2\\text{ V}$ cells end-to-end (total $6\\text{ V}$), followed in series by the $5\\,\\Omega$, $8\\,\\Omega$, and $12\\,\\Omega$ resistors and a plug key, closing the loop back to the battery."
+    },
+    {
+      "id": "ex-11-2",
+      "num": "Intext 1.2",
+      "tag": "Intext Set 1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Redraw the circuit of Question 1, putting in an ammeter to measure the current through the resistors and a voltmeter to measure the potential difference across the 12 Ω resistor. What would be the readings in the ammeter and the voltmeter??\n11.6.2 Resistors in Parallel Now, let us consider the arrangement of three resistors joined in parallel with a combination of cells (or a battery), as shown in Fig.11.7.",
+      "options": [],
+      "answer": "Ammeter reading $= 0.24\\text{ A}$; voltmeter reading across $12\\,\\Omega$ resistor $= 2.88\\text{ V}$.",
+      "answerText": "Ammeter reading $= 0.24\\text{ A}$; voltmeter reading across $12\\,\\Omega$ resistor $= 2.88\\text{ V}$.",
+      "solution": "Place the ammeter in series and the voltmeter in parallel across the $12\\,\\Omega$ resistor.\nTotal resistance $R = 5 + 8 + 12 = 25\\,\\Omega$; battery voltage $V = 3 \\times 2 = 6\\text{ V}$.\n$$I = \\frac{6}{25} = 0.24\\text{ A}$$\n$$V_{12} = I \\times 12 = 0.24 \\times 12 = 2.88\\text{ V}$$"
+    },
+    {
+      "id": "ex-11-3",
+      "num": "Intext 2.1",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Judge the equivalent resistance when the following are connected in parallel:\n(a) $1\\,\\Omega$ and $10^6\\,\\Omega$\n(b) $1\\,\\Omega$, $10^3\\,\\Omega$, and $10^6\\,\\Omega$",
+      "options": [],
+      "answer": "(a) Approximately $1\\,\\Omega$ (slightly less than $1\\,\\Omega$)\n(b) Approximately $1\\,\\Omega$ (slightly less than $1\\,\\Omega$)",
+      "answerText": "(a) Approximately $1\\,\\Omega$ (slightly less than $1\\,\\Omega$)\n(b) Approximately $1\\,\\Omega$ (slightly less than $1\\,\\Omega$)",
+      "solution": "In parallel, equivalent resistance is always smaller than the smallest individual resistance.\n**(a)** $\\dfrac{1}{R_p} = 1 + 10^{-6} \\implies R_p \\approx 1\\,\\Omega$ (just under $1\\,\\Omega$).\n**(b)** $\\dfrac{1}{R_p} = 1 + 10^{-3} + 10^{-6} \\implies R_p \\approx 0.999\\,\\Omega \\approx 1\\,\\Omega$."
+    },
+    {
+      "id": "ex-11-4",
+      "num": "Intext 2.2",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An electric lamp of 100 Ω, a toaster of resistance 50 Ω, and a water filter of resistance 500 Ω are connected in parallel to a 220 V source. What is the resistance of an electric iron connected to the same source that takes as much current as all three appliances, and what is the current through it?",
+      "options": [],
+      "answer": "Resistance of electric iron $= 31.25\\,\\Omega$; current $= 7.04\\text{ A}$.",
+      "answerText": "Resistance of electric iron $= 31.25\\,\\Omega$; current $= 7.04\\text{ A}$.",
+      "solution": "Equivalent resistance of the three parallel appliances:\n$$\\frac{1}{R_p} = \\frac{1}{100} + \\frac{1}{50} + \\frac{1}{500} = \\frac{5 + 10 + 1}{500} = \\frac{16}{500} \\implies R_p = \\frac{500}{16} = 31.25\\,\\Omega$$\nCurrent drawn:\n$$I = \\frac{220}{31.25} = 7.04\\text{ A}$$"
+    },
+    {
+      "id": "ex-11-5",
+      "num": "Intext 2.3",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What are the advantages of connecting electrical devices in parallel with the battery instead of connecting them in series?",
+      "options": [],
+      "answer": "1. Each appliance gets the full supply voltage ($220\\text{ V}$).\n2. Each appliance has its own switch and works independently (if one fails, others keep working).\n3. Total circuit resistance decreases, allowing each device to draw its required current.",
+      "answerText": "1. Each appliance gets the full supply voltage ($220\\text{ V}$).\n2. Each appliance has its own switch and works independently (if one fails, others keep working).\n3. Total circuit resistance decreases, allowing each device to draw its required current.",
+      "solution": "- **Independent operation:** Failure or switching off of one appliance does not affect others.\n- **Full voltage:** Every device receives the same rated potential difference.\n- **Proper current:** Lower overall resistance lets high-power and low-power appliances each draw their required current."
+    },
+    {
+      "id": "ex-11-6",
+      "num": "Intext 2.4",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "How can three resistors of resistances 2 Ω, 3 Ω, and 6 Ω be connected to give a total resistance of (a) 4 Ω, (b) 1 Ω?",
+      "options": [],
+      "answer": "(a) Connect $3\\,\\Omega$ and $6\\,\\Omega$ in parallel, then connect that combination in series with $2\\,\\Omega$.\n(b) Connect all three ($2\\,\\Omega, 3\\,\\Omega, 6\\,\\Omega$) in parallel.",
+      "answerText": "(a) Connect $3\\,\\Omega$ and $6\\,\\Omega$ in parallel, then connect that combination in series with $2\\,\\Omega$.\n(b) Connect all three ($2\\,\\Omega, 3\\,\\Omega, 6\\,\\Omega$) in parallel.",
+      "solution": "**(a)** $3\\,\\Omega \\parallel 6\\,\\Omega$ gives $\\dfrac{3 \\times 6}{3 + 6} = 2\\,\\Omega$.\nIn series with $2\\,\\Omega$: $2 + 2 = 4\\,\\Omega$.\n\n**(b)** All three in parallel:\n$$\\frac{1}{R_p} = \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = \\frac{3 + 2 + 1}{6} = 1 \\implies R_p = 1\\,\\Omega$$"
+    },
+    {
+      "id": "ex-11-7",
+      "num": "Intext 2.5",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What is (a) the highest, (b) the lowest total resistance that can be secured by combinations of four coils of resistance 4 Ω, 8 Ω, 12 Ω, 24 Ω??",
+      "options": [],
+      "answer": "(a) Highest $= 48\\,\\Omega$ (all in series)\n(b) Lowest $= 2\\,\\Omega$ (all in parallel)",
+      "answerText": "(a) Highest $= 48\\,\\Omega$ (all in series)\n(b) Lowest $= 2\\,\\Omega$ (all in parallel)",
+      "solution": "**(a) Highest (series):** $R_s = 4 + 8 + 12 + 24 = 48\\,\\Omega$.\n\n**(b) Lowest (parallel):**\n$$\\frac{1}{R_p} = \\frac{1}{4} + \\frac{1}{8} + \\frac{1}{12} + \\frac{1}{24} = \\frac{6 + 3 + 2 + 1}{24} = \\frac{12}{24} = \\frac{1}{2} \\implies R_p = 2\\,\\Omega$$"
+    },
+    {
+      "id": "ex-11-8",
+      "num": "Intext 3.1",
+      "tag": "Intext Set 3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why does the cord of an electric heater not glow while the heating element does?",
+      "options": [],
+      "answer": "Because the heating element (alloy like nichrome) has very high resistance so $H = I^2 R t$ is huge, whereas the copper cord has very low resistance and produces negligible heat.",
+      "answerText": "Because the heating element (alloy like nichrome) has very high resistance so $H = I^2 R t$ is huge, whereas the copper cord has very low resistance and produces negligible heat.",
+      "solution": "Both carry the same current $I$. By Joule's law ($H = I^2 R t$), heat generated is proportional to resistance $R$. The nichrome heating element has high resistance and glows red-hot; the thick copper cord has very low resistance and stays cool."
+    },
+    {
+      "id": "ex-11-9",
+      "num": "Intext 3.2",
+      "tag": "Intext Set 3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Compute the heat generated while transferring 96000 coulomb of charge in one hour through a potential difference of 50 V.",
+      "options": [],
+      "answer": "$4.8 \\times 10^6\\text{ J}$ (or $4800\\text{ kJ}$)",
+      "answerText": "$4.8 \\times 10^6\\text{ J}$ (or $4800\\text{ kJ}$)",
+      "solution": "$$H = V Q = 50 \\times 96000 = 4800000\\text{ J} = 4.8 \\times 10^6\\text{ J}$$"
+    },
+    {
+      "id": "ex-11-10",
+      "num": "Intext 3.3",
+      "tag": "Intext Set 3",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An electric iron of resistance $20\\,\\Omega$ takes a current of $5\\text{ A}$. Calculate the heat developed in $30\\text{ s}$.",
+      "options": [],
+      "answer": "$1.5 \\times 10^4\\text{ J}$ (or $15\\text{ kJ}$)",
+      "answerText": "$1.5 \\times 10^4\\text{ J}$ (or $15\\text{ kJ}$)",
+      "solution": "$$H = I^2 R t = 5^2 \\times 20 \\times 30 = 25 \\times 600 = 15000\\text{ J} = 1.5 \\times 10^4\\text{ J}$$"
+    },
+    {
+      "id": "ex-11-11",
+      "num": "Intext 4.1",
+      "tag": "Intext Set 4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What determines the rate at which energy is delivered by a current?",
+      "options": [],
+      "answer": "**Electric power** ($P = VI = I^2 R = \\dfrac{V^2}{R}$).",
+      "answerText": "**Electric power** ($P = VI = I^2 R = \\dfrac{V^2}{R}$).",
+      "solution": "The rate at which electrical energy is delivered or consumed by an electric current is **electric power** ($P = E/t = VI$)."
+    },
+    {
+      "id": "ex-11-12",
+      "num": "Intext 4.2",
+      "tag": "Intext Set 4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An electric motor takes $5\\text{ A}$ from a $220\\text{ V}$ line. Determine the power of the motor and the energy consumed in $2\\text{ h}$.",
+      "options": [],
+      "answer": "Power $= 1100\\text{ W}$ ($1.1\\text{ kW}$); Energy $= 2.2\\text{ kWh}$ (or $7.92 \\times 10^6\\text{ J}$).",
+      "answerText": "Power $= 1100\\text{ W}$ ($1.1\\text{ kW}$); Energy $= 2.2\\text{ kWh}$ (or $7.92 \\times 10^6\\text{ J}$).",
+      "solution": "$$P = VI = 220 \\times 5 = 1100\\text{ W} = 1.1\\text{ kW}$$\n$$E = P \\times t = 1100 \\times (2 \\times 3600) = 7.92 \\times 10^6\\text{ J} = 2.2\\text{ kWh}$$"
+    },
+    {
+      "id": "ex-11-13",
+      "num": "11.1",
+      "tag": "NCERT Exercise",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "A piece of wire of resistance R is cut into five equal parts. These parts are then connected in parallel. If the equivalent resistance of this combination is R′, then the ratio R/R′ is –",
+      "options": [
+        {
+          "key": "A",
+          "text": "1/25"
+        },
+        {
+          "key": "B",
+          "text": "1/5"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "(D) $25$",
+      "solution": "Each of the $5$ equal parts has resistance $R/5$. Connected in parallel:\n$$\\frac{1}{R'} = 5 \\times \\frac{5}{R} = \\frac{25}{R} \\implies \\frac{R}{R'} = 25$$"
+    },
+    {
+      "id": "ex-11-14",
+      "num": "11.2",
+      "tag": "NCERT Exercise",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Which of the following terms does not represent electrical power in a circuit?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$I^2 R$"
+        },
+        {
+          "key": "B",
+          "text": "$I R^2$"
+        },
+        {
+          "key": "C",
+          "text": "$VI$"
+        },
+        {
+          "key": "D",
+          "text": "$V^2 / R$"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "(B) $IR^2$",
+      "solution": "Electrical power is $P = VI = I^2 R = \\dfrac{V^2}{R}$. Thus $IR^2$ does not represent power."
+    },
+    {
+      "id": "ex-11-15",
+      "num": "11.3",
+      "tag": "NCERT Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, the power consumed will be –",
+      "options": [
+        {
+          "key": "A",
+          "text": "100 W"
+        },
+        {
+          "key": "B",
+          "text": "75 W"
+        },
+        {
+          "key": "C",
+          "text": "50 W"
+        },
+        {
+          "key": "D",
+          "text": "25 W"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "(D) $25\\text{ W}$",
+      "solution": "Resistance of bulb: $R = \\dfrac{V^2}{P} = \\dfrac{220^2}{100} = 484\\,\\Omega$.\nAt $110\\text{ V}$:\n$$P' = \\frac{110^2}{484} = \\frac{12100}{484} = 25\\text{ W}$$"
+    },
+    {
+      "id": "ex-11-16",
+      "num": "11.4",
+      "tag": "NCERT Exercise",
+      "type": "single",
+      "difficulty": "Hard",
+      "question": "Two conducting wires of the same material and of equal lengths and equal diameters are first connected in series and then parallel in a circuit across the same potential difference. The ratio of heat produced in series and parallel combinations would be –",
+      "options": [
+        {
+          "key": "A",
+          "text": "1:2"
+        },
+        {
+          "key": "B",
+          "text": "2:1"
+        },
+        {
+          "key": "C",
+          "text": "1:4"
+        },
+        {
+          "key": "D",
+          "text": "4:1"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "(C) $1 : 4$",
+      "solution": "Let each wire have resistance $R$. Series: $R_s = 2R$; Parallel: $R_p = R/2$.\nAcross the same voltage $V$, $H = \\dfrac{V^2}{R_{\\text{eq}}} t$:\n$$\\frac{H_s}{H_p} = \\frac{R_p}{R_s} = \\frac{R/2}{2R} = \\frac{1}{4} \\implies 1 : 4$$"
+    },
+    {
+      "id": "ex-11-17",
+      "num": "11.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "How is a voltmeter connected in the circuit to measure the potential difference between two points?",
+      "options": [],
+      "answer": "A voltmeter is always connected **in parallel** across the two points between which the potential difference is to be measured.",
+      "answerText": "A voltmeter is always connected **in parallel** across the two points between which the potential difference is to be measured.",
+      "solution": "A voltmeter has very high resistance so that when connected **in parallel**, it draws negligible current while measuring the exact potential difference across the two points."
+    },
+    {
+      "id": "ex-11-18",
+      "num": "11.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A copper wire has diameter 0.5 mm and resistivity of 1.6 × 10–8 Ω m. What will be the length of this wire to make its resistance 10 Ω? How much does the resistance change if the diameter is doubled?",
+      "options": [],
+      "answer": "Length $= 122.7\\text{ m}$; if diameter is doubled, resistance becomes **one-fourth** ($2.5\\,\\Omega$).",
+      "answerText": "Length $= 122.7\\text{ m}$; if diameter is doubled, resistance becomes **one-fourth** ($2.5\\,\\Omega$).",
+      "solution": "Radius $r = 0.25\\text{ mm} = 2.5 \\times 10^{-4}\\text{ m}$; $A = \\pi r^2 = 3.14 \\times 6.25 \\times 10^{-8} = 1.9625 \\times 10^{-7}\\text{ m}^2$.\n$$l = \\frac{RA}{\\rho} = \\frac{10 \\times 1.9625 \\times 10^{-7}}{1.6 \\times 10^{-8}} \\approx 122.7\\text{ m}$$\nSince $R \\propto \\dfrac{1}{d^2}$, doubling diameter makes $R$ **one-fourth** ($\\dfrac{10}{4} = 2.5\\,\\Omega$)."
+    },
+    {
+      "id": "ex-11-19",
+      "num": "11.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The values of current I flowing in a given resistor for the corresponding values of potential difference V across the resistor are given below – I (amperes)\n0.5\n1.0\n2.0\n3.0\n4.0 V (volts)\n1.6\n3.4\n6.7",
+      "options": [],
+      "answer": "$R \\approx 3.33\\,\\Omega$",
+      "answerText": "$R \\approx 3.33\\,\\Omega$",
+      "solution": "The $V$–$I$ graph is a straight line through the origin (Ohm's law).\nUsing the slope $R = \\dfrac{\\Delta V}{\\Delta I}$ (e.g., from $(0.5, 1.6)$ to $(4.0, 13.2)$):\n$$R = \\frac{13.2 - 1.6}{4.0 - 0.5} = \\frac{11.6}{3.5} \\approx 3.31\\,\\Omega \\quad (\\text{average } \\approx 3.33\\,\\Omega)$$"
+    },
+    {
+      "id": "ex-11-20",
+      "num": "11.13",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Plot a graph between V and I and calculate the resistance of that resistor.\n8. When a 12 V battery is connected across an unknown resistor, there is a current of 2.5 mA in the circuit. Find the value of the resistance of the resistor.\n9. A battery of 9 V is connected in series with resistors of 0.2 Ω, 0.3 Ω, 0.4 Ω, 0.5 Ω and 12 Ω, respectively. How much current would flow through the 12 Ω resistor?\n10. How many 176 Ω resistors (in parallel) are required to carry 5 A on a 220 V line?\n11. Show how you would connect three resistors, each of resistance 6 Ω, so that the combination has a resistance of (i) 9 Ω, (ii) 4 Ω.\n12. Several electric bulbs designed to be used on a 220 V electric supply line, are rated 10 W. How many lamps can be connected in parallel with each other across the two wires of 220 V line if the maximum allowable current is 5 A?\n13. A hot plate of an electric oven connected to a 220 V line has two resistance coils A and B, each of 24 Ω resistance, which may be used separately, in series, or in parallel. What are the currents in the three cases?",
+      "options": [],
+      "answer": "Q8: $4.8\\text{ k}\\Omega$ ($4800\\,\\Omega$); Q9: $0.67\\text{ A}$; Q10: $4$ resistors; Q11: (i) two in parallel + one in series $= 9\\,\\Omega$, (ii) two in series + one in parallel $= 4\\,\\Omega$; Q12: $110$ bulbs; Q13: separately $9.17\\text{ A}$, series $4.58\\text{ A}$, parallel $18.33\\text{ A}$.",
+      "answerText": "Q8: $4.8\\text{ k}\\Omega$ ($4800\\,\\Omega$); Q9: $0.67\\text{ A}$; Q10: $4$ resistors; Q11: (i) two in parallel + one in series $= 9\\,\\Omega$, (ii) two in series + one in parallel $= 4\\,\\Omega$; Q12: $110$ bulbs; Q13: separately $9.17\\text{ A}$, series $4.58\\text{ A}$, parallel $18.33\\text{ A}$.",
+      "solution": "- **Q8:** $R = \\dfrac{V}{I} = \\dfrac{12}{2.5 \\times 10^{-3}} = 4800\\,\\Omega = 4.8\\text{ k}\\Omega$.\n- **Q9:** $R_s = 0.2 + 0.3 + 0.4 + 0.5 + 12 = 13.4\\,\\Omega \\implies I = \\dfrac{9}{13.4} = 0.67\\text{ A}$ (same in all series resistors).\n- **Q10:** Required $R_{\\text{eq}} = \\dfrac{220}{5} = 44\\,\\Omega$; number of $176\\,\\Omega$ resistors in parallel $= \\dfrac{176}{44} = 4$.\n- **Q11:** (i) $(6 \\parallel 6) + 6 = 3 + 6 = 9\\,\\Omega$; (ii) $(6 + 6) \\parallel 6 = \\dfrac{12 \\times 6}{18} = 4\\,\\Omega$.\n- **Q12:** Resistance of $1$ bulb $= \\dfrac{220^2}{10} = 4840\\,\\Omega$; min $R_{\\text{eq}} = \\dfrac{220}{5} = 44\\,\\Omega$; bulbs $= \\dfrac{4840}{44} = 110$.\n- **Q13:** Separate: $I = \\dfrac{220}{24} = 9.17\\text{ A}$; Series ($48\\,\\Omega$): $4.58\\text{ A}$; Parallel ($12\\,\\Omega$): $18.33\\text{ A}$."
+    },
+    {
+      "id": "ex-11-21",
+      "num": "11.14",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Compare the power used in the 2 Ω resistor in each of the following circuits:\n(i) a 6 V battery in series with 1 Ω and 2 Ω resistors, and (ii) a 4 V battery in parallel with 12 Ω and 2 Ω resistors. Electricity",
+      "options": [],
+      "answer": "Both circuits use the same power of $8\\text{ W}$ in the $2\\,\\Omega$ resistor.",
+      "answerText": "Both circuits use the same power of $8\\text{ W}$ in the $2\\,\\Omega$ resistor.",
+      "solution": "**(i) Series ($1\\,\\Omega + 2\\,\\Omega = 3\\,\\Omega$, $V = 6\\text{ V}$):**\n$$I = \\frac{6}{3} = 2\\text{ A} \\implies P_1 = I^2 R = 2^2 \\times 2 = 8\\text{ W}$$\n\n**(ii) Parallel ($12\\,\\Omega \\parallel 2\\,\\Omega$, $V = 4\\text{ V}$):**\n$$P_2 = \\frac{V^2}{R} = \\frac{4^2}{2} = 8\\text{ W}$$\nThus, $P_1 = P_2 = 8\\text{ W}$."
+    },
+    {
+      "id": "ex-11-22",
+      "num": "11.15",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two lamps, one rated 100 W at 220 V, and the other 60 W at 220 V, are connected in parallel to electric mains supply. What current is drawn from the line if the supply voltage is 220 V?",
+      "options": [],
+      "answer": "$0.73\\text{ A}$ (exact $\\dfrac{8}{11}\\text{ A}$)",
+      "answerText": "$0.73\\text{ A}$ (exact $\\dfrac{8}{11}\\text{ A}$)",
+      "solution": "Total power in parallel: $P = 100 + 60 = 160\\text{ W}$.\n$$I = \\frac{P}{V} = \\frac{160}{220} = \\frac{8}{11} \\approx 0.73\\text{ A}$$"
+    },
+    {
+      "id": "ex-11-23",
+      "num": "11.16",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Which uses more energy, a 250 W TV set in 1 hr, or a 1200 W toaster in 10 minutes?",
+      "options": [],
+      "answer": "The **$250\\text{ W}$ TV set in $1\\text{ h}$** uses more energy ($0.25\\text{ kWh}$ vs $0.20\\text{ kWh}$).",
+      "answerText": "The **$250\\text{ W}$ TV set in $1\\text{ h}$** uses more energy ($0.25\\text{ kWh}$ vs $0.20\\text{ kWh}$).",
+      "solution": "- TV: $E_1 = 250\\text{ W} \\times 1\\text{ h} = 250\\text{ Wh} = 0.25\\text{ kWh}$.\n- Toaster: $E_2 = 1200\\text{ W} \\times \\dfrac{10}{60}\\text{ h} = 200\\text{ Wh} = 0.20\\text{ kWh}$.\nHence, the TV uses more energy."
+    },
+    {
+      "id": "ex-11-24",
+      "num": "11.17",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An electric heater of resistance $8\\,\\Omega$ draws $15\\text{ A}$ from the service mains for $2$ hours. Calculate the rate at which heat is developed in the heater.",
+      "options": [],
+      "answer": "$1800\\text{ W}$ (or $1800\\text{ J/s}$)",
+      "answerText": "$1800\\text{ W}$ (or $1800\\text{ J/s}$)",
+      "solution": "Rate of heat developed is power $P$:\n$$P = I^2 R = 15^2 \\times 8 = 225 \\times 8 = 1800\\text{ J/s} = 1800\\text{ W}$$"
+    },
+    {
+      "id": "ex-11-25",
+      "num": "11.18",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Explain the following.\n(a) Why is the tungsten used almost exclusively for filament of electric lamps?\n(b) Why are the conductors of electric heating devices, such as bread-toasters and electric irons, made of an alloy rather than a pure metal?\n(c) Why is the series arrangement not used for domestic circuits?\n(d) How does the resistance of a wire vary with its area of cross-section?\n(e) Why are copper and aluminium wires usually employed for electricity transmission?",
+      "options": [],
+      "answer": "(a) Very high melting point ($3380^\\circ\\text{C}$) and high resistivity so it glows white-hot without melting.\n(b) Alloys have higher resistivity than pure metals and do not oxidise (burn) easily at high temperatures.\n(c) In series, if one appliance fails all stop working, and voltage divides so none gets rated $220\\text{ V}$.\n(d) Resistance is inversely proportional to cross-sectional area ($R \\propto 1/A$).\n(e) Very low resistivity (high conductivity), ductility, and relatively low cost.",
+      "answerText": "(a) Very high melting point ($3380^\\circ\\text{C}$) and high resistivity so it glows white-hot without melting.\n(b) Alloys have higher resistivity than pure metals and do not oxidise (burn) easily at high temperatures.\n(c) In series, if one appliance fails all stop working, and voltage divides so none gets rated $220\\text{ V}$.\n(d) Resistance is inversely proportional to cross-sectional area ($R \\propto 1/A$).\n(e) Very low resistivity (high conductivity), ductility, and relatively low cost.",
+      "solution": "**(a)** Tungsten has an extremely high melting point ($3380^\\circ\\text{C}$), allowing it to stay solid while emitting light at very high temperature.\n**(b)** Alloys (like nichrome) have much higher resistivity than constituent metals and resist oxidation at red-hot temperatures.\n**(c)** Series circuits lack independent switches, divide voltage across devices, and break completely if one device fails.\n**(d)** Since $R = \\rho\\dfrac{l}{A}$, thicker wire (larger $A$) has lower resistance and thinner wire has higher resistance.\n**(e)** Copper and aluminium have very low electrical resistivity, minimising $I^2 R$ heat loss during transmission."
+    }
+  ]
+}

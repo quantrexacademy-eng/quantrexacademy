@@ -1,0 +1,665 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch4-determinants",
+  "chapterTitle": "Determinants",
+  "section": "exercise",
+  "count": 45,
+  "questions": [
+    {
+      "id": "tb-4-1-2",
+      "num": "4.1.2",
+      "tag": "Exercise 4.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate the determinants: (i) $\\begin{vmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{vmatrix}$ (ii) $\\begin{vmatrix} x^2 - x + 1 & x - 1 \\\\ x + 1 & x + 1 \\end{vmatrix}$.",
+      "options": [],
+      "answer": "(i) $1$, (ii) $x^3 - x^2 + 2$",
+      "answerText": "(i) $1$, (ii) $x^3 - x^2 + 2$",
+      "solution": "**(i)** $\\cos\\theta\\cdot\\cos\\theta - (-\\sin\\theta)\\sin\\theta = \\cos^2\\theta + \\sin^2\\theta = 1$.\n\n**(ii)** $(x^2 - x + 1)(x + 1) - (x - 1)(x + 1) = (x^3 + 1) - (x^2 - 1) = x^3 - x^2 + 2$."
+    },
+    {
+      "id": "tb-4-1-3",
+      "num": "4.1.3",
+      "tag": "Exercise 4.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 4 & 2 \\end{bmatrix}$, then show that $|2A| = 4|A|$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$|A| = 1(2) - 2(4) = 2 - 8 = -6$, so $4|A| = -24$.\nNow $2A = \\begin{bmatrix} 2 & 4 \\\\ 8 & 4 \\end{bmatrix}$, so $|2A| = 2(4) - 4(8) = 8 - 32 = -24 = 4|A|$."
+    },
+    {
+      "id": "tb-4-1-4",
+      "num": "4.1.4",
+      "tag": "Exercise 4.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 4 \\end{bmatrix}$, then show that $|3A| = 27|A|$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Expanding along $C_1$: $|A| = 1(4 - 0) = 4$, so $27|A| = 108$.\nNow $3A = \\begin{bmatrix} 3 & 0 & 3 \\\\ 0 & 3 & 6 \\\\ 0 & 0 & 12 \\end{bmatrix}$, so $|3A| = 3(36 - 0) = 108 = 27|A|$."
+    },
+    {
+      "id": "tb-4-1-5",
+      "num": "4.1.5",
+      "tag": "Exercise 4.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Evaluate the determinants: (i) $\\begin{vmatrix} 3 & -1 & -2 \\\\ 0 & 0 & -1 \\\\ 3 & -5 & 0 \\end{vmatrix}$ (ii) $\\begin{vmatrix} 3 & -4 & 5 \\\\ 1 & 1 & -2 \\\\ 2 & 3 & 1 \\end{vmatrix}$ (iii) $\\begin{vmatrix} 0 & 1 & 2 \\\\ -1 & 0 & -3 \\\\ -2 & 3 & 0 \\end{vmatrix}$ (iv) $\\begin{vmatrix} 2 & -1 & -2 \\\\ 0 & 2 & -1 \\\\ 3 & -5 & 0 \\end{vmatrix}$.",
+      "options": [],
+      "answer": "(i) $-12$, (ii) $46$, (iii) $0$, (iv) $5$",
+      "answerText": "(i) $-12$, (ii) $46$, (iii) $0$, (iv) $5$",
+      "solution": "**(i)** Expanding along $R_2$: $-(-1)\\begin{vmatrix} 3 & -1 \\\\ 3 & -5 \\end{vmatrix} = 1(-15 + 3) = -12$.\n\n**(ii)** Expanding along $R_1$: $3(1 + 6) - (-4)(1 + 4) + 5(3 - 2) = 21 + 20 + 5 = 46$.\n\n**(iii)** Expanding along $R_1$: $0 - 1(0 - 6) + 2(-3 - 0) = 6 - 6 = 0$ (also a $3 \\times 3$ skew-symmetric determinant is always $0$).\n\n**(iv)** Expanding along $C_1$: $2(0 - 5) + 3(1 + 4) = -10 + 15 = 5$."
+    },
+    {
+      "id": "tb-4-1-6",
+      "num": "4.1.6",
+      "tag": "Exercise 4.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 1 & 1 & -2 \\\\ 2 & 1 & -3 \\\\ 5 & 4 & -9 \\end{bmatrix}$, find $|A|$.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "Expanding along $R_1$:\n$$|A| = 1(-9 + 12) - 1(-18 + 15) + (-2)(8 - 5) = 3 + 3 - 6 = 0$$"
+    },
+    {
+      "id": "tb-4-1-7",
+      "num": "4.1.7",
+      "tag": "Exercise 4.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find values of $x$, if: (i) $\\begin{vmatrix} 2 & 4 \\\\ 5 & 1 \\end{vmatrix} = \\begin{vmatrix} 2x & 4 \\\\ 6 & x \\end{vmatrix}$ (ii) $\\begin{vmatrix} 2 & 3 \\\\ 4 & 5 \\end{vmatrix} = \\begin{vmatrix} x & 3 \\\\ 2x & 5 \\end{vmatrix}$.",
+      "options": [],
+      "answer": "(i) $x = \\pm\\sqrt{3}$, (ii) $x = 2$",
+      "answerText": "(i) $x = \\pm\\sqrt{3}$, (ii) $x = 2$",
+      "solution": "**(i)** $2 - 20 = 2x^2 - 24 \\implies 2x^2 = 6 \\implies x^2 = 3 \\implies x = \\pm\\sqrt{3}$.\n\n**(ii)** $10 - 12 = 5x - 6x \\implies -2 = -x \\implies x = 2$."
+    },
+    {
+      "id": "tb-4-1-8",
+      "num": "4.1.8",
+      "tag": "Exercise 4.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\begin{vmatrix} x & 2 \\\\ 18 & x \\end{vmatrix} = \\begin{vmatrix} 6 & 2 \\\\ 18 & 6 \\end{vmatrix}$, then $x$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$6$"
+        },
+        {
+          "key": "b",
+          "text": "$\\pm 6$"
+        },
+        {
+          "key": "c",
+          "text": "$-6$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\pm 6$",
+      "solution": "**Correct Answer:** (B) $\\pm 6$\n\n$$x^2 - 36 = 36 - 36 = 0 \\implies x^2 = 36 \\implies x = \\pm 6$$"
+    },
+    {
+      "id": "tb-4-2-1",
+      "num": "4.2.1",
+      "tag": "Exercise 4.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find area of the triangle with vertices: (i) $(1, 0), (6, 0), (4, 3)$ (ii) $(2, 7), (1, 1), (10, 8)$ (iii) $(-2, -3), (3, 2), (-1, -8)$.",
+      "options": [],
+      "answer": "(i) $\\dfrac{15}{2}$ sq. units, (ii) $\\dfrac{47}{2}$ sq. units, (iii) $15$ sq. units",
+      "answerText": "(i) $\\dfrac{15}{2}$ sq. units, (ii) $\\dfrac{47}{2}$ sq. units, (iii) $15$ sq. units",
+      "solution": "Using $\\Delta = \\dfrac{1}{2}\\left|\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}\\right|$:\n\n**(i)** $\\Delta = \\dfrac{1}{2}\\left|\\begin{vmatrix} 1 & 0 & 1 \\\\ 6 & 0 & 1 \\\\ 4 & 3 & 1 \\end{vmatrix}\\right| = \\dfrac{1}{2}|-3(1 - 6)| = \\dfrac{15}{2}$ sq. units.\n\n**(ii)** $\\Delta = \\dfrac{1}{2}\\left|\\begin{vmatrix} 2 & 7 & 1 \\\\ 1 & 1 & 1 \\\\ 10 & 8 & 1 \\end{vmatrix}\\right| = \\dfrac{1}{2}|2(1-8) - 7(1-10) + 1(8-10)| = \\dfrac{1}{2}|-14 + 63 - 2| = \\dfrac{47}{2}$ sq. units.\n\n**(iii)** $\\Delta = \\dfrac{1}{2}\\left|\\begin{vmatrix} -2 & -3 & 1 \\\\ 3 & 2 & 1 \\\\ -1 & -8 & 1 \\end{vmatrix}\\right| = \\dfrac{1}{2}|-2(10) + 3(4) + 1(-22)| = \\dfrac{1}{2}|-30| = 15$ sq. units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTg1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyNSIgeTE9IjE1MCIgeDI9IjI4MCIgeTI9IjE1MCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjQ1IiB5MT0iMTcwIiB4Mj0iNDUiIHkyPSIxOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI4MCwxNTAgMjU1LDE1MCAxODUsNDUiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjEwKSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxsaW5lIHgxPSIxODUiIHkxPSI0NSIgeDI9IjE4NSIgeTI9IjE1MCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPGNpcmNsZSBjeD0iODAiIGN5PSIxNTAiIHI9IjMuNSIgZmlsbD0iIzBlNzQ5MCIvPjxjaXJjbGUgY3g9IjI1NSIgY3k9IjE1MCIgcj0iMy41IiBmaWxsPSIjMGU3NDkwIi8+PGNpcmNsZSBjeD0iMTg1IiBjeT0iNDUiIHI9IjMuNSIgZmlsbD0iIzBlNzQ5MCIvPgogIDx0ZXh0IHg9IjY4IiB5PSIxNjciIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPigxLCAwKTwvdGV4dD4KICA8dGV4dCB4PSIyMzgiIHk9IjE2NyIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+KDYsIDApPC90ZXh0PgogIDx0ZXh0IHg9IjE5MiIgeT0iNDUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPig0LCAzKTwvdGV4dD4KICA8dGV4dCB4PSIxOTAiIHk9IjEwMiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjYwMCI+aCA9IDM8L3RleHQ+CiAgPHRleHQgeD0iMTQ4IiB5PSIxNDMiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI2MDAiPmJhc2UgPSA1PC90ZXh0PgogIDx0ZXh0IHg9IjEwOCIgeT0iOTYiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+QXJlYSA9IDE1LzI8L3RleHQ+CiAgPHRleHQgeD0iMjgzIiB5PSIxNTQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPng8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjIyIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj55PC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "Triangle with vertices (1, 0), (6, 0), and (4, 3)"
+    },
+    {
+      "id": "tb-4-2-2",
+      "num": "4.2.2",
+      "tag": "Exercise 4.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that points $A(a, b + c)$, $B(b, c + a)$, $C(c, a + b)$ are collinear.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Area $\\Delta = \\dfrac{1}{2}\\begin{vmatrix} a & b+c & 1 \\\\ b & c+a & 1 \\\\ c & a+b & 1 \\end{vmatrix}$. Applying $C_2 \\to C_2 + C_1$:\n$$\\Delta = \\dfrac{1}{2}\\begin{vmatrix} a & a+b+c & 1 \\\\ b & a+b+c & 1 \\\\ c & a+b+c & 1 \\end{vmatrix} = \\dfrac{a+b+c}{2}\\begin{vmatrix} a & 1 & 1 \\\\ b & 1 & 1 \\\\ c & 1 & 1 \\end{vmatrix} = 0$$\nSince two columns are identical, $\\Delta = 0$, so $A, B, C$ are collinear."
+    },
+    {
+      "id": "tb-4-2-3",
+      "num": "4.2.3",
+      "tag": "Exercise 4.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find values of $k$ if area of triangle is $4$ sq. units and vertices are: (i) $(k, 0), (4, 0), (0, 2)$ (ii) $(-2, 0), (0, 4), (0, k)$.",
+      "options": [],
+      "answer": "(i) $k = 0, 8$, (ii) $k = 0, 8$",
+      "answerText": "(i) $k = 0, 8$, (ii) $k = 0, 8$",
+      "solution": "**(i)** $\\dfrac{1}{2}\\begin{vmatrix} k & 0 & 1 \\\\ 4 & 0 & 1 \\\\ 0 & 2 & 1 \\end{vmatrix} = \\pm 4 \\implies -2(k - 4) = \\pm 8 \\implies k - 4 = \\mp 4 \\implies k = 0$ or $k = 8$.\n\n**(ii)** $\\dfrac{1}{2}\\begin{vmatrix} -2 & 0 & 1 \\\\ 0 & 4 & 1 \\\\ 0 & k & 1 \\end{vmatrix} = \\pm 4 \\implies -2(4 - k) = \\pm 8 \\implies 4 - k = \\mp 4 \\implies k = 8$ or $k = 0$."
+    },
+    {
+      "id": "tb-4-2-4",
+      "num": "4.2.4",
+      "tag": "Exercise 4.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "(i) Find equation of line joining $(1, 2)$ and $(3, 6)$ using determinants. (ii) Find equation of line joining $(3, 1)$ and $(9, 3)$ using determinants.",
+      "options": [],
+      "answer": "(i) $y = 2x$, (ii) $x - 3y = 0$",
+      "answerText": "(i) $y = 2x$, (ii) $x - 3y = 0$",
+      "solution": "**(i)** $\\begin{vmatrix} x & y & 1 \\\\ 1 & 2 & 1 \\\\ 3 & 6 & 1 \\end{vmatrix} = 0 \\implies x(-4) - y(-2) + 1(0) = 0 \\implies -4x + 2y = 0 \\implies y = 2x$.\n\n**(ii)** $\\begin{vmatrix} x & y & 1 \\\\ 3 & 1 & 1 \\\\ 9 & 3 & 1 \\end{vmatrix} = 0 \\implies x(-2) - y(-6) + 1(0) = 0 \\implies -2x + 6y = 0 \\implies x - 3y = 0$."
+    },
+    {
+      "id": "tb-4-2-5",
+      "num": "4.2.5",
+      "tag": "Exercise 4.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If area of triangle is $35$ sq. units with vertices $(2, -6)$, $(5, 4)$ and $(k, 4)$, then $k$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$12$"
+        },
+        {
+          "key": "b",
+          "text": "$-2$"
+        },
+        {
+          "key": "c",
+          "text": "$-12, -2$"
+        },
+        {
+          "key": "d",
+          "text": "$12, -2$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $12, -2$",
+      "solution": "**Correct Answer:** (D) $12, -2$\n\n$$\\dfrac{1}{2}\\begin{vmatrix} 2 & -6 & 1 \\\\ 5 & 4 & 1 \\\\ k & 4 & 1 \\end{vmatrix} = \\pm 35 \\implies 2(0) + 6(5 - k) + (20 - 4k) = \\pm 70 \\implies 50 - 10k = \\pm 70$$\nSolving gives $k = -2$ or $k = 12$."
+    },
+    {
+      "id": "tb-4-3-1",
+      "num": "4.3.1",
+      "tag": "Exercise 4.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Write Minors and Cofactors of the elements of: (i) $\\begin{vmatrix} 2 & -4 \\\\ 0 & 3 \\end{vmatrix}$ (ii) $\\begin{vmatrix} a & c \\\\ b & d \\end{vmatrix}$.",
+      "options": [],
+      "answer": "(i) $M_{11}=3, M_{12}=0, M_{21}=-4, M_{22}=2$; $A_{11}=3, A_{12}=0, A_{21}=4, A_{22}=2$. (ii) $M_{11}=d, M_{12}=b, M_{21}=c, M_{22}=a$; $A_{11}=d, A_{12}=-b, A_{21}=-c, A_{22}=a$.",
+      "answerText": "(i) $M_{11}=3, M_{12}=0, M_{21}=-4, M_{22}=2$; $A_{11}=3, A_{12}=0, A_{21}=4, A_{22}=2$. (ii) $M_{11}=d, M_{12}=b, M_{21}=c, M_{22}=a$; $A_{11}=d, A_{12}=-b, A_{21}=-c, A_{22}=a$.",
+      "solution": "Using $A_{ij} = (-1)^{i+j} M_{ij}$:\n\n**(i)** $M_{11} = 3, M_{12} = 0, M_{21} = -4, M_{22} = 2$; cofactors $A_{11} = 3, A_{12} = 0, A_{21} = 4, A_{22} = 2$.\n\n**(ii)** $M_{11} = d, M_{12} = b, M_{21} = c, M_{22} = a$; cofactors $A_{11} = d, A_{12} = -b, A_{21} = -c, A_{22} = a$."
+    },
+    {
+      "id": "tb-4-3-2",
+      "num": "4.3.2",
+      "tag": "Exercise 4.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Write Minors and Cofactors of the elements of: (i) $\\begin{vmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{vmatrix}$ (ii) $\\begin{vmatrix} 1 & 0 & 4 \\\\ 3 & 5 & -1 \\\\ 0 & 1 & 2 \\end{vmatrix}$.",
+      "options": [],
+      "answer": "(i) $M_{ii}=A_{ii}=1$, off-diagonal $0$. (ii) $A_{11}=11, A_{12}=-6, A_{13}=3, A_{21}=4, A_{22}=2, A_{23}=-1, A_{31}=-20, A_{32}=13, A_{33}=5$.",
+      "answerText": "(i) $M_{ii}=A_{ii}=1$, off-diagonal $0$. (ii) $A_{11}=11, A_{12}=-6, A_{13}=3, A_{21}=4, A_{22}=2, A_{23}=-1, A_{31}=-20, A_{32}=13, A_{33}=5$.",
+      "solution": "**(i)** For $I_3$, $M_{11} = M_{22} = M_{33} = 1$ and $A_{11} = A_{22} = A_{33} = 1$; all off-diagonal minors and cofactors are $0$.\n\n**(ii)** Minors and cofactors:\n- $M_{11} = 11, A_{11} = 11$; $M_{12} = 6, A_{12} = -6$; $M_{13} = 3, A_{13} = 3$\n- $M_{21} = -4, A_{21} = 4$; $M_{22} = 2, A_{22} = 2$; $M_{23} = 1, A_{23} = -1$\n- $M_{31} = -20, A_{31} = -20$; $M_{32} = -13, A_{32} = 13$; $M_{33} = 5, A_{33} = 5$"
+    },
+    {
+      "id": "tb-4-3-3",
+      "num": "4.3.3",
+      "tag": "Exercise 4.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Using Cofactors of elements of second row, evaluate $\\Delta = \\begin{vmatrix} 5 & 3 & 8 \\\\ 2 & 0 & 1 \\\\ 1 & 2 & 3 \\end{vmatrix}$.",
+      "options": [],
+      "answer": "$7$",
+      "answerText": "$7$",
+      "solution": "Cofactors of $R_2$:\n- $A_{21} = -\\begin{vmatrix} 3 & 8 \\\\ 2 & 3 \\end{vmatrix} = -(9 - 16) = 7$\n- $A_{22} = +\\begin{vmatrix} 5 & 8 \\\\ 1 & 3 \\end{vmatrix} = 15 - 8 = 7$\n- $A_{23} = -\\begin{vmatrix} 5 & 3 \\\\ 1 & 2 \\end{vmatrix} = -(10 - 3) = -7$\n\n$$\\Delta = a_{21}A_{21} + a_{22}A_{22} + a_{23}A_{23} = 2(7) + 0(7) + 1(-7) = 7$$"
+    },
+    {
+      "id": "tb-4-3-4",
+      "num": "4.3.4",
+      "tag": "Exercise 4.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Using Cofactors of elements of third column, evaluate $\\Delta = \\begin{vmatrix} 1 & x & yz \\\\ 1 & y & zx \\\\ 1 & z & xy \\end{vmatrix}$.",
+      "options": [],
+      "answer": "$(x - y)(y - z)(z - x)$",
+      "answerText": "$(x - y)(y - z)(z - x)$",
+      "solution": "Cofactors of $C_3$: $A_{13} = z - y$, $A_{23} = -(z - x) = x - z$, $A_{33} = y - x$.\n$$\\Delta = yz(z - y) + zx(x - z) + xy(y - x)$$\nGrouping terms:\n$$\\Delta = (y - x)xy + z^2(y - x) + z(x^2 - y^2) = (y - x)(xy + z^2 - zx - zy) = (y - x)(y - z)(x - z) = (x - y)(y - z)(z - x)$$"
+    },
+    {
+      "id": "tb-4-3-5",
+      "num": "4.3.5",
+      "tag": "Exercise 4.3",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\Delta = \\begin{vmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\end{vmatrix}$ and $A_{ij}$ is Cofactor of $a_{ij}$, then value of $\\Delta$ is given by",
+      "options": [
+        {
+          "key": "a",
+          "text": "$a_{11}A_{31}+a_{12}A_{32}+a_{13}A_{33}$"
+        },
+        {
+          "key": "b",
+          "text": "$a_{11}A_{11}+a_{12}A_{21}+a_{13}A_{31}$"
+        },
+        {
+          "key": "c",
+          "text": "$a_{21}A_{11}+a_{22}A_{12}+a_{23}A_{13}$"
+        },
+        {
+          "key": "d",
+          "text": "$a_{11}A_{11}+a_{21}A_{21}+a_{31}A_{31}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $a_{11}A_{11}+a_{21}A_{21}+a_{31}A_{31}$",
+      "solution": "**Correct Answer:** (D) $a_{11}A_{11} + a_{21}A_{21} + a_{31}A_{31}$\n\nThe determinant equals the sum of products of elements of any row or column with their own cofactors; option (D) is the expansion along $C_1$."
+    },
+    {
+      "id": "tb-4-4-1",
+      "num": "4.4.1",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find adjoint of each of the matrices: (1) $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$ (2) $\\begin{bmatrix} 1 & -1 & 2 \\\\ 2 & 3 & 5 \\\\ -2 & 0 & 1 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "(1) $\\begin{bmatrix} 4 & -2 \\\\ -3 & 1 \\end{bmatrix}$, (2) $\\begin{bmatrix} 3 & 1 & -11 \\\\ -12 & 5 & -1 \\\\ 6 & 2 & 5 \\end{bmatrix}$",
+      "answerText": "(1) $\\begin{bmatrix} 4 & -2 \\\\ -3 & 1 \\end{bmatrix}$, (2) $\\begin{bmatrix} 3 & 1 & -11 \\\\ -12 & 5 & -1 \\\\ 6 & 2 & 5 \\end{bmatrix}$",
+      "solution": "**(1)** Swapping diagonal entries and negating off-diagonal entries: $\\operatorname{adj} A = \\begin{bmatrix} 4 & -2 \\\\ -3 & 1 \\end{bmatrix}$.\n\n**(2)** Cofactor matrix is $\\begin{bmatrix} 3 & -12 & 6 \\\\ 1 & 5 & 2 \\\\ -11 & -1 & 5 \\end{bmatrix}$. Taking its transpose gives:\n$$\\operatorname{adj} A = \\begin{bmatrix} 3 & 1 & -11 \\\\ -12 & 5 & -1 \\\\ 6 & 2 & 5 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-4-4-3",
+      "num": "4.4.3",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Verify $A(\\operatorname{adj} A) = (\\operatorname{adj} A)A = |A|I$ for: (3) $A = \\begin{bmatrix} 2 & 3 \\\\ -4 & -6 \\end{bmatrix}$ (4) $A = \\begin{bmatrix} 1 & -1 & 2 \\\\ 3 & 0 & -2 \\\\ 1 & 0 & 3 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "Verified for both (3) ($|A| = 0$) and (4) ($|A| = 11$).",
+      "answerText": "Verified for both (3) ($|A| = 0$) and (4) ($|A| = 11$).",
+      "solution": "**(3)** $|A| = -12 + 12 = 0$, $\\operatorname{adj} A = \\begin{bmatrix} -6 & -3 \\\\ 4 & 2 \\end{bmatrix}$.\n$A(\\operatorname{adj} A) = (\\operatorname{adj} A)A = \\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix} = 0\\cdot I = |A|I$.\n\n**(4)** $|A| = 1(0) + 1(9 + 2) + 2(0) = 11$, and $\\operatorname{adj} A = \\begin{bmatrix} 0 & 3 & 2 \\\\ -11 & 1 & 8 \\\\ 0 & -1 & 3 \\end{bmatrix}$.\nDirect multiplication gives $A(\\operatorname{adj} A) = (\\operatorname{adj} A)A = 11I = |A|I$."
+    },
+    {
+      "id": "tb-4-4-5",
+      "num": "4.4.5",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the inverse of each of the matrices: (5) $\\begin{bmatrix} 2 & -2 \\\\ 4 & 3 \\end{bmatrix}$ (6) $\\begin{bmatrix} -1 & 5 \\\\ -3 & 2 \\end{bmatrix}$ (7) $\\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & 2 & 4 \\\\ 0 & 0 & 5 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "(5) $\\dfrac{1}{14}\\begin{bmatrix} 3 & 2 \\\\ -4 & 2 \\end{bmatrix}$, (6) $\\dfrac{1}{13}\\begin{bmatrix} 2 & -5 \\\\ 3 & -1 \\end{bmatrix}$, (7) $\\dfrac{1}{10}\\begin{bmatrix} 10 & -10 & 2 \\\\ 0 & 5 & -4 \\\\ 0 & 0 & 2 \\end{bmatrix}$",
+      "answerText": "(5) $\\dfrac{1}{14}\\begin{bmatrix} 3 & 2 \\\\ -4 & 2 \\end{bmatrix}$, (6) $\\dfrac{1}{13}\\begin{bmatrix} 2 & -5 \\\\ 3 & -1 \\end{bmatrix}$, (7) $\\dfrac{1}{10}\\begin{bmatrix} 10 & -10 & 2 \\\\ 0 & 5 & -4 \\\\ 0 & 0 & 2 \\end{bmatrix}$",
+      "solution": "Using $A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj} A$:\n\n**(5)** $|A| = 6 + 8 = 14 \\implies A^{-1} = \\dfrac{1}{14}\\begin{bmatrix} 3 & 2 \\\\ -4 & 2 \\end{bmatrix}$.\n\n**(6)** $|A| = -2 + 15 = 13 \\implies A^{-1} = \\dfrac{1}{13}\\begin{bmatrix} 2 & -5 \\\\ 3 & -1 \\end{bmatrix}$.\n\n**(7)** $|A| = 10$, $\\operatorname{adj} A = \\begin{bmatrix} 10 & -10 & 2 \\\\ 0 & 5 & -4 \\\\ 0 & 0 & 2 \\end{bmatrix} \\implies A^{-1} = \\dfrac{1}{10}\\begin{bmatrix} 10 & -10 & 2 \\\\ 0 & 5 & -4 \\\\ 0 & 0 & 2 \\end{bmatrix}$."
+    },
+    {
+      "id": "tb-4-4-8",
+      "num": "4.4.8",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the inverse of: (8) $\\begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 3 & 0 \\\\ 5 & 2 & -1 \\end{bmatrix}$ (9) $\\begin{bmatrix} 2 & 1 & 3 \\\\ 4 & -1 & 0 \\\\ -7 & 2 & 1 \\end{bmatrix}$ (10) $\\begin{bmatrix} 1 & -1 & 2 \\\\ 0 & 2 & -3 \\\\ 3 & -2 & 4 \\end{bmatrix}$.",
+      "options": [],
+      "answer": "(8) $-\\dfrac{1}{3}\\begin{bmatrix} -3 & 0 & 0 \\\\ 3 & -1 & 0 \\\\ -9 & -2 & 3 \\end{bmatrix}$, (9) $-\\dfrac{1}{3}\\begin{bmatrix} -1 & 5 & 3 \\\\ -4 & 23 & 12 \\\\ 1 & -11 & -6 \\end{bmatrix}$, (10) $\\begin{bmatrix} -2 & 0 & 1 \\\\ 9 & 2 & -3 \\\\ 6 & 1 & -2 \\end{bmatrix}$",
+      "answerText": "(8) $-\\dfrac{1}{3}\\begin{bmatrix} -3 & 0 & 0 \\\\ 3 & -1 & 0 \\\\ -9 & -2 & 3 \\end{bmatrix}$, (9) $-\\dfrac{1}{3}\\begin{bmatrix} -1 & 5 & 3 \\\\ -4 & 23 & 12 \\\\ 1 & -11 & -6 \\end{bmatrix}$, (10) $\\begin{bmatrix} -2 & 0 & 1 \\\\ 9 & 2 & -3 \\\\ 6 & 1 & -2 \\end{bmatrix}$",
+      "solution": "**(8)** $|A| = -3$, so $A^{-1} = -\\dfrac{1}{3}\\begin{bmatrix} -3 & 0 & 0 \\\\ 3 & -1 & 0 \\\\ -9 & -2 & 3 \\end{bmatrix}$.\n\n**(9)** $|A| = -3$, so $A^{-1} = -\\dfrac{1}{3}\\begin{bmatrix} -1 & 5 & 3 \\\\ -4 & 23 & 12 \\\\ 1 & -11 & -6 \\end{bmatrix}$.\n\n**(10)** $|A| = -1$, so $A^{-1} = -\\begin{bmatrix} 2 & 0 & -1 \\\\ -9 & -2 & 3 \\\\ -6 & -1 & 2 \\end{bmatrix} = \\begin{bmatrix} -2 & 0 & 1 \\\\ 9 & 2 & -3 \\\\ 6 & 1 & -2 \\end{bmatrix}$."
+    },
+    {
+      "id": "tb-4-4-11",
+      "num": "4.4.11",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the inverse of $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\cos\\alpha & \\sin\\alpha \\\\ 0 & \\sin\\alpha & -\\cos\\alpha \\end{bmatrix}$.",
+      "options": [],
+      "answer": "$A^{-1} = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\cos\\alpha & \\sin\\alpha \\\\ 0 & \\sin\\alpha & -\\cos\\alpha \\end{bmatrix} = A$",
+      "answerText": "$A^{-1} = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\cos\\alpha & \\sin\\alpha \\\\ 0 & \\sin\\alpha & -\\cos\\alpha \\end{bmatrix} = A$",
+      "solution": "$|A| = 1(-\\cos^2\\alpha - \\sin^2\\alpha) = -1$.\nCofactor matrix (symmetric) is $\\begin{bmatrix} -1 & 0 & 0 \\\\ 0 & -\\cos\\alpha & -\\sin\\alpha \\\\ 0 & -\\sin\\alpha & \\cos\\alpha \\end{bmatrix}$.\nDividing by $|A| = -1$ gives $A^{-1} = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\cos\\alpha & \\sin\\alpha \\\\ 0 & \\sin\\alpha & -\\cos\\alpha \\end{bmatrix} = A$."
+    },
+    {
+      "id": "tb-4-4-12",
+      "num": "4.4.12",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $A = \\begin{bmatrix} 3 & 7 \\\\ 2 & 5 \\end{bmatrix}$ and $B = \\begin{bmatrix} 6 & 8 \\\\ 7 & 9 \\end{bmatrix}$. Verify that $(AB)^{-1} = B^{-1}A^{-1}$.",
+      "options": [],
+      "answer": "Verified; both equal $-\\dfrac{1}{2}\\begin{bmatrix} 61 & -87 \\\\ -47 & 67 \\end{bmatrix}$.",
+      "answerText": "Verified; both equal $-\\dfrac{1}{2}\\begin{bmatrix} 61 & -87 \\\\ -47 & 67 \\end{bmatrix}$.",
+      "solution": "$AB = \\begin{bmatrix} 67 & 87 \\\\ 47 & 61 \\end{bmatrix}$ with $|AB| = 4087 - 4089 = -2$, so $(AB)^{-1} = -\\dfrac{1}{2}\\begin{bmatrix} 61 & -87 \\\\ -47 & 67 \\end{bmatrix}$.\nMeanwhile $A^{-1} = \\begin{bmatrix} 5 & -7 \\\\ -2 & 3 \\end{bmatrix}$ ($|A| = 1$) and $B^{-1} = -\\dfrac{1}{2}\\begin{bmatrix} 9 & -8 \\\\ -7 & 6 \\end{bmatrix}$ ($|B| = -2$).\n$$B^{-1}A^{-1} = -\\dfrac{1}{2}\\begin{bmatrix} 45+16 & -63-24 \\\\ -35-12 & 49+18 \\end{bmatrix} = -\\dfrac{1}{2}\\begin{bmatrix} 61 & -87 \\\\ -47 & 67 \\end{bmatrix} = (AB)^{-1}$$"
+    },
+    {
+      "id": "tb-4-4-13",
+      "num": "4.4.13",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 3 & 1 \\\\ -1 & 2 \\end{bmatrix}$, show that $A^2 - 5A + 7I = O$. Hence find $A^{-1}$.",
+      "options": [],
+      "answer": "$A^{-1} = \\dfrac{1}{7}\\begin{bmatrix} 2 & -1 \\\\ 1 & 3 \\end{bmatrix}$",
+      "answerText": "$A^{-1} = \\dfrac{1}{7}\\begin{bmatrix} 2 & -1 \\\\ 1 & 3 \\end{bmatrix}$",
+      "solution": "$A^2 = \\begin{bmatrix} 8 & 5 \\\\ -5 & 3 \\end{bmatrix} \\implies A^2 - 5A + 7I = \\begin{bmatrix} 8-15+7 & 5-5 \\\\ -5+5 & 3-10+7 \\end{bmatrix} = O$.\nMultiplying by $A^{-1}$: $A - 5I + 7A^{-1} = O \\implies A^{-1} = \\dfrac{1}{7}(5I - A) = \\dfrac{1}{7}\\begin{bmatrix} 2 & -1 \\\\ 1 & 3 \\end{bmatrix}$."
+    },
+    {
+      "id": "tb-4-4-14",
+      "num": "4.4.14",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For the matrix $A = \\begin{bmatrix} 3 & 2 \\\\ 1 & 1 \\end{bmatrix}$, find the numbers $a$ and $b$ such that $A^2 + aA + bI = O$.",
+      "options": [],
+      "answer": "$a = -4, b = 1$",
+      "answerText": "$a = -4, b = 1$",
+      "solution": "$A^2 = \\begin{bmatrix} 11 & 8 \\\\ 4 & 3 \\end{bmatrix}$. From $A^2 + aA + bI = O$:\n- $(1, 2)$ entry: $8 + 2a = 0 \\implies a = -4$.\n- $(2, 2)$ entry: $3 + a + b = 0 \\implies 3 - 4 + b = 0 \\implies b = 1$.\nChecking $(1, 1)$: $11 + 3(-4) + 1 = 0$ and $(2, 1)$: $4 - 4 = 0$. Thus $a = -4, b = 1$."
+    },
+    {
+      "id": "tb-4-4-15",
+      "num": "4.4.15",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For the matrix $A = \\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & -3 \\\\ 2 & -1 & 3 \\end{bmatrix}$, show that $A^3 - 6A^2 + 5A + 11I = O$. Hence, find $A^{-1}$.",
+      "options": [],
+      "answer": "$A^{-1} = \\dfrac{1}{11}\\begin{bmatrix} -3 & 4 & 5 \\\\ 9 & -1 & -4 \\\\ 5 & -3 & -1 \\end{bmatrix}$",
+      "answerText": "$A^{-1} = \\dfrac{1}{11}\\begin{bmatrix} -3 & 4 & 5 \\\\ 9 & -1 & -4 \\\\ 5 & -3 & -1 \\end{bmatrix}$",
+      "solution": "$A^2 = \\begin{bmatrix} 4 & 2 & 1 \\\\ -3 & 8 & -14 \\\\ 7 & -3 & 14 \\end{bmatrix}$ and $A^3 = \\begin{bmatrix} 8 & 7 & 1 \\\\ -23 & 27 & -69 \\\\ 32 & -13 & 58 \\end{bmatrix}$.\nDirect substitution gives $A^3 - 6A^2 + 5A + 11I = O$.\nMultiplying by $A^{-1}$:\n$$A^{-1} = -\\dfrac{1}{11}(A^2 - 6A + 5I) = \\dfrac{1}{11}\\begin{bmatrix} -3 & 4 & 5 \\\\ 9 & -1 & -4 \\\\ 5 & -3 & -1 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-4-4-16",
+      "num": "4.4.16",
+      "tag": "Exercise 4.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 2 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 2 \\end{bmatrix}$, verify that $A^3 - 6A^2 + 9A - 4I = O$ and hence find $A^{-1}$.",
+      "options": [],
+      "answer": "$A^{-1} = \\dfrac{1}{4}\\begin{bmatrix} 3 & 1 & -1 \\\\ 1 & 3 & 1 \\\\ -1 & 1 & 3 \\end{bmatrix}$",
+      "answerText": "$A^{-1} = \\dfrac{1}{4}\\begin{bmatrix} 3 & 1 & -1 \\\\ 1 & 3 & 1 \\\\ -1 & 1 & 3 \\end{bmatrix}$",
+      "solution": "$A^2 = \\begin{bmatrix} 6 & -5 & 5 \\\\ -5 & 6 & -5 \\\\ 5 & -5 & 6 \\end{bmatrix}$ and $A^3 = \\begin{bmatrix} 22 & -21 & 21 \\\\ -21 & 22 & -21 \\\\ 21 & -21 & 22 \\end{bmatrix}$.\nDirect substitution gives $A^3 - 6A^2 + 9A - 4I = O$.\nMultiplying by $A^{-1}$:\n$$A^{-1} = \\dfrac{1}{4}(A^2 - 6A + 9I) = \\dfrac{1}{4}\\begin{bmatrix} 3 & 1 & -1 \\\\ 1 & 3 & 1 \\\\ -1 & 1 & 3 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-4-4-17",
+      "num": "4.4.17",
+      "tag": "Exercise 4.4",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $A$ be a nonsingular square matrix of order $3 \\times 3$. Then $|\\operatorname{adj} A|$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$|A|$"
+        },
+        {
+          "key": "b",
+          "text": "$|A|^2$"
+        },
+        {
+          "key": "c",
+          "text": "$|A|^3$"
+        },
+        {
+          "key": "d",
+          "text": "$3|A|$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $|A|^2$",
+      "solution": "**Correct Answer:** (B) $|A|^2$\n\nFor an $n \\times n$ matrix, $|\\operatorname{adj} A| = |A|^{n-1}$. For $n = 3$, $|\\operatorname{adj} A| = |A|^2$."
+    },
+    {
+      "id": "tb-4-4-18",
+      "num": "4.4.18",
+      "tag": "Exercise 4.4",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ is an invertible matrix of order $2$, then $\\det(A^{-1})$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\det(A)$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{\\det(A)}$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{1}{\\det(A)}$",
+      "solution": "**Correct Answer:** (B) $\\dfrac{1}{\\det(A)}$\n\nSince $AA^{-1} = I$, $\\det(A)\\det(A^{-1}) = 1 \\implies \\det(A^{-1}) = \\dfrac{1}{\\det(A)}$."
+    },
+    {
+      "id": "tb-4-5-1",
+      "num": "4.5.1",
+      "tag": "Exercise 4.5",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Examine the consistency of the systems: (1) $x + 2y = 2, 2x + 3y = 3$ (2) $2x - y = 5, x + y = 4$ (3) $x + 3y = 5, 2x + 6y = 8$.",
+      "options": [],
+      "answer": "(1) Consistent, (2) Consistent, (3) Inconsistent",
+      "answerText": "(1) Consistent, (2) Consistent, (3) Inconsistent",
+      "solution": "**(1)** $|A| = 3 - 4 = -1 \\ne 0 \\implies$ Consistent (unique solution).\n\n**(2)** $|A| = 2 + 1 = 3 \\ne 0 \\implies$ Consistent (unique solution).\n\n**(3)** $|A| = 6 - 6 = 0$, and $(\\operatorname{adj} A)B = \\begin{bmatrix} 6 & -3 \\\\ -2 & 1 \\end{bmatrix}\\begin{bmatrix} 5 \\\\ 8 \\end{bmatrix} = \\begin{bmatrix} 6 \\\\ -2 \\end{bmatrix} \\ne O \\implies$ Inconsistent."
+    },
+    {
+      "id": "tb-4-5-4",
+      "num": "4.5.4",
+      "tag": "Exercise 4.5",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Examine the consistency of: (4) $x+y+z=1, 2x+3y+2z=2, ax+ay+2az=4$ ($a\\ne 0$) (5) $3x-y-2z=2, 2y-z=-1, 3x-5y=3$ (6) $5x-y+4z=5, 2x+3y+5z=2, 5x-2y+6z=-1$.",
+      "options": [],
+      "answer": "(4) Consistent, (5) Inconsistent, (6) Consistent",
+      "answerText": "(4) Consistent, (5) Inconsistent, (6) Consistent",
+      "solution": "**(4)** $|A| = a \\ne 0 \\implies$ Consistent.\n\n**(5)** $|A| = 3(0 - 5) + 1(0 + 3) - 2(0 - 6) = -15 + 3 + 12 = 0$, and $(\\operatorname{adj} A)B \\ne O \\implies$ Inconsistent.\n\n**(6)** $|A| = 5(18 + 10) + 1(12 - 25) + 4(-4 - 15) = 140 - 13 - 76 = 51 \\ne 0 \\implies$ Consistent."
+    },
+    {
+      "id": "tb-4-5-7",
+      "num": "4.5.7",
+      "tag": "Exercise 4.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve by matrix method: (7) $5x+2y=4, 7x+3y=5$ (8) $2x-y=-2, 3x+4y=3$ (9) $4x-3y=3, 3x-5y=7$.",
+      "options": [],
+      "answer": "(7) $x = 2, y = -3$; (8) $x = -\\dfrac{5}{11}, y = \\dfrac{12}{11}$; (9) $x = -\\dfrac{6}{11}, y = -\\dfrac{19}{11}$",
+      "answerText": "(7) $x = 2, y = -3$; (8) $x = -\\dfrac{5}{11}, y = \\dfrac{12}{11}$; (9) $x = -\\dfrac{6}{11}, y = -\\dfrac{19}{11}$",
+      "solution": "Using $X = A^{-1}B$:\n\n**(7)** $|A| = 1$, $X = \\begin{bmatrix} 3 & -2 \\\\ -7 & 5 \\end{bmatrix}\\begin{bmatrix} 4 \\\\ 5 \\end{bmatrix} = \\begin{bmatrix} 2 \\\\ -3 \\end{bmatrix} \\implies x = 2, y = -3$.\n\n**(8)** $|A| = 11$, $X = \\dfrac{1}{11}\\begin{bmatrix} 4 & 1 \\\\ -3 & 2 \\end{bmatrix}\\begin{bmatrix} -2 \\\\ 3 \\end{bmatrix} = \\begin{bmatrix} -5/11 \\\\ 12/11 \\end{bmatrix}$.\n\n**(9)** $|A| = -11$, $X = -\\dfrac{1}{11}\\begin{bmatrix} -5 & 3 \\\\ -3 & 4 \\end{bmatrix}\\begin{bmatrix} 3 \\\\ 7 \\end{bmatrix} = \\begin{bmatrix} -6/11 \\\\ -19/11 \\end{bmatrix}$."
+    },
+    {
+      "id": "tb-4-5-10",
+      "num": "4.5.10",
+      "tag": "Exercise 4.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve by matrix method: (10) $5x+2y=3, 3x+2y=5$ (11) $2x+y+z=1, x-2y-z=\\dfrac{3}{2}, 3y-5z=9$ (12) $x-y+z=4, 2x+y-3z=0, x+y+z=2$.",
+      "options": [],
+      "answer": "(10) $x=-1, y=4$; (11) $x=1, y=\\dfrac{1}{2}, z=-\\dfrac{3}{2}$; (12) $x=2, y=-1, z=1$",
+      "answerText": "(10) $x=-1, y=4$; (11) $x=1, y=\\dfrac{1}{2}, z=-\\dfrac{3}{2}$; (12) $x=2, y=-1, z=1$",
+      "solution": "**(10)** $|A| = 4$, $X = \\dfrac{1}{4}\\begin{bmatrix} 2 & -2 \\\\ -3 & 5 \\end{bmatrix}\\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix} = \\begin{bmatrix} -1 \\\\ 4 \\end{bmatrix}$.\n\n**(11)** Writing $2x - 4y - 2z = 3$, $|A| = 68$, $X = A^{-1}B$ gives $x = 1, y = \\dfrac{1}{2}, z = -\\dfrac{3}{2}$.\n\n**(12)** $|A| = 10$, $A^{-1} = \\dfrac{1}{10}\\begin{bmatrix} 4 & 2 & 2 \\\\ -5 & 0 & 5 \\\\ 1 & -2 & 3 \\end{bmatrix} \\implies X = A^{-1}\\begin{bmatrix} 4 \\\\ 0 \\\\ 2 \\end{bmatrix} = \\begin{bmatrix} 2 \\\\ -1 \\\\ 1 \\end{bmatrix}$."
+    },
+    {
+      "id": "tb-4-5-13",
+      "num": "4.5.13",
+      "tag": "Exercise 4.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve by matrix method: (13) $2x+3y+3z=5, x-2y+z=-4, 3x-y-2z=3$ (14) $x-y+2z=7, 3x+4y-5z=-5, 2x-y+3z=12$.",
+      "options": [],
+      "answer": "(13) $x = 1, y = 2, z = -1$; (14) $x = 2, y = 1, z = 3$",
+      "answerText": "(13) $x = 1, y = 2, z = -1$; (14) $x = 2, y = 1, z = 3$",
+      "solution": "**(13)** $|A| = 40$, $\\operatorname{adj} A = \\begin{bmatrix} 5 & 3 & 9 \\\\ 5 & -13 & 1 \\\\ 5 & 11 & -7 \\end{bmatrix} \\implies X = \\dfrac{1}{40}\\operatorname{adj}(A)\\begin{bmatrix} 5 \\\\ -4 \\\\ 3 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 2 \\\\ -1 \\end{bmatrix}$.\n\n**(14)** $|A| = 4$, $\\operatorname{adj} A = \\begin{bmatrix} 7 & 1 & -3 \\\\ -19 & -1 & 11 \\\\ -11 & -1 & 7 \\end{bmatrix} \\implies X = \\dfrac{1}{4}\\operatorname{adj}(A)\\begin{bmatrix} 7 \\\\ -5 \\\\ 12 \\end{bmatrix} = \\begin{bmatrix} 2 \\\\ 1 \\\\ 3 \\end{bmatrix}$."
+    },
+    {
+      "id": "tb-4-5-15",
+      "num": "4.5.15",
+      "tag": "Exercise 4.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A = \\begin{bmatrix} 2 & -3 & 5 \\\\ 3 & 2 & -4 \\\\ 1 & 1 & -2 \\end{bmatrix}$, find $A^{-1}$. Using $A^{-1}$ solve $2x-3y+5z=11$, $3x+2y-4z=-5$, $x+y-2z=-3$.",
+      "options": [],
+      "answer": "$A^{-1} = \\begin{bmatrix} 0 & 1 & -2 \\\\ -2 & 9 & -23 \\\\ -1 & 5 & -13 \\end{bmatrix}$; $x = 1, y = 2, z = 3$",
+      "answerText": "$A^{-1} = \\begin{bmatrix} 0 & 1 & -2 \\\\ -2 & 9 & -23 \\\\ -1 & 5 & -13 \\end{bmatrix}$; $x = 1, y = 2, z = 3$",
+      "solution": "$|A| = -1$ and $\\operatorname{adj} A = \\begin{bmatrix} 0 & -1 & 2 \\\\ 2 & -9 & 23 \\\\ 1 & -5 & 13 \\end{bmatrix}$, so $A^{-1} = \\begin{bmatrix} 0 & 1 & -2 \\\\ -2 & 9 & -23 \\\\ -1 & 5 & -13 \\end{bmatrix}$.\n$$X = A^{-1}\\begin{bmatrix} 11 \\\\ -5 \\\\ -3 \\end{bmatrix} = \\begin{bmatrix} -5 + 6 \\\\ -22 - 45 + 69 \\\\ -11 - 25 + 39 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 2 \\\\ 3 \\end{bmatrix} \\implies x = 1, y = 2, z = 3$$"
+    },
+    {
+      "id": "tb-4-5-16",
+      "num": "4.5.16",
+      "tag": "Exercise 4.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The cost of $4$ kg onion, $3$ kg wheat and $2$ kg rice is Rs. $60$. The cost of $2$ kg onion, $4$ kg wheat and $6$ kg rice is Rs. $90$. The cost of $6$ kg onion, $2$ kg wheat and $3$ kg rice is Rs. $70$. Find the cost of each item per kg by matrix method.",
+      "options": [],
+      "answer": "Onion = Rs. $5$/kg, Wheat = Rs. $8$/kg, Rice = Rs. $8$/kg",
+      "answerText": "Onion = Rs. $5$/kg, Wheat = Rs. $8$/kg, Rice = Rs. $8$/kg",
+      "solution": "Let costs per kg be $x, y, z$:\n$$\\begin{bmatrix} 4 & 3 & 2 \\\\ 2 & 4 & 6 \\\\ 6 & 2 & 3 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix} = \\begin{bmatrix} 60 \\\\ 90 \\\\ 70 \\end{bmatrix}$$\nHere $|A| = 50$ and $\\operatorname{adj} A = \\begin{bmatrix} 0 & -5 & 10 \\\\ 30 & 0 & -20 \\\\ -20 & 10 & 10 \\end{bmatrix}$.\n$$X = \\dfrac{1}{50}\\begin{bmatrix} 0 - 450 + 700 \\\\ 1800 + 0 - 1400 \\\\ -1200 + 900 + 700 \\end{bmatrix} = \\dfrac{1}{50}\\begin{bmatrix} 250 \\\\ 400 \\\\ 400 \\end{bmatrix} = \\begin{bmatrix} 5 \\\\ 8 \\\\ 8 \\end{bmatrix}$$\nHence onion = Rs. $5$/kg, wheat = Rs. $8$/kg, rice = Rs. $8$/kg."
+    },
+    {
+      "id": "tb-4-M-1",
+      "num": "4.M.1",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that the determinant $\\begin{vmatrix} x & \\sin\\theta & \\cos\\theta \\\\ -\\sin\\theta & -x & 1 \\\\ \\cos\\theta & 1 & x \\end{vmatrix}$ is independent of $\\theta$.",
+      "options": [],
+      "answer": "Proved (value is $-x^3$).",
+      "answerText": "Proved (value is $-x^3$).",
+      "solution": "Expanding along $R_1$:\n$$\\Delta = x(-x^2 - 1) - \\sin\\theta(-x\\sin\\theta - \\cos\\theta) + \\cos\\theta(-\\sin\\theta + x\\cos\\theta)$$\n$$= -x^3 - x + x(\\sin^2\\theta + \\cos^2\\theta) + \\sin\\theta\\cos\\theta - \\sin\\theta\\cos\\theta = -x^3$$\nwhich is independent of $\\theta$."
+    },
+    {
+      "id": "tb-4-M-2",
+      "num": "4.M.2",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\begin{vmatrix} \\cos\\alpha\\cos\\beta & \\cos\\alpha\\sin\\beta & -\\sin\\alpha \\\\ -\\sin\\beta & \\cos\\beta & 0 \\\\ \\sin\\alpha\\cos\\beta & \\sin\\alpha\\sin\\beta & \\cos\\alpha \\end{vmatrix}$.",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "Expanding along $C_3$:\n$$\\Delta = -\\sin\\alpha(-\\sin\\alpha\\sin^2\\beta - \\sin\\alpha\\cos^2\\beta) + \\cos\\alpha(\\cos\\alpha\\cos^2\\beta + \\cos\\alpha\\sin^2\\beta) = \\sin^2\\alpha + \\cos^2\\alpha = 1$$"
+    },
+    {
+      "id": "tb-4-M-3",
+      "num": "4.M.3",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A^{-1} = \\begin{bmatrix} 3 & -1 & 1 \\\\ -15 & 6 & -5 \\\\ 5 & -2 & 2 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 2 & -2 \\\\ -1 & 3 & 0 \\\\ 0 & -2 & 1 \\end{bmatrix}$, find $(AB)^{-1}$.",
+      "options": [],
+      "answer": "$\\begin{bmatrix} 9 & -3 & 5 \\\\ -2 & 1 & 0 \\\\ 1 & 0 & 2 \\end{bmatrix}$",
+      "answerText": "$\\begin{bmatrix} 9 & -3 & 5 \\\\ -2 & 1 & 0 \\\\ 1 & 0 & 2 \\end{bmatrix}$",
+      "solution": "We have $|B| = 1$, so $B^{-1} = \\operatorname{adj} B = \\begin{bmatrix} 3 & 2 & 6 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 5 \\end{bmatrix}$.\n$$(AB)^{-1} = B^{-1}A^{-1} = \\begin{bmatrix} 3 & 2 & 6 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 5 \\end{bmatrix}\\begin{bmatrix} 3 & -1 & 1 \\\\ -15 & 6 & -5 \\\\ 5 & -2 & 2 \\end{bmatrix} = \\begin{bmatrix} 9 & -3 & 5 \\\\ -2 & 1 & 0 \\\\ 1 & 0 & 2 \\end{bmatrix}$$"
+    },
+    {
+      "id": "tb-4-M-4",
+      "num": "4.M.4",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $A = \\begin{bmatrix} 1 & -2 & 1 \\\\ -2 & 3 & 1 \\\\ 1 & 1 & 5 \\end{bmatrix}$. Verify that: (i) $[\\operatorname{adj} A]^{-1} = \\operatorname{adj}(A^{-1})$, (ii) $(A^{-1})^{-1} = A$.",
+      "options": [],
+      "answer": "Verified.",
+      "answerText": "Verified.",
+      "solution": "Here $|A| = 13$ and $\\operatorname{adj} A = \\begin{bmatrix} 14 & 11 & -5 \\\\ 11 & 4 & -3 \\\\ -5 & -3 & -1 \\end{bmatrix}$, so $A^{-1} = \\dfrac{1}{13}\\operatorname{adj} A$.\n\n**(i)** $|\\operatorname{adj} A| = |A|^2 = 169$ and $\\operatorname{adj}(\\operatorname{adj} A) = |A|A = 13A$, so $[\\operatorname{adj} A]^{-1} = \\dfrac{1}{13}A$.\nAlso $\\operatorname{adj}(A^{-1}) = \\operatorname{adj}\\left(\\dfrac{1}{13}\\operatorname{adj} A\\right) = \\dfrac{1}{169}(13A) = \\dfrac{1}{13}A$. Verified.\n\n**(ii)** $|A^{-1}| = \\dfrac{1}{13}$ and $\\operatorname{adj}(A^{-1}) = \\dfrac{1}{13}A \\implies (A^{-1})^{-1} = 13\\left(\\dfrac{1}{13}A\\right) = A$."
+    },
+    {
+      "id": "tb-4-M-5",
+      "num": "4.M.5",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\begin{vmatrix} x & y & x+y \\\\ y & x+y & x \\\\ x+y & x & y \\end{vmatrix}$.",
+      "options": [],
+      "answer": "$-2(x^3 + y^3)$",
+      "answerText": "$-2(x^3 + y^3)$",
+      "solution": "Applying $R_1 \\to R_1 + R_2 + R_3$:\n$$\\Delta = 2(x + y)\\begin{vmatrix} 1 & 1 & 1 \\\\ y & x+y & x \\\\ x+y & x & y \\end{vmatrix}$$\nApplying $C_2 \\to C_2 - C_1$, $C_3 \\to C_3 - C_1$:\n$$\\Delta = 2(x + y)\\begin{vmatrix} 1 & 0 & 0 \\\\ y & x & x - y \\\\ x+y & -y & -x \\end{vmatrix} = 2(x + y)(-x^2 + xy - y^2) = -2(x^3 + y^3)$$"
+    },
+    {
+      "id": "tb-4-M-6",
+      "num": "4.M.6",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Evaluate $\\begin{vmatrix} 1 & x & y \\\\ 1 & x+y & y \\\\ 1 & x & x+y \\end{vmatrix}$.",
+      "options": [],
+      "answer": "$xy$",
+      "answerText": "$xy$",
+      "solution": "Applying $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_1$:\n$$\\Delta = \\begin{vmatrix} 1 & x & y \\\\ 0 & y & 0 \\\\ 0 & 0 & x \\end{vmatrix} = 1(xy - 0) = xy$$"
+    },
+    {
+      "id": "tb-4-M-7",
+      "num": "4.M.7",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve the system of equations $\\dfrac{2}{x} + \\dfrac{3}{y} + \\dfrac{10}{z} = 4$, $\\dfrac{4}{x} - \\dfrac{6}{y} + \\dfrac{5}{z} = 1$, $\\dfrac{6}{x} + \\dfrac{9}{y} - \\dfrac{20}{z} = 2$.",
+      "options": [],
+      "answer": "$x = 2, y = 3, z = 5$",
+      "answerText": "$x = 2, y = 3, z = 5$",
+      "solution": "Put $u = \\dfrac{1}{x}, v = \\dfrac{1}{y}, w = \\dfrac{1}{z}$. Then:\n$$\\begin{bmatrix} 2 & 3 & 10 \\\\ 4 & -6 & 5 \\\\ 6 & 9 & -20 \\end{bmatrix}\\begin{bmatrix} u \\\\ v \\\\ w \\end{bmatrix} = \\begin{bmatrix} 4 \\\\ 1 \\\\ 2 \\end{bmatrix}$$\nHere $|A| = 1200$ and $A^{-1}B$ yields $u = \\dfrac{1}{2}, v = \\dfrac{1}{3}, w = \\dfrac{1}{5}$.\nHence $x = 2, y = 3, z = 5$."
+    },
+    {
+      "id": "tb-4-M-8",
+      "num": "4.M.8",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $x, y, z$ are nonzero real numbers, then the inverse of matrix $A = \\begin{bmatrix} x & 0 & 0 \\\\ 0 & y & 0 \\\\ 0 & 0 & z \\end{bmatrix}$ is: (A) $\\begin{bmatrix} x^{-1} & 0 & 0 \\\\ 0 & y^{-1} & 0 \\\\ 0 & 0 & z^{-1} \\end{bmatrix}$ (B) $xyz\\begin{bmatrix} x^{-1} & 0 & 0 \\\\ 0 & y^{-1} & 0 \\\\ 0 & 0 & z^{-1} \\end{bmatrix}$ (C) $\\dfrac{1}{xyz}\\begin{bmatrix} x & 0 & 0 \\\\ 0 & y & 0 \\\\ 0 & 0 & z \\end{bmatrix}$ (D) $\\dfrac{1}{xyz}\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$",
+      "options": [],
+      "answer": "(A) $\\begin{bmatrix} x^{-1} & 0 & 0 \\\\ 0 & y^{-1} & 0 \\\\ 0 & 0 & z^{-1} \\end{bmatrix}$",
+      "answerText": "(A) $\\begin{bmatrix} x^{-1} & 0 & 0 \\\\ 0 & y^{-1} & 0 \\\\ 0 & 0 & z^{-1} \\end{bmatrix}$",
+      "solution": "**Correct Answer:** (A)\n\nThe inverse of a non-singular diagonal matrix $\\operatorname{diag}(x, y, z)$ is $\\operatorname{diag}(x^{-1}, y^{-1}, z^{-1})$."
+    },
+    {
+      "id": "tb-4-M-9",
+      "num": "4.M.9",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $A = \\begin{bmatrix} 1 & \\sin\\theta & 1 \\\\ -\\sin\\theta & 1 & \\sin\\theta \\\\ -1 & -\\sin\\theta & 1 \\end{bmatrix}$, where $0 \\le \\theta \\le 2\\pi$. Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\det(A) = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\det(A) \\in (2, \\infty)$"
+        },
+        {
+          "key": "c",
+          "text": "$\\det(A) \\in (2, 4)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\det(A) \\in [2, 4]$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $\\det(A) \\in [2, 4]$",
+      "solution": "**Correct Answer:** (D) $\\det(A) \\in [2, 4]$\n\nExpanding $|A|$: $|A| = 1(1 + \\sin^2\\theta) - \\sin\\theta(-\\sin\\theta + \\sin\\theta) + 1(\\sin^2\\theta + 1) = 2(1 + \\sin^2\\theta)$.\nSince $0 \\le \\sin^2\\theta \\le 1$, we have $2 \\le |A| \\le 4$, i.e. $\\det(A) \\in [2, 4]$."
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch1-electric-charges-and-fields",
+  "chapterTitle": "Electric Charges and Fields",
+  "section": "exemplar",
+  "count": 28,
+  "questions": [
+    {
+      "id": "ex-1-1",
+      "num": "1.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In Fig. 1.1, two positive charges $q_2$ and $q_3$ fixed along the $y$-axis exert a net electric force in the $+x$ direction on a charge $q_1$ fixed along the $x$-axis. If a positive charge $Q$ is added at $(x, 0)$, the force on $q_1$",
+      "options": [
+        {
+          "key": "a",
+          "text": "shall increase along the positive $x$-axis"
+        },
+        {
+          "key": "b",
+          "text": "shall decrease along the positive $x$-axis"
+        },
+        {
+          "key": "c",
+          "text": "shall point along the negative $x$-axis"
+        },
+        {
+          "key": "d",
+          "text": "shall increase but the direction changes because of the interaction of $Q$ with $q_2$ and $q_3$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "In Fig. 1.1, $q_1$ lies on the $-x$-axis (to the left of the $y$-axis) while positive charges $q_2$ and $q_3$ lie symmetrically on the $y$-axis. Because the net force on $q_1$ due to $q_2$ and $q_3$ is along the $+x$-axis (attractive), $q_1$ must be **negative**.\n\nWhen a positive charge $Q$ is placed at $(x, 0)$ on the $+x$-axis, it exerts an additional attractive force on $q_1$ along the $+x$-axis. By superposition, the net force on $q_1$ increases along the positive $x$-axis.\n\n**Correct Answer:** (a)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuMSBDaGFyZ2VzIHEyLCBxMyBvbiB5LWF4aXMgYW5kIHExLCBRIG9uIHgtYXhpcyI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIyNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iNzAiIHkxPSIxMTUiIHgyPSIzMzUiIHkyPSIxMTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSIxMjAiIHkxPSIyMDUiIHgyPSIxMjAiIHkyPSIyNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PHRleHQgeD0iMzQyIiB5PSIxMTkiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPng8L3RleHQ+PHRleHQgeD0iMTI4IiB5PSIzMCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+eTwvdGV4dD48dGV4dCB4PSIxMDgiIHk9IjEzMCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+TzwvdGV4dD48Y2lyY2xlIGN4PSIxMjAiIGN5PSI1OCIgcj0iMTAiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTIwIiB5PSI2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KzwvdGV4dD48dGV4dCB4PSI5MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPnHigoIgKCspPC90ZXh0PjxjaXJjbGUgY3g9IjEyMCIgY3k9IjE3MiIgcj0iMTAiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTIwIiB5PSIxNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPis8L3RleHQ+PHRleHQgeD0iOTIiIHk9IjE3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+ceKCgyAoKyk8L3RleHQ+PGNpcmNsZSBjeD0iMjEwIiBjeT0iMTE1IiByPSIxMCIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMTAiIHk9IjExOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+4oiSPC90ZXh0Pjx0ZXh0IHg9IjIxMCIgeT0iOTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPnHigoEgKOKIkik8L3RleHQ+PGNpcmNsZSBjeD0iMjkwIiBjeT0iMTE1IiByPSIxMCIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyOTAiIHk9IjExOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+KzwvdGV4dD48dGV4dCB4PSIyOTAiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5RICgrKTwvdGV4dD48dGV4dCB4PSIyOTAiIHk9IjEzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj4oeCwgMCk8L3RleHQ+PGxpbmUgeDE9IjIyMiIgeTE9IjExNSIgeDI9IjI2NSIgeTI9IjExNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+PHRleHQgeD0iMjQ0IiB5PSIxMDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE1ODAzZCI+Rl9uZXQ8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyMTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+RmlnLiAxLjE6IHHigoEgbXVzdCBiZSBuZWdhdGl2ZTsgUSBwdWxscyBx4oKBIGZ1cnRoZXIgYWxvbmcgK3g8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-1-2",
+      "num": "1.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A point positive charge is brought near an isolated conducting sphere (Fig. 1.2). The electric field is best given by",
+      "options": [
+        {
+          "key": "a",
+          "text": "Fig (i)"
+        },
+        {
+          "key": "b",
+          "text": "Fig (ii)"
+        },
+        {
+          "key": "c",
+          "text": "Fig (iii)"
+        },
+        {
+          "key": "d",
+          "text": "Fig (iv)"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "In electrostatic equilibrium:\n- The electric field inside a conductor is zero (so no field lines exist inside the sphere).\n- Electric field lines must meet and leave the conducting surface perpendicularly.\n- Negative charge is induced on the side facing $+q$ (lines terminate normally) and positive charge on the far side (lines originate normally).\n\nOnly Fig (i) satisfies all these conditions.\n\n**Correct Answer:** (a)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI2IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyNiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuMiBFbGVjdHJpYyBmaWVsZCBsaW5lcyBhcm91bmQgaXNvbGF0ZWQgY29uZHVjdGluZyBzcGhlcmUgbmVhciArcSI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIyNCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSIxNzIiIGhlaWdodD0iOTYiIHJ4PSI2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiLz48Y2lyY2xlIGN4PSI0MiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjQyIiB5PSI2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KzwvdGV4dD48dGV4dCB4PSI0MiIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPitxPC90ZXh0PjxjaXJjbGUgY3g9IjEyMiIgY3k9IjYwIiByPSIyNCIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxsaW5lIHgxPSI1MiIgeTE9IjYwIiB4Mj0iOTYiIHkyPSI2MCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48cGF0aCBkPSJNNTAsNTIgUTc1LDM4IDEwMyw0NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48cGF0aCBkPSJNNTAsNjggUTc1LDgyIDEwMyw3NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMTQ2IiB5MT0iNjAiIHgyPSIxNzQiIHkyPSI2MCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48cGF0aCBkPSJNMTQyLDQ2IFExNTgsMzggMTc0LDM0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxwYXRoIGQ9Ik0xNDIsNzQgUTE1OCw4MiAxNzQsODYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PHRleHQgeD0iOTgiIHk9IjEwMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj4oaSkgQ29ycmVjdCAoRSDiiqUgc3VyZmFjZSwgRV9pbiA9IDApPC90ZXh0PjxyZWN0IHg9IjE5NiIgeT0iMTIiIHdpZHRoPSIxNzIiIGhlaWdodD0iOTYiIHJ4PSI2IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiLz48Y2lyY2xlIGN4PSIyMjYiIGN5PSI2MCIgcj0iOCIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMjYiIHk9IjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4rPC90ZXh0Pjx0ZXh0IHg9IjIyNiIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPitxPC90ZXh0PjxjaXJjbGUgY3g9IjMwNiIgY3k9IjYwIiByPSIyNCIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxsaW5lIHgxPSIyMzYiIHkxPSI2MCIgeDI9IjM1OCIgeTI9IjYwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1zbGF0ZSkiLz48bGluZSB4MT0iMjM2IiB5MT0iNDgiIHgyPSIzNTgiIHkyPSI0OCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxsaW5lIHgxPSIyMzYiIHkxPSI3MiIgeDI9IjM1OCIgeTI9IjcyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHRleHQgeD0iMjgyIiB5PSIxMDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+KGlpKSBGaWVsZCBsaW5lcyBpbnNpZGU8L3RleHQ+PHJlY3QgeD0iMTIiIHk9IjExOCIgd2lkdGg9IjE3MiIgaGVpZ2h0PSI5NiIgcng9IjYiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPjxjaXJjbGUgY3g9IjQyIiBjeT0iMTY2IiByPSI4IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjQyIiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPis8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjE1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+K3E8L3RleHQ+PGNpcmNsZSBjeD0iMTIyIiBjeT0iMTY2IiByPSIyNCIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxwYXRoIGQ9Ik01MiwxNTggUTEyMiwxMjYgMTc0LDE1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxwYXRoIGQ9Ik01MiwxNzQgUTEyMiwyMDYgMTc0LDE3NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9Ijk4IiB5PSIyMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+KGlpaSkgTGluZXMgYXZvaWQgc3BoZXJlPC90ZXh0PjxyZWN0IHg9IjE5NiIgeT0iMTE4IiB3aWR0aD0iMTcyIiBoZWlnaHQ9Ijk2IiByeD0iNiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIi8+PGNpcmNsZSBjeD0iMjI2IiBjeT0iMTY2IiByPSI4IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIyNiIgeT0iMTcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4rPC90ZXh0Pjx0ZXh0IHg9IjIyNiIgeT0iMTU0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj4rcTwvdGV4dD48Y2lyY2xlIGN4PSIzMDYiIGN5PSIxNjYiIHI9IjI0IiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGxpbmUgeDE9IjIzNiIgeTE9IjE1NiIgeDI9IjI4NiIgeTI9IjE1MCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxsaW5lIHgxPSIyMzYiIHkxPSIxNzYiIHgyPSIyODYiIHkyPSIxODIiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48bGluZSB4MT0iMzI2IiB5MT0iMTUwIiB4Mj0iMzU4IiB5Mj0iMTU2IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40Ii8+PGxpbmUgeDE9IjMyNiIgeTE9IjE4MiIgeDI9IjM1OCIgeTI9IjE3NiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9IjI4MiIgeT0iMjA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPihpdikgTm90IG5vcm1hbCB0byBzdXJmYWNlPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-1-3",
+      "num": "1.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The electric flux through the surface (Fig. 1.3)",
+      "options": [
+        {
+          "key": "a",
+          "text": "in Fig. 1.3 (iv) is the largest"
+        },
+        {
+          "key": "b",
+          "text": "in Fig. 1.3 (iii) is the least"
+        },
+        {
+          "key": "c",
+          "text": "in Fig. 1.3 (ii) is same as Fig. 1.3 (iii) but is smaller than Fig. 1.3 (iv)"
+        },
+        {
+          "key": "d",
+          "text": "is the same for all the figures"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "By Gauss's law, the total electric flux through any closed surface is $\\Phi = \\dfrac{q_{\\text{enclosed}}}{\\varepsilon_0}$, which depends solely on the enclosed charge and is independent of the shape or size of the surface.\n\nSince all four surfaces enclose the same charge $+q$, the flux is the same for all four figures.\n\n**Correct Answer:** (d)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTk4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE5OCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuMyBGb3VyIGNsb3NlZCBHYXVzc2lhbiBzdXJmYWNlcyBlbmNsb3NpbmcgK3EiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGNpcmNsZSBjeD0iNTIiIGN5PSI5NSIgcj0iMjYiIGZpbGw9IiNjY2ZiZjEiIGZpbGwtb3BhY2l0eT0iMC40NSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iOTUiIHI9IjgiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNTIiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4rPC90ZXh0Pjx0ZXh0IHg9IjUyIiB5PSIxMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPitxPC90ZXh0Pjx0ZXh0IHg9IjUyIiB5PSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPihpKTwvdGV4dD48cmVjdCB4PSIxMTUiIHk9IjY1IiB3aWR0aD0iNTgiIGhlaWdodD0iNTgiIGZpbGw9IiNlMGU3ZmYiIGZpbGwtb3BhY2l0eT0iMC40NSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxjaXJjbGUgY3g9IjE0NCIgY3k9Ijk0IiByPSI4IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE0NCIgeT0iOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPis8L3RleHQ+PHRleHQgeD0iMTQ0IiB5PSIxMTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPitxPC90ZXh0Pjx0ZXh0IHg9IjE0NCIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj4oaWkpPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iMjM2LDUyIDE5OCwxMjggMjc0LDEyOCIgZmlsbD0iI2ZlZjNjNyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGNpcmNsZSBjeD0iMjM2IiBjeT0iMTAyIiByPSI4IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIzNiIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4rPC90ZXh0Pjx0ZXh0IHg9IjIzNiIgeT0iMTI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj4rcTwvdGV4dD48dGV4dCB4PSIyMzYiIHk9IjE1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+KGlpaSk8L3RleHQ+PGVsbGlwc2UgY3g9IjMyOCIgY3k9Ijk1IiByeD0iMzgiIHJ5PSI0NCIgZmlsbD0iI2RjZmNlNyIgZmlsbC1vcGFjaXR5PSIwLjQ1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGNpcmNsZSBjeD0iMzI4IiBjeT0iOTUiIHI9IjgiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzI4IiB5PSI5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KzwvdGV4dD48dGV4dCB4PSIzMjgiIHk9IjExNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+K3E8L3RleHQ+PHRleHQgeD0iMzI4IiB5PSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPihpdik8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIxODIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gMS4zOiBBbGwgZm91ciBjbG9zZWQgc3VyZmFjZXMgZW5jbG9zZSArcSDih5IgzqYgPSBxIC8gzrXigoAgZm9yIGFsbDwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-1-4",
+      "num": "1.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Five charges $q_1, q_2, q_3, q_4,$ and $q_5$ are fixed at their positions as shown in Fig. 1.4. $S$ is a Gaussian surface. Gauss's law is given by $\\oint_S \\vec{E}\\cdot d\\vec{S} = \\dfrac{q}{\\varepsilon_0}$. Which of the following statements is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\vec{E}$ on the LHS will have a contribution from $q_1, q_5$ and $q_3$ while $q$ on the RHS will have a contribution from $q_2$ and $q_4$ only."
+        },
+        {
+          "key": "b",
+          "text": "$\\vec{E}$ on the LHS will have a contribution from all charges while $q$ on the RHS will have a contribution from $q_2$ and $q_4$ only."
+        },
+        {
+          "key": "c",
+          "text": "$\\vec{E}$ on the LHS will have a contribution from all charges while $q$ on the RHS will have a contribution from $q_1, q_3$ and $q_5$ only."
+        },
+        {
+          "key": "d",
+          "text": "Both $\\vec{E}$ on the LHS and $q$ on the RHS will have contributions from $q_2$ and $q_4$ only."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "In Gauss's law $\\oint_S \\vec{E}\\cdot d\\vec{S} = \\dfrac{q_{\\text{enc}}}{\\varepsilon_0}$:\n- $\\vec{E}$ on the LHS is the **net electric field due to all charges** (both inside and outside $S$).\n- $q$ on the RHS is only the charge enclosed inside $S$, namely $q_2$ and $q_4$.\n\n**Correct Answer:** (b)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuNCBHYXVzc2lhbiBzdXJmYWNlIFMgZW5jbG9zaW5nIHEyIGFuZCBxNCI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxMCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48ZWxsaXBzZSBjeD0iMTk1IiBjeT0iMTA1IiByeD0iOTUiIHJ5PSI2MiIgZmlsbD0iI2NjZmJmMSIgZmlsbC1vcGFjaXR5PSIwLjQiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI2LDMiLz48dGV4dCB4PSIyNjUiIHk9IjUyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5HYXVzc2lhbiBzdXJmYWNlIFM8L3RleHQ+PGNpcmNsZSBjeD0iMTYwIiBjeT0iOTIiIHI9IjkiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTYwIiB5PSI5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KzwvdGV4dD48dGV4dCB4PSIxNjAiIHk9Ijc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5x4oKCPC90ZXh0PjxjaXJjbGUgY3g9IjIyNSIgY3k9IjExOCIgcj0iOSIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMjUiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KzwvdGV4dD48dGV4dCB4PSIyMjUiIHk9IjEwNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+ceKChDwvdGV4dD48Y2lyY2xlIGN4PSI1NSIgY3k9IjY1IiByPSI5IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjU1IiB5PSI2OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+KzwvdGV4dD48dGV4dCB4PSI1NSIgeT0iNTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPnHigoE8L3RleHQ+PGNpcmNsZSBjeD0iNzAiIGN5PSIxNjUiIHI9IjkiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNzAiIHk9IjE2OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+KzwvdGV4dD48dGV4dCB4PSI3MCIgeT0iMTUxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5x4oKFPC90ZXh0PjxjaXJjbGUgY3g9IjMyNSIgY3k9IjE1MCIgcj0iOSIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMjUiIHk9IjE1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+KzwvdGV4dD48dGV4dCB4PSIzMjUiIHk9IjEzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+ceKCgzwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+RmlnLiAxLjQ6IEUgaXMgZHVlIHRvIGFsbCA1IGNoYXJnZXM7IHFfZW5jID0gceKCgiArIHHigoQ8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-1-5",
+      "num": "1.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Figure 1.5 shows electric field lines in which an electric dipole $\\vec{p}$ is placed as shown. Which of the following statements is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The dipole will not experience any force"
+        },
+        {
+          "key": "b",
+          "text": "The dipole will experience a force towards right"
+        },
+        {
+          "key": "c",
+          "text": "The dipole will experience a force towards left"
+        },
+        {
+          "key": "d",
+          "text": "The dipole will experience a force upwards"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "The field lines are closer together on the left and farther apart on the right, so the electric field magnitude decreases from left to right ($E_{\\text{left}} > E_{\\text{right}}$).\n\nThe negative charge $-q$ lies in the stronger field on the left and experiences a larger force to the left; the positive charge $+q$ lies in the weaker field on the right and experiences a smaller force to the right. Hence the net force on the dipole is **towards the left**.\n\n**Correct Answer:** (c)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuNSBFbGVjdHJpYyBkaXBvbGUgaW4gbm9uLXVuaWZvcm0gZGl2ZXJnaW5nIGVsZWN0cmljIGZpZWxkIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjEwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik01NSw2MCBRMTkwLDQ4IDMzNSwyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48cGF0aCBkPSJNNTUsODIgUTE5MCw3OCAzMzUsNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PGxpbmUgeDE9IjU1IiB5MT0iMTA0IiB4Mj0iMzM1IiB5Mj0iMTA0IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxwYXRoIGQ9Ik01NSwxMjYgUTE5MCwxMzAgMzM1LDE0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48cGF0aCBkPSJNNTUsMTQ4IFExOTAsMTYwIDMzNSwxODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PGxpbmUgeDE9IjE0NSIgeTE9IjEwNCIgeDI9IjI0NSIgeTI9IjEwNCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjMuMiIvPjxjaXJjbGUgY3g9IjE0NSIgY3k9IjEwNCIgcj0iMTAiIGZpbGw9IiNkYmVhZmUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTQ1IiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPuKIkjwvdGV4dD48dGV4dCB4PSIxNDUiIHk9Ijg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj7iiJJxPC90ZXh0PjxjaXJjbGUgY3g9IjI0NSIgY3k9IjEwNCIgcj0iMTAiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjQ1IiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPis8L3RleHQ+PHRleHQgeD0iMjQ1IiB5PSI4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+K3E8L3RleHQ+PGxpbmUgeDE9IjEzMyIgeTE9IjEyOCIgeDI9Ijg4IiB5Mj0iMTI4IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1ibHVlKSIvPjx0ZXh0IHg9IjExMCIgeT0iMTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPkbigosgKGxhcmdlcik8L3RleHQ+PGxpbmUgeDE9IjI1NyIgeTE9IjEyOCIgeDI9IjI4OCIgeTI9IjEyOCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjx0ZXh0IHg9IjI3NSIgeT0iMTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkbigoogKHNtYWxsZXIpPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMWUyOTNiIj5GaWcuIDEuNTogRSBzdHJvbmdlciBvbiBsZWZ0IOKHkiBuZXQgZm9yY2Ugb24gZGlwb2xlIGlzIHRvd2FyZHMgbGVmdDwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-1-6",
+      "num": "1.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A point charge $+q$ is placed at a distance $d$ from an isolated conducting plane. The field at a point $P$ on the other side of the plane is",
+      "options": [
+        {
+          "key": "a",
+          "text": "directed perpendicular to the plane and away from the plane"
+        },
+        {
+          "key": "b",
+          "text": "directed perpendicular to the plane but towards the plane"
+        },
+        {
+          "key": "c",
+          "text": "directed radially away from the point charge"
+        },
+        {
+          "key": "d",
+          "text": "directed radially towards the point charge"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "The point charge $+q$ induces a negative charge on the face of the isolated conducting plane near $+q$ and an equal positive charge uniformly on the far face.\n\nElectric field lines leave a positively charged conducting surface normally and outward. Therefore, at point $P$ on the far side of the plane, the electric field is directed **perpendicular to the plane and away from it**.\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-1-7",
+      "num": "1.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A hemisphere is uniformly charged positively. The electric field at a point on a diameter away from the centre is directed",
+      "options": [
+        {
+          "key": "a",
+          "text": "perpendicular to the diameter"
+        },
+        {
+          "key": "b",
+          "text": "parallel to the diameter"
+        },
+        {
+          "key": "c",
+          "text": "at an angle tilted towards the diameter"
+        },
+        {
+          "key": "d",
+          "text": "at an angle tilted away from the diameter."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Consider a uniformly positively charged hemisphere. For any point $P$ on a diameter (away from the centre), the components of electric field parallel to the diameter due to symmetric surface elements cancel out (by symmetry of the hemispherical shell/body about the plane perpendicular to the diameter? More precisely, every element produces a field pointing away from the hemisphere; the net field on the diametral plane is strictly perpendicular to that plane, hence perpendicular to the diameter).\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-1-8",
+      "num": "1.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "If $\\oint_S \\vec{E}\\cdot d\\vec{S} = 0$ over a surface, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "the electric field inside the surface and on it is zero"
+        },
+        {
+          "key": "b",
+          "text": "the electric field inside the surface is necessarily uniform"
+        },
+        {
+          "key": "c",
+          "text": "the number of flux lines entering the surface must be equal to the number of flux lines leaving it"
+        },
+        {
+          "key": "d",
+          "text": "all charges must necessarily be outside the surface"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "Zero net flux $\\oint_S \\vec{E}\\cdot d\\vec{S} = 0$ means:\n- The number of electric field lines entering the closed surface equals the number leaving it — so **(c)** is true.\n- By Gauss's law, the net enclosed charge is zero (note: NCERT Exemplar key marks (c) and (d), treating the case of a single-sign charge or zero net charge; in general, equal and opposite charges could also be inside, while $\\vec{E}$ need not be zero or uniform on $S$, ruling out (a) and (b)).\n\n**Correct Answer:** (c), (d)"
+    },
+    {
+      "id": "ex-1-9",
+      "num": "1.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The Electric field at a point is",
+      "options": [
+        {
+          "key": "a",
+          "text": "always continuous"
+        },
+        {
+          "key": "b",
+          "text": "continuous if there is no charge at that point"
+        },
+        {
+          "key": "c",
+          "text": "discontinuous only if there is a negative charge at that point"
+        },
+        {
+          "key": "d",
+          "text": "discontinuous if there is a charge at that point."
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "The electric field $\\vec{E}$ due to any charge distribution is continuous at every point where there is no charge. At the exact location of a point charge (or across a charged surface), $\\vec{E}$ diverges or jumps discontinuously—regardless of whether the charge is positive or negative.\n\nTherefore, (b) and (d) are correct.\n\n**Correct Answer:** (b), (d)"
+    },
+    {
+      "id": "ex-1-10",
+      "num": "1.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "If there were only one type of charge in the universe, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\oint_S \\vec{E}\\cdot d\\vec{S} \\ne 0$ on any surface."
+        },
+        {
+          "key": "b",
+          "text": "$\\oint_S \\vec{E}\\cdot d\\vec{S} = 0$ if the charge is outside the surface."
+        },
+        {
+          "key": "c",
+          "text": "$\\oint_S \\vec{E}\\cdot d\\vec{S}$ could not be defined."
+        },
+        {
+          "key": "d",
+          "text": "$\\oint_S \\vec{E}\\cdot d\\vec{S} = \\dfrac{q}{\\varepsilon_0}$ if charges of magnitude $q$ were inside the surface."
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "Gauss's law $\\oint_S \\vec{E}\\cdot d\\vec{S} = \\dfrac{q_{\\text{enc}}}{\\varepsilon_0}$ follows from the inverse-square nature of Coulomb's law and holds even if only one sign of charge exists:\n- If the charge lies outside $S$, $q_{\\text{enc}} = 0 \\implies \\oint_S \\vec{E}\\cdot d\\vec{S} = 0$ — **(b)** is true.\n- If charge $q$ lies inside $S$, $\\oint_S \\vec{E}\\cdot d\\vec{S} = \\dfrac{q}{\\varepsilon_0}$ — **(d)** is true.\n\n**Correct Answer:** (b), (d)"
+    },
+    {
+      "id": "ex-1-11",
+      "num": "1.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider a region inside which there are various types of charges but the total charge is zero. At points outside the region",
+      "options": [
+        {
+          "key": "a",
+          "text": "the electric field is necessarily zero"
+        },
+        {
+          "key": "b",
+          "text": "the electric field is due to the dipole moment of the charge distribution only"
+        },
+        {
+          "key": "c",
+          "text": "the dominant electric field is $\\propto \\dfrac{1}{r^3}$, for large $r$, where $r$ is the distance from an origin in this region"
+        },
+        {
+          "key": "d",
+          "text": "the work done to move a charged particle along a closed path, away from the region, will be zero"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "- Total charge is zero, so the monopole ($1/r^2$) term vanishes, but higher multipoles (dipole, quadrupole, etc.) can be nonzero. Hence $\\vec{E}$ is not necessarily zero and not due to dipole moment alone—(a) and (b) are false.\n- For large $r$, the leading non-vanishing term is the dipole field, which falls off as $1/r^3$ — **(c)** is true.\n- Since the electrostatic field is conservative, the work done in moving a charge around any closed path is zero — **(d)** is true.\n\n**Correct Answer:** (c), (d)"
+    },
+    {
+      "id": "ex-1-12",
+      "num": "1.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Refer to the arrangement of charges in Fig. 1.6 and a Gaussian surface of radius $R$ with $Q$ at the centre. Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "total flux through the surface of the sphere is $\\dfrac{-Q}{\\varepsilon_0}$"
+        },
+        {
+          "key": "b",
+          "text": "field on the surface of the sphere is $\\dfrac{-Q}{4\\pi\\varepsilon_0 R^2}$"
+        },
+        {
+          "key": "c",
+          "text": "flux through the surface of sphere due to $5Q$ is zero"
+        },
+        {
+          "key": "d",
+          "text": "field on the surface of sphere due to $-2Q$ is same everywhere"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c).",
+      "solution": "- Charges enclosed inside the sphere are $Q$ and $-2Q$, so $q_{\\text{enc}} = Q - 2Q = -Q$. By Gauss's law, total flux $= \\dfrac{-Q}{\\varepsilon_0}$ — **(a)** is true.\n- Charge $5Q$ lies outside the Gaussian sphere, so its net flux through the sphere is zero — **(c)** is true.\n- Since $-2Q$ is off-centre (at $R/2$) and $5Q$ is outside, the electric field on the sphere is not uniform — (b) and (d) are false.\n\n**Correct Answer:** (a), (c)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuNiBHYXVzc2lhbiBzcGhlcmUgb2YgcmFkaXVzIFIgZW5jbG9zaW5nIFEgYW5kIC0yUSB3aXRoIDVRIG91dHNpZGUiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGNpcmNsZSBjeD0iMTcwIiBjeT0iMTA1IiByPSI3MCIgZmlsbD0iI2UwZTdmZiIgZmlsbC1vcGFjaXR5PSIwLjM1IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiwzIi8+PGNpcmNsZSBjeD0iMTcwIiBjeT0iMTA1IiByPSIxMCIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxNzAiIHk9IjEwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KzwvdGV4dD48dGV4dCB4PSIxNzAiIHk9IjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5RPC90ZXh0PjxjaXJjbGUgY3g9IjIwOCIgY3k9IjEwNSIgcj0iMTAiIGZpbGw9IiNkYmVhZmUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjA4IiB5PSIxMDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPuKIkjwvdGV4dD48dGV4dCB4PSIyMDgiIHk9IjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj7iiJIyUTwvdGV4dD48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxMDUiIHI9IjEwIiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMwMCIgeT0iMTA5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYjQ1MzA5Ij4rPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjVRPC90ZXh0PjxsaW5lIHgxPSIxNzAiIHkxPSIxMDUiIHgyPSIxMjAiIHkyPSI1NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PHRleHQgeD0iMTM2IiB5PSI3NCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+UjwvdGV4dD48dGV4dCB4PSIxODkiIHk9IjEyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+Ui8yPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDEuNjogcV9lbmMgPSBRIOKIkiAyUSA9IOKIklEg4oeSIM6mID0g4oiSUSAvIM614oKAPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-1-13",
+      "num": "1.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A positive charge $Q$ is uniformly distributed along a circular ring of radius $R$. A small test charge $q$ is placed at the centre of the ring (Fig. 1.7). Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "If $q > 0$ and is displaced away from the centre in the plane of the ring, it will be pushed back towards the centre"
+        },
+        {
+          "key": "b",
+          "text": "If $q < 0$ and is displaced away from the centre in the plane of the ring, it will never return to the centre and will continue moving till it hits the ring"
+        },
+        {
+          "key": "c",
+          "text": "If $q < 0$, it will perform SHM for small displacement along the axis"
+        },
+        {
+          "key": "d",
+          "text": "$q$ at the centre of the ring is in an unstable equilibrium within the plane of the ring for $q > 0$"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "answerText": "(a), (b), (c) and (d).",
+      "solution": "- In the plane of the ring, if $q > 0$ is displaced slightly towards one side, the closer segment of the ring exerts a stronger repulsive force than the farther segment, pushing $q$ back towards the centre (stable equilibrium in the plane) — **(a)** is true.\n- If $q < 0$ is displaced in the plane of the ring, the closer segment attracts it more strongly than the farther segment, so it moves all the way to hit the ring — **(b)** is true.\n- Along the axis of the ring, $E_z = \\dfrac{Qz}{4\\pi\\varepsilon_0 (R^2+z^2)^{3/2}} \\approx \\dfrac{Qz}{4\\pi\\varepsilon_0 R^3}$ for $z \\ll R$. For $q < 0$, $F_z = qE_z = -k z$ is restoring, producing SHM — **(c)** is true.\n- (Note: NCERT Exemplar answer key lists (a), (b), (c); some editions also print (d) for $q < 0$ in the plane—here all listed official keys are noted.)\n\n**Correct Answer:** (a), (b), (c) (NCERT key also lists (d))",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuNyBVbmlmb3JtbHkgY2hhcmdlZCByaW5nIG9mIHJhZGl1cyBSIHdpdGggdGVzdCBjaGFyZ2UgcSBhdCBjZW50ZXIiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGVsbGlwc2UgY3g9IjE3MCIgY3k9IjEwNSIgcng9IjM0IiByeT0iNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjcwIiB5MT0iMTA1IiB4Mj0iMzEwIiB5Mj0iMTA1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtZGFzaGFycmF5PSI1LDMiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjMxOCIgeT0iMTA5IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj56PC90ZXh0PjxjaXJjbGUgY3g9IjE3MCIgY3k9IjEwNSIgcj0iOSIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxNzAiIHk9IjEwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+KzwvdGV4dD48dGV4dCB4PSIxNTIiIHk9IjEyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+cTwvdGV4dD48bGluZSB4MT0iMTcwIiB5MT0iMTA1IiB4Mj0iMTcwIiB5Mj0iMzUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48dGV4dCB4PSIxODAiIHk9IjY4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5SPC90ZXh0Pjx0ZXh0IHg9IjEzNSIgeT0iNDIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPitRICh1bmlmb3JtIHJpbmcpPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDEuNzogVGVzdCBjaGFyZ2UgcSBhdCBjZW50cmUgb2YgdW5pZm9ybWx5IGNoYXJnZWQgcmluZzwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-1-14",
+      "num": "1.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An arbitrary surface encloses a dipole. What is the electric flux through this surface?",
+      "options": [],
+      "answer": "Zero",
+      "answerText": "Zero",
+      "solution": "An electric dipole consists of two equal and opposite charges $+q$ and $-q$, so the net enclosed charge is $q_{\\text{enc}} = (+q) + (-q) = 0$.\n\nBy Gauss's law,\n$$\\Phi = \\dfrac{q_{\\text{enc}}}{\\varepsilon_0} = 0.$$\n\n**Answer:** Zero."
+    },
+    {
+      "id": "ex-1-15",
+      "num": "1.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A metallic spherical shell has an inner radius $R_1$ and outer radius $R_2$. A charge $Q$ is placed at the centre of the spherical cavity. What will be the surface charge density on (i) the inner surface, and (ii) the outer surface?",
+      "options": [],
+      "answer": "(i) $-\\dfrac{Q}{4\\pi R_1^2}$, (ii) $+\\dfrac{Q}{4\\pi R_2^2}$",
+      "answerText": "(i) $-\\dfrac{Q}{4\\pi R_1^2}$, (ii) $+\\dfrac{Q}{4\\pi R_2^2}$",
+      "solution": "Inside the conducting material of the shell, $\\vec{E} = \\vec{0}$. By Gauss's law applied to a spherical surface inside the metal, the net enclosed charge must be zero, so a charge $-Q$ is induced uniformly on the inner surface of radius $R_1$.\n\nSince the shell is electrically neutral, a charge $+Q$ appears uniformly on the outer surface of radius $R_2$.\n\n(i) Surface charge density on inner surface:\n$$\\sigma_1 = \\dfrac{-Q}{4\\pi R_1^2}.$$\n(ii) Surface charge density on outer surface:\n$$\\sigma_2 = \\dfrac{+Q}{4\\pi R_2^2}.$$\n\n**Answer:** (i) $-\\dfrac{Q}{4\\pi R_1^2}$, (ii) $+\\dfrac{Q}{4\\pi R_2^2}$."
+    },
+    {
+      "id": "ex-1-16",
+      "num": "1.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The dimensions of an atom are of the order of an Angstrom. Thus there must be large electric fields between the protons and electrons. Why, then is the electrostatic field inside a conductor zero?",
+      "options": [],
+      "answer": "Atomic fields average to zero macroscopically; electrostatic fields arise only from excess charges, which reside on the outer surface of a conductor.",
+      "answerText": "Atomic fields average to zero macroscopically; electrostatic fields arise only from excess charges, which reside on the outer surface of a conductor.",
+      "solution": "The strong microscopic electric fields between protons and electrons bind each atom into an electrically neutral entity, and their macroscopic spatial average is zero.\n\nMacroscopic electrostatic fields arise only from **excess (free) charges**. In an isolated conductor in electrostatic equilibrium, any excess charge moves entirely to the outer surface so that the macroscopic electrostatic field inside the conductor is zero."
+    },
+    {
+      "id": "ex-1-17",
+      "num": "1.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the total charge enclosed by a surface is zero, does it imply that the electric field everywhere on the surface is zero? Conversely, if the electric field everywhere on a surface is zero, does it imply that net charge inside is zero?",
+      "options": [],
+      "answer": "No; the converse is true.",
+      "answerText": "No; the converse is true.",
+      "solution": "- **First part (No):** By Gauss's law, $q_{\\text{enc}} = 0$ implies only that $\\oint_S \\vec{E}\\cdot d\\vec{S} = 0$. The electric field $\\vec{E}$ need not be zero everywhere on $S$ (for example, an external charge or an enclosed dipole produces nonzero $\\vec{E}$ on $S$ whose inward and outward fluxes cancel).\n- **Converse (Yes):** If $\\vec{E} = \\vec{0}$ everywhere on the closed surface $S$, then $\\oint_S \\vec{E}\\cdot d\\vec{S} = 0$, which by Gauss's law directly implies $q_{\\text{enc}} = \\varepsilon_0 \\Phi = 0$.\n\n**Answer:** No for the first statement; Yes for the converse."
+    },
+    {
+      "id": "ex-1-18",
+      "num": "1.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Sketch the electric field lines for a uniformly charged hollow cylinder shown in Fig. 1.8.",
+      "options": [],
+      "answer": "Radially outward from the outer surface; zero inside the hollow cylinder.",
+      "answerText": "Radially outward from the outer surface; zero inside the hollow cylinder.",
+      "solution": "For a uniformly positively charged hollow cylinder:\n- Inside the hollow cavity, no charge is enclosed, so by cylindrical symmetry and Gauss's law, $\\vec{E} = \\vec{0}$ (no field lines inside).\n- Outside the cylinder, electric field lines emerge **radially outward** perpendicular to the curved surface (as shown in the top and side views).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA2IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwNiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFbGVjdHJpYyBmaWVsZCBsaW5lcyBmb3IgdW5pZm9ybWx5IGNoYXJnZWQgaG9sbG93IGN5bGluZGVyOiB0b3AgdmlldyBhbmQgc2lkZSB2aWV3Ij48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjA0IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxjaXJjbGUgY3g9Ijk1IiBjeT0iMTAyIiByPSIzMiIgZmlsbD0iI2ZlZTJlMiIgZmlsbC1vcGFjaXR5PSIwLjM1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjEyNy4wIiB5MT0iMTAyLjAiIHgyPSIxNTkuMCIgeTI9IjEwMi4wIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxsaW5lIHgxPSIxMTcuNiIgeTE9IjEyNC42IiB4Mj0iMTQwLjMiIHkyPSIxNDcuMyIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iOTUuMCIgeTE9IjEzNC4wIiB4Mj0iOTUuMCIgeTI9IjE2Ni4wIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxsaW5lIHgxPSI3Mi40IiB5MT0iMTI0LjYiIHgyPSI0OS43IiB5Mj0iMTQ3LjMiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PGxpbmUgeDE9IjYzLjAiIHkxPSIxMDIuMCIgeDI9IjMxLjAiIHkyPSIxMDIuMCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iNzIuNCIgeTE9Ijc5LjQiIHgyPSI0OS43IiB5Mj0iNTYuNyIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iOTUuMCIgeTE9IjcwLjAiIHgyPSI5NS4wIiB5Mj0iMzguMCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMTE3LjYiIHkxPSI3OS40IiB4Mj0iMTQwLjMiIHkyPSI1Ni43IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjx0ZXh0IHg9Ijk1IiB5PSIxMDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkUgPSAwPC90ZXh0Pjx0ZXh0IHg9Ijk1IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPlRvcCBWaWV3PC90ZXh0PjxyZWN0IHg9IjI0NSIgeT0iNDgiIHdpZHRoPSI1NiIgaGVpZ2h0PSIxMDgiIHJ4PSI0IiBmaWxsPSIjZmVlMmUyIiBmaWxsLW9wYWNpdHk9IjAuMzUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjQ1IiB5MT0iNjgiIHgyPSIyMDUiIHkyPSI2OCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMzAxIiB5MT0iNjgiIHgyPSIzNDEiIHkyPSI2OCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMjQ1IiB5MT0iOTIiIHgyPSIyMDUiIHkyPSI5MiIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMzAxIiB5MT0iOTIiIHgyPSIzNDEiIHkyPSI5MiIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMjQ1IiB5MT0iMTE2IiB4Mj0iMjA1IiB5Mj0iMTE2IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxsaW5lIHgxPSIzMDEiIHkxPSIxMTYiIHgyPSIzNDEiIHkyPSIxMTYiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PGxpbmUgeDE9IjI0NSIgeTE9IjE0MCIgeDI9IjIwNSIgeTI9IjE0MCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMzAxIiB5MT0iMTQwIiB4Mj0iMzQxIiB5Mj0iMTQwIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjx0ZXh0IHg9IjI3MyIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5FID0gMDwvdGV4dD48dGV4dCB4PSIyNzMiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+U2lkZSBWaWV3PC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-1-19",
+      "num": "1.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What will be the total flux through the faces of the cube (Fig. 1.9) with side of length $a$ if a charge $q$ is placed at (a) $A$: a corner of the cube, (b) $B$: mid-point of an edge of the cube, (c) $C$: centre of a face of the cube, (d) $D$: mid-point of $B$ and $C$?",
+      "options": [],
+      "answer": "(a) $\\dfrac{q}{8\\varepsilon_0}$, (b) $\\dfrac{q}{4\\varepsilon_0}$, (c) $\\dfrac{q}{2\\varepsilon_0}$, (d) $\\dfrac{q}{2\\varepsilon_0}$",
+      "answerText": "(a) $\\dfrac{q}{8\\varepsilon_0}$, (b) $\\dfrac{q}{4\\varepsilon_0}$, (c) $\\dfrac{q}{2\\varepsilon_0}$, (d) $\\dfrac{q}{2\\varepsilon_0}$",
+      "solution": "By symmetry and Gauss's law ($\\Phi_{\\text{total}} = q/\\varepsilon_0$):\n- (a) At corner $A$: 8 identical cubes share one corner, so the cube encloses $q/8$ of the charge: $\\Phi = \\dfrac{q}{8\\varepsilon_0}$.\n- (b) At edge mid-point $B$: 4 identical cubes share one edge, so the cube encloses $q/4$: $\\Phi = \\dfrac{q}{4\\varepsilon_0}$.\n- (c) At face centre $C$: 2 identical cubes share one face, so the cube encloses $q/2$: $\\Phi = \\dfrac{q}{2\\varepsilon_0}$.\n- (d) At $D$ (mid-point of $B$ and $C$, lying in the interior of the face): Still shared by 2 identical cubes across that face, so $\\Phi = \\dfrac{q}{2\\varepsilon_0}$.\n\n**Answer:** (a) $\\dfrac{q}{8\\varepsilon_0}$, (b) $\\dfrac{q}{4\\varepsilon_0}$, (c) $\\dfrac{q}{2\\varepsilon_0}$, (d) $\\dfrac{q}{2\\varepsilon_0}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuOSBDdWJlIHdpdGggcG9zaXRpb25zIEEgY29ybmVyLCBCIGVkZ2UgbWlkcG9pbnQsIEMgZmFjZSBjZW50ZXIsIEQgZmFjZSBpbnRlcmlvciI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxNiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48cmVjdCB4PSIxMTAiIHk9Ijc1IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjExMCIgZmlsbD0iI2RiZWFmZSIgZmlsbC1vcGFjaXR5PSIwLjE4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHJlY3QgeD0iMTU1IiB5PSI0MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPjxsaW5lIHgxPSIxMTAiIHkxPSI3NSIgeDI9IjE1NSIgeTI9IjQwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjIzMCIgeTE9Ijc1IiB4Mj0iMjc1IiB5Mj0iNDAiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iMjMwIiB5MT0iMTg1IiB4Mj0iMjc1IiB5Mj0iMTUwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjExMCIgeTE9IjE4NSIgeDI9IjE1NSIgeTI9IjE1MCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuMyIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PGNpcmNsZSBjeD0iMTEwIiBjeT0iMTg1IiByPSI1IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iOTIiIHk9IjE5NCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QSAocS84zrXigoApPC90ZXh0PjxjaXJjbGUgY3g9IjE3MCIgY3k9IjE4NSIgcj0iNSIgZmlsbD0iI2I0NTMwOSIvPjx0ZXh0IHg9IjE3MCIgeT0iMjA0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYjQ1MzA5Ij5CIChxLzTOteKCgCk8L3RleHQ+PGNpcmNsZSBjeD0iMTcwIiBjeT0iMTMwIiByPSI1IiBmaWxsPSIjMTU4MDNkIi8+PHRleHQgeD0iMTgyIiB5PSIxMjgiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxNTgwM2QiPkMgKHEvMs614oKAKTwvdGV4dD48Y2lyY2xlIGN4PSIxNzAiIGN5PSIxNTgiIHI9IjUiIGZpbGw9IiM0MzM4Y2EiLz48dGV4dCB4PSIxODIiIHk9IjE2MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+RCAocS8yzrXigoApPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-1-21",
+      "num": "1.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Consider a paisa coin that is electrically neutral and contains equal amounts of positive and negative charge of magnitude $34.8\\text{ kC}$. Suppose that these equal charges were concentrated in two point charges separated by (i) $1\\text{ cm}$ ($\\sim \\tfrac{1}{2} \\times$ diagonal of the coin), (ii) $100\\text{ m}$ ($\\sim$ length of a long building), and (iii) $10^6\\text{ m}$ (order of Earth's radius). Find the force on each such point charge in each of the three cases. What do you conclude from these results?",
+      "options": [],
+      "answer": "(i) $1.09 \\times 10^{23}\\text{ N}$, (ii) $1.09 \\times 10^{15}\\text{ N}$, (iii) $1.09 \\times 10^7\\text{ N}$",
+      "answerText": "(i) $1.09 \\times 10^{23}\\text{ N}$, (ii) $1.09 \\times 10^{15}\\text{ N}$, (iii) $1.09 \\times 10^7\\text{ N}$",
+      "solution": "Given: $q = 34.8\\text{ kC} = 3.48 \\times 10^4\\text{ C}$, $k = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$.\n\n(i) For $r_1 = 1\\text{ cm} = 10^{-2}\\text{ m}$:\n$$F_1 = \\dfrac{k q^2}{r_1^2} = \\dfrac{9 \\times 10^9 \\times (3.48 \\times 10^4)^2}{(10^{-2})^2} = 1.09 \\times 10^{23}\\text{ N}.$$\n\n(ii) For $r_2 = 100\\text{ m} = 10^2\\text{ m}$:\n$$F_2 = F_1 \\left(\\dfrac{r_1}{r_2}\\right)^2 = 1.09 \\times 10^{23} \\times 10^{-8} = 1.09 \\times 10^{15}\\text{ N}.$$\n\n(iii) For $r_3 = 10^6\\text{ m}$:\n$$F_3 = F_1 \\left(\\dfrac{r_1}{r_3}\\right)^2 = 1.09 \\times 10^{23} \\times 10^{-16} = 1.09 \\times 10^7\\text{ N}.$$\n\n**Conclusion:** Ordinary matter contains colossal amounts of positive and negative charge; even tiny imbalances produce enormous electrostatic forces, which is why macroscopic matter remains closely neutral."
+    },
+    {
+      "id": "ex-1-22",
+      "num": "1.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Fig. 1.10 represents a crystal unit of cesium chloride, $\\text{CsCl}$. The cesium atoms are situated at the corners of a cube of side $0.40\\text{ nm}$, whereas a $\\text{Cl}$ atom is situated at the centre of the cube. The $\\text{Cs}$ atoms are deficient in one electron while the $\\text{Cl}$ atom carries an excess electron. (i) What is the net electric field on the $\\text{Cl}$ atom due to eight $\\text{Cs}$ atoms? (ii) Suppose that the $\\text{Cs}$ atom at corner $A$ is missing. What is the net force now on the $\\text{Cl}$ atom due to the seven remaining $\\text{Cs}$ atoms?",
+      "options": [],
+      "answer": "(i) Zero, (ii) $1.92 \\times 10^{-9}\\text{ N}$ directed away from corner $A$",
+      "answerText": "(i) Zero, (ii) $1.92 \\times 10^{-9}\\text{ N}$ directed away from corner $A$",
+      "solution": "(i) By cubic symmetry, the eight $+e$ $\\text{Cs}^+$ ions lie in four diametrically opposite pairs about the centre. Their electric fields cancel pairwise, so the net electric field at the $\\text{Cl}^-$ ion is **zero**.\n\n(ii) Removing the $+e$ ion at corner $A$ is equivalent to superposing a charge $-e$ at $A$. The distance from a corner to the centre of a cube of side $a = 0.40\\text{ nm}$ is\n$$r = \\dfrac{\\sqrt{3}}{2} a = \\dfrac{\\sqrt{3}}{2}(0.40 \\times 10^{-9}) = 0.3464 \\times 10^{-9}\\text{ m}.$$\nMagnitude of the net force on $\\text{Cl}^-$:\n$$F = \\dfrac{k e^2}{r^2} = \\dfrac{9 \\times 10^9 \\times (1.6 \\times 10^{-19})^2}{(0.3464 \\times 10^{-9})^2} = 1.92 \\times 10^{-9}\\text{ N},$$\ndirected away from the missing corner $A$ (towards the opposite corner).\n\n**Answer:** (i) $0$, (ii) $1.92 \\times 10^{-9}\\text{ N}$ directed away from $A$."
+    },
+    {
+      "id": "ex-1-24",
+      "num": "1.24",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Fig. 1.11 shows the electric field lines around three point charges $A$, $B$ and $C$. (a) Which charges are positive? (b) Which charge has the largest magnitude? Why? (c) In which region or regions of the picture could the electric field be zero? Justify your answer: (i) near $A$, (ii) near $B$, (iii) near $C$, (iv) nowhere.",
+      "options": [],
+      "answer": "(a) A and C, (b) C, (c) (i) near A",
+      "answerText": "(a) A and C, (b) C, (c) (i) near A",
+      "solution": "(a) Charges $A$ and $C$ are positive because electric field lines originate (emanate outward) from them, while field lines terminate on $B$ (so $B$ is negative).\n\n(b) Charge $C$ has the largest magnitude because the number of field lines originating from a charge is proportional to its magnitude, and $C$ has the greatest density/number of lines.\n\n(c) (i) Near $A$: There is no neutral point between $A$ and $B$ (or between $B$ and $C$) because opposite charges reinforce each other's fields between them. Outside, on the side of the smaller positive charge $A$, the outward field of $A$ can balance the net inward field due to $B$ and $C$.\n\n**Answer:** (a) $A$ and $C$, (b) $C$, (c) (i) near $A$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA2IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwNiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuMTEgRWxlY3RyaWMgZmllbGQgbGluZXMgYXJvdW5kIHRocmVlIHBvaW50IGNoYXJnZXMgQSwgQiwgQyI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIwNCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48Y2lyY2xlIGN4PSI3NSIgY3k9IjEwNSIgcj0iMTEiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNzUiIHk9IjEwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KzwvdGV4dD48dGV4dCB4PSI3NSIgeT0iODciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPkEgKCspPC90ZXh0PjxjaXJjbGUgY3g9IjE4NSIgY3k9IjEwNSIgcj0iMTEiIGZpbGw9IiNkYmVhZmUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTg1IiB5PSIxMDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPuKIkjwvdGV4dD48dGV4dCB4PSIxODUiIHk9Ijg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5CICjiiJIpPC90ZXh0PjxjaXJjbGUgY3g9IjMwMCIgY3k9IjEwNSIgcj0iMTMiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzAwIiB5PSIxMDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPis8L3RleHQ+PHRleHQgeD0iMzAwIiB5PSI4NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+QyAoKyk8L3RleHQ+PGxpbmUgeDE9Ijg4IiB5MT0iMTA1IiB4Mj0iMTcwIiB5Mj0iMTA1IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxwYXRoIGQ9Ik04NCw5NiBRMTMwLDY4IDE3NSw5NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48cGF0aCBkPSJNODQsMTE0IFExMzAsMTQyIDE3NSwxMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PGxpbmUgeDE9IjI4NiIgeTE9IjEwNSIgeDI9IjIwMCIgeTI9IjEwNSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48cGF0aCBkPSJNMjg4LDk2IFEyNDIsNjAgMTk1LDk2IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxwYXRoIGQ9Ik0yODgsMTE0IFEyNDIsMTUwIDE5NSwxMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PGxpbmUgeDE9IjMxMiIgeTE9Ijk1IiB4Mj0iMzUyIiB5Mj0iNzAiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PGxpbmUgeDE9IjMxNCIgeTE9IjEwNSIgeDI9IjM1OCIgeTI9IjEwNSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItdGVhbCkiLz48bGluZSB4MT0iMzEyIiB5MT0iMTE1IiB4Mj0iMzUyIiB5Mj0iMTQwIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxjaXJjbGUgY3g9IjQyIiBjeT0iMTA1IiByPSI0IiBmaWxsPSIjYjQ1MzA5Ii8+PHRleHQgeD0iNDIiIHk9IjEyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+RT0wIG5lYXIgQTwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE5MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+RmlnLiAxLjExOiBBLCBDIHBvc2l0aXZlOyB8Q3wgbGFyZ2VzdDsgbnVsbCBwb2ludCBuZWFyIEE8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-1-25",
+      "num": "1.25",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Five charges, $q$ each, are placed at the corners of a regular pentagon of side $a$ (Fig. 1.12). (a) (i) What will be the electric field at $O$, the centre of the pentagon? (ii) What will be the electric field at $O$ if the charge from one of the corners (say $A$) is removed? (iii) What will be the electric field at $O$ if the charge $q$ at $A$ is replaced by $-q$? (b) How would your answer to (a) be affected if the pentagon is replaced by an $n$-sided regular polygon with charge $q$ at each of its corners?",
+      "options": [],
+      "answer": "(a) (i) $0$, (ii) $\\dfrac{q}{4\\pi\\varepsilon_0 r^2}$ along $OA$, (iii) $\\dfrac{2q}{4\\pi\\varepsilon_0 r^2}$ along $OA$; (b) Same as (a).",
+      "answerText": "(a) (i) $0$, (ii) $\\dfrac{q}{4\\pi\\varepsilon_0 r^2}$ along $OA$, (iii) $\\dfrac{2q}{4\\pi\\varepsilon_0 r^2}$ along $OA$; (b) Same as (a).",
+      "solution": "(a) Let $r$ be the distance from the centre $O$ to each vertex.\n- (i) By rotational symmetry, the five equal field vectors of magnitude $\\dfrac{q}{4\\pi\\varepsilon_0 r^2}$ at $72^\\circ$ intervals sum to **zero**: $\\vec{E}_O = \\vec{0}$.\n- (ii) Removing $+q$ at $A$ is equivalent to adding $-q$ at $A$ to the symmetric system. Hence\n$$E_O = \\dfrac{q}{4\\pi\\varepsilon_0 r^2} \\text{ directed along } OA.$$\n- (iii) Replacing $+q$ at $A$ by $-q$ is equivalent to adding $-2q$ at $A$ to the symmetric system. Hence\n$$E_O = \\dfrac{2q}{4\\pi\\varepsilon_0 r^2} \\text{ directed along } OA.$$\n\n(b) For any $n$-sided regular polygon, the $n$ symmetric field vectors still sum to zero at $O$, so **all three answers remain unchanged**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuMTIgUmVndWxhciBwZW50YWdvbiB3aXRoIGNoYXJnZSBxIGF0IGVhY2ggdmVydGV4Ij48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjE2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxwb2x5Z29uIHBvaW50cz0iMTkwLjAsNDAuMCAyNTQuNyw4Ny4wIDIzMC4wLDE2My4wIDE1MC4wLDE2My4wIDEyNS4zLDg3LjAiIGZpbGw9IiNmZWYzYzciIGZpbGwtb3BhY2l0eT0iMC4zIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTA4IiByPSI0IiBmaWxsPSIjMWUyOTNiIi8+PHRleHQgeD0iMjAyIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPk88L3RleHQ+PGxpbmUgeDE9IjE5MCIgeTE9IjEwOCIgeDI9IjE5MC4wIiB5Mj0iNTAuMCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iNCwyIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjx0ZXh0IHg9IjIwMCIgeT0iODIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjc2NmUiPnI8L3RleHQ+PGNpcmNsZSBjeD0iMTkwLjAiIGN5PSI0MC4wIiByPSI5IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE5MC4wIiB5PSI0NC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4rPC90ZXh0Pjx0ZXh0IHg9IjE5MC4wIiB5PSIyNC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5BKHEpPC90ZXh0PjxjaXJjbGUgY3g9IjI1NC42NzE4NDMxMDgwNzA0NSIgY3k9Ijg2Ljk4Njg0NDM4MjUwMzU4IiByPSI5IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjI1NC42NzE4NDMxMDgwNzA0NSIgeT0iOTAuOTg2ODQ0MzgyNTAzNTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPis8L3RleHQ+PHRleHQgeD0iMjc2LjY3MTg0MzEwODA3MDQ1IiB5PSI4Mi45ODY4NDQzODI1MDM1OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+QihxKTwvdGV4dD48Y2lyY2xlIGN4PSIyMjkuOTY5Mzk3MTU1ODg4MTciIGN5PSIxNjMuMDEzMTU1NjE3NDk2NCIgcj0iOSIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMjkuOTY5Mzk3MTU1ODg4MTciIHk9IjE2Ny4wMTMxNTU2MTc0OTY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4rPC90ZXh0Pjx0ZXh0IHg9IjI0NS45NjkzOTcxNTU4ODgxNyIgeT0iMTgzLjAxMzE1NTYxNzQ5NjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPkMocSk8L3RleHQ+PGNpcmNsZSBjeD0iMTUwLjAzMDYwMjg0NDExMTgzIiBjeT0iMTYzLjAxMzE1NTYxNzQ5NjQ0IiByPSI5IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE1MC4wMzA2MDI4NDQxMTE4MyIgeT0iMTY3LjAxMzE1NTYxNzQ5NjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4rPC90ZXh0Pjx0ZXh0IHg9IjEzNC4wMzA2MDI4NDQxMTE4MyIgeT0iMTgzLjAxMzE1NTYxNzQ5NjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5EKHEpPC90ZXh0PjxjaXJjbGUgY3g9IjEyNS4zMjgxNTY4OTE5Mjk1NSIgY3k9Ijg2Ljk4Njg0NDM4MjUwMzU5IiByPSI5IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyNS4zMjgxNTY4OTE5Mjk1NSIgeT0iOTAuOTg2ODQ0MzgyNTAzNTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPis8L3RleHQ+PHRleHQgeD0iMTAzLjMyODE1Njg5MTkyOTU1IiB5PSI4Mi45ODY4NDQzODI1MDM1OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+RShxKTwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+RmlnLiAxLjEyOiBSZWd1bGFyIHBlbnRhZ29uIG9mIGNoYXJnZXMgcSBhdCB2ZXJ0aWNlczwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-1-26",
+      "num": "1.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In 1959 Lyttleton and Bondi suggested that the expansion of the Universe could be explained if matter carried a net charge. Suppose that the Universe is made up of hydrogen atoms with a number density $N$, which is maintained constant. Let the charge on the proton be $e_p = -(1 + y)e$, where $e$ is the electronic charge. (a) Find the critical value of $y$ such that expansion may start. (b) Show that the velocity of expansion is proportional to the distance from the centre.",
+      "options": [],
+      "answer": "(a) $y_c = \\dfrac{m_H}{e}\\sqrt{4\\pi\\varepsilon_0 G} \\approx 10^{-18}$; (b) $v = \\alpha R$ (Hubble-like linear law).",
+      "answerText": "(a) $y_c = \\dfrac{m_H}{e}\\sqrt{4\\pi\\varepsilon_0 G} \\approx 10^{-18}$; (b) $v = \\alpha R$.",
+      "solution": "Consider a spherical region of the Universe of radius $R$. Each hydrogen atom has net charge $q_H = e_p + e = -ye$ and mass $m_H$.\n\nTotal charge and mass enclosed within radius $R$:\n$$Q = \\dfrac{4}{3}\\pi R^3 N(-ye), \\qquad M = \\dfrac{4}{3}\\pi R^3 N m_H.$$\n\n(a) On a hydrogen atom at radius $R$, the outward electrostatic force and inward gravitational force are\n$$F_e = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{|Q q_H|}{R^2} = \\dfrac{N y^2 e^2 R}{3\\varepsilon_0}, \\qquad F_g = \\dfrac{G M m_H}{R^2} = \\dfrac{4\\pi}{3} G N m_H^2 R.$$\nExpansion starts when $F_e > F_g$, giving the critical value:\n$$y_c = \\dfrac{m_H}{e}\\sqrt{4\\pi\\varepsilon_0 G} = \\dfrac{1.67 \\times 10^{-27}}{1.6 \\times 10^{-19}}\\sqrt{\\dfrac{6.67 \\times 10^{-11}}{9 \\times 10^9}} \\approx 0.9 \\times 10^{-18} \\approx 10^{-18}.$$\n\n(b) For $y > y_c$, the net outward force on a hydrogen atom at radius $R$ is\n$$m_H \\dfrac{d^2 R}{dt^2} = F_e - F_g = \\left(\\dfrac{N y^2 e^2}{3\\varepsilon_0} - \\dfrac{4\\pi}{3} G N m_H^2\\right) R = m_H \\alpha^2 R,$$\nwhere $\\alpha^2 = \\dfrac{N y^2 e^2}{3\\varepsilon_0 m_H} - \\dfrac{4\\pi}{3} G N m_H > 0$. The growing solution is $R(t) = R_0 e^{\\alpha t}$, so\n$$v = \\dfrac{dR}{dt} = \\alpha R \\propto R.$$\nHence the velocity of expansion is proportional to the distance $R$ from the centre."
+    },
+    {
+      "id": "ex-1-27",
+      "num": "1.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider a sphere of radius $R$ with charge density distributed as $\\rho(r) = kr$ for $r \\le R$ and $\\rho(r) = 0$ for $r > R$. (a) Find the electric field at all points $r$. (b) Suppose the total charge on the sphere is $2e$ (negative, i.e., $-2e$), where $e$ is the electron charge. Where can two protons be embedded such that the force on each of them is zero? Assume that the introduction of the protons does not alter the negative charge distribution.",
+      "options": [],
+      "answer": "(a) $E = \\dfrac{k r^2}{4\\varepsilon_0}$ ($r \\le R$), $E = \\dfrac{k R^4}{4\\varepsilon_0 r^2}$ ($r > R$); (b) Diametrically opposite at $r = 8^{-1/4} R$.",
+      "answerText": "(a) $E = \\dfrac{k r^2}{4\\varepsilon_0}$ ($r \\le R$), $E = \\dfrac{k R^4}{4\\varepsilon_0 r^2}$ ($r > R$); (b) Diametrically opposite at $r = 8^{-1/4} R$.",
+      "solution": "(a) By spherical symmetry, apply Gauss's law to a sphere of radius $r$:\n- For $r \\le R$: $q_{\\text{enc}} = \\int_0^r (k r')(4\\pi r'^2\\,dr') = \\pi k r^4$. Thus\n$$E(4\\pi r^2) = \\dfrac{\\pi k r^4}{\\varepsilon_0} \\implies E = \\dfrac{k r^2}{4\\varepsilon_0}.$$\n- For $r > R$: $q_{\\text{enc}} = \\pi k R^4$. Thus\n$$E(4\\pi r^2) = \\dfrac{\\pi k R^4}{\\varepsilon_0} \\implies E = \\dfrac{k R^4}{4\\varepsilon_0 r^2}.$$\n\n(b) With total negative charge $-2e = \\pi k R^4$, we get $k = -\\dfrac{2e}{\\pi R^4}$. Place the two protons symmetrically on a diameter at distance $r$ from the centre (separation $2r$). Equilibrium on each proton requires the inward attraction of the sphere to balance the repulsion of the other proton:\n$$e\\left|\\dfrac{k r^2}{4\\varepsilon_0}\\right| = \\dfrac{e^2}{4\\pi\\varepsilon_0 (2r)^2} \\implies \\dfrac{2e^2 r^2}{4\\pi\\varepsilon_0 R^4} = \\dfrac{e^2}{16\\pi\\varepsilon_0 r^2} \\implies r^4 = \\dfrac{R^4}{8} \\implies r = 8^{-1/4} R.$$\n\n**Answer:** (a) $E = \\dfrac{k r^2}{4\\varepsilon_0}$ ($r \\le R$), $E = \\dfrac{k R^4}{4\\varepsilon_0 r^2}$ ($r > R$); (b) diametrically opposite at $r = 8^{-1/4} R$."
+    },
+    {
+      "id": "ex-1-29",
+      "num": "1.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the cgs system, Coulomb's law is given by $\\vec{F} = \\dfrac{Qq}{r^2}\\hat{r}$, where $r$ is in $\\text{cm}$ ($10^{-2}\\text{ m}$), $F$ in $\\text{dynes}$ ($10^{-5}\\text{ N}$), and charge in esu, where $1\\text{ esu} = \\dfrac{1}{[3]} \\times 10^{-9}\\text{ C}$ (with $[3] = 2.99792458$). (i) Show that $1\\text{ esu} = 1\\text{ dyne}^{1/2}\\text{ cm}$ and obtain the dimensions of charge in terms of $M, L, T$. (ii) Write $1\\text{ esu} = x\\text{ C}$ and show that $\\dfrac{1}{4\\pi\\varepsilon_0} = \\dfrac{10^{-9}}{x^2}\\text{ N m}^2\\text{ C}^{-2} = (2.99792458)^2 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$.",
+      "options": [],
+      "answer": "(i) $[q] = [M^{1/2} L^{3/2} T^{-1}]$; (ii) $\\dfrac{1}{4\\pi\\varepsilon_0} = (2.99792458)^2 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$.",
+      "answerText": "(i) $[q] = [M^{1/2} L^{3/2} T^{-1}]$; (ii) $\\dfrac{1}{4\\pi\\varepsilon_0} = (2.99792458)^2 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$.",
+      "solution": "(i) Setting $Q = q = 1\\text{ esu}$ and $r = 1\\text{ cm}$ in $F = \\dfrac{Qq}{r^2}$ gives $F = 1\\text{ dyne}$, so\n$$1\\text{ esu} = 1\\text{ (dyne)}^{1/2}\\text{ cm}.$$\nDimensions:\n$$[q] = [F]^{1/2}[L] = [M L T^{-2}]^{1/2}[L] = [M^{1/2} L^{3/2} T^{-1}],$$\nwhich involves fractional powers of $M$ and $L$.\n\n(ii) Converting $F = 1\\text{ dyne} = 10^{-5}\\text{ N}$, $r = 1\\text{ cm} = 10^{-2}\\text{ m}$, and $Q = q = x\\text{ C}$ into SI:\n$$10^{-5}\\text{ N} = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{x^2}{(10^{-2}\\text{ m})^2} \\implies \\dfrac{1}{4\\pi\\varepsilon_0} = \\dfrac{10^{-9}}{x^2}\\text{ N m}^2\\text{ C}^{-2}.$$\nSubstituting $x = \\dfrac{10^{-9}}{2.99792458}$:\n$$\\dfrac{1}{4\\pi\\varepsilon_0} = (2.99792458)^2 \\times 10^9\\text{ N m}^2\\text{ C}^{-2} \\approx 8.98755 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}.$$"
+    },
+    {
+      "id": "ex-1-30",
+      "num": "1.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two charges $-q$ each are fixed separated by distance $2d$. A third charge $+q$ of mass $m$ placed at the mid-point is displaced slightly by $x$ ($x \\ll d$) perpendicular to the line joining the two fixed charges as shown in Fig. 1.14. Show that $q$ will perform simple harmonic oscillation of time period $T = \\left(\\dfrac{8\\pi^3\\varepsilon_0 m d^3}{q^2}\\right)^{1/2}$.",
+      "options": [],
+      "answer": "$T = \\left(\\dfrac{8\\pi^3\\varepsilon_0 m d^3}{q^2}\\right)^{1/2}$",
+      "answerText": "$T = \\left(\\dfrac{8\\pi^3\\varepsilon_0 m d^3}{q^2}\\right)^{1/2}$",
+      "solution": "When $+q$ is displaced by $x$ perpendicular to the line joining the two $-q$ charges, its distance from each $-q$ charge is $r = \\sqrt{d^2 + x^2}$.\n\nThe horizontal components of the two attractive forces cancel, while the vertical restoring components add towards the mid-point:\n$$F = -2\\left(\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q^2}{r^2}\\right)\\cos\\theta = -\\dfrac{2 q^2}{4\\pi\\varepsilon_0 r^2}\\left(\\dfrac{x}{r}\\right) = -\\dfrac{2 q^2 x}{4\\pi\\varepsilon_0 (d^2 + x^2)^{3/2}}.$$\n\nFor $x \\ll d$, $(d^2 + x^2)^{3/2} \\approx d^3$, so\n$$F \\approx -\\left(\\dfrac{q^2}{2\\pi\\varepsilon_0 d^3}\\right) x = -k x.$$\nSince $F \\propto -x$, the motion is simple harmonic with force constant $k = \\dfrac{q^2}{2\\pi\\varepsilon_0 d^3}$ and time period\n$$T = 2\\pi\\sqrt{\\dfrac{m}{k}} = 2\\pi\\sqrt{\\dfrac{2\\pi\\varepsilon_0 m d^3}{q^2}} = \\left(\\dfrac{8\\pi^3\\varepsilon_0 m d^3}{q^2}\\right)^{1/2}.$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDEuMTQgU0hNIG9mIGNoYXJnZSArcSBkaXNwbGFjZWQgcGVycGVuZGljdWxhcmx5IGJldHdlZW4gdHdvIC1xIGNoYXJnZXMiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjcwIiB5MT0iMTUwIiB4Mj0iMzEwIiB5Mj0iMTUwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGxpbmUgeDE9IjE5MCIgeTE9IjE3NSIgeDI9IjE5MCIgeTI9IjM1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz48Y2lyY2xlIGN4PSI5NSIgY3k9IjE1MCIgcj0iMTAiIGZpbGw9IiNkYmVhZmUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iOTUiIHk9IjE1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+4oiSPC90ZXh0Pjx0ZXh0IHg9Ijk1IiB5PSIxNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPuKIknE8L3RleHQ+PGNpcmNsZSBjeD0iMjg1IiBjeT0iMTUwIiByPSIxMCIgZmlsbD0iI2RiZWFmZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyODUiIHk9IjE1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+4oiSPC90ZXh0Pjx0ZXh0IHg9IjI4NSIgeT0iMTcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj7iiJJxPC90ZXh0PjxjaXJjbGUgY3g9IjE5MCIgY3k9Ijc1IiByPSIxMCIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxOTAiIHk9Ijc5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4rPC90ZXh0Pjx0ZXh0IHg9IjIyNCIgeT0iNzkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPitxIChtKTwvdGV4dD48bGluZSB4MT0iMTkwIiB5MT0iNzUiIHgyPSI5NSIgeTI9IjE1MCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iMywyIi8+PGxpbmUgeDE9IjE5MCIgeTE9Ijc1IiB4Mj0iMjg1IiB5Mj0iMTUwIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz48bGluZSB4MT0iMTkwIiB5MT0iODYiIHgyPSIxOTAiIHkyPSIxMzIiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyLWdyZWVuKSIvPjx0ZXh0IHg9IjIyOCIgeT0iMTE0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5GX25ldCA9IOKIkmt4PC90ZXh0Pjx0ZXh0IHg9IjE0MiIgeT0iMTY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMWUyOTNiIj5kPC90ZXh0Pjx0ZXh0IHg9IjIzOCIgeT0iMTY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMWUyOTNiIj5kPC90ZXh0Pjx0ZXh0IHg9IjE3OCIgeT0iMTE2IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjYjQ1MzA5Ij54PC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5GaWcuIDEuMTQ6IFJlc3RvcmluZyBmb3JjZSBvbiArcSBnaXZlcyBTSE0gZm9yIHgg4omqIGQ8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-1-31",
+      "num": "1.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Total charge $-Q$ is uniformly spread along the length of a ring of radius $R$. A small test charge $+q$ of mass $m$ is kept at the centre of the ring and is given a gentle push along the axis of the ring. (a) Show that the particle executes a simple harmonic oscillation. (b) Obtain its time period.",
+      "options": [],
+      "answer": "(b) $T = 2\\pi\\sqrt{\\dfrac{4\\pi\\varepsilon_0 m R^3}{Q q}}$",
+      "answerText": "(b) $T = 2\\pi\\sqrt{\\dfrac{4\\pi\\varepsilon_0 m R^3}{Q q}}$",
+      "solution": "(a) Let the test charge $+q$ be displaced by a small distance $z$ ($z \\ll R$) along the axis of the ring. Consider a charge element $dq$ on the ring at distance $r = \\sqrt{R^2 + z^2}$ from $+q$.\n\nBy symmetry, components perpendicular to the axis cancel for diametrically opposite elements, while axial components add towards the centre:\n$$F = -\\int \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q\\,dq}{r^2}\\cos\\theta = -\\dfrac{q Q z}{4\\pi\\varepsilon_0 (R^2 + z^2)^{3/2}}.$$\nFor $z \\ll R$, $(R^2 + z^2)^{3/2} \\approx R^3$, giving\n$$F \\approx -\\left(\\dfrac{Q q}{4\\pi\\varepsilon_0 R^3}\\right) z = -k z.$$\nSince the restoring force is directly proportional to the displacement $z$, the particle executes **simple harmonic motion**.\n\n(b) With $k = \\dfrac{Q q}{4\\pi\\varepsilon_0 R^3}$, the time period is\n$$T = 2\\pi\\sqrt{\\dfrac{m}{k}} = 2\\pi\\sqrt{\\dfrac{4\\pi\\varepsilon_0 m R^3}{Q q}}.$$",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTSE0gb2YgK3EgYWxvbmcgYXhpcyBvZiBuZWdhdGl2ZWx5IGNoYXJnZWQgcmluZyAtUSI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48ZWxsaXBzZSBjeD0iMTIwIiBjeT0iMTA1IiByeD0iMjgiIHJ5PSI2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iNjAiIHkxPSIxMDUiIHgyPSIzMjAiIHkyPSIxMDUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PGNpcmNsZSBjeD0iMjI1IiBjeT0iMTA1IiByPSIxMCIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMjUiIHk9IjEwOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KzwvdGV4dD48dGV4dCB4PSIyMjUiIHk9Ijg5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj4rcSAobSk8L3RleHQ+PGxpbmUgeDE9IjIyNSIgeTE9IjEwNSIgeDI9IjEyMCIgeTI9IjM3IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz48bGluZSB4MT0iMjI1IiB5MT0iMTA1IiB4Mj0iMTIwIiB5Mj0iMTczIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz48bGluZSB4MT0iMjEzIiB5MT0iMTA1IiB4Mj0iMTU1IiB5Mj0iMTA1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMi42IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1ncmVlbikiLz48dGV4dCB4PSIxODAiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5GX3Jlc3RvcmluZzwvdGV4dD48dGV4dCB4PSIxMjAiIHk9IjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5SaW5nICjiiJJRLCBSKTwvdGV4dD48dGV4dCB4PSIxNzIiIHk9IjEyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2I0NTMwOSI+eiDiiaogUjwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+UmVzdG9yaW5nIGF4aWFsIGZvcmNlIEYgPSDiiJIoUXEgLyA0z4DOteKCgFLCsykgeiDih5IgU0hNPC90ZXh0PjwvZz48L3N2Zz4="
+    }
+  ]
+}

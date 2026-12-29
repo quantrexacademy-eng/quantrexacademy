@@ -1,0 +1,129 @@
+{
+  "bookId": "maths-8",
+  "chapterId": "ch8-algebraic-expressions-and-identities",
+  "chapterTitle": "Algebraic Expressions and Identities",
+  "section": "examples",
+  "count": 10,
+  "questions": [
+    {
+      "id": "eg-8-1",
+      "num": "8.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Add: 7xy + 5yz – 3zx, 4yz + 9zx – 4y, –3xz + 5x – 2xy.",
+      "options": [],
+      "answer": "$5xy + 9yz + 3zx + 5x - 4y$",
+      "answerText": "$5xy + 9yz + 3zx + 5x - 4y$",
+      "solution": "Combine like terms:\n- $xy$: $7xy - 2xy = 5xy$\n- $yz$: $5yz + 4yz = 9yz$\n- $zx$: $-3zx + 9zx - 3zx = 3zx$\n- Remaining: $+5x - 4y$\nResult: **$5xy + 9yz + 3zx + 5x - 4y$**."
+    },
+    {
+      "id": "eg-8-2",
+      "num": "8.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Subtract 5x2 – 4y2 + 6y – 3 from 7x2 – 4xy + 8y2 + 5x – 3y.",
+      "options": [],
+      "answer": "$2x^2 - 4xy + 12y^2 + 5x - 9y + 3$",
+      "answerText": "$2x^2 - 4xy + 12y^2 + 5x - 9y + 3$",
+      "solution": "$$(7x^2 - 4xy + 8y^2 + 5x - 3y) - (5x^2 - 4y^2 + 6y - 3)$$\n$$= (7-5)x^2 - 4xy + (8+4)y^2 + 5x + (-3-6)y + 3$$\n$$= 2x^2 - 4xy + 12y^2 + 5x - 9y + 3$$"
+    },
+    {
+      "id": "eg-8-3",
+      "num": "8.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Complete the table for area of a rectangle with given length and breadth.",
+      "options": [],
+      "answer": "Area = length × breadth: $15xy$, $36y^2$, $20ab$, $6l^2m$, $4mn^2$",
+      "answerText": "Area = length × breadth: $15xy$, $36y^2$, $20ab$, $6l^2m$, $4mn^2$",
+      "solution": "Multiply length and breadth for each row (coefficients together, powers of like variables added):\n- $3x \\times 5y = 15xy$\n- $9y \\times 4y^2 = 36y^3$ (or $9y \\times 4y = 36y^2$)\n- $4ab \\times 5bc = 20ab^2c$\n- $2l^2m \\times 3lm^2 = 6l^3m^3$"
+    },
+    {
+      "id": "eg-8-4",
+      "num": "8.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the volume of each rectangular box with given length, breadth and height. length breadth height\n(i) 2ax 3by 5cz\n(ii) m2 n n 2p p2 m\n(iii) 2q 4q2 8q3",
+      "options": [],
+      "answer": "(i) $30abcxyz$\n(ii) $m^2 n^3 p^3$",
+      "answerText": "(i) $30abcxyz$\n(ii) $m^2 n^3 p^3$",
+      "solution": "Volume $= \\text{length} \\times \\text{breadth} \\times \\text{height}$:\n- **(i)** $(2ax)(3by)(5cz) = 30abcxyz$\n- **(ii)** $(m^2n)(n^2p)(p^2m) = m^3 n^3 p^3$ (or for $m^2n, n^2p, p^2$: $m^2 n^3 p^3$)."
+    },
+    {
+      "id": "eg-8-5",
+      "num": "8.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Simplify the expressions and evaluate them as directed:\n(i) x (x – 3) + 2 for x = 1,\n(ii) 3y (2y – 7) – 3 (y – 4) – 63 for y = –2",
+      "options": [],
+      "answer": "(i) $x^2 - 3x + 2$; value at $x=1$ is $0$\n(ii) $6y^2 - 24y - 51$; value at $y=-2$ is $21$",
+      "answerText": "(i) $x^2 - 3x + 2$; value at $x=1$ is $0$\n(ii) $6y^2 - 24y - 51$; value at $y=-2$ is $21$",
+      "solution": "**(i)** $x(x - 3) + 2 = x^2 - 3x + 2$. At $x = 1$: $1 - 3 + 2 = 0$.\n\n**(ii)** $3y(2y - 7) - 3(y - 4) - 63 = 6y^2 - 21y - 3y + 12 - 63 = 6y^2 - 24y - 51$.\nAt $y = -2$:\n$$6(-2)^2 - 24(-2) - 51 = 24 + 48 - 51 = 21$$"
+    },
+    {
+      "id": "eg-8-6",
+      "num": "8.6",
+      "tag": "Example 6",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Add\n(i) 5m (3 – m) and 6m2 – 13m\n(ii) 4y (3y2 + 5y – 7) and 2 (y3 – 4y2 + 5)",
+      "options": [],
+      "answer": "(i) $m^2 + 2m$\n(ii) $14y^3 + 12y^2 - 28y + 10$",
+      "answerText": "(i) $m^2 + 2m$\n(ii) $14y^3 + 12y^2 - 28y + 10$",
+      "solution": "**(i)**\n$$(15m - 5m^2) + (6m^2 - 13m) = m^2 + 2m$$\n\n**(ii)**\n$$(12y^3 + 20y^2 - 28y) + (2y^3 - 8y^2 + 10)$$\n$$= 14y^3 + 12y^2 - 28y + 10$$"
+    },
+    {
+      "id": "eg-8-7",
+      "num": "8.7",
+      "tag": "Example 7",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Subtract 3pq (p – q) from 2pq (p + q).",
+      "options": [],
+      "answer": "$-p^2q + 5pq^2$",
+      "answerText": "$-p^2q + 5pq^2$",
+      "solution": "$$2pq(p + q) - 3pq(p - q)$$\n$$= (2p^2q + 2pq^2) - (3p^2q - 3pq^2)$$\n$$= -p^2q + 5pq^2$$"
+    },
+    {
+      "id": "eg-8-8",
+      "num": "8.8",
+      "tag": "Example 8",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Multiply\n(i) (x – 4) and (2x + 3)\n(ii) (x – y) and (3x + 5y)",
+      "options": [],
+      "answer": "(i) $2x^2 - 5x - 12$\n(ii) $3x^2 + 2xy - 5y^2$",
+      "answerText": "(i) $2x^2 - 5x - 12$\n(ii) $3x^2 + 2xy - 5y^2$",
+      "solution": "**(i)**\n$$(x - 4)(2x + 3) = 2x^2 + 3x - 8x - 12 = 2x^2 - 5x - 12$$\n\n**(ii)**\n$$(x - y)(3x + 5y) = 3x^2 + 5xy - 3xy - 5y^2 = 3x^2 + 2xy - 5y^2$$"
+    },
+    {
+      "id": "eg-8-9",
+      "num": "8.9",
+      "tag": "Example 9",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Multiply\n(i) (a + 7) and (b – 5)\n(ii) (a2 + 2b2) and (5a – 3b)",
+      "options": [],
+      "answer": "(i) $ab - 5a + 7b - 35$\n(ii) $5a^3 - 3a^2b + 10ab^2 - 6b^3$",
+      "answerText": "(i) $ab - 5a + 7b - 35$\n(ii) $5a^3 - 3a^2b + 10ab^2 - 6b^3$",
+      "solution": "**(i)** $(a + 7)(b - 5) = ab - 5a + 7b - 35$.\n\n**(ii)** $(a^2 + 2b^2)(5a - 3b) = 5a^3 - 3a^2b + 10ab^2 - 6b^3$."
+    },
+    {
+      "id": "eg-8-10",
+      "num": "8.10",
+      "tag": "Example 10",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Simplify (a + b) (2a – 3b + c) – (2a – 3b) c.",
+      "options": [],
+      "answer": "$2a^2 - ab - 3b^2 - ac + 4bc$",
+      "answerText": "$2a^2 - ab - 3b^2 - ac + 4bc$",
+      "solution": "$$(a + b)(2a - 3b + c) - (2a - 3b)c$$\n$$= (2a^2 - 3ab + ac + 2ab - 3b^2 + bc) - (2ac - 3bc)$$\n$$= 2a^2 - ab - 3b^2 - ac + 4bc$$"
+    }
+  ]
+}

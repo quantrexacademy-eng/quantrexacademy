@@ -1,0 +1,1963 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch13-probability",
+  "chapterTitle": "Probability",
+  "section": "exemplar",
+  "count": 108,
+  "questions": [
+    {
+      "id": "ex-13-1",
+      "num": "13.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For a loaded die, the probabilities of outcomes are given as under: $P(1) = P(2) = 0.2$, $P(3) = P(5) = P(6) = 0.1$ and $P(4) = 0.3$. The die is thrown two times. Let $A$ and $B$ be the events, 'same number each time', and 'a total score is 10 or more', respectively. Determine whether or not $A$ and $B$ are independent.",
+      "options": [],
+      "answer": "A and B are independent",
+      "answerText": "A and B are independent",
+      "solution": "**Answer:** $A$ and $B$ are independent.\n\n$A = \\{(1,1), (2,2), (3,3), (4,4), (5,5), (6,6)\\}$ and $B = \\{(4,6), (5,5), (5,6), (6,4), (6,5), (6,6)\\}$, so $A \\cap B = \\{(5,5), (6,6)\\}$.\n\nThe two throws are independent, so $P(i, j) = P(i)\\,P(j)$.\n\n$P(A) = (0.2)^2 + (0.2)^2 + (0.1)^2 + (0.3)^2 + (0.1)^2 + (0.1)^2 = 0.04 + 0.04 + 0.01 + 0.09 + 0.01 + 0.01 = 0.20$.\n\n$P(B) = (0.3)(0.1) + (0.1)^2 + (0.1)(0.1) + (0.1)(0.3) + (0.1)(0.1) + (0.1)^2 = 0.03 + 0.01 + 0.01 + 0.03 + 0.01 + 0.01 = 0.10$.\n\n$P(A \\cap B) = P(5,5) + P(6,6) = 0.01 + 0.01 = 0.02$.\n\nSince $P(A)\\,P(B) = 0.20 \\times 0.10 = 0.02 = P(A \\cap B)$, the events $A$ and $B$ are independent."
+    },
+    {
+      "id": "ex-13-2",
+      "num": "13.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Refer to Exercise 1 above. If the die were fair, determine whether or not the events $A$ and $B$ are independent.",
+      "options": [],
+      "answer": "A and B are not independent",
+      "answerText": "A and B are not independent",
+      "solution": "**Answer:** $A$ and $B$ are not independent.\n\nWith a fair die each of the $36$ outcomes is equally likely.\n\n$P(A) = \\dfrac{6}{36} = \\dfrac{1}{6}$, $P(B) = \\dfrac{6}{36} = \\dfrac{1}{6}$, $P(A \\cap B) = \\dfrac{2}{36} = \\dfrac{1}{18}$.\n\n$P(A)\\,P(B) = \\dfrac{1}{36} \\ne \\dfrac{1}{18} = P(A \\cap B)$. Hence $A$ and $B$ are not independent."
+    },
+    {
+      "id": "ex-13-3",
+      "num": "13.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The probability that at least one of the two events $A$ and $B$ occurs is $0.6$. If $A$ and $B$ occur simultaneously with probability $0.3$, evaluate $P(A) + P(B)$.",
+      "options": [],
+      "answer": "$0.9$",
+      "answerText": "$0.9$",
+      "solution": "**Answer:** $P(A) + P(B) = 0.9$\n\nGiven $P(A \\cup B) = 0.6$ and $P(A \\cap B) = 0.3$.\n\nSince $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$, we get $P(A) + P(B) = P(A \\cup B) + P(A \\cap B) = 0.6 + 0.3 = 0.9$."
+    },
+    {
+      "id": "ex-13-4",
+      "num": "13.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A bag contains $5$ red marbles and $3$ black marbles. Three marbles are drawn one by one without replacement. What is the probability that at least one of the three marbles drawn be black, if the first marble is red?",
+      "options": [],
+      "answer": "$\\dfrac{5}{7}$",
+      "answerText": "$\\dfrac{5}{7}$",
+      "solution": "**Answer:** $\\dfrac{5}{7}$\n\nGiven that the first marble is red, $7$ marbles remain: $4$ red and $3$ black, and two more marbles are drawn.\n\n$P(\\text{no black in the next two}) = \\dfrac{4}{7} \\times \\dfrac{3}{6} = \\dfrac{2}{7}$.\n\nHence $P(\\text{at least one black} \\mid \\text{first red}) = 1 - \\dfrac{2}{7} = \\dfrac{5}{7}$."
+    },
+    {
+      "id": "ex-13-5",
+      "num": "13.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two dice are thrown together and the total score is noted. The events $E$, $F$ and $G$ are 'a total of 4', 'a total of 9 or more', and 'a total divisible by 5', respectively. Calculate $P(E)$, $P(F)$ and $P(G)$ and decide which pairs of events, if any, are independent.",
+      "options": [],
+      "answer": "$P(E) = \\dfrac{1}{12}$, $P(F) = \\dfrac{5}{18}$, $P(G) = \\dfrac{7}{36}$; no pair is independent",
+      "answerText": "$P(E) = \\dfrac{1}{12}$, $P(F) = \\dfrac{5}{18}$, $P(G) = \\dfrac{7}{36}$; no pair is independent",
+      "solution": "**Answer:** $P(E) = \\dfrac{1}{12}$, $P(F) = \\dfrac{5}{18}$, $P(G) = \\dfrac{7}{36}$; no pair is independent.\n\n$n(S) = 36$.\n\n$E = \\{(1,3), (2,2), (3,1)\\}$, so $P(E) = \\dfrac{3}{36} = \\dfrac{1}{12}$.\n\n$F$: sum $9, 10, 11, 12$ has $4 + 3 + 2 + 1 = 10$ outcomes, so $P(F) = \\dfrac{10}{36} = \\dfrac{5}{18}$.\n\n$G$: sum $5$ or $10$ has $4 + 3 = 7$ outcomes, so $P(G) = \\dfrac{7}{36}$.\n\n$E \\cap F = \\varnothing$, $E \\cap G = \\varnothing$, so $P(E \\cap F) = P(E \\cap G) = 0$, while the products $P(E)P(F)$ and $P(E)P(G)$ are non-zero. So $(E, F)$ and $(E, G)$ are not independent.\n\n$F \\cap G = \\{$sum $10\\}$, so $P(F \\cap G) = \\dfrac{3}{36} = \\dfrac{1}{12}$, while $P(F)\\,P(G) = \\dfrac{5}{18} \\times \\dfrac{7}{36} = \\dfrac{35}{648} \\ne \\dfrac{1}{12}$. So $(F, G)$ is not independent.\n\nThus no pair is independent."
+    },
+    {
+      "id": "ex-13-6",
+      "num": "13.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Explain why the experiment of tossing a coin three times is said to have binomial distribution.",
+      "options": [],
+      "answer": "It satisfies all conditions of a binomial distribution",
+      "answerText": "It satisfies all conditions of a binomial distribution",
+      "solution": "**Answer:** The experiment satisfies all the conditions of a binomial distribution.\n\n- There is a fixed number of trials: $n = 3$ tosses.\n- Each trial has exactly two outcomes, success (say head) and failure (tail).\n- The trials are independent.\n- The probability of success is the same for every toss: $p = \\dfrac{1}{2}$.\n\nIf $X$ is the number of heads, then $P(X = r) = \\dbinom{3}{r}\\left(\\dfrac{1}{2}\\right)^3$, which is the binomial distribution with parameters $n = 3$ and $p = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-13-7",
+      "num": "13.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A and B are two events such that $P(A) = \\dfrac{1}{2}$, $P(B) = \\dfrac{1}{3}$ and $P(A \\cap B) = \\dfrac{1}{4}$. Find: (i) $P(A \\mid B)$ (ii) $P(B \\mid A)$ (iii) $P(A' \\mid B)$ (iv) $P(A' \\mid B')$.",
+      "options": [],
+      "answer": "(i) $\\dfrac{3}{4}$ (ii) $\\dfrac{1}{2}$ (iii) $\\dfrac{1}{4}$ (iv) $\\dfrac{5}{8}$",
+      "answerText": "(i) $\\dfrac{3}{4}$ (ii) $\\dfrac{1}{2}$ (iii) $\\dfrac{1}{4}$ (iv) $\\dfrac{5}{8}$",
+      "solution": "**Answer:** (i) $\\dfrac{3}{4}$ (ii) $\\dfrac{1}{2}$ (iii) $\\dfrac{1}{4}$ (iv) $\\dfrac{5}{8}$\n\n(i) $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{1/4}{1/3} = \\dfrac{3}{4}$.\n\n(ii) $P(B \\mid A) = \\dfrac{P(A \\cap B)}{P(A)} = \\dfrac{1/4}{1/2} = \\dfrac{1}{2}$.\n\n(iii) $P(A' \\mid B) = 1 - P(A \\mid B) = 1 - \\dfrac{3}{4} = \\dfrac{1}{4}$.\n\n(iv) $P(A' \\cap B') = 1 - P(A \\cup B) = 1 - \\left(\\dfrac{1}{2} + \\dfrac{1}{3} - \\dfrac{1}{4}\\right) = 1 - \\dfrac{7}{12} = \\dfrac{5}{12}$, and $P(B') = \\dfrac{2}{3}$.\n\nSo $P(A' \\mid B') = \\dfrac{5/12}{2/3} = \\dfrac{5}{8}$."
+    },
+    {
+      "id": "ex-13-8",
+      "num": "13.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three events $A$, $B$ and $C$ have probabilities $\\dfrac{2}{5}$, $\\dfrac{1}{3}$ and $\\dfrac{1}{2}$, respectively. Given that $P(A \\cap C) = \\dfrac{1}{5}$ and $P(B \\cap C) = \\dfrac{1}{4}$, find the values of $P(C \\mid B)$ and $P(A' \\cap C')$.",
+      "options": [],
+      "answer": "$P(C \\mid B) = \\dfrac{3}{4}$, $P(A' \\cap C') = \\dfrac{3}{10}$",
+      "answerText": "$P(C \\mid B) = \\dfrac{3}{4}$, $P(A' \\cap C') = \\dfrac{3}{10}$",
+      "solution": "**Answer:** $P(C \\mid B) = \\dfrac{3}{4}$, $P(A' \\cap C') = \\dfrac{3}{10}$\n\n$P(C \\mid B) = \\dfrac{P(B \\cap C)}{P(B)} = \\dfrac{1/4}{1/3} = \\dfrac{3}{4}$.\n\n$P(A' \\cap C') = P((A \\cup C)') = 1 - P(A \\cup C) = 1 - \\left(\\dfrac{2}{5} + \\dfrac{1}{2} - \\dfrac{1}{5}\\right) = 1 - \\dfrac{7}{10} = \\dfrac{3}{10}$."
+    },
+    {
+      "id": "ex-13-9",
+      "num": "13.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $E_1$ and $E_2$ be two independent events such that $P(E_1) = p_1$ and $P(E_2) = p_2$. Describe in words of the events whose probabilities are: (i) $p_1 p_2$ (ii) $(1 - p_1)p_2$ (iii) $1 - (1 - p_1)(1 - p_2)$ (iv) $p_1 + p_2 - 2p_1 p_2$.",
+      "options": [],
+      "answer": "(i) both occur (ii) $E_1$ does not occur but $E_2$ occurs (iii) at least one occurs (iv) exactly one occurs",
+      "answerText": "(i) both occur (ii) $E_1$ does not occur but $E_2$ occurs (iii) at least one occurs (iv) exactly one occurs",
+      "solution": "**Answer:** (i) Both $E_1$ and $E_2$ occur. (ii) $E_1$ does not occur but $E_2$ occurs. (iii) At least one of $E_1$ and $E_2$ occurs. (iv) Exactly one of $E_1$ and $E_2$ occurs.\n\nSince $E_1, E_2$ are independent, $P(E_1 \\cap E_2) = p_1 p_2$, $P(E_1' \\cap E_2) = (1 - p_1)p_2$.\n\n$1 - (1 - p_1)(1 - p_2) = 1 - P(E_1' \\cap E_2') = P(E_1 \\cup E_2)$, the probability that at least one occurs.\n\n$p_1 + p_2 - 2p_1p_2 = P(E_1 \\cap E_2') + P(E_1' \\cap E_2)$, the probability that exactly one occurs."
+    },
+    {
+      "id": "ex-13-10",
+      "num": "13.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A discrete random variable $X$ has the probability distribution given as below:\n\n| $X$ | $0.5$ | $1$ | $1.5$ | $2$ |\n|---|---|---|---|---|\n| $P(X)$ | $k$ | $k^2$ | $2k^2$ | $k$ |\n\n(i) Find the value of $k$ (ii) Determine the mean of the distribution.",
+      "options": [],
+      "answer": "(i) $k = \\dfrac{1}{3}$ (ii) Mean $= \\dfrac{23}{18}$",
+      "answerText": "(i) $k = \\dfrac{1}{3}$ (ii) Mean $= \\dfrac{23}{18}$",
+      "solution": "**Answer:** (i) $k = \\dfrac{1}{3}$ (ii) Mean $= \\dfrac{23}{18}$\n\n(i) Since $\\sum P(X) = 1$: $k + k^2 + 2k^2 + k = 1 \\Rightarrow 3k^2 + 2k - 1 = 0 \\Rightarrow (3k - 1)(k + 1) = 0$. As $k \\ge 0$, $k = \\dfrac{1}{3}$.\n\n(ii) Mean $= \\sum x_i p_i = 0.5\\left(\\dfrac{1}{3}\\right) + 1\\left(\\dfrac{1}{9}\\right) + 1.5\\left(\\dfrac{2}{9}\\right) + 2\\left(\\dfrac{1}{3}\\right) = \\dfrac{1}{6} + \\dfrac{1}{9} + \\dfrac{1}{3} + \\dfrac{2}{3} = \\dfrac{23}{18}$."
+    },
+    {
+      "id": "ex-13-11",
+      "num": "13.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that (i) $P(A) = P(A \\cap B) + P(A \\cap B')$ (ii) $P(A \\cup B) = P(A \\cap B) + P(A \\cap B') + P(A' \\cap B)$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved.\n\n(i) The events $A \\cap B$ and $A \\cap B'$ are mutually exclusive and $A = (A \\cap B) \\cup (A \\cap B')$. By the addition rule for mutually exclusive events, $P(A) = P(A \\cap B) + P(A \\cap B')$.\n\n(ii) $A \\cup B$ can be written as the union of three mutually exclusive events: $A \\cup B = (A \\cap B) \\cup (A \\cap B') \\cup (A' \\cap B)$.\n\nHence $P(A \\cup B) = P(A \\cap B) + P(A \\cap B') + P(A' \\cap B)$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMjQwIiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjI0MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHJlY3QgeD0iOCIgeT0iMzQiIHdpZHRoPSIzMjQiIGhlaWdodD0iMTk2IiByeD0iMTAiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyNCIgeT0iNTIiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+PGNpcmNsZSBjeD0iMTM1IiBjeT0iMTI4IiByPSI2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxjaXJjbGUgY3g9IjIwNSIgY3k9IjEyOCIgcj0iNjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48dGV4dCB4PSI5NSIgeT0iNzgiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc3R5bGU9Iml0YWxpYyI+QTwvdGV4dD48dGV4dCB4PSIyNDUiIHk9Ijc4IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDM2OWExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXN0eWxlPSJpdGFsaWMiPkI8L3RleHQ+PHRleHQgeD0iMTAzIiB5PSIxMzMiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkEg4oipIELigLI8L3RleHQ+PHRleHQgeD0iMTcwLjAiIHk9IjEzMyIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QSDiiKkgQjwvdGV4dD48dGV4dCB4PSIyMzciIHk9IjEzMyIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QeKAsiDiiKkgQjwvdGV4dD48dGV4dCB4PSIxNzAuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTIuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGFydGl0aW9uIG9mIEEgYW5kIG9mIEEg4oiqIEI8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Venn diagram: A = (A ∩ B) ∪ (A ∩ B′), and A ∪ B is split into three disjoint parts."
+    },
+    {
+      "id": "ex-13-12",
+      "num": "13.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $X$ is the number of tails in three tosses of a coin, determine the standard deviation of $X$.",
+      "options": [],
+      "answer": "$\\dfrac{\\sqrt{3}}{2}$",
+      "answerText": "$\\dfrac{\\sqrt{3}}{2}$",
+      "solution": "**Answer:** $\\dfrac{\\sqrt{3}}{2}$\n\n$X$ follows a binomial distribution with $n = 3$, $p = \\dfrac{1}{2}$, $q = \\dfrac{1}{2}$.\n\nVariance $= npq = 3 \\times \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{3}{4}$.\n\nStandard deviation $= \\sqrt{\\dfrac{3}{4}} = \\dfrac{\\sqrt{3}}{2}$."
+    },
+    {
+      "id": "ex-13-13",
+      "num": "13.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a dice game, a player pays a stake of Re $1$ for each throw of a die. She receives Rs $5$ if the die shows a $3$, Rs $2$ if the die shows a $1$ or $6$, and nothing otherwise. What is the player's expected profit per throw over a long series of throws?",
+      "options": [],
+      "answer": "Rs $0.50$",
+      "answerText": "Rs $0.50$",
+      "solution": "**Answer:** Rs $0.50$ profit per throw.\n\nLet $X$ be the amount received. $P(X = 5) = \\dfrac{1}{6}$, $P(X = 2) = \\dfrac{2}{6}$, $P(X = 0) = \\dfrac{3}{6}$.\n\n$E(X) = 5 \\times \\dfrac{1}{6} + 2 \\times \\dfrac{2}{6} + 0 = \\dfrac{9}{6} = $ Rs $1.50$.\n\nExpected profit $= E(X) - 1 = $ Rs $0.50$."
+    },
+    {
+      "id": "ex-13-14",
+      "num": "13.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three dice are thrown at the same time. Find the probability of getting three two's, if it is known that the sum of the numbers on the dice was six.",
+      "options": [],
+      "answer": "$\\dfrac{1}{10}$",
+      "answerText": "$\\dfrac{1}{10}$",
+      "solution": "**Answer:** $\\dfrac{1}{10}$\n\nLet $A$: three two's $= \\{(2,2,2)\\}$; $B$: sum is six.\n\nOutcomes with sum six: $(1,1,4)$ and permutations ($3$), $(1,2,3)$ and permutations ($6$), $(2,2,2)$ ($1$). So $n(B) = 10$ and $A \\subset B$.\n\n$P(A \\mid B) = \\dfrac{n(A \\cap B)}{n(B)} = \\dfrac{1}{10}$."
+    },
+    {
+      "id": "ex-13-15",
+      "num": "13.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose $10{,}000$ tickets are sold in a lottery each for Re $1$. First prize is of Rs $3000$ and the second prize is of Rs $2000$. There are three third prizes of Rs $500$ each. If you buy one ticket, what is your expectation?",
+      "options": [],
+      "answer": "Rs $0.65$",
+      "answerText": "Rs $0.65$",
+      "solution": "**Answer:** Rs $0.65$\n\nLet $X$ be the prize amount won by one ticket.\n\n$P(X = 3000) = \\dfrac{1}{10000}$, $P(X = 2000) = \\dfrac{1}{10000}$, $P(X = 500) = \\dfrac{3}{10000}$.\n\n$E(X) = \\dfrac{3000 + 2000 + 3 \\times 500}{10000} = \\dfrac{6500}{10000} = $ Rs $0.65$."
+    },
+    {
+      "id": "ex-13-16",
+      "num": "13.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A bag contains $4$ white and $5$ black balls. Another bag contains $9$ white and $7$ black balls. A ball is transferred from the first bag to the second and then a ball is drawn at random from the second bag. Find the probability that the ball drawn is white.",
+      "options": [],
+      "answer": "$\\dfrac{5}{9}$",
+      "answerText": "$\\dfrac{5}{9}$",
+      "solution": "**Answer:** $\\dfrac{5}{9}$\n\nLet $W_1, B_1$: white, black ball transferred; $W_2$: white ball drawn from the second bag. After transfer the second bag has $17$ balls.\n\n$P(W_2) = P(W_1)P(W_2 \\mid W_1) + P(B_1)P(W_2 \\mid B_1) = \\dfrac{4}{9} \\times \\dfrac{10}{17} + \\dfrac{5}{9} \\times \\dfrac{9}{17} = \\dfrac{40 + 45}{153} = \\dfrac{85}{153} = \\dfrac{5}{9}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMjI2IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjIyNiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRyYW5zZmVyIGZyb20gYmFnIDEgdG8gYmFnIDI8L3RleHQ+PGNpcmNsZSBjeD0iNDAiIGN5PSIxMjUuMCIgcj0iNSIgZmlsbD0iIzMzNDE1NSIvPjxsaW5lIHgxPSI0MCIgeTE9IjEyNS4wIiB4Mj0iMjAwIiB5Mj0iODIuNSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMjAuMCIgeT0iOTYuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBkOTQ4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NC85PC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iNjkuNSIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iODYuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5XaGl0ZSBmcm9tIGJhZyAxPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSI4Mi41IiB4Mj0iMzUwIiB5Mj0iNjEuMiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSI2NS44NzUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZDk0ODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEwLzE3PC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjYxLjIiIHI9IjQiIGZpbGw9IiMwZDk0ODgiLz48dGV4dCB4PSIzNjAiIHk9IjY1LjI1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+V2hpdGUgZnJvbSBiYWcgMiAgIDQwLzE1MzwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODIuNSIgeDI9IjM1MCIgeTI9IjEwMy44IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9Ijg3LjEyNSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBkOTQ4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Ny8xNzwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSIxMDMuOCIgcj0iNCIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjM2MCIgeT0iMTA3Ljc1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+QmxhY2sgZnJvbSBiYWcgMjwvdGV4dD48bGluZSB4MT0iNDAiIHkxPSIxMjUuMCIgeDI9IjIwMCIgeTI9IjE2Ny41IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyMC4wIiB5PSIxMzkuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAyODRjNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NS85PC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iMTU0LjUiIHdpZHRoPSI2OCIgaGVpZ2h0PSIyNiIgcng9IjciIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIyMDAiIHk9IjE3MS41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJsYWNrIGZyb20gYmFnIDE8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjE2Ny41IiB4Mj0iMzUwIiB5Mj0iMTQ2LjIiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMTUwLjg3NSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAyODRjNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+OS8xNzwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSIxNDYuMiIgcj0iNCIgZmlsbD0iIzAyODRjNyIvPjx0ZXh0IHg9IjM2MCIgeT0iMTUwLjI1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+V2hpdGUgZnJvbSBiYWcgMiAgIDQ1LzE1MzwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iMTY3LjUiIHgyPSIzNTAiIHkyPSIxODguOCIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSIxNzIuMTI1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj44LzE3PC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE4OC44IiByPSI0IiBmaWxsPSIjMDI4NGM3Ii8+PHRleHQgeD0iMzYwIiB5PSIxOTIuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5CbGFjayBmcm9tIGJhZyAyPC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Tree diagram: P(white from bag 2) = 40/153 + 45/153 = 5/9."
+    },
+    {
+      "id": "ex-13-17",
+      "num": "13.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Bag I contains $3$ black and $2$ white balls, Bag II contains $2$ black and $4$ white balls. A bag and a ball is selected at random. Determine the probability of selecting a black ball.",
+      "options": [],
+      "answer": "$\\dfrac{7}{15}$",
+      "answerText": "$\\dfrac{7}{15}$",
+      "solution": "**Answer:** $\\dfrac{7}{15}$\n\nLet $E_1, E_2$: Bag I, Bag II selected, $P(E_1) = P(E_2) = \\dfrac{1}{2}$; $B$: black ball.\n\n$P(B) = \\dfrac{1}{2} \\times \\dfrac{3}{5} + \\dfrac{1}{2} \\times \\dfrac{2}{6} = \\dfrac{3}{10} + \\dfrac{1}{6} = \\dfrac{9 + 5}{30} = \\dfrac{14}{30} = \\dfrac{7}{15}$."
+    },
+    {
+      "id": "ex-13-18",
+      "num": "13.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A box has $5$ blue and $4$ red balls. One ball is drawn at random and not replaced. Its colour is also not noted. Then another ball is drawn at random. What is the probability of second ball being blue?",
+      "options": [],
+      "answer": "$\\dfrac{5}{9}$",
+      "answerText": "$\\dfrac{5}{9}$",
+      "solution": "**Answer:** $\\dfrac{5}{9}$\n\nLet $B_1, R_1$: first ball blue, red; $B_2$: second ball blue.\n\n$P(B_2) = P(B_1)P(B_2 \\mid B_1) + P(R_1)P(B_2 \\mid R_1) = \\dfrac{5}{9} \\times \\dfrac{4}{8} + \\dfrac{4}{9} \\times \\dfrac{5}{8} = \\dfrac{20 + 20}{72} = \\dfrac{40}{72} = \\dfrac{5}{9}$."
+    },
+    {
+      "id": "ex-13-19",
+      "num": "13.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Four cards are successively drawn without replacement from a deck of $52$ playing cards. What is the probability that all the four cards are kings?",
+      "options": [],
+      "answer": "$\\dfrac{1}{270725}$",
+      "answerText": "$\\dfrac{1}{270725}$",
+      "solution": "**Answer:** $\\dfrac{1}{270725}$\n\nBy the multiplication rule, $P = \\dfrac{4}{52} \\times \\dfrac{3}{51} \\times \\dfrac{2}{50} \\times \\dfrac{1}{49} = \\dfrac{24}{6497400} = \\dfrac{1}{270725}$."
+    },
+    {
+      "id": "ex-13-20",
+      "num": "13.20",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A die is thrown $5$ times. Find the probability that an odd number will come up exactly three times.",
+      "options": [],
+      "answer": "$\\dfrac{5}{16}$",
+      "answerText": "$\\dfrac{5}{16}$",
+      "solution": "**Answer:** $\\dfrac{5}{16}$\n\n$X$ = number of odd outcomes is binomial with $n = 5$, $p = \\dfrac{1}{2}$.\n\n$P(X = 3) = \\dbinom{5}{3}\\left(\\dfrac{1}{2}\\right)^5 = \\dfrac{10}{32} = \\dfrac{5}{16}$."
+    },
+    {
+      "id": "ex-13-21",
+      "num": "13.21",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Ten coins are tossed. What is the probability of getting at least $8$ heads?",
+      "options": [],
+      "answer": "$\\dfrac{7}{128}$",
+      "answerText": "$\\dfrac{7}{128}$",
+      "solution": "**Answer:** $\\dfrac{7}{128}$\n\n$X$ = number of heads is binomial with $n = 10$, $p = \\dfrac{1}{2}$.\n\n$P(X \\ge 8) = \\dfrac{\\binom{10}{8} + \\binom{10}{9} + \\binom{10}{10}}{2^{10}} = \\dfrac{45 + 10 + 1}{1024} = \\dfrac{56}{1024} = \\dfrac{7}{128}$."
+    },
+    {
+      "id": "ex-13-22",
+      "num": "13.22",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The probability of a man hitting a target is $0.25$. He shoots $7$ times. What is the probability of his hitting at least twice?",
+      "options": [],
+      "answer": "$\\dfrac{4547}{8192}$",
+      "answerText": "$\\dfrac{4547}{8192}$",
+      "solution": "**Answer:** $\\dfrac{4547}{8192}$\n\n$X$ = number of hits is binomial with $n = 7$, $p = \\dfrac{1}{4}$, $q = \\dfrac{3}{4}$.\n\n$P(X \\ge 2) = 1 - P(X = 0) - P(X = 1) = 1 - \\left(\\dfrac{3}{4}\\right)^7 - 7\\left(\\dfrac{1}{4}\\right)\\left(\\dfrac{3}{4}\\right)^6 = 1 - \\dfrac{2187}{16384} - \\dfrac{5103}{16384} = \\dfrac{9094}{16384} = \\dfrac{4547}{8192}$."
+    },
+    {
+      "id": "ex-13-23",
+      "num": "13.23",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A lot of $100$ watches is known to have $10$ defective watches. If $8$ watches are selected (one by one with replacement) at random, what is the probability that there will be at least one defective watch?",
+      "options": [],
+      "answer": "$1 - \\left(\\dfrac{9}{10}\\right)^8$",
+      "answerText": "$1 - \\left(\\dfrac{9}{10}\\right)^8$",
+      "solution": "**Answer:** $1 - \\left(\\dfrac{9}{10}\\right)^8 \\approx 0.5695$\n\nWith replacement, each draw has $P(\\text{defective}) = \\dfrac{10}{100} = \\dfrac{1}{10}$, so $P(\\text{good}) = \\dfrac{9}{10}$.\n\n$P(\\text{at least one defective}) = 1 - P(\\text{all good}) = 1 - \\left(\\dfrac{9}{10}\\right)^8 = \\dfrac{56953279}{100000000}$."
+    },
+    {
+      "id": "ex-13-24",
+      "num": "13.24",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider the probability distribution of a random variable $X$:\n\n| $X$ | $0$ | $1$ | $2$ | $3$ | $4$ |\n|---|---|---|---|---|---|\n| $P(X)$ | $0.1$ | $0.25$ | $0.3$ | $0.2$ | $0.15$ |\n\nCalculate (i) $V\\left(\\dfrac{X}{2}\\right)$ (ii) Variance of $X$.",
+      "options": [],
+      "answer": "(i) $\\dfrac{579}{1600} = 0.361875$ (ii) $\\dfrac{579}{400} = 1.4475$",
+      "answerText": "(i) $\\dfrac{579}{1600} = 0.361875$ (ii) $\\dfrac{579}{400} = 1.4475$",
+      "solution": "**Answer:** (i) $V\\left(\\dfrac{X}{2}\\right) = \\dfrac{579}{1600}$ (ii) $\\text{Var}(X) = \\dfrac{579}{400}$\n\n$E(X) = 0(0.1) + 1(0.25) + 2(0.3) + 3(0.2) + 4(0.15) = 0.25 + 0.6 + 0.6 + 0.6 = 2.05$.\n\n$E(X^2) = 0 + 1(0.25) + 4(0.3) + 9(0.2) + 16(0.15) = 0.25 + 1.2 + 1.8 + 2.4 = 5.65$.\n\n(ii) $\\text{Var}(X) = E(X^2) - [E(X)]^2 = 5.65 - (2.05)^2 = 5.65 - 4.2025 = 1.4475 = \\dfrac{579}{400}$.\n\n(i) $V\\left(\\dfrac{X}{2}\\right) = \\dfrac{1}{4}\\,\\text{Var}(X) = \\dfrac{1.4475}{4} = 0.361875 = \\dfrac{579}{1600}$."
+    },
+    {
+      "id": "ex-13-25",
+      "num": "13.25",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The probability distribution of a random variable $X$ is given below:\n\n| $X$ | $0$ | $1$ | $2$ | $3$ |\n|---|---|---|---|---|\n| $P(X)$ | $k$ | $\\dfrac{k}{2}$ | $\\dfrac{k}{4}$ | $\\dfrac{k}{8}$ |\n\n(i) Determine the value of $k$. (ii) Determine $P(X \\le 2)$ and $P(X > 2)$ (iii) Find $P(X \\le 2) + P(X > 2)$.",
+      "options": [],
+      "answer": "(i) $k = \\dfrac{8}{15}$ (ii) $\\dfrac{14}{15}$, $\\dfrac{1}{15}$ (iii) $1$",
+      "answerText": "(i) $k = \\dfrac{8}{15}$ (ii) $\\dfrac{14}{15}$, $\\dfrac{1}{15}$ (iii) $1$",
+      "solution": "**Answer:** (i) $k = \\dfrac{8}{15}$ (ii) $P(X \\le 2) = \\dfrac{14}{15}$, $P(X > 2) = \\dfrac{1}{15}$ (iii) $1$\n\n(i) $k + \\dfrac{k}{2} + \\dfrac{k}{4} + \\dfrac{k}{8} = 1 \\Rightarrow \\dfrac{15k}{8} = 1 \\Rightarrow k = \\dfrac{8}{15}$.\n\n(ii) $P(X \\le 2) = k + \\dfrac{k}{2} + \\dfrac{k}{4} = \\dfrac{7k}{4} = \\dfrac{7}{4} \\times \\dfrac{8}{15} = \\dfrac{14}{15}$; $P(X > 2) = P(X = 3) = \\dfrac{k}{8} = \\dfrac{1}{15}$.\n\n(iii) $P(X \\le 2) + P(X > 2) = \\dfrac{14}{15} + \\dfrac{1}{15} = 1$, as expected since the two events are complementary."
+    },
+    {
+      "id": "ex-13-26",
+      "num": "13.26",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For the following probability distribution determine standard deviation of the random variable $X$.\n\n| $X$ | $2$ | $3$ | $4$ |\n|---|---|---|---|\n| $P(X)$ | $0.2$ | $0.5$ | $0.3$ |",
+      "options": [],
+      "answer": "$0.7$",
+      "answerText": "$0.7$",
+      "solution": "**Answer:** $\\sigma = 0.7$\n\n$E(X) = 2(0.2) + 3(0.5) + 4(0.3) = 0.4 + 1.5 + 1.2 = 3.1$.\n\n$E(X^2) = 4(0.2) + 9(0.5) + 16(0.3) = 0.8 + 4.5 + 4.8 = 10.1$.\n\n$\\text{Var}(X) = 10.1 - (3.1)^2 = 10.1 - 9.61 = 0.49$, so $\\sigma = \\sqrt{0.49} = 0.7$."
+    },
+    {
+      "id": "ex-13-27",
+      "num": "13.27",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A biased die is such that $P(4) = \\dfrac{1}{10}$ and other scores being equally likely. The die is tossed twice. If $X$ is the 'number of fours seen', find the variance of the random variable $X$.",
+      "options": [],
+      "answer": "$\\dfrac{9}{50}$",
+      "answerText": "$\\dfrac{9}{50}$",
+      "solution": "**Answer:** $\\dfrac{9}{50}$\n\n$X$ is binomial with $n = 2$ and $p = P(4) = \\dfrac{1}{10}$, $q = \\dfrac{9}{10}$.\n\n$\\text{Var}(X) = npq = 2 \\times \\dfrac{1}{10} \\times \\dfrac{9}{10} = \\dfrac{9}{50}$."
+    },
+    {
+      "id": "ex-13-28",
+      "num": "13.28",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A die is thrown three times. Let $X$ be 'the number of twos seen'. Find the expectation of $X$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "**Answer:** $E(X) = \\dfrac{1}{2}$\n\n$X$ is binomial with $n = 3$, $p = \\dfrac{1}{6}$.\n\n$E(X) = np = 3 \\times \\dfrac{1}{6} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-13-29",
+      "num": "13.29",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two biased dice are thrown together. For the first die $P(6) = \\dfrac{1}{2}$, the other scores being equally likely while for the second die, $P(1) = \\dfrac{2}{5}$ and the other scores are equally likely. Find the probability distribution of 'the number of ones seen'.",
+      "options": [],
+      "answer": "$P(X = 0) = \\dfrac{27}{50}$, $P(X = 1) = \\dfrac{21}{50}$, $P(X = 2) = \\dfrac{1}{25}$",
+      "answerText": "$P(X = 0) = \\dfrac{27}{50}$, $P(X = 1) = \\dfrac{21}{50}$, $P(X = 2) = \\dfrac{1}{25}$",
+      "solution": "**Answer:** $P(X = 0) = \\dfrac{27}{50}$, $P(X = 1) = \\dfrac{21}{50}$, $P(X = 2) = \\dfrac{1}{25}$\n\nFirst die: $P(6) = \\dfrac{1}{2}$, so each of $1, 2, 3, 4, 5$ has probability $\\dfrac{1}{2} \\div 5 = \\dfrac{1}{10}$. Thus $P(\\text{one on first die}) = \\dfrac{1}{10}$.\n\nSecond die: $P(1) = \\dfrac{2}{5}$, so $P(\\text{one on second die}) = \\dfrac{2}{5}$.\n\nLet $X$ be the number of ones seen. The dice are independent.\n\n$P(X = 0) = \\dfrac{9}{10} \\times \\dfrac{3}{5} = \\dfrac{27}{50}$.\n\n$P(X = 2) = \\dfrac{1}{10} \\times \\dfrac{2}{5} = \\dfrac{2}{50} = \\dfrac{1}{25}$.\n\n$P(X = 1) = \\dfrac{1}{10} \\times \\dfrac{3}{5} + \\dfrac{9}{10} \\times \\dfrac{2}{5} = \\dfrac{3 + 18}{50} = \\dfrac{21}{50}$."
+    },
+    {
+      "id": "ex-13-30",
+      "num": "13.30",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two probability distributions of the discrete random variables $X$ and $Y$ are given below.\n\n| $X$ | $0$ | $1$ | $2$ | $3$ |\n|---|---|---|---|---|\n| $P(X)$ | $\\dfrac{1}{5}$ | $\\dfrac{2}{5}$ | $\\dfrac{1}{5}$ | $\\dfrac{1}{5}$ |\n\n| $Y$ | $0$ | $1$ | $2$ | $3$ |\n|---|---|---|---|---|\n| $P(Y)$ | $\\dfrac{1}{5}$ | $\\dfrac{3}{10}$ | $\\dfrac{2}{5}$ | $\\dfrac{1}{10}$ |\n\nProve that $E(Y^2) = 2E(X)$.",
+      "options": [],
+      "answer": "Proved: $E(Y^2) = \\dfrac{14}{5} = 2E(X)$",
+      "answerText": "Proved: $E(Y^2) = \\dfrac{14}{5} = 2E(X)$",
+      "solution": "**Answer:** Proved.\n\n$E(X) = 0 \\cdot \\dfrac{1}{5} + 1 \\cdot \\dfrac{2}{5} + 2 \\cdot \\dfrac{1}{5} + 3 \\cdot \\dfrac{1}{5} = \\dfrac{2 + 2 + 3}{5} = \\dfrac{7}{5}$, so $2E(X) = \\dfrac{14}{5}$.\n\n$E(Y^2) = 0 + 1 \\cdot \\dfrac{3}{10} + 4 \\cdot \\dfrac{2}{5} + 9 \\cdot \\dfrac{1}{10} = \\dfrac{3}{10} + \\dfrac{8}{5} + \\dfrac{9}{10} = \\dfrac{3 + 16 + 9}{10} = \\dfrac{28}{10} = \\dfrac{14}{5}$.\n\nHence $E(Y^2) = 2E(X)$."
+    },
+    {
+      "id": "ex-13-31",
+      "num": "13.31",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A factory produces bulbs. The probability that any one bulb is defective is $\\dfrac{1}{50}$ and they are packed in boxes of $10$. From a single box, find the probability that (i) none of the bulbs is defective (ii) exactly two bulbs are defective (iii) more than $8$ bulbs work properly.",
+      "options": [],
+      "answer": "(i) $\\left(\\dfrac{49}{50}\\right)^{10}$ (ii) $\\dbinom{10}{2}\\left(\\dfrac{1}{50}\\right)^2\\left(\\dfrac{49}{50}\\right)^8$ (iii) $\\left(\\dfrac{49}{50}\\right)^{10} + 10 \\cdot \\dfrac{1}{50}\\left(\\dfrac{49}{50}\\right)^9$",
+      "answerText": "(i) $\\left(\\dfrac{49}{50}\\right)^{10}$ (ii) $\\dbinom{10}{2}\\left(\\dfrac{1}{50}\\right)^2\\left(\\dfrac{49}{50}\\right)^8$ (iii) $\\left(\\dfrac{49}{50}\\right)^{10} + 10 \\cdot \\dfrac{1}{50}\\left(\\dfrac{49}{50}\\right)^9$",
+      "solution": "**Answer:** (i) $\\left(\\dfrac{49}{50}\\right)^{10}$ (ii) $45\\left(\\dfrac{1}{50}\\right)^2\\left(\\dfrac{49}{50}\\right)^8$ (iii) $\\left(\\dfrac{49}{50}\\right)^{10} + \\dfrac{10}{50}\\left(\\dfrac{49}{50}\\right)^9$\n\n$X$ = number of defective bulbs is binomial with $n = 10$, $p = \\dfrac{1}{50}$, $q = \\dfrac{49}{50}$.\n\n(i) $P(X = 0) = \\left(\\dfrac{49}{50}\\right)^{10}$.\n\n(ii) $P(X = 2) = \\dbinom{10}{2}\\left(\\dfrac{1}{50}\\right)^2\\left(\\dfrac{49}{50}\\right)^8$.\n\n(iii) More than $8$ bulbs work properly means fewer than $2$ are defective: $P(X = 0) + P(X = 1) = \\left(\\dfrac{49}{50}\\right)^{10} + 10 \\cdot \\dfrac{1}{50}\\left(\\dfrac{49}{50}\\right)^9$."
+    },
+    {
+      "id": "ex-13-32",
+      "num": "13.32",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose you have two coins which appear identical in your pocket. You know that one is fair and one is $2$-headed. If you take one out, toss it and get a head, what is the probability that it was a fair coin?",
+      "options": [],
+      "answer": "$\\dfrac{1}{3}$",
+      "answerText": "$\\dfrac{1}{3}$",
+      "solution": "**Answer:** $\\dfrac{1}{3}$\n\nLet $E_1$: fair coin, $E_2$: two-headed coin, $H$: head appears. $P(E_1) = P(E_2) = \\dfrac{1}{2}$, $P(H \\mid E_1) = \\dfrac{1}{2}$, $P(H \\mid E_2) = 1$.\n\n$P(E_1 \\mid H) = \\dfrac{\\frac{1}{2} \\times \\frac{1}{2}}{\\frac{1}{2} \\times \\frac{1}{2} + \\frac{1}{2} \\times 1} = \\dfrac{1/4}{3/4} = \\dfrac{1}{3}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMjI2IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjIyNiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNob29zaW5nIGFuZCB0b3NzaW5nIGEgY29pbjwvdGV4dD48Y2lyY2xlIGN4PSI0MCIgY3k9IjEyNS4wIiByPSI1IiBmaWxsPSIjMzM0MTU1Ii8+PGxpbmUgeDE9IjQwIiB5MT0iMTI1LjAiIHgyPSIyMDAiIHkyPSI4Mi41IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyMC4wIiB5PSI5Ni43NSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xLzI8L3RleHQ+PHJlY3QgeD0iMTY2IiB5PSI2OS41IiB3aWR0aD0iNjgiIGhlaWdodD0iMjYiIHJ4PSI3IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjAwIiB5PSI4Ni41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZhaXIgY29pbjwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODIuNSIgeDI9IjM1MCIgeTI9IjYxLjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iNjUuODc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xLzI8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iNjEuMiIgcj0iNCIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjM2MCIgeT0iNjUuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5IZWFkICAgMS80PC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSI4Mi41IiB4Mj0iMzUwIiB5Mj0iMTAzLjgiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iODcuMTI1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xLzI8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTAzLjgiIHI9IjQiIGZpbGw9IiMwZDk0ODgiLz48dGV4dCB4PSIzNjAiIHk9IjEwNy43NSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlRhaWw8L3RleHQ+PGxpbmUgeDE9IjQwIiB5MT0iMTI1LjAiIHgyPSIyMDAiIHkyPSIxNjcuNSIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMjAuMCIgeT0iMTM5LjI1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEvMjwvdGV4dD48cmVjdCB4PSIxNjYiIHk9IjE1NC41IiB3aWR0aD0iNjgiIGhlaWdodD0iMjYiIHJ4PSI3IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMTFkNDgiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjAwIiB5PSIxNzEuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Ud28taGVhZGVkIGNvaW48L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjE2Ny41IiB4Mj0iMzUwIiB5Mj0iMTQ2LjIiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMTUwLjg3NSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2UxMWQ0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSIxNDYuMiIgcj0iNCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjM2MCIgeT0iMTUwLjI1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+SGVhZCAgIDEvMjwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iMTY3LjUiIHgyPSIzNTAiIHkyPSIxODguOCIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSIxNzIuMTI1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE4OC44IiByPSI0IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMzYwIiB5PSIxOTIuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5UYWlsPC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Tree diagram: P(fair and head) = 1/4, P(head) = 3/4, so P(fair | head) = 1/3."
+    },
+    {
+      "id": "ex-13-33",
+      "num": "13.33",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose that $6\\%$ of the people with blood group O are left handed and $10\\%$ of those with other blood groups are left handed, $30\\%$ of the people have blood group O. If a left handed person is selected at random, what is the probability that he/she will have blood group O?",
+      "options": [],
+      "answer": "$\\dfrac{9}{44}$",
+      "answerText": "$\\dfrac{9}{44}$",
+      "solution": "**Answer:** $\\dfrac{9}{44}$\n\nLet $E_1$: blood group O, $E_2$: other blood group, $L$: left handed.\n\n$P(E_1) = 0.3$, $P(E_2) = 0.7$, $P(L \\mid E_1) = 0.06$, $P(L \\mid E_2) = 0.10$.\n\n$P(E_1 \\mid L) = \\dfrac{0.3 \\times 0.06}{0.3 \\times 0.06 + 0.7 \\times 0.10} = \\dfrac{0.018}{0.018 + 0.070} = \\dfrac{0.018}{0.088} = \\dfrac{9}{44}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMjI2IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjIyNiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJsb29kIGdyb3VwIGFuZCBsZWZ0LWhhbmRlZG5lc3M8L3RleHQ+PGNpcmNsZSBjeD0iNDAiIGN5PSIxMjUuMCIgcj0iNSIgZmlsbD0iIzMzNDE1NSIvPjxsaW5lIHgxPSI0MCIgeTE9IjEyNS4wIiB4Mj0iMjAwIiB5Mj0iODIuNSIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMjAuMCIgeT0iOTYuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2UxMWQ0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC4zPC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iNjkuNSIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iODYuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5CbG9vZCBncm91cCBPPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSI4Mi41IiB4Mj0iMzUwIiB5Mj0iNjEuMiIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSI2NS44NzUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuMDY8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iNjEuMiIgcj0iNCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjM2MCIgeT0iNjUuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5MZWZ0IGhhbmRlZCAgIDAuMDE4PC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSI4Mi41IiB4Mj0iMzUwIiB5Mj0iMTAzLjgiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iODcuMTI1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wLjk0PC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjEwMy44IiByPSI0IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMzYwIiB5PSIxMDcuNzUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Ob3QgbGVmdCBoYW5kZWQ8L3RleHQ+PGxpbmUgeDE9IjQwIiB5MT0iMTI1LjAiIHgyPSIyMDAiIHkyPSIxNjcuNSIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMjAuMCIgeT0iMTM5LjI1IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuNzwvdGV4dD48cmVjdCB4PSIxNjYiIHk9IjE1NC41IiB3aWR0aD0iNjgiIGhlaWdodD0iMjYiIHJ4PSI3IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjAwIiB5PSIxNzEuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5PdGhlciBncm91cDwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iMTY3LjUiIHgyPSIzNTAiIHkyPSIxNDYuMiIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSIxNTAuODc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wLjEwPC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE0Ni4yIiByPSI0IiBmaWxsPSIjMDI4NGM3Ii8+PHRleHQgeD0iMzYwIiB5PSIxNTAuMjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5MZWZ0IGhhbmRlZCAgIDAuMDcwPC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSIxNjcuNSIgeDI9IjM1MCIgeTI9IjE4OC44IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9IjE3Mi4xMjUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuOTA8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTg4LjgiIHI9IjQiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIzNjAiIHk9IjE5Mi43NSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPk5vdCBsZWZ0IGhhbmRlZDwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Tree diagram: P(O and left handed) = 0.018, P(left handed) = 0.088, so P(O | left handed) = 9/44."
+    },
+    {
+      "id": "ex-13-34",
+      "num": "13.34",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two natural numbers $r$, $s$ are drawn one at a time, without replacement from the set $S = \\{1, 2, 3, \\ldots, n\\}$. Find $P[r \\le p \\mid s \\le p]$, where $p \\in S$.",
+      "options": [],
+      "answer": "$\\dfrac{p - 1}{n - 1}$",
+      "answerText": "$\\dfrac{p - 1}{n - 1}$",
+      "solution": "**Answer:** $\\dfrac{p - 1}{n - 1}$\n\nThe numbers are drawn without replacement, so there are $n(n - 1)$ equally likely ordered pairs $(r, s)$.\n\nBy symmetry, $P(s \\le p) = \\dfrac{p}{n}$.\n\n$P(r \\le p \\text{ and } s \\le p) = \\dfrac{p(p - 1)}{n(n - 1)}$.\n\nHence $P(r \\le p \\mid s \\le p) = \\dfrac{p(p-1)/[n(n-1)]}{p/n} = \\dfrac{p - 1}{n - 1}$."
+    },
+    {
+      "id": "ex-13-35",
+      "num": "13.35",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the probability distribution of the maximum of the two scores obtained when a die is thrown twice. Determine also the mean of the distribution.",
+      "options": [],
+      "answer": "Mean $= \\dfrac{161}{36}$",
+      "answerText": "Mean $= \\dfrac{161}{36}$",
+      "solution": "**Answer:** Mean $= \\dfrac{161}{36}$\n\nLet $X = \\max$ of the two scores. $P(X \\le m) = \\left(\\dfrac{m}{6}\\right)^2$, so $P(X = m) = \\dfrac{m^2 - (m-1)^2}{36} = \\dfrac{2m - 1}{36}$.\n\n| $X$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |\n|---|---|---|---|---|---|---|\n| $P(X)$ | $\\dfrac{1}{36}$ | $\\dfrac{3}{36}$ | $\\dfrac{5}{36}$ | $\\dfrac{7}{36}$ | $\\dfrac{9}{36}$ | $\\dfrac{11}{36}$ |\n\nMean $= \\sum m \\cdot \\dfrac{2m - 1}{36} = \\dfrac{1 + 6 + 15 + 28 + 45 + 66}{36} = \\dfrac{161}{36}$."
+    },
+    {
+      "id": "ex-13-36",
+      "num": "13.36",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The random variable $X$ can take only the values $0, 1, 2$. Given that $P(X = 0) = P(X = 1) = p$ and that $E(X^2) = E[X]$, find the value of $p$.",
+      "options": [],
+      "answer": "$p = \\dfrac{1}{2}$",
+      "answerText": "$p = \\dfrac{1}{2}$",
+      "solution": "**Answer:** $p = \\dfrac{1}{2}$\n\n$P(X = 2) = 1 - 2p$.\n\n$E(X) = 0 \\cdot p + 1 \\cdot p + 2(1 - 2p) = 2 - 3p$.\n\n$E(X^2) = 0 + 1 \\cdot p + 4(1 - 2p) = 4 - 7p$.\n\n$E(X^2) = E(X) \\Rightarrow 4 - 7p = 2 - 3p \\Rightarrow 2 = 4p \\Rightarrow p = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-13-37",
+      "num": "13.37",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the variance of the distribution:\n\n| $x$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n|---|---|---|---|---|---|---|\n| $P(x)$ | $\\dfrac{1}{6}$ | $\\dfrac{5}{18}$ | $\\dfrac{2}{9}$ | $\\dfrac{1}{6}$ | $\\dfrac{1}{9}$ | $\\dfrac{1}{18}$ |",
+      "options": [],
+      "answer": "$\\dfrac{665}{324}$",
+      "answerText": "$\\dfrac{665}{324}$",
+      "solution": "**Answer:** $\\dfrac{665}{324}$\n\n$E(X) = 0 + 1 \\cdot \\dfrac{5}{18} + 2 \\cdot \\dfrac{2}{9} + 3 \\cdot \\dfrac{1}{6} + 4 \\cdot \\dfrac{1}{9} + 5 \\cdot \\dfrac{1}{18} = \\dfrac{5 + 8 + 9 + 8 + 5}{18} = \\dfrac{35}{18}$.\n\n$E(X^2) = 0 + 1 \\cdot \\dfrac{5}{18} + 4 \\cdot \\dfrac{2}{9} + 9 \\cdot \\dfrac{1}{6} + 16 \\cdot \\dfrac{1}{9} + 25 \\cdot \\dfrac{1}{18} = \\dfrac{5 + 16 + 27 + 32 + 25}{18} = \\dfrac{105}{18} = \\dfrac{35}{6}$.\n\n$\\text{Var}(X) = \\dfrac{35}{6} - \\left(\\dfrac{35}{18}\\right)^2 = \\dfrac{1890 - 1225}{324} = \\dfrac{665}{324}$."
+    },
+    {
+      "id": "ex-13-38",
+      "num": "13.38",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A and B throw a pair of dice alternately. A wins the game if he gets a total of $6$ and B wins if she gets a total of $7$. If A starts the game, find the probability of winning the game by A in third throw of the pair of dice.",
+      "options": [],
+      "answer": "$\\dfrac{775}{7776}$",
+      "answerText": "$\\dfrac{775}{7776}$",
+      "solution": "**Answer:** $\\dfrac{775}{7776}$\n\n$P(A \\text{ gets sum } 6) = \\dfrac{5}{36}$, $P(B \\text{ gets sum } 7) = \\dfrac{6}{36}$.\n\nA throws on turns $1, 3, 5, \\ldots$ 'A wins in third throw of the pair of dice' means: throw $1$ (A) is not $6$, throw $2$ (B) is not $7$, throw $3$ (A) is $6$.\n\n$P = \\left(1 - \\dfrac{5}{36}\\right)\\left(1 - \\dfrac{6}{36}\\right)\\dfrac{5}{36} = \\dfrac{31}{36} \\times \\dfrac{30}{36} \\times \\dfrac{5}{36} = \\dfrac{4650}{46656} = \\dfrac{775}{7776}$."
+    },
+    {
+      "id": "ex-13-39",
+      "num": "13.39",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two dice are tossed. Find whether the following two events $A$ and $B$ are independent: $A = \\{(x, y) : x + y = 11\\}$, $B = \\{(x, y) : x \\ne 5\\}$, where $(x, y)$ denotes a typical sample point.",
+      "options": [],
+      "answer": "A and B are not independent",
+      "answerText": "A and B are not independent",
+      "solution": "**Answer:** $A$ and $B$ are not independent.\n\n$A = \\{(5, 6), (6, 5)\\}$, so $P(A) = \\dfrac{2}{36} = \\dfrac{1}{18}$.\n\n$B$ excludes the $6$ outcomes with $x = 5$, so $n(B) = 30$ and $P(B) = \\dfrac{30}{36} = \\dfrac{5}{6}$.\n\n$A \\cap B = \\{(6, 5)\\}$, so $P(A \\cap B) = \\dfrac{1}{36}$.\n\n$P(A)\\,P(B) = \\dfrac{1}{18} \\times \\dfrac{5}{6} = \\dfrac{5}{108} \\ne \\dfrac{1}{36}$. Hence $A$ and $B$ are not independent."
+    },
+    {
+      "id": "ex-13-40",
+      "num": "13.40",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An urn contains $m$ white and $n$ black balls. A ball is drawn at random and is put back into the urn along with $k$ additional balls of the same colour as that of the ball drawn. A ball is again drawn at random. Show that the probability of drawing a white ball now does not depend on $k$.",
+      "options": [],
+      "answer": "Proved: probability $= \\dfrac{m}{m + n}$",
+      "answerText": "Proved: probability $= \\dfrac{m}{m + n}$",
+      "solution": "**Answer:** Proved; the probability is $\\dfrac{m}{m + n}$, independent of $k$.\n\nLet $W_1, B_1$: first ball white, black; $W_2$: second ball white. After the first draw and addition, the urn has $m + n + k$ balls.\n\n$P(W_2) = P(W_1)P(W_2 \\mid W_1) + P(B_1)P(W_2 \\mid B_1) = \\dfrac{m}{m+n} \\cdot \\dfrac{m+k}{m+n+k} + \\dfrac{n}{m+n} \\cdot \\dfrac{m}{m+n+k}$\n\n$= \\dfrac{m(m + k) + nm}{(m+n)(m+n+k)} = \\dfrac{m(m + n + k)}{(m+n)(m+n+k)} = \\dfrac{m}{m+n}$, which does not depend on $k$."
+    },
+    {
+      "id": "ex-13-41",
+      "num": "13.41",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Three bags contain a number of red and white balls as follows: Bag 1: $3$ red balls, Bag 2: $2$ red balls and $1$ white ball, Bag 3: $3$ white balls. The probability that bag $i$ will be chosen and a ball is selected from it is $\\dfrac{i}{6}$, $i = 1, 2, 3$. What is the probability that (i) a red ball will be selected? (ii) a white ball is selected?",
+      "options": [],
+      "answer": "(i) $\\dfrac{7}{18}$ (ii) $\\dfrac{11}{18}$",
+      "answerText": "(i) $\\dfrac{7}{18}$ (ii) $\\dfrac{11}{18}$",
+      "solution": "**Answer:** (i) $\\dfrac{7}{18}$ (ii) $\\dfrac{11}{18}$\n\nLet $E_i$: bag $i$ chosen, $P(E_i) = \\dfrac{i}{6}$. Note $\\dfrac{1}{6} + \\dfrac{2}{6} + \\dfrac{3}{6} = 1$.\n\n$P(R \\mid E_1) = 1$, $P(R \\mid E_2) = \\dfrac{2}{3}$, $P(R \\mid E_3) = 0$.\n\n(i) $P(R) = \\dfrac{1}{6}(1) + \\dfrac{2}{6}\\left(\\dfrac{2}{3}\\right) + \\dfrac{3}{6}(0) = \\dfrac{1}{6} + \\dfrac{2}{9} = \\dfrac{3 + 4}{18} = \\dfrac{7}{18}$.\n\n(ii) $P(W) = 1 - P(R) = 1 - \\dfrac{7}{18} = \\dfrac{11}{18}$."
+    },
+    {
+      "id": "ex-13-42",
+      "num": "13.42",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Refer to Question 41 above. If a white ball is selected, what is the probability that it came from (i) Bag 2 (ii) Bag 3?",
+      "options": [],
+      "answer": "(i) $\\dfrac{2}{11}$ (ii) $\\dfrac{9}{11}$",
+      "answerText": "(i) $\\dfrac{2}{11}$ (ii) $\\dfrac{9}{11}$",
+      "solution": "**Answer:** (i) $\\dfrac{2}{11}$ (ii) $\\dfrac{9}{11}$\n\nFrom Question 41, $P(W) = \\dfrac{11}{18}$.\n\n(i) $P(E_2 \\mid W) = \\dfrac{P(E_2)P(W \\mid E_2)}{P(W)} = \\dfrac{\\frac{2}{6} \\times \\frac{1}{3}}{\\frac{11}{18}} = \\dfrac{1/9}{11/18} = \\dfrac{2}{11}$.\n\n(ii) $P(E_3 \\mid W) = \\dfrac{\\frac{3}{6} \\times 1}{\\frac{11}{18}} = \\dfrac{1/2}{11/18} = \\dfrac{9}{11}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMzE0IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjMxNCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNob29zaW5nIGEgYmFnIGFuZCBhIGJhbGw8L3RleHQ+PGNpcmNsZSBjeD0iNDAiIGN5PSIxNjkuMCIgcj0iNSIgZmlsbD0iIzMzNDE1NSIvPjxsaW5lIHgxPSI0MCIgeTE9IjE2OS4wIiB4Mj0iMjAwIiB5Mj0iODMuMCIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMjAuMCIgeT0iMTE5LjAiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBkOTQ4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MS82PC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iNzAuMCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iODcuMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5CYWcgMTwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODMuMCIgeDI9IjM1MCIgeTI9IjYxLjUiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iNjYuMjUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZDk0ODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iNjEuNSIgcj0iNCIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjM2MCIgeT0iNjUuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPldoaXRlICAgMDwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODMuMCIgeDI9IjM1MCIgeTI9IjEwNC41IiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9Ijg3Ljc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xPC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjEwNC41IiByPSI0IiBmaWxsPSIjMGQ5NDg4Ii8+PHRleHQgeD0iMzYwIiB5PSIxMDguNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlJlZDwvdGV4dD48bGluZSB4MT0iNDAiIHkxPSIxNjkuMCIgeDI9IjIwMCIgeTI9IjE2OS4wIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyMC4wIiB5PSIxNjIuMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yLzY8L3RleHQ+PHJlY3QgeD0iMTY2IiB5PSIxNTYuMCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iMTczLjAiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmFnIDI8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjE2OS4wIiB4Mj0iMzUwIiB5Mj0iMTQ3LjUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMTUyLjI1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xLzM8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTQ3LjUiIHI9IjQiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIzNjAiIHk9IjE1MS41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+V2hpdGUgICAxLzk8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjE2OS4wIiB4Mj0iMzUwIiB5Mj0iMTkwLjUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMTczLjc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yLzM8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTkwLjUiIHI9IjQiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIzNjAiIHk9IjE5NC41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+UmVkPC90ZXh0PjxsaW5lIHgxPSI0MCIgeTE9IjE2OS4wIiB4Mj0iMjAwIiB5Mj0iMjU1LjAiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTIwLjAiIHk9IjIwNS4wIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjMvNjwvdGV4dD48cmVjdCB4PSIxNjYiIHk9IjI0Mi4wIiB3aWR0aD0iNjgiIGhlaWdodD0iMjYiIHJ4PSI3IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMTFkNDgiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjAwIiB5PSIyNTkuMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5CYWcgMzwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iMjU1LjAiIHgyPSIzNTAiIHkyPSIyMzMuNSIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSIyMzguMjUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMjMzLjUiIHI9IjQiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIzNjAiIHk9IjIzNy41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+V2hpdGUgICAxLzI8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjI1NS4wIiB4Mj0iMzUwIiB5Mj0iMjc2LjUiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMjU5Ljc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjI3Ni41IiByPSI0IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMzYwIiB5PSIyODAuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlJlZDwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Tree diagram: P(white) = 0 + 1/9 + 1/2 = 11/18; Bayes' theorem then gives 2/11 for bag 2 and 9/11 for bag 3."
+    },
+    {
+      "id": "ex-13-43",
+      "num": "13.43",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A shopkeeper sells three types of flower seeds $A_1$, $A_2$ and $A_3$. They are sold as a mixture where the proportions are $4 : 4 : 2$ respectively. The germination rates of the three types of seeds are $45\\%$, $60\\%$ and $35\\%$. Calculate the probability (i) of a randomly chosen seed to germinate (ii) that it will not germinate given that the seed is of type $A_3$, (iii) that it is of the type $A_2$ given that a randomly chosen seed does not germinate.",
+      "options": [],
+      "answer": "(i) $0.49$ (ii) $0.65$ (iii) $\\dfrac{16}{51}$",
+      "answerText": "(i) $0.49$ (ii) $0.65$ (iii) $\\dfrac{16}{51}$",
+      "solution": "**Answer:** (i) $0.49$ (ii) $0.65$ (iii) $\\dfrac{16}{51}$\n\n$P(A_1) = \\dfrac{4}{10}$, $P(A_2) = \\dfrac{4}{10}$, $P(A_3) = \\dfrac{2}{10}$. Let $G$: seed germinates.\n\n(i) $P(G) = 0.4(0.45) + 0.4(0.60) + 0.2(0.35) = 0.18 + 0.24 + 0.07 = 0.49$.\n\n(ii) $P(G' \\mid A_3) = 1 - 0.35 = 0.65$.\n\n(iii) $P(A_2 \\mid G') = \\dfrac{P(A_2)P(G' \\mid A_2)}{P(G')} = \\dfrac{0.4 \\times 0.40}{1 - 0.49} = \\dfrac{0.16}{0.51} = \\dfrac{16}{51}$."
+    },
+    {
+      "id": "ex-13-44",
+      "num": "13.44",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A letter is known to have come either from TATANAGAR or from CALCUTTA. On the envelope, just two consecutive letters TA are visible. What is the probability that the letter came from TATANAGAR?",
+      "options": [],
+      "answer": "$\\dfrac{7}{11}$",
+      "answerText": "$\\dfrac{7}{11}$",
+      "solution": "**Answer:** $\\dfrac{7}{11}$\n\nLet $E_1$: letter from TATANAGAR, $E_2$: letter from CALCUTTA, $A$: two consecutive letters TA visible. $P(E_1) = P(E_2) = \\dfrac{1}{2}$.\n\nTATANAGAR has $9$ letters, so $8$ consecutive pairs: TA, AT, TA, AN, NA, AG, GA, AR. TA appears $2$ times, so $P(A \\mid E_1) = \\dfrac{2}{8}$.\n\nCALCUTTA has $8$ letters, so $7$ consecutive pairs: CA, AL, LC, CU, UT, TT, TA. TA appears once, so $P(A \\mid E_2) = \\dfrac{1}{7}$.\n\n$P(E_1 \\mid A) = \\dfrac{\\frac{1}{2} \\times \\frac{2}{8}}{\\frac{1}{2} \\times \\frac{2}{8} + \\frac{1}{2} \\times \\frac{1}{7}} = \\dfrac{1/4}{1/4 + 1/7} = \\dfrac{7/28}{11/28} = \\dfrac{7}{11}$."
+    },
+    {
+      "id": "ex-13-45",
+      "num": "13.45",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "There are two bags, one of which contains $3$ black and $4$ white balls while the other contains $4$ black and $3$ white balls. A die is thrown. If it shows up $1$ or $3$, a ball is taken from the Ist bag; but if it shows up any other number, a ball is chosen from the second bag. Find the probability of choosing a black ball.",
+      "options": [],
+      "answer": "$\\dfrac{11}{21}$",
+      "answerText": "$\\dfrac{11}{21}$",
+      "solution": "**Answer:** $\\dfrac{11}{21}$\n\nLet $E_1$: first bag chosen, $E_2$: second bag chosen, $B$: black ball.\n\n$P(E_1) = \\dfrac{2}{6} = \\dfrac{1}{3}$, $P(E_2) = \\dfrac{4}{6} = \\dfrac{2}{3}$, $P(B \\mid E_1) = \\dfrac{3}{7}$, $P(B \\mid E_2) = \\dfrac{4}{7}$.\n\n$P(B) = \\dfrac{1}{3} \\times \\dfrac{3}{7} + \\dfrac{2}{3} \\times \\dfrac{4}{7} = \\dfrac{3 + 8}{21} = \\dfrac{11}{21}$."
+    },
+    {
+      "id": "ex-13-46",
+      "num": "13.46",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "There are three urns containing $2$ white and $3$ black balls, $3$ white and $2$ black balls, and $4$ white and $1$ black balls, respectively. There is an equal probability of each urn being chosen. A ball is drawn at random from the chosen urn and it is found to be white. Find the probability that the ball drawn was from the second urn.",
+      "options": [],
+      "answer": "$\\dfrac{1}{3}$",
+      "answerText": "$\\dfrac{1}{3}$",
+      "solution": "**Answer:** $\\dfrac{1}{3}$\n\nLet $E_i$: urn $i$ chosen, $P(E_i) = \\dfrac{1}{3}$; $W$: white ball.\n\n$P(W \\mid E_1) = \\dfrac{2}{5}$, $P(W \\mid E_2) = \\dfrac{3}{5}$, $P(W \\mid E_3) = \\dfrac{4}{5}$.\n\n$P(E_2 \\mid W) = \\dfrac{\\frac{1}{3} \\times \\frac{3}{5}}{\\frac{1}{3}\\left(\\frac{2}{5} + \\frac{3}{5} + \\frac{4}{5}\\right)} = \\dfrac{3/5}{9/5} = \\dfrac{1}{3}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzAgMzE0IiB3aWR0aD0iNDcwIiBoZWlnaHQ9IjMxNCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjM1LjAiIHk9IjIwIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRocmVlIHVybnMsIHdoaXRlIGJhbGwgZHJhd248L3RleHQ+PGNpcmNsZSBjeD0iNDAiIGN5PSIxNjkuMCIgcj0iNSIgZmlsbD0iIzMzNDE1NSIvPjxsaW5lIHgxPSI0MCIgeTE9IjE2OS4wIiB4Mj0iMjAwIiB5Mj0iODMuMCIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMjAuMCIgeT0iMTE5LjAiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBkOTQ4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MS8zPC90ZXh0PjxyZWN0IHg9IjE2NiIgeT0iNzAuMCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iODcuMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Vcm4gMTwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iODMuMCIgeDI9IjM1MCIgeTI9IjYxLjUiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iNjYuMjUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZDk0ODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjIvNTwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSI2MS41IiByPSI0IiBmaWxsPSIjMGQ5NDg4Ii8+PHRleHQgeD0iMzYwIiB5PSI2NS41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+V2hpdGUgICAyLzE1PC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSI4My4wIiB4Mj0iMzUwIiB5Mj0iMTA0LjUiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iODcuNzUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZDk0ODgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjMvNTwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSIxMDQuNSIgcj0iNCIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjM2MCIgeT0iMTA4LjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5CbGFjazwvdGV4dD48bGluZSB4MT0iNDAiIHkxPSIxNjkuMCIgeDI9IjIwMCIgeTI9IjE2OS4wIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEyMC4wIiB5PSIxNjIuMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xLzM8L3RleHQ+PHJlY3QgeD0iMTY2IiB5PSIxNTYuMCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjI2IiByeD0iNyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjIwMCIgeT0iMTczLjAiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VXJuIDI8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjE2OS4wIiB4Mj0iMzUwIiB5Mj0iMTQ3LjUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMTUyLjI1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDI4NGM3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zLzU8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTQ3LjUiIHI9IjQiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIzNjAiIHk9IjE1MS41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+V2hpdGUgICAzLzE1PC90ZXh0PjxsaW5lIHgxPSIyMzQiIHkxPSIxNjkuMCIgeDI9IjM1MCIgeTI9IjE5MC41IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMS42Ii8+PHRleHQgeD0iMjkyLjAiIHk9IjE3My43NSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAyODRjNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Mi81PC90ZXh0PjxjaXJjbGUgY3g9IjM1MCIgY3k9IjE5MC41IiByPSI0IiBmaWxsPSIjMDI4NGM3Ii8+PHRleHQgeD0iMzYwIiB5PSIxOTQuNSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkJsYWNrPC90ZXh0PjxsaW5lIHgxPSI0MCIgeTE9IjE2OS4wIiB4Mj0iMjAwIiB5Mj0iMjU1LjAiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTIwLjAiIHk9IjIwNS4wIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEvMzwvdGV4dD48cmVjdCB4PSIxNjYiIHk9IjI0Mi4wIiB3aWR0aD0iNjgiIGhlaWdodD0iMjYiIHJ4PSI3IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNlMTFkNDgiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjAwIiB5PSIyNTkuMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Vcm4gMzwvdGV4dD48bGluZSB4MT0iMjM0IiB5MT0iMjU1LjAiIHgyPSIzNTAiIHkyPSIyMzMuNSIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjx0ZXh0IHg9IjI5Mi4wIiB5PSIyMzguMjUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlMTFkNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQvNTwvdGV4dD48Y2lyY2xlIGN4PSIzNTAiIGN5PSIyMzMuNSIgcj0iNCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjM2MCIgeT0iMjM3LjUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5XaGl0ZSAgIDQvMTU8L3RleHQ+PGxpbmUgeDE9IjIzNCIgeTE9IjI1NS4wIiB4Mj0iMzUwIiB5Mj0iMjc2LjUiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIyOTIuMCIgeT0iMjU5Ljc1IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xLzU8L3RleHQ+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMjc2LjUiIHI9IjQiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIzNjAiIHk9IjI4MC41IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiIHRleHQtYW5jaG9yPSJzdGFydCI+QmxhY2s8L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Tree diagram: P(urn 2 and white) = 3/15, P(white) = 9/15, so P(urn 2 | white) = 1/3."
+    },
+    {
+      "id": "ex-13-47",
+      "num": "13.47",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "By examining the chest X-ray, the probability that TB is detected when a person is actually suffering is $0.99$. The probability of a healthy person diagnosed to have TB is $0.001$. In a certain city, $1$ in $1000$ people suffers from TB. A person is selected at random and is diagnosed to have TB. What is the probability that he actually has TB?",
+      "options": [],
+      "answer": "$\\dfrac{110}{221}$",
+      "answerText": "$\\dfrac{110}{221}$",
+      "solution": "**Answer:** $\\dfrac{110}{221}$\n\nLet $E$: person has TB, $D$: diagnosed with TB.\n\n$P(E) = \\dfrac{1}{1000}$, $P(E') = \\dfrac{999}{1000}$, $P(D \\mid E) = 0.99$, $P(D \\mid E') = 0.001$.\n\n$P(E \\mid D) = \\dfrac{0.001 \\times 0.99}{0.001 \\times 0.99 + 0.999 \\times 0.001} = \\dfrac{0.00099}{0.00099 + 0.000999} = \\dfrac{990}{1989} = \\dfrac{110}{221}$."
+    },
+    {
+      "id": "ex-13-48",
+      "num": "13.48",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An item is manufactured by three machines $A$, $B$ and $C$. Out of the total number of items manufactured during a specified period, $50\\%$ are manufactured on $A$, $30\\%$ on $B$ and $20\\%$ on $C$. $2\\%$ of the items produced on $A$ and $2\\%$ of items produced on $B$ are defective, and $3\\%$ of these produced on $C$ are defective. All the items are stored at one godown. One item is drawn at random and is found to be defective. What is the probability that it was manufactured on machine $A$?",
+      "options": [],
+      "answer": "$\\dfrac{5}{11}$",
+      "answerText": "$\\dfrac{5}{11}$",
+      "solution": "**Answer:** $\\dfrac{5}{11}$\n\nLet $E_1, E_2, E_3$: item made on $A, B, C$; $D$: defective.\n\n$P(E_1 \\mid D) = \\dfrac{0.5 \\times 0.02}{0.5 \\times 0.02 + 0.3 \\times 0.02 + 0.2 \\times 0.03} = \\dfrac{0.010}{0.010 + 0.006 + 0.006} = \\dfrac{0.010}{0.022} = \\dfrac{5}{11}$."
+    },
+    {
+      "id": "ex-13-49",
+      "num": "13.49",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $X$ be a discrete random variable whose probability distribution is defined as follows:\n\n$$P(X = x) = \\begin{cases} k(x + 1) & \\text{for } x = 1, 2, 3, 4 \\\\ 2kx & \\text{for } x = 5, 6, 7 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nwhere $k$ is a constant. Calculate (i) the value of $k$ (ii) $E(X)$ (iii) Standard deviation of $X$.",
+      "options": [],
+      "answer": "(i) $k = \\dfrac{1}{50}$ (ii) $E(X) = \\dfrac{26}{5}$ (iii) $\\dfrac{\\sqrt{73}}{5}$",
+      "answerText": "(i) $k = \\dfrac{1}{50}$ (ii) $E(X) = \\dfrac{26}{5}$ (iii) $\\dfrac{\\sqrt{73}}{5}$",
+      "solution": "**Answer:** (i) $k = \\dfrac{1}{50}$ (ii) $E(X) = \\dfrac{26}{5} = 5.2$ (iii) $\\dfrac{\\sqrt{73}}{5} \\approx 1.71$\n\n| $X$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ |\n|---|---|---|---|---|---|---|---|\n| $P(X)$ | $2k$ | $3k$ | $4k$ | $5k$ | $10k$ | $12k$ | $14k$ |\n\n(i) $\\sum P = 50k = 1 \\Rightarrow k = \\dfrac{1}{50}$.\n\n(ii) $E(X) = k(1 \\cdot 2 + 2 \\cdot 3 + 3 \\cdot 4 + 4 \\cdot 5 + 5 \\cdot 10 + 6 \\cdot 12 + 7 \\cdot 14) = \\dfrac{2 + 6 + 12 + 20 + 50 + 72 + 98}{50} = \\dfrac{260}{50} = \\dfrac{26}{5}$.\n\n(iii) $E(X^2) = \\dfrac{2 + 12 + 36 + 80 + 250 + 432 + 686}{50} = \\dfrac{1498}{50} = \\dfrac{749}{25}$.\n\n$\\text{Var}(X) = \\dfrac{749}{25} - \\dfrac{676}{25} = \\dfrac{73}{25}$, so standard deviation $= \\dfrac{\\sqrt{73}}{5}$."
+    },
+    {
+      "id": "ex-13-50",
+      "num": "13.50",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The probability distribution of a discrete random variable $X$ is given as under:\n\n| $X$ | $1$ | $2$ | $4$ | $2A$ | $3A$ | $5A$ |\n|---|---|---|---|---|---|---|\n| $P(X)$ | $\\dfrac{1}{2}$ | $\\dfrac{1}{5}$ | $\\dfrac{3}{25}$ | $\\dfrac{1}{10}$ | $\\dfrac{1}{25}$ | $\\dfrac{1}{25}$ |\n\nCalculate: (i) The value of $A$ if $E(X) = 2.94$ (ii) Variance of $X$.",
+      "options": [],
+      "answer": "(i) $A = 3$ (ii) $\\dfrac{26041}{2500} = 10.4164$",
+      "answerText": "(i) $A = 3$ (ii) $\\dfrac{26041}{2500} = 10.4164$",
+      "solution": "**Answer:** (i) $A = 3$ (ii) $\\text{Var}(X) = \\dfrac{26041}{2500} = 10.4164$\n\n(i) $E(X) = \\dfrac{1}{2} + \\dfrac{2}{5} + \\dfrac{12}{25} + \\dfrac{2A}{10} + \\dfrac{3A}{25} + \\dfrac{5A}{25} = \\dfrac{25 + 20 + 24}{50} + A\\left(\\dfrac{1}{5} + \\dfrac{3}{25} + \\dfrac{1}{5}\\right) = \\dfrac{69}{50} + \\dfrac{13A}{25}$.\n\n$\\dfrac{69}{50} + \\dfrac{13A}{25} = 2.94 \\Rightarrow \\dfrac{26A}{50} = 2.94 - 1.38 = 1.56 \\Rightarrow A = \\dfrac{1.56 \\times 50}{26} = 3$.\n\n(ii) With $A = 3$, the values are $1, 2, 4, 6, 9, 15$.\n\n$E(X^2) = \\dfrac{1}{2} + \\dfrac{4}{5} + \\dfrac{48}{25} + \\dfrac{36}{10} + \\dfrac{81}{25} + \\dfrac{225}{25} = 0.5 + 0.8 + 1.92 + 3.6 + 3.24 + 9 = 19.06$.\n\n$\\text{Var}(X) = 19.06 - (2.94)^2 = 19.06 - 8.6436 = 10.4164 = \\dfrac{26041}{2500}$."
+    },
+    {
+      "id": "ex-13-51",
+      "num": "13.51",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The probability distribution of a random variable $X$ is given as under:\n\n$$P(X = x) = \\begin{cases} kx^2 & \\text{for } x = 1, 2, 3 \\\\ 2kx & \\text{for } x = 4, 5, 6 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nwhere $k$ is a constant. Calculate (i) $E(X)$ (ii) $E(3X^2)$ (iii) $P(X \\ge 4)$.",
+      "options": [],
+      "answer": "(i) $\\dfrac{95}{22}$ (ii) $\\dfrac{681}{11}$ (iii) $\\dfrac{15}{22}$",
+      "answerText": "(i) $\\dfrac{95}{22}$ (ii) $\\dfrac{681}{11}$ (iii) $\\dfrac{15}{22}$",
+      "solution": "**Answer:** (i) $E(X) = \\dfrac{95}{22}$ (ii) $E(3X^2) = \\dfrac{681}{11}$ (iii) $P(X \\ge 4) = \\dfrac{15}{22}$\n\n| $X$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |\n|---|---|---|---|---|---|---|\n| $P(X)$ | $k$ | $4k$ | $9k$ | $8k$ | $10k$ | $12k$ |\n\n$44k = 1 \\Rightarrow k = \\dfrac{1}{44}$.\n\n(i) $E(X) = k(1 + 8 + 27 + 32 + 50 + 72) = \\dfrac{190}{44} = \\dfrac{95}{22}$.\n\n(ii) $E(X^2) = k(1 + 16 + 81 + 128 + 250 + 432) = \\dfrac{908}{44} = \\dfrac{227}{11}$, so $E(3X^2) = 3 \\times \\dfrac{227}{11} = \\dfrac{681}{11}$.\n\n(iii) $P(X \\ge 4) = 8k + 10k + 12k = 30k = \\dfrac{30}{44} = \\dfrac{15}{22}$."
+    },
+    {
+      "id": "ex-13-52",
+      "num": "13.52",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A bag contains $(2n + 1)$ coins. It is known that $n$ of these coins have a head on both sides whereas the rest of the coins are fair. A coin is picked up at random from the bag and is tossed. If the probability that the toss results in a head is $\\dfrac{31}{42}$, determine the value of $n$.",
+      "options": [],
+      "answer": "$n = 10$",
+      "answerText": "$n = 10$",
+      "solution": "**Answer:** $n = 10$\n\nLet $E_1$: two-headed coin picked, $E_2$: fair coin picked, $H$: head.\n\n$P(E_1) = \\dfrac{n}{2n+1}$, $P(E_2) = \\dfrac{n+1}{2n+1}$, $P(H \\mid E_1) = 1$, $P(H \\mid E_2) = \\dfrac{1}{2}$.\n\n$P(H) = \\dfrac{n}{2n+1} + \\dfrac{n+1}{2(2n+1)} = \\dfrac{3n + 1}{2(2n+1)} = \\dfrac{31}{42}$.\n\n$42(3n + 1) = 62(2n + 1) \\Rightarrow 126n + 42 = 124n + 62 \\Rightarrow 2n = 20 \\Rightarrow n = 10$."
+    },
+    {
+      "id": "ex-13-53",
+      "num": "13.53",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two cards are drawn successively without replacement from a well shuffled deck of cards. Find the mean and standard deviation of the random variable $X$ where $X$ is the number of aces.",
+      "options": [],
+      "answer": "Mean $= \\dfrac{2}{13}$; S.D. $= \\dfrac{20}{13\\sqrt{17}} \\approx 0.373$",
+      "answerText": "Mean $= \\dfrac{2}{13}$; S.D. $= \\dfrac{20}{13\\sqrt{17}} \\approx 0.373$",
+      "solution": "**Answer:** Mean $= \\dfrac{2}{13}$, standard deviation $= \\dfrac{20}{13\\sqrt{17}} \\approx 0.373$\n\n$P(X = 0) = \\dfrac{48}{52} \\times \\dfrac{47}{51} = \\dfrac{188}{221}$, $P(X = 1) = 2 \\times \\dfrac{4}{52} \\times \\dfrac{48}{51} = \\dfrac{32}{221}$, $P(X = 2) = \\dfrac{4}{52} \\times \\dfrac{3}{51} = \\dfrac{1}{221}$.\n\n$E(X) = \\dfrac{32 + 2}{221} = \\dfrac{34}{221} = \\dfrac{2}{13}$.\n\n$E(X^2) = \\dfrac{32 + 4}{221} = \\dfrac{36}{221}$.\n\n$\\text{Var}(X) = \\dfrac{36}{221} - \\dfrac{4}{169} = \\dfrac{36 \\times 13 - 4 \\times 17}{2873} = \\dfrac{468 - 68}{2873} = \\dfrac{400}{2873}$.\n\nStandard deviation $= \\dfrac{20}{\\sqrt{2873}} = \\dfrac{20}{13\\sqrt{17}} \\approx 0.373$."
+    },
+    {
+      "id": "ex-13-54",
+      "num": "13.54",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A die is tossed twice. A 'success' is getting an even number on a toss. Find the variance of the number of successes.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "**Answer:** $\\dfrac{1}{2}$\n\n$X$ = number of successes is binomial with $n = 2$, $p = \\dfrac{1}{2}$.\n\n$\\text{Var}(X) = npq = 2 \\times \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-13-55",
+      "num": "13.55",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "There are $5$ cards numbered $1$ to $5$, one number on one card. Two cards are drawn at random without replacement. Let $X$ denote the sum of the numbers on the two cards drawn. Find the mean and variance of $X$.",
+      "options": [],
+      "answer": "Mean $= 6$, Variance $= 3$",
+      "answerText": "Mean $= 6$, Variance $= 3$",
+      "solution": "**Answer:** Mean $= 6$, Variance $= 3$\n\nThere are $\\binom{5}{2} = 10$ equally likely pairs, with sums: $3, 4, 5, 6, 5, 6, 7, 7, 8, 9$.\n\n| $X$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ |\n|---|---|---|---|---|---|---|---|\n| $P(X)$ | $\\dfrac{1}{10}$ | $\\dfrac{1}{10}$ | $\\dfrac{2}{10}$ | $\\dfrac{2}{10}$ | $\\dfrac{2}{10}$ | $\\dfrac{1}{10}$ | $\\dfrac{1}{10}$ |\n\n$E(X) = \\dfrac{3 + 4 + 10 + 12 + 14 + 8 + 9}{10} = \\dfrac{60}{10} = 6$.\n\n$E(X^2) = \\dfrac{9 + 16 + 50 + 72 + 98 + 64 + 81}{10} = \\dfrac{390}{10} = 39$.\n\n$\\text{Var}(X) = 39 - 36 = 3$."
+    },
+    {
+      "id": "ex-13-56",
+      "num": "13.56",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $P(A) = \\dfrac{4}{5}$, and $P(A \\cap B) = \\dfrac{7}{10}$, then $P(B \\mid A)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{10}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{8}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{7}{8}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{17}{20}$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{7}{8}$",
+      "answerText": "$\\dfrac{7}{8}$",
+      "solution": "**Answer:** (C) $\\dfrac{7}{8}$\n\n$P(B \\mid A) = \\dfrac{P(A \\cap B)}{P(A)} = \\dfrac{7/10}{4/5} = \\dfrac{7}{10} \\times \\dfrac{5}{4} = \\dfrac{7}{8}$."
+    },
+    {
+      "id": "ex-13-57",
+      "num": "13.57",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $P(A \\cap B) = \\dfrac{7}{10}$ and $P(B) = \\dfrac{17}{20}$, then $P(A \\mid B)$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{14}{17}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{17}{20}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{7}{8}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{8}$"
+        }
+      ],
+      "answer": "(A) $\\dfrac{14}{17}$",
+      "answerText": "$\\dfrac{14}{17}$",
+      "solution": "**Answer:** (A) $\\dfrac{14}{17}$\n\n$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{7/10}{17/20} = \\dfrac{7}{10} \\times \\dfrac{20}{17} = \\dfrac{14}{17}$."
+    },
+    {
+      "id": "ex-13-58",
+      "num": "13.58",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $P(A) = \\dfrac{3}{10}$, $P(B) = \\dfrac{2}{5}$ and $P(A \\cup B) = \\dfrac{3}{5}$, then $P(B \\mid A) + P(A \\mid B)$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{4}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{5}{12}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{7}{2}$"
+        }
+      ],
+      "answer": "$\\dfrac{7}{12}$ (none of the given options)",
+      "answerText": "$\\dfrac{7}{12}$ (none of the given options)",
+      "solution": "**Answer:** $\\dfrac{7}{12}$ (none of the given options matches this value)\n\n$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = \\dfrac{3}{10} + \\dfrac{4}{10} - \\dfrac{6}{10} = \\dfrac{1}{10}$.\n\n$P(B \\mid A) = \\dfrac{1/10}{3/10} = \\dfrac{1}{3}$ and $P(A \\mid B) = \\dfrac{1/10}{2/5} = \\dfrac{1}{4}$.\n\nHence $P(B \\mid A) + P(A \\mid B) = \\dfrac{1}{3} + \\dfrac{1}{4} = \\dfrac{7}{12}$."
+    },
+    {
+      "id": "ex-13-59",
+      "num": "13.59",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $P(A) = \\dfrac{2}{5}$, $P(B) = \\dfrac{3}{10}$ and $P(A \\cap B) = \\dfrac{1}{5}$, then $P(A' \\mid B') \\cdot P(B' \\mid A')$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{5}{6}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{5}{7}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{25}{42}$"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{25}{42}$",
+      "answerText": "$\\dfrac{25}{42}$",
+      "solution": "**Answer:** (C) $\\dfrac{25}{42}$\n\n$P(A' \\cap B') = 1 - P(A \\cup B) = 1 - \\left(\\dfrac{2}{5} + \\dfrac{3}{10} - \\dfrac{1}{5}\\right) = 1 - \\dfrac{1}{2} = \\dfrac{1}{2}$.\n\n$P(A' \\mid B') = \\dfrac{1/2}{1 - 3/10} = \\dfrac{1/2}{7/10} = \\dfrac{5}{7}$, $P(B' \\mid A') = \\dfrac{1/2}{1 - 2/5} = \\dfrac{1/2}{3/5} = \\dfrac{5}{6}$.\n\nProduct $= \\dfrac{5}{7} \\times \\dfrac{5}{6} = \\dfrac{25}{42}$."
+    },
+    {
+      "id": "ex-13-60",
+      "num": "13.60",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are two events such that $P(A) = \\dfrac{1}{2}$, $P(B) = \\dfrac{1}{3}$, $P(A \\mid B) = \\dfrac{1}{4}$, then $P(A' \\cap B')$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{12}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{4}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{4}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{16}$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{1}{4}$",
+      "answerText": "$\\dfrac{1}{4}$",
+      "solution": "**Answer:** (C) $\\dfrac{1}{4}$\n\n$P(A \\cap B) = P(B)\\,P(A \\mid B) = \\dfrac{1}{3} \\times \\dfrac{1}{4} = \\dfrac{1}{12}$.\n\n$P(A' \\cap B') = 1 - P(A \\cup B) = 1 - \\left(\\dfrac{1}{2} + \\dfrac{1}{3} - \\dfrac{1}{12}\\right) = 1 - \\dfrac{9}{12} = \\dfrac{3}{12} = \\dfrac{1}{4}$."
+    },
+    {
+      "id": "ex-13-61",
+      "num": "13.61",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $P(A) = 0.4$, $P(B) = 0.8$ and $P(B \\mid A) = 0.6$, then $P(A \\cup B)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0.24$"
+        },
+        {
+          "key": "b",
+          "text": "$0.3$"
+        },
+        {
+          "key": "c",
+          "text": "$0.48$"
+        },
+        {
+          "key": "d",
+          "text": "$0.96$"
+        }
+      ],
+      "answer": "(D) $0.96$",
+      "answerText": "$0.96$",
+      "solution": "**Answer:** (D) $0.96$\n\n$P(A \\cap B) = P(A)\\,P(B \\mid A) = 0.4 \\times 0.6 = 0.24$.\n\n$P(A \\cup B) = 0.4 + 0.8 - 0.24 = 0.96$."
+    },
+    {
+      "id": "ex-13-62",
+      "num": "13.62",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are two events and $A \\ne \\varnothing$, $B \\ne \\varnothing$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$P(A \\mid B) = P(A) \\cdot P(B)$"
+        },
+        {
+          "key": "b",
+          "text": "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$"
+        },
+        {
+          "key": "c",
+          "text": "$P(A \\mid B) \\cdot P(B \\mid A) = 1$"
+        },
+        {
+          "key": "d",
+          "text": "$P(A \\mid B) = P(A) \\mid P(B)$"
+        }
+      ],
+      "answer": "(B) $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$",
+      "answerText": "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$",
+      "solution": "**Answer:** (B) $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$\n\nThis is the definition of conditional probability (provided $P(B) \\ne 0$)."
+    },
+    {
+      "id": "ex-13-63",
+      "num": "13.63",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A and B are events such that $P(A) = 0.4$, $P(B) = 0.3$ and $P(A \\cup B) = 0.5$. Then $P(B' \\cap A)$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{2}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{3}{10}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{5}$"
+        }
+      ],
+      "answer": "(D) $\\dfrac{1}{5}$",
+      "answerText": "$\\dfrac{1}{5}$",
+      "solution": "**Answer:** (D) $\\dfrac{1}{5}$\n\n$P(A \\cap B) = 0.4 + 0.3 - 0.5 = 0.2$.\n\n$P(B' \\cap A) = P(A) - P(A \\cap B) = 0.4 - 0.2 = 0.2 = \\dfrac{1}{5}$."
+    },
+    {
+      "id": "ex-13-64",
+      "num": "13.64",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "You are given that $A$ and $B$ are two events such that $P(B) = \\dfrac{3}{5}$, $P(A \\mid B) = \\dfrac{1}{2}$ and $P(A \\cup B) = \\dfrac{4}{5}$, then $P(A)$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{3}{10}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{5}$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "**Answer:** (C) $\\dfrac{1}{2}$\n\n$P(A \\cap B) = P(B)\\,P(A \\mid B) = \\dfrac{3}{5} \\times \\dfrac{1}{2} = \\dfrac{3}{10}$.\n\n$P(A) = P(A \\cup B) + P(A \\cap B) - P(B) = \\dfrac{4}{5} + \\dfrac{3}{10} - \\dfrac{3}{5} = \\dfrac{8 + 3 - 6}{10} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-13-65",
+      "num": "13.65",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In Exercise 64 above, $P(B \\mid A')$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{10}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{5}$"
+        }
+      ],
+      "answer": "(D) $\\dfrac{3}{5}$",
+      "answerText": "$\\dfrac{3}{5}$",
+      "solution": "**Answer:** (D) $\\dfrac{3}{5}$\n\nFrom Exercise 64, $P(A) = \\dfrac{1}{2}$, $P(B) = \\dfrac{3}{5}$, $P(A \\cap B) = \\dfrac{3}{10}$.\n\n$P(B \\cap A') = P(B) - P(A \\cap B) = \\dfrac{3}{5} - \\dfrac{3}{10} = \\dfrac{3}{10}$, and $P(A') = \\dfrac{1}{2}$.\n\n$P(B \\mid A') = \\dfrac{3/10}{1/2} = \\dfrac{3}{5}$."
+    },
+    {
+      "id": "ex-13-66",
+      "num": "13.66",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $P(B) = \\dfrac{3}{5}$, $P(A \\mid B) = \\dfrac{1}{2}$ and $P(A \\cup B) = \\dfrac{4}{5}$, then $P(A \\cup B)' + P(A' \\cup B) =$",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": "(D) $1$",
+      "answerText": "$1$",
+      "solution": "**Answer:** (D) $1$\n\nAs in Exercise 64, $P(A \\cap B) = \\dfrac{3}{10}$ and $P(A) = \\dfrac{1}{2}$.\n\n$P(A \\cup B)' = 1 - \\dfrac{4}{5} = \\dfrac{1}{5}$.\n\n$P(A' \\cup B) = 1 - P(A \\cap B') = 1 - \\left(P(A) - P(A \\cap B)\\right) = 1 - \\left(\\dfrac{1}{2} - \\dfrac{3}{10}\\right) = 1 - \\dfrac{1}{5} = \\dfrac{4}{5}$.\n\nSum $= \\dfrac{1}{5} + \\dfrac{4}{5} = 1$."
+    },
+    {
+      "id": "ex-13-67",
+      "num": "13.67",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $P(A) = \\dfrac{7}{13}$, $P(B) = \\dfrac{9}{13}$ and $P(A \\cap B) = \\dfrac{4}{13}$. Then $P(A' \\mid B)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{6}{13}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{13}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{4}{9}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{5}{9}$"
+        }
+      ],
+      "answer": "(D) $\\dfrac{5}{9}$",
+      "answerText": "$\\dfrac{5}{9}$",
+      "solution": "**Answer:** (D) $\\dfrac{5}{9}$\n\n$P(A' \\mid B) = \\dfrac{P(A' \\cap B)}{P(B)} = \\dfrac{P(B) - P(A \\cap B)}{P(B)} = \\dfrac{9/13 - 4/13}{9/13} = \\dfrac{5}{9}$."
+    },
+    {
+      "id": "ex-13-68",
+      "num": "13.68",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are such events that $P(A) > 0$ and $P(B) \\ne 1$, then $P(A' \\mid B')$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1 - P(A \\mid B)$"
+        },
+        {
+          "key": "b",
+          "text": "$1 - P(A' \\mid B)$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1 - P(A \\cup B)}{P(B')}$"
+        },
+        {
+          "key": "d",
+          "text": "$P(A') \\mid P(B')$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{1 - P(A \\cup B)}{P(B')}$",
+      "answerText": "$\\dfrac{1 - P(A \\cup B)}{P(B')}$",
+      "solution": "**Answer:** (C) $\\dfrac{1 - P(A \\cup B)}{P(B')}$\n\n$P(A' \\mid B') = \\dfrac{P(A' \\cap B')}{P(B')} = \\dfrac{P((A \\cup B)')}{P(B')} = \\dfrac{1 - P(A \\cup B)}{P(B')}$."
+    },
+    {
+      "id": "ex-13-69",
+      "num": "13.69",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are two independent events with $P(A) = \\dfrac{3}{5}$ and $P(B) = \\dfrac{4}{9}$, then $P(A' \\cap B')$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{4}{15}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{8}{45}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{2}{9}$"
+        }
+      ],
+      "answer": "(D) $\\dfrac{2}{9}$",
+      "answerText": "$\\dfrac{2}{9}$",
+      "solution": "**Answer:** (D) $\\dfrac{2}{9}$\n\nIf $A, B$ are independent, so are $A', B'$: $P(A' \\cap B') = P(A')\\,P(B') = \\dfrac{2}{5} \\times \\dfrac{5}{9} = \\dfrac{2}{9}$."
+    },
+    {
+      "id": "ex-13-70",
+      "num": "13.70",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If two events are independent, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "they must be mutually exclusive"
+        },
+        {
+          "key": "b",
+          "text": "the sum of their probabilities must be equal to $1$"
+        },
+        {
+          "key": "c",
+          "text": "(A) and (B) both are correct"
+        },
+        {
+          "key": "d",
+          "text": "None of the above is correct"
+        }
+      ],
+      "answer": "(D) None of the above is correct",
+      "answerText": "None of the above is correct",
+      "solution": "**Answer:** (D) None of the above is correct.\n\nIndependent events with non-zero probabilities cannot be mutually exclusive, and independence does not require $P(A) + P(B) = 1$. For example, getting a head on each of two coins: $P = \\dfrac{1}{2}$ each, independent, neither mutually exclusive nor summing to $1$ in a required way. Hence none of (A), (B), (C) is correct."
+    },
+    {
+      "id": "ex-13-71",
+      "num": "13.71",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $A$ and $B$ be two events such that $P(A) = \\dfrac{3}{8}$, $P(B) = \\dfrac{5}{8}$ and $P(A \\cup B) = \\dfrac{3}{4}$. Then $P(A \\mid B) \\cdot P(A' \\mid B)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{2}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{8}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{3}{20}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{6}{25}$"
+        }
+      ],
+      "answer": "(D) $\\dfrac{6}{25}$",
+      "answerText": "$\\dfrac{6}{25}$",
+      "solution": "**Answer:** (D) $\\dfrac{6}{25}$\n\n$P(A \\cap B) = \\dfrac{3}{8} + \\dfrac{5}{8} - \\dfrac{3}{4} = \\dfrac{1}{4}$.\n\n$P(A \\mid B) = \\dfrac{1/4}{5/8} = \\dfrac{2}{5}$, $P(A' \\mid B) = 1 - \\dfrac{2}{5} = \\dfrac{3}{5}$.\n\nProduct $= \\dfrac{2}{5} \\times \\dfrac{3}{5} = \\dfrac{6}{25}$."
+    },
+    {
+      "id": "ex-13-72",
+      "num": "13.72",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the events $A$ and $B$ are independent, then $P(A \\cap B)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$P(A) + P(B)$"
+        },
+        {
+          "key": "b",
+          "text": "$P(A) - P(B)$"
+        },
+        {
+          "key": "c",
+          "text": "$P(A) \\cdot P(B)$"
+        },
+        {
+          "key": "d",
+          "text": "$P(A) \\mid P(B)$"
+        }
+      ],
+      "answer": "(C) $P(A) \\cdot P(B)$",
+      "answerText": "$P(A) \\cdot P(B)$",
+      "solution": "**Answer:** (C) $P(A) \\cdot P(B)$\n\nBy definition, $A$ and $B$ are independent iff $P(A \\cap B) = P(A)\\,P(B)$."
+    },
+    {
+      "id": "ex-13-73",
+      "num": "13.73",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two events $E$ and $F$ are independent. If $P(E) = 0.3$, $P(E \\cup F) = 0.5$, then $P(E \\mid F) - P(F \\mid E)$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{2}{7}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{35}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{70}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{7}$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{1}{70}$",
+      "answerText": "$\\dfrac{1}{70}$",
+      "solution": "**Answer:** (C) $\\dfrac{1}{70}$\n\nLet $P(F) = x$. Independence gives $P(E \\cap F) = 0.3x$, so $0.5 = 0.3 + x - 0.3x \\Rightarrow 0.2 = 0.7x \\Rightarrow x = \\dfrac{2}{7}$.\n\nSince $E, F$ are independent, $P(E \\mid F) = P(E) = 0.3$ and $P(F \\mid E) = P(F) = \\dfrac{2}{7}$.\n\nDifference $= \\dfrac{3}{10} - \\dfrac{2}{7} = \\dfrac{21 - 20}{70} = \\dfrac{1}{70}$."
+    },
+    {
+      "id": "ex-13-74",
+      "num": "13.74",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A bag contains $5$ red and $3$ blue balls. If $3$ balls are drawn at random without replacement, the probability of getting exactly one red ball is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{45}{196}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{135}{392}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{15}{56}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{15}{29}$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{15}{56}$",
+      "answerText": "$\\dfrac{15}{56}$",
+      "solution": "**Answer:** (C) $\\dfrac{15}{56}$\n\nExactly one red means $1$ red and $2$ blue.\n\n$P = \\dfrac{\\binom{5}{1}\\binom{3}{2}}{\\binom{8}{3}} = \\dfrac{5 \\times 3}{56} = \\dfrac{15}{56}$."
+    },
+    {
+      "id": "ex-13-75",
+      "num": "13.75",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Refer to Question 74 above. The probability that exactly two of the three balls were red, the first ball being red, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{7}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{15}{28}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{5}{28}$"
+        }
+      ],
+      "answer": "(B) $\\dfrac{4}{7}$",
+      "answerText": "$\\dfrac{4}{7}$",
+      "solution": "**Answer:** (B) $\\dfrac{4}{7}$\n\nGiven the first ball is red, $7$ balls remain: $4$ red and $3$ blue. Exactly two of the three red means exactly one of the remaining two draws is red.\n\n$P = \\dfrac{4}{7} \\times \\dfrac{3}{6} + \\dfrac{3}{7} \\times \\dfrac{4}{6} = \\dfrac{12 + 12}{42} = \\dfrac{24}{42} = \\dfrac{4}{7}$."
+    },
+    {
+      "id": "ex-13-76",
+      "num": "13.76",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Three persons $A$, $B$ and $C$ fire at a target in turn, starting with $A$. Their probabilities of hitting the target are $0.4$, $0.3$ and $0.2$ respectively. The probability of two hits is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0.024$"
+        },
+        {
+          "key": "b",
+          "text": "$0.188$"
+        },
+        {
+          "key": "c",
+          "text": "$0.336$"
+        },
+        {
+          "key": "d",
+          "text": "$0.452$"
+        }
+      ],
+      "answer": "(B) $0.188$",
+      "answerText": "$0.188$",
+      "solution": "**Answer:** (B) $0.188$\n\nEach fires once, so two hits means exactly two of the three hit.\n\n$P = (0.4)(0.3)(0.8) + (0.4)(0.7)(0.2) + (0.6)(0.3)(0.2) = 0.096 + 0.056 + 0.036 = 0.188$."
+    },
+    {
+      "id": "ex-13-77",
+      "num": "13.77",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Assume that in a family, each child is equally likely to be a boy or a girl. A family with three children is chosen at random. The probability that the eldest child is a girl given that the family has at least one girl is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2}{3}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{4}{7}$"
+        }
+      ],
+      "answer": "(D) $\\dfrac{4}{7}$",
+      "answerText": "$\\dfrac{4}{7}$",
+      "solution": "**Answer:** (D) $\\dfrac{4}{7}$\n\nThere are $8$ equally likely outcomes. At least one girl: $7$ outcomes. Eldest is a girl and at least one girl: eldest girl gives $4$ outcomes (GGG, GGB, GBG, GBB).\n\nProbability $= \\dfrac{4}{7}$."
+    },
+    {
+      "id": "ex-13-78",
+      "num": "13.78",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A die is thrown and a card is selected at random from a deck of $52$ playing cards. The probability of getting an even number on the die and a spade card is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{4}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{8}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{4}$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{1}{8}$",
+      "answerText": "$\\dfrac{1}{8}$",
+      "solution": "**Answer:** (C) $\\dfrac{1}{8}$\n\nThe two experiments are independent: $P(\\text{even}) = \\dfrac{3}{6} = \\dfrac{1}{2}$, $P(\\text{spade}) = \\dfrac{13}{52} = \\dfrac{1}{4}$.\n\nRequired probability $= \\dfrac{1}{2} \\times \\dfrac{1}{4} = \\dfrac{1}{8}$."
+    },
+    {
+      "id": "ex-13-79",
+      "num": "13.79",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A box contains $3$ orange balls, $3$ green balls and $2$ blue balls. Three balls are drawn at random from the box without replacement. The probability of drawing $2$ green balls and one blue ball is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{3}{28}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2}{21}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{28}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{167}{168}$"
+        }
+      ],
+      "answer": "(A) $\\dfrac{3}{28}$",
+      "answerText": "$\\dfrac{3}{28}$",
+      "solution": "**Answer:** (A) $\\dfrac{3}{28}$\n\n$P = \\dfrac{\\binom{3}{2}\\binom{2}{1}}{\\binom{8}{3}} = \\dfrac{3 \\times 2}{56} = \\dfrac{6}{56} = \\dfrac{3}{28}$."
+    },
+    {
+      "id": "ex-13-80",
+      "num": "13.80",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A flashlight has $8$ batteries out of which $3$ are dead. If two batteries are selected without replacement and tested, the probability that both are dead is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{33}{56}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{9}{64}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{14}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{28}$"
+        }
+      ],
+      "answer": "(D) $\\dfrac{3}{28}$",
+      "answerText": "$\\dfrac{3}{28}$",
+      "solution": "**Answer:** (D) $\\dfrac{3}{28}$\n\n$P = \\dfrac{3}{8} \\times \\dfrac{2}{7} = \\dfrac{6}{56} = \\dfrac{3}{28}$."
+    },
+    {
+      "id": "ex-13-81",
+      "num": "13.81",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Eight coins are tossed together. The probability of getting exactly $3$ heads is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{256}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{7}{32}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{5}{32}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{32}$"
+        }
+      ],
+      "answer": "(B) $\\dfrac{7}{32}$",
+      "answerText": "$\\dfrac{7}{32}$",
+      "solution": "**Answer:** (B) $\\dfrac{7}{32}$\n\n$P(X = 3) = \\dbinom{8}{3}\\left(\\dfrac{1}{2}\\right)^8 = \\dfrac{56}{256} = \\dfrac{7}{32}$."
+    },
+    {
+      "id": "ex-13-82",
+      "num": "13.82",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two dice are thrown. If it is known that the sum of numbers on the dice was less than $6$, the probability of getting a sum $3$, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{18}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{5}{18}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{5}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{2}{5}$"
+        }
+      ],
+      "answer": "(C) $\\dfrac{1}{5}$",
+      "answerText": "$\\dfrac{1}{5}$",
+      "solution": "**Answer:** (C) $\\dfrac{1}{5}$\n\nSum $< 6$: $(1,1), (1,2), (1,3), (1,4), (2,1), (2,2), (2,3), (3,1), (3,2), (4,1)$ — $10$ outcomes.\n\nSum $= 3$: $(1,2), (2,1)$ — $2$ outcomes.\n\nProbability $= \\dfrac{2}{10} = \\dfrac{1}{5}$."
+    },
+    {
+      "id": "ex-13-83",
+      "num": "13.83",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which one is not a requirement of a binomial distribution?",
+      "options": [
+        {
+          "key": "a",
+          "text": "There are $2$ outcomes for each trial"
+        },
+        {
+          "key": "b",
+          "text": "There is a fixed number of trials"
+        },
+        {
+          "key": "c",
+          "text": "The outcomes must be dependent on each other"
+        },
+        {
+          "key": "d",
+          "text": "The probability of success must be the same for all the trials"
+        }
+      ],
+      "answer": "(C) The outcomes must be dependent on each other",
+      "answerText": "The outcomes must be dependent on each other",
+      "solution": "**Answer:** (C) The outcomes must be dependent on each other.\n\nA binomial distribution requires a fixed number of independent trials, each with two outcomes and the same success probability. Dependence of trials is not a requirement; independence is."
+    },
+    {
+      "id": "ex-13-84",
+      "num": "13.84",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two cards are drawn from a well shuffled deck of $52$ playing cards with replacement. The probability that both cards are queens is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{13} \\times \\dfrac{1}{13}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{13} + \\dfrac{1}{13}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{13} \\times \\dfrac{1}{17}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{13} \\times \\dfrac{4}{51}$"
+        }
+      ],
+      "answer": "(A) $\\dfrac{1}{13} \\times \\dfrac{1}{13}$",
+      "answerText": "$\\dfrac{1}{13} \\times \\dfrac{1}{13}$",
+      "solution": "**Answer:** (A) $\\dfrac{1}{13} \\times \\dfrac{1}{13}$\n\nWith replacement the draws are independent and $P(\\text{queen}) = \\dfrac{4}{52} = \\dfrac{1}{13}$ each time, so $P = \\dfrac{1}{13} \\times \\dfrac{1}{13}$."
+    },
+    {
+      "id": "ex-13-85",
+      "num": "13.85",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The probability of guessing correctly at least $8$ out of $10$ answers on a true-false type examination is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{7}{64}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{7}{128}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{45}{1024}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{7}{41}$"
+        }
+      ],
+      "answer": "(B) $\\dfrac{7}{128}$",
+      "answerText": "$\\dfrac{7}{128}$",
+      "solution": "**Answer:** (B) $\\dfrac{7}{128}$\n\nGuessing gives $p = \\dfrac{1}{2}$, $n = 10$.\n\n$P(X \\ge 8) = \\dfrac{\\binom{10}{8} + \\binom{10}{9} + \\binom{10}{10}}{1024} = \\dfrac{45 + 10 + 1}{1024} = \\dfrac{56}{1024} = \\dfrac{7}{128}$."
+    },
+    {
+      "id": "ex-13-86",
+      "num": "13.86",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The probability that a person is not a swimmer is $0.3$. The probability that out of $5$ persons $4$ are swimmers is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dbinom{5}{4}(0.7)^4(0.3)$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dbinom{5}{1}(0.7)(0.3)^4$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dbinom{5}{4}(0.7)(0.3)^4$"
+        },
+        {
+          "key": "d",
+          "text": "$(0.7)^4(0.3)$"
+        }
+      ],
+      "answer": "(A) $\\dbinom{5}{4}(0.7)^4(0.3)$",
+      "answerText": "$\\dbinom{5}{4}(0.7)^4(0.3)$",
+      "solution": "**Answer:** (A) $\\dbinom{5}{4}(0.7)^4(0.3)$\n\n$P(\\text{swimmer}) = 1 - 0.3 = 0.7$. Exactly $4$ swimmers out of $5$ is $\\dbinom{5}{4}(0.7)^4(0.3)^1$."
+    },
+    {
+      "id": "ex-13-87",
+      "num": "13.87",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The probability distribution of a discrete random variable $X$ is given below:\n\n| $X$ | $2$ | $3$ | $4$ | $5$ |\n|---|---|---|---|---|\n| $P(X)$ | $\\dfrac{5}{k}$ | $\\dfrac{7}{k}$ | $\\dfrac{9}{k}$ | $\\dfrac{11}{k}$ |\n\nThe value of $k$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$8$"
+        },
+        {
+          "key": "b",
+          "text": "$16$"
+        },
+        {
+          "key": "c",
+          "text": "$32$"
+        },
+        {
+          "key": "d",
+          "text": "$48$"
+        }
+      ],
+      "answer": "(C) $32$",
+      "answerText": "$32$",
+      "solution": "**Answer:** (C) $32$\n\n$\\dfrac{5 + 7 + 9 + 11}{k} = 1 \\Rightarrow \\dfrac{32}{k} = 1 \\Rightarrow k = 32$."
+    },
+    {
+      "id": "ex-13-88",
+      "num": "13.88",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For the following probability distribution:\n\n| $X$ | $-4$ | $-3$ | $-2$ | $-1$ | $0$ |\n|---|---|---|---|---|---|\n| $P(X)$ | $0.1$ | $0.2$ | $0.3$ | $0.2$ | $0.2$ |\n\n$E(X)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$-1$"
+        },
+        {
+          "key": "c",
+          "text": "$-2$"
+        },
+        {
+          "key": "d",
+          "text": "$-1.8$"
+        }
+      ],
+      "answer": "(D) $-1.8$",
+      "answerText": "$-1.8$",
+      "solution": "**Answer:** (D) $-1.8$\n\n$E(X) = -4(0.1) - 3(0.2) - 2(0.3) - 1(0.2) + 0 = -0.4 - 0.6 - 0.6 - 0.2 = -1.8$."
+    },
+    {
+      "id": "ex-13-89",
+      "num": "13.89",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For the following probability distribution\n\n| $X$ | $1$ | $2$ | $3$ | $4$ |\n|---|---|---|---|---|\n| $P(X)$ | $\\dfrac{1}{10}$ | $\\dfrac{1}{5}$ | $\\dfrac{3}{10}$ | $\\dfrac{2}{5}$ |\n\n$E(X^2)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$3$"
+        },
+        {
+          "key": "b",
+          "text": "$5$"
+        },
+        {
+          "key": "c",
+          "text": "$7$"
+        },
+        {
+          "key": "d",
+          "text": "$10$"
+        }
+      ],
+      "answer": "(D) $10$",
+      "answerText": "$10$",
+      "solution": "**Answer:** (D) $10$\n\n$E(X^2) = 1 \\cdot \\dfrac{1}{10} + 4 \\cdot \\dfrac{1}{5} + 9 \\cdot \\dfrac{3}{10} + 16 \\cdot \\dfrac{2}{5} = 0.1 + 0.8 + 2.7 + 6.4 = 10$."
+    },
+    {
+      "id": "ex-13-90",
+      "num": "13.90",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Suppose a random variable $X$ follows the binomial distribution with parameters $n$ and $p$, where $0 < p < 1$. If $\\dfrac{P(X = r)}{P(X = n - r)}$ is independent of $n$ and $r$, then $p$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{5}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{7}$"
+        }
+      ],
+      "answer": "(A) $\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "**Answer:** (A) $\\dfrac{1}{2}$\n\n$\\dfrac{P(X = r)}{P(X = n-r)} = \\dfrac{\\binom{n}{r}p^r q^{n-r}}{\\binom{n}{n-r}p^{n-r}q^{r}} = \\left(\\dfrac{p}{q}\\right)^{2r - n}$.\n\nThis is independent of $n$ and $r$ only if $\\dfrac{p}{q} = 1$, i.e. $p = q = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-13-91",
+      "num": "13.91",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a college, $30\\%$ students fail in physics, $25\\%$ fail in mathematics and $10\\%$ fail in both. One student is chosen at random. The probability that she fails in physics if she has failed in mathematics is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{10}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{9}{20}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{3}$"
+        }
+      ],
+      "answer": "(B) $\\dfrac{2}{5}$",
+      "answerText": "$\\dfrac{2}{5}$",
+      "solution": "**Answer:** (B) $\\dfrac{2}{5}$\n\nLet $P$: fails in physics, $M$: fails in mathematics. $P(P \\mid M) = \\dfrac{P(P \\cap M)}{P(M)} = \\dfrac{0.10}{0.25} = \\dfrac{2}{5}$."
+    },
+    {
+      "id": "ex-13-92",
+      "num": "13.92",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A and B are two students. Their chances of solving a problem correctly are $\\dfrac{1}{2}$ and $\\dfrac{1}{4}$, respectively. If the probability of their making a common error is $\\dfrac{1}{20}$ and they obtain the same answer, then the probability of their answer to be correct is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{12}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{40}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{13}{120}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{10}{13}$"
+        }
+      ],
+      "answer": "$\\dfrac{20}{23}$ (none of the given options)",
+      "answerText": "$\\dfrac{20}{23}$ (none of the given options)",
+      "solution": "**Answer:** $\\dfrac{20}{23}$ (none of the given options matches this value)\n\nLet $C$: both answers are correct, $W$: both are wrong with the same (common) error, $S$: they obtain the same answer. Same answers arise from $C$ or from $W$.\n\n$P(C) = \\dfrac{1}{2} \\times \\dfrac{1}{4} = \\dfrac{1}{8}$.\n\n$P(W) = P(A \\text{ wrong})\\,P(B \\text{ wrong})\\,P(\\text{common error}) = \\dfrac{1}{2} \\times \\dfrac{3}{4} \\times \\dfrac{1}{20} = \\dfrac{3}{160}$.\n\n$P(C \\mid S) = \\dfrac{1/8}{1/8 + 3/160} = \\dfrac{20/160}{23/160} = \\dfrac{20}{23}$."
+    },
+    {
+      "id": "ex-13-93",
+      "num": "13.93",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A box has $100$ pens of which $10$ are defective. What is the probability that out of a sample of $5$ pens drawn one by one with replacement at most one is defective?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\left(\\dfrac{9}{10}\\right)^5$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}\\left(\\dfrac{9}{10}\\right)^4$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}\\left(\\dfrac{9}{10}\\right)^5$"
+        },
+        {
+          "key": "d",
+          "text": "$\\left(\\dfrac{9}{10}\\right)^5 + \\dfrac{1}{2}\\left(\\dfrac{9}{10}\\right)^4$"
+        }
+      ],
+      "answer": "(D) $\\left(\\dfrac{9}{10}\\right)^5 + \\dfrac{1}{2}\\left(\\dfrac{9}{10}\\right)^4$",
+      "answerText": "$\\left(\\dfrac{9}{10}\\right)^5 + \\dfrac{1}{2}\\left(\\dfrac{9}{10}\\right)^4$",
+      "solution": "**Answer:** (D) $\\left(\\dfrac{9}{10}\\right)^5 + \\dfrac{1}{2}\\left(\\dfrac{9}{10}\\right)^4$\n\nWith replacement, $p = P(\\text{defective}) = \\dfrac{1}{10}$, $n = 5$.\n\n$P(X \\le 1) = \\left(\\dfrac{9}{10}\\right)^5 + \\dbinom{5}{1}\\left(\\dfrac{1}{10}\\right)\\left(\\dfrac{9}{10}\\right)^4 = \\left(\\dfrac{9}{10}\\right)^5 + \\dfrac{1}{2}\\left(\\dfrac{9}{10}\\right)^4$."
+    },
+    {
+      "id": "ex-13-94",
+      "num": "13.94",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $P(A) > 0$ and $P(B) > 0$. Then $A$ and $B$ can be both mutually exclusive and independent.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False.\n\nIf $A$ and $B$ are mutually exclusive, $P(A \\cap B) = 0$. If they are also independent, $P(A \\cap B) = P(A)\\,P(B) > 0$, a contradiction. So events with positive probabilities cannot be both."
+    },
+    {
+      "id": "ex-13-95",
+      "num": "13.95",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$ and $B$ are independent events, then $A'$ and $B'$ are also independent.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True.\n\n$P(A' \\cap B') = 1 - P(A \\cup B) = 1 - P(A) - P(B) + P(A)P(B) = [1 - P(A)][1 - P(B)] = P(A')\\,P(B')$. Hence $A'$ and $B'$ are independent."
+    },
+    {
+      "id": "ex-13-96",
+      "num": "13.96",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$ and $B$ are mutually exclusive events, then they will be independent also.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False.\n\nFor mutually exclusive events with $P(A) > 0$, $P(B) > 0$, $P(A \\cap B) = 0 \\ne P(A)\\,P(B)$, so they are not independent."
+    },
+    {
+      "id": "ex-13-97",
+      "num": "13.97",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two independent events are always mutually exclusive.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False.\n\nIndependent events with positive probabilities satisfy $P(A \\cap B) = P(A)\\,P(B) > 0$, so they can occur together and are not mutually exclusive."
+    },
+    {
+      "id": "ex-13-98",
+      "num": "13.98",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$ and $B$ are two independent events then $P(A \\text{ and } B) = P(A) \\cdot P(B)$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True.\n\nThis is the defining property of independent events."
+    },
+    {
+      "id": "ex-13-99",
+      "num": "13.99",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Another name for the mean of a probability distribution is expected value.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True.\n\nThe mean of a probability distribution, $\\sum x_i p_i$, is called the expected value or expectation of the random variable."
+    },
+    {
+      "id": "ex-13-100",
+      "num": "13.100",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$ and $B'$ are independent events, then $P(A' \\cup B) = 1 - P(A)\\,P(B')$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True.\n\n$P(A' \\cup B) = P((A \\cap B')') = 1 - P(A \\cap B')$. Since $A$ and $B'$ are independent, $P(A \\cap B') = P(A)\\,P(B')$, so $P(A' \\cup B) = 1 - P(A)\\,P(B')$."
+    },
+    {
+      "id": "ex-13-101",
+      "num": "13.101",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$ and $B$ are independent, then $P(\\text{exactly one of } A, B \\text{ occurs}) = P(A)\\,P(B') + P(B)\\,P(A')$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True.\n\nExactly one of $A, B$ occurs means $(A \\cap B') \\cup (A' \\cap B)$, which are mutually exclusive. By independence, $P(A \\cap B') = P(A)P(B')$ and $P(A' \\cap B) = P(A')P(B)$, giving the stated result."
+    },
+    {
+      "id": "ex-13-102",
+      "num": "13.102",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$ and $B$ are two events such that $P(A) > 0$ and $P(A) + P(B) > 1$, then $P(B \\mid A) \\ge 1 - \\dfrac{P(B')}{P(A)}$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True.\n\n$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) \\ge P(A) + P(B) - 1 = P(A) - P(B')$.\n\nDividing by $P(A) > 0$: $P(B \\mid A) = \\dfrac{P(A \\cap B)}{P(A)} \\ge 1 - \\dfrac{P(B')}{P(A)}$."
+    },
+    {
+      "id": "ex-13-103",
+      "num": "13.103",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$, $B$ and $C$ are three independent events such that $P(A) = P(B) = P(C) = p$, then $P(\\text{at least two of } A, B, C \\text{ occur}) = 3p^2 - 2p^3$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True.\n\n$P(\\text{exactly two}) = 3p^2(1 - p)$ and $P(\\text{all three}) = p^3$.\n\n$P(\\text{at least two}) = 3p^2(1 - p) + p^3 = 3p^2 - 3p^3 + p^3 = 3p^2 - 2p^3$."
+    },
+    {
+      "id": "ex-13-104",
+      "num": "13.104",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are two events such that $P(A \\mid B) = p$, $P(A) = p$, $P(B) = \\dfrac{1}{3}$ and $P(A \\cup B) = \\dfrac{5}{9}$, then $p = $ ______",
+      "options": [],
+      "answer": "$\\dfrac{1}{3}$",
+      "answerText": "$\\dfrac{1}{3}$",
+      "solution": "**Answer:** $p = \\dfrac{1}{3}$\n\n$P(A \\mid B) = p = P(A)$, so $A$ and $B$ are independent and $P(A \\cap B) = \\dfrac{p}{3}$.\n\n$P(A \\cup B) = p + \\dfrac{1}{3} - \\dfrac{p}{3} = \\dfrac{5}{9} \\Rightarrow \\dfrac{2p}{3} = \\dfrac{5}{9} - \\dfrac{3}{9} = \\dfrac{2}{9} \\Rightarrow p = \\dfrac{1}{3}$."
+    },
+    {
+      "id": "ex-13-105",
+      "num": "13.105",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are such that $P(A' \\cup B') = \\dfrac{2}{3}$ and $P(A \\cup B) = \\dfrac{5}{9}$, then $P(A') + P(B') = $ ______",
+      "options": [],
+      "answer": "$\\dfrac{10}{9}$",
+      "answerText": "$\\dfrac{10}{9}$",
+      "solution": "**Answer:** $\\dfrac{10}{9}$\n\n$P(A' \\cup B') = \\dfrac{2}{3} \\Rightarrow P(A \\cap B) = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}$.\n\n$P(A) + P(B) = P(A \\cup B) + P(A \\cap B) = \\dfrac{5}{9} + \\dfrac{3}{9} = \\dfrac{8}{9}$.\n\n$P(A') + P(B') = 2 - [P(A) + P(B)] = 2 - \\dfrac{8}{9} = \\dfrac{10}{9}$."
+    },
+    {
+      "id": "ex-13-106",
+      "num": "13.106",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $X$ follows binomial distribution with parameters $n = 5$, $p$ and $P(X = 2) = 9\\,P(X = 3)$, then $p = $ ______",
+      "options": [],
+      "answer": "$\\dfrac{1}{10}$",
+      "answerText": "$\\dfrac{1}{10}$",
+      "solution": "**Answer:** $p = \\dfrac{1}{10}$\n\n$\\dbinom{5}{2}p^2(1-p)^3 = 9\\dbinom{5}{3}p^3(1-p)^2$.\n\nSince $\\binom{5}{2} = \\binom{5}{3} = 10$: $1 - p = 9p \\Rightarrow 10p = 1 \\Rightarrow p = \\dfrac{1}{10}$ (assuming $p \\ne 0, 1$)."
+    },
+    {
+      "id": "ex-13-107",
+      "num": "13.107",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let $X$ be a random variable taking values $x_1, x_2, \\ldots, x_n$ with probabilities $p_1, p_2, \\ldots, p_n$, respectively. Then $\\text{Var}(X) = $ ______",
+      "options": [],
+      "answer": "$\\displaystyle\\sum_{i=1}^{n} p_i x_i^2 - \\left(\\sum_{i=1}^{n} p_i x_i\\right)^2$",
+      "answerText": "$\\displaystyle\\sum_{i=1}^{n} p_i x_i^2 - \\left(\\sum_{i=1}^{n} p_i x_i\\right)^2$",
+      "solution": "**Answer:** $\\text{Var}(X) = \\displaystyle\\sum_{i=1}^{n} p_i x_i^2 - \\left(\\sum_{i=1}^{n} p_i x_i\\right)^2$\n\nBy definition, $\\text{Var}(X) = E(X^2) - [E(X)]^2$, where $E(X^2) = \\sum p_i x_i^2$ and $E(X) = \\sum p_i x_i$."
+    },
+    {
+      "id": "ex-13-108",
+      "num": "13.108",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let $A$ and $B$ be two events. If $P(A \\mid B) = P(A)$, then $A$ is ______ of $B$.",
+      "options": [],
+      "answer": "independent",
+      "answerText": "independent",
+      "solution": "**Answer:** independent\n\n$P(A \\mid B) = P(A)$ means that the occurrence of $B$ does not affect the probability of $A$, i.e. $A$ is independent of $B$."
+    }
+  ]
+}

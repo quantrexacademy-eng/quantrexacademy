@@ -1,0 +1,103 @@
+{
+  "bookId": "maths-7-p1",
+  "chapterId": "ch4-expressions-using-letter-numbers",
+  "chapterTitle": "Expressions using Letter-Numbers",
+  "section": "exercise",
+  "count": 5,
+  "questions": [
+    {
+      "id": "ex-4-1",
+      "num": "4.1",
+      "tag": "Figure it Out",
+      "type": "mcq",
+      "difficulty": "Easy",
+      "question": "One plate of Jowar roti costs ₹30 and one plate of Pulao costs ₹20. If x plates of Jowar roti and y plates of pulao were ordered in a day, which expression describes the total amount in rupees earned that day?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$30x + 20y$"
+        },
+        {
+          "key": "b",
+          "text": "$(30 + 20) \\times (x + y)$"
+        },
+        {
+          "key": "c",
+          "text": "$20x + 30y$"
+        },
+        {
+          "key": "d",
+          "text": "$(30 + 20) \\times x + y$"
+        }
+      ],
+      "answer": "(a) $30x + 20y$",
+      "answerText": "(a) $30x + 20y$",
+      "solution": "Cost of $x$ plates of Jowar roti at ₹$30$ each $= 30x$.\nCost of $y$ plates of Pulao at ₹$20$ each $= 20y$.\n\nTotal amount earned $= 30x + 20y$."
+    },
+    {
+      "id": "ex-4-2",
+      "num": "4.2",
+      "tag": "Figure it Out",
+      "type": "mcq",
+      "difficulty": "Easy",
+      "question": "Pushpita sells champak and marigold. ‘p’ customers only bought champak, ‘q’ customers only bought marigold, and ‘r’ customers bought both. She gave away one tiny national flag to every customer. How many flags did she give away?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$p + q + r$"
+        },
+        {
+          "key": "b",
+          "text": "$p + q + 2r$"
+        },
+        {
+          "key": "c",
+          "text": "$2 \\times (p + q + r)$"
+        },
+        {
+          "key": "d",
+          "text": "$p + q + r + 2$"
+        }
+      ],
+      "answer": "(a) $p + q + r$",
+      "answerText": "(a) $p + q + r$",
+      "solution": "The three groups of customers — only champak ($p$), only marigold ($q$), and both ($r$) — do not overlap.\n\nSo total unique customers $= p + q + r$, and since each customer received $1$ flag, she gave away $p + q + r$ flags."
+    },
+    {
+      "id": "ex-4-3",
+      "num": "4.3",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A snail climbs up ‘u’ cm during the day and slips down ‘d’ cm during the night. This happens for 10 days and 10 nights. (a) Write an expression describing how far away the snail is from its starting position. (b) What can we say about the snail’s movement if d > u?",
+      "options": [],
+      "answer": "(a) $10(u - d)$ or $10u - 10d$ cm\n(b) If $d > u$, the snail slips back further each night than it climbs each day, so it moves downwards (or cannot make upward progress).",
+      "answerText": "(a) $10(u - d)$ cm\n(b) If $d > u$, the snail moves downwards instead of climbing up.",
+      "solution": "**(a)** Net upward progress in $1$ day and $1$ night $= (u - d)\\text{ cm}$.\nIn $10$ days and $10$ nights:\n$$10(u - d) = 10u - 10d\\text{ cm}$$\n\n**(b)** When $d > u$, $(u - d)$ is negative, meaning the snail loses more height at night than it gains during the day and ends up lower than where it started (or stuck at the bottom of the well)."
+    },
+    {
+      "id": "ex-4-4",
+      "num": "4.4",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Radha practices cycling daily. The first week she cycles 5 km every day. Every week she increases the daily distance cycled by ‘z’ km. How many kilometres would Radha have cycled after 3 weeks?",
+      "options": [],
+      "answer": "$105 + 21z\\text{ km}$",
+      "answerText": "$105 + 21z\\text{ km}$",
+      "solution": "Each week has $7$ days:\n- Week 1: $7 \\times 5 = 35\\text{ km}$\n- Week 2: $7 \\times (5 + z) = 35 + 7z\\text{ km}$\n- Week 3: $7 \\times (5 + 2z) = 35 + 14z\\text{ km}$\n\nTotal distance after $3$ weeks:\n$$35 + (35 + 7z) + (35 + 14z) = 105 + 21z\\text{ km}$$"
+    },
+    {
+      "id": "ex-4-5",
+      "num": "4.5",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A local train from Yahapur to Vahapur stops at three stations at equal distances along the way. The travel time between consecutive stations is t minutes, and the train stops for 2 minutes at each of the three intermediate stations. (a) Write an expression for the total journey time. (b) If t = 4, find the total time taken.",
+      "options": [],
+      "answer": "(a) $4t + 6\\text{ minutes}$\n(b) $22\\text{ minutes}$",
+      "answerText": "(a) $4t + 6\\text{ minutes}$\n(b) $22\\text{ minutes}$",
+      "solution": "**(a)** Three intermediate stations divide the route into $4$ equal travel segments of $t$ minutes each ($4t$ minutes) plus $3$ stops of $2$ minutes each ($3 \\times 2 = 6$ minutes):\n$$\\text{Total time} = 4t + 6\\text{ minutes}$$\n\n**(b)** Substitute $t = 4$:\n$$4(4) + 6 = 16 + 6 = 22\\text{ minutes}$$"
+    }
+  ]
+}

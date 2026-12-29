@@ -1,0 +1,111 @@
+{
+  "bookId": "maths-9-p2",
+  "chapterId": "ch10-how-quantities-combine-understanding-data",
+  "chapterTitle": "How Quantities Combine: Understanding Data",
+  "section": "examples",
+  "count": 8,
+  "questions": [
+    {
+      "id": "eg-10-1",
+      "num": "10.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a badminton academy, there is a group of 11 trainees — 8 seniors and 3 juniors. Their heights and average heights (in cm) are given in the table below. Find the average height of the whole group. Heights (in cm)",
+      "options": [],
+      "answer": "Combined average is the weighted average $\\frac{8 \\times \\bar{h}_{\\text{senior}} + 3 \\times \\bar{h}_{\\text{junior}}}{11}$, closer to the senior average because seniors have larger weight ($8 > 3$).",
+      "answerText": "Combined average is the weighted average $\\frac{8 \\times \\bar{h}_{\\text{senior}} + 3 \\times \\bar{h}_{\\text{junior}}}{11}$, closer to the senior average because seniors have larger weight ($8 > 3$).",
+      "solution": "Combined average height of all $11$ trainees:\n$$\\bar{h} = \\frac{8 \\bar{h}_1 + 3 \\bar{h}_2}{8 + 3}$$\nSince $8 > 3$, the combined average is **not** the simple midpoint $\\frac{\\bar{h}_1 + \\bar{h}_2}{2}$; it shifts closer to the seniors' average."
+    },
+    {
+      "id": "eg-10-2",
+      "num": "10.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Jaspreet recently learnt cycling. She has explored different routes in her town. She tracked how much time she cycled on weekdays over the last 3 weeks. Find the mean time spent cycling per weekday over the last 3 weeks.",
+      "options": [],
+      "answer": "Combined average cycling time $= \\frac{\\text{Total cycling time across all 3 weeks}}{\\text{Total number of cycling days}}$ (weighted by the number of days cycled each week).",
+      "answerText": "Combined average cycling time $= \\frac{\\text{Total cycling time across all 3 weeks}}{\\text{Total number of cycling days}}$ (weighted by the number of days cycled each week).",
+      "solution": "Multiply each week's average time by the number of days cycled that week to get weekly totals, add them, and divide by the total number of days across all $3$ weeks."
+    },
+    {
+      "id": "eg-10-3",
+      "num": "10.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A bowl of 500 mL lemonade has 10% jaggery. A glass of 200 mL lemonade has 20% jaggery. If we mix the lemonade from the bowl and the glass, what is the concentration of jaggery in the mixture? Can you estimate what part of the mixture is jaggery? Is it 15%, or is it more or less? Why do you think so? Since the bowl has a larger quantity of lemonade, the concentration of jaggery in the mixture will be closer to 10% (less than midway). The concentration of jaggery in the mixture is given by quantity of jaggery in the mixture quantity of the mixture",
+      "options": [],
+      "answer": "$12.86\\%$ ($\\frac{90}{7}\\%$)",
+      "answerText": "$12.86\\%$ ($\\frac{90}{7}\\%$)",
+      "solution": "Jaggery in bowl $= 10\\%$ of $500 = 50\\text{ mL}$.\nJaggery in glass $= 20\\%$ of $200 = 40\\text{ mL}$.\nTotal jaggery $= 90\\text{ mL}$; total mixture $= 500 + 200 = 700\\text{ mL}$.\n$$\\text{Concentration} = \\frac{90}{700} \\times 100\\% = \\frac{90}{7}\\% \\approx 12.86\\%$$"
+    },
+    {
+      "id": "eg-10-4",
+      "num": "10.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Brass is an alloy of copper and zinc. Batch A of brass weighs 200 kg of which 70% is copper. Batch B weighs 120 kg of which 50% is copper. Batch C is 45% copper. When all three batches are combined, we get an alloy that is 55% copper. What is the weight of Batch C? The concentration of copper in the mixture is given by quantity of copper in the mixture. quantity of the mixture Suppose y is the weight (in kg) of Batch C. From the given information, we know that\n0.55 =",
+      "options": [],
+      "answer": "Combined copper % of Batches A and B $= 62.5\\%$; for A, B, and C together, use the weighted average $\\frac{200(70) + 120(50) + m_C(p_C)}{200 + 120 + m_C}$.",
+      "answerText": "Combined copper % of Batches A and B $= 62.5\\%$; for A, B, and C together, use the weighted average $\\frac{200(70) + 120(50) + m_C(p_C)}{200 + 120 + m_C}$.",
+      "solution": "Copper in Batch A $= 70\\%$ of $200 = 140\\text{ kg}$.\nCopper in Batch B $= 50\\%$ of $120 = 60\\text{ kg}$.\nCombined A + B: $\\frac{140 + 60}{200 + 120} \\times 100 = \\frac{200}{320} \\times 100 = 62.5\\%$. Include Batch C's mass and copper percentage in the numerator and denominator to get the 3-batch mixture percentage."
+    },
+    {
+      "id": "eg-10-5",
+      "num": "10.6",
+      "tag": "Example 6",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Rehmat’s marks in Maths are as follows: 60% in internal tests, 64% in the project, 73% in the final exam. The annual percentage score is calculated by combining the internals, project, and final exam in the ratio 3: 2: 5. What is Rehmat’s annual score in Maths? Suppose all modes of assessment had an equal weightage. Then the annual score can be obtained by calculating the arithmetic mean of 60 + 64 + 73 = 65.6%. 60%, 64%, and 73%, which is The given ratio 3: 2: 5 indicates the relative weightage and importance that each form of evaluation gets. The data with these relative weights is equivalent to 60, 60, 60, 64, 64, 73, 73, 73, 73, 73. The arithmetic mean is given by 60 × 3 + 64 × 2 + 73 × 5 = 67.3%. This can also be expressed as a weighted mean of 60%, 64%, 73% with weights 3, 2, 5 respectively:",
+      "options": [],
+      "answer": "Weighted average $= w_1(60) + w_2(64) + w_3(73)$ (e.g., for weights $20\\%, 20\\%, 60\\%$: $12 + 12.8 + 43.8 = 68.6\\%$).",
+      "answerText": "Weighted average $= w_1(60) + w_2(64) + w_3(73)$ (e.g., for weights $20\\%, 20\\%, 60\\%$: $12 + 12.8 + 43.8 = 68.6\\%$).",
+      "solution": "Multiply each component's percentage by its assigned weight (with weights summing to $1$ or $100\\%$):\n$$\\text{Annual } \\% = \\frac{w_1(60) + w_2(64) + w_3(73)}{w_1 + w_2 + w_3}$$"
+    },
+    {
+      "id": "eg-10-6",
+      "num": "10.7",
+      "tag": "Example 7",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The average category-wise daily electricity consumption of a house, in kWh, in 2005 and 2025 is shown in the table below. The corresponding stacked bar chart is also shown. Lighting",
+      "options": [],
+      "answer": "Stacked bar charts show both the total daily electricity consumption (full bar height) and each appliance category's share (individual segments) side by side for 2005 vs 2025.",
+      "answerText": "Stacked bar charts show both the total daily electricity consumption (full bar height) and each appliance category's share (individual segments) side by side for 2005 vs 2025.",
+      "solution": "Compare the total heights of the 2005 and 2025 bars to see overall growth in daily kWh usage, and compare corresponding coloured segments (lighting, cooling, appliances) to identify which category drove the biggest change.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MzAgMjgwIiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjI4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjE1IiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5EYWlseSBIb3VzZWhvbGQgRWxlY3RyaWNpdHkgQ29uc3VtcHRpb24gKGtXaCk8L3RleHQ+PHJlY3QgeD0iMjQiIHk9IjI5IiB3aWR0aD0iMTEiIGhlaWdodD0iMTEiIHJ4PSIyIiBmaWxsPSIjZDk3NzA2Ii8+PHRleHQgeD0iMzkiIHk9IjM4IiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5MaWdodGluZzwvdGV4dD48cmVjdCB4PSIxMDMuNiIgeT0iMjkiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxMSIgcng9IjIiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIxMTguNiIgeT0iMzgiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPkNvb2xpbmcgLyBGYW5zPC90ZXh0PjxyZWN0IHg9IjIyMC4zOTk5OTk5OTk5OTk5OCIgeT0iMjkiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxMSIgcng9IjIiIGZpbGw9IiMwZDk0ODgiLz48dGV4dCB4PSIyMzUuMzk5OTk5OTk5OTk5OTgiIHk9IjM4IiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5BcHBsaWFuY2VzPC90ZXh0PjxyZWN0IHg9IjMxMi40IiB5PSIyOSIgd2lkdGg9IjExIiBoZWlnaHQ9IjExIiByeD0iMiIgZmlsbD0iIzdjM2FlZCIvPjx0ZXh0IHg9IjMyNy40IiB5PSIzOCIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+T3RoZXJzPC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjI0Ni4wIiB4Mj0iNDEyIiB5Mj0iMjQ2LjAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNDgiIHk9IjI0OS41IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5IiBmb250LXdlaWdodD0iNjAwIj4wPC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjIxNC4wIiB4Mj0iNDEyIiB5Mj0iMjE0LjAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNDgiIHk9IjIxNy41IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5IiBmb250LXdlaWdodD0iNjAwIj4zPC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjE4Mi4wIiB4Mj0iNDEyIiB5Mj0iMTgyLjAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNDgiIHk9IjE4NS41IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5IiBmb250LXdlaWdodD0iNjAwIj42PC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjE1MC4wIiB4Mj0iNDEyIiB5Mj0iMTUwLjAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNDgiIHk9IjE1My41IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5IiBmb250LXdlaWdodD0iNjAwIj45PC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjExOC4wIiB4Mj0iNDEyIiB5Mj0iMTE4LjAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNDgiIHk9IjEyMS41IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5IiBmb250LXdlaWdodD0iNjAwIj4xMjwvdGV4dD48bGluZSB4MT0iNTQiIHkxPSI4Ni4wIiB4Mj0iNDEyIiB5Mj0iODYuMCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI0OCIgeT0iODkuNSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSIgZm9udC13ZWlnaHQ9IjYwMCI+MTU8L3RleHQ+PGxpbmUgeDE9IjU0IiB5MT0iNTQuMCIgeDI9IjQxMiIgeTI9IjU0LjAiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNDgiIHk9IjU3LjUiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0NzU1NjkiIGZvbnQtd2VpZ2h0PSI2MDAiPjE4PC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjI0NiIgeDI9IjQxMiIgeTI9IjI0NiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSI1NCIgeTE9IjU0IiB4Mj0iNTQiIHkyPSIyNDYiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIxNCIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiIHRyYW5zZm9ybT0icm90YXRlKC05MCAxNCAxNTApIj5rV2ggLyBkYXk8L3RleHQ+PHJlY3QgeD0iMTIxLjUiIHk9IjIxNC4wIiB3aWR0aD0iNDQuMCIgaGVpZ2h0PSIzMi4wIiBmaWxsPSIjZDk3NzA2IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHJlY3QgeD0iMTIxLjUiIHk9IjE4Ny4zIiB3aWR0aD0iNDQuMCIgaGVpZ2h0PSIyNi43IiBmaWxsPSIjMDI4NGM3IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHJlY3QgeD0iMTIxLjUiIHk9IjE2Ni4wIiB3aWR0aD0iNDQuMCIgaGVpZ2h0PSIyMS4zIiBmaWxsPSIjMGQ5NDg4IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHJlY3QgeD0iMTIxLjUiIHk9IjE1MC4wIiB3aWR0aD0iNDQuMCIgaGVpZ2h0PSIxNi4wIiBmaWxsPSIjN2MzYWVkIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHRleHQgeD0iMTQzLjUiIHk9IjE0NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj45LjAga1doPC90ZXh0Pjx0ZXh0IHg9IjE0My41IiB5PSIyNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+MjAwNTwvdGV4dD48cmVjdCB4PSIzMDAuNSIgeT0iMjMwLjAiIHdpZHRoPSI0NC4wIiBoZWlnaHQ9IjE2LjAiIGZpbGw9IiNkOTc3MDYiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cmVjdCB4PSIzMDAuNSIgeT0iMTY2LjAiIHdpZHRoPSI0NC4wIiBoZWlnaHQ9IjY0LjAiIGZpbGw9IiMwMjg0YzciIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cmVjdCB4PSIzMDAuNSIgeT0iMTA3LjMiIHdpZHRoPSI0NC4wIiBoZWlnaHQ9IjU4LjciIGZpbGw9IiMwZDk0ODgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cmVjdCB4PSIzMDAuNSIgeT0iODYuMCIgd2lkdGg9IjQ0LjAiIGhlaWdodD0iMjEuMyIgZmlsbD0iIzdjM2FlZCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjAuOCIvPjx0ZXh0IHg9IjMyMi41IiB5PSI4MS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj4xNS4wIGtXaDwvdGV4dD48dGV4dCB4PSIzMjIuNSIgeT0iMjYyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjIwMjU8L3RleHQ+PC9zdmc+",
+      "figureCaption": "Average daily household electricity consumption (kWh): 2005 vs 2025"
+    },
+    {
+      "id": "eg-10-7",
+      "num": "10.8",
+      "tag": "Example 8",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The 100% stacked bar below compares the proportion of flowers blooming in Fatima’s garden and Naveen’s garden across seasons. Proportion of flowers that bloomed across seasons Summer Fatima Naveen",
+      "options": [],
+      "answer": "A 100% stacked bar chart compares relative proportions (percentages) across seasons between Fatima's and Naveen's gardens, even if the total number of flowers in the two gardens differs.",
+      "answerText": "A 100% stacked bar chart compares relative proportions (percentages) across seasons between Fatima's and Naveen's gardens, even if the total number of flowers in the two gardens differs.",
+      "solution": "Because both bars have total height $100\\%$, each coloured segment directly shows what percentage of a garden's flowers bloom in each season — ideal for comparing composition rather than raw counts."
+    },
+    {
+      "id": "eg-10-8",
+      "num": "10.9",
+      "tag": "Example 9",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The following chart shows the time spent on different activities in a day by the average Indian. What do you notice? What do you wonder about? You may point out that you don’t do much work and that your parents don’t spend any time learning. Note that this strip is representative of people across ages, genders, regions, social/family backgrounds, etc., across India.",
+      "options": [],
+      "answer": "Sleep/personal care and work/study take the largest shares of the 24-hour day, while leisure/exercise take smaller shares; stacked/pie representations make time-budget trade-offs immediately visible.",
+      "answerText": "Sleep/personal care and work/study take the largest shares of the 24-hour day, while leisure/exercise take smaller shares; stacked/pie representations make time-budget trade-offs immediately visible.",
+      "solution": "All daily activity segments sum to $24\\text{ hours}$ ($100\\%$). Observing which segments dominate highlights how daily time is allocated and prompts questions about how patterns differ by age, occupation, or rural vs urban settings.",
+      "solutionFigure": "data/ncert/figures/maths-9-p2/fig-10-5.png",
+      "solutionFigureCaption": "Fig. 10.5",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MzAgMTcwIiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjE3MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHRleHQgeD0iMjE1IiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5EYWlseSBUaW1lIFVzZSBieSB0aGUgQXZlcmFnZSBJbmRpYW4gKDI0IEhvdXJzKTwvdGV4dD48cmVjdCB4PSIyNCIgeT0iMjkiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxMSIgcng9IjIiIGZpbGw9IiMwMjg0YzciLz48dGV4dCB4PSIzOSIgeT0iMzgiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPlNsZWVwICZhbXA7IFBlcnNvbmFsIENhcmU8L3RleHQ+PHJlY3QgeD0iMTg0LjIwMDAwMDAwMDAwMDAyIiB5PSIyOSIgd2lkdGg9IjExIiBoZWlnaHQ9IjExIiByeD0iMiIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjE5OS4yMDAwMDAwMDAwMDAwMiIgeT0iMzgiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPldvcmsgJmFtcDsgU3R1ZHk8L3RleHQ+PHJlY3QgeD0iMjQiIHk9IjQ1IiB3aWR0aD0iMTEiIGhlaWdodD0iMTEiIHJ4PSIyIiBmaWxsPSIjZDk3NzA2Ii8+PHRleHQgeD0iMzkiIHk9IjU0IiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5Ib3VzZWhvbGQgQ2hvcmVzPC90ZXh0PjxyZWN0IHg9IjE1My4yIiB5PSI0NSIgd2lkdGg9IjExIiBoZWlnaHQ9IjExIiByeD0iMiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjE2OC4yIiB5PSI1NCIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+TGVpc3VyZSAmYW1wOyBTb2NpYWw8L3RleHQ+PGxpbmUgeDE9Ijg4LjAiIHkxPSI3MCIgeDI9Ijg4LjAiIHkyPSIxMzYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iODguMCIgeT0iMTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5IiBmb250LXdlaWdodD0iNjAwIj4wPC90ZXh0PjxsaW5lIHgxPSIxNjcuNSIgeTE9IjcwIiB4Mj0iMTY3LjUiIHkyPSIxMzYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMTY3LjUiIHk9IjE1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSIgZm9udC13ZWlnaHQ9IjYwMCI+NjwvdGV4dD48bGluZSB4MT0iMjQ3LjAiIHkxPSI3MCIgeDI9IjI0Ny4wIiB5Mj0iMTM2IiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjI0Ny4wIiB5PSIxNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0NzU1NjkiIGZvbnQtd2VpZ2h0PSI2MDAiPjEyPC90ZXh0PjxsaW5lIHgxPSIzMjYuNSIgeTE9IjcwIiB4Mj0iMzI2LjUiIHkyPSIxMzYiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzI2LjUiIHk9IjE1MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSIgZm9udC13ZWlnaHQ9IjYwMCI+MTg8L3RleHQ+PGxpbmUgeDE9IjQwNi4wIiB5MT0iNzAiIHgyPSI0MDYuMCIgeTI9IjEzNiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI0MDYuMCIgeT0iMTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5IiBmb250LXdlaWdodD0iNjAwIj4yNDwvdGV4dD48bGluZSB4MT0iODgiIHkxPSI3MCIgeDI9Ijg4IiB5Mj0iMTM2IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9Ijg4IiB5MT0iMTM2IiB4Mj0iNDA2IiB5Mj0iMTM2IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iODguMCIgeT0iOTEuMCIgd2lkdGg9IjEzOS4xIiBoZWlnaHQ9IjI0LjAiIGZpbGw9IiMwMjg0YzciIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cmVjdCB4PSIyMjcuMSIgeT0iOTEuMCIgd2lkdGg9IjcyLjkiIGhlaWdodD0iMjQuMCIgZmlsbD0iIzBkOTQ4OCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxyZWN0IHg9IjMwMC4wIiB5PSI5MS4wIiB3aWR0aD0iNTMuMCIgaGVpZ2h0PSIyNC4wIiBmaWxsPSIjZDk3NzA2IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHJlY3QgeD0iMzUzLjAiIHk9IjkxLjAiIHdpZHRoPSI1My4wIiBoZWlnaHQ9IjI0LjAiIGZpbGw9IiNlMTFkNDgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48dGV4dCB4PSI4MCIgeT0iMTA3LjAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+MjQtaHIgRGF5PC90ZXh0Pjwvc3ZnPg==",
+      "figureCaption": "Time spent on different activities in a 24-hour day by the average Indian"
+    }
+  ]
+}
