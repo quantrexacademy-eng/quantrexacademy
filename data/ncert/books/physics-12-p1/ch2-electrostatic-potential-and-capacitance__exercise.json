@@ -1,0 +1,143 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch2-electrostatic-potential-and-capacitance",
+  "chapterTitle": "Electrostatic Potential and Capacitance",
+  "section": "exercise",
+  "count": 11,
+  "questions": [
+    {
+      "id": "tb-2-1",
+      "num": "2.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two charges $5 \\times 10^{-8}$ C and –$3 \\times 10^{-8}$ C are located 16 cm apart. At what point(s) on the line joining the two charges is the electric potential zero? Take the potential at infinity to be zero.",
+      "options": [],
+      "answer": "10 cm, 40 cm away from the positive charge on the side of the negative charge.",
+      "answerText": "10 cm, 40 cm away from the positive charge on the side of the negative charge.",
+      "solution": "Given: $q_1 = 5 \\times 10^{-8}\\text{ C}$ at $A$, $q_2 = -3 \\times 10^{-8}\\text{ C}$ at $B$, $AB = 16\\text{ cm}$.\n\nCase 1: Point $P$ between $A$ and $B$ at distance $x$ from $A$:\n$$V = \\dfrac{1}{4\\pi\\varepsilon_0}\\left(\\dfrac{q_1}{x} + \\dfrac{q_2}{16 - x}\\right) = 0 \\implies \\dfrac{5}{x} = \\dfrac{3}{16 - x} \\implies 80 - 5x = 3x \\implies x = 10\\text{ cm}.$$\n\nCase 2: Point $P'$ outside $AB$ on the side of $q_2$, at distance $x'$ from $A$ ($x' > 16\\text{ cm}$):\n$$\\dfrac{5}{x'} - \\dfrac{3}{x' - 16} = 0 \\implies 5x' - 80 = 3x' \\implies x' = 40\\text{ cm}.$$\n\n**Answer:** $10\\text{ cm}$ and $40\\text{ cm}$ from the positive charge on the side of the negative charge."
+    },
+    {
+      "id": "tb-2-2",
+      "num": "2.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A regular hexagon of side $10\\text{ cm}$ has a charge $5\\ \\mu\\text{C}$ at each of its vertices. Calculate the potential at the centre of the hexagon.",
+      "options": [],
+      "answer": "$2.7 \\times 10^{6}$ V",
+      "answerText": "$2.7 \\times 10^{6}$ V",
+      "solution": "For a regular hexagon of side $a = 10\\text{ cm} = 0.10\\text{ m}$, each vertex is at distance $r = a = 0.10\\text{ m}$ from the centre $O$.\n\nSince electric potential is a scalar, the net potential at $O$ due to all 6 equal charges ($q = 5 \\times 10^{-6}\\text{ C}$) is\n$$V = 6 \\times \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q}{r} = \\dfrac{6 \\times 9 \\times 10^9 \\times 5 \\times 10^{-6}}{0.10} = 2.7 \\times 10^6\\text{ V}.$$\n\n**Answer:** $2.7 \\times 10^6\\text{ V}$."
+    },
+    {
+      "id": "tb-2-3",
+      "num": "2.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two charges $2\\ \\mu\\text{C}$ and $-2\\ \\mu\\text{C}$ are placed at points $A$ and $B$ $6\\text{ cm}$ apart. (a) Identify an equipotential surface of the system. (b) What is the direction of the electric field at every point on this surface?",
+      "options": [],
+      "answer": "(a) The plane normal to AB and passing through its mid-point has zero potential everywhere. (b) Normal to the plane in the direction AB.",
+      "answerText": "(a) The plane normal to AB and passing through its mid-point has zero potential everywhere. (b) Normal to the plane in the direction AB.",
+      "solution": "(a) The plane perpendicular to the line $AB$ passing through its mid-point $O$ is an equipotential surface. Every point on this equatorial plane is equidistant from $+2\\ \\mu\\text{C}$ and $-2\\ \\mu\\text{C}$, so the potential is $V = 0$ everywhere on it.\n\n(b) The electric field is always perpendicular to an equipotential surface and points from positive to negative charge, i.e., normal to the plane in the direction from $A$ to $B$."
+    },
+    {
+      "id": "tb-2-4",
+      "num": "2.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A spherical conductor of radius 12 cm has a charge of $1.6 \\times 10^{-7}$C distributed uniformly on its surface. What is the electric field (a) inside the sphere (b) just outside the sphere (c) at a point 18 cm from the centre of the sphere?",
+      "options": [],
+      "answer": "(a) Zero, (b) $10^5\\text{ N C}^{-1}$, (c) $4.44 \\times 10^4\\text{ N C}^{-1}$",
+      "answerText": "(a) Zero, (b) $10^5\\text{ N C}^{-1}$, (c) $4.44 \\times 10^4\\text{ N C}^{-1}$",
+      "solution": "Given: $R = 12\\text{ cm} = 0.12\\text{ m}$, $q = 1.6 \\times 10^{-7}\\text{ C}$.\n\n(a) **Inside the conducting sphere:** In electrostatic equilibrium, all charge resides on the outer surface, so $E = 0$.\n\n(b) Just outside the sphere ($r = R = 0.12\\text{ m}$):\n$$E = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q}{R^2} = \\dfrac{9 \\times 10^9 \\times 1.6 \\times 10^{-7}}{(0.12)^2} = \\dfrac{1440}{0.0144} = 10^5\\text{ N C}^{-1}.$$\n\n(c) At $r = 18\\text{ cm} = 0.18\\text{ m}$ from the centre:\n$$E = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q}{r^2} = \\dfrac{9 \\times 10^9 \\times 1.6 \\times 10^{-7}}{(0.18)^2} = \\dfrac{1440}{0.0324} = 4.44 \\times 10^4\\text{ N C}^{-1}.$$\n\n**Answer:** (a) $0$, (b) $10^5\\text{ N C}^{-1}$, (c) $4.44 \\times 10^4\\text{ N C}^{-1}$."
+    },
+    {
+      "id": "tb-2-5",
+      "num": "2.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A parallel plate capacitor with air between the plates has a capacitance of 8 pF (1pF = $10^{-12}$ F). What will be the capacitance if the distance between the plates is reduced by half, and the space between them is filled with a substance of dielectric constant 6?",
+      "options": [],
+      "answer": "96 pF",
+      "answerText": "96 pF",
+      "solution": "For an air-filled parallel plate capacitor, $C_0 = \\dfrac{\\varepsilon_0 A}{d} = 8\\text{ pF}$.\n\nWith plate separation $d' = d/2$ and dielectric constant $K = 6$,\n$$C = \\dfrac{K \\varepsilon_0 A}{d/2} = 2K C_0 = 2 \\times 6 \\times 8\\text{ pF} = 96\\text{ pF}.$$\n\n**Answer:** $96\\text{ pF}$."
+    },
+    {
+      "id": "tb-2-6",
+      "num": "2.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three capacitors each of capacitance 9 pF are connected in series. (a) What is the total capacitance of the combination? (b) What is the potential difference across each capacitor if the combination is connected to a 120 V supply?",
+      "options": [],
+      "answer": "(a) 3 pF (b) 40 V",
+      "answerText": "(a) 3 pF (b) 40 V",
+      "solution": "Given: $C_1 = C_2 = C_3 = 9\\text{ pF}$ in series, $V = 120\\text{ V}$.\n\n(a) Equivalent capacitance:\n$$\\dfrac{1}{C_s} = \\dfrac{1}{9} + \\dfrac{1}{9} + \\dfrac{1}{9} = \\dfrac{3}{9} \\implies C_s = 3\\text{ pF}.$$\n\n(b) Charge on each capacitor is $q = C_s V = (3\\text{ pF})(120\\text{ V}) = 360\\text{ pC}$. Since all three capacitances are equal, the voltage divides equally:\n$$V_1 = V_2 = V_3 = \\dfrac{120\\text{ V}}{3} = 40\\text{ V}.$$\n\n**Answer:** (a) $3\\text{ pF}$, (b) $40\\text{ V}$ across each.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUaHJlZSA5IHBGIGNhcGFjaXRvcnMgaW4gc2VyaWVzIGFjcm9zcyAxMjAgViI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIyMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iNDAiIHkxPSI4MCIgeDI9IjEwMCIgeTI9IjgwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjEwMC4wIiB5MT0iNjQiIHgyPSIxMDAuMCIgeTI9Ijk2IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGxpbmUgeDE9IjEwOC4wIiB5MT0iNjQiIHgyPSIxMDguMCIgeTI9Ijk2IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHRleHQgeD0iMTA0IiB5PSI1OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+OSBwRjwvdGV4dD48bGluZSB4MT0iMTA4IiB5MT0iODAiIHgyPSIxODYiIHkyPSI4MCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSIxODYuMCIgeTE9IjY0IiB4Mj0iMTg2LjAiIHkyPSI5NiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSIxOTQuMCIgeTE9IjY0IiB4Mj0iMTk0LjAiIHkyPSI5NiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIuNiIvPjx0ZXh0IHg9IjE5MCIgeT0iNTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjkgcEY8L3RleHQ+PGxpbmUgeDE9IjE5NCIgeTE9IjgwIiB4Mj0iMjcyIiB5Mj0iODAiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMjcyLjAiIHkxPSI2NCIgeDI9IjI3Mi4wIiB5Mj0iOTYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMjgwLjAiIHkxPSI2NCIgeDI9IjI4MC4wIiB5Mj0iOTYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48dGV4dCB4PSIyNzYiIHk9IjU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj45IHBGPC90ZXh0PjxsaW5lIHgxPSIyODAiIHkxPSI4MCIgeDI9IjM0MCIgeTI9IjgwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjQwIiB5MT0iODAiIHgyPSI0MCIgeTI9IjE1NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSIzNDAiIHkxPSI4MCIgeDI9IjM0MCIgeTI9IjE1NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI0MCIgeTE9IjE1NSIgeDI9IjE3OCIgeTI9IjE1NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSIxNzgiIHkxPSIxNDAiIHgyPSIxNzgiIHkyPSIxNzAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMTg4IiB5MT0iMTQ3IiB4Mj0iMTg4IiB5Mj0iMTYzIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PGxpbmUgeDE9IjE4OCIgeTE9IjE1NSIgeDI9IjM0MCIgeTI9IjE1NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjE5MCIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjEyMCBWIHN1cHBseTwvdGV4dD48dGV4dCB4PSIxMDQiIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGY3NjZlIj40MCBWPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjc2NmUiPjQwIFY8L3RleHQ+PHRleHQgeD0iMjc2IiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmNzY2ZSI+NDAgVjwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+U2VyaWVzOiBDX2VxID0gMyBwRiwgVuKCgSA9IFbigoIgPSBW4oKDID0gNDAgVjwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "tb-2-7",
+      "num": "2.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three capacitors of capacitances 2 pF, 3 pF and 4 pF are connected in parallel. (a) What is the total capacitance of the combination? (b) Determine the charge on each capacitor if the combination is connected to a 100 V supply.",
+      "options": [],
+      "answer": "(a) 9 pF (b) $2 \\times 10^{-10}$ C, $3 \\times 10^{-10}$ C, $4 \\times 10^{-10}$ C",
+      "answerText": "(a) 9 pF (b) $2 \\times 10^{-10}$ C, $3 \\times 10^{-10}$ C, $4 \\times 10^{-10}$ C",
+      "solution": "Given: $C_1 = 2\\text{ pF}$, $C_2 = 3\\text{ pF}$, $C_3 = 4\\text{ pF}$ in parallel across $V = 100\\text{ V}$.\n\n(a) Total capacitance:\n$$C_p = C_1 + C_2 + C_3 = 2 + 3 + 4 = 9\\text{ pF}.$$\n\n(b) Potential difference across each capacitor is $100\\text{ V}$, so:\n- $q_1 = C_1 V = (2 \\times 10^{-12})(100) = 2 \\times 10^{-10}\\text{ C}$\n- $q_2 = C_2 V = (3 \\times 10^{-12})(100) = 3 \\times 10^{-10}\\text{ C}$\n- $q_3 = C_3 V = (4 \\times 10^{-12})(100) = 4 \\times 10^{-10}\\text{ C}$\n\n**Answer:** (a) $9\\text{ pF}$, (b) $2 \\times 10^{-10}\\text{ C}$, $3 \\times 10^{-10}\\text{ C}$, $4 \\times 10^{-10}\\text{ C}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSIyIHBGLCAzIHBGLCA0IHBGIGNhcGFjaXRvcnMgaW4gcGFyYWxsZWwgYWNyb3NzIDEwMCBWIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjI2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxsaW5lIHgxPSI2NSIgeTE9IjQ1IiB4Mj0iNjUiIHkyPSIxNTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMzE1IiB5MT0iNDUiIHgyPSIzMTUiIHkyPSIxNTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNjUiIHkxPSI0NSIgeDI9IjE4NiIgeTI9IjQ1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjE4Ni4wIiB5MT0iMzMiIHgyPSIxODYuMCIgeTI9IjU3IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGxpbmUgeDE9IjE5NC4wIiB5MT0iMzMiIHgyPSIxOTQuMCIgeTI9IjU3IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHRleHQgeD0iMTkwIiB5PSIyOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzFlMjkzYiI+MiBwRiAoMsOXMTDigbvCueKBsCBDKTwvdGV4dD48bGluZSB4MT0iMTk0IiB5MT0iNDUiIHgyPSIzMTUiIHkyPSI0NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI2NSIgeTE9Ijk1IiB4Mj0iMTg2IiB5Mj0iOTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMTg2LjAiIHkxPSI4MyIgeDI9IjE4Ni4wIiB5Mj0iMTA3IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGxpbmUgeDE9IjE5NC4wIiB5MT0iODMiIHgyPSIxOTQuMCIgeTI9IjEwNyIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIuNiIvPjx0ZXh0IHg9IjE5MCIgeT0iNzkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjMgcEYgKDPDlzEw4oG7wrnigbAgQyk8L3RleHQ+PGxpbmUgeDE9IjE5NCIgeTE9Ijk1IiB4Mj0iMzE1IiB5Mj0iOTUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNjUiIHkxPSIxNDUiIHgyPSIxODYiIHkyPSIxNDUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMTg2LjAiIHkxPSIxMzMiIHgyPSIxODYuMCIgeTI9IjE1NyIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSIxOTQuMCIgeTE9IjEzMyIgeDI9IjE5NC4wIiB5Mj0iMTU3IiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHRleHQgeD0iMTkwIiB5PSIxMjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjQgcEYgKDTDlzEw4oG7wrnigbAgQyk8L3RleHQ+PGxpbmUgeDE9IjE5NCIgeTE9IjE0NSIgeDI9IjMxNSIgeTI9IjE0NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI2NSIgeTE9IjE1NSIgeDI9IjY1IiB5Mj0iMTg4IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjMxNSIgeTE9IjE1NSIgeDI9IjMxNSIgeTI9IjE4OCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI2NSIgeTE9IjE4OCIgeDI9IjE4MCIgeTI9IjE4OCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSIxODAiIHkxPSIxNzYiIHgyPSIxODAiIHkyPSIyMDAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMTkwIiB5MT0iMTgyIiB4Mj0iMTkwIiB5Mj0iMTk0IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PGxpbmUgeDE9IjE5MCIgeTE9IjE4OCIgeDI9IjMxNSIgeTI9IjE4OCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjE5MCIgeT0iMjE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xMDAgViBzdXBwbHkgfCBDX2VxID0gOSBwRjwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "tb-2-8",
+      "num": "2.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a parallel plate capacitor with air between the plates, each plate has an area of $6 \\times 10^{-3}\\text{ m}^2$ and the distance between the plates is $3\\text{ mm}$. Calculate the capacitance of the capacitor. If this capacitor is connected to a $100\\text{ V}$ supply, what is the charge on each plate of the capacitor?",
+      "options": [],
+      "answer": "18 pF, $1.8 \\times 10^{-9}$ C",
+      "answerText": "18 pF, $1.8 \\times 10^{-9}$ C",
+      "solution": "Given: $A = 6 \\times 10^{-3}\\text{ m}^2$, $d = 3\\text{ mm} = 3 \\times 10^{-3}\\text{ m}$, $V = 100\\text{ V}$.\n\nCapacitance:\n$$C = \\dfrac{\\varepsilon_0 A}{d} = \\dfrac{8.854 \\times 10^{-12} \\times 6 \\times 10^{-3}}{3 \\times 10^{-3}} = 1.771 \\times 10^{-11}\\text{ F} \\approx 18\\text{ pF}.$$\n\nCharge on each plate:\n$$q = C V = (1.771 \\times 10^{-11})(100) = 1.77 \\times 10^{-9}\\text{ C} \\approx 1.8 \\times 10^{-9}\\text{ C}.$$\n\n**Answer:** $18\\text{ pF}$, $1.8 \\times 10^{-9}\\text{ C}$."
+    },
+    {
+      "id": "tb-2-9",
+      "num": "2.9",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Explain what would happen if in the capacitor given in Exercise 2.8, a 3 mm thick mica sheet (of dielectric constant = 6) were inserted between the plates, (a) while the voltage supply remained connected. (b) after the supply was disconnected.",
+      "options": [],
+      "answer": "(a) V = 100 V, C = 108 pF, Q = $1.08 \\times 10^{-8}$ C (b) Q = $1.8 \\times 10^{-9}$ C, C = 108 pF, V = 16.6 V",
+      "answerText": "(a) V = 100 V, C = 108 pF, Q = $1.08 \\times 10^{-8}$ C (b) Q = $1.8 \\times 10^{-9}$ C, C = 108 pF, V = 16.6 V",
+      "solution": "From Exercise 2.8: $C_0 \\approx 18\\text{ pF}$, $V_0 = 100\\text{ V}$, $q_0 = 1.8 \\times 10^{-9}\\text{ C}$. With mica ($K = 6$), the new capacitance is\n$$C = K C_0 = 6 \\times 18\\text{ pF} = 108\\text{ pF}.$$\n\n(a) **Voltage supply remains connected:** Potential difference remains constant at $V = 100\\text{ V}$. The charge increases to\n$$q = C V = (108 \\times 10^{-12})(100) = 1.08 \\times 10^{-8}\\text{ C}.$$\n\n(b) **Supply is disconnected first:** Charge remains conserved at $q = q_0 = 1.8 \\times 10^{-9}\\text{ C}$, while the voltage drops by factor $K$:\n$$V' = \\dfrac{V_0}{K} = \\dfrac{100}{6} = 16.7\\text{ V}.$$\n\n**Answer:** (a) $V = 100\\text{ V}$, $C = 108\\text{ pF}$, $q = 1.08 \\times 10^{-8}\\text{ C}$; (b) $q = 1.8 \\times 10^{-9}\\text{ C}$, $C = 108\\text{ pF}$, $V = 16.7\\text{ V}$."
+    },
+    {
+      "id": "tb-2-10",
+      "num": "2.10",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A 12pF capacitor is connected to a 50V battery. How much electrostatic energy is stored in the capacitor?",
+      "options": [],
+      "answer": "$1.5 \\times 10^{-8}$ J",
+      "answerText": "$1.5 \\times 10^{-8}$ J",
+      "solution": "Given: $C = 12\\text{ pF} = 12 \\times 10^{-12}\\text{ F}$, $V = 50\\text{ V}$.\n\nElectrostatic energy stored:\n$$U = \\dfrac{1}{2} C V^2 = \\dfrac{1}{2}(12 \\times 10^{-12})(50)^2 = 6 \\times 10^{-12} \\times 2500 = 1.5 \\times 10^{-8}\\text{ J}.$$\n\n**Answer:** $1.5 \\times 10^{-8}\\text{ J}$."
+    },
+    {
+      "id": "tb-2-11",
+      "num": "2.11",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A 600pF capacitor is charged by a 200V supply. It is then disconnected from the supply and is connected to another uncharged 600 pF capacitor. How much electrostatic energy is lost in the process?",
+      "options": [],
+      "answer": "$6 \\times 10^{-6}$ J",
+      "answerText": "$6 \\times 10^{-6}$ J",
+      "solution": "Given: $C_1 = C_2 = C = 600\\text{ pF} = 6 \\times 10^{-10}\\text{ F}$, $V_1 = 200\\text{ V}$.\n\nInitial stored energy:\n$$U_i = \\dfrac{1}{2} C V_1^2 = \\dfrac{1}{2}(6 \\times 10^{-10})(200)^2 = 1.2 \\times 10^{-5}\\text{ J}.$$\n\nWhen connected to an identical uncharged capacitor, charge $q = C V_1$ is shared equally, so the common potential is $V = V_1/2 = 100\\text{ V}$ and total capacitance is $2C$:\n$$U_f = \\dfrac{1}{2}(2C) V^2 = \\dfrac{1}{2}(12 \\times 10^{-10})(100)^2 = 6 \\times 10^{-6}\\text{ J}.$$\n\nElectrostatic energy lost (dissipated as heat/radiation):\n$$\\Delta U = U_i - U_f = 1.2 \\times 10^{-5} - 6 \\times 10^{-6} = 6 \\times 10^{-6}\\text{ J}.$$\n\n**Answer:** $6 \\times 10^{-6}\\text{ J}$."
+    }
+  ]
+}

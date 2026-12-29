@@ -1,0 +1,61 @@
+{
+  "bookId": "maths-7-p1",
+  "chapterId": "ch5-parallel-and-intersecting-lines",
+  "chapterTitle": "Parallel and Intersecting Lines",
+  "section": "exercise",
+  "count": 4,
+  "questions": [
+    {
+      "id": "ex-5-1",
+      "num": "5.1",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In Fig. 5.34, AB is parallel to CD and CD is parallel to EF. Also, EA is perpendicular to AB. If ∠BEF = 55°, find the values of x and y.",
+      "figure": "assets/ncert-figures/maths-7/p1-ch5-fig534.svg",
+      "figureCaption": "Fig. 5.34 — Parallel lines AB ∥ CD ∥ EF with EA ⊥ AB and ∠BEF = 55°",
+      "options": [],
+      "answer": "$x = 125^\\circ$\n$y = 125^\\circ$",
+      "answerText": "$x = 125^\\circ$\n$y = 125^\\circ$",
+      "solution": "Since $CD \\parallel EF$, the interior angles on the same side of transversal $BE$ are supplementary:\n$$x + 55^\\circ = 180^\\circ$$\n$$x = 180^\\circ - 55^\\circ = 125^\\circ$$\n\nSince $AB \\parallel CD$, corresponding angles are equal:\n$$y = x = 125^\\circ$$"
+    },
+    {
+      "id": "ex-5-2",
+      "num": "5.2",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What is the measure of angle ∠NOP (marked a°) in Fig. 5.35, where LM ∥ PQ, ∠LMN-side = 52°, reflex/interior ∠MNO = 96°, and ∠OPQ = 40°? (Hint: Draw lines parallel to LM and PQ through points N and O.)",
+      "figure": "assets/ncert-figures/maths-7/p1-ch5-fig535.svg",
+      "figureCaption": "Fig. 5.35 — Parallel lines LM ∥ PQ with broken transversal L–N–O–P",
+      "options": [],
+      "answer": "$a = 84^\\circ$",
+      "answerText": "$a = 84^\\circ$",
+      "solution": "Draw lines parallel to $LM$ and $PQ$ through $N$ and $O$.\n\nAt $N$, the upper part of the $96^\\circ$ angle equals $52^\\circ$ (alternate interior angle to the $52^\\circ$ angle on $LM$).\n\nSo the lower part of the angle at $N$ is:\n$$96^\\circ - 52^\\circ = 44^\\circ$$\n\nAt $O$, the upper part of $a^\\circ$ is alternate interior to $44^\\circ$, and the lower part of $a^\\circ$ is alternate interior to $40^\\circ$ on $PQ$:\n$$a = 44^\\circ + 40^\\circ = 84^\\circ$$"
+    },
+    {
+      "id": "ex-5-3",
+      "num": "5.3",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two parallel lines are cut by a transversal such that one of the interior angles is 65°. Find the measures of all the remaining angles formed at both intersections.",
+      "options": [],
+      "answer": "Four angles measure $65^\\circ$ and four angles measure $115^\\circ$.",
+      "answerText": "Four angles measure $65^\\circ$ and four angles measure $115^\\circ$.",
+      "solution": "Adjacent angles on a straight line form a linear pair (sum $= 180^\\circ$):\n$$180^\\circ - 65^\\circ = 115^\\circ$$\n\nVertically opposite, corresponding, and alternate interior angles are equal, so the four acute angles each measure $65^\\circ$ and the four obtuse angles each measure $115^\\circ$."
+    },
+    {
+      "id": "ex-5-4",
+      "num": "5.4",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If two intersecting lines form an angle of 48° on one side, find the measures of the other three angles formed at the point of intersection.",
+      "options": [],
+      "answer": "$132^\\circ$, $48^\\circ$, and $132^\\circ$.",
+      "answerText": "$132^\\circ$, $48^\\circ$, and $132^\\circ$.",
+      "solution": "The angle vertically opposite to $48^\\circ$ is also $48^\\circ$.\n\nEach adjacent angle forms a linear pair with $48^\\circ$:\n$$180^\\circ - 48^\\circ = 132^\\circ$$\n\nHence the other three angles are $132^\\circ$, $48^\\circ$, and $132^\\circ$."
+    }
+  ]
+}

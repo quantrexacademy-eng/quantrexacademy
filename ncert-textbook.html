@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NCERT Textbook preview — Quantrex Academy</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/qx-ncert.css?v=qxncert12">
+  <style>
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #f8fafc; color: #0f172a; }
+    .preview-bar { padding: 10px 16px; background: #0f172a; color: #fff; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">Local NCERT Textbook preview. This page does not deploy or write to Firebase.</div>
+  <div id="app-main"></div>
+  <script src="assets/katex/katex.min.js"></script>
+  <script src="assets/qx-ncert.js?v=qxncert12b"></script>
+  <script>
+    window.addEventListener("load", function () {
+      if (window.QxNcert) window.QxNcert.open();
+    });
+  </script>
+</body>
+</html>

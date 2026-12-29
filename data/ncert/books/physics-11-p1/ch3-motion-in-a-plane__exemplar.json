@@ -1,0 +1,744 @@
+{
+  "bookId": "physics-11-p1",
+  "chapterId": "ch3-motion-in-a-plane",
+  "chapterTitle": "Motion in a Plane",
+  "section": "exemplar",
+  "count": 34,
+  "questions": [
+    {
+      "id": "ex-4-1",
+      "num": "4.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The angle between A = $\\hat{i}$ + $\\hat{j}$ and B = $\\hat{i}$ – $\\hat{j}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "45°"
+        },
+        {
+          "key": "b",
+          "text": "90°"
+        },
+        {
+          "key": "c",
+          "text": "–45°"
+        },
+        {
+          "key": "d",
+          "text": "180°"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Taking the dot product of $\\vec{A} = \\hat{i} + \\hat{j}$ and $\\vec{B} = \\hat{i} - \\hat{j}$:\n$$\\vec{A}\\cdot\\vec{B} = (1)(1) + (1)(-1) = 1 - 1 = 0$$\n\nSince $\\vec{A}\\cdot\\vec{B} = AB\\cos\\theta = 0$ with $A, B \\ne 0$, we have $\\cos\\theta = 0 \\implies \\theta = 90^\\circ$.\n\n**Correct option:** (B)."
+    },
+    {
+      "id": "ex-4-2",
+      "num": "4.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which one of the following statements is true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "A scalar quantity is the one that is conserved in a process"
+        },
+        {
+          "key": "b",
+          "text": "A scalar quantity is the one that can never take negative values"
+        },
+        {
+          "key": "c",
+          "text": "A scalar quantity is the one that does not vary from one point to another in space. Y"
+        },
+        {
+          "key": "d",
+          "text": "A scalar quantity has the same value for observers with different orientations of the axes. v"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "A scalar quantity is completely specified by a single number (with unit) and does **not** depend on the orientation of coordinate axes.\n\n- (A) is false (kinetic energy is not conserved in inelastic collisions).\n- (B) is false (temperature in $^\\circ\\text{C}$ and electric charge can be negative).\n- (C) is false (gravitational potential and temperature vary with position).\n\n**Correct option:** (D)."
+    },
+    {
+      "id": "ex-4-3",
+      "num": "4.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Figure 4.1 shows the orientation of two vectors u and v in the XY u plane. If u = a $\\hat{i}$ + b $\\hat{j}$ and O X v = p $\\hat{i}$ + q $\\hat{j}$ Fig. 4.1 which of the following is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "a and p are positive while b and q are negative"
+        },
+        {
+          "key": "b",
+          "text": "a, p and b are positive while q is negative"
+        },
+        {
+          "key": "c",
+          "text": "a, q and b are positive while p is negative"
+        },
+        {
+          "key": "d",
+          "text": "a, b, p and q are all positive"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "From Fig. 4.1:\n- Vector $\\vec{u} = a\\hat{i} + b\\hat{j}$ points into the first quadrant (right and upward), so $a > 0$ and $b > 0$.\n- Vector $\\vec{v} = p\\hat{i} + q\\hat{j}$ points into the fourth quadrant (right and downward), so $p > 0$ and $q < 0$.\n\nHence $a, b, p$ are positive while $q$ is negative.\n\n**Correct option:** (B).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMjAwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTAwIiB4Mj0iMjM1IiB5Mj0iMTAwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjE4NSIgeDI9IjU1IiB5Mj0iMTgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHRleHQgeD0iMjM4IiB5PSIxMDQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI3MDAiPlg8L3RleHQ+CiAgPHRleHQgeD0iNDgiIHk9IjE0IiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNzAwIj5ZPC90ZXh0PgogIDx0ZXh0IHg9IjQxIiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiPk88L3RleHQ+CiAgPGxpbmUgeDE9Ijk1IiB5MT0iODgiIHgyPSIxODUiIHkyPSIzOCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCN0bCkiLz4KICA8bGluZSB4MT0iOTUiIHkxPSIxMTUiIHgyPSIxOTUiIHkyPSIxNjIiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjaW4pIi8+CiAgPHRleHQgeD0iMTQ1IiB5PSI1MCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+dSAoYSZndDswLCBiJmd0OzApPC90ZXh0PgogIDx0ZXh0IHg9IjE0NSIgeT0iMTM1IiBmb250LXNpemU9IjEyIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNzAwIj52IChwJmd0OzAsIHEmbHQ7MCk8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-4-4",
+      "num": "4.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The component of a vector r along X-axis will have maximum value if",
+      "options": [
+        {
+          "key": "a",
+          "text": "r is along positive Y-axis"
+        },
+        {
+          "key": "b",
+          "text": "r is along positive X-axis"
+        },
+        {
+          "key": "c",
+          "text": "r makes an angle of 45° with the X-axis"
+        },
+        {
+          "key": "d",
+          "text": "r is along negative Y-axis"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "The $x$-component of $\\vec{r}$ is $r_x = |\\vec{r}|\\cos\\theta$, where $\\theta$ is the angle $\\vec{r}$ makes with the positive $X$-axis.\n\nSince $\\cos\\theta$ has its maximum value $+1$ at $\\theta = 0^\\circ$, $r_x$ is maximum when $\\vec{r}$ is directed along the **positive** $X$**-axis**.\n\n**Correct option:** (B)."
+    },
+    {
+      "id": "ex-4-5",
+      "num": "4.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The horizontal range of a projectile fired at an angle of 15° is 50 m. If it is fired with the same speed at an angle of 45°, its range will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "60 m"
+        },
+        {
+          "key": "b",
+          "text": "71 m"
+        },
+        {
+          "key": "c",
+          "text": "100 m"
+        },
+        {
+          "key": "d",
+          "text": "141 m"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "The horizontal range is $R = \\dfrac{u^2\\sin 2\\theta}{g}$.\n\nAt $\\theta_1 = 15^\\circ$:\n$$R_1 = \\dfrac{u^2\\sin 30^\\circ}{g} = \\dfrac{u^2}{2g} = 50\\text{ m} \\implies \\dfrac{u^2}{g} = 100\\text{ m}$$\n\nAt $\\theta_2 = 45^\\circ$:\n$$R_2 = \\dfrac{u^2\\sin 90^\\circ}{g} = \\dfrac{u^2}{g} = 100\\text{ m}$$\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-4-6",
+      "num": "4.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider the quantities, pressure, power, energy, impulse, gravitational potential, electrical charge, temperature, area. Out of these, the only vector quantities are",
+      "options": [
+        {
+          "key": "a",
+          "text": "Impulse, pressure and area"
+        },
+        {
+          "key": "b",
+          "text": "Impulse and area"
+        },
+        {
+          "key": "c",
+          "text": "Area and gravitational potential"
+        },
+        {
+          "key": "d",
+          "text": "Impulse and pressure"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "- **Impulse** ($\\vec{J} = \\vec{F}\\Delta t$) is a vector.\n- **Area** ($\\vec{A} = \\vec{a}\\times\\vec{b}$, directed normal to the surface) is treated as a vector in physics (e.g., flux calculations).\n- Pressure, power, energy, gravitational potential, electrical charge, and temperature are all scalars.\n\n**Correct option:** (B)."
+    },
+    {
+      "id": "ex-4-7",
+      "num": "4.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a two dimensional motion, instantaneous speed v0 is a positive constant. Then which of the following are necessarily true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The average velocity is not zero at any time"
+        },
+        {
+          "key": "b",
+          "text": "Average acceleration must always vanish"
+        },
+        {
+          "key": "c",
+          "text": "Displacements in equal time intervals are equal"
+        },
+        {
+          "key": "d",
+          "text": "Equal path lengths are traversed in equal intervals"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "If instantaneous speed $v_0 = \\dfrac{ds}{dt}$ is a positive constant, then the path length traversed in any time interval $\\Delta t$ is:\n$$\\Delta s = \\int_t^{t+\\Delta t} v_0\\,dt = v_0\\,\\Delta t$$\n\nThus equal path lengths are traversed in equal time intervals. (In uniform circular motion, average velocity and average acceleration vanish over a full cycle and displacements in equal intervals have different directions, ruling out A, B, and C.)\n\n**Correct option:** (D)."
+    },
+    {
+      "id": "ex-4-8",
+      "num": "4.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a two dimensional motion, instantaneous speed v0 is a positive constant. Then which of the following are necessarily true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The acceleration of the particle is zero"
+        },
+        {
+          "key": "b",
+          "text": "The acceleration of the particle is bounded"
+        },
+        {
+          "key": "c",
+          "text": "The acceleration of the particle is necessarily in the plane of motion"
+        },
+        {
+          "key": "d",
+          "text": "The particle must be undergoing a uniform circular motion"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Since the particle moves in a fixed plane (2D motion), its position vector $\\vec{r}(t)$ and velocity $\\vec{v}(t) = \\dfrac{d\\vec{r}}{dt}$ lie in that plane at all times. Consequently, the acceleration $\\vec{a}(t) = \\dfrac{d\\vec{v}}{dt}$ must also lie in the **plane of motion**.\n\n(It need not be zero, need not be uniform circular motion—it could follow any curved track at constant speed—and curvature can be arbitrarily large.)\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-4-9",
+      "num": "4.9",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Three vectors A,B and C add up to zero. Find which is false.",
+      "options": [
+        {
+          "key": "a",
+          "text": "(A×B) × C is not zero unless B,C are parallel"
+        },
+        {
+          "key": "b",
+          "text": "(A×B).C is not zero unless B,C are parallel"
+        },
+        {
+          "key": "c",
+          "text": "If A,B,C define a plane, (A×B)×C is in that plane"
+        },
+        {
+          "key": "d",
+          "text": "(A×B).C=|A||B||C|→ C2=A2+B2"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Given $\\vec{A} + \\vec{B} + \\vec{C} = \\vec{0}$, the three vectors are **coplanar**, so $\\vec{A} \\times \\vec{B}$ is perpendicular to the plane containing $\\vec{A}, \\vec{B}, \\vec{C}$.\n\n- (A) True: $(\\vec{A}\\times\\vec{B})\\times\\vec{C} = \\vec{0}$ only if $\\vec{A}\\times\\vec{B} = \\vec{0}$, which occurs when $\\vec{A}, \\vec{B}, \\vec{C}$ are collinear (parallel).\n- (B) False mathematically because $(\\vec{A}\\times\\vec{B})\\cdot\\vec{C} = 0$ always for coplanar vectors, regardless of whether $\\vec{B}$ and $\\vec{C}$ are parallel.\n- (C) True mathematically because $(\\vec{A}\\times\\vec{B})\\times\\vec{C}$ is perpendicular to $\\vec{A}\\times\\vec{B}$ and hence lies in the plane of $\\vec{A}, \\vec{B}, \\vec{C}$ (note: the NCERT Exemplar printed answer key lists option (C)).\n- (D) Since $\\vec{C} = -(\\vec{A}+\\vec{B})$, $(\\vec{A}\\times\\vec{B})\\cdot\\vec{C} = 0$, whereas $|\\vec{A}||\\vec{B}||\\vec{C}| = 0$ only if one vector vanishes; if $\\vec{A}\\perp\\vec{B}$ then $C^2 = A^2 + B^2$."
+    },
+    {
+      "id": "ex-4-10",
+      "num": "4.10",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "It is found that |A+B|=|A|.This necessarily implies,",
+      "options": [
+        {
+          "key": "a",
+          "text": "B = 0"
+        },
+        {
+          "key": "b",
+          "text": "A,B are antiparallel"
+        },
+        {
+          "key": "c",
+          "text": "A,B are perpendicular"
+        },
+        {
+          "key": "d",
+          "text": "A.B ≤ 0"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Squaring both sides of $|\\vec{A} + \\vec{B}| = |\\vec{A}|$:\n$$|\\vec{A}|^2 + |\\vec{B}|^2 + 2\\vec{A}\\cdot\\vec{B} = |\\vec{A}|^2 \\implies |\\vec{B}|^2 + 2\\vec{A}\\cdot\\vec{B} = 0 \\implies \\vec{A}\\cdot\\vec{B} = -\\dfrac{|\\vec{B}|^2}{2} \\le 0$$\n\nThus $\\vec{A}\\cdot\\vec{B} \\le 0$ holds in general (note that $\\vec{B} = \\vec{0}$ or $\\vec{A}, \\vec{B}$ antiparallel with $|\\vec{B}| = 2|\\vec{A}|$ are special cases; the NCERT Exemplar answer key lists option (B))."
+    },
+    {
+      "id": "ex-4-11",
+      "num": "4.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Two particles are projected in air with speed vo at angles θ1 and θ2 (both acute) to the horizontal, respectively. If the height reached by the first particle is greater than that of the second, then tick the right choices",
+      "options": [
+        {
+          "key": "a",
+          "text": "angle of projection : q1 > q2"
+        },
+        {
+          "key": "b",
+          "text": "time of flight : T1 > T2"
+        },
+        {
+          "key": "c",
+          "text": "horizontal range : R1 > R2"
+        },
+        {
+          "key": "d",
+          "text": "total energy : U1 > U2. y A"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(a), (b)",
+      "solution": "Maximum height of a projectile is $H = \\dfrac{v_0^2\\sin^2\\theta}{2g}$. Given $H_1 > H_2$ for acute angles $\\theta_1, \\theta_2$:\n$$\\sin\\theta_1 > \\sin\\theta_2 \\implies \\theta_1 > \\theta_2 \\quad \\text{(Option A is correct)}$$\n\nTime of flight is $T = \\dfrac{2v_0\\sin\\theta}{g}$. Since $\\sin\\theta_1 > \\sin\\theta_2$:\n$$T_1 > T_2 \\quad \\text{(Option B is correct)}$$\n\nHorizontal range $R = \\dfrac{v_0^2\\sin 2\\theta}{g}$ does not vary monotonically with $\\theta$ on $(0^\\circ, 90^\\circ)$, and total energy depends on mass which is not given.\n\n**Correct options:** (A) and (B)."
+    },
+    {
+      "id": "ex-4-12",
+      "num": "4.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A particle slides down a frictionless parabolic (y = x2) track (A – B – C) starting from rest at P point A (Fig. 4.2). Point B is at the vertex of parabola and point C is at a height less than that of point A. After C, the particle moves freely in air as a projectile. If the particle reaches vo highest point at P, then C",
+      "options": [
+        {
+          "key": "a",
+          "text": "KE at P = KE at B"
+        },
+        {
+          "key": "b",
+          "text": "height at P = height at A -x2 -x1 B -xo x"
+        },
+        {
+          "key": "c",
+          "text": "total energy at P = total energy at A (x = 0)"
+        },
+        {
+          "key": "d",
+          "text": "time of travel from A to B = time of travel from Fig. 4.2 B to P"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Since the track is frictionless and air resistance is absent, mechanical energy is conserved throughout the motion:\n$$E_P = E_C = E_B = E_A$$\n\n- **(C) Correct:** Total mechanical energy at $P$ equals total mechanical energy at $A$.\n- **(A) Incorrect:** At $P$, the particle has gravitational potential energy $mgh_P > 0$ (and only horizontal KE), whereas at $B$ ($y=0$) all energy is kinetic, so $\\text{KE}_P < \\text{KE}_B$.\n- **(B) Incorrect:** At $P$ the particle still has non-zero horizontal velocity $v_x$, so $mgh_P = mgh_A - \\frac{1}{2}mv_x^2 < mgh_A$, hence $h_P < h_A$.\n- **(D) Incorrect:** The path $B \\to C \\to P$ is not symmetric with $A \\to B$.\n\n**Correct option:** (C).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjAwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTY4IiB4Mj0iMzA1IiB5Mj0iMTY4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4zIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIxMjUiIHkxPSIxODUiIHgyPSIxMjUiIHkyPSIxOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8cGF0aCBkPSJNIDU1IDM4IFEgMTI1IDI5OCAxODAgOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8cGF0aCBkPSJNIDE4MCA5NSBRIDIzMCA0MiAyODUgMTY4IiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtZGFzaGFycmF5PSI1LDMiLz4KICA8Y2lyY2xlIGN4PSI1NSIgY3k9IjM4IiByPSIzLjUiIGZpbGw9IiNkYzI2MjYiLz48dGV4dCB4PSI0MCIgeT0iMzQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTI1IiBjeT0iMTY4IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxMjkiIHk9IjE4MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+QjwvdGV4dD4KICA8Y2lyY2xlIGN4PSIxODAiIGN5PSI5NSIgcj0iMy41IiBmaWxsPSIjMGU3NDkwIi8+PHRleHQgeD0iMTg0IiB5PSI5MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+QzwvdGV4dD4KICA8Y2lyY2xlIGN4PSIyMjIiIGN5PSI3NSIgcj0iMy41IiBmaWxsPSIjNDMzOGNhIi8+PHRleHQgeD0iMjIwIiB5PSI2NSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+UCAocGVhayk8L3RleHQ+CiAgPHRleHQgeD0iMTMwIiB5PSIxOCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+eTwvdGV4dD48dGV4dCB4PSIzMDYiIHk9IjE3MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+eDwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-4-13",
+      "num": "4.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Following are four differrent relations about displacement, velocity and acceleration for the motion of a particle in general. Choose the incorrect one (s) :",
+      "options": [
+        {
+          "key": "a",
+          "text": "v av = [ v(t1 ) + v(t 2 )] r(t 2 ) – r(t1 )"
+        },
+        {
+          "key": "b",
+          "text": "v av = t 2 – t1"
+        },
+        {
+          "key": "c",
+          "text": "r = ( v(t 2 ) – v(t1 )) (t 2 – t1 ) v(t 2 ) – v(t1 )"
+        },
+        {
+          "key": "d",
+          "text": "a av = t 2 – t1"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "For arbitrary (general) motion of a particle:\n- $\\vec{v}_{\\text{avg}} = \\dfrac{\\vec{r}(t_2) - \\vec{r}(t_1)}{t_2 - t_1}$ (B) and $\\vec{a}_{\\text{avg}} = \\dfrac{\\vec{v}(t_2) - \\vec{v}(t_1)}{t_2 - t_1}$ (D) are always valid by definition.\n- $\\vec{v}_{\\text{avg}} = \\dfrac{1}{2}[\\vec{v}(t_1) + \\vec{v}(t_2)]$ (A) is valid only for constant acceleration, so it is **incorrect** in general.\n- $\\vec{r} = [\\vec{v}(t_2) - \\vec{v}(t_1)](t_2 - t_1)$ (C) is **incorrect** (even dimensionally/conceptually it uses velocity difference instead of average velocity).\n\n**Incorrect relations:** (A) and (C)."
+    },
+    {
+      "id": "ex-4-14",
+      "num": "4.14",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "For a particle performing uniform circular motion, choose the correct statement(s) from the following:",
+      "options": [
+        {
+          "key": "a",
+          "text": "Magnitude of particle velocity (speed) remains constant"
+        },
+        {
+          "key": "b",
+          "text": "Particle velocity remains directed perpendicular to radius vector"
+        },
+        {
+          "key": "c",
+          "text": "Direction of acceleration keeps changing as particle moves"
+        },
+        {
+          "key": "d",
+          "text": "Angular momentum is constant in magnitude but direction keeps changing"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerText": "(a), (b), (c)",
+      "solution": "In uniform circular motion (constant speed $v$, constant radius $r$):\n- **(A) Correct:** Speed $v = |\\vec{v}|$ remains constant.\n- **(B) Correct:** Velocity is tangent to the circle, hence always perpendicular to the radius vector $\\vec{r}$.\n- **(C) Correct:** Centripetal acceleration has constant magnitude $v^2/r$, but its direction continuously changes to point towards the centre.\n- **(D) Incorrect:** Angular momentum $\\vec{L} = \\vec{r}\\times m\\vec{v}$ has constant magnitude $mvr$ **and** constant direction (perpendicular to the plane of the circle).\n\n**Correct options:** (A), (B), and (C)."
+    },
+    {
+      "id": "ex-4-15",
+      "num": "4.15",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "For two vectors A and B, A + B = A – B is always true when",
+      "options": [
+        {
+          "key": "a",
+          "text": "A = B ≠ 0"
+        },
+        {
+          "key": "b",
+          "text": "A ⊥ B"
+        },
+        {
+          "key": "c",
+          "text": "A = B ≠ 0 and A and B are parallel or anti parallel"
+        },
+        {
+          "key": "d",
+          "text": "when either A or B is zero. Q VSA R"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d) v2",
+      "solution": "Squaring both sides of $|\\vec{A} + \\vec{B}| = |\\vec{A} - \\vec{B}|$:\n$$A^2 + B^2 + 2\\vec{A}\\cdot\\vec{B} = A^2 + B^2 - 2\\vec{A}\\cdot\\vec{B} \\implies 4\\vec{A}\\cdot\\vec{B} = 0 \\implies \\vec{A}\\cdot\\vec{B} = 0$$\n\nThis is satisfied whenever:\n- $\\vec{A} \\perp \\vec{B}$ (option B), or\n- either $\\vec{A} = \\vec{0}$ or $\\vec{B} = \\vec{0}$ (option D).\n\n**Correct options:** (B) and (D)."
+    },
+    {
+      "id": "ex-4-16",
+      "num": "4.16",
+      "tag": "MCQ II",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A cyclist starts from centre O of a circular park of radius 1km and P moves along the path OPRQO as shown Fig. 4.3. If he maintains O constant speed of 10ms–1, what is his acceleration at point R in magnitude and direction?",
+      "options": [],
+      "answer": "in the direction RO. R",
+      "answerText": "in the direction RO. R",
+      "solution": "At point $R$ on the circular arc $PRQ$, the cyclist moves with constant speed $v = 10\\text{ m s}^{-1}$ along a circle of radius $r = 1\\text{ km} = 1000\\text{ m}$.\n\nHence the acceleration at $R$ is purely centripetal:\n$$a_c = \\dfrac{v^2}{r} = \\dfrac{10^2}{1000} = 0.1\\text{ m s}^{-2}$$\n\n**Direction:** Along the radius from $R$ towards the centre $O$ (i.e., along $\\vec{RO}$).\n\n**Answer:** $0.1\\text{ m s}^{-2}$ along $\\vec{RO}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTAgMjEwIiB3aWR0aD0iMjUwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGNpcmNsZSBjeD0iMTI1IiBjeT0iMTA4IiByPSI3NiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPGxpbmUgeDE9IjEyNSIgeTE9IjEwOCIgeDI9IjIwMSIgeTI9IjEwOCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cGF0aCBkPSJNIDIwMSAxMDggQSA3NiA3NiAwIDAgMCAxMjUgMzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8bGluZSB4MT0iMTI1IiB5MT0iMzIiIHgyPSIxMjUiIHkyPSIxMDgiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGNpcmNsZSBjeD0iMTc5IiBjeT0iNTQiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPgogIDxsaW5lIHgxPSIxNzkiIHkxPSI1NCIgeDI9IjE0NSIgeTI9Ijg4IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDx0ZXh0IHg9IjExMCIgeT0iMTIyIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5PPC90ZXh0PgogIDx0ZXh0IHg9IjIwNiIgeT0iMTEyIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5QPC90ZXh0PgogIDx0ZXh0IHg9IjEyMCIgeT0iMjQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPlE8L3RleHQ+CiAgPHRleHQgeD0iMTg0IiB5PSI1MCIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+UjwvdGV4dD4KICA8dGV4dCB4PSIxNTAiIHk9Ijk2IiBmb250LXNpemU9IjEwIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj5hX2M8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-4-17",
+      "num": "4.17",
+      "tag": "MCQ II",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A particle is projected in air at some angle to the horizontal, Fig. 4.3 moves along parabola as shown in Fig. 4.4, where x and y indicate horizontal and vertical directions, respectively. Show in the diagram, direction of velocity and acceleration at points A, B and C. y B C H A x Fig. 4.4",
+      "options": [],
+      "answer": "The students may discuss with their teachers and find answer.",
+      "answerText": "The students may discuss with their teachers and find answer.",
+      "solution": "At any point on a projectile's parabolic path (neglecting air resistance):\n- **Velocity (**$\\vec{v}$): Always directed along the **tangent** to the parabola in the direction of motion:\n  - At $A$ (ascending): tangent pointing upwards and to the right.\n  - At $B$ (highest point): horizontal ($v_y = 0$, $\\vec{v} = v_x\\hat{i}$ pointing to the right).\n  - At $C$ (descending): tangent pointing downwards and to the right.\n- **Acceleration (**$\\vec{a}$): Constant at all three points $A$, $B$, and $C$, equal to $\\vec{g}$ directed **vertically downwards** ($-\\hat{j}$).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTk1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTY1IiB4Mj0iMzEwIiB5Mj0iMTY1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIzNSIgeTE9IjE3NSIgeDI9IjM1IiB5Mj0iMjAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHBhdGggZD0iTSA0NSAxNjUgUSAxNzAgLTM1IDI5NSAxNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8IS0tIEEgKHJpc2luZykgLS0+CiAgPGNpcmNsZSBjeD0iODgiIGN5PSIxMDgiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjcyIiB5PSIxMDYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPGxpbmUgeDE9Ijg4IiB5MT0iMTA4IiB4Mj0iMTE1IiB5Mj0iNzUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2luKSIvPgogIDxsaW5lIHgxPSI4OCIgeTE9IjEwOCIgeDI9Ijg4IiB5Mj0iMTQyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8IS0tIEIgKHBlYWspIC0tPgogIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjY1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxNjYiIHk9IjUzIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0PgogIDxsaW5lIHgxPSIxNzAiIHkxPSI2NSIgeDI9IjIxMiIgeTI9IjY1IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNpbikiLz4KICA8bGluZSB4MT0iMTcwIiB5MT0iNjUiIHgyPSIxNzAiIHkyPSIxMDAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDwhLS0gQyAoZmFsbGluZykgLS0+CiAgPGNpcmNsZSBjeD0iMjUyIiBjeT0iMTA4IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyNTgiIHk9IjEwNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+QzwvdGV4dD4KICA8bGluZSB4MT0iMjUyIiB5MT0iMTA4IiB4Mj0iMjc4IiB5Mj0iMTQyIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNpbikiLz4KICA8bGluZSB4MT0iMjUyIiB5MT0iMTA4IiB4Mj0iMjUyIiB5Mj0iMTQyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8dGV4dCB4PSIxOTUiIHk9IjI1IiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNjAwIj5CbHVlOiB2ZWxvY2l0eSB2ICh0YW5nZW50KTwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9IjQwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj5SZWQ6IGFjY2VsZXJhdGlvbiBnIChkb3duKTwvdGV4dD4KPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTk1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTY1IiB4Mj0iMzEwIiB5Mj0iMTY1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIzNSIgeTE9IjE3NSIgeDI9IjM1IiB5Mj0iMjAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHBhdGggZD0iTSA0NSAxNjUgUSAxNzAgLTM1IDI5NSAxNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8IS0tIEEgKHJpc2luZykgLS0+CiAgPGNpcmNsZSBjeD0iODgiIGN5PSIxMDgiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjcyIiB5PSIxMDYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPGxpbmUgeDE9Ijg4IiB5MT0iMTA4IiB4Mj0iMTE1IiB5Mj0iNzUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2luKSIvPgogIDxsaW5lIHgxPSI4OCIgeTE9IjEwOCIgeDI9Ijg4IiB5Mj0iMTQyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8IS0tIEIgKHBlYWspIC0tPgogIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjY1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxNjYiIHk9IjUzIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0PgogIDxsaW5lIHgxPSIxNzAiIHkxPSI2NSIgeDI9IjIxMiIgeTI9IjY1IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNpbikiLz4KICA8bGluZSB4MT0iMTcwIiB5MT0iNjUiIHgyPSIxNzAiIHkyPSIxMDAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDwhLS0gQyAoZmFsbGluZykgLS0+CiAgPGNpcmNsZSBjeD0iMjUyIiBjeT0iMTA4IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyNTgiIHk9IjEwNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+QzwvdGV4dD4KICA8bGluZSB4MT0iMjUyIiB5MT0iMTA4IiB4Mj0iMjc4IiB5Mj0iMTQyIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNpbikiLz4KICA8bGluZSB4MT0iMjUyIiB5MT0iMTA4IiB4Mj0iMjUyIiB5Mj0iMTQyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8dGV4dCB4PSIxOTUiIHk9IjI1IiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNjAwIj5CbHVlOiB2ZWxvY2l0eSB2ICh0YW5nZW50KTwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9IjQwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj5SZWQ6IGFjY2VsZXJhdGlvbiBnIChkb3duKTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-4-18",
+      "num": "4.18",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A ball is thrown from a roof top at an angle of 45° above the horizontal. It hits the ground a few seconds later. At what point during its motion, does the ball have",
+      "options": [
+        {
+          "key": "a",
+          "text": "greatest speed"
+        },
+        {
+          "key": "b",
+          "text": "smallest speed"
+        },
+        {
+          "key": "c",
+          "text": "greatest acceleration? Explain"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(a) Just before it hits the ground. (b) At the highest point reached. (c) a = g = constant.",
+      "solution": "For a ball thrown from a rooftop at $45^\\circ$ above the horizontal (neglecting air resistance):\n\n- **(a) Greatest speed:** **Just before hitting the ground**, because gravitational potential energy is minimum there, so kinetic energy (and hence speed) is maximum by conservation of energy.\n- **(b) Smallest speed:** **At the highest point of its trajectory**, where the vertical velocity component $v_y = 0$ and the speed reduces to its horizontal component $v_x = u\\cos 45^\\circ$.\n- **(c) Greatest acceleration:** The acceleration is **constant** throughout the flight, equal to $g = 9.8\\text{ m s}^{-2}$ vertically downwards at every point."
+    },
+    {
+      "id": "ex-4-19",
+      "num": "4.19",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A football is kicked into the air vertically upwards. What is its",
+      "options": [
+        {
+          "key": "a",
+          "text": "acceleration, and"
+        },
+        {
+          "key": "b",
+          "text": "velocity at the highest point?"
+        }
+      ],
+      "answer": "acceleration – g. velocity – zero.",
+      "answerText": "acceleration – g. velocity – zero.",
+      "solution": "At the highest point of its vertical ascent:\n- **Velocity:** $0$ (the ball momentarily stops before reversing direction).\n- **Acceleration:** $g$ ($9.8\\text{ m s}^{-2}$) directed **vertically downwards**, since gravity continues to act on the ball at every instant."
+    },
+    {
+      "id": "ex-4-20",
+      "num": "4.20",
+      "tag": "MCQ II",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A, B and C are three non-collinear, non co-planar vectors.What can you say about direction of A × (B × C)?",
+      "options": [],
+      "answer": "Since B × C is perpendicular to plane of B and C, cross product of any vector will lie in the plane of B and C. vo",
+      "answerText": "Since B × C is perpendicular to plane of B and C, cross product of any vector will lie in the plane of B and C. vo",
+      "solution": "The cross product $\\vec{B} \\times \\vec{C}$ is perpendicular to the plane containing $\\vec{B}$ and $\\vec{C}$.\n\nTaking the cross product of $\\vec{A}$ with $(\\vec{B} \\times \\vec{C})$ yields a vector perpendicular to $(\\vec{B} \\times \\vec{C})$ (and also perpendicular to $\\vec{A}$). Any vector perpendicular to the normal of the plane of $\\vec{B}$ and $\\vec{C}$ must lie **in the plane of** $\\vec{B}$ **and** $\\vec{C}$.\n\n(Algebraically, $\\vec{A}\\times(\\vec{B}\\times\\vec{C}) = (\\vec{A}\\cdot\\vec{C})\\vec{B} - (\\vec{A}\\cdot\\vec{B})\\vec{C}$, which is a linear combination of $\\vec{B}$ and $\\vec{C}$.)"
+    },
+    {
+      "id": "ex-4-21",
+      "num": "4.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A boy travelling in an open car moving on a levelled road with constant speed tosses a ball vertically up in the air and catches it back. Sketch the motion of the ball as observed by a boy standing on the footpath. Give explanation to support your diagram.",
+      "options": [],
+      "answer": "v (speed tossed) q 0 u(car speed) For a ground-based observer, the ball is a projectile with speed vo and the angle of projection θ with horizontal in as shown above.",
+      "answerText": "v (speed tossed) q 0 u(car speed) For a ground-based observer, the ball is a projectile with speed vo and the angle of projection θ with horizontal in as shown above.",
+      "solution": "For the boy inside the open car moving at constant horizontal speed $u$, the ball is tossed vertically up with speed $v_y$.\n\nTo an observer standing on the footpath (ground frame), the ball already possesses the horizontal velocity $u$ of the car at the instant of release, along with the vertical velocity $v_y$. Thus its initial velocity relative to the ground is:\n$$v_0 = \\sqrt{u^2 + v_y^2}, \\qquad \\theta = \\tan^{-1}\\!\\left(\\dfrac{v_y}{u}\\right)$$\n\nUnder uniform downward gravity $\\vec{g}$ (with zero horizontal acceleration), the ground observer sees the ball follow a **parabolic trajectory** (symmetric projectile path), landing back in the boy's hands because both the ball and the car travel the same horizontal distance $uT$ during the time of flight $T = \\dfrac{2v_y}{g}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTk1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTY1IiB4Mj0iMzEwIiB5Mj0iMTY1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIzNSIgeTE9IjE3NSIgeDI9IjM1IiB5Mj0iMjAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHBhdGggZD0iTSA0NSAxNjUgUSAxNzAgLTM1IDI5NSAxNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8IS0tIEEgKHJpc2luZykgLS0+CiAgPGNpcmNsZSBjeD0iODgiIGN5PSIxMDgiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjcyIiB5PSIxMDYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPGxpbmUgeDE9Ijg4IiB5MT0iMTA4IiB4Mj0iMTE1IiB5Mj0iNzUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2luKSIvPgogIDxsaW5lIHgxPSI4OCIgeTE9IjEwOCIgeDI9Ijg4IiB5Mj0iMTQyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8IS0tIEIgKHBlYWspIC0tPgogIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjY1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxNjYiIHk9IjUzIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0PgogIDxsaW5lIHgxPSIxNzAiIHkxPSI2NSIgeDI9IjIxMiIgeTI9IjY1IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNpbikiLz4KICA8bGluZSB4MT0iMTcwIiB5MT0iNjUiIHgyPSIxNzAiIHkyPSIxMDAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDwhLS0gQyAoZmFsbGluZykgLS0+CiAgPGNpcmNsZSBjeD0iMjUyIiBjeT0iMTA4IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyNTgiIHk9IjEwNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+QzwvdGV4dD4KICA8bGluZSB4MT0iMjUyIiB5MT0iMTA4IiB4Mj0iMjc4IiB5Mj0iMTQyIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNpbikiLz4KICA8bGluZSB4MT0iMjUyIiB5MT0iMTA4IiB4Mj0iMjUyIiB5Mj0iMTQyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8dGV4dCB4PSIxOTUiIHk9IjI1IiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNjAwIj5CbHVlOiB2ZWxvY2l0eSB2ICh0YW5nZW50KTwvdGV4dD4KICA8dGV4dCB4PSIxOTUiIHk9IjQwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNjAwIj5SZWQ6IGFjY2VsZXJhdGlvbiBnIChkb3duKTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-4-22",
+      "num": "4.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A boy throws a ball in air at 60° to the horizontal along a road with a speed of 10 m/s (36km/h). Another boy sitting in a passing by car observes the ball. Sketch the motion of the ball as observed by the boy in the car, if car has a speed of (18km/h). Give explanation to support your diagram.",
+      "options": [],
+      "answer": "(a) (b) Since the speed of car matches with the horizontal speed of the projectile, boy sitting in the car will see only vertical component of motion as shown in Fig (b). y",
+      "answerText": "(a) (b) Since the speed of car matches with the horizontal speed of the projectile, boy sitting in the car will see only vertical component of motion as shown in Fig (b). y",
+      "solution": "Given ball speed $v_0 = 10\\text{ m s}^{-1}$ at $\\theta = 60^\\circ$ to the horizontal, and car speed $v_c = 18\\text{ km h}^{-1} = 18 \\times \\dfrac{5}{18} = 5\\text{ m s}^{-1}$.\n\nHorizontal and vertical components of the ball's velocity relative to the ground:\n$$v_x = v_0\\cos 60^\\circ = 10 \\times \\dfrac{1}{2} = 5\\text{ m s}^{-1}, \\qquad v_y = v_0\\sin 60^\\circ = 5\\sqrt{3}\\text{ m s}^{-1}$$\n\nVelocity of the ball relative to the boy in the car:\n$$v_{x,\\text{rel}} = v_x - v_c = 5 - 5 = 0, \\qquad v_{y,\\text{rel}} = 5\\sqrt{3}\\text{ m s}^{-1}$$\n\nSince the car's horizontal speed exactly matches the horizontal component of the ball's velocity, the boy in the car observes the ball moving **strictly vertically upwards and then vertically downwards along a straight vertical line**."
+    },
+    {
+      "id": "ex-4-23",
+      "num": "4.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In dealing with motion of projectile in air, we ignore effect of air resistance on motion. This gives trajectory as a parabola as you have studied. What would the trajectory look like if air resistance is included? Sketch such a trajectory and explain why you have drawn it that way.",
+      "options": [],
+      "answer": "Due to air resistance, particle energy as well as horizontal component of velocity keep on decreasing making the fall steeper than rise as shown in the figure. 0 x 1 gH  , φ = tan –1   = tan –1  2H H",
+      "answerText": "Due to air resistance, particle energy as well as horizontal component of velocity keep on decreasing making the fall steeper than rise as shown in the figure. 0 x 1 gH  , φ = tan –1   = tan –1  2H H",
+      "solution": "When air resistance (drag force opposite to instantaneous velocity $\\vec{v}$) is included:\n- Both the **horizontal velocity component** $v_x$ and the **mechanical energy** continuously decrease throughout the flight.\n- Because of continuous energy loss and horizontal deceleration, both the **maximum height** and the **horizontal range** are smaller than in vacuum.\n- As $v_x$ keeps decreasing while the ball descends under gravity, the **descending branch is steeper than the ascending branch**, making the trajectory **asymmetric** (not a symmetric parabola).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTg1IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTU4IiB4Mj0iMzA1IiB5Mj0iMTU4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIzNSIgeTE9IjE2OCIgeDI9IjM1IiB5Mj0iMTgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHBhdGggZD0iTSAzNSAxNTggUSAxNjUgLTMwIDI5NSAxNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI1LDMiLz4KICA8cGF0aCBkPSJNIDM1IDE1OCBDIDk1IDYyLCAxNjUgNTYsIDIwNSAxNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8dGV4dCB4PSIxODAiIHk9IjU1IiBmb250LXNpemU9IjExIiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNjAwIj5WYWN1dW0gKHBhcmFib2xhKTwvdGV4dD4KICA8dGV4dCB4PSIxMzAiIHk9IjEzNSIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjYwMCI+V2l0aCBhaXIgZHJhZzwvdGV4dD4KICA8dGV4dCB4PSIzMDUiIHk9IjE2MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+eDwvdGV4dD48dGV4dCB4PSIyNyIgeT0iMTgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPnk8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-4-24",
+      "num": "4.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A fighter plane is flying horizontally at an altitude of 1.5 km with speed 720 km/h. At what angle of sight (w.r.t. horizontal) when the target is seen, should the pilot drop the bomb in order to attack the target?",
+      "options": [],
+      "answer": "R = vo  = 23°12 ' g R  vo 2  v 2 4π 2 R",
+      "answerText": "R = vo  = 23°12 ' g R  vo 2  v 2 4π 2 R",
+      "solution": "Given altitude $H = 1.5\\text{ km} = 1500\\text{ m}$, horizontal speed $v_0 = 720\\text{ km h}^{-1} = 200\\text{ m s}^{-1}$, and $g = 9.8\\text{ m s}^{-2}$.\n\nTime taken by the bomb to fall vertically through height $H$:\n$$t = \\sqrt{\\dfrac{2H}{g}} = \\sqrt{\\dfrac{2 \\times 1500}{9.8}} = \\sqrt{306.12} \\approx 17.50\\text{ s}$$\n\nHorizontal distance covered by the bomb before hitting the target:\n$$R = v_0 t = 200 \\times 17.50 = 3500\\text{ m}$$\n\nAngle of sight $\\phi$ below the horizontal:\n$$\\tan\\phi = \\dfrac{H}{R} = \\dfrac{1500}{3500} = \\dfrac{3}{7} \\approx 0.4286 \\implies \\phi = \\tan^{-1}\\!\\left(\\dfrac{3}{7}\\right) \\approx 23.2^\\circ = 23^\\circ 12'$$\n\n**Answer:** $23^\\circ 12'$ below the horizontal.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMTg1IiB3aWR0aD0iMzMwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTU4IiB4Mj0iMzEwIiB5Mj0iMTU4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgPGxpbmUgeDE9IjQ1IiB5MT0iNDIiIHgyPSIxMjAiIHkyPSI0MiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCN0bCkiLz4KICA8cGF0aCBkPSJNIDQ1IDQyIFEgMTY1IDQyIDI3NSAxNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjUsMyIvPgogIDxsaW5lIHgxPSI0NSIgeTE9IjQyIiB4Mj0iMjc1IiB5Mj0iMTU4IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgPGxpbmUgeDE9IjQ1IiB5MT0iNDIiIHgyPSI0NSIgeTI9IjE1OCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPGNpcmNsZSBjeD0iNDUiIGN5PSI0MiIgcj0iNCIgZmlsbD0iIzBlNzQ5MCIvPjxjaXJjbGUgY3g9IjI3NSIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iI2RjMjYyNiIvPgogIDx0ZXh0IHg9IjQ4IiB5PSIzMCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+UGxhbmUgKHbigoAgPSAyMDAgbS9zKTwvdGV4dD4KICA8dGV4dCB4PSIyNjIiIHk9IjE3NCIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+VGFyZ2V0PC90ZXh0PgogIDx0ZXh0IHg9IjEyIiB5PSIxMDQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPjEuNSBrbTwvdGV4dD4KICA8dGV4dCB4PSIxMTUiIHk9IjY2IiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj7PhiA9IDIzwrAxMic8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-4-25",
+      "num": "4.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "(a) Earth can be thought of as a sphere of radius 6400 km. Any object (or a person) is performing circular motion around the axis of earth due to earth’s rotation (period 1 day). What is acceleration of object on the surface of the earth (at equator) towards its centre? what is it at latitude θ ? How does these accelerations compare with g = 9.8 m/s2? (b) Earth also moves in circular orbit around sun once every year with on orbital radius of $1.5 \\times 10^{11}$m . What is the acceleration of earth (or any object on the surface of the earth) towards the centre of the sun? How does this acceleration compare with g = 9.8 m/s2?  V 2 4π 2 R   Hint : acceleration =   R T2 ",
+      "options": [],
+      "answer": "Acceleration = R T2",
+      "answerText": "Acceleration = R T2",
+      "solution": "**(a) Due to Earth's rotation about its axis:**\nGiven $R = 6400\\text{ km} = 6.4 \\times 10^6\\text{ m}$ and $T = 1\\text{ day} = 86400\\text{ s}$.\n\nAt the **equator**:\n$$a_{\\text{eq}} = \\dfrac{4\\pi^2 R}{T^2} = \\dfrac{4 \\times (3.1416)^2 \\times 6.4 \\times 10^6}{(86400)^2} \\approx 3.38 \\times 10^{-2}\\text{ m s}^{-2}$$\n\nAt **latitude** $\\theta$, the object moves in a circle of radius $r = R\\cos\\theta$ around the axis, so its acceleration towards the axis is $a_\\perp = \\dfrac{4\\pi^2 R\\cos\\theta}{T^2}$, and its radial component directed towards the centre of the Earth is:\n$$a_{\\text{centre}} = a_\\perp\\cos\\theta = \\dfrac{4\\pi^2 R\\cos^2\\theta}{T^2} = a_{\\text{eq}}\\cos^2\\theta$$\n\nComparison with $g = 9.8\\text{ m s}^{-2}$:\n$$\\dfrac{a_{\\text{eq}}}{g} = \\dfrac{0.0338}{9.8} \\approx 3.45 \\times 10^{-3} \\approx \\dfrac{1}{290}$$\n\n**(b) Due to Earth's orbital motion around the Sun:**\nGiven $R_s = 1.5 \\times 10^{11}\\text{ m}$ and $T_s = 1\\text{ year} = 365.25 \\times 86400 \\approx 3.156 \\times 10^7\\text{ s}$:\n$$a_{\\text{sun}} = \\dfrac{4\\pi^2 R_s}{T_s^2} = \\dfrac{4 \\times (3.1416)^2 \\times 1.5 \\times 10^{11}}{(3.156 \\times 10^7)^2} \\approx 5.95 \\times 10^{-3}\\text{ m s}^{-2}$$\n\nComparison with $g = 9.8\\text{ m s}^{-2}$:\n$$\\dfrac{a_{\\text{sun}}}{g} = \\dfrac{5.95 \\times 10^{-3}}{9.8} \\approx 6.07 \\times 10^{-4}$$"
+    },
+    {
+      "id": "ex-4-26",
+      "num": "4.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given below in column I are the relations between vectors a, b and c and in column II are the orientations of a, b and c in the XY plane. Match the relation in column I to correct orientations in column II. Column I Column II (a) a + b = c (i) (b) a – c = b (ii) (c) b – a = c (iii) (d) a + b + c = 0 (iv)",
+      "options": [],
+      "answer": "(a) matches with (iv) (b) matches with (iii) (c) matches with (i) (d) matches with (ii)",
+      "answerText": "(a) matches with (iv) (b) matches with (iii) (c) matches with (i) (d) matches with (ii)",
+      "solution": "Using the triangle law of vector addition (head-to-tail rule):\n- **(a)** $\\vec{a} + \\vec{b} = \\vec{c}$: Vector $\\vec{b}$ starts at the head of $\\vec{a}$, and $\\vec{c}$ goes from the tail of $\\vec{a}$ to the head of $\\vec{b}$ $\\longrightarrow$ matches **(iv)**.\n- **(b)** $\\vec{a} - \\vec{c} = \\vec{b} \\iff \\vec{b} + \\vec{c} = \\vec{a}$: $\\vec{b}$ and $\\vec{c}$ head-to-tail give $\\vec{a}$ $\\longrightarrow$ matches **(iii)**.\n- **(c)** $\\vec{b} - \\vec{a} = \\vec{c} \\iff \\vec{a} + \\vec{c} = \\vec{b}$: $\\vec{a}$ and $\\vec{c}$ head-to-tail give $\\vec{b}$ $\\longrightarrow$ matches **(i)**.\n- **(d)** $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$: The three vectors form a closed triangle taken in cyclic order $\\longrightarrow$ matches **(ii)**.\n\n**Answer:** (a)–(iv), (b)–(iii), (c)–(i), (d)–(ii)."
+    },
+    {
+      "id": "ex-4-27",
+      "num": "4.27",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If A = 2 and B = 4 , then match the relations in column I with the angle θ between A and B in column II. Column I Column II (a) A.B = 0 (i) θ = 0 (b) A.B = +8 (ii) θ = 90° (c) A.B = 4 (iii) θ = 180° (d) A.B = –8 (iv) θ = 60°",
+      "options": [],
+      "answer": "(a) matches with (ii) (b) matches with (i) (c) matches with (iv) (d) matches with (iii)",
+      "answerText": "(a) matches with (ii) (b) matches with (i) (c) matches with (iv) (d) matches with (iii)",
+      "solution": "Given $A = 2$, $B = 4$, so $\\vec{A}\\cdot\\vec{B} = AB\\cos\\theta = 8\\cos\\theta$:\n- **(a)** $8\\cos\\theta = 0 \\implies \\cos\\theta = 0 \\implies \\theta = 90^\\circ$ $\\longrightarrow$ **(ii)**.\n- **(b)** $8\\cos\\theta = +8 \\implies \\cos\\theta = 1 \\implies \\theta = 0^\\circ$ $\\longrightarrow$ **(i)**.\n- **(c)** $8\\cos\\theta = 4 \\implies \\cos\\theta = \\dfrac{1}{2} \\implies \\theta = 60^\\circ$ $\\longrightarrow$ **(iv)**.\n- **(d)** $8\\cos\\theta = -8 \\implies \\cos\\theta = -1 \\implies \\theta = 180^\\circ$ $\\longrightarrow$ **(iii)**.\n\n**Answer:** (a)–(ii), (b)–(i), (c)–(iv), (d)–(iii)."
+    },
+    {
+      "id": "ex-4-28",
+      "num": "4.28",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If A = 2 and B = 4 , then match the relations in column I with the angle θ between A and B in column II Column I Column II (a) A ×B = 0 (i) θ = 30° (b) A ×B = 8 (ii) θ = 45° (c) A ×B = 4 (iii) θ = 90° (d) A ×B = 4 2 (iv) θ = 0°",
+      "options": [],
+      "answer": "(a) matches with (iv) (b) matches with (iii) (c) matches with (i) (d) matches with (ii)",
+      "answerText": "(a) matches with (iv) (b) matches with (iii) (c) matches with (i) (d) matches with (ii)",
+      "solution": "Given $A = 2$, $B = 4$, so $|\\vec{A}\\times\\vec{B}| = AB\\sin\\theta = 8\\sin\\theta$:\n- **(a)** $8\\sin\\theta = 0 \\implies \\sin\\theta = 0 \\implies \\theta = 0^\\circ$ $\\longrightarrow$ **(iv)**.\n- **(b)** $8\\sin\\theta = 8 \\implies \\sin\\theta = 1 \\implies \\theta = 90^\\circ$ $\\longrightarrow$ **(iii)**.\n- **(c)** $8\\sin\\theta = 4 \\implies \\sin\\theta = \\dfrac{1}{2} \\implies \\theta = 30^\\circ$ $\\longrightarrow$ **(i)**.\n- **(d)** $8\\sin\\theta = 4\\sqrt{2} \\implies \\sin\\theta = \\dfrac{1}{\\sqrt{2}} \\implies \\theta = 45^\\circ$ $\\longrightarrow$ **(ii)**.\n\n**Answer:** (a)–(iv), (b)–(iii), (c)–(i), (d)–(ii)."
+    },
+    {
+      "id": "ex-4-29",
+      "num": "4.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A hill is 500 m high. Supplies are to be sent across the hill using a canon that can hurl packets at a speed of 125 m/s over the hill. The canon is located at a distance of 800m from the foot of hill and can be moved on the ground at a speed of 2 m/s; so that its distance from the hill can be adjusted. What is the shortest time in which a packet can reach on the ground across the hill ? Take g =10 m/s2.",
+      "options": [],
+      "answer": "The minimm vertical velocity required for crossing the hill is given by v ⊥2 ≥ 2gh = 10,000 v⊥ > 100 m/s As canon can haul packets with a speed of 125m/s, so the maximum value of horizontal velocity, v will be v = 1252 – 1002 = 75 m / s The time taken to reach the top of the hill with velocity v ⊥ is given by gT 2 = h ⇒ T = 10 s. In 10s the horizontal distance covered = 750 m. So cannon has to be moved through a distance of 50 m on the ground.",
+      "answerText": "The minimm vertical velocity required for crossing the hill is given by v ⊥2 ≥ 2gh = 10,000 v⊥ > 100 m/s As canon can haul packets with a speed of 125m/s, so the maximum value of horizontal velocity, v will be v = 1252 – 1002 = 75 m / s The time taken to reach the top of the hill with velocity v ⊥ is given by gT 2 = h ⇒ T = 10 s. In 10s the horizontal distance covered = 750 m. So cannon has to be moved through a distance of 50 m on the ground.",
+      "solution": "Given hill height $H = 500\\text{ m}$, cannon speed $u = 125\\text{ m s}^{-1}$, initial distance from foot of hill $d_0 = 800\\text{ m}$, cannon ground speed $v_c = 2\\text{ m s}^{-1}$, and $g = 10\\text{ m s}^{-2}$.\n\nMinimum vertical velocity required to clear the $500\\text{ m}$ hill:\n$$v_y = \\sqrt{2gH} = \\sqrt{2 \\times 10 \\times 500} = 100\\text{ m s}^{-1}$$\n\nCorresponding maximum horizontal velocity component:\n$$v_x = \\sqrt{u^2 - v_y^2} = \\sqrt{125^2 - 100^2} = \\sqrt{15625 - 10000} = 75\\text{ m s}^{-1}$$\n\nTime to reach the top of the hill:\n$$t_1 = \\dfrac{v_y}{g} = \\dfrac{100}{10} = 10\\text{ s}$$\n\nHorizontal distance from the cannon to the hill's peak during this ascent:\n$$x_1 = v_x t_1 = 75 \\times 10 = 750\\text{ m}$$\n\nSince the cannon is initially $800\\text{ m}$ away, it must move closer by $\\Delta x = 800 - 750 = 50\\text{ m}$ at $2\\text{ m s}^{-1}$:\n$$t_{\\text{move}} = \\dfrac{50}{2} = 25\\text{ s}$$\n\nTotal flight time of the packet over the hill is $T = 2t_1 = 20\\text{ s}$. Therefore, the shortest total time is:\n$$t_{\\text{min}} = t_{\\text{move}} + T = 25 + 20 = 45\\text{ s}$$\n\n**Answer:** $45\\text{ s}$."
+    },
+    {
+      "id": "ex-4-30",
+      "num": "4.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A gun can fire shells with maximum speed v o and the maximum horizontal range that can be achieved is R = vo . g vo q P q vo h R T x Fig 4.5 If a target farther away by distance ∆x (beyond R) has to be hit with the same gun (Fig 4.5), show that it could be achieved by raising the gun to a height at least h = ∆x 1 + ∆x   R  (Hint : This problem can be approached in two different ways: (i) Refer to the diagram: target T is at horizontal distance x = R + ∆x and below point of projection y = – h. (ii) From point P in the diagram: Projection at speed v o at an angle θ below horizontal with height h and horizontal range ∆x.)",
+      "options": [],
+      "answer": "",
+      "answerText": "",
+      "solution": "For maximum horizontal range on level ground, the gun fires at $\\theta = 45^\\circ$ with $R = \\dfrac{v_0^2}{g}$.\n\nWhen the gun is raised to height $h$ above the target plane and fired at $\\theta = 45^\\circ$, the target $T$ has coordinates $x = R + \\Delta x$ and $y = -h$ relative to the launch point. Substituting into the trajectory equation $y = x\\tan\\theta - \\dfrac{gx^2}{2v_0^2\\cos^2\\theta}$ with $\\tan 45^\\circ = 1$, $\\cos^2 45^\\circ = \\dfrac{1}{2}$, and $\\dfrac{g}{v_0^2} = \\dfrac{1}{R}$:\n$$-h = x - \\dfrac{x^2}{R} \\implies h = \\dfrac{x^2}{R} - x = \\dfrac{x(x - R)}{R}$$\n\nSubstituting $x = R + \\Delta x$ and $x - R = \\Delta x$:\n$$h = \\dfrac{(R + \\Delta x)\\,\\Delta x}{R} = \\Delta x\\left(1 + \\dfrac{\\Delta x}{R}\\right)$$\n\nHence raising the gun to at least $h = \\Delta x\\left(1 + \\dfrac{\\Delta x}{R}\\right)$ allows the shell to reach the target at $R + \\Delta x$."
+    },
+    {
+      "id": "ex-4-31",
+      "num": "4.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A particle is projected in air at an angle β to a surface which itself is inclined at an angle α to the horizontal (Fig. 4.6). (a) Find an expression of range on the plane surface (distance on the plane from the point of projection at which particle will hit the surface). (b) Time of flight. Fig. 4.6 (c) β at which range will be maximum. (Hint : This problem can be solved in two different ways: (i) Point P at which particle hits the plane can be seen as intersection of its trajectory (parobola) and straight line. Remember particle is projected at an angle (α + β ) w.r.t. horizontal. (ii) We can take x-direction along the plane and y-direction perpendicular to the plane. In that case resolve g (acceleration due to gravity) in two differrent components, gx along the plane and gy perpendicular to the plane. Now the problem can be solved as two independent motions in x and y directions respectively with time as a common parameter.) P 4.32 A particle falling vertically from a height hits a plane surface inclined L to horizontal at an angle θ with speed vo and rebounds elastically (Fig 4.7). Find the distance along the plane where if will hit q second time. Fig 4.7 (Hint: (i) After rebound, particle still has speed Vo to start. (ii) Work out angle particle speed has with horizontal after it rebounds. (iii) Rest is similar to if particle is projected up the incline.)",
+      "options": [],
+      "answer": "(a) L = g cos2 α 2v o sin β (b) T = g cos α π α (c) β= – 4 2 Av 02",
+      "answerText": "(a) L = g cos2 α 2v o sin β (b) T = g cos α π α (c) β= – 4 2 Av 02",
+      "solution": "**Part 1 (Ex 4.31 — Projectile up an inclined plane):**\nChoose the $x$-axis up the incline and the $y$-axis perpendicular to the incline. Then:\n$$u_x = v_0\\cos\\beta, \\quad u_y = v_0\\sin\\beta, \\qquad a_x = -g\\sin\\alpha, \\quad a_y = -g\\cos\\alpha$$\n\n**(b) Time of flight (**$T$): Setting $y(T) = u_y T + \\dfrac{1}{2}a_y T^2 = 0$:\n$$v_0\\sin\\beta\\,T - \\dfrac{1}{2}g\\cos\\alpha\\,T^2 = 0 \\implies T = \\dfrac{2v_0\\sin\\beta}{g\\cos\\alpha}$$\n\n**(a) Range along the incline (**$L$):\n$$L = u_x T + \\dfrac{1}{2}a_x T^2 = v_0\\cos\\beta\\left(\\dfrac{2v_0\\sin\\beta}{g\\cos\\alpha}\\right) - \\dfrac{1}{2}g\\sin\\alpha\\left(\\dfrac{2v_0\\sin\\beta}{g\\cos\\alpha}\\right)^2$$\n$$L = \\dfrac{2v_0^2\\sin\\beta}{g\\cos^2\\alpha}\\bigl(\\cos\\beta\\cos\\alpha - \\sin\\beta\\sin\\alpha\\bigr) = \\dfrac{2v_0^2\\sin\\beta\\cos(\\alpha + \\beta)}{g\\cos^2\\alpha}$$\n\n**(c) Angle** $\\beta$ **for maximum range:** Using $2\\sin\\beta\\cos(\\alpha+\\beta) = \\sin(\\alpha + 2\\beta) - \\sin\\alpha$:\n$$L = \\dfrac{v_0^2}{g\\cos^2\\alpha}\\bigl[\\sin(\\alpha + 2\\beta) - \\sin\\alpha\\bigr]$$\n$L$ is maximum when $\\sin(\\alpha + 2\\beta) = 1 \\implies \\alpha + 2\\beta = \\dfrac{\\pi}{2} \\implies \\beta = \\dfrac{\\pi}{4} - \\dfrac{\\alpha}{2}$.\n\n---\n\n**Part 2 (Ex 4.32 — Elastic rebound from an inclined plane):**\nWhen a particle falling vertically hits an incline of angle $\\theta$ with speed $v_0$ and rebounds elastically, the angle of incidence equals the angle of reflection ($\\theta$ with the normal to the incline). Taking the $x$-axis **down** the incline and $y$-axis normal to it:\n$$u_x = v_0\\sin\\theta, \\quad u_y = v_0\\cos\\theta, \\qquad a_x = +g\\sin\\theta, \\quad a_y = -g\\cos\\theta$$\n\nTime between first and second impact ($y = 0$):\n$$T = \\dfrac{2u_y}{|a_y|} = \\dfrac{2v_0\\cos\\theta}{g\\cos\\theta} = \\dfrac{2v_0}{g}$$\n\nDistance along the plane to the second impact:\n$$L = u_x T + \\dfrac{1}{2}a_x T^2 = (v_0\\sin\\theta)\\left(\\dfrac{2v_0}{g}\\right) + \\dfrac{1}{2}(g\\sin\\theta)\\left(\\dfrac{2v_0}{g}\\right)^2 = \\dfrac{2v_0^2\\sin\\theta}{g} + \\dfrac{2v_0^2\\sin\\theta}{g} = \\dfrac{4v_0^2\\sin\\theta}{g}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTk1IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjMwIiB5MT0iMTY4IiB4Mj0iMjk1IiB5Mj0iMTY4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgPGxpbmUgeDE9IjMwIiB5MT0iMTY4IiB4Mj0iMjg1IiB5Mj0iNjIiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICA8cGF0aCBkPSJNIDMwIDE2OCBRIDEzMCAxMiAyNDggNzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8bGluZSB4MT0iMzAiIHkxPSIxNjgiIHgyPSI4OCIgeTI9Ijk2IiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNpbikiLz4KICA8dGV4dCB4PSI5MiIgeT0iOTYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPnbigoA8L3RleHQ+CiAgPHRleHQgeD0iODYiIHk9IjE2MCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+zrE8L3RleHQ+CiAgPHRleHQgeD0iNjgiIHk9IjEzNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjYwMCI+zrI8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjQ4IiBjeT0iNzciIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjI1MyIgeT0iNzQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPlAgKFJhbmdlIEwpPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-4-33",
+      "num": "4.33",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A girl riding a bicycle with a speed of 5 m/s towards north direction, observes rain falling vertically down. If she increases her speed to 10 m/s, rain appears to meet her at 45° to the vertical. What is the speed of the rain? In what direction does rain fall as observed by a ground based observer? (Hint: Assume north to be $\\hat{i}$ direction and vertically downward to be – $\\hat{j}$ . Let the rain velocity vr be a $\\hat{i}$ + b $\\hat{j}$ . The velocity of rain as observed by the girl is always vr – vgirl . Draw the vector diagram/s for the information given and find a and b. You may draw all vectors in the reference frame of ground based observer.)",
+      "options": [],
+      "answer": "Vr = 5$\\hat{i}$ – 5$\\hat{j}$",
+      "answerText": "Vr = 5$\\hat{i}$ – 5$\\hat{j}$",
+      "solution": "Take north as $+\\hat{i}$ and vertically upward as $+\\hat{j}$ (so downward is $-\\hat{j}$). Let the rain's velocity relative to the ground be $\\vec{v}_r = a\\hat{i} + b\\hat{j}$.\n\n**Case 1:** Girl rides north at $\\vec{v}_{g1} = 5\\hat{i}\\text{ m s}^{-1}$. Relative velocity of rain:\n$$\\vec{v}_{r/g1} = \\vec{v}_r - \\vec{v}_{g1} = (a - 5)\\hat{i} + b\\hat{j}$$\nSince rain appears to fall vertically downwards, its horizontal component is zero:\n$$a - 5 = 0 \\implies a = 5\\text{ m s}^{-1}$$\n\n**Case 2:** Girl rides north at $\\vec{v}_{g2} = 10\\hat{i}\\text{ m s}^{-1}$. Relative velocity of rain:\n$$\\vec{v}_{r/g2} = (5 - 10)\\hat{i} + b\\hat{j} = -5\\hat{i} + b\\hat{j}$$\nSince rain now appears to meet her at $45^\\circ$ to the vertical (and $b < 0$ as rain falls downward):\n$$\\tan 45^\\circ = \\dfrac{|-5|}{|b|} = 1 \\implies |b| = 5 \\implies b = -5\\text{ m s}^{-1}$$\n\nTherefore, relative to the ground:\n$$\\vec{v}_r = (5\\hat{i} - 5\\hat{j})\\text{ m s}^{-1}, \\qquad |\\vec{v}_r| = \\sqrt{5^2 + (-5)^2} = 5\\sqrt{2} \\approx 7.07\\text{ m s}^{-1}$$\n\n**Answer:** Speed $= 5\\sqrt{2}\\text{ m s}^{-1}$ ($\\approx 7.07\\text{ m s}^{-1}$), falling at $45^\\circ$ to the vertical towards the north.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTg1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjE0MCIgeTE9IjI1IiB4Mj0iMTQwIiB5Mj0iMTY1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz4KICA8bGluZSB4MT0iNDAiIHkxPSI5NSIgeDI9IjI2NSIgeTI9Ijk1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIxNDAiIHkxPSI5NSIgeDI9IjIxMCIgeTI9IjE2MCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCN0bCkiLz4KICA8bGluZSB4MT0iMTQwIiB5MT0iOTUiIHgyPSIyMTAiIHkyPSI5NSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjaW4pIi8+CiAgPGxpbmUgeDE9IjIxMCIgeTE9Ijk1IiB4Mj0iMjEwIiB5Mj0iMTYwIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDx0ZXh0IHg9IjI0MiIgeT0iOTAiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPk5vcnRoICgrw64pPC90ZXh0PgogIDx0ZXh0IHg9IjE1NSIgeT0iODgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI2MDAiPjXDrjwvdGV4dD4KICA8dGV4dCB4PSIyMTYiIHk9IjEzMiIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjYwMCI+LTXEtTwvdGV4dD4KICA8dGV4dCB4PSIxMjAiIHk9IjE1MCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+dl9yID0gNcOuIC0gNcS1PC90ZXh0PgogIDx0ZXh0IHg9IjE0OCIgeT0iMTI4IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj40NcKwPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-4-34",
+      "num": "4.34",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A river is flowing due east with a speed 3m/s. A N swimmer can swim in still water at a speed of 4 m/s E (Fig. 4.8). (a) If swimmer starts swimming due north, what will B be his resultant velocity (magnitude and direction)? (b) If he wants to start from point A on south bank and 3m/s reach opposite point B on north bank, (a) which direction should he swim? (b) what will be his resultant speed? A (c) From two different cases as mentioned in (a) and (b) above, in which case will he reach opposite bank in shorter time? Fig. 4.8",
+      "options": [],
+      "answer": "(a) 5 m / s at 37° to N. (b) (i) tan –1 (3 / 7 ) of N, (ii) 7 m/s (c) in case (i) he reaches the opposite bank in shortest time.  v o sin θ ",
+      "answerText": "(a) 5 m / s at 37° to N. (b) (i) tan –1 (3 / 7 ) of N, (ii) 7 m/s (c) in case (i) he reaches the opposite bank in shortest time.  v o sin θ ",
+      "solution": "Given river flow velocity $v_r = 3\\text{ m s}^{-1}$ due east, and swimmer's speed in still water $v_s = 4\\text{ m s}^{-1}$.\n\n**(a) Swimmer heads due north:**\nThe two velocity components are perpendicular ($4\\text{ m s}^{-1}$ north and $3\\text{ m s}^{-1}$ east):\n$$v = \\sqrt{4^2 + 3^2} = \\sqrt{25} = 5\\text{ m s}^{-1}$$\n$$\\tan\\theta = \\dfrac{3}{4} \\implies \\theta \\approx 37^\\circ \\text{ east of north.}$$\n\n**(b) Swimmer reaches directly opposite point** $B$ **(due north):**\nHe must head at an angle $\\alpha$ **west of north** so that his westward component cancels the river flow:\n$$v_s\\sin\\alpha = v_r \\implies \\sin\\alpha = \\dfrac{3}{4} \\implies \\alpha = \\sin^{-1}\\!\\left(\\dfrac{3}{4}\\right) = \\tan^{-1}\\!\\left(\\dfrac{3}{\\sqrt{7}}\\right) \\approx 48.6^\\circ \\text{ west of north.}$$\n\nHis resultant northward speed is:\n$$v_{\\text{res}} = \\sqrt{v_s^2 - v_r^2} = \\sqrt{4^2 - 3^2} = \\sqrt{7} \\approx 2.65\\text{ m s}^{-1}$$\n\n**(c) Shorter crossing time:**\nIf the river width is $d$, crossing time is $t = \\dfrac{d}{v_{\\text{north}}}$.\n- In case (a), $v_{\\text{north}} = 4\\text{ m s}^{-1}$.\n- In case (b), $v_{\\text{north}} = \\sqrt{7} \\approx 2.65\\text{ m s}^{-1}$.\n\nHence he reaches the opposite bank in **shorter time in case (a)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMTk1IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPHJlY3QgeD0iMjAiIHk9IjM4IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjExNSIgZmlsbD0iI2YwZjlmZiIgc3Ryb2tlPSJub25lIi8+CiAgPGxpbmUgeDE9IjIwIiB5MT0iMzgiIHgyPSIzMjAiIHkyPSIzOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDxsaW5lIHgxPSIyMCIgeTE9IjE1MyIgeDI9IjMyMCIgeTI9IjE1MyIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDwhLS0gQ2FzZSAoYSkgLS0+CiAgPGxpbmUgeDE9Ijc1IiB5MT0iMTUzIiB4Mj0iNzUiIHkyPSI1NSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCN0bCkiLz4KICA8bGluZSB4MT0iNzUiIHkxPSI1NSIgeDI9IjEyOCIgeTI9IjU1IiBzdHJva2U9IiNkOTc3MDYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8bGluZSB4MT0iNzUiIHkxPSIxNTMiIHgyPSIxMjgiIHkyPSI1NyIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8dGV4dCB4PSI0OCIgeT0iMTcyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5DYXNlIChhKTogNSBtL3M8L3RleHQ+CiAgPCEtLSBDYXNlIChiKSAtLT4KICA8bGluZSB4MT0iMjQ1IiB5MT0iMTUzIiB4Mj0iMTk1IiB5Mj0iNTgiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjIiIG1hcmtlci1lbmQ9InVybCgjdGwpIi8+CiAgPGxpbmUgeDE9IjE5NSIgeTE9IjU4IiB4Mj0iMjQ1IiB5Mj0iNTgiIHN0cm9rZT0iI2Q5NzcwNiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIyNDUiIHkxPSIxNTMiIHgyPSIyNDUiIHkyPSI2MCIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNnbikiLz4KICA8dGV4dCB4PSIyMDUiIHk9IjE3MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+Q2FzZSAoYik6IOKImjcgbS9zPC90ZXh0PgogIDx0ZXh0IHg9IjI1MCIgeT0iMzIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPk5vcnRoIEJhbmsgKEIpPC90ZXh0PgogIDx0ZXh0IHg9IjEzNSIgeT0iMjUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPlJpdmVyIGZsb3cgPSAzIG0vcyBFYXN0IOKGkjwvdGV4dD4KPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMTk1IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPHJlY3QgeD0iMjAiIHk9IjM4IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjExNSIgZmlsbD0iI2YwZjlmZiIgc3Ryb2tlPSJub25lIi8+CiAgPGxpbmUgeDE9IjIwIiB5MT0iMzgiIHgyPSIzMjAiIHkyPSIzOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDxsaW5lIHgxPSIyMCIgeTE9IjE1MyIgeDI9IjMyMCIgeTI9IjE1MyIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDwhLS0gQ2FzZSAoYSkgLS0+CiAgPGxpbmUgeDE9Ijc1IiB5MT0iMTUzIiB4Mj0iNzUiIHkyPSI1NSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCN0bCkiLz4KICA8bGluZSB4MT0iNzUiIHkxPSI1NSIgeDI9IjEyOCIgeTI9IjU1IiBzdHJva2U9IiNkOTc3MDYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8bGluZSB4MT0iNzUiIHkxPSIxNTMiIHgyPSIxMjgiIHkyPSI1NyIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8dGV4dCB4PSI0OCIgeT0iMTcyIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5DYXNlIChhKTogNSBtL3M8L3RleHQ+CiAgPCEtLSBDYXNlIChiKSAtLT4KICA8bGluZSB4MT0iMjQ1IiB5MT0iMTUzIiB4Mj0iMTk1IiB5Mj0iNTgiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjIiIG1hcmtlci1lbmQ9InVybCgjdGwpIi8+CiAgPGxpbmUgeDE9IjE5NSIgeTE9IjU4IiB4Mj0iMjQ1IiB5Mj0iNTgiIHN0cm9rZT0iI2Q5NzcwNiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSIyNDUiIHkxPSIxNTMiIHgyPSIyNDUiIHkyPSI2MCIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNnbikiLz4KICA8dGV4dCB4PSIyMDUiIHk9IjE3MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+Q2FzZSAoYik6IOKImjcgbS9zPC90ZXh0PgogIDx0ZXh0IHg9IjI1MCIgeT0iMzIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPk5vcnRoIEJhbmsgKEIpPC90ZXh0PgogIDx0ZXh0IHg9IjEzNSIgeT0iMjUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPlJpdmVyIGZsb3cgPSAzIG0vcyBFYXN0IOKGkjwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-4-35",
+      "num": "4.35",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A cricket fielder can throw the cricket ball with a speed vo. If he throws the ball while running with speed u at an angle θ to the horizontal, find (a) the effective angle to the horizontal at which the ball is projected in air as seen by a spectator. (b) what will be time of flight? (c) what is the distance (horizontal range) from the point of projection at which the ball will land?",
+      "options": [],
+      "answer": "(a) $\\tan^{-1}\\!\\left(\\dfrac{v_0\\sin\\theta}{v_0\\cos\\theta + u}\\right)$, (b) $\\dfrac{2v_0\\sin\\theta}{g}$, (c) $R = \\dfrac{2v_0\\sin\\theta(v_0\\cos\\theta + u)}{g}$",
+      "answerText": "(a) $\\tan^{-1}\\!\\left(\\dfrac{v_0\\sin\\theta}{v_0\\cos\\theta + u}\\right)$, (b) $\\dfrac{2v_0\\sin\\theta}{g}$, (c) $R = \\dfrac{2v_0\\sin\\theta(v_0\\cos\\theta + u)}{g}$",
+      "solution": "Relative to a stationary spectator on the ground, the initial velocity components of the ball are:\n$$v_x = v_0\\cos\\theta + u, \\qquad v_y = v_0\\sin\\theta$$\n\n**(a) Effective angle of projection** $\\alpha$ **with the horizontal:**\n$$\\tan\\alpha = \\dfrac{v_y}{v_x} = \\dfrac{v_0\\sin\\theta}{v_0\\cos\\theta + u} \\implies \\alpha = \\tan^{-1}\\!\\left(\\dfrac{v_0\\sin\\theta}{v_0\\cos\\theta + u}\\right)$$\n\n**(b) Time of flight** $T$:\nDetermined solely by the vertical component $v_y$:\n$$T = \\dfrac{2v_y}{g} = \\dfrac{2v_0\\sin\\theta}{g}$$\n\n**(c) Horizontal range** $R$:\n$$R = v_x T = (v_0\\cos\\theta + u)\\left(\\dfrac{2v_0\\sin\\theta}{g}\\right) = \\dfrac{2v_0\\sin\\theta(v_0\\cos\\theta + u)}{g}$$\n\n(Note: Maximizing $R$ with respect to $\\theta$ via $\\dfrac{dR}{d\\theta} = 0$ gives $2v_0\\cos^2\\theta + u\\cos\\theta - v_0 = 0 \\implies \\theta_{\\max} = \\cos^{-1}\\!\\left(\\dfrac{-u + \\sqrt{u^2 + 8v_0^2}}{4v_0}\\right)$, which yields $45^\\circ$ for $u = 0$ and $60^\\circ$ for $u = v_0$.)"
+    }
+  ]
+}

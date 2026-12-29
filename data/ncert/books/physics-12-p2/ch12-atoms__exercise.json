@@ -1,0 +1,119 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch12-atoms",
+  "chapterTitle": "Atoms",
+  "section": "exercise",
+  "count": 9,
+  "questions": [
+    {
+      "id": "tb-12-1",
+      "num": "12.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Choose the correct alternative from the clues given at the end of the each statement: (a) The size of the atom in Thomson’s model is .......... the atomic size in Rutherford’s model. (much greater than/no different from/much less than.) (b) In the ground state of .......... electrons are in stable equilibrium, while in .......... electrons always experience a net force. (Thomson’s model/ Rutherford’s model.) (c) A classical atom based on .......... is doomed to collapse. (Thomson’s model/ Rutherford’s model.) (d) An atom has a nearly continuous mass distribution in a .......... but has a highly non-uniform mass distribution in .......... (Thomson’s model/ Rutherford’s model.) (e) The positively charged part of the atom possesses most of the mass in .......... (Rutherford’s model/both the models.)",
+      "options": [],
+      "answer": "(a) not different from; (b) unstable; (c) Rutherford's; (d) Thomson's; (e) both the models.",
+      "answerText": "(a) not different from; (b) unstable; (c) Rutherford's; (d) Thomson's; (e) both the models.",
+      "solution": "(a) **not different from** — both models estimate atomic radius $\\sim 10^{-10}\\text{ m}$.\n(b) **unstable** — in Thomson's model electrons are in equilibrium, whereas in Rutherford's model stationary electrons would fall into the nucleus.\n(c) **Rutherford's** — an accelerating orbiting electron radiates energy continuously in classical electrodynamics.\n(d) **Thomson's** — positive charge is uniformly distributed throughout the atom.\n(e) **both the models** — positively charged matter accounts for almost the entire atomic mass."
+    },
+    {
+      "id": "tb-12-2",
+      "num": "12.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Suppose you are given a chance to repeat the alpha-particle scattering experiment using a thin sheet of solid hydrogen in place of the gold foil. (Hydrogen is a solid at temperatures below 14 K.) What results do you expect?",
+      "options": [],
+      "answer": "No large-angle scattering ($\\theta > 90^\\circ$) would be observed.",
+      "answerText": "No large-angle scattering ($\\theta > 90^\\circ$) would be observed.",
+      "solution": "An $\\alpha$-particle ($m_\\alpha \\approx 4\\text{ u}$) is about four times heavier than a hydrogen nucleus (proton, $m_p \\approx 1\\text{ u}$).\n\nIn an elastic collision of a heavier projectile with a lighter stationary target, the projectile continues moving in the forward direction and **cannot rebound** ($\\theta > 90^\\circ$ is impossible). Thus no large-angle back-scattering would occur."
+    },
+    {
+      "id": "tb-12-3",
+      "num": "12.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A difference of 2.3 eV separates two energy levels in an atom. What is the frequency of radiation emitted when the atom make a transition from the upper level to the lower level?",
+      "options": [],
+      "answer": "$\\nu = 5.55 \\times 10^{14}\\text{ Hz}$",
+      "answerText": "$\\nu = 5.55 \\times 10^{14}\\text{ Hz}$",
+      "solution": "Given: $\\Delta E = 2.3\\text{ eV} = 2.3 \\times 1.6 \\times 10^{-19}\\text{ J} = 3.68 \\times 10^{-19}\\text{ J}$.\n$$\\nu = \\dfrac{\\Delta E}{h} = \\dfrac{3.68 \\times 10^{-19}}{6.626 \\times 10^{-34}} \\approx 5.55 \\times 10^{14}\\text{ Hz}$$"
+    },
+    {
+      "id": "tb-12-4",
+      "num": "12.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The ground state energy of hydrogen atom is –13.6 eV. What are the kinetic and potential energies of the electron in this state?",
+      "options": [],
+      "answer": "$K = +13.6\\text{ eV}$; $U = -27.2\\text{ eV}$.",
+      "answerText": "$K = +13.6\\text{ eV}$; $U = -27.2\\text{ eV}$.",
+      "solution": "For an electron in a Bohr orbit, total energy $E = -K = \\dfrac{U}{2}$.\nGiven $E = -13.6\\text{ eV}$:\n- Kinetic energy: $K = -E = +13.6\\text{ eV}$.\n- Potential energy: $U = 2E = -27.2\\text{ eV}$."
+    },
+    {
+      "id": "tb-12-5",
+      "num": "12.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A hydrogen atom initially in the ground level absorbs a photon, which excites it to the n = 4 level. Determine the wavelength and frequency of photon.",
+      "options": [],
+      "answer": "$\\lambda = 97.4\\text{ nm}$; $\\nu = 3.08 \\times 10^{15}\\text{ Hz}$.",
+      "answerText": "$\\lambda = 97.4\\text{ nm}$; $\\nu = 3.08 \\times 10^{15}\\text{ Hz}$.",
+      "solution": "Energy difference between $n = 1$ ($-13.6\\text{ eV}$) and $n = 4$ ($-13.6/16 = -0.85\\text{ eV}$):\n$$\\Delta E = 13.6 - 0.85 = 12.75\\text{ eV} = 2.04 \\times 10^{-18}\\text{ J}$$\n\n- Frequency: $\\nu = \\dfrac{\\Delta E}{h} = \\dfrac{2.04 \\times 10^{-18}}{6.626 \\times 10^{-34}} \\approx 3.08 \\times 10^{15}\\text{ Hz}$.\n- Wavelength: $\\lambda = \\dfrac{c}{\\nu} = \\dfrac{3.0 \\times 10^8}{3.08 \\times 10^{15}} \\approx 9.74 \\times 10^{-8}\\text{ m} = 97.4\\text{ nm}$."
+    },
+    {
+      "id": "tb-12-6",
+      "num": "12.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "(a) Using the Bohr’s model calculate the speed of the electron in a hydrogen atom in the n = 1, 2, and 3 levels. (b) Calculate the orbital period in each of these levels.",
+      "options": [],
+      "answer": "(a) $2.19 \\times 10^6$, $1.09 \\times 10^6$, $7.29 \\times 10^5\\text{ m s}^{-1}$; (b) $1.52 \\times 10^{-16}$, $1.22 \\times 10^{-15}$, $4.11 \\times 10^{-15}\\text{ s}$.",
+      "answerText": "(a) $2.19 \\times 10^6$, $1.09 \\times 10^6$, $7.29 \\times 10^5\\text{ m s}^{-1}$; (b) $1.52 \\times 10^{-16}$, $1.22 \\times 10^{-15}$, $4.11 \\times 10^{-15}\\text{ s}$.",
+      "solution": "(a) In Bohr's model, $v_n = \\dfrac{e^2}{2\\varepsilon_0 h n} = \\dfrac{v_1}{n}$ where $v_1 = \\dfrac{c}{137} \\approx 2.19 \\times 10^6\\text{ m s}^{-1}$:\n- $n = 1$: $v_1 = 2.19 \\times 10^6\\text{ m s}^{-1}$\n- $n = 2$: $v_2 = \\dfrac{v_1}{2} = 1.09 \\times 10^6\\text{ m s}^{-1}$\n- $n = 3$: $v_3 = \\dfrac{v_1}{3} = 7.29 \\times 10^5\\text{ m s}^{-1}$\n\n(b) Orbital period $T_n = \\dfrac{2\\pi r_n}{v_n} = n^3 T_1$, where $T_1 = \\dfrac{2\\pi (5.3 \\times 10^{-11})}{2.186 \\times 10^6} \\approx 1.52 \\times 10^{-16}\\text{ s}$:\n- $n = 1$: $T_1 = 1.52 \\times 10^{-16}\\text{ s}$\n- $n = 2$: $T_2 = 8 T_1 = 1.22 \\times 10^{-15}\\text{ s}$\n- $n = 3$: $T_3 = 27 T_1 = 4.11 \\times 10^{-15}\\text{ s}$"
+    },
+    {
+      "id": "tb-12-7",
+      "num": "12.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The radius of the innermost electron orbit of a hydrogen atom is $5.3 \\times 10^{-11}$ m. What are the radii of the n = 2 and n =3 orbits?",
+      "options": [],
+      "answer": "$r_2 = 2.12 \\times 10^{-10}\\text{ m}$; $r_3 = 4.77 \\times 10^{-10}\\text{ m}$.",
+      "answerText": "$r_2 = 2.12 \\times 10^{-10}\\text{ m}$; $r_3 = 4.77 \\times 10^{-10}\\text{ m}$.",
+      "solution": "Since $r_n = n^2 r_1$ with $r_1 = 5.3 \\times 10^{-11}\\text{ m}$:\n- For $n = 2$: $r_2 = 4 \\times 5.3 \\times 10^{-11} = 2.12 \\times 10^{-10}\\text{ m} = 2.12\\text{ \\AA}$.\n- For $n = 3$: $r_3 = 9 \\times 5.3 \\times 10^{-11} = 4.77 \\times 10^{-10}\\text{ m} = 4.77\\text{ \\AA}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjE1IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxNSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJCb2hyIG9yYml0cyByX24gPSBuXjIgYV8wIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkJvaHIgT3JiaXRzIG9mIEh5ZHJvZ2VuIEF0b206IHJfbiA9IG7CsiBhXzAgKGFfMCA9IDAuNTMgw4UpPC90ZXh0PjxjaXJjbGUgY3g9IjE1NSIgY3k9IjEyMiIgcj0iNiIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjE1NSIgeT0iMTI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiPis8L3RleHQ+PGNpcmNsZSBjeD0iMTU1IiBjeT0iMTIyIiByPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxjaXJjbGUgY3g9IjE1NSIgY3k9IjEyMiIgcj0iNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48Y2lyY2xlIGN4PSIxNTUiIGN5PSIxMjIiIHI9IjgyIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjU1IiB5PSI4NCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+biA9IDE6IHJfMSA9IDAuNTMgw4U8L3RleHQ+PHRleHQgeD0iMjU1IiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPm4gPSAyOiByXzIgPSA0YV8wID0gMi4xMiDDhTwvdGV4dD48dGV4dCB4PSIyNTUiIHk9IjE0NCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+biA9IDM6IHJfMyA9IDlhXzAgPSA0Ljc3IMOFPC90ZXh0Pjx0ZXh0IHg9IjI1NSIgeT0iMTc0IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMxZTI5M2IiPnZfbiDiiJ0gMS9uLCBUX24g4oidIG7CszwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "tb-12-8",
+      "num": "12.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A 12.5 eV electron beam is used to bombard gaseous hydrogen at room temperature. What series of wavelengths will be emitted?",
+      "options": [],
+      "answer": "Lyman series ($102.8\\text{ nm}$, $121.8\\text{ nm}$) and Balmer series ($657\\text{ nm}$).",
+      "answerText": "Lyman series ($102.8\\text{ nm}$, $121.8\\text{ nm}$) and Balmer series ($657\\text{ nm}$).",
+      "solution": "Energy of the excited atom is $E = -13.6 + 12.5 = -1.1\\text{ eV}$. Since $E_3 = -1.51\\text{ eV}$ and $E_4 = -0.85\\text{ eV}$, the atoms are excited at most to the $n = 3$ level.\n\nPossible downward transitions:\n- $3 \\to 1$ (Lyman $\\beta$): $\\Delta E = 12.09\\text{ eV} \\implies \\lambda = \\dfrac{hc}{\\Delta E} \\approx 102.8\\text{ nm}$.\n- $2 \\to 1$ (Lyman $\\alpha$): $\\Delta E = 10.20\\text{ eV} \\implies \\lambda \\approx 121.8\\text{ nm}$.\n- $3 \\to 2$ (Balmer $H_\\alpha$): $\\Delta E = 1.89\\text{ eV} \\implies \\lambda \\approx 657\\text{ nm}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjEyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJIeWRyb2dlbiBlbmVyZ3kgbGV2ZWxzIGFuZCB0cmFuc2l0aW9ucyBmb3IgRXhlcmNpc2UgMTIuOCI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1wdXJwbGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjN2UyMmNlIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzOTgiIGhlaWdodD0iMjEwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjx0ZXh0IHg9IjIwMC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5IeWRyb2dlbiBFbmVyZ3kgTGV2ZWxzICZhbXA7IFRyYW5zaXRpb25zIEV4Y2l0ZWQgYnkgMTIuNSBlViBCZWFtPC90ZXh0PjxsaW5lIHgxPSI2MCIgeTE9IjE5MCIgeDI9IjMxMCIgeTI9IjE5MCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjIuNCIvPjx0ZXh0IHg9IjMxOCIgeT0iMTk0IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPm49MSAoLTEzLjYgZVYpPC90ZXh0PjxsaW5lIHgxPSI2MCIgeTE9IjEwOCIgeDI9IjMxMCIgeTI9IjEwOCIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMTgiIHk9IjExMiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5uPTIgKC0zLjQwIGVWKTwvdGV4dD48bGluZSB4MT0iNjAiIHkxPSI3NCIgeDI9IjMxMCIgeTI9Ijc0IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMxOCIgeT0iNzgiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+bj0zICgtMS41MSBlVik8L3RleHQ+PGxpbmUgeDE9IjYwIiB5MT0iNTIiIHgyPSIzMTAiIHkyPSI1MiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PHRleHQgeD0iMzE4IiB5PSI1NiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+bj00ICgtMC44NSBlVik8L3RleHQ+PGxpbmUgeDE9IjExMC4wIiB5MT0iNzQuMCIgeDI9IjExMC4wIiB5Mj0iMTkwLjAiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLWluZGlnbykiLz48dGV4dCB4PSIxMTAiIHk9IjE1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM0MzM4Y2EiIHRyYW5zZm9ybT0icm90YXRlKC05MCA5OCAxNTApIj5MeW1hbiDOsiAoMTAzIG5tKTwvdGV4dD48bGluZSB4MT0iMTc1LjAiIHkxPSIxMDguMCIgeDI9IjE3NS4wIiB5Mj0iMTkwLjAiIHN0cm9rZT0iIzdlMjJjZSIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXB1cnBsZSkiLz48dGV4dCB4PSIxNjMiIHk9IjE1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5LjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM3ZTIyY2UiIHRyYW5zZm9ybT0icm90YXRlKC05MCAxNjMgMTU0KSI+THltYW4gzrEgKDEyMiBubSk8L3RleHQ+PGxpbmUgeDE9IjI0NS4wIiB5MT0iNzQuMCIgeDI9IjI0NS4wIiB5Mj0iMTA4LjAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjgiIG1hcmtlci1lbmQ9InVybCgjYXJyLXJlZCkiLz48dGV4dCB4PSIyNzUiIHk9Ijk1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5IX86xICg2NTYgbm0pPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "tb-12-9",
+      "num": "12.9",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In accordance with the Bohr’s model, find the quantum number that characterises the earth’s revolution around the sun in an orbit of radius $1.5 \\times 10^{11}$ m with orbital speed $3 \\times 10^{4}$ m/s. (Mass of earth 305 = $6.0 \\times 10^{24}$ kg.)",
+      "options": [],
+      "answer": "$n \\approx 2.56 \\times 10^{74}$",
+      "answerText": "$n \\approx 2.56 \\times 10^{74}$",
+      "solution": "By Bohr's quantisation condition, $m v r = \\dfrac{nh}{2\\pi}$:\n$$n = \\dfrac{2\\pi m v r}{h} = \\dfrac{2\\pi \\times 6.0 \\times 10^{24} \\times 3.0 \\times 10^4 \\times 1.5 \\times 10^{11}}{6.626 \\times 10^{-34}} \\approx 2.56 \\times 10^{74}$$"
+    }
+  ]
+}

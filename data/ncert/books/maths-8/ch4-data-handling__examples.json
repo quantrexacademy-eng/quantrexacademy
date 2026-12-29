@@ -1,0 +1,49 @@
+{
+  "bookId": "maths-8",
+  "chapterId": "ch4-data-handling",
+  "chapterTitle": "Data Handling",
+  "section": "examples",
+  "count": 3,
+  "questions": [
+    {
+      "id": "eg-4-1",
+      "num": "4.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Adjoining pie chart (Fig 4.4) gives the expenditure (in percentage) on various items and savings of a family during a month.\n(i) On which item, the expenditure was maximum?\n(ii) Expenditure on which item is equal to the total savings of the family?\n(iii) If the monthly savings of the family is ₹ 3000, what is the monthly expenditure on clothes?",
+      "options": [],
+      "answer": "(i) Food (25%)\n(ii) Education for children (15%)\n(iii) ₹ 4000",
+      "answerText": "(i) Food (25%)\n(ii) Education for children (15%)\n(iii) ₹ 4000",
+      "solution": "From the pie chart (Food $25\\%$, Savings $15\\%$, Education $15\\%$, Clothes $10\\%$, House rent $10\\%$, Transport $5\\%$, Others $20\\%$):\n- **(i)** Maximum expenditure is on **Food** ($25\\%$).\n- **(ii)** Expenditure on **Education for children** ($15\\%$) equals Savings ($15\\%$).\n- **(iii)** Since $15\\%$ represents ₹ $3000$, $1\\% = \\text{₹ } 200$.\nClothes ($10\\%$) and Others ($20\\%$) — for Clothes ($10\\%$): $10 \\times 200 = \\text{₹ } 2000$; for Others ($20\\%$): $20 \\times 200 = \\text{₹ } 4000$.",
+      "figure": "data/ncert/figures/maths-8/fig-4-4.png",
+      "figureCaption": "Fig. 4.4"
+    },
+    {
+      "id": "eg-4-2",
+      "num": "4.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "On a particular day, the sales (in rupees) of different items of a baker’s shop are given below. ordinary bread: 320 fruit bread: 80 cakes and pastries: 160 biscuits: 120 others: 40 Draw a pie chart for this data. Total: 720",
+      "options": [],
+      "answer": "Central angles: Ordinary bread = 160°, Biscuits = 60°, Cakes & pastries = 80°, Fruit bread = 40°, Others = 20°",
+      "answerText": "Central angles: Ordinary bread = 160°, Biscuits = 60°, Cakes & pastries = 80°, Fruit bread = 40°, Others = 20°",
+      "solution": "Total sales $= 320 + 80 + 160 + 120 + 40 = \\text{₹ } 720$.\nCentral angle $= \\frac{\\text{Sales}}{720} \\times 360^\\circ = \\frac{\\text{Sales}}{2}$:\n- **Ordinary bread:** $\\frac{320}{720} \\times 360^\\circ = 160^\\circ$\n- **Fruit bread:** $\\frac{80}{720} \\times 360^\\circ = 40^\\circ$\n- **Cakes & pastries:** $\\frac{160}{720} \\times 360^\\circ = 80^\\circ$\n- **Biscuits:** $\\frac{120}{720} \\times 360^\\circ = 60^\\circ$\n- **Others:** $\\frac{40}{720} \\times 360^\\circ = 20^\\circ$",
+      "solutionFigure": "data/ncert/figures/maths-8/fig-4-5.png",
+      "solutionFigureCaption": "Fig. 4.5"
+    },
+    {
+      "id": "eg-4-3",
+      "num": "4.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A bag has 4 red balls and 2 yellow balls. (The balls are identical in all respects other than colour). A ball is drawn from the bag without looking into the bag. What is probability of getting a red ball? Is it more or less than getting a yellow ball?",
+      "options": [],
+      "answer": "Probability of getting a red ball = 2/3, which is greater than getting a yellow ball (1/3).",
+      "answerText": "Probability of getting a red ball = 2/3, which is greater than getting a yellow ball (1/3).",
+      "solution": "Total balls $= 4 + 2 = 6$.\n$$P(\\text{red}) = \\frac{4}{6} = \\frac{2}{3}$$\n$$P(\\text{yellow}) = \\frac{2}{6} = \\frac{1}{3}$$\nSince $\\frac{2}{3} > \\frac{1}{3}$, getting a red ball is more likely than getting a yellow ball."
+    }
+  ]
+}

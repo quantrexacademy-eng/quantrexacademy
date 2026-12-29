@@ -1,0 +1,1182 @@
+{
+  "bookId": "chemistry-11-p1",
+  "chapterId": "ch6-thermodynamics",
+  "chapterTitle": "Thermodynamics",
+  "section": "exemplar",
+  "count": 62,
+  "questions": [
+    {
+      "id": "ex-6-1",
+      "num": "6.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Thermodynamics is not concerned about______.",
+      "options": [
+        {
+          "key": "a",
+          "text": "energy changes involved in a chemical reaction"
+        },
+        {
+          "key": "b",
+          "text": "the extent to which a chemical reaction proceeds"
+        },
+        {
+          "key": "c",
+          "text": "the rate at which a reaction proceeds"
+        },
+        {
+          "key": "d",
+          "text": "the feasibility of a chemical reaction"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "Thermodynamics predicts energy changes, feasibility ($\\Delta G$), and extent of reaction ($K$), but gives **no information about the rate (speed)** of a reaction (which belongs to chemical kinetics). Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-2",
+      "num": "6.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following statements is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The presence of reacting species in a covered beaker is an example of open system"
+        },
+        {
+          "key": "b",
+          "text": "There is an exchange of energy as well as matter between the system and the surroundings in a closed system"
+        },
+        {
+          "key": "c",
+          "text": "The presence of reactants in a closed vessel made up of copper is an example of a closed system"
+        },
+        {
+          "key": "d",
+          "text": "The presence of reactants in a thermos flask or any other closed insulated vessel is an example of a closed system"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "A closed copper vessel prevents matter exchange but allows heat exchange through its conducting copper walls, making it a **closed system**. (A thermos flask is an isolated system.) Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-3",
+      "num": "6.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The state of a gas can be described by quoting the relationship between___.",
+      "options": [
+        {
+          "key": "a",
+          "text": "pressure, volume, temperature"
+        },
+        {
+          "key": "b",
+          "text": "temperature, amount, pressure"
+        },
+        {
+          "key": "c",
+          "text": "amount, volume, temperature"
+        },
+        {
+          "key": "d",
+          "text": "pressure, volume, temperature, amount"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(iv)",
+      "solution": "The state of a gas is completely specified by four variables: pressure ($p$), volume ($V$), temperature ($T$), and amount ($n$) ($pV = nRT$). Correct option: **(d)**."
+    },
+    {
+      "id": "ex-6-4",
+      "num": "6.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The volume of gas is reduced to half from its original volume. The specific heat will be ______.",
+      "options": [
+        {
+          "key": "a",
+          "text": "reduce to half"
+        },
+        {
+          "key": "b",
+          "text": "be doubled"
+        },
+        {
+          "key": "c",
+          "text": "remain constant"
+        },
+        {
+          "key": "d",
+          "text": "increase four times"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "Specific heat is an **intensive property** (depends on nature of substance, not quantity or volume), so halving the volume leaves it **constant**. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-5",
+      "num": "6.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "During complete combustion of one mole of butane, 2658 kJ of heat is released. The thermochemical reaction for above change is –1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2\\text{C}_4\\text{H}_{10}(g) + 13\\text{O}_2(g) \\rightarrow 8\\text{CO}_2(g) + 10\\text{H}_2\\text{O}(l);\\; \\Delta_c H = -2658.0\\text{ kJ mol}^{-1}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\text{C}_4\\text{H}_{10}(g) + \\frac{13}{2}\\text{O}_2(g) \\rightarrow 4\\text{CO}_2(g) + 5\\text{H}_2\\text{O}(g);\\; \\Delta_c H = -1329.0\\text{ kJ mol}^{-1}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\text{C}_4\\text{H}_{10}(g) + \\frac{13}{2}\\text{O}_2(g) \\rightarrow 4\\text{CO}_2(g) + 5\\text{H}_2\\text{O}(l);\\; \\Delta_c H = -2658.0\\text{ kJ mol}^{-1}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\text{C}_4\\text{H}_{10}(g) + \\frac{13}{2}\\text{O}_2(g) \\rightarrow 4\\text{CO}_2(g) + 5\\text{H}_2\\text{O}(l);\\; \\Delta_c H = +2658.0\\text{ kJ mol}^{-1}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "Complete combustion of $1\\text{ mol}$ of butane produces $4\\text{ mol CO}_2(g)$ and $5\\text{ mol H}_2\\text{O}(l)$ while releasing $2658\\text{ kJ}$ ($\\Delta_c H = -2658.0\\text{ kJ mol}^{-1}$). Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-6",
+      "num": "6.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$\\Delta_f U^\\circ$ of formation of $\\text{CH}_4(g)$ at certain temperature is $-393\\text{ kJ mol}^{-1}$. The value of $\\Delta_f H^\\circ$ is:",
+      "options": [
+        {
+          "key": "a",
+          "text": "zero V"
+        },
+        {
+          "key": "b",
+          "text": "$< \\Delta_f U^\\circ$"
+        },
+        {
+          "key": "c",
+          "text": "$> \\Delta_f U^\\circ$"
+        },
+        {
+          "key": "d",
+          "text": "equal to $\\Delta_f U^\\circ$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(ii)",
+      "solution": "For $\\text{C}(s) + 2\\text{H}_2(g) \\rightarrow \\text{CH}_4(g)$, $\\Delta n_g = 1 - 2 = -1$. Thus $\\Delta_f H^\\circ = \\Delta_f U^\\circ - RT < \\Delta_f U^\\circ$. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-6-7",
+      "num": "6.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In an adiabatic process, no transfer of heat takes place between system and surroundings. Choose the correct option for free expansion of an ideal gas under adiabatic condition from the following.",
+      "options": [
+        {
+          "key": "a",
+          "text": "q = 0, ∆T ≠ 0, w = 0"
+        },
+        {
+          "key": "b",
+          "text": "q ≠ 0, ∆T = 0, w = 0"
+        },
+        {
+          "key": "c",
+          "text": "q = 0, ∆T = 0, w = 0"
+        },
+        {
+          "key": "d",
+          "text": "q = 0, ∆T < 0, w ≠ 0"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "In adiabatic free expansion of an ideal gas into vacuum: $q = 0$ (adiabatic), $w = -p_{\\text{ext}}\\Delta V = 0$ (vacuum), hence $\\Delta U = q + w = 0 \\implies \\Delta T = 0$. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-8",
+      "num": "6.8",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The pressure-volume work for an ideal gas can be calculated by using the Vf expression w = – ∫ pex dV . The work can also be calculated from the pV– plot Vi by using the area under the curve within the specified limits. When an ideal gas is compressed (a) reversibly or (b) irreversibly from volume Vi to Vf . choose the correct option.",
+      "options": [
+        {
+          "key": "a",
+          "text": "w (reversible) = w (irreversible)"
+        },
+        {
+          "key": "b",
+          "text": "w (reversible) < w (irreversible)"
+        },
+        {
+          "key": "c",
+          "text": "w (reversible) > w (irreversible)"
+        },
+        {
+          "key": "d",
+          "text": "$w(\\text{reversible}) = w(\\text{irreversible}) + p_{\\text{ext}}\\Delta V$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(ii)",
+      "solution": "For compression from $V_i$ to $V_f$, the area under the single-step irreversible rectangle ($p_{\\text{final}}\\Delta V$) is **greater** than the area under the smooth reversible isotherm. Hence $w(\\text{reversible}) < w(\\text{irreversible})$. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-6-9",
+      "num": "6.9",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The entropy change can be calculated by using the expression ∆S = . T When water freezes in a glass beaker, choose the correct statement amongst the following :",
+      "options": [
+        {
+          "key": "a",
+          "text": "∆S (system) decreases but ∆S (surroundings) remains the same"
+        },
+        {
+          "key": "b",
+          "text": "∆S (system) increases but ∆S (surroundings) decreases"
+        },
+        {
+          "key": "c",
+          "text": "∆S (system) decreases but ∆S (surroundings) increases"
+        },
+        {
+          "key": "d",
+          "text": "∆S (system) decreases and ∆S (surroundings) also decreases"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "When water freezes into ordered ice, $\\Delta S(\\text{system})$ **decreases**. Heat of fusion is released to the surroundings, so $\\Delta S(\\text{surroundings})$ **increases**. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-10",
+      "num": "6.10",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "On the basis of thermochemical equations (a), (b) and (c), find out which of the algebric relationships given in options (i) to (iv) is correct. –1 (a) C (graphite) + O2 (g) → CO2 (g) ; ∆rH = x kJ mol 1 –1 (b) C (graphite) + O (g) → CO (g) ; ∆rH = y kJ mol 2 2 1 –1 (c) CO (g) + O (g) → CO2 (g) ; ∆rH = z kJ mol 2 2",
+      "options": [
+        {
+          "key": "a",
+          "text": "z=x+y"
+        },
+        {
+          "key": "b",
+          "text": "x=y–z"
+        },
+        {
+          "key": "c",
+          "text": "x=y+z"
+        },
+        {
+          "key": "d",
+          "text": "y = 2z – x"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "Adding equations (b) and (c) gives equation (a): $\\text{C} + \\text{O}_2 \\rightarrow \\text{CO}_2$. By Hess's law, $x = y + z$. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-11",
+      "num": "6.11",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider the reactions given below. On the basis of these reactions find out which of the algebric relations given in options (i) to (iv) is correct? –1 (a) C (g) + 4 H (g) → CH4 (g); ∆rH = x $\\text{kJ mol}^{-1}$ (b) C (graphite,s) + 2H2 (g) → CH4 (g); ∆rH = y kJ mol",
+      "options": [
+        {
+          "key": "a",
+          "text": "x=y"
+        },
+        {
+          "key": "b",
+          "text": "x = 2y"
+        },
+        {
+          "key": "c",
+          "text": "x>y"
+        },
+        {
+          "key": "d",
+          "text": "x<y"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "In (a), $\\text{CH}_4$ forms directly from gaseous atoms ($\\text{C}(g) + 4\\text{H}(g)$), releasing the full bond energy of $4\\text{ C–H}$ bonds (large magnitude). In (b), energy must first be spent to atomise solid graphite and $\\text{H}_2(g)$, so less heat is released in magnitude ($|x| > |y|$). In NCERT Exemplar's sign convention (magnitude of heat released), $x > y$. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-12",
+      "num": "6.12",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The enthalpies of elements in their standard states are taken as zero. The enthalpy of formation of a compound",
+      "options": [
+        {
+          "key": "a",
+          "text": "is always negative"
+        },
+        {
+          "key": "b",
+          "text": "is always positive"
+        },
+        {
+          "key": "c",
+          "text": "may be positive or negative"
+        },
+        {
+          "key": "d",
+          "text": "is never negative"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(iii)",
+      "solution": "Depending on the compound, formation from elements can be exothermic ($\\Delta_f H^\\circ < 0$, e.g., $\\text{CO}_2, \\text{H}_2\\text{O}$) or endothermic ($\\Delta_f H^\\circ > 0$, e.g., $\\text{NO}, \\text{C}_2\\text{H}_2$). Thus it **may be positive or negative**. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-6-13",
+      "num": "6.13",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Enthalpy of sublimation of a substance is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "enthalpy of fusion + enthalpy of vapourisation"
+        },
+        {
+          "key": "b",
+          "text": "enthalpy of fusion"
+        },
+        {
+          "key": "c",
+          "text": "enthalpy of vapourisation"
+        },
+        {
+          "key": "d",
+          "text": "twice the enthalpy of vapourisation"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(i)",
+      "solution": "Sublimation ($\\text{solid} \\rightarrow \\text{gas}$) is equivalent to fusion ($\\text{solid} \\rightarrow \\text{liquid}$) followed by vapourisation ($\\text{liquid} \\rightarrow \\text{gas}$). By Hess's law, $\\Delta_{\\text{sub}}H = \\Delta_{\\text{fus}}H + \\Delta_{\\text{vap}}H$. Correct option: **(a)**."
+    },
+    {
+      "id": "ex-6-14",
+      "num": "6.14",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is not correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "∆G is zero for a reversible reaction"
+        },
+        {
+          "key": "b",
+          "text": "∆G is positive for a spontaneous reaction"
+        },
+        {
+          "key": "c",
+          "text": "∆G is negative for a spontaneous reaction"
+        },
+        {
+          "key": "d",
+          "text": "∆G is positive for a non-spontaneous reaction"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(ii)",
+      "solution": "For a spontaneous process at constant $T$ and $P$, $\\Delta G$ must be **negative** ($\\Delta G < 0$), not positive. Hence statement (b) is not correct. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-6-15",
+      "num": "6.15",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Thermodynamics mainly deals with",
+      "options": [
+        {
+          "key": "a",
+          "text": "interrelation of various forms of energy and their transformation from one form to another"
+        },
+        {
+          "key": "b",
+          "text": "energy changes in the processes which depend only on initial and final states of the microscopic systems containing a few molecules"
+        },
+        {
+          "key": "c",
+          "text": "how and at what rate these energy transformations are carried out"
+        },
+        {
+          "key": "d",
+          "text": "the system in equilibrium state or moving from one equilibrium state to another equilibrium state"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(i), (iv)",
+      "solution": "Thermodynamics deals with energy interconversions and macroscopic systems in (or moving between) equilibrium states (not microscopic few-molecule systems or reaction rates). Correct options: **(a), (d)**."
+    },
+    {
+      "id": "ex-6-16",
+      "num": "6.16",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In an exothermic reaction, heat is evolved, and system loses heat to the surrounding. For such system",
+      "options": [
+        {
+          "key": "a",
+          "text": "qp will be negative"
+        },
+        {
+          "key": "b",
+          "text": "∆rH will be negative"
+        },
+        {
+          "key": "c",
+          "text": "qp will be positive"
+        },
+        {
+          "key": "d",
+          "text": "∆rH will be positive"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(i), (ii)",
+      "solution": "In an exothermic reaction at constant pressure, heat is lost by the system to the surroundings, so both $q_p$ and $\\Delta_r H$ ($= q_p$) are **negative**. Correct options: **(a), (b)**."
+    },
+    {
+      "id": "ex-6-17",
+      "num": "6.17",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The spontaneity means, having the potential to proceed without the assistance of external agency. The processes which occur spontaneously are",
+      "options": [
+        {
+          "key": "a",
+          "text": "flow of heat from colder to warmer body"
+        },
+        {
+          "key": "b",
+          "text": "gas in a container contracting into one corner"
+        },
+        {
+          "key": "c",
+          "text": "gas expanding to fill the available volume"
+        },
+        {
+          "key": "d",
+          "text": "burning carbon in oxygen to give carbon dioxide"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(iii), (iv)",
+      "solution": "Spontaneous natural processes include free expansion of a gas to fill its container and combustion of carbon in oxygen ($\\Delta G < 0$). Heat never flows spontaneously from cold to hot, nor does a gas spontaneously compress into one corner. Correct options: **(c), (d)**."
+    },
+    {
+      "id": "ex-6-18",
+      "num": "6.18",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "For an ideal gas, the work of reversible expansion under isothermal condition Vf can be calculated by using the expression w = – nRT ln Vi A sample containing 1.0 mol of an ideal gas is expanded isothermally and reversibly to ten times of its original volume, in two separate experiments. The expansion is carried out at 300 K and at 600 K respectively. Choose the correct option.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Work done at 600 K is 20 times the work done at 300 K"
+        },
+        {
+          "key": "b",
+          "text": "Work done at 300 K is twice the work done at 600 K"
+        },
+        {
+          "key": "c",
+          "text": "Work done at 600 K is twice the work done at 300 K"
+        },
+        {
+          "key": "d",
+          "text": "∆U = 0 in both cases"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(iii), (iv)",
+      "solution": "Since $w = -nRT\\ln(V_f/V_i)$ is directly proportional to $T$, work at $600\\text{ K}$ is **twice** that at $300\\text{ K}$. For any isothermal process of an ideal gas, $\\Delta U = 0$ in both cases. Correct options: **(c), (d)**."
+    },
+    {
+      "id": "ex-6-19",
+      "num": "6.19",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider the following reaction between zinc and oxygen and choose the correct options out of the options given below : –1 2 Zn (s) + O2 (g) → 2 ZnO (s) ; ∆H = – 693.8 kJ mol",
+      "options": [
+        {
+          "key": "a",
+          "text": "The enthalpy of two moles of ZnO is less than the total enthalpy of two moles of Zn and one mole of oxygen by 693.8 kJ"
+        },
+        {
+          "key": "b",
+          "text": "The enthalpy of two moles of ZnO is more than the total enthalpy of two moles of Zn and one mole of oxygen by 693.8 kJ. –1"
+        },
+        {
+          "key": "c",
+          "text": "$693.8\\text{ kJ mol}^{-1}$ energy is evolved in the reaction."
+        },
+        {
+          "key": "d",
+          "text": "$693.8\\text{ kJ mol}^{-1}$ energy is absorbed in the reaction."
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(i), (iii)",
+      "solution": "Negative $\\Delta H = -693.8\\text{ kJ mol}^{-1}$ means $693.8\\text{ kJ}$ of heat is **evolved**, and total enthalpy of products ($2\\text{ mol ZnO}$) is less than total enthalpy of reactants by $693.8\\text{ kJ}$. Correct options: **(a), (c)**."
+    },
+    {
+      "id": "ex-6-20",
+      "num": "6.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "18.0 g of water completely vapourises at 100°C and 1 bar pressure and the –1 enthalpy change in the process is 40.79 kJ mol . What will be the enthalpy change for vapourising two moles of water under the same conditions? What is the standard enthalphy of vapourisation for water?",
+      "options": [],
+      "answer": "$81.58\\text{ kJ}$; $\\Delta_{\\text{vap}}H^\\circ = 40.79\\text{ kJ mol}^{-1}$",
+      "answerText": "$81.58\\text{ kJ}$; $\\Delta_{\\text{vap}}H^\\circ = 40.79\\text{ kJ mol}^{-1}$",
+      "solution": "Since $18.0\\text{ g}$ of $\\text{H}_2\\text{O} = 1\\text{ mol}$, enthalpy is an extensive property, so vapourising $2\\text{ mol}$ requires $2 \\times 40.79 = 81.58\\text{ kJ}$. The standard enthalpy of vapourisation of water is $\\Delta_{\\text{vap}}H^\\circ = 40.79\\text{ kJ mol}^{-1}$."
+    },
+    {
+      "id": "ex-6-21",
+      "num": "6.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "One mole of acetone requires less heat to vapourise than 1 mol of water. Which of the two liquids has higher enthalpy of vapourisation? V",
+      "options": [],
+      "answer": "Water ($\\text{H}_2\\text{O}$)",
+      "answerText": "Water ($\\text{H}_2\\text{O}$)",
+      "solution": "**Water** has the higher enthalpy of vapourisation because it requires more heat per mole to overcome its strong intermolecular hydrogen bonds compared to weaker dipole-dipole forces in acetone."
+    },
+    {
+      "id": "ex-6-22",
+      "num": "6.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Standard molar enthalpy of formation, ∆f H is just a special case of enthalpy V V V of reaction, ∆r H . Is the ∆r H for the following reaction same as ∆f H ? Give reason for your answer. V –1 CaO(s) + CO2(g) → CaCO3(s); ∆f H = –178.3 kJ mol V –1",
+      "options": [],
+      "answer": "No, because $\\text{CaCO}_3$ is formed from compounds ($\\text{CaO}$ and $\\text{CO}_2$), not from its constituent elements.",
+      "answerText": "No, because $\\text{CaCO}_3$ is formed from compounds ($\\text{CaO}$ and $\\text{CO}_2$), not from its constituent elements.",
+      "solution": "**No.** Standard enthalpy of formation ($\\Delta_f H^\\circ$) is defined specifically for the formation of $1\\text{ mol}$ of a compound from its **constituent elements** in their standard states ($\\text{Ca}(s) + \\text{C(graphite)} + \\frac{3}{2}\\text{O}_2(g) \\rightarrow \\text{CaCO}_3(s)$). Here reactants are compounds ($\\text{CaO}, \\text{CO}_2$), so it is $\\Delta_r H^\\circ$, not $\\Delta_f H^\\circ$."
+    },
+    {
+      "id": "ex-6-23",
+      "num": "6.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The value of ∆f H for NH3 is – 91.8 kJ mol . Calculate enthalpy change for the following reaction : 2NH3(g) → N2(g) + 3H2(g)",
+      "options": [],
+      "answer": "$+183.6\\text{ kJ mol}^{-1}$",
+      "answerText": "$+183.6\\text{ kJ mol}^{-1}$",
+      "solution": "For $\\frac{1}{2}\\text{N}_2 + \\frac{3}{2}\\text{H}_2 \\rightarrow \\text{NH}_3$, $\\Delta_f H^\\circ = -91.8\\text{ kJ mol}^{-1}$. Reversing and multiplying by $2$ gives:\n$$\\Delta_r H^\\circ = -2 \\times (-91.8) = +183.6\\text{ kJ mol}^{-1}.$$"
+    },
+    {
+      "id": "ex-6-24",
+      "num": "6.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Enthalpy is an extensive property. In general, if enthalpy of an overall reaction A→B along one route is ∆r H and ∆r H1, ∆rH2, ∆r H3 ..... represent enthalpies of intermediate reactions leading to product B. What will be the relation between ∆r H for overall reaction and ∆r H1 , ∆r H2 ..... etc. for intermediate reactions.",
+      "options": [],
+      "answer": "$\\Delta_r H = \\Delta_r H_1 + \\Delta_r H_2 + \\Delta_r H_3 + \\dots$ (Hess's Law)",
+      "answerText": "$\\Delta_r H = \\Delta_r H_1 + \\Delta_r H_2 + \\Delta_r H_3 + \\dots$ (Hess's Law)",
+      "solution": "By **Hess's law of constant heat summation**, the overall enthalpy change equals the sum of the enthalpy changes of the intermediate steps:\n$$\\Delta_r H = \\Delta_r H_1 + \\Delta_r H_2 + \\Delta_r H_3 + \\dots$$"
+    },
+    {
+      "id": "ex-6-25",
+      "num": "6.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The enthalpy of atomisation for the reaction CH4(g)→ C(g) + 4H (g) is 1665 $\\text{kJ mol}^{-1}$. What is the bond energy of C–H bond? V",
+      "options": [],
+      "answer": "$416.25\\text{ kJ mol}^{-1}$",
+      "answerText": "$416.25\\text{ kJ mol}^{-1}$",
+      "solution": "Breaking $4$ $\\text{C–H}$ bonds in $1\\text{ mol}$ of $\\text{CH}_4(g)$ requires $1665\\text{ kJ}$.\n\nAverage $\\text{C–H}$ bond enthalpy $= \\dfrac{1665}{4} = 416.25\\text{ kJ mol}^{-1}$."
+    },
+    {
+      "id": "ex-6-26",
+      "num": "6.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Use the following data to calculate ∆lattice H for NaBr. V –1 ∆sub H for sodium metal = 108.4 $\\text{kJ mol}^{-1}$ Ionization enthalpy of sodium = 496 $\\text{kJ mol}^{-1}$ Electron gain enthalpy of bromine = – 325 kJ mol Bond dissociation enthalpy of bromine = 192 $\\text{kJ mol}^{-1}$ V –1 ∆f H for NaBr (s) = – 360.1 kJ mol",
+      "options": [],
+      "answer": "$+735.5\\text{ kJ mol}^{-1}$",
+      "answerText": "$+735.5\\text{ kJ mol}^{-1}$",
+      "solution": "By the Born–Haber cycle for $\\text{Na}(s) + \\frac{1}{2}\\text{Br}_2(g) \\rightarrow \\text{NaBr}(s)$:\n$$\\Delta_f H^\\circ = \\Delta_{\\text{sub}}H^\\circ + \\Delta_i H^\\circ + \\dfrac{1}{2}\\Delta_{\\text{bond}}H^\\circ + \\Delta_{eg}H^\\circ - \\Delta_{\\text{lattice}}H^\\circ$$\n$$-360.1 = 108.4 + 496 + 96 + (-325) - \\Delta_{\\text{lattice}}H^\\circ = 375.4 - \\Delta_{\\text{lattice}}H^\\circ$$\n$$\\implies \\Delta_{\\text{lattice}}H^\\circ = 375.4 + 360.1 = +735.5\\text{ kJ mol}^{-1}.$$",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMjA2IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjIwNiI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjUxOCIgaGVpZ2h0PSIyMDQiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjI2MC4wIiB5PSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+Qm9ybuKAk0hhYmVyIEN5Y2xlIGZvciBOYUJyKHMpIChRIDYuMjYpPC90ZXh0PgogIAogIDxkZWZzPgogICAgPG1hcmtlciBpZD0iYmhHIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTSAwIDEgTCAxMCA1IEwgMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImJoUiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0gMCAxIEwgMTAgNSBMIDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjQyIiB5PSIxNTYiIHdpZHRoPSIxNTUiIGhlaWdodD0iMzQiIHJ4PSI3IiBmaWxsPSIjZWZmNmZmIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgPHRleHQgeD0iMTE5IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5OYShzKSArIMK9IEJy4oKCKGcpPC90ZXh0PgogIDxyZWN0IHg9IjMzNSIgeT0iMTU2IiB3aWR0aD0iMTM1IiBoZWlnaHQ9IjM0IiByeD0iNyIgZmlsbD0iI2RjZmNlNyIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogIDx0ZXh0IHg9IjQwMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxNDUzMmQiPk5hQnIocyk8L3RleHQ+CiAgPHJlY3QgeD0iNDIiIHk9IjQ2IiB3aWR0aD0iMTU1IiBoZWlnaHQ9IjM0IiByeD0iNyIgZmlsbD0iI2ZlZjNjNyIgc3Ryb2tlPSIjZDk3NzA2IiBzdHJva2Utd2lkdGg9IjEuNiIvPgogIDx0ZXh0IHg9IjExOSIgeT0iNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjOTI0MDBlIj5OYeKBuihnKSArIEJyKGcpICsgZeKBuzwvdGV4dD4KICA8cmVjdCB4PSIzMjUiIHk9IjQ2IiB3aWR0aD0iMTU1IiBoZWlnaHQ9IjM0IiByeD0iNyIgZmlsbD0iI2YzZThmZiIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogIDx0ZXh0IHg9IjQwMiIgeT0iNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNmQyOGQ5Ij5OYeKBuihnKSArIEJy4oG7KGcpPC90ZXh0PgoKICA8bGluZSB4MT0iMTE5IiB5MT0iMTU2IiB4Mj0iMTE5IiB5Mj0iODQiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2JoRykiLz4KICA8dGV4dCB4PSIxMjgiIHk9IjEwOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj4rMTA4LjQgKHN1Yik8L3RleHQ+CiAgPHRleHQgeD0iMTI4IiB5PSIxMjIiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE1ODAzZCI+KzQ5NiAoSUUpPC90ZXh0PgogIDx0ZXh0IHg9IjEyOCIgeT0iMTM2IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxNTgwM2QiPis5NiAowr0gQkRFKTwvdGV4dD4KCiAgPGxpbmUgeDE9IjE5NyIgeTE9IjYzIiB4Mj0iMzIxIiB5Mj0iNjMiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2JoRykiLz4KICA8dGV4dCB4PSIyNTkiIHk9IjU2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE1ODAzZCI+zpRfZWcgSCA9IOKIkjMyNSBrSjwvdGV4dD4KCiAgPGxpbmUgeDE9IjE5NyIgeTE9IjE3MyIgeDI9IjMzMSIgeTI9IjE3MyIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYmhHKSIvPgogIDx0ZXh0IHg9IjI2NCIgeT0iMTY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+zpRfZiBIwrAgPSDiiJIzNjAuMSBrSjwvdGV4dD4KCiAgPGxpbmUgeDE9IjQwMiIgeTE9IjE1NiIgeDI9IjQwMiIgeTI9Ijg0IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI2JoUikiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjEyMiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij7OlF9sYXQgSMKwPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMTM3IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+PSArNzM1LjUga0o8L3RleHQ+Cgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-6-27",
+      "num": "6.27",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given that ∆H = 0 for mixing of two gases. Explain whether the diffusion of these gases into each other in a closed container is a spontaneous process or not?",
+      "options": [],
+      "answer": "Yes, spontaneous because $\\Delta S > 0$ makes $\\Delta G = -T\\Delta S < 0$.",
+      "answerText": "Yes, spontaneous because $\\Delta S > 0$ makes $\\Delta G = -T\\Delta S < 0$.",
+      "solution": "**Yes, diffusion of two gases is spontaneous.** Mixing increases randomness ($\\Delta S > 0$). Since $\\Delta H = 0$, we have $\\Delta G = \\Delta H - T\\Delta S = -T\\Delta S < 0$ at all temperatures."
+    },
+    {
+      "id": "ex-6-28",
+      "num": "6.28",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Heat has randomising influence on a system and temperature is the measure of average chaotic motion of particles in the system. Write the mathematical relation which relates these three parameters.",
+      "options": [],
+      "answer": "$\\Delta S = \\dfrac{q_{\\text{rev}}}{T}$",
+      "answerText": "$\\Delta S = \\dfrac{q_{\\text{rev}}}{T}$",
+      "solution": "The mathematical relation linking entropy change ($\\Delta S$), reversible heat absorbed ($q_{\\text{rev}}$), and absolute temperature ($T$) is:\n$$\\Delta S = \\dfrac{q_{\\text{rev}}}{T}.$$"
+    },
+    {
+      "id": "ex-6-29",
+      "num": "6.29",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Increase in enthalpy of the surroundings is equal to decrease in enthalpy of the system. Will the temperature of system and surroundings be the same when they are in thermal equilibrium?",
+      "options": [],
+      "answer": "Yes, the temperature of system and surroundings is the same at thermal equilibrium.",
+      "answerText": "Yes, the temperature of system and surroundings is the same at thermal equilibrium.",
+      "solution": "**Yes.** By definition, thermal equilibrium means there is no net flow of heat between the system and its surroundings, which occurs when both are at the **same temperature**."
+    },
+    {
+      "id": "ex-6-30",
+      "num": "6.30",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "At 298 K. Kp for the reaction N2O4 (g) 2NO2 (g) is 0.98. Predict whether the reaction is spontaneous or not.",
+      "options": [],
+      "answer": "Non-spontaneous under standard conditions ($\\Delta_r G^\\circ > 0$).",
+      "answerText": "Non-spontaneous under standard conditions ($\\Delta_r G^\\circ > 0$).",
+      "solution": "Using $\\Delta_r G^\\circ = -RT\\ln K_p$: since $K_p = 0.98 < 1$, $\\ln(0.98) < 0$, which makes $\\Delta_r G^\\circ > 0$ ($+50\\text{ J mol}^{-1}$). Hence the forward reaction is **non-spontaneous** under standard conditions."
+    },
+    {
+      "id": "ex-6-31",
+      "num": "6.31",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A sample of 1.0 mol of a monoatomic ideal gas is taken through a cyclic process of expansion and compression as shown in Fig. 6.1. What will be the value of ∆H for the cycle as a whole? Fig. : 6.1",
+      "options": [],
+      "answer": "$\\Delta H = 0$",
+      "answerText": "$\\Delta H = 0$",
+      "solution": "Enthalpy ($H$) is a **state function** depending only on initial and final states. In a cyclic process, the system returns to its exact initial state, so $\\Delta H = 0$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMjEyIiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjIxMiI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjUxOCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjI2MC4wIiB5PSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RmlnLiA2LjE6IEN5Y2xpYyBFeHBhbnNpb27igJNDb21wcmVzc2lvbiBQcm9jZXNzIChRIDYuMzEpPC90ZXh0PgogIAogIDxsaW5lIHgxPSI3MCIgeTE9IjE3NSIgeDI9IjQ1NSIgeTI9IjE3NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNiIvPgogIDxsaW5lIHgxPSI3MCIgeTE9IjQ1IiB4Mj0iNzAiIHkyPSIxNzUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICA8dGV4dCB4PSIyNjIiIHk9IjE5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPlZvbHVtZSAoVik8L3RleHQ+CiAgPHRleHQgeD0iMjYiIHk9IjExMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDI2IDExMCkiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5QcmVzc3VyZSAocCk8L3RleHQ+CiAgPHBhdGggZD0iTSAxNTUgNzggUSAyNjAgNTgsIDM3MCAxMzIgUSAyNTAgMTU2LCAxNTUgNzggWiIgZmlsbD0iI2RjZmNlNyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPGNpcmNsZSBjeD0iMTU1IiBjeT0iNzgiIHI9IjQuNSIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjE0MiIgeT0iNzIiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+QTwvdGV4dD4KICA8Y2lyY2xlIGN4PSIzNzAiIGN5PSIxMzIiIHI9IjQuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjM4MCIgeT0iMTM2IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkI8L3RleHQ+CiAgPHRleHQgeD0iMjYyIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTQ1MzJkIj5DeWNsaWMgUHJvY2VzczogzpRIID0gMCwgzpRVID0gMDwvdGV4dD4KCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMjEyIiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjIxMiI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjUxOCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjI2MC4wIiB5PSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+RmlnLiA2LjE6IEN5Y2xpYyBFeHBhbnNpb27igJNDb21wcmVzc2lvbiBQcm9jZXNzIChRIDYuMzEpPC90ZXh0PgogIAogIDxsaW5lIHgxPSI3MCIgeTE9IjE3NSIgeDI9IjQ1NSIgeTI9IjE3NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNiIvPgogIDxsaW5lIHgxPSI3MCIgeTE9IjQ1IiB4Mj0iNzAiIHkyPSIxNzUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICA8dGV4dCB4PSIyNjIiIHk9IjE5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPlZvbHVtZSAoVik8L3RleHQ+CiAgPHRleHQgeD0iMjYiIHk9IjExMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDI2IDExMCkiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIj5QcmVzc3VyZSAocCk8L3RleHQ+CiAgPHBhdGggZD0iTSAxNTUgNzggUSAyNjAgNTgsIDM3MCAxMzIgUSAyNTAgMTU2LCAxNTUgNzggWiIgZmlsbD0iI2RjZmNlNyIgZmlsbC1vcGFjaXR5PSIwLjU1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPGNpcmNsZSBjeD0iMTU1IiBjeT0iNzgiIHI9IjQuNSIgZmlsbD0iIzFkNGVkOCIvPjx0ZXh0IHg9IjE0MiIgeT0iNzIiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+QTwvdGV4dD4KICA8Y2lyY2xlIGN4PSIzNzAiIGN5PSIxMzIiIHI9IjQuNSIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjM4MCIgeT0iMTM2IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkI8L3RleHQ+CiAgPHRleHQgeD0iMjYyIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTQ1MzJkIj5DeWNsaWMgUHJvY2VzczogzpRIID0gMCwgzpRVID0gMDwvdGV4dD4KCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-6-32",
+      "num": "6.32",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The standard molar entropy of H2O (l ) is 70 J $\\text{K}^{-1} \\text{mol}^{-1}$. Will the standard molar entropy of H2O(s) be more, or less than 70 J $\\text{K}^{-1} \\text{mol}^{-1}$?",
+      "options": [],
+      "answer": "Less than $70\\text{ J K}^{-1}\\text{ mol}^{-1}$",
+      "answerText": "Less than $70\\text{ J K}^{-1}\\text{ mol}^{-1}$",
+      "solution": "Solid ice ($\\text{H}_2\\text{O}(s)$) has a highly ordered crystalline lattice with much lower molecular randomness than liquid water ($\\text{H}_2\\text{O}(l)$). Therefore, its standard molar entropy is less than $70\\text{ J K}^{-1}\\text{ mol}^{-1}$."
+    },
+    {
+      "id": "ex-6-33",
+      "num": "6.33",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Identify the state functions and path functions out of the following : enthalpy, entropy, heat, temperature, work, free energy.",
+      "options": [],
+      "answer": "State functions: enthalpy, entropy, temperature, free energy. Path functions: heat, work.",
+      "answerText": "State functions: enthalpy, entropy, temperature, free energy. Path functions: heat, work.",
+      "solution": "- **State functions:** Enthalpy ($H$), entropy ($S$), temperature ($T$), and free energy ($G$).\n- **Path functions:** Heat ($q$) and work ($w$)."
+    },
+    {
+      "id": "ex-6-34",
+      "num": "6.34",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The molar enthalpy of vapourisation of acetone is less than that of water. Why?",
+      "options": [],
+      "answer": "Water has strong intermolecular hydrogen bonding, whereas acetone has weaker dipole-dipole attractions.",
+      "answerText": "Water has strong intermolecular hydrogen bonding, whereas acetone has weaker dipole-dipole attractions.",
+      "solution": "Water molecules are held together by extensive, strong **intermolecular hydrogen bonds**, requiring more energy to separate them into vapour than acetone molecules, which interact mainly through weaker dipole-dipole forces."
+    },
+    {
+      "id": "ex-6-35",
+      "num": "6.35",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Which quantity out of ∆rG and ∆rGV will be zero at equilibrium?",
+      "options": [],
+      "answer": "$\\Delta_r G = 0$ at equilibrium (not $\\Delta_r G^\\circ$, except when $K = 1$).",
+      "answerText": "$\\Delta_r G = 0$ at equilibrium (not $\\Delta_r G^\\circ$, except when $K = 1$).",
+      "solution": "At equilibrium, the reaction Gibbs energy $\\Delta_r G = 0$. The standard value $\\Delta_r G^\\circ = -RT\\ln K$ is non-zero whenever $K \\ne 1$."
+    },
+    {
+      "id": "ex-6-36",
+      "num": "6.36",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Predict the change in internal energy for an isolated system at constant volume.",
+      "options": [],
+      "answer": "$\\Delta U = 0$",
+      "answerText": "$\\Delta U = 0$",
+      "solution": "For an isolated system, no heat is exchanged ($q = 0$), and at constant volume no $pV$-work is done ($w = 0$). By the first law, $\\Delta U = q + w = 0$."
+    },
+    {
+      "id": "ex-6-37",
+      "num": "6.37",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Although heat is a path function but heat absorbed by the system under certain specific conditions is independent of path. What are those conditions? Explain.",
+      "options": [],
+      "answer": "At constant volume ($q_V = \\Delta U$) and at constant pressure ($q_p = \\Delta H$).",
+      "answerText": "At constant volume ($q_V = \\Delta U$) and at constant pressure ($q_p = \\Delta H$).",
+      "solution": "- **At constant volume:** $w = 0 \\implies q_V = \\Delta U$. Since $U$ is a state function, $q_V$ is independent of path.\n- **At constant pressure:** $q_p = \\Delta U + p\\Delta V = \\Delta H$. Since $H$ is a state function, $q_p$ is independent of path."
+    },
+    {
+      "id": "ex-6-38",
+      "num": "6.38",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Expansion of a gas in vacuum is called free expansion. Calculate the work done and the change in internal energy when 1 litre of ideal gas expands isothermally into vacuum until its total volume is 5 litre?",
+      "options": [],
+      "answer": "$w = 0$ and $\\Delta U = 0$",
+      "answerText": "$w = 0$ and $\\Delta U = 0$",
+      "solution": "In vacuum, $p_{\\text{ext}} = 0$, so work done $w = -p_{\\text{ext}}\\Delta V = 0$. For an isothermal process of an ideal gas ($\\Delta T = 0$), internal energy depends only on temperature, so $\\Delta U = 0$."
+    },
+    {
+      "id": "ex-6-39",
+      "num": "6.39",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Heat capacity (Cp ) is an extensive property but specific heat (c) is an intensive property. What will be the relation between Cp and c for 1 mol of water?",
+      "options": [],
+      "answer": "$C_p = 18\\, c$",
+      "answerText": "$C_p = 18\\, c$",
+      "solution": "Heat capacity $C_p = m \\times c$. For $1\\text{ mol}$ of water, $m = 18\\text{ g}$, so $C_p = 18\\, c$."
+    },
+    {
+      "id": "ex-6-40",
+      "num": "6.40",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The difference between CP and CV can be derived using the empirical relation H = U + pV. Calculate the difference between CP and CV for 10 moles of an ideal gas.",
+      "options": [],
+      "answer": "$83.14\\text{ J K}^{-1}$",
+      "answerText": "$83.14\\text{ J K}^{-1}$",
+      "solution": "For $n$ moles of an ideal gas, $C_P - C_V = nR$. For $n = 10\\text{ mol}$:\n$$C_P - C_V = 10 \\times 8.314 = 83.14\\text{ J K}^{-1}.$$"
+    },
+    {
+      "id": "ex-6-41",
+      "num": "6.41",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the combustion of 1g of graphite produces 20.7 kJ of heat, what will be molar enthalpy change? Give the significance of sign also.",
+      "options": [],
+      "answer": "$-248.4\\text{ kJ mol}^{-1}$; negative sign indicates an exothermic reaction.",
+      "answerText": "$-248.4\\text{ kJ mol}^{-1}$; negative sign indicates an exothermic reaction.",
+      "solution": "Molar mass of graphite ($\\text{C}$) $= 12\\text{ g mol}^{-1}$. Heat produced by $1\\text{ mol}$ $= 12 \\times 20.7 = 248.4\\text{ kJ}$.\n\nHence molar enthalpy change $\\Delta_c H = -248.4\\text{ kJ mol}^{-1}$. The **negative sign** signifies that heat is evolved (**exothermic** reaction)."
+    },
+    {
+      "id": "ex-6-42",
+      "num": "6.42",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The net enthalpy change of a reaction is the amount of energy required to break all the bonds in reactant molecules minus amount of energy required to form all the bonds in the product molecules. What will be the enthalpy change for the following reaction. H2(g) + Br2(g) → 2HBr(g) –1 –1 Given that Bond energy of H2, Br2 and HBr is 435 kJ mol , 192 kJ mol and –1 368 kJ mol respectively. –1",
+      "options": [],
+      "answer": "$-109\\text{ kJ mol}^{-1}$",
+      "answerText": "$-109\\text{ kJ mol}^{-1}$",
+      "solution": "Using $\\Delta_r H = \\sum \\text{BE}(\\text{reactants}) - \\sum \\text{BE}(\\text{products})$:\n$$\\Delta_r H = [\\text{BE}(\\text{H–H}) + \\text{BE}(\\text{Br–Br})] - 2\\,\\text{BE}(\\text{H–Br}) = (435 + 192) - 2(368) = 627 - 736 = -109\\text{ kJ mol}^{-1}.$$"
+    },
+    {
+      "id": "ex-6-43",
+      "num": "6.43",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The enthalpy of vapourisation of CCl4 is 30.5 kJ mol . Calculate the heat required for the vapourisation of 284 g of CCl4 at constant pressure. (Molar –1 mass of CCl4 = 154 g mol ).",
+      "options": [],
+      "answer": "$56.25\\text{ kJ}$",
+      "answerText": "$56.25\\text{ kJ}$",
+      "solution": "Moles of $\\text{CCl}_4 = \\dfrac{284}{154} = 1.844\\text{ mol}$.\n\nHeat required $= 1.844 \\times 30.5 = 56.25\\text{ kJ}$."
+    },
+    {
+      "id": "ex-6-44",
+      "num": "6.44",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The enthalpy of reaction for the reaction : –1 2H2(g) + O2(g) → 2H2O(l) is ∆rHV = – 572 kJ mol . What will be standard enthalpy of formation of H2O (l ) ?",
+      "options": [],
+      "answer": "$-286\\text{ kJ mol}^{-1}$",
+      "answerText": "$-286\\text{ kJ mol}^{-1}$",
+      "solution": "Since the equation forms $2\\text{ mol}$ of $\\text{H}_2\\text{O}(l)$ from its elements in standard states:\n$$\\Delta_f H^\\circ(\\text{H}_2\\text{O}, l) = \\dfrac{-572}{2} = -286\\text{ kJ mol}^{-1}.$$"
+    },
+    {
+      "id": "ex-6-45",
+      "num": "6.45",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What will be the work done on an ideal gas enclosed in a cylinder, when it is compressed by a constant external pressure, pext in a single step as shown in Fig. 6.2. Explain graphically.",
+      "options": [],
+      "answer": "$w = -p_{\\text{ext}}(V_f - V_i) = p_{\\text{ext}}(V_i - V_f)$ (area of rectangle on $p\\text{–}V$ plot).",
+      "answerText": "$w = -p_{\\text{ext}}(V_f - V_i) = p_{\\text{ext}}(V_i - V_f)$ (area of rectangle on $p\\text{–}V$ plot).",
+      "solution": "For single-step irreversible compression against constant external pressure $p_{\\text{ext}}$ from $V_i$ to $V_f$:\n$$w = -p_{\\text{ext}}(V_f - V_i) = +p_{\\text{ext}}(V_i - V_f) > 0.$$\n\nGraphically, this equals the **area of the rectangle** of height $p_{\\text{ext}}$ and width $(V_i - V_f)$ on the $p\\text{–}V$ diagram.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMjI0IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjIyNCI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjUxOCIgaGVpZ2h0PSIyMjIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjI2MC4wIiB5PSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+cOKAk1YgV29yazogSXJyZXZlcnNpYmxlIFNpbmdsZS1TdGVwIHZzIFJldmVyc2libGUgSXNvdGhlcm1hbDwvdGV4dD4KICAKICA8IS0tIExlZnQ6IElycmV2ZXJzaWJsZSBjb21wcmVzc2lvbiAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCwzOCkiPgogICAgPGxpbmUgeDE9IjM1IiB5MT0iMTQ1IiB4Mj0iMjI1IiB5Mj0iMTQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8bGluZSB4MT0iMzUiIHkxPSIxOCIgeDI9IjM1IiB5Mj0iMTQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cmVjdCB4PSI4NSIgeT0iNDgiIHdpZHRoPSIxMTAiIGhlaWdodD0iOTciIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE0MCIgeT0iMTAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiOTFjMWMiPkFyZWEgPSBwX2V4dCDOlFY8L3RleHQ+CiAgICA8dGV4dCB4PSI4NSIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPlZfZjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5NSIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPlZfaTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEzMCIgeT0iMTc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlNpbmdsZS1zdGVwIElycmV2ZXJzaWJsZTwvdGV4dD4KICA8L2c+CiAgPCEtLSBSaWdodDogUmV2ZXJzaWJsZSBleHBhbnNpb24vY29tcHJlc3Npb24gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjY4LDM4KSI+CiAgICA8bGluZSB4MT0iMzUiIHkxPSIxNDUiIHgyPSIyMjUiIHkyPSIxNDUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxsaW5lIHgxPSIzNSIgeTE9IjE4IiB4Mj0iMzUiIHkyPSIxNDUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0gODUgNDggUSAxMzAgOTgsIDE5NSAxMTggTCAxOTUgMTQ1IEwgODUgMTQ1IFoiIGZpbGw9IiNkY2ZjZTciIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE0MCIgeT0iMTI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE0NTMyZCI+QXJlYSA9IOKIqyBwIGRWPC90ZXh0PgogICAgPHRleHQgeD0iODUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj5WXzE8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj5WXzI8L3RleHQ+CiAgICA8dGV4dCB4PSIxMzAiIHk9IjE3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5JbmZpbml0ZS1zdGVwIFJldmVyc2libGU8L3RleHQ+CiAgPC9nPgoKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMjI0IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjIyNCI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjUxOCIgaGVpZ2h0PSIyMjIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjI2MC4wIiB5PSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+cOKAk1YgV29yazogSXJyZXZlcnNpYmxlIFNpbmdsZS1TdGVwIHZzIFJldmVyc2libGUgSXNvdGhlcm1hbDwvdGV4dD4KICAKICA8IS0tIExlZnQ6IElycmV2ZXJzaWJsZSBjb21wcmVzc2lvbiAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCwzOCkiPgogICAgPGxpbmUgeDE9IjM1IiB5MT0iMTQ1IiB4Mj0iMjI1IiB5Mj0iMTQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8bGluZSB4MT0iMzUiIHkxPSIxOCIgeDI9IjM1IiB5Mj0iMTQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cmVjdCB4PSI4NSIgeT0iNDgiIHdpZHRoPSIxMTAiIGhlaWdodD0iOTciIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE0MCIgeT0iMTAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiOTFjMWMiPkFyZWEgPSBwX2V4dCDOlFY8L3RleHQ+CiAgICA8dGV4dCB4PSI4NSIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPlZfZjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5NSIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPlZfaTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEzMCIgeT0iMTc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlNpbmdsZS1zdGVwIElycmV2ZXJzaWJsZTwvdGV4dD4KICA8L2c+CiAgPCEtLSBSaWdodDogUmV2ZXJzaWJsZSBleHBhbnNpb24vY29tcHJlc3Npb24gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjY4LDM4KSI+CiAgICA8bGluZSB4MT0iMzUiIHkxPSIxNDUiIHgyPSIyMjUiIHkyPSIxNDUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxsaW5lIHgxPSIzNSIgeTE9IjE4IiB4Mj0iMzUiIHkyPSIxNDUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0gODUgNDggUSAxMzAgOTgsIDE5NSAxMTggTCAxOTUgMTQ1IEwgODUgMTQ1IFoiIGZpbGw9IiNkY2ZjZTciIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE0MCIgeT0iMTI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE0NTMyZCI+QXJlYSA9IOKIqyBwIGRWPC90ZXh0PgogICAgPHRleHQgeD0iODUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj5WXzE8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj5WXzI8L3RleHQ+CiAgICA8dGV4dCB4PSIxMzAiIHk9IjE3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5JbmZpbml0ZS1zdGVwIFJldmVyc2libGU8L3RleHQ+CiAgPC9nPgoKPC9zdmc+"
+    },
+    {
+      "id": "ex-6-46",
+      "num": "6.46",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "How will you calculate work done on an ideal gas in a compression, when change in pressure is carried out in infinite steps? Fig. : 6.2",
+      "options": [],
+      "answer": "$w_{\\text{rev}} = -\\int_{V_i}^{V_f} p_{\\text{in}}\\,dV = -2.303\\, nRT \\log\\dfrac{V_f}{V_i}$",
+      "answerText": "$w_{\\text{rev}} = -\\int_{V_i}^{V_f} p_{\\text{in}}\\,dV = -2.303\\, nRT \\log\\dfrac{V_f}{V_i}$",
+      "solution": "When compression is carried out reversibly in infinite infinitesimal steps ($p_{\\text{ext}} = p_{\\text{in}} + dp$), work is calculated by integrating $p\\,dV$:\n$$w_{\\text{rev}} = -\\int_{V_i}^{V_f} p_{\\text{in}}\\,dV = -nRT\\ln\\dfrac{V_f}{V_i} = -2.303\\,nRT\\log\\dfrac{V_f}{V_i}.$$\n\nGraphically, it equals the smooth area under the $p\\text{–}V$ isotherm between $V_i$ and $V_f$."
+    },
+    {
+      "id": "ex-6-47",
+      "num": "6.47",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Represent the potential energy/enthalpy change in the following processes graphically. (a) Throwing a stone from the ground to roof. 1 1 H (g) + Cl2(g) ⇌ HCl(g) V (b) ∆rH = –92.32 $\\text{kJ mol}^{-1}$ 2 2 2 In which of the processes potential energy/enthalpy change is contributing factor to the spontaneity?",
+      "options": [],
+      "answer": "(a) Potential energy increases (non-spontaneous); (b) Enthalpy decreases ($\\Delta_r H^\\circ = -92.32\\text{ kJ mol}^{-1}$, contributing to spontaneity).",
+      "answerText": "(a) Potential energy increases (non-spontaneous); (b) Enthalpy decreases ($\\Delta_r H^\\circ = -92.32\\text{ kJ mol}^{-1}$, contributing to spontaneity).",
+      "solution": "- (a) Throwing a stone from ground to roof increases potential energy ($\\Delta\\text{PE} > 0$); energy does **not** favour spontaneity.\n- (b) For $\\frac{1}{2}\\text{H}_2(g) + \\frac{1}{2}\\text{Cl}_2(g) \\rightarrow \\text{HCl}(g)$, products lie $92.32\\text{ kJ mol}^{-1}$ below reactants ($\\Delta_r H^\\circ = -92.32\\text{ kJ mol}^{-1} < 0$). Decrease in enthalpy is a **contributing factor to spontaneity** in process **(b)**."
+    },
+    {
+      "id": "ex-6-48",
+      "num": "6.48",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Enthalpy diagram for a particular reaction is given in Fig. 6.3. Is it possible to decide spontaneity of a reaction from given diagram. Explain.",
+      "options": [],
+      "answer": "No — enthalpy change alone cannot decide spontaneity without knowing $\\Delta S$ and $T$.",
+      "answerText": "No — enthalpy change alone cannot decide spontaneity without knowing $\\Delta S$ and $T$.",
+      "solution": "**No.** Although decrease in enthalpy ($\\Delta H < 0$) favours spontaneity, it is not the sole criterion. Spontaneity is governed by Gibbs free energy $\\Delta G = \\Delta H - T\\Delta S$, so entropy change ($\\Delta S$) and temperature ($T$) must also be known."
+    },
+    {
+      "id": "ex-6-49",
+      "num": "6.49",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "1 . 0 m o l o f a m o n oa t o m i c i d e a l g a s i s expanded from state (1) to state (2) as shown in Fig. 6.4. Calculate the work done for the expansion of gas from state (1) to state (2) at 298 K.",
+      "options": [],
+      "answer": "$-1717.5\\text{ J}$ ($-1.717\\text{ kJ}$)",
+      "answerText": "$-1717.5\\text{ J}$ ($-1.717\\text{ kJ}$)",
+      "solution": "From the $p\\text{–}V$ isotherm (reversible expansion from $p_1 = 2\\text{ bar}$ to $p_2 = 1\\text{ bar}$ at $298\\text{ K}$), $\\dfrac{V_2}{V_1} = \\dfrac{p_1}{p_2} = 2$:\n$$w = -2.303\\,nRT\\log\\dfrac{p_1}{p_2} = -2.303(1)(8.314)(298)\\log(2) = -1717.5\\text{ J}.$$"
+    },
+    {
+      "id": "ex-6-50",
+      "num": "6.50",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An ideal gas is allowed to expand against a Fig. : 6.3 constant pressure of 2 bar from 10 L to 50 L in one step. Calculate the amount of work done by the gas. If the same expansion were carried out reversibly, will the work done be higher or lower than the earlier case? (Given that 1 L bar = 100 J)",
+      "options": [],
+      "answer": "$w = -8000\\text{ J}$ ($-8\\text{ kJ}$); reversible expansion gives **higher** work done by the gas.",
+      "answerText": "$w = -8000\\text{ J}$ ($-8\\text{ kJ}$); reversible expansion gives **higher** work done by the gas.",
+      "solution": "- Irreversible single-step expansion: $w = -p_{\\text{ext}}(V_2 - V_1) = -2\\text{ bar} \\times (50 - 10)\\text{ L} = -80\\text{ L bar} = -8000\\text{ J} = -8\\text{ kJ}$.\n- If carried out **reversibly**, the magnitude of work done by the gas is **higher** (maximum work) because the opposing pressure is continuously kept just infinitesimally below the gas pressure."
+    },
+    {
+      "id": "ex-6-51",
+      "num": "6.51",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match the following : A B (i) Adiabatic process (a) Heat (ii) Isolated system (b) At constant volume (iii) Isothermal change (c) First law of thermodynamics (iv) Path function (d) No exchange of energy and matter (v) State function (e) No transfer of heat (vi) ∆U = q (f) Constant temperature (vii) Law of conservation of energy (g) Internal energy (viii) Reversible process (h) pext = 0 (ix) Free expansion (i) At constant pressure (x) ∆H = q (j) Infinitely slow process which proceeds through a series of equilibrium states. (xi) Intensive property (k) Entropy (xii) Extensive property (l) Pressure (m) Specific heat",
+      "options": [],
+      "answer": "(i)-(e), (ii)-(d), (iii)-(f), (iv)-(a), (v)-(g),(k), (vi)-(b), (vii)-(c), (viii)-(j), (ix)-(h), (x)-(i), (xi)-(l),(m), (xii)-(g),(k)",
+      "answerText": "(i)-(e), (ii)-(d), (iii)-(f), (iv)-(a), (v)-(g),(k), (vi)-(b), (vii)-(c), (viii)-(j), (ix)-(h), (x)-(i), (xi)-(l),(m), (xii)-(g),(k)",
+      "solution": "- (i) Adiabatic $\\rightarrow$ (e) No transfer of heat\n- (ii) Isolated system $\\rightarrow$ (d) No exchange of energy and matter\n- (iii) Isothermal $\\rightarrow$ (f) Constant temperature\n- (iv) Path function $\\rightarrow$ (a) Heat\n- (v) State function $\\rightarrow$ (g) Internal energy, (k) Entropy\n- (vi) $\\Delta U = q \\rightarrow$ (b) At constant volume\n- (vii) Law of conservation of energy $\\rightarrow$ (c) First law of thermodynamics\n- (viii) Reversible process $\\rightarrow$ (j) Infinitely slow process through equilibrium states\n- (ix) Free expansion $\\rightarrow$ (h) $p_{\\text{ext}} = 0$\n- (x) $\\Delta H = q \\rightarrow$ (i) At constant pressure\n- (xi) Intensive property $\\rightarrow$ (l) Pressure, (m) Specific heat\n- (xii) Extensive property $\\rightarrow$ (g) Internal energy, (k) Entropy"
+    },
+    {
+      "id": "ex-6-52",
+      "num": "6.52",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match the following processes with entropy change: Reaction Entropy change (i) A liquid vapourises (a) ∆S = 0 (ii) Reaction is non-spontaneous (b) ∆S = positive at all temperatures and ∆H is positive (iii) Reversible expansion of an (c) ∆S = negative ideal gas",
+      "options": [],
+      "answer": "(i) $\\rightarrow$ (b), (ii) $\\rightarrow$ (c), (iii) $\\rightarrow$ (a) (for reversible adiabatic) / (b) (for isothermal)",
+      "answerText": "(i) $\\rightarrow$ (b), (ii) $\\rightarrow$ (c), (iii) $\\rightarrow$ (a) (for reversible adiabatic) / (b) (for isothermal)",
+      "solution": "- (i) Liquid vapourises (disorder increases) $\\rightarrow$ (b) $\\Delta S = \\text{positive}$.\n- (ii) Non-spontaneous at all $T$ with $\\Delta H > 0 \\rightarrow$ (c) $\\Delta S = \\text{negative}$.\n- (iii) Reversible adiabatic expansion of ideal gas ($q_{\\text{rev}} = 0$) $\\rightarrow$ (a) $\\Delta S = 0$."
+    },
+    {
+      "id": "ex-6-53",
+      "num": "6.53",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match the following parameters with description for spontaneity : ∆ (Parameters) Description V V V ∆ rH ∆ rS ∆ rG (i) + – + (a) Non-spontaneous at high temperature. (ii) – – + at high T (b) Spontaneous at all temperatures (iii) – + – (c) Non-spontaneous at all temperatures",
+      "options": [],
+      "answer": "(i) $\\rightarrow$ (c), (ii) $\\rightarrow$ (a), (iii) $\\rightarrow$ (b)",
+      "answerText": "(i) $\\rightarrow$ (c), (ii) $\\rightarrow$ (a), (iii) $\\rightarrow$ (b)",
+      "solution": "Using $\\Delta_r G^\\circ = \\Delta_r H^\\circ - T\\Delta_r S^\\circ$:\n- (i) $\\Delta H (+), \\Delta S (-), \\Delta G (+) \\rightarrow$ (c) Non-spontaneous at all temperatures.\n- (ii) $\\Delta H (-), \\Delta S (-), \\Delta G (+)$ at high $T \\rightarrow$ (a) Non-spontaneous at high temperature.\n- (iii) $\\Delta H (-), \\Delta S (+), \\Delta G (-) \\rightarrow$ (b) Spontaneous at all temperatures."
+    },
+    {
+      "id": "ex-6-54",
+      "num": "6.54",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match the following : (i) Entropy of vapourisation (a) decreases (ii) K for spontaneous process (b) is always positive (iii) Crystalline solid state (c) lowest entropy ∆H vap (iv) ∆U in adiabatic expansion (d) Tb of ideal gas",
+      "options": [],
+      "answer": "(i) $\\rightarrow$ (d), (ii) $\\rightarrow$ (b), (iii) $\\rightarrow$ (c), (iv) $\\rightarrow$ (a)",
+      "answerText": "(i) $\\rightarrow$ (d), (ii) $\\rightarrow$ (b), (iii) $\\rightarrow$ (c), (iv) $\\rightarrow$ (a)",
+      "solution": "- (i) Entropy of vapourisation $\\rightarrow$ (d) $\\Delta H_{\\text{vap}} / T_b$\n- (ii) $K$ for spontaneous process $\\rightarrow$ (b) is always positive\n- (iii) Crystalline solid state $\\rightarrow$ (c) lowest entropy\n- (iv) $\\Delta U$ in adiabatic expansion of ideal gas ($w < 0, q = 0$) $\\rightarrow$ (a) decreases"
+    },
+    {
+      "id": "ex-6-55",
+      "num": "6.55",
+      "tag": "Assertion-Reason",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Assertion (A): Combustion of all organic compounds is an exothermic reaction. Reason (R) : The enthalpies of all elements in their standard state are zero.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "b",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "key": "c",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "d",
+          "text": "A is false but R is true"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(ii)",
+      "solution": "Both statements are individually true (combustion of organic compounds releases heat, and standard enthalpies of elements are zero by convention), but R does not explain A. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-6-56",
+      "num": "6.56",
+      "tag": "Assertion-Reason",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Assertion (A) : Spontaneous process is an irreversible process and may be reversed by some external agency. Reason (R) : Decrease in enthalpy is a contributory factor for spontaneity.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "b",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "key": "c",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "d",
+          "text": "A is false but R is true"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(ii)",
+      "solution": "Both statements are individually true, but decrease in enthalpy (R) is not the reason why spontaneous processes are irreversible (A). Correct option: **(b)**."
+    },
+    {
+      "id": "ex-6-57",
+      "num": "6.57",
+      "tag": "Assertion-Reason",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Assertion (A) : A liquid crystallises into a solid and is accompanied by decrease in entropy. Reason (R) : In crystals, molecules organise in an ordered manner.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "key": "b",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "key": "c",
+          "text": "A is true but R is false"
+        },
+        {
+          "key": "d",
+          "text": "A is false but R is true"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(i)",
+      "solution": "During crystallisation, molecules arrange into an ordered lattice (R), reducing randomness and therefore decreasing entropy (A). Both A and R are true and R explains A. Correct option: **(a)**."
+    },
+    {
+      "id": "ex-6-58",
+      "num": "6.58",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Derive the relationship between ∆H and ∆U for an ideal gas. Explain each term involved in the equation.",
+      "options": [],
+      "answer": "$\\Delta H = \\Delta U + \\Delta n_g RT$",
+      "answerText": "$\\Delta H = \\Delta U + \\Delta n_g RT$",
+      "solution": "Enthalpy is defined as $H = U + pV$. For a change at constant pressure and temperature:\n$$\\Delta H = \\Delta U + p\\Delta V.$$\n\nFor an ideal gas reaction where $n_1$ moles of gaseous reactants convert to $n_2$ moles of gaseous products ($pV_1 = n_1 RT$, $pV_2 = n_2 RT$):\n$$p\\Delta V = p(V_2 - V_1) = (n_2 - n_1)RT = \\Delta n_g RT \\implies \\Delta H = \\Delta U + \\Delta n_g RT.$$\n\nHere $\\Delta H$ = enthalpy change, $\\Delta U$ = internal energy change, $\\Delta n_g$ = moles of gaseous products minus moles of gaseous reactants, $R$ = universal gas constant, $T$ = absolute temperature."
+    },
+    {
+      "id": "ex-6-59",
+      "num": "6.59",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Extensive properties depend on the quantity of matter but intensive properties do not. Explain whether the following properties are extensive or intensive. Mass, internal energy, pressure, heat capacity, molar heat capacity, density, mole fraction, specific heat, temperature and molarity.",
+      "options": [],
+      "answer": "Extensive: mass, internal energy, heat capacity. Intensive: pressure, molar heat capacity, density, mole fraction, specific heat, temperature, molarity.",
+      "answerText": "Extensive: mass, internal energy, heat capacity. Intensive: pressure, molar heat capacity, density, mole fraction, specific heat, temperature, molarity.",
+      "solution": "- **Extensive properties** (depend on amount of matter): **mass, internal energy, heat capacity**.\n- **Intensive properties** (independent of amount of matter): **pressure, molar heat capacity, density, mole fraction, specific heat, temperature, molarity**."
+    },
+    {
+      "id": "ex-6-60",
+      "num": "6.60",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The lattice enthalpy of an ionic compound is the enthalpy when one mole of an ionic compound present in its gaseous state, dissociates into its ions. It is impossible to determine it directly by experiment. Suggest and explain an indirect method to measure lattice enthalpy of NaCl(s).",
+      "options": [],
+      "answer": "Born–Haber cycle (indirect Hess's law method): $\\Delta_{\\text{lattice}}H^\\circ(\\text{NaCl}) = 788\\text{ kJ mol}^{-1}$.",
+      "answerText": "Born–Haber cycle (indirect Hess's law method): $\\Delta_{\\text{lattice}}H^\\circ(\\text{NaCl}) = 788\\text{ kJ mol}^{-1}$.",
+      "solution": "Lattice enthalpy of $\\text{NaCl}(s)$ is determined indirectly using the **Born–Haber cycle** (an application of Hess's law) by equating $\\Delta_f H^\\circ(\\text{NaCl}, s)$ to the sum of five measurable steps:\n- Sublimation: $\\text{Na}(s) \\rightarrow \\text{Na}(g)$, $\\Delta_{\\text{sub}}H^\\circ = +108.4\\text{ kJ mol}^{-1}$\n- Ionization: $\\text{Na}(g) \\rightarrow \\text{Na}^+(g) + e^-$, $\\Delta_i H^\\circ = +495.6\\text{ kJ mol}^{-1}$\n- Dissociation: $\\frac{1}{2}\\text{Cl}_2(g) \\rightarrow \\text{Cl}(g)$, $\\frac{1}{2}\\Delta_{\\text{bond}}H^\\circ = +121\\text{ kJ mol}^{-1}$\n- Electron gain: $\\text{Cl}(g) + e^- \\rightarrow \\text{Cl}^-(g)$, $\\Delta_{eg}H^\\circ = -348.6\\text{ kJ mol}^{-1}$\n- Lattice formation: $\\text{Na}^+(g) + \\text{Cl}^-(g) \\rightarrow \\text{NaCl}(s)$, $-\\Delta_{\\text{lattice}}H^\\circ$\n\nUsing $\\Delta_f H^\\circ = -411.2\\text{ kJ mol}^{-1}$ gives $\\Delta_{\\text{lattice}}H^\\circ(\\text{NaCl}) = +788\\text{ kJ mol}^{-1}$."
+    },
+    {
+      "id": "ex-6-61",
+      "num": "6.61",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "∆G is net energy available to do useful work and is thus a measure of “free energy”. Show mathematically that ∆G is a measure of free energy. Find the unit of ∆G. If a reaction has positive enthalpy change and positive entropy change, under what condition will the reaction be spontaneous?",
+      "options": [],
+      "answer": "$-\\Delta G = w_{\\text{useful, max}}$; unit: $\\text{J}$ or $\\text{kJ mol}^{-1}$; spontaneous at high temperature ($T > \\Delta H / \\Delta S$).",
+      "answerText": "$-\\Delta G = w_{\\text{useful, max}}$; unit: $\\text{J}$ or $\\text{kJ mol}^{-1}$; spontaneous at high temperature ($T > \\Delta H / \\Delta S$).",
+      "solution": "At constant $T$ and $P$, $\\Delta G = \\Delta H - T\\Delta S = \\Delta U + p\\Delta V - T\\Delta S$. Since $\\Delta U = q_{\\text{rev}} + w_{\\text{total}} = T\\Delta S - p\\Delta V + w_{\\text{non-pV}}$:\n$$\\Delta G = w_{\\text{non-pV}} \\implies -\\Delta G = w_{\\text{useful, max}}.$$\n\nThus decrease in $G$ equals the maximum useful (non-expansion) work obtainable from the system. SI unit of $\\Delta G$ is joule ($\\text{J}$) or $\text{kJ mol}^{-1}$.\n\nWhen $\\Delta H > 0$ and $\\Delta S > 0$, $\\Delta G < 0$ (spontaneous) at **high temperature** such that $T\\Delta S > \\Delta H$, i.e., $T > \\dfrac{\\Delta H}{\\Delta S}$."
+    },
+    {
+      "id": "ex-6-62",
+      "num": "6.62",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Graphically show the total work done in an expansion when the state of an ideal gas is changed reversibly and isothermally from (pi , Vi ) to (pf , Vf ). With the help of a pV plot compare the work done in the above case with that carried out against a constant external pressure pf .",
+      "options": [],
+      "answer": "Reversible isothermal expansion does greater work ($|w_{\\text{rev}}| > |w_{\\text{irr}}|$) as seen by the larger area under the smooth $p\\text{–}V$ isotherm vs the rectangle $p_f(V_f - V_i)$.",
+      "answerText": "Reversible isothermal expansion does greater work ($|w_{\\text{rev}}| > |w_{\\text{irr}}|$) as seen by the larger area under the smooth $p\\text{–}V$ isotherm vs the rectangle $p_f(V_f - V_i)$.",
+      "solution": "On a $p\\text{–}V$ diagram for expansion from $(p_i, V_i)$ to $(p_f, V_f)$:\n- **Reversible isothermal expansion:** Work done by the gas equals the total shaded area under the smooth curve $p = nRT/V$ from $V_i$ to $V_f$ ($|w_{\\text{rev}}| = nRT\\ln(V_f/V_i)$).\n- Irreversible expansion against constant $p_f$: Work done equals only the rectangular area $p_f(V_f - V_i)$ below the curve.\n\nClearly, the area under the reversible isotherm is strictly **larger** than the rectangle, proving $|w_{\\text{rev}}| > |w_{\\text{irr}}|$ (reversible work is maximum work).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMjI0IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjIyNCI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjUxOCIgaGVpZ2h0PSIyMjIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjI2MC4wIiB5PSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+cOKAk1YgV29yazogSXJyZXZlcnNpYmxlIFNpbmdsZS1TdGVwIHZzIFJldmVyc2libGUgSXNvdGhlcm1hbDwvdGV4dD4KICAKICA8IS0tIExlZnQ6IElycmV2ZXJzaWJsZSBjb21wcmVzc2lvbiAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCwzOCkiPgogICAgPGxpbmUgeDE9IjM1IiB5MT0iMTQ1IiB4Mj0iMjI1IiB5Mj0iMTQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8bGluZSB4MT0iMzUiIHkxPSIxOCIgeDI9IjM1IiB5Mj0iMTQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cmVjdCB4PSI4NSIgeT0iNDgiIHdpZHRoPSIxMTAiIGhlaWdodD0iOTciIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE0MCIgeT0iMTAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNiOTFjMWMiPkFyZWEgPSBwX2V4dCDOlFY8L3RleHQ+CiAgICA8dGV4dCB4PSI4NSIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPlZfZjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5NSIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPlZfaTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEzMCIgeT0iMTc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPlNpbmdsZS1zdGVwIElycmV2ZXJzaWJsZTwvdGV4dD4KICA8L2c+CiAgPCEtLSBSaWdodDogUmV2ZXJzaWJsZSBleHBhbnNpb24vY29tcHJlc3Npb24gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjY4LDM4KSI+CiAgICA8bGluZSB4MT0iMzUiIHkxPSIxNDUiIHgyPSIyMjUiIHkyPSIxNDUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxsaW5lIHgxPSIzNSIgeTE9IjE4IiB4Mj0iMzUiIHkyPSIxNDUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0gODUgNDggUSAxMzAgOTgsIDE5NSAxMTggTCAxOTUgMTQ1IEwgODUgMTQ1IFoiIGZpbGw9IiNkY2ZjZTciIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE0MCIgeT0iMTI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE0NTMyZCI+QXJlYSA9IOKIqyBwIGRWPC90ZXh0PgogICAgPHRleHQgeD0iODUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj5WXzE8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj5WXzI8L3RleHQ+CiAgICA8dGV4dCB4PSIxMzAiIHk9IjE3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTU4MDNkIj5JbmZpbml0ZS1zdGVwIFJldmVyc2libGU8L3RleHQ+CiAgPC9nPgoKPC9zdmc+"
+    }
+  ]
+}

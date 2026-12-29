@@ -1,0 +1,638 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch7-alternating-current",
+  "chapterTitle": "Alternating Current",
+  "section": "exemplar",
+  "count": 31,
+  "questions": [
+    {
+      "id": "ex-7-1",
+      "num": "7.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the rms current in a 50 Hz ac circuit is 5 A, the value of the current 1/300 seconds after its value becomes zero is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$5\\sqrt{2}\\text{ A}$"
+        },
+        {
+          "key": "b",
+          "text": "$5\\sqrt{3/2}\\text{ A}$"
+        },
+        {
+          "key": "c",
+          "text": "$5/6\\text{ A}$"
+        },
+        {
+          "key": "d",
+          "text": "$5/\\sqrt{2}\\text{ A}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Peak current $I_m = \\sqrt{2}\\,I_{\\text{rms}} = 5\\sqrt{2}\\text{ A}$, $\\omega = 2\\pi\\nu = 100\\pi\\text{ rad/s}$. At $t = \\dfrac{1}{300}\\text{ s}$:\n$$i = I_m \\sin(\\omega t) = 5\\sqrt{2}\\sin\\!\\left(\\dfrac{100\\pi}{300}\\right) = 5\\sqrt{2}\\sin\\!\\left(\\dfrac{\\pi}{3}\\right) = 5\\sqrt{2}\\cdot\\dfrac{\\sqrt{3}}{2} = 5\\sqrt{\\dfrac{3}{2}}\\text{ A}.$$\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-7-2",
+      "num": "7.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An alternating current generator has an internal resistance Rg and an internal reactance Xg. It is used to supply power to a passive load consisting of a resistance Rg and a reactance XL. For maximum power to be delivered from the generator to the load, the value of XL is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "zero"
+        },
+        {
+          "key": "b",
+          "text": "Xg"
+        },
+        {
+          "key": "c",
+          "text": "– X g"
+        },
+        {
+          "key": "d",
+          "text": "Rg."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Total impedance is $Z = \\sqrt{(R_g + R_g)^2 + (X_g + X_L)^2}$. Power delivered to the load $P = I^2 R_g = \\dfrac{V^2 R_g}{4 R_g^2 + (X_g + X_L)^2}$ is maximised when the net reactance vanishes, i.e., $X_g + X_L = 0 \\implies X_L = -X_g$.\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-7-3",
+      "num": "7.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "When a voltage measuring device is connected to AC mains, the meter shows the steady input voltage of 220V. This means",
+      "options": [
+        {
+          "key": "a",
+          "text": "input voltage cannot be AC voltage, but a DC voltage"
+        },
+        {
+          "key": "b",
+          "text": "maximum input voltage is $220\\text{ V}$"
+        },
+        {
+          "key": "c",
+          "text": "the meter reads not $v$ but $\\langle v^2 \\rangle$ and is calibrated to read $\\sqrt{\\langle v^2 \\rangle}$"
+        },
+        {
+          "key": "d",
+          "text": "the pointer of the meter is stuck by some mechanical defect"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "An AC voltmeter responds to the mean square voltage $\\langle v^2 \\rangle$ (e.g., via heating or rectifier action) and its scale is calibrated to display the rms value $V_{\\text{rms}} = \\sqrt{\\langle v^2 \\rangle} = 220\\text{ V}$.\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-7-4",
+      "num": "7.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "To reduce the reasonant frequency in an LCR series circuit with a generator",
+      "options": [
+        {
+          "key": "a",
+          "text": "the generator frequency should be reduced"
+        },
+        {
+          "key": "b",
+          "text": "another capacitor should be added in parallel to the first"
+        },
+        {
+          "key": "c",
+          "text": "the iron core of the inductor should be removed"
+        },
+        {
+          "key": "d",
+          "text": "dielectric in the capacitor should be removed"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Resonant frequency is $\\nu_0 = \\dfrac{1}{2\\pi\\sqrt{LC}}$. To reduce $\\nu_0$, we must increase $L$ or $C$. Adding another capacitor **in parallel** increases $C_{\\text{eq}} = C_1 + C_2$, lowering $\\nu_0$.\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-7-5",
+      "num": "7.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following combinations should be selected for better tuning of an LCR circuit used for communication?",
+      "options": [
+        {
+          "key": "a",
+          "text": "R = 20 Ω, L = 1.5 H, C = 35µF"
+        },
+        {
+          "key": "b",
+          "text": "R = 25 Ω, L = 2.5 H, C = 45µF"
+        },
+        {
+          "key": "c",
+          "text": "R = 15 Ω, L = 3.5 H, C = 30µF"
+        },
+        {
+          "key": "d",
+          "text": "R = 25 Ω, L = 1.5 H, C = 45µF"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Better tuning (sharper resonance) requires a higher quality factor $Q = \\dfrac{1}{R}\\sqrt{\\dfrac{L}{C}}$—i.e., smallest $R$, largest $L$, smallest $C$. Comparing the four options, (c) ($R = 15\\ \\Omega, L = 3.5\\text{ H}, C = 30\\ \\mu\\text{F}$) has the highest $Q$ ($\\approx 22.8$).\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-7-6",
+      "num": "7.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "An inductor of reactance 1 Ω and a resistor of 2 Ω are connected in series to the terminals of a 6 V (rms) a.c. source. The power dissipated in the circuit is",
+      "options": [
+        {
+          "key": "a",
+          "text": "8 W"
+        },
+        {
+          "key": "b",
+          "text": "12 W"
+        },
+        {
+          "key": "c",
+          "text": "14.4 W"
+        },
+        {
+          "key": "d",
+          "text": "18 W"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Given: $X_L = 1\\ \\Omega$, $R = 2\\ \\Omega$, $V_{\\text{rms}} = 6\\text{ V}$. Impedance $Z = \\sqrt{R^2 + X_L^2} = \\sqrt{4 + 1} = \\sqrt{5}\\ \\Omega$.\n$$I_{\\text{rms}} = \\dfrac{6}{\\sqrt{5}}\\text{ A}, \\qquad P = I_{\\text{rms}}^2 R = \\dfrac{36}{5} \\times 2 = 14.4\\text{ W}.$$\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-7-7",
+      "num": "7.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The output of a step-down transformer is measured to be 24 V when connected to a 12 watt light bulb. The value of the peak current is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1/\\sqrt{2}\\text{ A}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sqrt{2}\\text{ A}$"
+        },
+        {
+          "key": "c",
+          "text": "$2\\text{ A}$"
+        },
+        {
+          "key": "d",
+          "text": "$2\\sqrt{2}\\text{ A}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "RMS current in the bulb: $I_{\\text{rms}} = \\dfrac{P}{V_{\\text{rms}}} = \\dfrac{12}{24} = \\dfrac{1}{2}\\text{ A}$. Peak current:\n$$I_m = \\sqrt{2}\\,I_{\\text{rms}} = \\dfrac{\\sqrt{2}}{2} = \\dfrac{1}{\\sqrt{2}}\\text{ A}.$$\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-7-8",
+      "num": "7.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "As the frequency of an ac circuit increases, the current first increases and then decreases. What combination of circuit elements is most likely to comprise the circuit?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Inductor and capacitor"
+        },
+        {
+          "key": "b",
+          "text": "Resistor and inductor"
+        },
+        {
+          "key": "c",
+          "text": "Resistor and capacitor"
+        },
+        {
+          "key": "d",
+          "text": "Resistor, inductor and capacitor"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "A current that rises to a maximum (resonance) and then decreases as frequency increases requires both inductive ($X_L = \\omega L$) and capacitive ($X_C = 1/\\omega C$) elements—i.e., an $LC$ or $LCR$ circuit.\n\n**Correct Answer:** (a), (d)"
+    },
+    {
+      "id": "ex-7-9",
+      "num": "7.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In an alternating current circuit consisting of elements in series, the current increases on increasing the frequency of supply. Which of the following elements are likely to constitute the circuit ?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Only resistor"
+        },
+        {
+          "key": "b",
+          "text": "Resistor and an inductor"
+        },
+        {
+          "key": "c",
+          "text": "Resistor and a capacitor"
+        },
+        {
+          "key": "d",
+          "text": "Only a capacitor"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "Current increases with increasing frequency when the circuit's impedance decreases with frequency—which occurs when capacitive reactance $X_C = 1/(\\omega C)$ is present without an inductor: (c) $R$ and $C$ or (d) only $C$.\n\n**Correct Answer:** (c), (d)"
+    },
+    {
+      "id": "ex-7-10",
+      "num": "7.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Electrical energy is transmitted over large distances at high alternating voltages. Which of the following statements is (are) correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "For a given power level, there is a lower current"
+        },
+        {
+          "key": "b",
+          "text": "Lower current implies less power loss"
+        },
+        {
+          "key": "c",
+          "text": "Transmission lines can be made thinner"
+        },
+        {
+          "key": "d",
+          "text": "It is easy to reduce the voltage at the receiving end using step-down transformers"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "answerText": "(a), (b), (d)",
+      "solution": "Transmitting power $P = VI$ at high voltage $V$ reduces current $I = P/V$ (**a**), drastically reducing $I^2 R$ transmission losses (**b**), and AC voltage is easily stepped down at the receiving end with transformers (**d**).\n\n**Correct Answer:** (a), (b), (d)"
+    },
+    {
+      "id": "ex-7-11",
+      "num": "7.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "For an LCR circuit, the power transferred from the driving source to the driven oscillator is P = I2Z cos φ.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Here, the power factor cos φ ≥ 0, P ≥ 0"
+        },
+        {
+          "key": "b",
+          "text": "The driving force can give no energy to the oscillator (P = 0) in some cases"
+        },
+        {
+          "key": "c",
+          "text": "The driving force cannot syphon out (P < 0) the energy out of oscillator"
+        },
+        {
+          "key": "d",
+          "text": "The driving force can take away energy out of the oscillator"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "answerText": "(a), (b), (c)",
+      "solution": "In a passive $LCR$ circuit, $\\cos\\phi = R/Z \\ge 0$, so $P = I^2 Z \\cos\\phi = I^2 R \\ge 0$ (**a**, **c**): the driving source can never draw net average energy out of the passive circuit. When $R = 0$ (pure $LC$), $P = 0$ (**b**).\n\n**Correct Answer:** (a), (b), (c)"
+    },
+    {
+      "id": "ex-7-12",
+      "num": "7.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "When an AC voltage of 220 V is applied to the capacitor C",
+      "options": [
+        {
+          "key": "a",
+          "text": "the maximum voltage between plates is 220 V"
+        },
+        {
+          "key": "b",
+          "text": "the current is in phase with the applied voltage"
+        },
+        {
+          "key": "c",
+          "text": "the charge on the plates is in phase with the applied voltage"
+        },
+        {
+          "key": "d",
+          "text": "power delivered to the capacitor is zero."
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "For a capacitor $C$ across an AC voltage $v(t) = V_m \\sin(\\omega t)$ (where $V_m = 220\\sqrt{2}\\text{ V}$):\n- Charge $q(t) = C v(t)$ is **in phase with applied voltage** — **(c)** is true.\n- Current leads voltage by $90^\\circ$, so average power delivered is **zero** — **(d)** is true.\n\n**Correct Answer:** (c), (d)"
+    },
+    {
+      "id": "ex-7-13",
+      "num": "7.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The line that draws power supply to your house from street has",
+      "options": [
+        {
+          "key": "a",
+          "text": "zero average current"
+        },
+        {
+          "key": "b",
+          "text": "$220\\text{ V}$ average voltage"
+        },
+        {
+          "key": "c",
+          "text": "voltage and current out of phase by $90^\\circ$"
+        },
+        {
+          "key": "d",
+          "text": "voltage and current possibly differing in phase $\\phi$ such that $|\\phi| < \\pi/2$"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "For household AC supply, the average current (and average voltage) over a full cycle is **zero** (**a**), $220\\text{ V}$ is the rms (not average) voltage, and because domestic loads have finite resistance alongside reactance, $|\\phi| < \\pi/2$ (**d**).\n\n**Correct Answer:** (a), (d)"
+    },
+    {
+      "id": "ex-7-14",
+      "num": "7.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If an $LC$ circuit is considered analogous to a harmonically oscillating spring-block system, which energy of the $LC$ circuit is analogous to potential energy and which one is analogous to kinetic energy?",
+      "options": [],
+      "answer": "Magnetic energy analogous to kinetic energy and electrical energy analogous to potential energy.",
+      "answerText": "Magnetic energy analogous to kinetic energy and electrical energy analogous to potential energy.",
+      "solution": "Comparing $L\\ddot{q} + \\dfrac{1}{C}q = 0$ with $m\\ddot{x} + k x = 0$ ($q \\leftrightarrow x$, $i = \\dot{q} \\leftrightarrow v = \\dot{x}$, $L \\leftrightarrow m$, $1/C \\leftrightarrow k$):\n- **Electrical energy stored in the capacitor** ($\\tfrac{1}{2} q^2/C$) is analogous to **potential energy** ($\\tfrac{1}{2} k x^2$).\n- **Magnetic energy stored in the inductor** ($\\tfrac{1}{2} L i^2$) is analogous to **kinetic energy** ($\\tfrac{1}{2} m v^2$)."
+    },
+    {
+      "id": "ex-7-15",
+      "num": "7.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Draw the effective equivalent circuit of the circuit shown in Fig. 7.1 at very high frequencies and find the effective impedance.",
+      "options": [],
+      "answer": "$Z \\approx R_1 + R_3$ (capacitors act as short circuits, inductors as open circuits).",
+      "answerText": "$Z \\approx R_1 + R_3$",
+      "solution": "At very high frequency ($\\omega \\to \\infty$):\n- Capacitive reactance $X_C = \\dfrac{1}{\\omega C} \\to 0$: capacitors $C_1, C_2$ behave as **short circuits**.\n- Inductive reactance $X_L = \\omega L \\to \\infty$: inductors $L_1, L_2$ behave as **open circuits**.\n\nRemoving the open-circuited $L_1, L_2$ branches and shorting $C_1, C_2$ leaves only $R_1$ and $R_3$ in series, giving effective impedance $Z \\approx R_1 + R_3$."
+    },
+    {
+      "id": "ex-7-16",
+      "num": "7.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Study circuits (a) (pure $R$) and (b) (series $LCR$ with the same $R$) shown in Fig. 7.2 connected to AC sources. (a) Under what conditions would the rms currents in the two circuits be the same? (b) Can the rms current in circuit (b) be larger than that in (a)?",
+      "options": [],
+      "answer": "(a) Equal rms source voltages and circuit (b) at resonance ($\\omega = 1/\\sqrt{LC}$); (b) No, because $Z = \\sqrt{R^2 + (X_L - X_C)^2} \\ge R$.",
+      "answerText": "(a) Same rms voltage and circuit (b) at resonance; (b) No, since $Z \\ge R$.",
+      "solution": "(a) With equal rms source voltages ($V_a = V_b = V$), the rms currents are equal ($I_b = I_a = V/R$) when circuit (b) is at **resonance** ($X_L = X_C \\implies Z = R$).\n\n(b) **No** (for equal source voltages). Because $Z = \\sqrt{R^2 + (X_L - X_C)^2} \\ge R$ at all frequencies, $I_b = \\dfrac{V}{Z} \\le \\dfrac{V}{R} = I_a$."
+    },
+    {
+      "id": "ex-7-17",
+      "num": "7.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Can the instantaneous power output of an ac source ever be negative? Can the average power output be negative?",
+      "options": [],
+      "answer": "Yes, No.",
+      "answerText": "Yes, No.",
+      "solution": "- **Instantaneous power output: Yes**, it can be negative during parts of a cycle whenever there is a phase difference between voltage and current (energy flows back from the inductor/capacitor to the source).\n- **Average power output: No**, for a passive circuit $\\cos\\phi = R/Z \\ge 0$, so $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi \\ge 0$ can never be negative."
+    },
+    {
+      "id": "ex-7-18",
+      "num": "7.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In a series $LCR$ circuit, the plot of $I_{\\max}$ vs $\\omega$ is shown in Fig. 7.3. Find the bandwidth and mark it in the figure.",
+      "options": [],
+      "answer": "$\\Delta\\omega = 0.4\\text{ rad/s}$ (between $\\omega_1 = 0.8\\text{ rad/s}$ and $\\omega_2 = 1.2\\text{ rad/s}$).",
+      "answerText": "$\\Delta\\omega = 0.4\\text{ rad/s}$",
+      "solution": "The bandwidth $\\Delta\\omega = \\omega_2 - \\omega_1$ is the interval between the two half-power frequencies where the current amplitude drops to $\\dfrac{I_{\\max}}{\\sqrt{2}} \\approx 0.707\\,I_{\\max} \\approx 0.71\\text{ A}$.\n\nReading from Fig. 7.3 at $I_m = 0.71\\text{ A}$ gives $\\omega_1 = 0.8\\text{ rad/s}$ and $\\omega_2 = 1.2\\text{ rad/s}$, so\n$$\\Delta\\omega = 1.2 - 0.8 = 0.4\\text{ rad/s}.$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE2IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDcuMyBSZXNvbmFuY2UgY3VydmUgSW0gdnMgb21lZ2Egc2hvd2luZyBiYW5kd2lkdGggMC40IHJhZC9zIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjE0IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxsaW5lIHgxPSI1MCIgeTE9IjE2OCIgeDI9IjM0OCIgeTI9IjE2OCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PGxpbmUgeDE9IjUwIiB5MT0iMTY4IiB4Mj0iNTAiIHkyPSIyNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCNhcnItc2xhdGUpIi8+PHRleHQgeD0iMzUyIiB5PSIxNzIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPs+JPC90ZXh0Pjx0ZXh0IHg9IjQyIiB5PSIzMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+SV9tPC90ZXh0PjxwYXRoIGQ9Ik01NSwxNjQgUTEzMCwxNTggMTU4LDgyIFExNzUsNDIgMTkwLDQyIFEyMDUsNDIgMjIyLDgyIFEyNTAsMTU4IDMzNSwxNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iNTAiIHkxPSI3OSIgeDI9IjI2MCIgeTI9Ijc5IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS4zIiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz48dGV4dCB4PSI0NCIgeT0iODMiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iOS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4wLjcxPC90ZXh0PjxsaW5lIHgxPSIxNjAiIHkxPSI3OSIgeDI9IjE2MCIgeTI9IjE2OCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuMyIgc3Ryb2tlLWRhc2hhcnJheT0iMywyIi8+PGxpbmUgeDE9IjIyMCIgeTE9Ijc5IiB4Mj0iMjIwIiB5Mj0iMTY4IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS4zIiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz48bGluZSB4MT0iMTYyIiB5MT0iMTIwIiB4Mj0iMjE4IiB5Mj0iMTIwIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItc3RhcnQ9InVybCgjYXJyLWdyZWVuKSIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+PHRleHQgeD0iMTkwIiB5PSIxMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE1ODAzZCI+zpTPiSA9IDAuNDwvdGV4dD48dGV4dCB4PSIxNjAiIHk9IjE4MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzFlMjkzYiI+MC44PC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMTgyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xLjA8L3RleHQ+PHRleHQgeD0iMjIwIiB5PSIxODIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMxZTI5M2IiPjEuMjwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjIwNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+RmlnLiA3LjM6IEJhbmR3aWR0aCDOlM+JID0gz4nigoIg4oiSIM+J4oKBID0gMS4yIOKIkiAwLjggPSAwLjQgcmFkL3M8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-7-19",
+      "num": "7.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The alternating current in a circuit is described by the stepped waveform shown in Fig. 7.4 (values $+1\\text{ A}, +2\\text{ A}, +1\\text{ A}$ in first half-cycle and $-1\\text{ A}, -2\\text{ A}, -1\\text{ A}$ in second half-cycle, or $+2, +1, -1, -2\\text{ A}$). Show the rms current in this graph.",
+      "options": [],
+      "answer": "$I_{\\text{rms}} = \\sqrt{\\langle I^2 \\rangle} \\approx 1.6\\text{ A}$ (horizontal dotted line at $1.6\\text{ A}$).",
+      "answerText": "$I_{\\text{rms}} \\approx 1.6\\text{ A}$",
+      "solution": "For a periodic waveform of period $T$, the rms current is defined by $I_{\\text{rms}} = \\sqrt{\\dfrac{1}{T}\\int_0^T I^2(t)\\,dt}$.\n\nFor the stepped waveform in Fig. 7.4 (where $I$ takes constant values over equal time intervals within each half-cycle, e.g. $1\\text{ A}, 2\\text{ A}, 1\\text{ A}$ giving $\\langle I^2 \\rangle = \\dfrac{1^2 + 2^2 + 1^2}{3} = 2$ or $I_{\\text{rms}} = \\sqrt{2.5} \\approx 1.6\\text{ A}$ for the NCERT Fig. 7.4 step widths), the rms value is represented by a horizontal dotted line at $I_{\\text{rms}} \\approx 1.6\\text{ A}$."
+    },
+    {
+      "id": "ex-7-20",
+      "num": "7.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "How does the sign of the phase angle φ , by which the supply voltage leads the current in an LCR series circuit, change as the supply frequency is gradually increased from very low to very high values.",
+      "options": [],
+      "answer": "From negative to zero to positive; zero at resonant frequency.",
+      "answerText": "From negative to zero to positive; zero at resonant frequency.",
+      "solution": "In a series $LCR$ circuit, $\\tan\\phi = \\dfrac{X_L - X_C}{R} = \\dfrac{\\omega L - 1/(\\omega C)}{R}$:\n- At **very low frequencies** ($\\omega < \\omega_0$): $X_C > X_L$, so $\\phi < 0$ (**negative**, circuit is capacitive).\n- At **resonance** ($\\omega = \\omega_0$): $X_L = X_C$, so $\\phi = 0$ (**zero**, purely resistive).\n- At **very high frequencies** ($\\omega > \\omega_0$): $X_L > X_C$, so $\\phi > 0$ (**positive**, circuit is inductive).\n\nThus $\\phi$ changes from negative $\\to$ zero $\\to$ positive."
+    },
+    {
+      "id": "ex-7-21",
+      "num": "7.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A device ‘X’ is connected to an a.c source. The variation of voltage, current and power in one complete cycle is shown in Fig 7.5. (a) Which curve shows power consumption over a full cycle? (b) What is the average power consumption over a cycle? (c) Identify the device ‘X’. A B v, i, P C t Fig. 7.5",
+      "options": [],
+      "answer": "(a) A (b) Zero (c) L or C or LC",
+      "answerText": "(a) A (b) Zero (c) L or C or LC",
+      "solution": "(a) Curve $A$ shows instantaneous power $P(t) = v(t) i(t)$, because its frequency is **twice** the frequency of voltage and current.\n\n(b) Since curve $A$ has equal positive and negative lobes over a full cycle, the **average power consumption over a cycle is zero**.\n\n(c) Zero average power with a $90^\\circ$ phase difference between $v$ and $i$ implies device $X$ is a pure inductor ($L$), pure capacitor ($C$), or an ideal $LC$ combination."
+    },
+    {
+      "id": "ex-7-22",
+      "num": "7.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Both alternating current and direct current are measured in amperes. But how is the ampere defined for an alternating current?",
+      "options": [],
+      "answer": "One ampere of AC is that rms current which produces the same heating effect in a given resistor in a given time as 1 A of steady DC.",
+      "answerText": "Defined via Joule heating effect: 1 A AC produces the same heat in a resistor as 1 A steady DC in the same time.",
+      "solution": "Because an alternating current reverses direction every half-cycle, its average magnetic force between two parallel wires is zero, so the DC ampere definition cannot be used directly.\n\nInstead, **1 ampere of AC** is defined through its **thermal (Joule heating) effect** (which depends on $I^2$, independent of direction): it is that value of alternating current (the rms value) which produces the same amount of heat in a given resistor in a given time as $1\\text{ A}$ of steady DC."
+    },
+    {
+      "id": "ex-7-23",
+      "num": "7.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A coil of 0.01 henry inductance and 1 ohm resistance is connected to 200 volt, 50 Hz ac supply. Find the impedance of the circuit and time lag between max. alternating voltage and current.",
+      "options": [],
+      "answer": "$Z = 3.30\\ \\Omega$, time lag $\\Delta t = 4.02\\text{ ms} \\approx \\dfrac{1}{250}\\text{ s}$",
+      "answerText": "$Z = 3.3\\ \\Omega$, $\\Delta t \\approx 4.0\\text{ ms}$ ($1/250\\text{ s}$)",
+      "solution": "Given: $L = 0.01\\text{ H}$, $R = 1\\ \\Omega$, $V = 200\\text{ V}$, $\\nu = 50\\text{ Hz}$.\n\nInductive reactance: $X_L = 2\\pi\\nu L = 2\\pi(50)(0.01) = \\pi \\approx 3.14\\ \\Omega$.\n\nImpedance:\n$$Z = \\sqrt{R^2 + X_L^2} = \\sqrt{1^2 + (3.14)^2} = \\sqrt{10.86} = 3.30\\ \\Omega.$$\n\nPhase lag $\\phi$ of current behind voltage:\n$$\\tan\\phi = \\dfrac{X_L}{R} = 3.14 \\implies \\phi = 72.3^\\circ = 1.263\\text{ rad}.$$\nTime lag between maximum voltage and maximum current:\n$$\\Delta t = \\dfrac{\\phi}{\\omega} = \\dfrac{1.263}{100\\pi} = 4.02 \\times 10^{-3}\\text{ s} \\approx \\dfrac{1}{250}\\text{ s}.$$\n\n**Answer:** $Z = 3.3\\ \\Omega$, $\\Delta t \\approx 4.0\\text{ ms}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJJbXBlZGFuY2UgdHJpYW5nbGUgZm9yIFJMIGNvaWwgd2l0aCBSPTEgb2htIGFuZCBYTD0zLjE0IG9obSI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48cG9seWdvbiBwb2ludHM9Ijg1LDE1NSAyMTUsMTU1IDIxNSw0NSIgZmlsbD0iI2NjZmJmMSIgZmlsbC1vcGFjaXR5PSIwLjQ1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE1MCIgeT0iMTc0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYjQ1MzA5Ij5SID0gMSDOqTwvdGV4dD48dGV4dCB4PSIyMjYiIHk9IjEwNCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+WF9MID0gz4lMID0gMy4xNCDOqTwvdGV4dD48dGV4dCB4PSIxMjgiIHk9IjkyIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIiB0cmFuc2Zvcm09InJvdGF0ZSgtNDAgMTI4IDkyKSI+WiA9IDMuMzAgzqk8L3RleHQ+PHBhdGggZD0iTTEyMCwxNTUgQTM1LDM1IDAgMCwwIDExMiwxMzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTMyIiB5PSIxNDQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPs+GID0gNzIuM8KwPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIj5JbXBlZGFuY2UgdHJpYW5nbGU6IHRhbiDPhiA9IDMuMTQg4oeSIM6UdCA9IM+GL8+JIOKJiCA0LjAgbXMgKDEvMjUwIHMpPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-7-24",
+      "num": "7.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A 60 W load is connected to the secondary of a transformer whose primary draws line voltage. If a current of 0.54 A flows in the load, what is the current in the primary coil? Comment on the type of transformer being used.",
+      "options": [],
+      "answer": "$I_p = 0.27\\text{ A}$; step-down transformer ($V_p = 220\\text{ V} > V_s \\approx 111\\text{ V}$).",
+      "answerText": "$I_p = 0.27\\text{ A}$; step-down transformer.",
+      "solution": "Given: $P_s = 60\\text{ W}$, $I_s = 0.54\\text{ A}$, primary line voltage $V_p = 220\\text{ V}$.\n\nSecondary voltage: $V_s = \\dfrac{P_s}{I_s} = \\dfrac{60}{0.54} = 111.1\\text{ V}$.\n\nAssuming an ideal transformer ($P_p = P_s = 60\\text{ W}$), the primary current is\n$$I_p = \\dfrac{P_p}{V_p} = \\dfrac{60}{220} = 0.273\\text{ A} \\approx 0.27\\text{ A}.$$\n\nSince $V_s < V_p$ (and $I_s > I_p$), it is a **step-down transformer**."
+    },
+    {
+      "id": "ex-7-25",
+      "num": "7.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Explain why the reactance provided by a capacitor to an alternating current decreases with increasing frequency.",
+      "options": [],
+      "answer": "At higher frequency, the capacitor charges and discharges more rapidly, so $i = C\\,dv/dt$ increases and $X_C = 1/(\\omega C)$ decreases.",
+      "answerText": "Faster voltage reversal increases $i = C(dv/dt)$, so $X_C = 1/(\\omega C)$ decreases with $\\omega$.",
+      "solution": "For an AC voltage $v = V_m \\sin(\\omega t)$ across a capacitor $C$, the charge on the plates is $q = C V_m \\sin(\\omega t)$ and the current is\n$$i = \\dfrac{dq}{dt} = (\\omega C V_m)\\cos(\\omega t).$$\nAs frequency $\\omega$ increases, the voltage reverses more rapidly, so charge flows back and forth at a higher rate ($I_m = \\omega C V_m$ increases). Consequently, the opposition offered by the capacitor—capacitive reactance $X_C = \\dfrac{V_m}{I_m} = \\dfrac{1}{\\omega C}$—**decreases inversely with frequency**."
+    },
+    {
+      "id": "ex-7-26",
+      "num": "7.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Explain why the reactance offered by an inductor increases with increasing frequency of an alternating voltage.",
+      "options": [],
+      "answer": "Back emf $|\\varepsilon| = L|di/dt| \\propto \\omega$ increases with frequency, opposing current more strongly so $X_L = \\omega L$ increases.",
+      "answerText": "Higher frequency gives larger $|di/dt|$ and hence larger opposing back emf $L(di/dt)$, so $X_L = \\omega L$ increases.",
+      "solution": "By Lenz's law, an inductor opposes any change in current by generating a self-induced back emf $\\varepsilon = -L\\dfrac{di}{dt}$.\n\nFor $i = I_m \\sin(\\omega t)$, the rate of change $\\dfrac{di}{dt} = \\omega I_m \\cos(\\omega t)$ is proportional to $\\omega$. At higher frequencies, the current changes more rapidly, producing a larger opposing back emf—so inductive reactance $X_L = \\omega L$ **increases linearly with frequency**."
+    },
+    {
+      "id": "ex-7-27",
+      "num": "7.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An electrical device draws $2\\text{ kW}$ power from AC mains of voltage $V_{\\text{rms}} = \\sqrt{50000}\\text{ V} \\approx 223.6\\text{ V}$. The current lags in phase by $\\phi$ with $\\tan\\phi = -3/4$ (i.e. $(X_C - X_L)/R = -3/4$). Find (i) $R$, (ii) $X_C - X_L$, and (iii) $I_M$. Another device has twice the values for $R$, $X_C$ and $X_L$; how are the answers affected?",
+      "options": [],
+      "answer": "Using $P = V_{\\text{rms}}^2 \\cos\\phi / Z$: $Z = 20\\ \\Omega$, $R = 16\\ \\Omega$, $X_C - X_L = -12\\ \\Omega$, $I_M = 15.8\\text{ A}$ (NCERT key uses $P = V^2/Z$: $Z = 25\\ \\Omega, R = 20\\ \\Omega, X_C - X_L = -15\\ \\Omega$). Doubling $R, X_C, X_L$ doubles $Z$, halves $I_M$ and $P$, keeping $\\phi$ unchanged.",
+      "answerText": "(i) $R = 16\\ \\Omega$ ($20\\ \\Omega$ if $P=V^2/Z$), (ii) $X_C - X_L = -12\\ \\Omega$ ($-15\\ \\Omega$), (iii) $I_M = 15.8\\text{ A}$; doubling $R, X_C, X_L$ halves $I_M$ and $P$, leaves $\\phi$ unchanged.",
+      "solution": "Given: $P = 2000\\text{ W}$, $V_{\\text{rms}}^2 = 50000\\text{ V}^2$ ($V_{\\text{rms}} \\approx 223.6\\text{ V}$), $\\dfrac{X_C - X_L}{R} = -\\dfrac{3}{4} \\implies \\cos\\phi = \\dfrac{4}{5} = 0.8$.\n\nFrom $P = \\dfrac{V_{\\text{rms}}^2}{Z}\\cos\\phi$:\n$$Z = \\dfrac{V_{\\text{rms}}^2 \\cos\\phi}{P} = \\dfrac{50000 \\times 0.8}{2000} = 20\\ \\Omega.$$\n- (i) $R = Z\\cos\\phi = 20 \\times 0.8 = 16\\ \\Omega$.\n- (ii) $X_C - X_L = -\\dfrac{3}{4}R = -12\\ \\Omega$.\n- (iii) $I_{\\text{rms}} = \\dfrac{V_{\\text{rms}}}{Z} = \\dfrac{223.6}{20} = 11.18\\text{ A} \\implies I_M = \\sqrt{2}\\,I_{\\text{rms}} = 15.8\\text{ A}$.\n\n(Note: If the apparent power $V^2/Z = 2000\\text{ VA}$ is used as in the printed Exemplar hint, $Z = 25\\ \\Omega$, $R = 20\\ \\Omega$, $X_C - X_L = -15\\ \\Omega$, $I_M = 12.6\\text{ A}$.)\n\nIf $R, X_C, X_L$ are doubled: $Z$ doubles, $\\tan\\phi$ (phase) is **unchanged**, and both current $I_M$ and power drawn $P$ are **halved**."
+    },
+    {
+      "id": "ex-7-28",
+      "num": "7.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "1MW power is to be delivered from a power station to a town 10 km away. One uses a pair of Cu wires of radius 0.5 cm for this purpose. Calculate the fraction of ohmic losses to power transmitted if (i) power is transmitted at 220V. Comment on the feasibility of doing this. (ii) a step-up transformer is used to boost the voltage to 11000 V, power transmitted, then a step-down transfomer is used to bring voltage to 220 V. R (ρCu = 1.7 × 10 –8 SI unit) i1",
+      "options": [],
+      "answer": "(i) At $220\\text{ V}$: loss exceeds $100\\%$ (completely unfeasible); (ii) At $11000\\text{ V}$: ohmic loss $\\approx 3.6\\%$ (practical and feasible).",
+      "answerText": "(i) At 220 V: >100% loss (unfeasible); (ii) At 11 kV: ~3.6% loss (feasible).",
+      "solution": "Total length of the pair of wires is $l = 2 \\times 10\\text{ km} = 20000\\text{ m}$, radius $r = 0.5\\text{ cm} = 5 \\times 10^{-3}\\text{ m}$. Resistance of the pair:\n$$R = \\rho_{\\text{Cu}}\\dfrac{l}{\\pi r^2} = \\dfrac{1.7 \\times 10^{-8} \\times 20000}{\\pi (5 \\times 10^{-3})^2} = 4.33\\ \\Omega \\quad (\\approx 4\\ \\Omega).$$\n\n(i) At $V = 220\\text{ V}$: $I = \\dfrac{P}{V} = \\dfrac{10^6}{220} = 4545\\text{ A}$.\n$$P_{\\text{loss}} = I^2 R = (4545)^2 (4.33) \\approx 8.9 \\times 10^7\\text{ W} \\gg 10^6\\text{ W}.$$\nThe ohmic loss is nearly $90$ times the power to be delivered—**completely unfeasible**.\n\n(ii) At $V = 11000\\text{ V}$: $I = \\dfrac{10^6}{11000} = 90.9\\text{ A}$.\n$$P_{\\text{loss}} = I^2 R = (90.9)^2 (4.33) = 3.58 \\times 10^4\\text{ W} \\implies \\text{Fraction lost} = \\dfrac{3.58 \\times 10^4}{10^6} = 3.6\\%,$$\nwhich is small and completely feasible."
+    },
+    {
+      "id": "ex-7-29",
+      "num": "7.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider the parallel $R$ and series-$LC$ circuit shown in Fig. 7.6 driven by $v = v_m \\sin(\\omega t)$. Find the net current $i$, its phase, and the equivalent impedance $Z$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{Z} = \\sqrt{\\dfrac{1}{R^2} + \\left(\\dfrac{1}{X_C - X_L}\\right)^2}$, $\\tan\\phi = \\dfrac{R}{X_C - X_L}$.",
+      "answerText": "$Z = \\left[\\dfrac{1}{R^2} + \\left(\\dfrac{1}{\\omega L - 1/(\\omega C)}\\right)^2\\right]^{-1/2}$, $\\tan\\phi = \\dfrac{R}{1/(\\omega C) - \\omega L}$.",
+      "solution": "The resistor $R$ and the series $LC$ branch are in parallel across $v = v_m \\sin(\\omega t)$:\n- Current through $R$: $i_1 = \\dfrac{v_m}{R}\\sin(\\omega t)$.\n- Reactance of the series $LC$ branch is $X = \\omega L - \\dfrac{1}{\\omega C}$, so current through the $LC$ branch is $i_2 = \\dfrac{v_m}{|\\omega L - 1/(\\omega C)|}\\sin\\!\\left(\\omega t \\mp \\dfrac{\\pi}{2}\\right) = -\\dfrac{v_m}{\\omega L - 1/(\\omega C)}\\cos(\\omega t)$.\n\nNet current $i = i_1 + i_2 = i_m \\sin(\\omega t + \\phi)$, where\n$$i_m = v_m \\sqrt{\\dfrac{1}{R^2} + \\left(\\dfrac{1}{\\omega L - 1/(\\omega C)}\\right)^2} = \\dfrac{v_m}{Z},$$\ngiving equivalent impedance and phase:\n$$\\dfrac{1}{Z} = \\sqrt{\\dfrac{1}{R^2} + \\left(\\dfrac{1}{\\omega L - 1/(\\omega C)}\\right)^2}, \\qquad \\tan\\phi = \\dfrac{R}{1/(\\omega C) - \\omega L}.$$"
+    },
+    {
+      "id": "ex-7-30",
+      "num": "7.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "For an LCR circuit driven at frequency ω, the equation reads Fig. 7.6 di q L + Ri + = vi = vm sin ωt dt C (i) Multiply the equation by i and simplify where possible. (ii) Interpret each term physically. (iii) Cast the equation in the form of a conservation of energy statement. (iv) Intergrate the equation over one cycle to find that the phase difference between v and i must be acute.",
+      "options": [],
+      "answer": "$\\dfrac{d}{dt}\\left(\\dfrac{1}{2}L i^2 + \\dfrac{q^2}{2C}\\right) + i^2 R = v i$; integrating over one cycle gives $\\langle v i \\rangle = V_{\\text{rms}} I_{\\text{rms}}\\cos\\phi = I_{\\text{rms}}^2 R > 0 \\implies \\cos\\phi > 0$ (acute $\\phi$).",
+      "answerText": "$\\dfrac{d}{dt}(\\tfrac{1}{2}Li^2 + q^2/2C) + i^2 R = vi$; over one cycle $\\cos\\phi = I_{\\text{rms}}^2 R / (V_{\\text{rms}} I_{\\text{rms}}) > 0 \\implies \\phi$ is acute.",
+      "solution": "(i) Multiplying $L\\dfrac{di}{dt} + R i + \\dfrac{q}{C} = v$ by $i = \\dfrac{dq}{dt}$:\n$$L i\\dfrac{di}{dt} + i^2 R + \\dfrac{q}{C}\\dfrac{dq}{dt} = v i \\implies \\dfrac{d}{dt}\\left(\\dfrac{1}{2} L i^2\\right) + i^2 R + \\dfrac{d}{dt}\\left(\\dfrac{q^2}{2C}\\right) = v i.$$\n\n(ii) Physical meaning of each term:\n- $\\dfrac{d}{dt}(\\tfrac{1}{2} L i^2)$: rate of change of magnetic energy stored in $L$.\n- $\\dfrac{d}{dt}(q^2 / 2C)$: rate of change of electrostatic energy stored in $C$.\n- $i^2 R$: rate of Joule heat dissipation in $R$.\n- $v i$: instantaneous power supplied by the AC source.\n\n(iii) Energy conservation: **Rate of energy supplied by source = Rate of increase of stored electromagnetic energy + Rate of Joule heating**.\n\n(iv) Integrating over one full period $T$, the periodic stored energy terms return to their initial values ($\\Delta U_L = \\Delta U_C = 0$), leaving\n$$\\int_0^T v i\\,dt = \\int_0^T i^2 R\\,dt > 0 \\implies V_{\\text{rms}} I_{\\text{rms}}\\cos\\phi = I_{\\text{rms}}^2 R > 0 \\implies \\cos\\phi > 0.$$\nHence the phase angle $|\\phi| < \\pi/2$ is always **acute**."
+    },
+    {
+      "id": "ex-7-31",
+      "num": "7.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In the LCR circuit shown in Fig 7.7, the ac driving voltage is v = vm sin ωt. (i) Write down the equation of motion for q (t ). (ii) At t = t 0, the voltage source stops and R is short circuited. Now write down how much energy is stored in each of L and C. (iii) Describe subsequent motion of charges. R L C Fig. 7.7",
+      "options": [],
+      "answer": "(i) $L\\ddot{q} + R\\dot{q} + q/C = v_m \\sin(\\omega t)$; (ii) $U_L = \\tfrac{1}{2}L i_m^2 \\sin^2(\\omega t_0 + \\phi)$, $U_C = \\dfrac{i_m^2}{2\\omega^2 C}\\cos^2(\\omega t_0 + \\phi)$; (iii) Undamped free $LC$ oscillations at $\\omega_0 = 1/\\sqrt{LC}$.",
+      "answerText": "(i) $L\\ddot{q} + R\\dot{q} + q/C = v_m\\sin\\omega t$; (ii) $U_L = \\tfrac{1}{2}L i(t_0)^2$, $U_C = q(t_0)^2/(2C)$; (iii) Undamped SHM at $\\omega_0 = 1/\\sqrt{LC}$.",
+      "solution": "(i) Equation of motion for charge $q(t)$ (with $i = dq/dt$):\n$$L\\dfrac{d^2 q}{dt^2} + R\\dfrac{dq}{dt} + \\dfrac{q}{C} = v_m \\sin(\\omega t).$$\nSteady-state current is $i(t) = i_m \\sin(\\omega t + \\phi)$ with $i_m = \\dfrac{v_m}{\\sqrt{R^2 + (X_L - X_C)^2}}$, $\\tan\\phi = \\dfrac{X_C - X_L}{R}$, and $q(t) = -\\dfrac{i_m}{\\omega}\\cos(\\omega t + \\phi)$.\n\n(ii) At $t = t_0$, the energies stored in $L$ and $C$ are\n$$U_L = \\dfrac{1}{2} L i(t_0)^2 = \\dfrac{1}{2} L i_m^2 \\sin^2(\\omega t_0 + \\phi), \\qquad U_C = \\dfrac{q(t_0)^2}{2C} = \\dfrac{i_m^2}{2\\omega^2 C}\\cos^2(\\omega t_0 + \\phi).$$\n\n(iii) Once the source stops and $R$ is short-circuited, the equation becomes $L\\ddot{q} + q/C = 0$: the charge executes undamped simple harmonic ($LC$) oscillations of constant total energy $U_L + U_C$ at natural angular frequency $\\omega_0 = \\dfrac{1}{\\sqrt{LC}}$."
+    }
+  ]
+}

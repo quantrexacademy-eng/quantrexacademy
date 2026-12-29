@@ -1,0 +1,539 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch8-mechanical-properties-of-solids",
+  "chapterTitle": "Mechanical Properties of Solids",
+  "section": "exemplar",
+  "count": 29,
+  "questions": [
+    {
+      "id": "ex-9-1",
+      "num": "9.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Modulus of rigidity of ideal liquids is",
+      "options": [
+        {
+          "key": "a",
+          "text": "infinity"
+        },
+        {
+          "key": "b",
+          "text": "zero"
+        },
+        {
+          "key": "c",
+          "text": "unity"
+        },
+        {
+          "key": "d",
+          "text": "some finite small non-zero constant value"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "An ideal liquid cannot sustain any tangential (shearing) stress; it flows under the slightest tangential force. Hence, its modulus of rigidity (shear modulus $G$) is **zero**. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-9-2",
+      "num": "9.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The maximum load a wire can withstand without breaking, when its length is reduced to half of its original length, will",
+      "options": [
+        {
+          "key": "a",
+          "text": "be double"
+        },
+        {
+          "key": "b",
+          "text": "be half"
+        },
+        {
+          "key": "c",
+          "text": "be four times"
+        },
+        {
+          "key": "d",
+          "text": "remain same"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "The breaking force is $F_{\\max} = \\sigma_{\\text{breaking}} \\times A$, which depends only on the material's breaking stress and the cross-sectional area $A$, and is independent of the length of the wire. Hence, the maximum load will **remain the same**. Correct option: **(d)**."
+    },
+    {
+      "id": "ex-9-3",
+      "num": "9.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The temperature of a wire is doubled. The Young’s modulus of elasticity",
+      "options": [
+        {
+          "key": "a",
+          "text": "will also double"
+        },
+        {
+          "key": "b",
+          "text": "will become four times. ( c ) will remain same"
+        },
+        {
+          "key": "d",
+          "text": "will decrease"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "As temperature increases, interatomic separation increases and interatomic binding forces weaken, so the material becomes less stiff. Therefore, Young's modulus of elasticity **decreases**. Correct option: **(d)**."
+    },
+    {
+      "id": "ex-9-4",
+      "num": "9.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A spring is stretched by applying a load to its free end. The strain produced in the spring is",
+      "options": [
+        {
+          "key": "a",
+          "text": "volumetric"
+        },
+        {
+          "key": "b",
+          "text": "shear"
+        },
+        {
+          "key": "c",
+          "text": "longitudinal and shear"
+        },
+        {
+          "key": "d",
+          "text": "longitudinal"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "When a helical spring is stretched by a load, its overall length changes (longitudinal strain) while the wire of the spring undergoes twisting (shear strain). Thus, the strain produced is **longitudinal and shear**. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-9-5",
+      "num": "9.5",
+      "tag": "MCQ I",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A rigid bar of mass $M$ is supported symmetrically by three wires each of length $l$. Those at each end are of copper and the middle one is of iron. The ratio of their diameters, if each is to have the same tension, is: (a) $Y_{\\text{Cu}}/Y_{\\text{Fe}}$ (b) $\\sqrt{Y_{\\text{Fe}}/Y_{\\text{Cu}}}$ (c) $Y_{\\text{Fe}}^2/Y_{\\text{Cu}}^2$ (d) $Y_{\\text{Fe}}/Y_{\\text{Cu}}$.",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "Since the rigid bar is supported symmetrically, each wire has the same length $l$, tension $T$, and elongation $\\Delta l$.\n\nFrom $Y = \\dfrac{Tl}{(\\pi D^2/4)\\,\\Delta l}$, we get $D^2 \\propto \\dfrac{1}{Y}$, which gives:\n$$\\dfrac{D_{\\text{Cu}}}{D_{\\text{Fe}}} = \\sqrt{\\dfrac{Y_{\\text{Fe}}}{Y_{\\text{Cu}}}}$$\n\nCorrect option: **(b)**."
+    },
+    {
+      "id": "ex-9-6",
+      "num": "9.6",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A mild steel wire of length $2L$ and cross-sectional area $A$ is stretched, well within elastic limit, horizontally between two pillars (Fig. 9.1). A mass $m$ is suspended from the mid-point of the wire. Strain in the wire is: (a) $\\dfrac{x^2}{2L^2}$ (b) $\\dfrac{x}{L}$ (c) $\\dfrac{x^2}{L}$ (d) $\\dfrac{x^2}{2L}$.",
+      "options": [],
+      "answer": "(a)",
+      "answerText": "(a)",
+      "solution": "Half-length of the unstretched wire is $L$. When the midpoint is depressed by a small vertical distance $x$ ($x \\ll L$), the new half-length is $\\sqrt{L^2 + x^2}$.\n\nIncrease in total length:\n$$\\Delta (2L) = 2\\sqrt{L^2 + x^2} - 2L = 2L\\left[\\left(1 + \\dfrac{x^2}{L^2}\\right)^{1/2} - 1\\right] \\approx 2L\\left(\\dfrac{x^2}{2L^2}\\right) = \\dfrac{x^2}{L}$$\n\nTherefore, longitudinal strain:\n$$\\text{Strain} = \\dfrac{\\Delta (2L)}{2L} = \\dfrac{x^2}{2L^2}$$\n\nCorrect option: **(a)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuMTogV2lyZSBMb2FkZWQgYXQgTWlkcG9pbnQ8L3RleHQ+CiAgCiAgICA8cmVjdCB4PSI0MiIgeT0iNTUiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNDUiIGZpbGw9IiNjYmQ1ZTEiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxyZWN0IHg9IjMyMiIgeT0iNTUiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNDUiIGZpbGw9IiNjYmQ1ZTEiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxsaW5lIHgxPSI1OCIgeTE9Ijc1IiB4Mj0iMzIyIiB5Mj0iNzUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPgogICAgPHRleHQgeD0iMTkwIiB5PSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+Mkw8L3RleHQ+CiAgICA8bGluZSB4MT0iNTgiIHkxPSI3NSIgeDI9IjE5MCIgeTI9IjEyOCIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgPGxpbmUgeDE9IjE5MCIgeTE9IjEyOCIgeDI9IjMyMiIgeTI9Ijc1IiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iNzUiIHgyPSIxOTAiIHkyPSIxMjgiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIxMDYiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+eDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNSIgeT0iMTE0IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMyNTYzZWIiPuKImihMwrIgKyB4wrIpPC90ZXh0PgogICAgPGxpbmUgeDE9IjE5MCIgeTE9IjEyOCIgeDI9IjE5MCIgeTI9IjE1MiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPHJlY3QgeD0iMTcyIiB5PSIxNTIiIHdpZHRoPSIzNiIgaGVpZ2h0PSIyOCIgcng9IjQiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjOTkxYjFiIj5tPC90ZXh0PgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuMTogV2lyZSBMb2FkZWQgYXQgTWlkcG9pbnQ8L3RleHQ+CiAgCiAgICA8cmVjdCB4PSI0MiIgeT0iNTUiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNDUiIGZpbGw9IiNjYmQ1ZTEiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxyZWN0IHg9IjMyMiIgeT0iNTUiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNDUiIGZpbGw9IiNjYmQ1ZTEiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxsaW5lIHgxPSI1OCIgeTE9Ijc1IiB4Mj0iMzIyIiB5Mj0iNzUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPgogICAgPHRleHQgeD0iMTkwIiB5PSI2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+Mkw8L3RleHQ+CiAgICA8bGluZSB4MT0iNTgiIHkxPSI3NSIgeDI9IjE5MCIgeTI9IjEyOCIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgPGxpbmUgeDE9IjE5MCIgeTE9IjEyOCIgeDI9IjMyMiIgeTI9Ijc1IiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iNzUiIHgyPSIxOTAiIHkyPSIxMjgiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMiIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIxMDYiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+eDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNSIgeT0iMTE0IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMyNTYzZWIiPuKImihMwrIgKyB4wrIpPC90ZXh0PgogICAgPGxpbmUgeDE9IjE5MCIgeTE9IjEyOCIgeDI9IjE5MCIgeTI9IjE1MiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPHJlY3QgeD0iMTcyIiB5PSIxNTIiIHdpZHRoPSIzNiIgaGVpZ2h0PSIyOCIgcng9IjQiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjOTkxYjFiIj5tPC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-9-7",
+      "num": "9.7",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A rectangular frame is to be suspended symmetrically by two strings of equal length on two supports (Fig. 9.2). It can be done in one of the following three ways: (a), (b), or (c). The tension in the strings will be: (a) the same in all cases (b) least in (a) (c) least in (b) (d) least in (c).",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "Let each string make an angle $\\theta$ with the horizontal. For vertical equilibrium of the frame of mass $m$:\n$$2T\\sin\\theta = mg \\implies T = \\dfrac{mg}{2\\sin\\theta}$$\n\nTension $T$ is minimum when $\\sin\\theta$ is maximum, i.e., $\\theta = 90^\\circ$ (vertical strings), which is configuration **(b)**. Therefore, the tension is **least in (b)**. Correct option: **(c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuMjogU3ltbWV0cmljIEZyYW1lIFN1c3BlbnNpb248L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iMTYiIHkxPSI0NSIgeDI9IjEyMCIgeTI9IjQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGxpbmUgeDE9IjI1IiB5MT0iNDUiIHgyPSI0NSIgeTI9IjExMCIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGxpbmUgeDE9IjExMSIgeTE9IjQ1IiB4Mj0iOTEiIHkyPSIxMTAiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxyZWN0IHg9IjM4IiB5PSIxMTAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MiIgcng9IjMiIGZpbGw9IiNlZmY2ZmYiIHN0cm9rZT0iIzFlNDBhZiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjY4IiB5PSIxNzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPihhKSDOuCAmbHQ7IDkwwrA8L3RleHQ+CiAgICA8bGluZSB4MT0iMTQyIiB5MT0iNDUiIHgyPSIyNDYiIHkyPSI0NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIxNjgiIHkxPSI0NSIgeDI9IjE2OCIgeTI9IjExMCIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIyMjAiIHkxPSI0NSIgeDI9IjIyMCIgeTI9IjExMCIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxyZWN0IHg9IjE2NCIgeT0iMTEwIiB3aWR0aD0iNjAiIGhlaWdodD0iNDIiIHJ4PSIzIiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMwNDc4NTciIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgICA8dGV4dCB4PSIxOTQiIHk9IjE3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+KGIpIFZlcnRpY2FsIChUIG1pbik8L3RleHQ+CiAgICA8bGluZSB4MT0iMjY4IiB5MT0iNDUiIHgyPSIzNjgiIHkyPSI0NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIzMDQiIHkxPSI0NSIgeDI9IjI4OCIgeTI9IjExMCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGxpbmUgeDE9IjMzMiIgeTE9IjQ1IiB4Mj0iMzQ4IiB5Mj0iMTEwIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8cmVjdCB4PSIyODgiIHk9IjExMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjQyIiByeD0iMyIgZmlsbD0iI2ZlZjJmMiIgc3Ryb2tlPSIjYjkxYzFjIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPHRleHQgeD0iMzE4IiB5PSIxNzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPihjKSDOuCAmbHQ7IDkwwrA8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNDc1NTY5Ij5UID0gbWcgLyAoMiBzaW4gzrgpICDih5IgIGxlYXN0IHdoZW4gzrggPSA5MMKwICh2ZXJ0aWNhbCk8L3RleHQ+CiAgICAKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuMjogU3ltbWV0cmljIEZyYW1lIFN1c3BlbnNpb248L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iMTYiIHkxPSI0NSIgeDI9IjEyMCIgeTI9IjQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGxpbmUgeDE9IjI1IiB5MT0iNDUiIHgyPSI0NSIgeTI9IjExMCIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGxpbmUgeDE9IjExMSIgeTE9IjQ1IiB4Mj0iOTEiIHkyPSIxMTAiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxyZWN0IHg9IjM4IiB5PSIxMTAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI0MiIgcng9IjMiIGZpbGw9IiNlZmY2ZmYiIHN0cm9rZT0iIzFlNDBhZiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjY4IiB5PSIxNzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPihhKSDOuCAmbHQ7IDkwwrA8L3RleHQ+CiAgICA8bGluZSB4MT0iMTQyIiB5MT0iNDUiIHgyPSIyNDYiIHkyPSI0NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIxNjgiIHkxPSI0NSIgeDI9IjE2OCIgeTI9IjExMCIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIyMjAiIHkxPSI0NSIgeDI9IjIyMCIgeTI9IjExMCIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxyZWN0IHg9IjE2NCIgeT0iMTEwIiB3aWR0aD0iNjAiIGhlaWdodD0iNDIiIHJ4PSIzIiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMwNDc4NTciIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgICA8dGV4dCB4PSIxOTQiIHk9IjE3NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+KGIpIFZlcnRpY2FsIChUIG1pbik8L3RleHQ+CiAgICA8bGluZSB4MT0iMjY4IiB5MT0iNDUiIHgyPSIzNjgiIHkyPSI0NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIzMDQiIHkxPSI0NSIgeDI9IjI4OCIgeTI9IjExMCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGxpbmUgeDE9IjMzMiIgeTE9IjQ1IiB4Mj0iMzQ4IiB5Mj0iMTEwIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8cmVjdCB4PSIyODgiIHk9IjExMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjQyIiByeD0iMyIgZmlsbD0iI2ZlZjJmMiIgc3Ryb2tlPSIjYjkxYzFjIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPHRleHQgeD0iMzE4IiB5PSIxNzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPihjKSDOuCAmbHQ7IDkwwrA8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNDc1NTY5Ij5UID0gbWcgLyAoMiBzaW4gzrgpICDih5IgIGxlYXN0IHdoZW4gzrggPSA5MMKwICh2ZXJ0aWNhbCk8L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-9-8",
+      "num": "9.8",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider two cylindrical rods of identical dimensions, one of rubber and the other of steel. Both the rods are fixed rigidly at one end to the roof. A mass M is attached to each of the free ends at the centre of the rods. (a) Both the rods will elongate but there shall be no perceptible change in shape. (b) The steel rod will elongate and change shape but the rubber rod will only elongate. (c) The steel rod will elongate without any perceptible change in shape, but the rubber rod will elongate and the shape of the bottom edge will change to an ellipse. (d) The steel rod will elongate, without any perceptible change in shape, but the rubber rod will elongate with the shape of the bottom edge tapered to a tip at the centre.",
+      "options": [],
+      "answer": "(d)",
+      "answerText": "(d)",
+      "solution": "Steel has a very high Young's modulus and shear modulus, so under the load $M$ it elongates negligibly without any perceptible change in shape. Rubber has a much smaller Young's modulus and shear modulus, so it elongates noticeably and the central region where the load is attached stretches more than the outer edge, tapering the bottom edge to a tip at the centre.\n\nCorrect option: **(d)**."
+    },
+    {
+      "id": "ex-9-9",
+      "num": "9.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The stress-strain graphs for two materials are shown in Fig. 9.3 (assume same scale).",
+      "options": [
+        {
+          "key": "a",
+          "text": "Material (ii) is more elastic than material (i) and hence material (ii) is more brittle"
+        },
+        {
+          "key": "b",
+          "text": "Material (i) and (ii) have the same elasticity and the same brittleness"
+        },
+        {
+          "key": "c",
+          "text": "Material (ii) is elastic over a larger region of strain as compared to (i)"
+        },
+        {
+          "key": "d",
+          "text": "Material (ii) is more brittle than material (i)"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "answerText": "(c), (d)",
+      "solution": "From the two stress–strain curves drawn to the same scale:\n- The linear elastic region of material (ii) extends over a larger range of strain than that of material (i), so **(c)** is true.\n- After the elastic limit, material (ii) fractures almost immediately with a very small plastic region, whereas material (i) shows a large plastic region. Hence material (ii) is more brittle than material (i), so **(d)** is true.\n\nCorrect options: **(c), (d)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuMzogU3RyZXNz4oCTU3RyYWluIEN1cnZlcyAoaSkgdnMgKGlpKTwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSIzOCIgeTE9IjE4MCIgeDI9IjE3NSIgeTI9IjE4MCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iMzgiIHkxPSIxODAiIHgyPSIzOCIgeTI9IjQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxwYXRoIGQ9Ik0gMzggMTgwIEwgNzUgOTUgUSAxMTAgNzIgMTU1IDgyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNTUiIGN5PSI4MiIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPgogICAgPHRleHQgeD0iMTA2IiB5PSI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5NYXRlcmlhbCAoaSkg4oCUIER1Y3RpbGU8L3RleHQ+CiAgICA8dGV4dCB4PSIxMDYiIHk9IjE5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+U3RyYWluPC90ZXh0PgogICAgPHRleHQgeD0iMjAiIHk9IjExMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIwIDExMikiPlN0cmVzczwvdGV4dD4KICAgIDxsaW5lIHgxPSIyMTUiIHkxPSIxODAiIHgyPSIzNjAiIHkyPSIxODAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjIxNSIgeTE9IjE4MCIgeDI9IjIxNSIgeTI9IjQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxwYXRoIGQ9Ik0gMjE1IDE4MCBMIDMxMCA3NSBRIDMyMiA2NSAzMzAgNjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDxjaXJjbGUgY3g9IjMzMCIgY3k9IjY4IiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+CiAgICA8dGV4dCB4PSIyODgiIHk9IjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM3YzNhZWQiPk1hdGVyaWFsIChpaSkg4oCUIEJyaXR0bGU8L3RleHQ+CiAgICA8dGV4dCB4PSIyODgiIHk9IjE5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+U3RyYWluPC90ZXh0PgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuMzogU3RyZXNz4oCTU3RyYWluIEN1cnZlcyAoaSkgdnMgKGlpKTwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSIzOCIgeTE9IjE4MCIgeDI9IjE3NSIgeTI9IjE4MCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iMzgiIHkxPSIxODAiIHgyPSIzOCIgeTI9IjQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxwYXRoIGQ9Ik0gMzggMTgwIEwgNzUgOTUgUSAxMTAgNzIgMTU1IDgyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNTUiIGN5PSI4MiIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPgogICAgPHRleHQgeD0iMTA2IiB5PSI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5NYXRlcmlhbCAoaSkg4oCUIER1Y3RpbGU8L3RleHQ+CiAgICA8dGV4dCB4PSIxMDYiIHk9IjE5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+U3RyYWluPC90ZXh0PgogICAgPHRleHQgeD0iMjAiIHk9IjExMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIwIDExMikiPlN0cmVzczwvdGV4dD4KICAgIDxsaW5lIHgxPSIyMTUiIHkxPSIxODAiIHgyPSIzNjAiIHkyPSIxODAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjIxNSIgeTE9IjE4MCIgeDI9IjIxNSIgeTI9IjQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxwYXRoIGQ9Ik0gMjE1IDE4MCBMIDMxMCA3NSBRIDMyMiA2NSAzMzAgNjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdjM2FlZCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDxjaXJjbGUgY3g9IjMzMCIgY3k9IjY4IiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+CiAgICA8dGV4dCB4PSIyODgiIHk9IjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM3YzNhZWQiPk1hdGVyaWFsIChpaSkg4oCUIEJyaXR0bGU8L3RleHQ+CiAgICA8dGV4dCB4PSIyODgiIHk9IjE5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+U3RyYWluPC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-9-10",
+      "num": "9.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A wire is suspended from the ceiling and stretched under the action of a weight F suspended from its other end. The force exerted by the ceiling on it is equal and opposite to the weight.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Tensile stress at any cross section A of the wire is F/A"
+        },
+        {
+          "key": "b",
+          "text": "Tensile stress at any cross section is zero"
+        },
+        {
+          "key": "c",
+          "text": "Tensile stress at any cross section A of the wire is 2F/A"
+        },
+        {
+          "key": "d",
+          "text": "Tension at any cross section A of the wire is F"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Consider any cross-section of the wire in equilibrium. The lower part is pulled downward by weight $F$, so the upper part must exert an upward tension $T = F$ across that cross-section.\n- Tension at any cross-section is $F$ $\\implies$ **(d)** is true.\n- Tensile stress at any cross-section of area $A$ is $\\sigma = \\dfrac{F}{A}$ $\\implies$ **(a)** is true.\n\nCorrect options: **(a), (d)**."
+    },
+    {
+      "id": "ex-9-11",
+      "num": "9.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A rod of length $l$ and negligible mass is suspended at its two ends by two wires of steel (wire A) and aluminium (wire B) of equal lengths (Fig. 9.4). The cross-sectional areas of wires A and B are $1.0\\ \\text{mm}^2$ and $2.0\\ \\text{mm}^2$, respectively ($Y_{\\text{Al}} = 70 \\times 10^{9}\\ \\text{N m}^{-2}$ and $Y_{\\text{steel}} = 200 \\times 10^{9}\\ \\text{N m}^{-2}$).",
+      "options": [
+        {
+          "key": "a",
+          "text": "Mass m should be suspended close to wire A to have equal stresses in both the wires"
+        },
+        {
+          "key": "b",
+          "text": "Mass m should be suspended close to B to have equal stresses in both the wires"
+        },
+        {
+          "key": "c",
+          "text": "Mass m should be suspended at the middle of the wires to have equal stresses in both the wires"
+        },
+        {
+          "key": "d",
+          "text": "Mass m should be suspended close to wire A to have equal strain in both wires"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "Let mass $m$ be suspended at distance $x$ from wire A (steel) and $l - x$ from wire B (Al). Taking moments about the point of suspension gives $T_A x = T_B (l - x)$, so $\\dfrac{T_A}{T_B} = \\dfrac{l - x}{x}$.\n\n- **For equal stress** ($T_A / A_A = T_B / A_B$):\n$$\\dfrac{T_A}{T_B} = \\dfrac{A_A}{A_B} = \\dfrac{1.0}{2.0} = \\dfrac{1}{2} \\implies \\dfrac{l - x}{x} = \\dfrac{1}{2} \\implies x = \\dfrac{2l}{3}$$\nThus $m$ must be suspended closer to wire B $\\implies$ **(b)** is true.\n\n- **For equal strain** ($T_A / (A_A Y_A) = T_B / (A_B Y_B)$):\n$$\\dfrac{T_A}{T_B} = \\dfrac{A_A Y_A}{A_B Y_B} = \\dfrac{1.0 \\times 200}{2.0 \\times 70} = \\dfrac{10}{7} \\implies \\dfrac{l - x}{x} = \\dfrac{10}{7} \\implies x = \\dfrac{7l}{17} < \\dfrac{l}{2}$$\nThus $m$ must be suspended closer to wire A $\\implies$ **(d)** is true.\n\nCorrect options: **(b), (d)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuNDogUm9kIFN1c3BlbmRlZCBieSBTdGVlbCAmYW1wOyBBbCBXaXJlczwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI1MCIgeTE9IjQwIiB4Mj0iMzMwIiB5Mj0iNDAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8bGluZSB4MT0iOTUiIHkxPSI0MCIgeDI9Ijk1IiB5Mj0iMTM1IiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8bGluZSB4MT0iMjg1IiB5MT0iNDAiIHgyPSIyODUiIHkyPSIxMzUiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDx0ZXh0IHg9Ijg0IiB5PSI5MiIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMjU2M2ViIj5BIChTdGVlbCk8L3RleHQ+CiAgICA8dGV4dCB4PSI4NCIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzQ3NTU2OSI+MS4wIG1twrI8L3RleHQ+CiAgICA8dGV4dCB4PSIyOTYiIHk9IjkyIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwNTk2NjkiPkIgKEFsKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI5NiIgeT0iMTA2IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzQ3NTU2OSI+Mi4wIG1twrI8L3RleHQ+CiAgICA8cmVjdCB4PSI4NSIgeT0iMTM1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjEwIiByeD0iMiIgZmlsbD0iIzk0YTNiOCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuMyIvPgogICAgPGxpbmUgeDE9IjE3NSIgeTE9IjE0NSIgeDI9IjE3NSIgeTI9IjE2OCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPHJlY3QgeD0iMTU3IiB5PSIxNjgiIHdpZHRoPSIzNiIgaGVpZ2h0PSIyNiIgcng9IjQiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE3NSIgeT0iMTg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjOTkxYjFiIj5tPC90ZXh0PgogICAgPHRleHQgeD0iMTM1IiB5PSIxNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0NzU1NjkiPng8L3RleHQ+CiAgICA8dGV4dCB4PSIyMzUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+bCDiiJIgeDwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuNDogUm9kIFN1c3BlbmRlZCBieSBTdGVlbCAmYW1wOyBBbCBXaXJlczwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI1MCIgeTE9IjQwIiB4Mj0iMzMwIiB5Mj0iNDAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8bGluZSB4MT0iOTUiIHkxPSI0MCIgeDI9Ijk1IiB5Mj0iMTM1IiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8bGluZSB4MT0iMjg1IiB5MT0iNDAiIHgyPSIyODUiIHkyPSIxMzUiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDx0ZXh0IHg9Ijg0IiB5PSI5MiIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMjU2M2ViIj5BIChTdGVlbCk8L3RleHQ+CiAgICA8dGV4dCB4PSI4NCIgeT0iMTA2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzQ3NTU2OSI+MS4wIG1twrI8L3RleHQ+CiAgICA8dGV4dCB4PSIyOTYiIHk9IjkyIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwNTk2NjkiPkIgKEFsKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI5NiIgeT0iMTA2IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzQ3NTU2OSI+Mi4wIG1twrI8L3RleHQ+CiAgICA8cmVjdCB4PSI4NSIgeT0iMTM1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjEwIiByeD0iMiIgZmlsbD0iIzk0YTNiOCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuMyIvPgogICAgPGxpbmUgeDE9IjE3NSIgeTE9IjE0NSIgeDI9IjE3NSIgeTI9IjE2OCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPHJlY3QgeD0iMTU3IiB5PSIxNjgiIHdpZHRoPSIzNiIgaGVpZ2h0PSIyNiIgcng9IjQiIGZpbGw9IiNmZWUyZTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjE3NSIgeT0iMTg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjOTkxYjFiIj5tPC90ZXh0PgogICAgPHRleHQgeD0iMTM1IiB5PSIxNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0NzU1NjkiPng8L3RleHQ+CiAgICA8dGV4dCB4PSIyMzUiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+bCDiiJIgeDwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-9-12",
+      "num": "9.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "For an ideal liquid",
+      "options": [
+        {
+          "key": "a",
+          "text": "the bulk modulus is infinite"
+        },
+        {
+          "key": "b",
+          "text": "the bulk modulus is zero"
+        },
+        {
+          "key": "c",
+          "text": "the shear modulus is infinite"
+        },
+        {
+          "key": "d",
+          "text": "the shear modulus is zero"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "An ideal liquid is completely incompressible ($\\Delta V = 0$), so its bulk modulus $B = -\\dfrac{\\Delta P}{\\Delta V / V} = \\infty$ $\\implies$ **(a)** is true.\n\nIt also cannot sustain any tangential (shearing) stress, so its shear modulus $G = 0$ $\\implies$ **(d)** is true.\n\nCorrect options: **(a), (d)**."
+    },
+    {
+      "id": "ex-9-13",
+      "num": "9.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A copper and a steel wire of the same diameter are connected end to end. A deforming force F is applied to this composite wire which causes a total elongation of 1cm. The two wires will have",
+      "options": [
+        {
+          "key": "a",
+          "text": "the same stress"
+        },
+        {
+          "key": "b",
+          "text": "different stress"
+        },
+        {
+          "key": "c",
+          "text": "the same strain"
+        },
+        {
+          "key": "d",
+          "text": "different strain"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Because the copper and steel wires are connected end to end (in series), both experience the same tension $F$. Since they have the same diameter, their cross-sectional areas $A$ are equal, so both have the **same stress** $\\sigma = F/A$ $\\implies$ **(a)** is true.\n\nSince $\\text{Strain} = \\dfrac{\\sigma}{Y}$ and $Y_{\\text{Cu}} \\neq Y_{\\text{steel}}$, the two wires have **different strains** $\\implies$ **(d)** is true.\n\nCorrect options: **(a), (d)**."
+    },
+    {
+      "id": "ex-9-14",
+      "num": "9.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The Young’s modulus for steel is much more than that for rubber. For the same longitudinal strain, which one will have greater tensile stress?",
+      "options": [],
+      "answer": "Steel",
+      "answerText": "Steel",
+      "solution": "Tensile stress is given by $\\sigma = Y \\times \\text{strain}$. For the same longitudinal strain, $\\sigma \\propto Y$. Since $Y_{\\text{steel}} > Y_{\\text{rubber}}$, **steel** will have the greater tensile stress."
+    },
+    {
+      "id": "ex-9-15",
+      "num": "9.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is stress a vector quantity ?",
+      "options": [],
+      "answer": "No",
+      "answerText": "No",
+      "solution": "**No.** Stress is a **tensor** quantity (not a vector), because specifying stress at a point requires both the direction of the internal force and the orientation (normal direction) of the area element on which it acts."
+    },
+    {
+      "id": "ex-9-16",
+      "num": "9.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Identical springs of steel and copper are equally stretched. On which, more work will have to be done?",
+      "options": [],
+      "answer": "Steel",
+      "answerText": "Steel",
+      "solution": "When two identical springs are equally stretched by the same extension $x$, the work done is $W = \\dfrac{1}{2}kx^2$. Since the spring constant $k$ is proportional to the shear modulus (and Young's modulus) of the material, and $Y_{\\text{steel}} > Y_{\\text{copper}}$, we have $k_{\\text{steel}} > k_{\\text{copper}}$.\n\nHence, more work will have to be done on the **steel** spring. (Note: If they were stretched by the same force $F$, then $W = \\dfrac{F^2}{2k}$ would be larger for copper.)"
+    },
+    {
+      "id": "ex-9-17",
+      "num": "9.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What is the Young’s modulus for a perfect rigid body ?",
+      "options": [],
+      "answer": "Infinite",
+      "answerText": "Infinite",
+      "solution": "A perfectly rigid body undergoes zero deformation ($\\Delta L = 0$, so strain $= 0$) under any finite deforming force. Therefore, $Y = \\dfrac{\\text{Stress}}{\\text{Strain}} = \\infty$ (**infinite**)."
+    },
+    {
+      "id": "ex-9-18",
+      "num": "9.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What is the Bulk modulus for a perfect rigid body ?",
+      "options": [],
+      "answer": "Infinite",
+      "answerText": "Infinite",
+      "solution": "A perfectly rigid body undergoes zero change in volume ($\\Delta V = 0$) under any applied pressure. Therefore, $B = -\\dfrac{\\Delta P}{\\Delta V / V} = \\infty$ (**infinite**)."
+    },
+    {
+      "id": "ex-9-19",
+      "num": "9.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A wire of length L and radius r is clamped rigidly at one end. When the other end of the wire is pulled by a force f, its length increases by l. Another wire of the same material of length 2L and radius 2r, is pulled by a force 2f. Find the increase in length of this wire.",
+      "options": [],
+      "answer": "$l$",
+      "answerText": "$l$",
+      "solution": "For the first wire of length $L$, radius $r$, force $f$, and elongation $l$:\n$$Y = \\dfrac{f L}{\\pi r^2 l}$$\n\nFor the second wire of the same material with length $2L$, radius $2r$, and force $2f$, let the elongation be $l'$:\n$$l' = \\dfrac{(2f)(2L)}{\\pi (2r)^2 Y} = \\dfrac{4fL}{4\\pi r^2 Y} = \\dfrac{fL}{\\pi r^2 Y} = l$$\n\nHence, the increase in length of the second wire is also $l$."
+    },
+    {
+      "id": "ex-9-20",
+      "num": "9.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A steel rod ($Y = 2.0 \\times 10^{11}\\ \\text{N m}^{-2}$ and $\\alpha = 10^{-5}\\ ^\\circ\\text{C}^{-1}$) of length $1\\ \\text{m}$ and area of cross-section $1\\ \\text{cm}^2$ is heated from $0^\\circ\\text{C}$ to $200^\\circ\\text{C}$, without being allowed to extend or bend. What is the tension produced in the rod?",
+      "options": [],
+      "answer": "$4 \\times 10^{4}\\ \\text{N}$",
+      "answerText": "$4 \\times 10^{4}\\ \\text{N}$",
+      "solution": "Given: $Y = 2.0 \\times 10^{11}\\ \\text{N m}^{-2}$, $\\alpha = 10^{-5}\\ ^\\circ\\text{C}^{-1}$, $A = 1\\ \\text{cm}^2 = 10^{-4}\\ \\text{m}^2$, $\\Delta T = 200 - 0 = 200^\\circ\\text{C}$.\n\nThermal strain prevented by the rigid supports:\n$$\\dfrac{\\Delta l}{l} = \\alpha \\Delta T = 10^{-5} \\times 200 = 2 \\times 10^{-3}$$\n\nCompressive force (tension) produced in the rod:\n$$F = Y A \\dfrac{\\Delta l}{l} = (2.0 \\times 10^{11}) \\times 10^{-4} \\times (2 \\times 10^{-3}) = 4 \\times 10^{4}\\ \\text{N}$$"
+    },
+    {
+      "id": "ex-9-21",
+      "num": "9.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "To what depth must a rubber ball be taken in deep sea so that its volume is decreased by $0.1\\%$? (The bulk modulus of rubber is $9.8 \\times 10^{8}\\ \\text{N m}^{-2}$, and the density of sea water is $10^{3}\\ \\text{kg m}^{-3}$.)",
+      "options": [],
+      "answer": "$100\\ \\text{m}$",
+      "answerText": "$100\\ \\text{m}$",
+      "solution": "Given: $\\dfrac{\\Delta V}{V} = 0.1\\% = 10^{-3}$, $B = 9.8 \\times 10^{8}\\ \\text{N m}^{-2}$, $\\rho = 10^{3}\\ \\text{kg m}^{-3}$, $g = 9.8\\ \\text{m s}^{-2}$.\n\nAt depth $h$, the excess hydrostatic pressure is $\\Delta P = \\rho g h$. Using $B = \\dfrac{\\Delta P}{\\Delta V / V}$:\n$$\\rho g h = B \\dfrac{\\Delta V}{V} \\implies h = \\dfrac{B (\\Delta V / V)}{\\rho g} = \\dfrac{9.8 \\times 10^{8} \\times 10^{-3}}{10^{3} \\times 9.8} = 100\\ \\text{m}$$"
+    },
+    {
+      "id": "ex-9-22",
+      "num": "9.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A truck is pulling a car out of a ditch by means of a steel cable that is 9.1 m long and has a radius of 5 mm. When the car just begins to move, the tension in the cable is 800 N. How much has the cable stretched? (Young’s modulus for steel is $2 \\times 10^{11}$ Nm–2.)",
+      "options": [],
+      "answer": "$4.64 \\times 10^{-4}\\ \\text{m}$ (or $0.464\\ \\text{mm}$)",
+      "answerText": "$4.64 \\times 10^{-4}\\ \\text{m}$ (or $0.464\\ \\text{mm}$)",
+      "solution": "Given: $L = 9.1\\ \\text{m}$, $r = 5\\ \\text{mm} = 5 \\times 10^{-3}\\ \\text{m}$, $F = 800\\ \\text{N}$, $Y = 2 \\times 10^{11}\\ \\text{N m}^{-2}$.\n\nCross-sectional area: $A = \\pi r^2 = \\pi (5 \\times 10^{-3})^2 = 7.854 \\times 10^{-5}\\ \\text{m}^2$.\nElongation of the cable:\n$$\\Delta L = \\dfrac{FL}{AY} = \\dfrac{800 \\times 9.1}{7.854 \\times 10^{-5} \\times 2 \\times 10^{11}} \\approx 4.64 \\times 10^{-4}\\ \\text{m} = 0.464\\ \\text{mm}$$"
+    },
+    {
+      "id": "ex-9-23",
+      "num": "9.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two identical solid balls, one of ivory and the other of wet-clay, are dropped from the same height on the floor. Which one will rise to a greater height after striking the floor and why?",
+      "options": [],
+      "answer": "As the ivory ball is more elastic than the wet-clay ball, it will tend to retain its shape instantaneously after the collision. Hence, there will be a large energy and momentum transfer compared to the wet clay ball. Thus, the ivory ball will rise higher after the collision.",
+      "answerText": "As the ivory ball is more elastic than the wet-clay ball, it will tend to retain its shape instantaneously after the collision. Hence, there will be a large energy and momentum transfer compared to the wet clay ball. Thus, the ivory ball will rise higher after the collision.",
+      "solution": "The **ivory ball** will rise to a greater height. Ivory is much more elastic than wet clay, so after striking the floor it regains its original shape almost instantaneously, converting nearly all of its elastic potential energy back into kinetic energy (higher coefficient of restitution). Wet clay is nearly plastic and gets permanently deformed, dissipating almost all its kinetic energy as heat and deformation work."
+    },
+    {
+      "id": "ex-9-24",
+      "num": "9.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider a long steel bar under a tensile stress due to forces $F$ acting at the edges along the length of the bar (Fig. 9.5). Consider a plane making an angle $\\theta$ with the length. What are the tensile and shearing stresses on this plane? (a) For what angle is the tensile stress a maximum? (b) For what angle is the shearing stress a maximum?",
+      "options": [],
+      "answer": "$\\sigma_n = \\dfrac{F}{A}\\sin^2\\theta$, $\\tau = \\dfrac{F}{2A}\\sin 2\\theta$; (a) $\\theta = 90^\\circ$, (b) $\\theta = 45^\\circ$",
+      "answerText": "$\\sigma_n = \\dfrac{F}{A}\\sin^2\\theta$, $\\tau = \\dfrac{F}{2A}\\sin 2\\theta$; (a) $\\theta = 90^\\circ$, (b) $\\theta = 45^\\circ$",
+      "solution": "Let $A$ be the normal cross-sectional area of the bar. The inclined plane $aa'$ makes an angle $\\theta$ with the length, so its area is:\n$$A' = \\dfrac{A}{\\sin\\theta}$$\n\nResolving the axial force $F$ into components normal and parallel to the plane $aa'$:\n- Normal component: $F_n = F\\sin\\theta$\n- Tangential (shearing) component: $F_t = F\\cos\\theta$\n\nTherefore, the stresses on the inclined plane are:\n$$\\sigma_n = \\dfrac{F_n}{A'} = \\dfrac{F\\sin\\theta}{A / \\sin\\theta} = \\dfrac{F}{A}\\sin^2\\theta$$\n$$\\tau = \\dfrac{F_t}{A'} = \\dfrac{F\\cos\\theta}{A / \\sin\\theta} = \\dfrac{F}{A}\\sin\\theta\\cos\\theta = \\dfrac{F}{2A}\\sin 2\\theta$$\n\n(a) Tensile stress $\\sigma_n$ is maximum when $\\sin^2\\theta = 1$, i.e., $\\theta = 90^\\circ$.\n(b) Shearing stress $\\tau$ is maximum when $\\sin 2\\theta = 1$, i.e., $\\theta = 45^\\circ$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuNTogU3RyZXNzIG9uIGFuIEluY2xpbmVkIFBsYW5lPC90ZXh0PgogIAogICAgPHJlY3QgeD0iODUiIHk9Ijg1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjZWZmNmZmIiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8bGluZSB4MT0iMTU1IiB5MT0iMTQ1IiB4Mj0iMjI1IiB5Mj0iODUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDx0ZXh0IHg9IjIyOCIgeT0iODAiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPmE8L3RleHQ+CiAgICA8dGV4dCB4PSIxNDgiIHk9IjE2MCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+YeKAsjwvdGV4dD4KICAgIDxwYXRoIGQ9Ik0gMTgwIDE0NSBBIDI1IDI1IDAgMCAwIDE3MyAxMjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjE4NiIgeT0iMTM4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDU5NjY5Ij7OuDwvdGV4dD4KICAgIDxsaW5lIHgxPSI4NSIgeTE9IjExNSIgeDI9IjMyIiB5Mj0iMTE1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+CiAgICA8dGV4dCB4PSIyNCIgeT0iMTE5IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5GPC90ZXh0PgogICAgPGxpbmUgeDE9IjI5NSIgeTE9IjExNSIgeDI9IjM0OCIgeTI9IjExNSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPgogICAgPHRleHQgeD0iMzU4IiB5PSIxMTkiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkY8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE4NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij7Pg+KCmSA9IChGL0EpIHNpbsKyzrggICB8ICAgz4QgPSAoRi8yQSkgc2luIDLOuDwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDkuNTogU3RyZXNzIG9uIGFuIEluY2xpbmVkIFBsYW5lPC90ZXh0PgogIAogICAgPHJlY3QgeD0iODUiIHk9Ijg1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjZWZmNmZmIiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8bGluZSB4MT0iMTU1IiB5MT0iMTQ1IiB4Mj0iMjI1IiB5Mj0iODUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDx0ZXh0IHg9IjIyOCIgeT0iODAiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPmE8L3RleHQ+CiAgICA8dGV4dCB4PSIxNDgiIHk9IjE2MCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+YeKAsjwvdGV4dD4KICAgIDxwYXRoIGQ9Ik0gMTgwIDE0NSBBIDI1IDI1IDAgMCAwIDE3MyAxMjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA1OTY2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjE4NiIgeT0iMTM4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDU5NjY5Ij7OuDwvdGV4dD4KICAgIDxsaW5lIHgxPSI4NSIgeTE9IjExNSIgeDI9IjMyIiB5Mj0iMTE1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+CiAgICA8dGV4dCB4PSIyNCIgeT0iMTE5IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5GPC90ZXh0PgogICAgPGxpbmUgeDE9IjI5NSIgeTE9IjExNSIgeDI9IjM0OCIgeTI9IjExNSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPgogICAgPHRleHQgeD0iMzU4IiB5PSIxMTkiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkY8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE4NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij7Pg+KCmSA9IChGL0EpIHNpbsKyzrggICB8ICAgz4QgPSAoRi8yQSkgc2luIDLOuDwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-9-25",
+      "num": "9.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(a) A steel wire of mass $\\mu$ per unit length with a circular cross-section has a radius of $0.1\\ \\text{cm}$. The wire is of length $10\\ \\text{m}$ when measured lying horizontal, and hangs from a hook on the wall. A mass of $25\\ \\text{kg}$ is hung from the free end of the wire. Assuming the wire to be uniform and lateral strains $\\ll$ longitudinal strains, find the extension in the length of the wire. The density of steel is $7860\\ \\text{kg m}^{-3}$ (Young's modulus $Y = 2 \\times 10^{11}\\ \\text{N m}^{-2}$). (b) If the yield strength of steel is $2.5 \\times 10^{8}\\ \\text{N m}^{-2}$, what is the maximum weight that can be hung at the lower end of the wire?",
+      "options": [],
+      "answer": "(a) $3.92 \\times 10^{-3}\\ \\text{m}$ (or $3.92\\ \\text{mm}$)  (b) $783\\ \\text{N}$ (mass $\\approx 80\\ \\text{kg}$)",
+      "answerText": "(a) $3.92 \\times 10^{-3}\\ \\text{m}$ (or $3.92\\ \\text{mm}$)  (b) $783\\ \\text{N}$ (mass $\\approx 80\\ \\text{kg}$)",
+      "solution": "Given: $r = 10^{-3}\\ \\text{m} \\implies A = \\pi r^2 = 3.1416 \\times 10^{-6}\\ \\text{m}^2$, $L = 10\\ \\text{m}$, $M = 25\\ \\text{kg}$, $\\rho = 7860\\ \\text{kg m}^{-3}$, $Y = 2 \\times 10^{11}\\ \\text{N m}^{-2}$.\nMass per unit length: $\\mu = \\rho A = 7860 \\times 3.1416 \\times 10^{-6} = 0.0247\\ \\text{kg m}^{-1}$.\n\n(a) At a distance $x$ from the lower end, the tension is $T(x) = Mg + \\mu g x$. The elongation of an element $dx$ is $d(\\Delta L) = \\dfrac{T(x)\\,dx}{AY}$. Integrating from $0$ to $L$:\n$$\\Delta L = \\dfrac{1}{AY}\\int_0^L (Mg + \\mu g x)\\,dx = \\dfrac{MgL + \\frac{1}{2}\\mu g L^2}{AY}$$\nHere $MgL = 25 \\times 9.8 \\times 10 = 2450\\ \\text{N m}$ and $\\frac{1}{2}\\mu g L^2 = 0.5 \\times 0.0247 \\times 9.8 \\times 100 = 12.1\\ \\text{N m}$, while $AY = 6.283 \\times 10^5\\ \\text{N}$.\n$$\\Delta L = \\dfrac{2450 + 12.1}{6.283 \\times 10^5} \\approx 3.92 \\times 10^{-3}\\ \\text{m} = 3.92\\ \\text{mm}$$\n\n(b) Maximum tension occurs at the top hook ($x = L$): $T_{\\max} = W_{\\max} + \\mu g L = \\sigma_y A$.\n$$W_{\\max} = \\sigma_y A - \\mu g L = (2.5 \\times 10^8)(3.1416 \\times 10^{-6}) - 0.0247 \\times 9.8 \\times 10 = 785.4 - 2.4 = 783\\ \\text{N}$$\n(Corresponding to a maximum hanging mass of $\\approx 80\\ \\text{kg}$.)"
+    },
+    {
+      "id": "ex-9-26",
+      "num": "9.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A steel rod of length 2l, cross sectional area A and mass M is set rotating in a horizontal plane about an axis passing through the centre. If Y is the Young’s modulus for steel, find the extension in the length of the rod. (Assume the rod is uniform.)",
+      "options": [],
+      "answer": "$\\dfrac{M\\omega^2 l^2}{3AY}$ (total extension of the rod of length $2l$)",
+      "answerText": "$\\dfrac{M\\omega^2 l^2}{3AY}$ (total extension of the rod of length $2l$)",
+      "solution": "Let $\\mu = \\dfrac{M}{2l}$ be the mass per unit length and $\\omega$ be the angular velocity. Consider an element of length $dr$ at distance $r$ from the centre.\n\nFor centripetal acceleration of the element:\n$$T(r) - T(r + dr) = \\mu\\,dr\\,\\omega^2 r \\implies -\\dfrac{dT}{dr} = \\mu\\omega^2 r$$\n\nIntegrating with $T(l) = 0$ at the free end:\n$$T(r) = \\dfrac{1}{2}\\mu\\omega^2(l^2 - r^2)$$\n\nThe extension of one half of the rod (from $r = 0$ to $r = l$) is:\n$$\\delta_{\\text{half}} = \\int_0^l \\dfrac{T(r)\\,dr}{AY} = \\dfrac{\\mu\\omega^2}{2AY}\\int_0^l (l^2 - r^2)\\,dr = \\dfrac{\\mu\\omega^2}{2AY}\\left(\\dfrac{2l^3}{3}\\right) = \\dfrac{\\mu\\omega^2 l^3}{3AY}$$\n\nTotal extension of the entire rod (both halves), substituting $\\mu = M / (2l)$:\n$$\\Delta(2l) = 2\\delta_{\\text{half}} = \\dfrac{2\\mu\\omega^2 l^3}{3AY} = \\dfrac{M\\omega^2 l^2}{3AY}$$"
+    },
+    {
+      "id": "ex-9-27",
+      "num": "9.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An equilateral triangle ABC is formed by two Cu rods AB and BC and one Al rod. It is heated in such a way that temperature of each rod increases by ∆T. Find change in the angle ABC. [Coeff. of linear expansion for Cu is α1 ,Coeff. of linear expansion for Al is α 2 ]",
+      "options": [],
+      "answer": "$\\Delta\\theta = \\dfrac{2(\\alpha_2 - \\alpha_1)\\Delta T}{\\sqrt{3}}$",
+      "answerText": "$\\Delta\\theta = \\dfrac{2(\\alpha_2 - \\alpha_1)\\Delta T}{\\sqrt{3}}$",
+      "solution": "Let the equilateral triangle have initial side $l_1 = AB = l$ (Cu), $l_3 = BC = l$ (Cu), and $l_2 = AC = l$ (Al), with $\\angle ABC = \\theta = 60^\\circ$.\n\nBy the cosine rule:\n$$\\cos\\theta = \\dfrac{l_1^2 + l_3^2 - l_2^2}{2l_1 l_3} \\implies 2l_1 l_3 \\cos\\theta = l_1^2 + l_3^2 - l_2^2$$\n\nDifferentiating both sides for small thermal expansions ($dl_1 = dl_3 = l\\alpha_1\\Delta T$, $dl_2 = l\\alpha_2\\Delta T$) and setting $l_1 = l_2 = l_3 = l$:\n$$2(l\\,dl_1 + l\\,dl_3)\\cos\\theta - 2l^2\\sin\\theta\\,d\\theta = 2l\\,dl_1 + 2l\\,dl_3 - 2l\\,dl_2$$\nDividing by $2l^2$ and substituting $\\cos 60^\\circ = \\dfrac{1}{2}$, $\\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2}$:\n$$(2\\alpha_1\\Delta T)\\left(\\dfrac{1}{2}\\right) - \\dfrac{\\sqrt{3}}{2}d\\theta = (2\\alpha_1 - \\alpha_2)\\Delta T$$\n$$-\\dfrac{\\sqrt{3}}{2}d\\theta = (\\alpha_1 - \\alpha_2)\\Delta T \\implies d\\theta = \\dfrac{2(\\alpha_2 - \\alpha_1)\\Delta T}{\\sqrt{3}}$$"
+    },
+    {
+      "id": "ex-9-28",
+      "num": "9.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In nature, the failure of structural members usually results from large torque because of twisting or bending rather than due to tensile or compressive strains. This process of structural breakdown is called buckling and in cases of tall cylindrical structures like trees, the torque is caused by its own weight bending the structure. Thus the vertical through the centre of gravity does not fall within the base. The elastic torque caused because of this bending about the central axis of the tree is given by $\\dfrac{Y\\pi r^4}{4R}$, where $Y$ is the Young's modulus, $r$ is the radius of the trunk and $R$ is the radius of curvature of the bent surface along the height of the tree containing the centre of gravity. Estimate the critical height of a tree for a given radius of the trunk.",
+      "options": [],
+      "answer": "$h_c = \\left(\\dfrac{2Y}{w_0}\\right)^{1/3} r^{2/3}$",
+      "answerText": "$h_c = \\left(\\dfrac{2Y}{w_0}\\right)^{1/3} r^{2/3}$",
+      "solution": "Let $h$ be the height of the tree, $r$ its trunk radius, and $w_0$ its weight per unit volume. Its total weight is $W = w_0 \\pi r^2 h$.\n\nWhen the tree bends slightly with large radius of curvature $R \\gg h$, the centre of gravity at height $h/2$ shifts horizontally by $d$. From the geometry of a circular arc:\n$$R^2 = (R - d)^2 + \\left(\\dfrac{h}{2}\\right)^2 \\approx R^2 - 2Rd + \\dfrac{h^2}{4} \\implies d \\approx \\dfrac{h^2}{8R}$$\n\nAt the verge of buckling, the destabilising gravitational torque $Wd$ equals the elastic restoring torque $\\dfrac{Y\\pi r^4}{4R}$:\n$$W d = \\dfrac{Y\\pi r^4}{4R} \\implies (w_0 \\pi r^2 h)\\left(\\dfrac{h^2}{8R}\\right) = \\dfrac{Y\\pi r^4}{4R}$$\n\nCancelling $\\pi r^2 / (4R)$ from both sides gives:\n$$\\dfrac{w_0 h^3}{2} = Y r^2 \\implies h_c = \\left(\\dfrac{2Y}{w_0}\\right)^{1/3} r^{2/3}$$"
+    },
+    {
+      "id": "ex-9-29",
+      "num": "9.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A stone of mass $m$ is tied to an elastic string of negligible mass and spring constant $k$. The unstretched length of the string is $L$. The other end of the string is fixed to a nail at a point $P$. Initially the stone is at the same level as the point $P$. The stone is dropped vertically from point $P$. (a) Find the distance $y$ from the top when the mass comes to rest for an instant, for the first time. (b) What is the maximum velocity attained by the stone in this drop? (c) What shall be the nature of the motion after the stone has reached its lowest point?",
+      "options": [],
+      "answer": "(a) $y = L + \\dfrac{mg}{k} + \\dfrac{1}{k}\\sqrt{2mgkL + m^2g^2}$  (b) $v_{\\max} = \\sqrt{2gL + \\dfrac{mg^2}{k}}$  (c) Periodic and oscillatory, not SHM throughout",
+      "answerText": "(a) $y = L + \\dfrac{mg}{k} + \\dfrac{1}{k}\\sqrt{2mgkL + m^2g^2}$  (b) $v_{\\max} = \\sqrt{2gL + \\dfrac{mg^2}{k}}$  (c) Periodic and oscillatory, not SHM throughout",
+      "solution": "(a) The stone falls freely for distance $L$; beyond $L$ the string stretches by $(y - L)$. At the lowest point ($v = 0$), loss in gravitational PE equals elastic PE stored in the string:\n$$mgy = \\dfrac{1}{2}k(y - L)^2 \\implies ky^2 - 2(kL + mg)y + kL^2 = 0$$\nSolving the quadratic and taking the root $y > L$:\n$$y = \\dfrac{(kL + mg) + \\sqrt{(kL + mg)^2 - k^2L^2}}{k} = L + \\dfrac{mg}{k} + \\dfrac{\\sqrt{2mgkL + m^2g^2}}{k}$$\n\n(b) Velocity is maximum when net force is zero, i.e., $k(y_0 - L) = mg \\implies y_0 = L + \\dfrac{mg}{k}$. By conservation of energy:\n$$\\dfrac{1}{2}mv_{\\max}^2 + \\dfrac{1}{2}k(y_0 - L)^2 = mgy_0 \\implies \\dfrac{1}{2}mv_{\\max}^2 = mg\\left(L + \\dfrac{mg}{k}\\right) - \\dfrac{m^2g^2}{2k} = mgL + \\dfrac{m^2g^2}{2k}$$\n$$v_{\\max} = \\sqrt{2gL + \\dfrac{mg^2}{k}}$$\n\n(c) After reaching the lowest point, the stone moves upward executing SHM about $y_0 = L + mg/k$ until the string becomes slack at $y = L$, then rises under gravity alone back to $P$, and repeats the cycle. Thus the overall motion is **periodic and oscillatory, but not simple harmonic** throughout."
+    }
+  ]
+}

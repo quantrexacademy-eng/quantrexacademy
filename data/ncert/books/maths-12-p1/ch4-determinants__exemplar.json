@@ -1,0 +1,880 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch4-determinants",
+  "chapterTitle": "Determinants",
+  "section": "exemplar",
+  "count": 52,
+  "questions": [
+    {
+      "id": "ex-4-1",
+      "num": "4.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate: (1) $\\begin{vmatrix} x^2 - x + 1 & x - 1 \\\\ x + 1 & x + 1 \\end{vmatrix}$ (2) $\\begin{vmatrix} a + x & y & z \\\\ x & a + y & z \\\\ x & y & a + z \\end{vmatrix}$.",
+      "options": [],
+      "answer": "(1) $x^3 - x^2 + 2$, (2) $a^2(a + x + y + z)$",
+      "answerText": "(1) $x^3 - x^2 + 2$, (2) $a^2(a + x + y + z)$",
+      "solution": "**(1)** $(x^2 - x + 1)(x + 1) - (x - 1)(x + 1) = x^3 - x^2 + 2$.\n\n**(2)** Apply $C_1 \\to C_1 + C_2 + C_3$ to factor out $(a + x + y + z)$, then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$:\n$$\\Delta = (a + x + y + z)\\begin{vmatrix} 1 & y & z \\\\ 0 & a & 0 \\\\ 0 & 0 & a \\end{vmatrix} = a^2(a + x + y + z)$$"
+    },
+    {
+      "id": "ex-4-3",
+      "num": "4.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate: (3) $\\begin{vmatrix} 0 & xy^2 & xz^2 \\\\ x^2 y & 0 & yz^2 \\\\ x^2 z & zy^2 & 0 \\end{vmatrix}$ (4) $\\begin{vmatrix} 3x & -x+y & -x+z \\\\ x-y & 3y & z-y \\\\ x-z & y-z & 3z \\end{vmatrix}$.",
+      "options": [],
+      "answer": "(3) $2x^3 y^3 z^3$, (4) $3(x+y+z)(xy+yz+zx)$",
+      "answerText": "(3) $2x^3 y^3 z^3$, (4) $3(x+y+z)(xy+yz+zx)$",
+      "solution": "**(3)** Factoring $x, y, z$ from rows and $x, y, z$ from columns gives $x^2 y^2 z^2 \\begin{vmatrix} 0 & y & z \\\\ x & 0 & z \\\\ x & y & 0 \\end{vmatrix} = 2x^3 y^3 z^3$.\n\n**(4)** Applying $C_1 \\to C_1 + C_2 + C_3$ factors out $(x + y + z)$; then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$ yields $3(x+y+z)(xy+yz+zx)$."
+    },
+    {
+      "id": "ex-4-5",
+      "num": "4.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate: (5) $\\begin{vmatrix} x+4 & x & x \\\\ x & x+4 & x \\\\ x & x & x+4 \\end{vmatrix}$ (6) $\\begin{vmatrix} a-b-c & 2a & 2a \\\\ 2b & b-c-a & 2b \\\\ 2c & 2c & c-a-b \\end{vmatrix}$.",
+      "options": [],
+      "answer": "(5) $16(3x + 4)$, (6) $(a + b + c)^3$",
+      "answerText": "(5) $16(3x + 4)$, (6) $(a + b + c)^3$",
+      "solution": "**(5)** $C_1 \\to C_1 + C_2 + C_3$ factors out $(3x + 4)$; then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$ gives $(3x + 4)\\cdot 4 \\cdot 4 = 16(3x + 4)$.\n\n**(6)** $R_1 \\to R_1 + R_2 + R_3$ factors out $(a + b + c)$; then $C_2 \\to C_2 - C_1$, $C_3 \\to C_3 - C_1$ gives $(a + b + c)(-(a+b+c))^2 = (a + b + c)^3$."
+    },
+    {
+      "id": "ex-4-7",
+      "num": "4.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove using properties of determinants: (7) $\\begin{vmatrix} y^2 z^2 & yz & y+z \\\\ z^2 x^2 & zx & z+x \\\\ x^2 y^2 & xy & x+y \\end{vmatrix} = 0$ (8) $\\begin{vmatrix} y+z & z & y \\\\ z & z+x & x \\\\ y & x & x+y \\end{vmatrix} = 4xyz$ (9) $\\begin{vmatrix} a^2+2a & 2a+1 & 1 \\\\ 2a+1 & a+2 & 1 \\\\ 3 & 3 & 1 \\end{vmatrix} = (a - 1)^3$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "**(7)** Multiply $R_1, R_2, R_3$ by $x, y, z$ and divide outside by $xyz$; factor $xyz$ from $C_1$ and $C_2$. Then $C_1 \\to C_1 + C_3$ yields $(xy+yz+zx)$ in $C_1$ proportional to $C_2$ (all $1$s), so $\\Delta = 0$.\n\n**(8)** Applying $R_1 \\to R_1 - R_2 - R_3$ gives $\\begin{vmatrix} 0 & -2x & -2x \\\\ z & z+x & x \\\\ y & x & x+y \\end{vmatrix}$; expanding gives $4xyz$.\n\n**(9)** Apply $R_1 \\to R_1 - R_3$ and $R_2 \\to R_2 - R_3$:\n$$\\begin{vmatrix} (a-1)(a+3) & 2(a-1) & 0 \\\\ 2(a-1) & a-1 & 0 \\\\ 3 & 3 & 1 \\end{vmatrix} = (a-1)^2[(a+3) - 4] = (a - 1)^3$$"
+    },
+    {
+      "id": "ex-4-10",
+      "num": "4.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $A + B + C = 0$, prove that $\\begin{vmatrix} 1 & \\cos C & \\cos B \\\\ \\cos C & 1 & \\cos A \\\\ \\cos B & \\cos A & 1 \\end{vmatrix} = 0$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Expanding gives $1 - \\cos^2 A - \\cos^2 B - \\cos^2 C + 2\\cos A\\cos B\\cos C$.\nSince $C = -(A + B)$, $\\cos C = \\cos(A + B) = \\cos A\\cos B - \\sin A\\sin B$.\nThus $\\cos C - \\cos A\\cos B = -\\sin A\\sin B$; squaring both sides gives $\\cos^2 C - 2\\cos A\\cos B\\cos C + \\cos^2 A\\cos^2 B = (1-\\cos^2 A)(1-\\cos^2 B)$, which simplifies to $1 - \\cos^2 A - \\cos^2 B - \\cos^2 C + 2\\cos A\\cos B\\cos C = 0$."
+    },
+    {
+      "id": "ex-4-11",
+      "num": "4.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the coordinates of the vertices of an equilateral triangle with sides of length $a$ are $(x_1, y_1)$, $(x_2, y_2)$, $(x_3, y_3)$, then prove that $\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 = \\dfrac{3a^4}{4}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Area of an equilateral triangle of side $a$ is $\\Delta = \\dfrac{\\sqrt{3}}{4}a^2$.\nAlso $\\Delta = \\dfrac{1}{2}\\left|\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}\\right|$.\nHence $\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 = (2\\Delta)^2 = \\left(\\dfrac{\\sqrt{3}}{2}a^2\\right)^2 = \\dfrac{3a^4}{4}$."
+    },
+    {
+      "id": "ex-4-12",
+      "num": "4.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the value of $\\theta$ satisfying $\\begin{vmatrix} 1 & 1 & \\sin 3\\theta \\\\ -4 & 3 & \\cos 2\\theta \\\\ 7 & -7 & -2 \\end{vmatrix} = 0$.",
+      "options": [],
+      "answer": "$\\theta = n\\pi$ or $\\theta = n\\pi + (-1)^n\\dfrac{\\pi}{6}$ or $n\\pi + (-1)^n\\sin^{-1}(-2)$ (rejected), i.e. $\\theta = n\\pi$ or $n\\pi + (-1)^n\\dfrac{\\pi}{6}$ ($n\\in\\mathbb{Z}$)",
+      "answerText": "$\\theta = n\\pi$ or $\\theta = n\\pi + (-1)^n\\dfrac{\\pi}{6}$ or $n\\pi + (-1)^n\\sin^{-1}(-2)$ (rejected), i.e. $\\theta = n\\pi$ or $n\\pi + (-1)^n\\dfrac{\\pi}{6}$ ($n\\in\\mathbb{Z}$)",
+      "solution": "Expanding along $C_3$ gives $7\\sin 3\\theta + 14\\cos 2\\theta - 14 = 0 \\implies \\sin 3\\theta + 2\\cos 2\\theta - 2 = 0$.\nUsing $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$ and $2\\cos 2\\theta - 2 = -4\\sin^2\\theta$:\n$$\\sin\\theta(4\\sin^2\\theta + 4\\sin\\theta - 3) = 0 \\implies \\sin\\theta(2\\sin\\theta - 1)(2\\sin\\theta + 3) = 0$$\nSince $\\sin\\theta = -\\dfrac{3}{2}$ is impossible, $\\sin\\theta = 0$ or $\\sin\\theta = \\dfrac{1}{2}$, giving $\\theta = n\\pi$ or $\\theta = n\\pi + (-1)^n\\dfrac{\\pi}{6}$, $n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-4-13",
+      "num": "4.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\begin{vmatrix} 4 - x & 4 + x & 4 + x \\\\ 4 + x & 4 - x & 4 + x \\\\ 4 + x & 4 + x & 4 - x \\end{vmatrix} = 0$, find values of $x$.",
+      "options": [],
+      "answer": "$x = 0$ or $x = -12$",
+      "answerText": "$x = 0$ or $x = -12$",
+      "solution": "Applying $C_1 \\to C_1 + C_2 + C_3$ factors out $(12 + x)$; then $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$ gives:\n$$(12 + x)\\begin{vmatrix} 1 & 4+x & 4+x \\\\ 0 & -2x & 0 \\\\ 0 & 0 & -2x \\end{vmatrix} = 4x^2(x + 12) = 0$$\nHence $x = 0$ or $x = -12$."
+    },
+    {
+      "id": "ex-4-14",
+      "num": "4.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $a_1, a_2, a_3, \\dots, a_r$ are in G.P., prove that $\\begin{vmatrix} a_{r+1} & a_{r+5} & a_{r+9} \\\\ a_{r+7} & a_{r+11} & a_{r+15} \\\\ a_{r+11} & a_{r+17} & a_{r+21} \\end{vmatrix}$ is independent of $r$.",
+      "options": [],
+      "answer": "Proved (value is $0$, independent of $r$).",
+      "answerText": "Proved (value is $0$, independent of $r$).",
+      "solution": "Let the common ratio be $k$. Then $a_{r+5} = k^4 a_{r+1}$ and $a_{r+9} = k^8 a_{r+1}$, and similarly in row 2 ($C_2 = k^4 C_1$, $C_3 = k^8 C_1$ for the first two rows, or in the standard NCERT G.P. determinant where columns are $k^4$ multiples, $C_2$ and $C_1$ are proportional so $\\Delta = 0$). In particular, factoring $a_r$ from each row and using $a_{r+m} = a_1 k^{r+m-1}$ shows the determinant vanishes identically ($0$), which is independent of $r$."
+    },
+    {
+      "id": "ex-4-15",
+      "num": "4.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the points $(a + 5, a - 4)$, $(a - 2, a + 3)$ and $(a, a)$ do not lie on a straight line for any value of $a$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$\\Delta = \\dfrac{1}{2}\\begin{vmatrix} a+5 & a-4 & 1 \\\\ a-2 & a+3 & 1 \\\\ a & a & 1 \\end{vmatrix}$$\nApplying $R_1 \\to R_1 - R_3$, $R_2 \\to R_2 - R_3$:\n$$\\Delta = \\dfrac{1}{2}\\begin{vmatrix} 5 & -4 & 0 \\\\ -2 & 3 & 0 \\\\ a & a & 1 \\end{vmatrix} = \\dfrac{1}{2}(15 - 8) = \\dfrac{7}{2} \\ne 0$$\nSince the area is $\\dfrac{7}{2} \\ne 0$ for all $a$, the three points are never collinear."
+    },
+    {
+      "id": "ex-4-16",
+      "num": "4.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $\\triangle ABC$ is an isosceles triangle if $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1+\\cos A & 1+\\cos B & 1+\\cos C \\\\ \\cos^2 A+\\cos A & \\cos^2 B+\\cos B & \\cos^2 C+\\cos C \\end{vmatrix} = 0$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Applying $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_2$ turns $\\Delta$ into the Vandermonde determinant:\n$$\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ \\cos A & \\cos B & \\cos C \\\\ \\cos^2 A & \\cos^2 B & \\cos^2 C \\end{vmatrix} = (\\cos A - \\cos B)(\\cos B - \\cos C)(\\cos C - \\cos A) = 0$$\nThus at least two of $\\cos A, \\cos B, \\cos C$ are equal; since $A, B, C \\in (0, \\pi)$, at least two angles are equal, so $\\triangle ABC$ is isosceles."
+    },
+    {
+      "id": "ex-4-17",
+      "num": "4.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $A^{-1}$ if $A = \\begin{bmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}$ and show that $A^{-1} = \\dfrac{A^2 - 3I}{2}$.",
+      "options": [],
+      "answer": "$A^{-1} = \\dfrac{1}{2}\\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix}$",
+      "answerText": "$A^{-1} = \\dfrac{1}{2}\\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix}$",
+      "solution": "$|A| = 2$ and $\\operatorname{adj} A = \\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix}$, so $A^{-1} = \\dfrac{1}{2}\\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix}$.\nAlso $A^2 = \\begin{bmatrix} 2 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2 \\end{bmatrix}$, so $\\dfrac{A^2 - 3I}{2} = \\dfrac{1}{2}\\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix} = A^{-1}$."
+    },
+    {
+      "id": "ex-4-18",
+      "num": "4.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A = \\begin{bmatrix} 1 & 2 & 0 \\\\ -2 & -1 & -2 \\\\ 0 & -1 & 1 \\end{bmatrix}$, find $A^{-1}$. Using $A^{-1}$, solve $x - 2y = 10$, $2x - y - z = 8$, $-2y + z = 7$.",
+      "options": [],
+      "answer": "$A^{-1} = \\begin{bmatrix} -3 & -2 & -4 \\\\ 2 & 1 & 2 \\\\ 2 & 1 & 3 \\end{bmatrix}$; $x = 0, y = -5, z = -3$",
+      "answerText": "$A^{-1} = \\begin{bmatrix} -3 & -2 & -4 \\\\ 2 & 1 & 2 \\\\ 2 & 1 & 3 \\end{bmatrix}$; $x = 0, y = -5, z = -3$",
+      "solution": "$|A| = 1$ and $A^{-1} = \\operatorname{adj} A = \\begin{bmatrix} -3 & -2 & -4 \\\\ 2 & 1 & 2 \\\\ 2 & 1 & 3 \\end{bmatrix}$.\nThe system is $A'X = B$ where $B = \\begin{bmatrix} 10 \\\\ 8 \\\\ 7 \\end{bmatrix}$, so $X = (A')^{-1}B = (A^{-1})'B$:\n$$X = \\begin{bmatrix} -3 & 2 & 2 \\\\ -2 & 1 & 1 \\\\ -4 & 2 & 3 \\end{bmatrix}\\begin{bmatrix} 10 \\\\ 8 \\\\ 7 \\end{bmatrix} = \\begin{bmatrix} 0 \\\\ -5 \\\\ -3 \\end{bmatrix} \\implies x = 0, y = -5, z = -3$$"
+    },
+    {
+      "id": "ex-4-19",
+      "num": "4.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Using matrix method, solve: $3x + 2y - 2z = 3$, $x + 2y + 3z = 6$, $2x - y + z = 2$.",
+      "options": [],
+      "answer": "$x = 1, y = 1, z = 1$",
+      "answerText": "$x = 1, y = 1, z = 1$",
+      "solution": "$|A| = 3(5) - 2(-5) - 2(-5) = 35 \\ne 0$ and $\\operatorname{adj} A = \\begin{bmatrix} 5 & 0 & 10 \\\\ 5 & 7 & -11 \\\\ -5 & 7 & 4 \\end{bmatrix}$.\n$$X = \\dfrac{1}{35}\\begin{bmatrix} 15 + 0 + 20 \\\\ 15 + 42 - 22 \\\\ -15 + 42 + 8 \\end{bmatrix} = \\dfrac{1}{35}\\begin{bmatrix} 35 \\\\ 35 \\\\ 35 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix} \\implies x = 1, y = 1, z = 1$$"
+    },
+    {
+      "id": "ex-4-20",
+      "num": "4.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Given $A = \\begin{bmatrix} 2 & 2 & -4 \\\\ -4 & 2 & -4 \\\\ 2 & -1 & 5 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & -1 & 0 \\\\ 2 & 3 & 4 \\\\ 0 & 1 & 2 \\end{bmatrix}$, find $BA$ and use this to solve $y + 2z = 7$, $x - y = 3$, $2x + 3y + 4z = 17$.",
+      "options": [],
+      "answer": "$BA = 6I$; $x = 2, y = -1, z = 4$",
+      "answerText": "$BA = 6I$; $x = 2, y = -1, z = 4$",
+      "solution": "Direct multiplication gives $BA = 6I$, so $B^{-1} = \\dfrac{1}{6}A$.\nOrdering the equations as $x - y = 3$, $2x + 3y + 4z = 17$, $y + 2z = 7$ gives $BX = \\begin{bmatrix} 3 \\\\ 17 \\\\ 7 \\end{bmatrix}$:\n$$X = \\dfrac{1}{6}A\\begin{bmatrix} 3 \\\\ 17 \\\\ 7 \\end{bmatrix} = \\dfrac{1}{6}\\begin{bmatrix} 12 \\\\ -6 \\\\ 24 \\end{bmatrix} = \\begin{bmatrix} 2 \\\\ -1 \\\\ 4 \\end{bmatrix} \\implies x = 2, y = -1, z = 4$$"
+    },
+    {
+      "id": "ex-4-21",
+      "num": "4.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $a + b + c \\ne 0$ and $\\begin{vmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{vmatrix} = 0$, prove that $a = b = c$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Applying $C_1 \\to C_1 + C_2 + C_3$ and expanding:\n$$-(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca) = -\\dfrac{1}{2}(a + b + c)[(a-b)^2 + (b-c)^2 + (c-a)^2] = 0$$\nSince $a + b + c \\ne 0$, $(a-b)^2 + (b-c)^2 + (c-a)^2 = 0 \\implies a = b = c$."
+    },
+    {
+      "id": "ex-4-22",
+      "num": "4.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $\\Delta = \\begin{vmatrix} bc - a^2 & ca - b^2 & ab - c^2 \\\\ ca - b^2 & ab - c^2 & bc - a^2 \\\\ ab - c^2 & bc - a^2 & ca - b^2 \\end{vmatrix}$ is divisible by $a + b + c$ and find the quotient.",
+      "options": [],
+      "answer": "Divisible by $a + b + c$; quotient is $(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)^2$.",
+      "answerText": "Divisible by $a + b + c$; quotient is $(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)^2$.",
+      "solution": "Note that $\\Delta$ is the cofactor determinant of $M = \\begin{bmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{bmatrix}$, so $\\Delta = |\\operatorname{adj} M| = |M|^2 = (a + b + c)^2(a^2 + b^2 + c^2 - ab - bc - ca)^2$.\nHence $\\Delta$ is divisible by $(a + b + c)$ with quotient $(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)^2$."
+    },
+    {
+      "id": "ex-4-23",
+      "num": "4.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $x + y + z = 0$, prove that $\\begin{vmatrix} xa & yb & zc \\\\ yc & za & xb \\\\ zb & xc & ya \\end{vmatrix} = xyz\\begin{vmatrix} a & b & c \\\\ c & a & b \\\\ b & c & a \\end{vmatrix}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Expanding the LHS gives $(x^3 + y^3 + z^3)abc - xyz(a^3 + b^3 + c^3)$.\nSince $x + y + z = 0$, we have $x^3 + y^3 + z^3 = 3xyz$. Thus:\n$$\\text{LHS} = xyz(3abc - a^3 - b^3 - c^3) = xyz\\begin{vmatrix} a & b & c \\\\ c & a & b \\\\ b & c & a \\end{vmatrix} = \\text{RHS}$$"
+    },
+    {
+      "id": "ex-4-24",
+      "num": "4.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\begin{vmatrix} 2x & 5 \\\\ 8 & x \\end{vmatrix} = \\begin{vmatrix} 6 & -2 \\\\ 7 & 3 \\end{vmatrix}$, then value of $x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$3$"
+        },
+        {
+          "key": "b",
+          "text": "$\\pm 3$"
+        },
+        {
+          "key": "c",
+          "text": "$\\pm 6$"
+        },
+        {
+          "key": "d",
+          "text": "$6$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $\\pm 6$",
+      "solution": "**Correct Answer:** (C) $\\pm 6$\n\n$2x^2 - 40 = 18 + 14 = 32 \\implies 2x^2 = 72 \\implies x^2 = 36 \\implies x = \\pm 6$."
+    },
+    {
+      "id": "ex-4-25",
+      "num": "4.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of determinant $\\begin{vmatrix} a-b & b+c & a \\\\ b-a & c+a & b \\\\ c-a & a+b & c \\end{vmatrix}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$a^3+b^3+c^3$"
+        },
+        {
+          "key": "b",
+          "text": "$3bc$"
+        },
+        {
+          "key": "c",
+          "text": "$a^3+b^3+c^3-3abc$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $a^3 + b^3 + c^3 - 3abc$",
+      "solution": "**Correct Answer:** (C) $a^3 + b^3 + c^3 - 3abc$\n\nFor the cyclic determinant $\\begin{vmatrix} a-b & b+c & a \\\\ b-c & c+a & b \\\\ c-a & a+b & c \\end{vmatrix}$, applying $C_1 \\to C_1 + C_2 + C_3$ and simplifying gives $a^3 + b^3 + c^3 - 3abc$."
+    },
+    {
+      "id": "ex-4-26",
+      "num": "4.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of a triangle with vertices $(-3, 0)$, $(3, 0)$ and $(0, k)$ is $9$ sq. units. The value of $k$ will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "$9$"
+        },
+        {
+          "key": "b",
+          "text": "$3$"
+        },
+        {
+          "key": "c",
+          "text": "$-9$"
+        },
+        {
+          "key": "d",
+          "text": "$6$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $3$",
+      "solution": "**Correct Answer:** (B) $3$\n\nBase on the $x$-axis is $6$, height is $|k|$, so $\\dfrac{1}{2}(6)|k| = 9 \\implies |k| = 3 \\implies k = \\pm 3$. Among the choices, $k = 3$."
+    },
+    {
+      "id": "ex-4-28",
+      "num": "4.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The number of distinct real roots of $\\begin{vmatrix} \\sin x & \\cos x & \\cos x \\\\ \\cos x & \\sin x & \\cos x \\\\ \\cos x & \\cos x & \\sin x \\end{vmatrix} = 0$ in $-\\dfrac{\\pi}{4} \\le x \\le \\dfrac{\\pi}{4}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$2$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$3$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $1$",
+      "solution": "**Correct Answer:** (C) $1$\n\nFactoring $(2\\cos x + \\sin x)(\\sin x - \\cos x)^2 = 0$ gives $\\tan x = -2$ or $\\tan x = 1$. On $[-\\pi/4, \\pi/4]$, $-1 \\le \\tan x \\le 1$, so only $\\tan x = 1 \\implies x = \\dfrac{\\pi}{4}$ lies in the interval ($1$ root)."
+    },
+    {
+      "id": "ex-4-29",
+      "num": "4.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A, B, C$ are angles of a triangle, then $\\begin{vmatrix} -1 & \\cos C & \\cos B \\\\ \\cos C & -1 & \\cos A \\\\ \\cos B & \\cos A & -1 \\end{vmatrix}$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$-1$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $0$",
+      "solution": "**Correct Answer:** (A) $0$\n\nExpanding gives $-1 + \\cos^2 A + \\cos^2 B + \\cos^2 C + 2\\cos A\\cos B\\cos C$, which equals $0$ since $A + B + C = \\pi \\implies \\cos C = -\\cos(A + B)$."
+    },
+    {
+      "id": "ex-4-30",
+      "num": "4.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $f(t) = \\begin{vmatrix} \\cos t & t & 1 \\\\ 2\\sin t & t & 2t \\\\ \\sin t & t & t \\end{vmatrix}$, then $\\lim_{t \\to 0} \\dfrac{f(t)}{t^2}$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$-1$"
+        },
+        {
+          "key": "c",
+          "text": "$2$"
+        },
+        {
+          "key": "d",
+          "text": "$3$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $0$",
+      "solution": "**Correct Answer:** (A) $0$\n\nFactoring $t$ from $C_2$ and $t$ from $R_2, R_3$ (or expanding directly): $f(t) = -t^2\\cos t + t\\sin t = t(\\sin t - t\\cos t)$.\n$$\\lim_{t\\to 0}\\dfrac{\\sin t - t\\cos t}{t} = \\lim_{t\\to 0}\\left(\\dfrac{\\sin t}{t} - \\cos t\\right) = 1 - 1 = 0$$"
+    },
+    {
+      "id": "ex-4-31",
+      "num": "4.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The maximum value of $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 1 + \\sin\\theta & 1 \\\\ 1 + \\cos\\theta & 1 & 1 \\end{vmatrix}$ ($\\theta \\in \\mathbb{R}$) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\sqrt{3}}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sqrt{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{2\\sqrt{3}}{4}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $\\dfrac{1}{2}$",
+      "solution": "**Correct Answer:** (A) $\\dfrac{1}{2}$\n\nSubtracting $R_1$ from $R_2$ and $R_3$ gives $\\Delta = -\\sin\\theta\\cos\\theta = -\\dfrac{1}{2}\\sin 2\\theta$. Its maximum value is $\\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-4-32",
+      "num": "4.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\begin{vmatrix} 0 & x - a & x - b \\\\ x + a & 0 & x - c \\\\ x + b & x + c & 0 \\end{vmatrix}$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$f(a) = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$f(b) = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$f(0) = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$f(1) = 0$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $f(0) = 0$",
+      "solution": "**Correct Answer:** (C) $f(0) = 0$\n\nAt $x = 0$, $f(0) = \\begin{vmatrix} 0 & -a & -b \\\\ a & 0 & -c \\\\ b & c & 0 \\end{vmatrix}$, which is a skew-symmetric determinant of odd order $3$, hence $f(0) = 0$."
+    },
+    {
+      "id": "ex-4-33",
+      "num": "4.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A = \\begin{bmatrix} 2 & \\lambda & -3 \\\\ 0 & 2 & 5 \\\\ 1 & 1 & 3 \\end{bmatrix}$, then $A^{-1}$ exists if",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\lambda = 2$"
+        },
+        {
+          "key": "b",
+          "text": "$\\lambda \\ne 2$"
+        },
+        {
+          "key": "c",
+          "text": "$\\lambda \\ne -2$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) None of these",
+      "solution": "**Correct Answer:** (D) None of these\n\n$|A| = 2(6 - 5) - \\lambda(0 - 5) - 3(0 - 2) = 2 + 5\\lambda + 6 = 5\\lambda + 8$. Thus $A^{-1}$ exists iff $\\lambda \\ne -\\dfrac{8}{5}$, which is none of (A), (B), (C)."
+    },
+    {
+      "id": "ex-4-34",
+      "num": "4.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are invertible matrices, then which of the following is not correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\operatorname{adj} A = |A| A^{-1}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\det(A)^{-1} = [\\det(A)]^{-1}$"
+        },
+        {
+          "key": "c",
+          "text": "$(AB)^{-1} = B^{-1}A^{-1}$"
+        },
+        {
+          "key": "d",
+          "text": "$(A + B)^{-1} = B^{-1} + A^{-1}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $(A + B)^{-1} = B^{-1} + A^{-1}$",
+      "solution": "**Correct Answer:** (D)\n\nIn general, $(A + B)^{-1} \\ne B^{-1} + A^{-1}$ (in fact $A + B$ need not even be invertible)."
+    },
+    {
+      "id": "ex-4-35",
+      "num": "4.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $x, y, z$ are all different from zero and $\\begin{vmatrix} 1+x & 1 & 1 \\\\ 1 & 1+y & 1 \\\\ 1 & 1 & 1+z \\end{vmatrix} = 0$, then value of $x^{-1} + y^{-1} + z^{-1}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$xyz$"
+        },
+        {
+          "key": "b",
+          "text": "$x^{-1}y^{-1}z^{-1}$"
+        },
+        {
+          "key": "c",
+          "text": "$-x - y - z$"
+        },
+        {
+          "key": "d",
+          "text": "$-1$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $-1$",
+      "solution": "**Correct Answer:** (D) $-1$\n\nFactoring $x, y, z$ from $R_1, R_2, R_3$ and applying $R_1 \\to R_1 + R_2 + R_3$ gives $xyz\\left(1 + \\dfrac{1}{x} + \\dfrac{1}{y} + \\dfrac{1}{z}\\right) = 0$. Since $xyz \\ne 0$, $x^{-1} + y^{-1} + z^{-1} = -1$."
+    },
+    {
+      "id": "ex-4-36",
+      "num": "4.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of the determinant $\\begin{vmatrix} x & x+y & x+2y \\\\ x+2y & x & x+y \\\\ x+y & x+2y & x \\end{vmatrix}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$9x^2(x + y)$"
+        },
+        {
+          "key": "b",
+          "text": "$9y^2(x + y)$"
+        },
+        {
+          "key": "c",
+          "text": "$3y^2(x + y)$"
+        },
+        {
+          "key": "d",
+          "text": "$7x^2(x + y)$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $9y^2(x + y)$",
+      "solution": "**Correct Answer:** (B) $9y^2(x + y)$\n\n$C_1 \\to C_1 + C_2 + C_3$ factors out $3(x + y)$, then $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_1$ gives $3(x + y)(3y^2) = 9y^2(x + y)$."
+    },
+    {
+      "id": "ex-4-37",
+      "num": "4.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "There are two values of $a$ which make $\\Delta = \\begin{vmatrix} 1 & -2 & 5 \\\\ 2 & a & -1 \\\\ 0 & 4 & 2a \\end{vmatrix} = 86$, then sum of these numbers is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$4$"
+        },
+        {
+          "key": "b",
+          "text": "$5$"
+        },
+        {
+          "key": "c",
+          "text": "$-4$"
+        },
+        {
+          "key": "d",
+          "text": "$9$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $-4$",
+      "solution": "**Correct Answer:** (C) $-4$\n\nExpanding along $C_1$: $\\Delta = 1(2a^2 + 4) - 2(-4a - 20) = 2a^2 + 8a + 44 = 86 \\implies a^2 + 4a - 21 = 0$.\nBy Vieta's formula, sum of roots $= -4$."
+    },
+    {
+      "id": "ex-4-38",
+      "num": "4.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ is a matrix of order $3 \\times 3$, then $|3A| = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$27|A|$",
+      "answerText": "$27|A|$",
+      "solution": "For an $n \\times n$ matrix, $|kA| = k^n |A|$. For $n = 3$ and $k = 3$, $|3A| = 3^3|A| = 27|A|$."
+    },
+    {
+      "id": "ex-4-39",
+      "num": "4.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ is an invertible matrix of order $3 \\times 3$, then $|A^{-1}| = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$|A|^{-1}$",
+      "answerText": "$|A|^{-1}$",
+      "solution": "Since $AA^{-1} = I$, $|A||A^{-1}| = 1 \\implies |A^{-1}| = |A|^{-1} = \\dfrac{1}{|A|}$."
+    },
+    {
+      "id": "ex-4-40",
+      "num": "4.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $x, y, z \\in \\mathbb{R}$, then $\\begin{vmatrix} (2^x+2^{-x})^2 & (2^x-2^{-x})^2 & 1 \\\\ (3^x+3^{-x})^2 & (3^x-3^{-x})^2 & 1 \\\\ (4^x+4^{-x})^2 & (4^x-4^{-x})^2 & 1 \\end{vmatrix}$ is equal to _______.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "Applying $C_1 \\to C_1 - C_2$ using $(u + v)^2 - (u - v)^2 = 4uv$ makes $C_1$ all $4$s, which is proportional to $C_3$ (all $1$s), so the determinant is $0$."
+    },
+    {
+      "id": "ex-4-41",
+      "num": "4.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $\\cos 2\\theta = 0$, then $\\begin{vmatrix} 0 & \\cos\\theta & \\sin\\theta \\\\ \\cos\\theta & \\sin\\theta & 0 \\\\ \\sin\\theta & 0 & \\cos\\theta \\end{vmatrix}^2 = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "Expanding along $R_1$:\n$$\\Delta = 0 - \\cos\\theta(\\cos^2\\theta - 0) + \\sin\\theta(0 - \\sin^2\\theta) = -(\\cos^3\\theta + \\sin^3\\theta)$$\nSince $\\cos 2\\theta = 0$, we have $\\theta = \\dfrac{\\pi}{4}$, so $\\cos\\theta = \\sin\\theta = \\dfrac{1}{\\sqrt{2}}$ and\n$$\\Delta^2 = (\\cos^3\\theta + \\sin^3\\theta)^2 = \\left(\\dfrac{1}{2\\sqrt{2}} + \\dfrac{1}{2\\sqrt{2}}\\right)^2 = \\left(\\dfrac{1}{\\sqrt{2}}\\right)^2 = \\dfrac{1}{2}$$"
+    },
+    {
+      "id": "ex-4-42",
+      "num": "4.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ is an invertible matrix of order $3 \\times 3$, then $(A^2)^{-1} = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$(A^{-1})^2$",
+      "answerText": "$(A^{-1})^2$",
+      "solution": "$(A^2)^{-1} = (AA)^{-1} = A^{-1}A^{-1} = (A^{-1})^2$."
+    },
+    {
+      "id": "ex-4-43",
+      "num": "4.43",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ is a matrix of order $3 \\times 3$, then number of minors in determinant of $A$ is ________.",
+      "options": [],
+      "answer": "$9$",
+      "answerText": "$9$",
+      "solution": "Each of the $3 \\times 3 = 9$ elements has a corresponding minor, so there are $9$ minors."
+    },
+    {
+      "id": "ex-4-44",
+      "num": "4.44",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The sum of the products of elements of any row with the cofactors of corresponding elements is equal to _________.",
+      "options": [],
+      "answer": "Value of the determinant",
+      "answerText": "Value of the determinant",
+      "solution": "By cofactor expansion, $\\sum_j a_{ij} A_{ij} = |A|$, the value of the determinant."
+    },
+    {
+      "id": "ex-4-45",
+      "num": "4.45",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $x = -9$ is a root of $\\begin{vmatrix} x & 3 & 7 \\\\ 2 & x & 2 \\\\ 7 & 6 & x \\end{vmatrix} = 0$, then other two roots are __________.",
+      "options": [],
+      "answer": "$x = 2$ and $x = 7$",
+      "answerText": "$x = 2$ and $x = 7$",
+      "solution": "$R_1 \\to R_1 + R_2 + R_3$ factors out $(x + 9)$, leaving $(x + 9)(x^2 - 9x + 14) = (x + 9)(x - 2)(x - 7) = 0$. Thus the other two roots are $x = 2$ and $x = 7$."
+    },
+    {
+      "id": "ex-4-46",
+      "num": "4.46",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "$\\begin{vmatrix} 0 & xyz & x - z \\\\ y - x & 0 & y - z \\\\ z - x & z - y & 0 \\end{vmatrix} = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$(y - z)(z - x)(y - x + xyz)$",
+      "answerText": "$(y - z)(z - x)(y - x + xyz)$",
+      "solution": "Expanding along $R_1$:\n$$-xyz[-(y - z)(z - x)] + (x - z)(y - x)(z - y) = (y - z)(z - x)(xyz + y - x)$$"
+    },
+    {
+      "id": "ex-4-47",
+      "num": "4.47",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\begin{vmatrix} (1+x)^{17} & (1+x)^{19} & (1+x)^{23} \\\\ (1+x)^{23} & (1+x)^{29} & (1+x)^{34} \\\\ (1+x)^{41} & (1+x)^{43} & (1+x)^{47} \\end{vmatrix} = A + Bx + Cx^2 + \\dots$, then $A = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "Putting $x = 0$ gives $A = f(0) = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{vmatrix} = 0$."
+    },
+    {
+      "id": "ex-4-48",
+      "num": "4.48",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $(A^3)^{-1} = (A^{-1})^3$, where $A$ is a square matrix and $|A| \\ne 0$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Since $|A| \\ne 0$, $(A^3)^{-1} = (AAA)^{-1} = A^{-1}A^{-1}A^{-1} = (A^{-1})^3$."
+    },
+    {
+      "id": "ex-4-49",
+      "num": "4.49",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $(aA)^{-1} = \\dfrac{1}{a}A^{-1}$, where $a$ is any real number and $A$ is a square matrix.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** This fails when $a = 0$ or when $A$ is singular ($|A| = 0$). It holds only for non-zero $a$ and invertible $A$."
+    },
+    {
+      "id": "ex-4-50",
+      "num": "4.50",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $|A^{-1}| \\ne |A|^{-1}$, where $A$ is a non-singular matrix.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** For any non-singular matrix $A$, $|A^{-1}| = |A|^{-1}$."
+    },
+    {
+      "id": "ex-4-51",
+      "num": "4.51",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $A$ and $B$ are matrices of order $3$ and $|A| = 5, |B| = 3$, then $|3AB| = 27 \\times 5 \\times 3 = 405$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** $|3AB| = 3^3 |A||B| = 27 \\times 5 \\times 3 = 405$."
+    },
+    {
+      "id": "ex-4-52",
+      "num": "4.52",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If the value of a third order determinant is $12$, then the value of the determinant formed by replacing each element by its cofactor will be $144$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** The cofactor determinant has value $|\\operatorname{adj} A| = |A|^{3-1} = 12^2 = 144$."
+    },
+    {
+      "id": "ex-4-53",
+      "num": "4.53",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $\\begin{vmatrix} x+1 & x+2 & x+a \\\\ x+2 & x+3 & x+b \\\\ x+3 & x+4 & x+c \\end{vmatrix} = 0$, where $a, b, c$ are in A.P.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Applying $R_2 \\to 2R_2 - R_1 - R_3$ makes row 2 equal to $(0, 0, 2b - a - c) = (0, 0, 0)$ since $a, b, c$ are in A.P."
+    },
+    {
+      "id": "ex-4-54",
+      "num": "4.54",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $|\\operatorname{adj} A| = |A|^2$, where $A$ is a square matrix of order two.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** For order $n = 2$, $|\\operatorname{adj} A| = |A|^{2-1} = |A|$, not $|A|^2$."
+    },
+    {
+      "id": "ex-4-55",
+      "num": "4.55",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The determinant $\\begin{vmatrix} \\sin A & \\cos A & \\sin A + \\cos B \\\\ \\sin B & \\cos A & \\sin B + \\cos B \\\\ \\sin C & \\cos A & \\sin C + \\cos B \\end{vmatrix}$ is equal to zero.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Applying $C_3 \\to C_3 - C_1$ makes $C_3$ all $\\cos B$, which is proportional to $C_2$ (all $\\cos A$), so $\\Delta = 0$."
+    },
+    {
+      "id": "ex-4-56",
+      "num": "4.56",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $\\begin{vmatrix} x+a & p+u & l+f \\\\ y+b & q+v & m+g \\\\ z+c & r+w & n+h \\end{vmatrix}$ splits into exactly $K$ determinants of order $3$, each element of which contains only one term, then $K = 8$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Each of the $3$ columns splits into $2$ columns, yielding $2 \\times 2 \\times 2 = 8$ determinants."
+    },
+    {
+      "id": "ex-4-57",
+      "num": "4.57",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Let $\\Delta = \\begin{vmatrix} a & p & x \\\\ b & q & y \\\\ c & r & z \\end{vmatrix} = 16$, then $\\Delta_1 = \\begin{vmatrix} p+x & a+x & a+p \\\\ q+y & b+y & b+q \\\\ r+z & c+z & c+r \\end{vmatrix} = 32$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Applying $C_1 \\to C_1 + C_2 + C_3$ gives $2(a+p+x)$ in $C_1$; subtracting $C_2$ and $C_3$ reduces $\\Delta_1 = 2\\Delta = 2(16) = 32$."
+    },
+    {
+      "id": "ex-4-58",
+      "num": "4.58",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The maximum value of $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 1 + \\sin\\theta & 1 \\\\ 1 & 1 & 1 + \\cos\\theta \\end{vmatrix}$ is $\\dfrac{1}{2}$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Subtracting $R_1$ from $R_2$ and $R_3$ gives $\\sin\\theta\\cos\\theta = \\dfrac{1}{2}\\sin 2\\theta$, whose maximum value is $\\dfrac{1}{2}$."
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch10-vector-algebra",
+  "chapterTitle": "Vector Algebra",
+  "section": "exemplar",
+  "count": 45,
+  "questions": [
+    {
+      "id": "ex-10-1",
+      "num": "10.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the unit vector in the direction of sum of vectors a = 2$\\hat{i}$ – $\\hat{j}$ + $\\hat{k}$ and b = 2 $\\hat{j}$ + $\\hat{k}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{3}(2\\hat{i} + \\hat{j} + 2\\hat{k})$",
+      "answerText": "$\\dfrac{1}{3}(2\\hat{i} + \\hat{j} + 2\\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{1}{3}(2\\hat{i} + \\hat{j} + 2\\hat{k})$\n\n$\\vec{a} + \\vec{b} = 2\\hat{i} + \\hat{j} + 2\\hat{k}$, magnitude $= \\sqrt{4 + 1 + 4} = 3$, so the unit vector is $\\dfrac{1}{3}(2\\hat{i} + \\hat{j} + 2\\hat{k})$."
+    },
+    {
+      "id": "ex-10-2",
+      "num": "10.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a = $\\hat{i}$ + $\\hat{j}$ + 2$\\hat{k}$ and b = 2$\\hat{i}$ + $\\hat{j}$ – 2$\\hat{k}$, find the unit vector in the direction of (i) 6 b (ii) 2a – b",
+      "options": [],
+      "answer": "(i) $\\dfrac{1}{3}(2\\hat{i} + \\hat{j} - 2\\hat{k})$; (ii) $\\dfrac{1}{\\sqrt{37}}(\\hat{j} + 6\\hat{k})$",
+      "answerText": "(i) $\\dfrac{1}{3}(2\\hat{i} + \\hat{j} - 2\\hat{k})$; (ii) $\\dfrac{1}{\\sqrt{37}}(\\hat{j} + 6\\hat{k})$",
+      "solution": "**Answer:** (i) $\\dfrac{1}{3}(2\\hat{i} + \\hat{j} - 2\\hat{k})$; (ii) $\\dfrac{1}{\\sqrt{37}}(\\hat{j} + 6\\hat{k})$\n\n(i) Unit vector along $6\\vec{b}$ is $\\hat{b} = \\dfrac{2\\hat{i} + \\hat{j} - 2\\hat{k}}{3}$.\n\n(ii) $2\\vec{a} - \\vec{b} = \\hat{j} + 6\\hat{k}$, magnitude $= \\sqrt{37}$, so unit vector is $\\dfrac{1}{\\sqrt{37}}(\\hat{j} + 6\\hat{k})$."
+    },
+    {
+      "id": "ex-10-3",
+      "num": "10.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find a unit vector in the direction of PQ, where P and Q have co-ordinates (5, 0, 8) and (3, 3, 2), respectively.",
+      "options": [],
+      "answer": "$\\dfrac{1}{7}(-2\\hat{i} + 3\\hat{j} - 6\\hat{k})$",
+      "answerText": "$\\dfrac{1}{7}(-2\\hat{i} + 3\\hat{j} - 6\\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{1}{7}(-2\\hat{i} + 3\\hat{j} - 6\\hat{k})$\n\n$\\overrightarrow{PQ} = -2\\hat{i} + 3\\hat{j} - 6\\hat{k}$, $|\\overrightarrow{PQ}| = \\sqrt{4 + 9 + 36} = 7$, giving $\\dfrac{1}{7}(-2\\hat{i} + 3\\hat{j} - 6\\hat{k})$."
+    },
+    {
+      "id": "ex-10-4",
+      "num": "10.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a and b are the position vectors of A and B, respectively, find the position vector of a point C in BA produced such that BC = 1.5 BA.",
+      "options": [],
+      "answer": "$\\dfrac{3\\vec{a} - \\vec{b}}{2}$",
+      "answerText": "$\\dfrac{3\\vec{a} - \\vec{b}}{2}$",
+      "solution": "**Answer:** $\\dfrac{3\\vec{a} - \\vec{b}}{2}$\n\nSince $\\overrightarrow{BC} = 1.5\\overrightarrow{BA} = \\dfrac{3}{2}(\\vec{a} - \\vec{b})$, we have $\\vec{c} - \\vec{b} = \\dfrac{3}{2}(\\vec{a} - \\vec{b}) \\Rightarrow \\vec{c} = \\dfrac{3\\vec{a} - \\vec{b}}{2}$."
+    },
+    {
+      "id": "ex-10-5",
+      "num": "10.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using vectors, find the value of k such that the points (k, – 10, 3), (1, –1, 3) and (3, 5, 3) are collinear.",
+      "options": [],
+      "answer": "$k = -2$",
+      "answerText": "$k = -2$",
+      "solution": "**Answer:** $k = -2$\n\n$\\overrightarrow{AB} = (1 - k, 9, 0)$ and $\\overrightarrow{BC} = (2, 6, 0)$. For collinearity, $\\dfrac{1 - k}{2} = \\dfrac{9}{6} = \\dfrac{3}{2} \\Rightarrow 1 - k = 3 \\Rightarrow k = -2$."
+    },
+    {
+      "id": "ex-10-6",
+      "num": "10.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A vector r is inclined at equal angles to the three axes. If the magnitude of r is r 2 3 units, find r. r",
+      "options": [],
+      "answer": "$\\pm 2(\\hat{i} + \\hat{j} + \\hat{k})$",
+      "answerText": "$\\pm 2(\\hat{i} + \\hat{j} + \\hat{k})$",
+      "solution": "**Answer:** $\\pm 2(\\hat{i} + \\hat{j} + \\hat{k})$\n\nDirection cosines are $\\pm\\dfrac{1}{\\sqrt{3}}, \\pm\\dfrac{1}{\\sqrt{3}}, \\pm\\dfrac{1}{\\sqrt{3}}$, so $\\vec{r} = 2\\sqrt{3}\\cdot\\left(\\pm\\dfrac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})\\right) = \\pm 2(\\hat{i} + \\hat{j} + \\hat{k})$."
+    },
+    {
+      "id": "ex-10-7",
+      "num": "10.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A vector r has magnitude 14 and direction ratios 2, 3, – 6. Find the direction cosines and components of r, given that r makes an acute angle with x-axis.",
+      "options": [],
+      "answer": "DCs: $\\dfrac{2}{7}, \\dfrac{3}{7}, -\\dfrac{6}{7}$; Components: $4\\hat{i}, 6\\hat{j}, -12\\hat{k}$",
+      "answerText": "DCs: $\\dfrac{2}{7}, \\dfrac{3}{7}, -\\dfrac{6}{7}$; Components: $4\\hat{i}, 6\\hat{j}, -12\\hat{k}$",
+      "solution": "**Answer:** DCs: $\\dfrac{2}{7}, \\dfrac{3}{7}, -\\dfrac{6}{7}$; Components: $4\\hat{i}, 6\\hat{j}, -12\\hat{k}$\n\nSince $\\sqrt{4 + 9 + 36} = 7$ and $l > 0$ (acute angle with $x$-axis), DCs are $\\dfrac{2}{7}, \\dfrac{3}{7}, -\\dfrac{6}{7}$, and $\\vec{r} = 14\\left(\\dfrac{2}{7}\\hat{i} + \\dfrac{3}{7}\\hat{j} - \\dfrac{6}{7}\\hat{k}\\right) = 4\\hat{i} + 6\\hat{j} - 12\\hat{k}$."
+    },
+    {
+      "id": "ex-10-8",
+      "num": "10.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find a vector of magnitude 6, which is perpendicular to both the vectors 2$\\hat{i}$ – $\\hat{j}$ + 2$\\hat{k}$ and 4$\\hat{i}$ – $\\hat{j}$ + 3$\\hat{k}$.",
+      "options": [],
+      "answer": "$\\pm(-2\\hat{i} + 4\\hat{j} + 4\\hat{k})$",
+      "answerText": "$\\pm(-2\\hat{i} + 4\\hat{j} + 4\\hat{k})$",
+      "solution": "**Answer:** $\\pm(-2\\hat{i} + 4\\hat{j} + 4\\hat{k})$\n\n$(2, -1, 2) \\times (4, -1, 3) = (-1, 2, 2)$ of length $3$. Scaling to magnitude $6$ gives $\\pm 2(-\\hat{i} + 2\\hat{j} + 2\\hat{k}) = \\pm(-2\\hat{i} + 4\\hat{j} + 4\\hat{k})$."
+    },
+    {
+      "id": "ex-10-9",
+      "num": "10.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the angle between the vectors 2$\\hat{i}$ – $\\hat{j}$ + $\\hat{k}$ and 3$\\hat{i}$ + 4 $\\hat{j}$ – $\\hat{k}$.",
+      "options": [],
+      "answer": "$\\cos^{-1}\\!\\left(\\dfrac{1}{\\sqrt{156}}\\right)$",
+      "answerText": "$\\cos^{-1}\\!\\left(\\dfrac{1}{\\sqrt{156}}\\right)$",
+      "solution": "**Answer:** $\\cos^{-1}\\!\\left(\\dfrac{1}{\\sqrt{156}}\\right)$\n\n$\\cos\\theta = \\dfrac{2(3) + (-1)(4) + 1(-1)}{\\sqrt{6}\\cdot\\sqrt{26}} = \\dfrac{1}{\\sqrt{156}} \\Rightarrow \\theta = \\cos^{-1}\\!\\left(\\dfrac{1}{\\sqrt{156}}\\right)$."
+    },
+    {
+      "id": "ex-10-10",
+      "num": "10.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a + b + c = 0, show that a × b = b × c = c × a. Interpret the result geometrically? r",
+      "options": [],
+      "answer": "Proved; geometrically, the area of the parallelogram formed by any two of the three vectors is the same",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nCrossing $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ with $\\vec{a}$ gives $\\vec{a}\\times\\vec{b} + \\vec{a}\\times\\vec{c} = \\vec{0} \\Rightarrow \\vec{a}\\times\\vec{b} = \\vec{c}\\times\\vec{a}$. Similarly, crossing with $\\vec{b}$ gives $\\vec{a}\\times\\vec{b} = \\vec{b}\\times\\vec{c}$.\nGeometrically, $\\vec{a}, \\vec{b}, \\vec{c}$ form a closed triangle, and the parallelograms formed by any pair of its sides have equal area."
+    },
+    {
+      "id": "ex-10-11",
+      "num": "10.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the sine of the angle between the vectors a = 3$\\hat{i}$ + $\\hat{j}$ + 2$\\hat{k}$ and r b = 2$\\hat{i}$ – 2 $\\hat{j}$ + 4$\\hat{k}$.",
+      "options": [],
+      "answer": "$\\dfrac{2}{\\sqrt{7}}$",
+      "answerText": "$\\dfrac{2}{\\sqrt{7}}$",
+      "solution": "**Answer:** $\\dfrac{2}{\\sqrt{7}}$\n\n$\\vec{a}\\times\\vec{b} = (8, -8, -8)$ of length $8\\sqrt{3}$; $|\\vec{a}| = \\sqrt{14}$, $|\\vec{b}| = 2\\sqrt{6}$.\n$\\sin\\theta = \\dfrac{8\\sqrt{3}}{\\sqrt{14}\\cdot 2\\sqrt{6}} = \\dfrac{4}{\\sqrt{28}} = \\dfrac{2}{\\sqrt{7}}$."
+    },
+    {
+      "id": "ex-10-12",
+      "num": "10.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If A, B, C, D are the points with position vectors $\\hat{i}$ + $\\hat{j}$ – $\\hat{k}$, 2$\\hat{i}$ – $\\hat{j}$ + 3$\\hat{k}$, 2$\\hat{i}$ – 3$\\hat{k}$, 3$\\hat{i}$ – 2 $\\hat{j}$ + $\\hat{k}$, respectively, find the projection of AB along CD.",
+      "options": [],
+      "answer": "$\\sqrt{21}$",
+      "answerText": "$\\sqrt{21}$",
+      "solution": "**Answer:** $\\sqrt{21}$\n\n$\\overrightarrow{AB} = (1, -2, 4)$ and $\\overrightarrow{CD} = (1, -2, 4)$. Projection of $\\overrightarrow{AB}$ on $\\overrightarrow{CD}$ is $\\dfrac{1(1) + (-2)(-2) + 4(4)}{\\sqrt{1 + 4 + 16}} = \\dfrac{21}{\\sqrt{21}} = \\sqrt{21}$."
+    },
+    {
+      "id": "ex-10-13",
+      "num": "10.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using vectors, find the area of the triangle ABC with vertices A(1, 2, 3), B(2, – 1, 4) and C(4, 5, – 1).",
+      "options": [],
+      "answer": "$\\dfrac{\\sqrt{274}}{2}$ sq. units",
+      "answerText": "$\\dfrac{\\sqrt{274}}{2}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{\\sqrt{274}}{2}$ sq. units\n\n$\\overrightarrow{AB} = (1, -3, 1)$, $\\overrightarrow{AC} = (3, 3, -4)$, $\\overrightarrow{AB} \\times \\overrightarrow{AC} = (9, 7, 12)$. Area $= \\dfrac{1}{2}\\sqrt{81 + 49 + 144} = \\dfrac{\\sqrt{274}}{2}$ sq. units."
+    },
+    {
+      "id": "ex-10-14",
+      "num": "10.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using vectors, prove that the parallelogram on the same base and between the same parallels are equal in area. b2 + c2 – a 2",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nLet parallelograms $ABCD$ and $ABEF$ share base $\\overrightarrow{AB} = \\vec{a}$ between the same parallels, so $\\overrightarrow{AF} = \\overrightarrow{AD} + \\lambda\\vec{a}$. Then Area$(ABEF) = |\\vec{a} \\times (\\overrightarrow{AD} + \\lambda\\vec{a})| = |\\vec{a} \\times \\overrightarrow{AD}| = \\text{Area}(ABCD)$."
+    },
+    {
+      "id": "ex-10-15",
+      "num": "10.15",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that in any triangle ABC, cos A =, where a, b, c are the 2bc magnitudes of the sides opposite to the vertices A, B, C, respectively.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nIn $\\triangle ABC$, let $\\overrightarrow{BC} = \\vec{a}, \\overrightarrow{CA} = \\vec{b}, \\overrightarrow{AB} = \\vec{c}$, so $\\vec{a} = -(\\vec{b} + \\vec{c})$. Squaring: $a^2 = b^2 + c^2 + 2\\vec{b}\\cdot\\vec{c} = b^2 + c^2 + 2bc\\cos(\\pi - A) = b^2 + c^2 - 2bc\\cos A$, giving $\\cos A = \\dfrac{b^2 + c^2 - a^2}{2bc}$."
+    },
+    {
+      "id": "ex-10-16",
+      "num": "10.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If a, b, c determine the vertices of a triangle, show that 1 b × c + c × a + a × b gives the vector area of the triangle. Hence deduce the 2 condition that the three points a, b, c are collinear. Also find the unit vector normal to the plane of the triangle. r",
+      "options": [],
+      "answer": "Proved; collinearity condition: $\\vec{a}\\times\\vec{b} + \\vec{b}\\times\\vec{c} + \\vec{c}\\times\\vec{a} = \\vec{0}$",
+      "answerText": "$\\vec{a}\\times\\vec{b} + \\vec{b}\\times\\vec{c} + \\vec{c}\\times\\vec{a} = \\vec{0}$",
+      "solution": "**Answer:** Proved; Collinearity condition: $\\vec{a}\\times\\vec{b} + \\vec{b}\\times\\vec{c} + \\vec{c}\\times\\vec{a} = \\vec{0}$\n\nVector area $= \\dfrac{1}{2}(\\overrightarrow{AB} \\times \\overrightarrow{AC}) = \\dfrac{1}{2}(\\vec{b} - \\vec{a}) \\times (\\vec{c} - \\vec{a}) = \\dfrac{1}{2}(\\vec{b}\\times\\vec{c} + \\vec{c}\\times\\vec{a} + \\vec{a}\\times\\vec{b})$. The points are collinear iff the vector area is $\\vec{0}$."
+    },
+    {
+      "id": "ex-10-17",
+      "num": "10.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that area of the parallelogram whose diagonals are given by ar and b is a ×b. Also find the area of the parallelogram whose diagonals are 2$\\hat{i}$ – $\\hat{j}$ + $\\hat{k}$ and $\\hat{i}$ + 3 $\\hat{j}$ – $\\hat{k}$.",
+      "options": [],
+      "answer": "Proved; Area $= \\dfrac{\\sqrt{62}}{2}$ sq. units",
+      "answerText": "$\\dfrac{\\sqrt{62}}{2}$ sq. units",
+      "solution": "**Answer:** Proved; Area $= \\dfrac{\\sqrt{62}}{2}$ sq. units\n\nIf adjacent sides are $\\vec{p}, \\vec{q}$, then $\\vec{a} = \\vec{p} + \\vec{q}$, $\\vec{b} = \\vec{p} - \\vec{q}$, so $\\vec{a}\\times\\vec{b} = -2(\\vec{p}\\times\\vec{q}) \\Rightarrow \\text{Area} = |\\vec{p}\\times\\vec{q}| = \\dfrac{1}{2}|\\vec{a}\\times\\vec{b}|$.\nFor $\\vec{a} = (2, -1, 1)$ and $\\vec{b} = (1, 3, -1)$: $\\vec{a}\\times\\vec{b} = (-2, 3, 7)$, so Area $= \\dfrac{\\sqrt{4 + 9 + 49}}{2} = \\dfrac{\\sqrt{62}}{2}$ sq. units."
+    },
+    {
+      "id": "ex-10-18",
+      "num": "10.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If ar = $\\hat{i}$ + $\\hat{j}$ + $\\hat{k}$ and b = $\\hat{j}$ – $\\hat{k}$, find a vector cr such that a × c = b and a. c = 3. 19 to 33 (M.C.Q)",
+      "options": [],
+      "answer": "$\\vec{c} = \\dfrac{1}{3}(5\\hat{i} + 2\\hat{j} + 2\\hat{k})$",
+      "answerText": "$\\dfrac{1}{3}(5\\hat{i} + 2\\hat{j} + 2\\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{1}{3}(5\\hat{i} + 2\\hat{j} + 2\\hat{k})$\n\nLet $\\vec{c} = x\\hat{i} + y\\hat{j} + z\\hat{k}$. From $\\vec{a}\\times\\vec{c} = \\vec{b}$: $z - y = 0, x - z = 1, y - x = -1$, so $y = z$ and $x = z + 1$.\nFrom $\\vec{a}\\cdot\\vec{c} = 3$: $(z + 1) + z + z = 3 \\Rightarrow z = \\dfrac{2}{3}, y = \\dfrac{2}{3}, x = \\dfrac{5}{3}$. Hence $\\vec{c} = \\dfrac{1}{3}(5\\hat{i} + 2\\hat{j} + 2\\hat{k})$."
+    },
+    {
+      "id": "ex-10-19",
+      "num": "10.19",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The vector in the direction of the vector $\\hat{i}$ – 2 $\\hat{j}$ + 2$\\hat{k}$ that has magnitude 9 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\hat{i}$ – 2 $\\hat{j}$ + 2$\\hat{k}$"
+        },
+        {
+          "key": "b",
+          "text": "($\\hat{i}$ – 2 $\\hat{j}$ + 2$\\hat{k}$)/3"
+        },
+        {
+          "key": "c",
+          "text": "3($\\hat{i}$ – 2 $\\hat{j}$ + 2$\\hat{k}$)"
+        },
+        {
+          "key": "d",
+          "text": "9($\\hat{i}$ – 2 $\\hat{j}$ + 2$\\hat{k}$)"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $3(\\hat{i} - 2\\hat{j} + 2\\hat{k})$",
+      "solution": "**Answer:** (C) $3(\\hat{i} - 2\\hat{j} + 2\\hat{k})$\n\n$|\\hat{i} - 2\\hat{j} + 2\\hat{k}| = 3$, so scaling by $\\dfrac{9}{3} = 3$ gives $3(\\hat{i} - 2\\hat{j} + 2\\hat{k})$."
+    },
+    {
+      "id": "ex-10-20",
+      "num": "10.20",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The position vector of the point which divides the join of points $2\\vec{a} - 3\\vec{b}$ and $\\vec{a} + \\vec{b}$ in the ratio $3 : 1$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{3\\vec{a} - 2\\vec{b}}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{7\\vec{a} - 8\\vec{b}}{4}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{3\\vec{a}}{4}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{5\\vec{a}}{4}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\dfrac{5\\vec{a}}{4}$",
+      "solution": "**Answer:** (D) $\\dfrac{5\\vec{a}}{4}$\n\n$\\dfrac{3(\\vec{a} + \\vec{b}) + 1(2\\vec{a} - 3\\vec{b})}{3 + 1} = \\dfrac{5\\vec{a}}{4}$."
+    },
+    {
+      "id": "ex-10-21",
+      "num": "10.21",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The vector having initial and terminal points as (2, 5, 0) and (–3, 7, 4), respectively is",
+      "options": [
+        {
+          "key": "a",
+          "text": "–$\\hat{i}$ + 12 $\\hat{j}$ + 4$\\hat{k}$"
+        },
+        {
+          "key": "b",
+          "text": "5$\\hat{i}$ + 2 $\\hat{j}$ – 4$\\hat{k}$"
+        },
+        {
+          "key": "c",
+          "text": "–5$\\hat{i}$ + 2 $\\hat{j}$ + 4$\\hat{k}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\hat{i}$ + $\\hat{j}$ + $\\hat{k}$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $-5\\hat{i} + 2\\hat{j} + 4\\hat{k}$",
+      "solution": "**Answer:** (C) $-5\\hat{i} + 2\\hat{j} + 4\\hat{k}$\n\n$(-3 - 2)\\hat{i} + (7 - 5)\\hat{j} + (4 - 0)\\hat{k} = -5\\hat{i} + 2\\hat{j} + 4\\hat{k}$."
+    },
+    {
+      "id": "ex-10-22",
+      "num": "10.22",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The angle between two vectors $\\vec{a}$ and $\\vec{b}$ with magnitudes $\\sqrt{3}$ and $4$, respectively, and $\\vec{a} \\cdot \\vec{b} = 2\\sqrt{3}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{5\\pi}{2}$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\dfrac{\\pi}{3}$",
+      "solution": "**Answer:** (B) $\\dfrac{\\pi}{3}$\n\n$\\cos\\theta = \\dfrac{2\\sqrt{3}}{4\\sqrt{3}} = \\dfrac{1}{2} \\Rightarrow \\theta = \\dfrac{\\pi}{3}$."
+    },
+    {
+      "id": "ex-10-23",
+      "num": "10.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Find the value of λ such that the vectors a = 2$\\hat{i}$ + λ$\\hat{j}$ + $\\hat{k}$ and b = $\\hat{i}$ + 2 $\\hat{j}$ + 3$\\hat{k}$ are orthogonal 3 5",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$-\\dfrac{5}{2}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $-\\dfrac{5}{2}$",
+      "solution": "**Answer:** (D) $-\\dfrac{5}{2}$\n\n$2(1) + 2\\lambda + 3 = 0 \\Rightarrow 2\\lambda = -5 \\Rightarrow \\lambda = -\\dfrac{5}{2}$."
+    },
+    {
+      "id": "ex-10-24",
+      "num": "10.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of λ for which the vectors 3$\\hat{i}$ – 6 $\\hat{j}$ + $\\hat{k}$ and 2$\\hat{i}$ – 4 $\\hat{j}$ + λ$\\hat{k}$ are parallel is 2 3 5 2",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{2}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{5}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{2}{5}$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $\\dfrac{2}{3}$",
+      "solution": "**Answer:** (A) $\\dfrac{2}{3}$\n\nProportional components: $\\dfrac{3}{2} = \\dfrac{-6}{-4} = \\dfrac{1}{\\lambda} \\Rightarrow \\lambda = \\dfrac{2}{3}$."
+    },
+    {
+      "id": "ex-10-25",
+      "num": "10.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The vectors from origin to the points A and B are a = 2$\\hat{i}$ – 3 $\\hat{j}$ + 2$\\hat{k}$ and b = 2$\\hat{i}$ + 3 $\\hat{j}$ + $\\hat{k}$,respectively, then the area of triangle OAB is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sqrt{340}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sqrt{25}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sqrt{229}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{2}\\sqrt{229}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\dfrac{1}{2}\\sqrt{229}$",
+      "solution": "**Answer:** (D) $\\dfrac{1}{2}\\sqrt{229}$\n\n$\\vec{a}\\times\\vec{b} = (-9, 2, 12)$, so Area $= \\dfrac{1}{2}\\sqrt{81 + 4 + 144} = \\dfrac{1}{2}\\sqrt{229}$."
+    },
+    {
+      "id": "ex-10-26",
+      "num": "10.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For any vector ar, the value of (a × $\\hat{i}$) 2 + (a × $\\hat{j}$) 2 + (a × $\\hat{k}$) 2 is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "a2"
+        },
+        {
+          "key": "b",
+          "text": "3a 2"
+        },
+        {
+          "key": "c",
+          "text": "4 a2"
+        },
+        {
+          "key": "d",
+          "text": "2 a2"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $2a^2$",
+      "solution": "**Answer:** (D) $2a^2$\n\nFor $\\vec{a} = (a_1, a_2, a_3)$: $|\\vec{a}\\times\\hat{i}|^2 + |\\vec{a}\\times\\hat{j}|^2 + |\\vec{a}\\times\\hat{k}|^2 = (a_2^2 + a_3^2) + (a_1^2 + a_3^2) + (a_1^2 + a_2^2) = 2|\\vec{a}|^2 = 2a^2$."
+    },
+    {
+      "id": "ex-10-27",
+      "num": "10.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If a = 10, b = 2 and a. b = 12, then value of a × b is",
+      "options": [
+        {
+          "key": "a",
+          "text": "5"
+        },
+        {
+          "key": "b",
+          "text": "10"
+        },
+        {
+          "key": "c",
+          "text": "14"
+        },
+        {
+          "key": "d",
+          "text": "16"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $16$",
+      "solution": "**Answer:** (D) $16$\n\n$|\\vec{a}\\times\\vec{b}| = \\sqrt{|\\vec{a}|^2|\\vec{b}|^2 - (\\vec{a}\\cdot\\vec{b})^2} = \\sqrt{100(4) - 144} = \\sqrt{256} = 16$."
+    },
+    {
+      "id": "ex-10-28",
+      "num": "10.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The vectors λ$\\hat{i}$ + $\\hat{j}$ + 2$\\hat{k}$, $\\hat{i}$ + λ$\\hat{j}$ – $\\hat{k}$ and 2$\\hat{i}$ – $\\hat{j}$ + λ$\\hat{k}$ are coplanar if",
+      "options": [
+        {
+          "key": "a",
+          "text": "λ = –2"
+        },
+        {
+          "key": "b",
+          "text": "λ = 0"
+        },
+        {
+          "key": "c",
+          "text": "λ = 1"
+        },
+        {
+          "key": "d",
+          "text": "λ=–1"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $\\lambda = -2$",
+      "solution": "**Answer:** (A) $\\lambda = -2$\n\nSetting the scalar triple product determinant to $0$: $\\lambda(\\lambda^2 - 1) - 1(\\lambda + 2) + 2(-1 - 2\\lambda) = \\lambda^3 - 6\\lambda - 4 = (\\lambda + 2)(\\lambda^2 - 2\\lambda - 2) = 0 \\Rightarrow \\lambda = -2$."
+    },
+    {
+      "id": "ex-10-29",
+      "num": "10.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If a, b, c are unit vectors such that a + b + c = 0, then the value of a.b + b.c + c.a is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$3$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{3}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $-\\dfrac{3}{2}$",
+      "solution": "**Answer:** (C) $-\\dfrac{3}{2}$\n\n$0 = |\\vec{a} + \\vec{b} + \\vec{c}|^2 = 3 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) \\Rightarrow \\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a} = -\\dfrac{3}{2}$."
+    },
+    {
+      "id": "ex-10-30",
+      "num": "10.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Projection vector of ar on b is a.b ar.b ar.b b r a.b r 2 bˆ",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\left(\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\right)\\vec{b}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}|}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\left(\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}|^2}\\right)\\hat{b}$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $\\left(\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\right)\\vec{b}$",
+      "solution": "**Answer:** (A) $\\left(\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\right)\\vec{b}$\n\nProjection vector of $\\vec{a}$ on $\\vec{b}$ is $(\\vec{a}\\cdot\\hat{b})\\hat{b} = \\left(\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\right)\\vec{b}$."
+    },
+    {
+      "id": "ex-10-31",
+      "num": "10.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If a, b, c are three vectors such that a + b + c = 0 and a = 2, b = 3, c = 5, then value of a.b + b.c + c.a is",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "1"
+        },
+        {
+          "key": "c",
+          "text": "– 19"
+        },
+        {
+          "key": "d",
+          "text": "38"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $-19$",
+      "solution": "**Answer:** (C) $-19$\n\n$0 = |\\vec{a} + \\vec{b} + \\vec{c}|^2 = 4 + 9 + 25 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) \\Rightarrow \\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a} = -\\dfrac{38}{2} = -19$."
+    },
+    {
+      "id": "ex-10-32",
+      "num": "10.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If a = 4 and –3 ≤ λ ≤ 2, then the range of λa is",
+      "options": [
+        {
+          "key": "a",
+          "text": "[0, 8]"
+        },
+        {
+          "key": "b",
+          "text": "[– 12, 8]"
+        },
+        {
+          "key": "c",
+          "text": "[0, 12]"
+        },
+        {
+          "key": "d",
+          "text": "[8, 12] r"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $[0, 12]$",
+      "solution": "**Answer:** (C) $[0, 12]$\n\n$|\\lambda\\vec{a}| = |\\lambda|\\,|\\vec{a}| = 4|\\lambda|$. For $-3 \\le \\lambda \\le 2$, $0 \\le |\\lambda| \\le 3$, so $|\\lambda\\vec{a}| \\in [0, 12]$."
+    },
+    {
+      "id": "ex-10-33",
+      "num": "10.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The number of vectors of unit length perpendicular to the vectors a = 2$\\hat{i}$ + $\\hat{j}$ + 2$\\hat{k}$ r and b = $\\hat{j}$ + $\\hat{k}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "one"
+        },
+        {
+          "key": "b",
+          "text": "two"
+        },
+        {
+          "key": "c",
+          "text": "three"
+        },
+        {
+          "key": "d",
+          "text": "infinite r"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) two",
+      "solution": "**Answer:** (B) two\n\nThere are exactly two unit vectors perpendicular to two non-collinear vectors: $\\pm\\dfrac{\\vec{a}\\times\\vec{b}}{|\\vec{a}\\times\\vec{b}|}$."
+    },
+    {
+      "id": "ex-10-34",
+      "num": "10.34",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The vector ar + b bisects the angle between the non-collinear vectors ar and r b if ________",
+      "options": [],
+      "answer": "$|\\vec{a}| = |\\vec{b}|$",
+      "answerText": "$|\\vec{a}| = |\\vec{b}|$",
+      "solution": "**Answer:** $|\\vec{a}| = |\\vec{b}|$\n\nThe diagonal $\\vec{a} + \\vec{b}$ of the parallelogram bisects the angle between $\\vec{a}$ and $\\vec{b}$ iff the parallelogram is a rhombus, i.e., $|\\vec{a}| = |\\vec{b}|$."
+    },
+    {
+      "id": "ex-10-35",
+      "num": "10.35",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If r. a = 0, r. b = 0, and r. c = 0 for some non-zero vector, then the value of a.(b × c) is ________",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "**Answer:** $0$\n\nSince $\\vec{a}, \\vec{b}, \\vec{c}$ are all perpendicular to the non-zero vector $\\vec{r}$, they are coplanar, so $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = \\vec{a}\\cdot(\\vec{b}\\times\\vec{c}) = 0$."
+    },
+    {
+      "id": "ex-10-36",
+      "num": "10.36",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The vectors a = 3i – 2 j + 2$\\hat{k}$ and b = – i – 2k are the adjacent sides of a parallelogram. The acute angle between its diagonals is ________.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{4}$",
+      "answerText": "$\\dfrac{\\pi}{4}$",
+      "solution": "**Answer:** $\\dfrac{\\pi}{4}$\n\nDiagonals are $\\vec{d}_1 = \\vec{a} + \\vec{b} = (2, -2, 0)$ ($|\\vec{d}_1| = 2\\sqrt{2}$) and $\\vec{d}_2 = \\vec{a} - \\vec{b} = (4, -2, 4)$ ($|\\vec{d}_2| = 6$). $\\cos\\theta = \\dfrac{|8 + 4 + 0|}{12\\sqrt{2}} = \\dfrac{1}{\\sqrt{2}} \\Rightarrow \\theta = \\dfrac{\\pi}{4}$."
+    },
+    {
+      "id": "ex-10-37",
+      "num": "10.37",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The values of k for which ka < a and ka + a is parallel to ar holds true are _______. 2",
+      "options": [],
+      "answer": "$k \\in (-1, 1)$ (or $k \\in (-1, 1), k \\ne -1$)",
+      "answerText": "$k \\in (-1, 1)$",
+      "solution": "**Answer:** $k \\in (-1, 1)$\n\n$|k\\vec{a}| < |\\vec{a}| \\iff |k| < 1 \\iff -1 < k < 1$. Also $k\\vec{a} + \\vec{a} = (k + 1)\\vec{a}$ is parallel to $\\vec{a}$ for all $k \\ne -1$. Thus $k \\in (-1, 1)$."
+    },
+    {
+      "id": "ex-10-38",
+      "num": "10.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The value of the expression a × b + (a. b) 2 is _______. 2 2",
+      "options": [],
+      "answer": "$|\\vec{a}|^2|\\vec{b}|^2$",
+      "answerText": "$|\\vec{a}|^2|\\vec{b}|^2$",
+      "solution": "**Answer:** $|\\vec{a}|^2|\\vec{b}|^2$\n\nBy Lagrange's identity, $|\\vec{a}\\times\\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2(\\sin^2\\theta + \\cos^2\\theta) = |\\vec{a}|^2|\\vec{b}|^2$."
+    },
+    {
+      "id": "ex-10-39",
+      "num": "10.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a × b + a. b = 144 and a = 4, then b is equal to _______. () () r",
+      "options": [],
+      "answer": "$3$",
+      "answerText": "$3$",
+      "solution": "**Answer:** $3$\n\n$|\\vec{a}|^2|\\vec{b}|^2 = 144 \\Rightarrow 16|\\vec{b}|^2 = 144 \\Rightarrow |\\vec{b}|^2 = 9 \\Rightarrow |\\vec{b}| = 3$."
+    },
+    {
+      "id": "ex-10-40",
+      "num": "10.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a is any non-zero vector, then (a.$\\hat{i}$) $\\hat{i}$ + a. $\\hat{j}$ $\\hat{j}$ + a. $\\hat{k}$ $\\hat{k}$ equals _______. State True or False in each of the following Exercises.",
+      "options": [],
+      "answer": "$\\vec{a}$",
+      "answerText": "$\\vec{a}$",
+      "solution": "**Answer:** $\\vec{a}$\n\nFor $\\vec{a} = a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k}$, the expression equals $a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k} = \\vec{a}$."
+    },
+    {
+      "id": "ex-10-41",
+      "num": "10.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a = b, then necessarily it implies a = ± b.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\nEqual magnitudes $|\\vec{a}| = |\\vec{b}|$ do not imply $\\vec{a} = \\pm\\vec{b}$ (e.g., $|\\hat{i}| = |\\hat{j}| = 1$, but $\\hat{i} \\ne \\pm\\hat{j}$)."
+    },
+    {
+      "id": "ex-10-42",
+      "num": "10.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Position vector of a point P is a vector whose initial point is origin.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True\n\nBy definition, the position vector of a point $P$ is $\\overrightarrow{OP}$, with initial point at the origin $O$."
+    },
+    {
+      "id": "ex-10-43",
+      "num": "10.43",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a + b = a – b, then the vectors ar and b are orthogonal.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True\n\nSquaring $|\\vec{a} + \\vec{b}| = |\\vec{a} - \\vec{b}|$ gives $4(\\vec{a}\\cdot\\vec{b}) = 0 \\Rightarrow \\vec{a}\\cdot\\vec{b} = 0$, so $\\vec{a}$ and $\\vec{b}$ are orthogonal."
+    },
+    {
+      "id": "ex-10-44",
+      "num": "10.44",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The formula (a + b) 2 = a 2 + b 2 + 2a × b is valid for non-zero vectors ar and b.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\nThe correct expansion uses the dot product: $|\\vec{a} + \\vec{b}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 + 2(\\vec{a}\\cdot\\vec{b})$, not the cross product."
+    },
+    {
+      "id": "ex-10-45",
+      "num": "10.45",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If ar and b are adjacent sides of a rhombus, then ar. b = 0.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\nThe adjacent sides of a rhombus have equal length ($|\\vec{a}| = |\\vec{b}|$), not necessarily a $90^\\circ$ angle between them (it is the diagonals that are perpendicular)."
+    }
+  ]
+}

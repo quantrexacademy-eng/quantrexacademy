@@ -1,0 +1,517 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch6-linear-inequalities",
+  "chapterTitle": "Linear Inequalities",
+  "section": "exemplar",
+  "count": 29,
+  "questions": [
+    {
+      "id": "ex-6-1",
+      "num": "6.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve: (1) $\\dfrac{4}{x + 1} \\le 3 \\le \\dfrac{6}{x + 1}$ ($x > 0$); (2) $\\dfrac{|x - 2| - 1}{|x - 2| - 2} \\le 0$; (3) $\\dfrac{1}{|x| - 3} \\le \\dfrac{1}{2}$.",
+      "options": [],
+      "answer": "(1) $\\left[\\dfrac{1}{3}, 1\\right]$; (2) $[0, 1] \\cup [3, 4]$; (3) $(-\\infty, -5] \\cup (-3, 3) \\cup [5, \\infty)$",
+      "answerText": "(1) $\\left[\\dfrac{1}{3}, 1\\right]$; (2) $[0, 1] \\cup [3, 4]$; (3) $(-\\infty, -5] \\cup (-3, 3) \\cup [5, \\infty)$",
+      "solution": "- (1) Since $x + 1 > 0$: $4 \\le 3(x + 1) \\le 6 \\implies \\dfrac{1}{3} \\le x \\le 1$.\n- (2) Let $t = |x - 2|$: $\\dfrac{t - 1}{t - 2} \\le 0 \\implies 1 \\le t < 2 \\implies x \\in (0, 1] \\cup [3, 4)$.\n- (3) Either $|x| - 3 < 0 \\implies x \\in (-3, 3)$, or $|x| - 3 \\ge 2 \\implies |x| \\ge 5$, giving $(-\\infty, -5] \\cup (-3, 3) \\cup [5, \\infty)$."
+    },
+    {
+      "id": "ex-6-4",
+      "num": "6.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve: (4) $|x - 1| \\le 5,\\ |x| \\ge 2$; (5) $-5 \\le \\dfrac{2 - 3x}{4} \\le 9$.",
+      "options": [],
+      "answer": "(4) $[-4, -2] \\cup [2, 6]$; (5) $\\left[-\\dfrac{34}{3}, \\dfrac{22}{3}\\right]$",
+      "answerText": "(4) $[-4, -2] \\cup [2, 6]$; (5) $\\left[-\\dfrac{34}{3}, \\dfrac{22}{3}\\right]$",
+      "solution": "- (4) $|x - 1| \\le 5 \\implies x \\in [-4, 6]$ and $|x| \\ge 2 \\implies x \\le -2$ or $x \\ge 2$. Intersecting gives $[-4, -2] \\cup [2, 6]$.\n- (5) $-20 \\le 2 - 3x \\le 36 \\implies -22 \\le -3x \\le 34 \\implies -\\dfrac{34}{3} \\le x \\le \\dfrac{22}{3}$."
+    },
+    {
+      "id": "ex-6-6",
+      "num": "6.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "4x + 3 ≥ 2x + 17, 3x – 5 < – 2.",
+      "options": [],
+      "answer": "No solution",
+      "answerText": "No solution",
+      "solution": "$4x + 3 \\ge 2x + 17 \\implies x \\ge 7$, while $3x - 5 < -2 \\implies x < 1$. Since $[7, \\infty) \\cap (-\\infty, 1) = \\emptyset$, there is no solution."
+    },
+    {
+      "id": "ex-6-7",
+      "num": "6.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A company manufactures cassettes. Its cost and revenue functions are C(x) = 26,000 + 30x and R(x) = 43x, respectively, where x is the number of cassettes produced and sold in a week. How many cassettes must be sold by the company to realise some profit?",
+      "options": [],
+      "answer": "More than 2000.",
+      "answerText": "More than 2000.",
+      "solution": "For profit, $R(x) > C(x) \\implies 43x > 26000 + 30x \\implies 13x > 26000 \\implies x > 2000$. Thus more than $2000$ cassettes must be sold."
+    },
+    {
+      "id": "ex-6-8",
+      "num": "6.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The water acidity in a pool is considerd normal when the average pH reading of three daily measurements is between 8.2 and 8.5. If the first two pH readings are 8.48 and 8.35, find the range of pH value for the third reading that will result in the acidity level being normal.",
+      "options": [],
+      "answer": "Between $7.77$ and $8.67$",
+      "answerText": "Between $7.77$ and $8.67$",
+      "solution": "Let the third pH reading be $x$. Then $8.2 < \\dfrac{8.48 + 8.35 + x}{3} < 8.5 \\implies 24.6 < 16.83 + x < 25.5 \\implies 7.77 < x < 8.67$."
+    },
+    {
+      "id": "ex-6-9",
+      "num": "6.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A solution of 9% acid is to be diluted by adding 3% acid solution to it. The resulting mixture is to be more than 5% but less than 7% acid. If there is 460 litres of the 9% solution, how many litres of 3% solution will have to be added?",
+      "options": [],
+      "answer": "More than 230 litres but less than 920 litres.",
+      "answerText": "More than 230 litres but less than 920 litres.",
+      "solution": "Let $x$ litres of $3\\%$ acid be added: $0.05(460 + x) < 0.09(460) + 0.03x < 0.07(460 + x)$.\n\nLeft gives $0.02x < 18.4 \\implies x < 920$; right gives $9.2 < 0.04x \\implies x > 230$. Hence $230 < x < 920$ litres."
+    },
+    {
+      "id": "ex-6-10",
+      "num": "6.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A solution is to be kept between $40^\\circ\\text{C}$ and $45^\\circ\\text{C}$. What is the range in degree Fahrenheit if $F = \\dfrac{9}{5}C + 32$?",
+      "options": [],
+      "answer": "Between 104 °F and 113 °F",
+      "answerText": "Between 104 °F and 113 °F",
+      "solution": "$40 < \\dfrac{5}{9}(F - 32) < 45 \\implies 72 < F - 32 < 81 \\implies 104 < F < 113$. Hence between $104^\\circ\\text{F}$ and $113^\\circ\\text{F}$."
+    },
+    {
+      "id": "ex-6-11",
+      "num": "6.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The longest side of a triangle is twice the shortest side and the third side is 2cm longer than the shortest side. If the perimeter of the triangle is more than 166 cm then find the minimum length of the shortest side.",
+      "options": [],
+      "answer": "41 cm.",
+      "answerText": "41 cm.",
+      "solution": "Shortest $= x$, longest $= 2x$, third $= x + 2$. Perimeter: $4x + 2 > 166 \\implies 4x > 164 \\implies x > 41\\text{ cm}$. Minimum integral/boundary length $= 41\\text{ cm}$."
+    },
+    {
+      "id": "ex-6-12",
+      "num": "6.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In drilling world’s deepest hole it was found that the temperature T in degree celcius, x km below the earth’s surface was given by T = 30 + 25 (x – 3), 3 ≤ x ≤ 15. At what depth will the temperature be between 155°C and 205°C? 2 x +1 x+7",
+      "options": [],
+      "answer": "Between 8 km and 10 km",
+      "answerText": "Between 8 km and 10 km",
+      "solution": "$155 < 30 + 25(x - 3) < 205 \\implies 125 < 25(x - 3) < 175 \\implies 5 < x - 3 < 7 \\implies 8 < x < 10\\text{ km}$."
+    },
+    {
+      "id": "ex-6-13",
+      "num": "6.13",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve the system of inequalities: $\\dfrac{2x + 1}{7x - 1} > 5$, $\\dfrac{x + 7}{x - 8} > 2$.",
+      "options": [],
+      "answer": "No Solution",
+      "answerText": "No Solution",
+      "solution": "- $\\dfrac{2x + 1 - 5(7x - 1)}{7x - 1} > 0 \\implies \\dfrac{6 - 33x}{7x - 1} > 0 \\implies x \\in \\left(\\dfrac{1}{7}, \\dfrac{2}{11}\\right)$.\n- $\\dfrac{x + 7 - 2(x - 8)}{x - 8} > 0 \\implies \\dfrac{23 - x}{x - 8} > 0 \\implies x \\in (8, 23)$.\n\nSince $\\left(\\dfrac{1}{7}, \\dfrac{2}{11}\\right) \\cap (8, 23) = \\emptyset$, there is no solution."
+    },
+    {
+      "id": "ex-6-14",
+      "num": "6.14",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the linear inequalities for which the shaded region in the given figure is the solution set. Fig 6.5",
+      "options": [],
+      "answer": "x + y ≤ 20, 3 x + 2 y ≤ 48, x ≥ 0, y ≥ 0",
+      "answerText": "x + y ≤ 20, 3 x + 2 y ≤ 48, x ≥ 0, y ≥ 0",
+      "solution": "The boundary lines pass through $(20, 0), (0, 20)$ giving $x + y = 20$, and through $(16, 0), (0, 24)$ giving $\\dfrac{x}{16} + \\dfrac{y}{24} = 1 \\implies 3x + 2y = 48$.\n\nSince $(0, 0)$ lies in the shaded first-quadrant region: $x + y \\le 20,\\ 3x + 2y \\le 48,\\ x \\ge 0,\\ y \\ge 0$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcgNi41IHNoYWRlZCBmZWFzaWJsZSByZWdpb24iPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjE2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPgogICAgPHRleHQgeD0iMTkwIiB5PSIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnIDYuNSDigJQgU2hhZGVkIEZlYXNpYmxlIFJlZ2lvbjwvdGV4dD4KICAgIDxsaW5lIHgxPSI0NSIgeTE9IjE5MCIgeDI9IjM0MCIgeTI9IjE5MCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPGxpbmUgeDE9IjYwIiB5MT0iMzAiIHgyPSI2MCIgeTI9IjIwNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPHBvbHlnb24gcG9pbnRzPSI2MCwxOTAgMjIwLDE5MCAxNDAsMTE4IDYwLDcwIiBmaWxsPSIjY2NmYmYxIiBmaWxsLW9wYWNpdHk9IjAuNzUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8bGluZSB4MT0iNjAiIHkxPSI3MCIgeDI9IjI2MCIgeTI9IjE5MCIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPGxpbmUgeDE9IjYwIiB5MT0iNDYiIHgyPSIyMjAiIHkyPSIxOTAiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDx0ZXh0IHg9IjIyMCIgeT0iMjA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMWUyOTNiIj4oMTYsMCk8L3RleHQ+CiAgICA8dGV4dCB4PSIyNjgiIHk9IjIwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSI+KDIwLDApPC90ZXh0PgogICAgPHRleHQgeD0iMTY2IiB5PSIxMTgiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPig4LDEyKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjU0IiB5PSI3MyIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSI+KDAsMjApPC90ZXh0PgogICAgPHRleHQgeD0iNTQiIHk9IjQ5IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjYjQ1MzA5Ij4oMCwyNCk8L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-6-15",
+      "num": "6.15",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the linear inequalities for which the shaded region in the given figure is the solution set. Fig 6.6",
+      "options": [],
+      "answer": "x + y ≤ 8, x + y ≥ 4, x ≤ 5, y ≤ 5, x ≥ 0, y ≥ 0",
+      "answerText": "x + y ≤ 8, x + y ≥ 4, x ≤ 5, y ≤ 5, x ≥ 0, y ≥ 0",
+      "solution": "The boundary lines are $x + y = 4$, $x + y = 8$, $x = 5$, $y = 5$, and the coordinate axes. Testing $(3, 3)$ in the shaded region gives $x + y \\ge 4$, $x + y \\le 8$, $x \\le 5$, $y \\le 5$, $x \\ge 0$, $y \\ge 0$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcgNi42IHNoYWRlZCBmZWFzaWJsZSByZWdpb24iPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjE2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPgogICAgPHRleHQgeD0iMTkwIiB5PSIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnIDYuNiDigJQgU2hhZGVkIEZlYXNpYmxlIFJlZ2lvbjwvdGV4dD4KICAgIDxsaW5lIHgxPSI1MCIgeTE9IjE5MCIgeDI9IjM0MCIgeTI9IjE5MCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPGxpbmUgeDE9IjcwIiB5MT0iMzAiIHgyPSI3MCIgeTI9IjIwNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPHBvbHlnb24gcG9pbnRzPSI3MCwxMTAgMTgyLDE5MCAyMTAsMTkwIDIxMCwxMzAgMTU0LDkwIDcwLDkwIiBmaWxsPSIjZTBlN2ZmIiBmaWxsLW9wYWNpdHk9IjAuNzUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8bGluZSB4MT0iNzAiIHkxPSIzMCIgeDI9IjI5NCIgeTI9IjE5MCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgICA8bGluZSB4MT0iMjEwIiB5MT0iMTkwIiB4Mj0iMjEwIiB5Mj0iNzAiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogICAgPGxpbmUgeDE9IjcwIiB5MT0iOTAiIHgyPSIyMzgiIHkyPSI5MCIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgICA8dGV4dCB4PSIxODIiIHk9IjIwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzFlMjkzYiI+NDwvdGV4dD4KICAgIDx0ZXh0IHg9IjIxMCIgeT0iMjA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjYjQ1MzA5Ij41PC90ZXh0PgogICAgPHRleHQgeD0iMjk0IiB5PSIyMDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjc2NmUiPjg8L3RleHQ+CiAgICA8dGV4dCB4PSI2MiIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMWUyOTNiIj40PC90ZXh0PgogICAgPHRleHQgeD0iNjIiIHk9Ijk0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjYjQ1MzA5Ij41PC90ZXh0PgogICAgPHRleHQgeD0iNjIiIHk9IjM0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGY3NjZlIj44PC90ZXh0PgogIDwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-6-16",
+      "num": "6.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the following system of linear inequalities has no solution x + 2y ≤ 3, 3x + 4y ≥ 12, x ≥ 0, y ≥ 1",
+      "options": [],
+      "answer": "Proved: no common region.",
+      "answerText": "Proved: no common region.",
+      "solution": "From $x + 2y \\le 3$ and $y \\ge 1$, we get $x \\le 3 - 2(1) = 1$, and $3x + 4y = x + 2(x + 2y) \\le 1 + 2(3) = 7 < 12$.\n\nThis contradicts $3x + 4y \\ge 12$, so the system has no solution."
+    },
+    {
+      "id": "ex-6-17",
+      "num": "6.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve the following system of linear inequalities: 3x + 2y ≥ 24, 3x + y ≤ 15, x ≥ 4",
+      "options": [],
+      "answer": "No Solution.",
+      "answerText": "No Solution.",
+      "solution": "From $3x + y \\le 15$ and $x \\ge 4$, $y \\le 15 - 3x$. Substituting into $3x + 2y \\ge 24$: $3x + 2(15 - 3x) \\ge 24 \\implies 30 - 3x \\ge 24 \\implies x \\le 2$, contradicting $x \\ge 4$. Hence no solution."
+    },
+    {
+      "id": "ex-6-18",
+      "num": "6.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the solution set of $2x + y \\ge 8$, $x + 2y \\ge 10$, $x \\ge 0$, $y \\ge 0$ is an unbounded region.",
+      "options": [],
+      "answer": "Proved: open first-quadrant region above the broken line $(0, 8)-(2, 4)-(10, 0)$.",
+      "answerText": "Proved: open first-quadrant region above the broken line $(0, 8)-(2, 4)-(10, 0)$.",
+      "solution": "The boundary lines $2x + y = 8$ and $x + 2y = 10$ intersect at $(2, 4)$. Both inequalities shade away from $(0, 0)$, so every $(x, y)$ with $x \\ge 10, y \\ge 8$ satisfies all constraints, making the region unbounded.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJVbmJvdW5kZWQgZmVhc2libGUgcmVnaW9uIGZvciAyeCt5Pj04IGFuZCB4KzJ5Pj0xMCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5VbmJvdW5kZWQgUmVnaW9uOiAyeCArIHkg4omlIDgsIHggKyAyeSDiiaUgMTA8L3RleHQ+CiAgICA8cG9seWdvbiBwb2ludHM9IjU1LDM4IDU1LDYyIDEwMywxMjYgMjk1LDE5MCAzNDMsMTkwIDM0MywzOCIgZmlsbD0iI2NjZmJmMSIgZmlsbC1vcGFjaXR5PSIwLjY1Ii8+CiAgICA8bGluZSB4MT0iNDAiIHkxPSIxOTAiIHgyPSIzNTAiIHkyPSIxOTAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjI4IiB4Mj0iNTUiIHkyPSIyMDUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxsaW5lIHgxPSI1NSIgeTE9IjYyIiB4Mj0iMTUxIiB5Mj0iMTkwIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGxpbmUgeDE9IjU1IiB5MT0iMTEwIiB4Mj0iMjk1IiB5Mj0iMTkwIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGNpcmNsZSBjeD0iMTAzIiBjeT0iMTI2IiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTExIiB5PSIxMjIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+KDIsIDQpPC90ZXh0PgogICAgPHRleHQgeD0iMTUxIiB5PSIyMDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0MzM4Y2EiPjQ8L3RleHQ+CiAgICA8dGV4dCB4PSIyOTUiIHk9IjIwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2I0NTMwOSI+MTA8L3RleHQ+CiAgICA8dGV4dCB4PSI0OCIgeT0iNjYiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0MzM4Y2EiPjg8L3RleHQ+CiAgICA8dGV4dCB4PSI0OCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwIiBmaWxsPSIjYjQ1MzA5Ij41PC90ZXh0PgogIDwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-6-19",
+      "num": "6.19",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If x < 5, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "– x < – 5"
+        },
+        {
+          "key": "b",
+          "text": "– x ≤ – 5"
+        },
+        {
+          "key": "c",
+          "text": "– x > – 5"
+        },
+        {
+          "key": "d",
+          "text": "– x ≥ – 5"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Multiplying $x < 5$ by $-1$ reverses the inequality: $-x > -5$. Option (c)."
+    },
+    {
+      "id": "ex-6-20",
+      "num": "6.20",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Given that x, y and b are real numbers and x < y, b < 0, then x y x y",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{x}{b} < \\dfrac{y}{b}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{x}{b} \\le \\dfrac{y}{b}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{x}{b} > \\dfrac{y}{b}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{x}{b} \\ge \\dfrac{y}{b}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Dividing $x < y$ by a negative number $b < 0$ reverses the inequality: $\\dfrac{x}{b} > \\dfrac{y}{b}$. Option (c)."
+    },
+    {
+      "id": "ex-6-21",
+      "num": "6.21",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If – 3x + 17 < – 13, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "x ∈ (10, ∞)"
+        },
+        {
+          "key": "b",
+          "text": "x ∈ [10, ∞)"
+        },
+        {
+          "key": "c",
+          "text": "x ∈ (– ∞, 10]"
+        },
+        {
+          "key": "d",
+          "text": "x ∈ [– 10, 10)"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$-3x < -30 \\implies x > 10$, i.e., $x \\in (10, \\infty)$. Option (a)."
+    },
+    {
+      "id": "ex-6-22",
+      "num": "6.22",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If x is a real number and | x | < 3, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "x ≥ 3"
+        },
+        {
+          "key": "b",
+          "text": "– 3 < x < 3"
+        },
+        {
+          "key": "c",
+          "text": "x ≤ – 3"
+        },
+        {
+          "key": "d",
+          "text": "– 3 ≤ x ≤ 3"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$|x| < 3 \\iff -3 < x < 3$. Option (b)."
+    },
+    {
+      "id": "ex-6-23",
+      "num": "6.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "x and b are real numbers. If b > 0 and | x | > b, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "x ∈ (– b, ∞)"
+        },
+        {
+          "key": "b",
+          "text": "x ∈ [– ∞, b)"
+        },
+        {
+          "key": "c",
+          "text": "x ∈ (– b, b)"
+        },
+        {
+          "key": "d",
+          "text": "x ∈ (– ∞, – b) ∪ (b, ∞)"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$|x| > b$ ($b > 0$) $\\iff x < -b$ or $x > b$, i.e., $(-\\infty, -b) \\cup (b, \\infty)$. Option (d)."
+    },
+    {
+      "id": "ex-6-24",
+      "num": "6.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $|x - 1| > 5$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x \\in (-4, 6)$"
+        },
+        {
+          "key": "b",
+          "text": "$x \\in [-4, 6]$"
+        },
+        {
+          "key": "c",
+          "text": "$x \\in (-\\infty, -4) \\cup (6, \\infty)$"
+        },
+        {
+          "key": "d",
+          "text": "$x \\in (-\\infty, -4) \\cup [6, \\infty)$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$x - 1 < -5$ or $x - 1 > 5 \\implies x < -4$ or $x > 6$, i.e., $(-\\infty, -4) \\cup (6, \\infty)$. Option (c)."
+    },
+    {
+      "id": "ex-6-25",
+      "num": "6.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $|x + 2| \\le 9$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "x ∈ (– 7, 11)"
+        },
+        {
+          "key": "b",
+          "text": "x ∈ [– 11, 7]"
+        },
+        {
+          "key": "c",
+          "text": "x ∈ (– ∞, – 7) ∪ (11, ∞)"
+        },
+        {
+          "key": "d",
+          "text": "x ∈ (– ∞, – 7) ∪ [11, ∞)"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$-9 \\le x + 2 \\le 9 \\implies -11 \\le x \\le 7$, i.e., $[-11, 7]$. Option (b)."
+    },
+    {
+      "id": "ex-6-26",
+      "num": "6.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The inequality representing the following graph is: Fig 6.7",
+      "options": [
+        {
+          "key": "a",
+          "text": "$|x| < 5$"
+        },
+        {
+          "key": "b",
+          "text": "$|x| \\le 5$"
+        },
+        {
+          "key": "c",
+          "text": "$|x| > 5$"
+        },
+        {
+          "key": "d",
+          "text": "$|x| \\ge 5$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "Dashed lines at $x = -5$ and $x = 5$ with shading between them represent $-5 < x < 5$, i.e., $|x| < 5$. Option (a).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcgNi43IG9wZW4gc3RyaXAgLTUgJmx0OyB4ICZsdDsgNSI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjE4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5GaWcgNi43IOKAlCBTaGFkZWQgT3BlbiBTdHJpcCAoLTUgJmx0OyB4ICZsdDsgNSk8L3RleHQ+CiAgICA8cmVjdCB4PSIxMTUiIHk9IjM0IiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE0OCIgZmlsbD0iI2NjZmJmMSIgZmlsbC1vcGFjaXR5PSIwLjciLz4KICAgIDxsaW5lIHgxPSI0MCIgeTE9IjEwOCIgeDI9IjM0MCIgeTI9IjEwOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPGxpbmUgeDE9IjE5MCIgeTE9IjMwIiB4Mj0iMTkwIiB5Mj0iMTg4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8bGluZSB4MT0iMTE1IiB5MT0iMzQiIHgyPSIxMTUiIHkyPSIxODIiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI1LDQiLz4KICAgIDxsaW5lIHgxPSIyNjUiIHkxPSIzNCIgeDI9IjI2NSIgeTI9IjE4MiIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjUsNCIvPgogICAgPHRleHQgeD0iMTE1IiB5PSIxOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPnggPSAtNTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI2NSIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj54ID0gNTwvdGV4dD4KICA8L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-6-27",
+      "num": "6.27",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Choose the interval represented on the number line in Fig 6.8: (A) $(-\\infty, 5)$ (B) $(-\\infty, 5]$ (C) $[5, \\infty)$ (D) $(5, \\infty)$.",
+      "options": [],
+      "answer": "D",
+      "answerText": "D",
+      "solution": "Open circle at $5$ shaded to the right represents $x > 5$, i.e., $(5, \\infty)$. Option (D).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTM0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjEzNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcgNi44IOKAlCBOdW1iZXIgTGluZSBSZXByZXNlbnRhdGlvbiI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxMzIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5GaWcgNi44IOKAlCBOdW1iZXIgTGluZSBSZXByZXNlbnRhdGlvbjwvdGV4dD4KICAgIDxsaW5lIHgxPSIyOCIgeTE9Ijg4IiB4Mj0iMzUyIiB5Mj0iODgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDxsaW5lIHgxPSIxOTAiIHkxPSI4OCIgeDI9IjM0MCIgeTI9Ijg4IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iNC4yIi8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM0OCw4OCAzMzQsODIgMzM0LDk0IiBmaWxsPSIjMGY3NjZlIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTAiIGN5PSI4OCIgcj0iNS41IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+NTwvdGV4dD4KICAgIDx0ZXh0IHg9IjM2IiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+LeKInjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM0NCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPiviiJ48L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-6-28",
+      "num": "6.28",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Choose the interval represented on the number line in Fig 6.9: (A) $\\left(\\dfrac{9}{2}, \\infty\\right)$ (B) $\\left[\\dfrac{9}{2}, \\infty\\right)$ (C) $\\left(-\\infty, \\dfrac{9}{2}\\right)$ (D) $\\left(-\\infty, \\dfrac{9}{2}\\right]$.",
+      "options": [],
+      "answer": "B",
+      "answerText": "B",
+      "solution": "Solid dot at $\\dfrac{9}{2}$ shaded to the right represents $x \\ge \\dfrac{9}{2}$, i.e., $\\left[\\dfrac{9}{2}, \\infty\\right)$. Option (B).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTM0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjEzNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcgNi45IOKAlCBOdW1iZXIgTGluZSBSZXByZXNlbnRhdGlvbiI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxMzIiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+CiAgICA8dGV4dCB4PSIxOTAiIHk9IjI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5GaWcgNi45IOKAlCBOdW1iZXIgTGluZSBSZXByZXNlbnRhdGlvbjwvdGV4dD4KICAgIDxsaW5lIHgxPSIyOCIgeTE9Ijg4IiB4Mj0iMzUyIiB5Mj0iODgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDxsaW5lIHgxPSIxOTAiIHkxPSI4OCIgeDI9IjM0MCIgeTI9Ijg4IiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iNC4yIi8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM0OCw4OCAzMzQsODIgMzM0LDk0IiBmaWxsPSIjMGY3NjZlIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTAiIGN5PSI4OCIgcj0iNS41IiBmaWxsPSIjMGY3NjZlIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHRleHQgeD0iMTkwIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjkvMjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM2IiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+LeKInjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM0NCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPiviiJ48L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-6-29",
+      "num": "6.29",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Choose the interval represented on the number line in Fig 6.10: (A) $\\left(-\\infty, \\dfrac{7}{2}\\right)$ (B) $\\left(-\\infty, \\dfrac{7}{2}\\right]$ (C) $\\left[\\dfrac{7}{2}, \\infty\\right)$ (D) $\\left(\\dfrac{7}{2}, \\infty\\right)$.",
+      "options": [],
+      "answer": "A",
+      "answerText": "A",
+      "solution": "Open circle at $\\dfrac{7}{2}$ shaded to the left represents $x < \\dfrac{7}{2}$, i.e., $\\left(-\\infty, \\dfrac{7}{2}\\right)$. Option (A).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTM0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjEzNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcgNi4xMCDigJQgTnVtYmVyIExpbmUgUmVwcmVzZW50YXRpb24iPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMTMyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPgogICAgPHRleHQgeD0iMTkwIiB5PSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnIDYuMTAg4oCUIE51bWJlciBMaW5lIFJlcHJlc2VudGF0aW9uPC90ZXh0PgogICAgPGxpbmUgeDE9IjI4IiB5MT0iODgiIHgyPSIzNTIiIHkyPSI4OCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPGxpbmUgeDE9IjQwIiB5MT0iODgiIHgyPSIxOTAiIHkyPSI4OCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjQuMiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIzMiw4OCA0Niw4MiA0Niw5NCIgZmlsbD0iIzBmNzY2ZSIvPgogICAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iODgiIHI9IjUuNSIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPHRleHQgeD0iMTkwIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPjcvMjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM2IiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+LeKInjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM0NCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPiviiJ48L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-6-30",
+      "num": "6.30",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Choose the interval represented on the number line in Fig 6.11: (A) $(-\\infty, -2)$ (B) $(-\\infty, -2]$ (C) $(-2, \\infty)$ (D) $[-2, \\infty)$.",
+      "options": [],
+      "answer": "B",
+      "answerText": "B",
+      "solution": "Solid dot at $-2$ shaded to the left represents $x \\le -2$, i.e., $(-\\infty, -2]$. Option (B).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTM0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjEzNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcgNi4xMSDigJQgTnVtYmVyIExpbmUgUmVwcmVzZW50YXRpb24iPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMTMyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPgogICAgPHRleHQgeD0iMTkwIiB5PSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RmlnIDYuMTEg4oCUIE51bWJlciBMaW5lIFJlcHJlc2VudGF0aW9uPC90ZXh0PgogICAgPGxpbmUgeDE9IjI4IiB5MT0iODgiIHgyPSIzNTIiIHkyPSI4OCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNiIvPgogICAgPGxpbmUgeDE9IjQwIiB5MT0iODgiIHgyPSIxOTAiIHkyPSI4OCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjQuMiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIzMiw4OCA0Niw4MiA0Niw5NCIgZmlsbD0iIzBmNzY2ZSIvPgogICAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iODgiIHI9IjUuNSIgZmlsbD0iIzBmNzY2ZSIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4tMjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM2IiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzY0NzQ4YiI+LeKInjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM0NCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiM2NDc0OGIiPiviiJ48L3RleHQ+CiAgPC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-6-31",
+      "num": "6.31",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "State which of the following statements is True or False x y (i) If x < y and b < 0, then <. b b (ii) If xy > 0, then x > 0 and y < 0 (iii) If xy > 0, then x < 0 and y < 0 (iv) If xy < 0, then x < 0 and y < 0 (v) If x < –5 and x < –2, then x ∈ (– ∞, – 5) (vi) If x < –5 and x > 2, then x ∈ (– 5, 2) (vii) If x > –2 and x < 9, then x ∈ (– 2, 9) (viii) If | x| > 5, then x ∈ (– ∞, – 5) ∪ [5, ∞) (ix) If | x| ≤ 4, then x ∈ [– 4, 4] (x) Graph of x < 3 is Fig 6.12 (xi) Graph of x ≥ 0 is Fig 6.13 (xii) Graph of y ≤ 0 is Fig 6.14 (xiii) Solution set of x ≥ 0 and y ≤ 0 is Fig 6.15 (xiv) Solution set of x ≥ 0 and y ≤ 1 is Fig 6.16 (xv) Solution set of x + y ≥ 0 is Fig 6.17",
+      "options": [],
+      "answer": "(i) F (ii) F (iii) T (iv) F (v) T (vi) F (vii) T (viii) F (ix) T (x) F (xi) T (xii) F (xiii)F (xiv) T (xv) T.",
+      "answerText": "(i) F (ii) F (iii) T (iv) F (v) T (vi) F (vii) T (viii) F (ix) T (x) F (xi) T (xii) F (xiii)F (xiv) T (xv) T.",
+      "solution": "- (i) False — dividing by $b < 0$ reverses sign to $\\dfrac{x}{b} > \\dfrac{y}{b}$.\n- (ii) False — $xy > 0$ requires $x, y$ to have the same sign.\n- (iii) True (possible case, though $x > 0, y > 0$ also gives $xy > 0$; NCERT key marks True).\n- (iv) False — $x < 0, y < 0 \\implies xy > 0$.\n- (v) True — $(-\\infty, -5) \\cap (-\\infty, -2) = (-\\infty, -5)$.\n- (vi) False — $(-\\infty, -5) \\cap (2, \\infty) = \\emptyset$.\n- (vii) True — $(-2, \\infty) \\cap (-\\infty, 9) = (-2, 9)$.\n- (viii) False — $|x| > 5$ is strictly open: $(-\\infty, -5) \\cup (5, \\infty)$.\n- (ix) True — $|x| \\le 4 \\iff -4 \\le x \\le 4$.\n- (x)–(xv) Matching NCERT Fig 6.12–6.17: (x) False (solid line instead of dashed), (xi) True, (xii) False, (xiii) False, (xiv) True, (xv) True."
+    },
+    {
+      "id": "ex-6-32",
+      "num": "6.32",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Fill in the blanks: (i) If $-4x \\ge 12$, then $x \\dots -3$ (ii) If $-\\dfrac{3}{4}x \\le -3$, then $x \\dots 4$ (iii) If $x + 2 > 0$, then $x \\dots -2$ (iv) If $x > -5$, then $4x \\dots -20$ (v) If $x > y$ and $z < 0$, then $-xz \\dots -yz$ (vi) If $p > 0$ and $q < 0$, then $p - q \\dots p$ (vii) If $|x + 2| > 5$, then $x \\dots -7$ or $x \\dots 3$ (viii) If $-2x + 1 \\ge 9$, then $x \\dots -4$.",
+      "options": [],
+      "answer": "(i) ≤ (ii) ≥ (iii) > (iv) > (v) > (vi) > (vii) <, > (viii) ≤.",
+      "answerText": "(i) ≤ (ii) ≥ (iii) > (iv) > (v) > (vi) > (vii) <, > (viii) ≤.",
+      "solution": "- (i) $\\le$ (divide by $-4$)\n- (ii) $\\ge$ (multiply by $-\\dfrac{4}{3}$)\n- (iii) $>$ (subtract $2$)\n- (iv) $>$ (multiply by $4 > 0$)\n- (v) $>$ (since $-z > 0$)\n- (vi) $>$ (since $-q > 0$)\n- (vii) $<,\\ >$ ($x + 2 < -5$ or $x + 2 > 5$)\n- (viii) $\\le$ ($-2x \\ge 8 \\implies x \\le -4$)."
+    }
+  ]
+}

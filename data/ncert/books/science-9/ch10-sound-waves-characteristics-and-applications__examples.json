@@ -1,0 +1,89 @@
+{
+  "bookId": "science-9",
+  "chapterId": "ch10-sound-waves-characteristics-and-applications",
+  "chapterTitle": "Sound Waves: Characteristics and Applications",
+  "section": "examples",
+  "count": 6,
+  "questions": [
+    {
+      "id": "eg-10-1",
+      "num": "10.1",
+      "tag": "Example 10.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If there are 10 density oscillations in 2 seconds at a given position, then calculate the (i) frequency of sound wave, and (ii) its time period. number of oscillations 10",
+      "options": [],
+      "answer": "(i) Frequency = 5 Hz\n(ii) Time period = 0.2 s",
+      "answerText": "(i) Frequency = 5 Hz\n(ii) Time period = 0.2 s",
+      "solution": "**(i) Frequency:**\n$$\\nu = \\frac{10}{2} = 5\\text{ Hz}$$\n**(ii) Time period:**\n$$T = \\frac{1}{\\nu} = \\frac{1}{5} = 0.2\\text{ s}$$",
+      "solutionFigure": "data/ncert/figures/science-9/fig-10-19.png",
+      "solutionFigureCaption": "Fig. 10.19"
+    },
+    {
+      "id": "eg-10-2",
+      "num": "10.2",
+      "tag": "Example 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Human hearing roughly spans 20 Hz to 20 kHz. What are the corresponding wavelengths in air for these two frequencies? Use the speed of sound in air as 344 m s–1.",
+      "options": [],
+      "answer": "For 20 Hz: 17.2 m\nFor 20 kHz: 0.0172 m (1.72 cm)",
+      "answerText": "For 20 Hz: 17.2 m\nFor 20 kHz: 0.0172 m (1.72 cm)",
+      "solution": "Using $v = \\nu \\lambda \\implies \\lambda = \\frac{v}{\\nu}$ with $v = 344\\text{ m s}^{-1}$:\n- **At $\\nu = 20\\text{ Hz}$:**\n$$\\lambda_1 = \\frac{344}{20} = 17.2\\text{ m}$$\n- **At $\\nu = 20\\text{ kHz} = 20,000\\text{ Hz}$:**\n$$\\lambda_2 = \\frac{344}{20,000} = 0.0172\\text{ m} = 1.72\\text{ cm}$$"
+    },
+    {
+      "id": "eg-10-3",
+      "num": "10.4",
+      "tag": "Example 10.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "From the graphical representation of a sound wave propagating in steel (Fig. 10.22), find its wavelength. Calculate its frequency and time period if the speed of sound in steel is 5000 m s–1.",
+      "options": [],
+      "answer": "Wavelength = 50 m, Frequency = 100 Hz, Time period = 0.01 s",
+      "answerText": "Wavelength = 50 m, Frequency = 100 Hz, Time period = 0.01 s",
+      "solution": "From Fig. 10.22, wavelength $\\lambda = 50\\text{ m}$ and speed in steel $v = 5000\\text{ m s}^{-1}$.\n$$\\nu = \\frac{v}{\\lambda} = \\frac{5000}{50} = 100\\text{ Hz}$$\n$$T = \\frac{1}{\\nu} = \\frac{1}{100} = 0.01\\text{ s}$$",
+      "figure": "data/ncert/figures/science-9/fig-10-22.png",
+      "figureCaption": "Fig. 10.22"
+    },
+    {
+      "id": "eg-10-4",
+      "num": "10.3",
+      "tag": "Example 10.3",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "During a thunderstorm, lightning is seen before thunder is heard because sound travels much slower than light. If the time delay between seeing the lightning flash and hearing the thunder is measured to be 5 s, estimate the distance to the lightning strike. Use the speed of sound in air as 340 m s–1. Assume that light (speed = 300000 km s–1) reaches you almost instantaneously.",
+      "options": [],
+      "answer": "1700 m (1.7 km)",
+      "answerText": "1700 m (1.7 km)",
+      "solution": "Taking speed of sound in air $v = 340\\text{ m s}^{-1}$ and time delay $t = 5\\text{ s}$:\n$$d = v \\times t = 340 \\times 5 = 1700\\text{ m} = 1.7\\text{ km}$$",
+      "solutionFigure": "data/ncert/figures/science-9/fig-10-22.png",
+      "solutionFigureCaption": "Fig. 10.22"
+    },
+    {
+      "id": "eg-10-5",
+      "num": "10.5",
+      "tag": "Example 10.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "You clap in an empty corridor and hear an echo after\n0.5 s. If the speed of sound in air is 340 m s–1, calculate your distance from the wall.",
+      "options": [],
+      "answer": "85 m",
+      "answerText": "85 m",
+      "solution": "For an echo, sound travels to the wall and back ($2d = v \\times t$):\n$$d = \\frac{v \\times t}{2} = \\frac{340 \\times 0.5}{2} = 85\\text{ m}$$"
+    },
+    {
+      "id": "eg-10-6",
+      "num": "10.6",
+      "tag": "Example 10.6",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A naval sonar signal sent into seawater returns after 0.90 s. The speed of sound in seawater is 1530 m s–1. How far is the object?",
+      "options": [],
+      "answer": "688.5 m",
+      "answerText": "688.5 m",
+      "solution": "Round-trip time $t = 0.90\\text{ s}$, so one-way time $= 0.45\\text{ s}$.\n$$d = \\frac{v \\times t}{2} = \\frac{1530 \\times 0.90}{2} = 1530 \\times 0.45 = 688.5\\text{ m}$$",
+      "solutionFigure": "data/ncert/figures/science-9/fig-10-29.png",
+      "solutionFigureCaption": "Fig. 10.29"
+    }
+  ]
+}

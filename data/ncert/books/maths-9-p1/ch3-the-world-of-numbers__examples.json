@@ -1,0 +1,119 @@
+{
+  "bookId": "maths-9-p1",
+  "chapterId": "ch3-the-world-of-numbers",
+  "chapterTitle": "The World of Numbers",
+  "section": "examples",
+  "count": 9,
+  "questions": [
+    {
+      "id": "eg-3-1",
+      "num": "3.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the absolute values $|53|$, $|-53|$, and $|0|$.",
+      "options": [],
+      "answer": "$|53| = 53$, $|-53| = 53$, $|0| = 0$",
+      "answerText": "$|53| = 53$, $|-53| = 53$, $|0| = 0$",
+      "solution": "Absolute value $|x|$ is the distance of $x$ from $0$ on the number line (always $\\ge 0$):\n- $|53| = 53$  |  $|-53| = 53$  |  $|0| = 0$.",
+      "solutionFigure": "data/ncert/figures/maths-9-p1/fig-3-8.png",
+      "solutionFigureCaption": "Fig. 3.8"
+    },
+    {
+      "id": "eg-3-2",
+      "num": "3.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Express $\\frac{3}{8}$ as a decimal. For which rational numbers is the decimal terminating?",
+      "options": [],
+      "answer": "$0.375$. A simplified rational number $\\frac{p}{q}$ terminates if and only if $q$ has only $2$ and/or $5$ as prime factors.",
+      "answerText": "$0.375$. A simplified rational number $\\frac{p}{q}$ terminates if and only if $q$ has only $2$ and/or $5$ as prime factors.",
+      "solution": "$$\\frac{3}{8} = \\frac{3}{2^3} = \\frac{3 \\times 5^3}{10^3} = \\frac{375}{1000} = 0.375$$\nA rational number in lowest terms terminates iff its denominator is of the form $2^m 5^n$."
+    },
+    {
+      "id": "eg-3-3",
+      "num": "3.3",
+      "tag": "Example 3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Express $\\frac{5}{11}$ as a repeating decimal.",
+      "options": [],
+      "answer": "$0.\\overline{45}$",
+      "answerText": "$0.\\overline{45}$",
+      "solution": "Dividing $5$ by $11$ gives $0.454545\\dots$, where the block $45$ repeats indefinitely:\n$$\\frac{5}{11} = 0.\\overline{45}$$"
+    },
+    {
+      "id": "eg-3-4",
+      "num": "3.4",
+      "tag": "Example 4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Convert $0.35$ into the form $\\frac{p}{q}$.",
+      "options": [],
+      "answer": "$\\frac{7}{20}$",
+      "answerText": "$\\frac{7}{20}$",
+      "solution": "$$0.35 = \\frac{35}{100} = \\frac{7}{20}$$"
+    },
+    {
+      "id": "eg-3-5",
+      "num": "3.5",
+      "tag": "Example 5",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Convert $0.\\overline{6}$ into the form $\\frac{p}{q}$.",
+      "options": [],
+      "answer": "$\\frac{2}{3}$",
+      "answerText": "$\\frac{2}{3}$",
+      "solution": "Let $x = 0.\\overline{6}$. Multiply by $10$:\n$$10x = 6.\\overline{6}$$\nSubtract $x$:\n$$9x = 6$$\n$$x = \\frac{6}{9} = \\frac{2}{3}$$"
+    },
+    {
+      "id": "eg-3-6",
+      "num": "3.6",
+      "tag": "Example 6",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Convert $0.\\overline{45}$ into the form $\\frac{p}{q}$.",
+      "options": [],
+      "answer": "$\\frac{5}{11}$",
+      "answerText": "$\\frac{5}{11}$",
+      "solution": "Let $x = 0.\\overline{45}$. Multiply by $100$:\n$$100x = 45.\\overline{45}$$\nSubtract $x$:\n$$99x = 45$$\n$$x = \\frac{45}{99} = \\frac{5}{11}$$"
+    },
+    {
+      "id": "eg-3-7",
+      "num": "3.7",
+      "tag": "Example 7",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Convert $0.1\\overline{6}$ into the form $\\frac{p}{q}$.",
+      "options": [],
+      "answer": "$\\frac{1}{6}$",
+      "answerText": "$\\frac{1}{6}$",
+      "solution": "Let $x = 0.1\\overline{6}$.\n$$10x = 1.\\overline{6}$$\n$$100x = 16.\\overline{6}$$\nSubtract the two equations:\n$$90x = 15$$\n$$x = \\frac{15}{90} = \\frac{1}{6}$$"
+    },
+    {
+      "id": "eg-3-8",
+      "num": "3.8",
+      "tag": "Example 8",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Convert $2.35\\overline{7}$ into the form $\\frac{p}{q}$.",
+      "options": [],
+      "answer": "$\\frac{1061}{450}$",
+      "answerText": "$\\frac{1061}{450}$",
+      "solution": "Let $x = 2.35\\overline{7}$.\n$$100x = 235.\\overline{7}$$\n$$1000x = 2357.\\overline{7}$$\nSubtract:\n$$900x = 2122$$\n$$x = \\frac{2122}{900} = \\frac{1061}{450}$$"
+    },
+    {
+      "id": "eg-3-9",
+      "num": "3.9",
+      "tag": "Example 9",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Convert $2.45\\overline{37}$ into the form $\\frac{p}{q}$.",
+      "options": [],
+      "answer": "$\\frac{6073}{2475}$",
+      "answerText": "$\\frac{6073}{2475}$",
+      "solution": "Let $x = 2.45\\overline{37}$.\n$$100x = 245.\\overline{37}$$\n$$10000x = 24537.\\overline{37}$$\nSubtract:\n$$9900x = 24292$$\n$$x = \\frac{24292}{9900} = \\frac{6073}{2475}$$"
+    }
+  ]
+}

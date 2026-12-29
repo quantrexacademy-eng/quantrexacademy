@@ -1,0 +1,94 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch5-magnetism-and-matter",
+  "chapterTitle": "Magnetism and Matter",
+  "section": "exercise",
+  "count": 7,
+  "questions": [
+    {
+      "id": "tb-5-1",
+      "num": "5.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A short bar magnet placed with its axis at 30° with a uniform external magnetic field of 0.25 T experiences a torque of magnitude equal to $4.5 \\times 10^{-2}$ J. What is the magnitude of magnetic moment of the magnet?",
+      "options": [],
+      "answer": "0.36 J T –1",
+      "answerText": "0.36 J T –1",
+      "solution": "Given: $\\theta = 30^\\circ$, $B = 0.25\\text{ T}$, $\\tau = 4.5 \\times 10^{-2}\\text{ J}$ (N m).\n\nFrom $\\tau = m B \\sin\\theta$:\n$$m = \\dfrac{\\tau}{B \\sin\\theta} = \\dfrac{4.5 \\times 10^{-2}}{0.25 \\times \\sin 30^\\circ} = \\dfrac{4.5 \\times 10^{-2}}{0.125} = 0.36\\text{ J T}^{-1}.$$\n\n**Answer:** $0.36\\text{ J T}^{-1}$."
+    },
+    {
+      "id": "tb-5-2",
+      "num": "5.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A short bar magnet of magnetic moment m = 0.32 J T –1 is placed in a uniform magnetic field of 0.15 T. If the bar is free to rotate in the plane of the field, which orientation would correspond to its (a) stable, and (b) unstable equilibrium? What is the potential energy of the magnet in each case?",
+      "options": [],
+      "answer": "(a) m parallel to B; U = –mB = – $4.8 \\times 10^{-2}$ J: stable. (b) m anti-parallel to B; U = +mB = +$4.8 \\times 10^{-2}$ J; unstable.",
+      "answerText": "(a) m parallel to B; U = –mB = – $4.8 \\times 10^{-2}$ J: stable. (b) m anti-parallel to B; U = +mB = +$4.8 \\times 10^{-2}$ J; unstable.",
+      "solution": "Given: $m = 0.32\\text{ J T}^{-1}$, $B = 0.15\\text{ T}$. Potential energy is $U = -m B \\cos\\theta$.\n\n(a) **Stable equilibrium:** $\\vec{m}$ parallel to $\\vec{B}$ ($\\theta = 0^\\circ$, minimum potential energy):\n$$U = -m B = -(0.32)(0.15) = -4.8 \\times 10^{-2}\\text{ J}.$$\n\n(b) **Unstable equilibrium:** $\\vec{m}$ anti-parallel to $\\vec{B}$ ($\\theta = 180^\\circ$, maximum potential energy):\n$$U = +m B = +(0.32)(0.15) = +4.8 \\times 10^{-2}\\text{ J}.$$\n\n**Answer:** (a) $\\vec{m} \\parallel \\vec{B}$, $U = -4.8 \\times 10^{-2}\\text{ J}$; (b) $\\vec{m}$ anti-parallel to $\\vec{B}$, $U = +4.8 \\times 10^{-2}\\text{ J}$."
+    },
+    {
+      "id": "tb-5-3",
+      "num": "5.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A closely wound solenoid of 800 turns and area of cross section $2.5 \\times 10^{-4}$ m2 carries a current of 3.0 A. Explain the sense in which the solenoid acts like a bar magnet. What is its associated magnetic moment?",
+      "options": [],
+      "answer": "0.60 J T –1 along the axis of the solenoid determined by the sense of flow of the current.",
+      "answerText": "0.60 J T –1 along the axis of the solenoid determined by the sense of flow of the current.",
+      "solution": "Given: $N = 800$, $A = 2.5 \\times 10^{-4}\\text{ m}^2$, $I = 3.0\\text{ A}$.\n\nA current-carrying solenoid produces a magnetic field along its axis identical to that of a bar magnet: the end where current appears anticlockwise acts as the North pole and the opposite end (clockwise current) acts as the South pole.\n\nMagnitude of magnetic moment:\n$$m = N I A = 800 \\times 3.0 \\times 2.5 \\times 10^{-4} = 0.60\\text{ J T}^{-1},$$\ndirected along the axis of the solenoid according to the right-hand rule.\n\n**Answer:** $0.60\\text{ J T}^{-1}$ along the axis."
+    },
+    {
+      "id": "tb-5-4",
+      "num": "5.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the solenoid in Exercise 5.3 is free to turn about the vertical direction and a uniform horizontal magnetic field of $0.25\\text{ T}$ is applied, what is the magnitude of torque on the solenoid when its axis makes an angle of $30^\\circ$ with the direction of applied field?",
+      "options": [],
+      "answer": "$7.5 \\times 10^{-2}$ J",
+      "answerText": "$7.5 \\times 10^{-2}$ J",
+      "solution": "From Exercise 5.3, $m = 0.60\\text{ J T}^{-1}$. Given $B = 0.25\\text{ T}$ and $\\theta = 30^\\circ$:\n$$\\tau = m B \\sin\\theta = (0.60)(0.25)\\sin 30^\\circ = 0.15 \\times 0.5 = 7.5 \\times 10^{-2}\\text{ N m} \\text{ (or J)}.$$\n\n**Answer:** $7.5 \\times 10^{-2}\\text{ N m}$."
+    },
+    {
+      "id": "tb-5-5",
+      "num": "5.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A bar magnet of magnetic moment 1.5 J T –1 lies aligned with the direction of a uniform magnetic field of 0.22 T. (a) What is the amount of work required by an external torque to turn the magnet so as to align its magnetic moment: (i) normal to the field direction, (ii) opposite to the field direction? (b) What is the torque on the magnet in cases (i) and (ii)?",
+      "options": [],
+      "answer": "(a) (i) 0.33 J (ii) 0.66 J (b) (i) Torque of magnitude 0.33 J in a direction that tends to align the magnitude moment vector along B. (ii) Zero.",
+      "answerText": "(a) (i) 0.33 J (ii) 0.66 J (b) (i) Torque of magnitude 0.33 J in a direction that tends to align the magnitude moment vector along B. (ii) Zero.",
+      "solution": "Given: $m = 1.5\\text{ J T}^{-1}$, $B = 0.22\\text{ T}$, initial angle $\\theta_1 = 0^\\circ$. Work done $W = m B (\\cos\\theta_1 - \\cos\\theta_2)$.\n\n(a) **Work required:**\n- (i) Normal to $\\vec{B}$ ($\\theta_2 = 90^\\circ$): $W = m B (\\cos 0^\\circ - \\cos 90^\\circ) = (1.5)(0.22)(1 - 0) = 0.33\\text{ J}$.\n- (ii) Opposite to $\\vec{B}$ ($\\theta_2 = 180^\\circ$): $W = m B (\\cos 0^\\circ - \\cos 180^\\circ) = (1.5)(0.22)(2) = 0.66\\text{ J}$.\n\n(b) Torque $\\tau = m B \\sin\\theta_2$:\n- (i) At $\\theta_2 = 90^\\circ$: $\\tau = (1.5)(0.22)\\sin 90^\\circ = 0.33\\text{ N m}$ (tending to align $\\vec{m}$ along $\\vec{B}$).\n- (ii) At $\\theta_2 = 180^\\circ$: $\\tau = m B \\sin 180^\\circ = 0$.\n\n**Answer:** (a) (i) $0.33\\text{ J}$, (ii) $0.66\\text{ J}$; (b) (i) $0.33\\text{ N m}$, (ii) $0$."
+    },
+    {
+      "id": "tb-5-6",
+      "num": "5.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A closely wound solenoid of $2000$ turns and area of cross-section $1.6 \\times 10^{-4}\\text{ m}^2$, carrying a current of $4.0\\text{ A}$, is suspended through its centre allowing it to turn in a horizontal plane. (a) What is the magnetic moment associated with the solenoid? (b) What is the force and torque on the solenoid if a uniform horizontal magnetic field of $7.5 \\times 10^{-2}\\text{ T}$ is set up at an angle of $30^\\circ$ with the axis of the solenoid?",
+      "options": [],
+      "answer": "(a) $1.28\\text{ A m}^2$, (b) Net force $= 0$, torque $= 4.8 \\times 10^{-2}\\text{ N m}$",
+      "answerText": "(a) $1.28\\text{ A m}^2$, (b) Force $= 0$, torque $= 4.8 \\times 10^{-2}\\text{ N m}$",
+      "solution": "Given: $N = 2000$, $A = 1.6 \\times 10^{-4}\\text{ m}^2$, $I = 4.0\\text{ A}$, $B = 7.5 \\times 10^{-2}\\text{ T}$, $\\theta = 30^\\circ$.\n\n(a) Magnetic moment:\n$$m = N I A = 2000 \\times 4.0 \\times 1.6 \\times 10^{-4} = 1.28\\text{ A m}^2$$\ndirected along the axis via the right-hand rule.\n\n(b) In a **uniform** magnetic field, the net magnetic force on a dipole/solenoid is **zero**. Magnitude of torque:\n$$\\tau = m B \\sin\\theta = (1.28)(7.5 \\times 10^{-2})\\sin 30^\\circ = 0.048\\text{ N m} = 4.8 \\times 10^{-2}\\text{ N m}.$$\n\n**Answer:** (a) $1.28\\text{ A m}^2$; (b) Force $= 0$, torque $= 4.8 \\times 10^{-2}\\text{ N m}$."
+    },
+    {
+      "id": "tb-5-7",
+      "num": "5.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A short bar magnet has a magnetic moment of 0.48 J T –1. Give the direction and magnitude of the magnetic field produced by the magnet at a distance of 10 cm from the centre of the magnet on (a) the axis, (b) the equatorial lines (normal bisector) of the magnet.",
+      "options": [],
+      "answer": "(a) $0.96\\text{ G}$ along S–N direction, (b) $0.48\\text{ G}$ along N–S direction",
+      "answerText": "(a) $0.96\\text{ G}$ along S–N, (b) $0.48\\text{ G}$ along N–S",
+      "solution": "Given: $m = 0.48\\text{ J T}^{-1}$, $r = 10\\text{ cm} = 0.10\\text{ m}$, $\\dfrac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$.\n\n(a) **On the axis:**\n$$B_{\\text{axial}} = \\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{r^3} = \\dfrac{10^{-7} \\times 2 \\times 0.48}{(0.10)^3} = 0.96 \\times 10^{-4}\\text{ T} = 0.96\\text{ G}$$\ndirected along the S–N direction (same as $\\vec{m}$).\n\n(b) **On the equatorial line:**\n$$B_{\\text{eq}} = \\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3} = 0.48 \\times 10^{-4}\\text{ T} = 0.48\\text{ G}$$\ndirected along the N–S direction (opposite to $\\vec{m}$).\n\n**Answer:** (a) $0.96\\text{ G}$ (S–N), (b) $0.48\\text{ G}$ (N–S).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjAwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBeGlhbCBhbmQgZXF1YXRvcmlhbCBtYWduZXRpYyBmaWVsZCBvZiBhIHNob3J0IGJhciBtYWduZXQiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxOTgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHJlY3QgeD0iMTQ4IiB5PSI5MiIgd2lkdGg9IjQyIiBoZWlnaHQ9IjI2IiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHJlY3QgeD0iMTkwIiB5PSI5MiIgd2lkdGg9IjQyIiBoZWlnaHQ9IjI2IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMTY5IiB5PSIxMDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPlM8L3RleHQ+PHRleHQgeD0iMjExIiB5PSIxMDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPk48L3RleHQ+PGxpbmUgeDE9IjIzMiIgeTE9IjEwNSIgeDI9IjMyOCIgeTI9IjEwNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuMyIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PGNpcmNsZSBjeD0iMzE1IiBjeT0iMTA1IiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+PGxpbmUgeDE9IjMxNSIgeTE9IjEwNSIgeDI9IjM1OCIgeTI9IjEwNSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjx0ZXh0IHg9IjMyMCIgeT0iOTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+Ql9heGlhbCA9IDAuOTYgRyDihpI8L3RleHQ+PGxpbmUgeDE9IjE5MCIgeTE9IjkyIiB4Mj0iMTkwIiB5Mj0iMzgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjQyIiByPSI0IiBmaWxsPSIjMGY3NjZlIi8+PGxpbmUgeDE9IjE5MCIgeTE9IjQyIiB4Mj0iMTMyIiB5Mj0iNDIiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyLXRlYWwpIi8+PHRleHQgeD0iMTkwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5CX2VxID0gMC40OCBHICjihpAgTiB0byBTKTwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzFlMjkzYiI+bSA9IDAuNDggSiBU4oG7wrksIHIgPSAxMCBjbTwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE4NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNjQ3NDhiIj5BeGlhbCBmaWVsZCBhbG9uZyBT4oaSTjsgZXF1YXRvcmlhbCBmaWVsZCBhbG9uZyBO4oaSUyAoaGFsZiBhcyBzdHJvbmcpPC90ZXh0PjwvZz48L3N2Zz4="
+    }
+  ]
+}

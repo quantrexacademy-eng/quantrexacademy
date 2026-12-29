@@ -1,0 +1,402 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch11-thermodynamics",
+  "chapterTitle": "Thermodynamics",
+  "section": "exemplar",
+  "count": 25,
+  "questions": [
+    {
+      "id": "ex-12-1",
+      "num": "12.1",
+      "tag": "MCQ I",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An ideal gas undergoes four different processes from the same initial state (Fig. 12.1). Four processes are adiabatic, isothermal, isobaric and isochoric. Out of A, B, C and D, which one is adiabatic? (a) D (b) A (c) C (d) B.",
+      "options": [],
+      "answer": "(c) adiabatic A is isobaric process, D is isochoric. Of B and C, B has the smaller slope (magnitude) hence is isothermal. Remaing process is adiabatic.",
+      "answerText": "(c) adiabatic A is isobaric process, D is isochoric. Of B and C, B has the smaller slope (magnitude) hence is isothermal. Remaing process is adiabatic.",
+      "solution": "From Fig. 12.1:\n- **A** is horizontal ($P = \\text{const}$, isobaric); **D** is vertical ($V = \\text{const}$, isochoric).\n- Between **B** and **C**, the adiabatic slope $(-\\gamma P/V)$ is steeper than the isothermal slope $(-P/V)$ since $\\gamma > 1$. Hence **C** is the adiabatic process and B is isothermal.\n\nCorrect option: **(c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjE6IEZvdXIgVGhlcm1vZHluYW1pYyBQcm9jZXNzZXM8L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iNjAiIHkxPSIxODUiIHgyPSIzNDAiIHkyPSIxODUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjYwIiB5MT0iMTg1IiB4Mj0iNjAiIHkyPSIzMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIyMDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSI+Vm9sdW1lIFY8L3RleHQ+CiAgICA8dGV4dCB4PSIyMiIgeT0iMTA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgMjIgMTA4KSI+UHJlc3N1cmUgUDwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjExMCIgY3k9IjY1IiByPSI0IiBmaWxsPSIjMGYxNzJhIi8+CiAgICA8bGluZSB4MT0iMTEwIiB5MT0iNjUiIHgyPSIzMDUiIHkyPSI2NSIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+CiAgICA8dGV4dCB4PSIzMTIiIHk9IjY5IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDU5NjY5Ij5BIChJc29iYXJpYyk8L3RleHQ+CiAgICA8cGF0aCBkPSJNIDExMCA2NSBRIDE5MCAxMDUgMjk1IDExOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz4KICAgIDx0ZXh0IHg9IjMwMiIgeT0iMTIyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5CIChJc290aGVybWFsKTwvdGV4dD4KICAgIDxwYXRoIGQ9Ik0gMTEwIDY1IFEgMTY1IDEzMCAyNTAgMTU4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+CiAgICA8dGV4dCB4PSIyNTYiIHk9IjE2NCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QyAoQWRpYWJhdGljKTwvdGV4dD4KICAgIDxsaW5lIHgxPSIxMTAiIHkxPSI2NSIgeDI9IjExMCIgeTI9IjE2NSIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIxMTgiIHk9IjE3MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzdjM2FlZCI+RCAoSXNvY2hvcmljKTwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjE6IEZvdXIgVGhlcm1vZHluYW1pYyBQcm9jZXNzZXM8L3RleHQ+CiAgCiAgICA8bGluZSB4MT0iNjAiIHkxPSIxODUiIHgyPSIzNDAiIHkyPSIxODUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjYwIiB5MT0iMTg1IiB4Mj0iNjAiIHkyPSIzMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIyMDAiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSI+Vm9sdW1lIFY8L3RleHQ+CiAgICA8dGV4dCB4PSIyMiIgeT0iMTA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgMjIgMTA4KSI+UHJlc3N1cmUgUDwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjExMCIgY3k9IjY1IiByPSI0IiBmaWxsPSIjMGYxNzJhIi8+CiAgICA8bGluZSB4MT0iMTEwIiB5MT0iNjUiIHgyPSIzMDUiIHkyPSI2NSIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItZ3JlZW4pIi8+CiAgICA8dGV4dCB4PSIzMTIiIHk9IjY5IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDU5NjY5Ij5BIChJc29iYXJpYyk8L3RleHQ+CiAgICA8cGF0aCBkPSJNIDExMCA2NSBRIDE5MCAxMDUgMjk1IDExOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz4KICAgIDx0ZXh0IHg9IjMwMiIgeT0iMTIyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5CIChJc290aGVybWFsKTwvdGV4dD4KICAgIDxwYXRoIGQ9Ik0gMTEwIDY1IFEgMTY1IDEzMCAyNTAgMTU4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+CiAgICA8dGV4dCB4PSIyNTYiIHk9IjE2NCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QyAoQWRpYWJhdGljKTwvdGV4dD4KICAgIDxsaW5lIHgxPSIxMTAiIHkxPSI2NSIgeDI9IjExMCIgeTI9IjE2NSIgc3Ryb2tlPSIjN2MzYWVkIiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8dGV4dCB4PSIxMTgiIHk9IjE3MiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzdjM2FlZCI+RCAoSXNvY2hvcmljKTwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-12-2",
+      "num": "12.2",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If an average person jogs, he produces $14.5 \\times 10^{3}\\ \\text{cal min}^{-1}$. This is removed by the evaporation of sweat. The amount of sweat evaporated per minute (assuming $1\\ \\text{kg}$ requires $580 \\times 10^{3}\\ \\text{cal}$ for evaporation) is: (a) $0.25\\ \\text{kg}$ (b) $2.25\\ \\text{kg}$ (c) $0.05\\ \\text{kg}$ (d) $0.20\\ \\text{kg}$.",
+      "options": [],
+      "answer": "(a)",
+      "answerText": "(a)",
+      "solution": "Mass of sweat evaporated per minute is $m = \\dfrac{Q}{L} = \\dfrac{14.5 \\times 10^{3}}{580 \\times 10^{3}} = 0.025\\ \\text{kg min}^{-1}$ (i.e., $25\\ \\text{g min}^{-1}$).\n\n(In the NCERT Exemplar key, option **(a)** $0.25\\ \\text{kg}$ is marked due to a decimal-place misprint in the question's power of ten.)"
+    },
+    {
+      "id": "ex-12-3",
+      "num": "12.3",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider the $P$–$V$ diagram for an ideal gas shown in Fig. 12.2 ($PV = \\text{constant}$, from state 1 to state 2). Which of the $T$–$P$ diagrams represents this process? (a) (iv) (b) (ii) (c) (iii) (d) (i).",
+      "options": [],
+      "answer": "(c)",
+      "answerText": "(c)",
+      "solution": "Since $PV = \\text{constant}$, the process is **isothermal** ($T = \\text{constant}$). Moving from state $1$ to state $2$, the volume increases and pressure decreases ($P_1 > P_2$). Therefore, on the $T$–$P$ diagram it is a horizontal line at constant $T$ going from higher pressure $P_1$ to lower pressure $P_2$, which is diagram **(iii)**. Correct option: **(c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjIgJmFtcDsgMTIuMzogSXNvdGhlcm1hbCBQ4oCTViDihpIgVOKAk1AgTWFwcGluZzwvdGV4dD4KICAKICAgIDwhLS0gTGVmdDogUC1WIGh5cGVyYm9sYSAtLT4KICAgIDxsaW5lIHgxPSIzOCIgeTE9IjE3NSIgeDI9IjE3MCIgeTI9IjE3NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iMzgiIHkxPSIxNzUiIHgyPSIzOCIgeTI9IjQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxwYXRoIGQ9Ik0gNjUgNjUgUSA5MiAxMjUgMTUyIDE0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPGNpcmNsZSBjeD0iNjUiIGN5PSI2NSIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9Ijc0IiB5PSI2NSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4xPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMTUyIiBjeT0iMTQ1IiByPSIzIiBmaWxsPSIjMDU5NjY5Ii8+PHRleHQgeD0iMTU4IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+MjwvdGV4dD4KICAgIDx0ZXh0IHg9IjEwNCIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPlYgKFBWID0gY29uc3QpPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjExMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgMjIgMTEwKSI+UDwvdGV4dD4KICAgIDwhLS0gUmlnaHQ6IFQtUCBob3Jpem9udGFsIGxpbmUgKGNvbnN0YW50IFQsIFAxID4gUDIpIC0tPgogICAgPGxpbmUgeDE9IjIxNSIgeTE9IjE3NSIgeDI9IjM1NSIgeTI9IjE3NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iMjE1IiB5MT0iMTc1IiB4Mj0iMjE1IiB5Mj0iNDUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjMzMCIgeTE9IjEwNSIgeDI9IjI1MCIgeTI9IjEwNSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz4KICAgIDxjaXJjbGUgY3g9IjMzMCIgY3k9IjEwNSIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMzMwIiB5PSI5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4xPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMjUwIiBjeT0iMTA1IiByPSIzLjUiIGZpbGw9IiMwNTk2NjkiLz48dGV4dCB4PSIyNTAiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPjI8L3RleHQ+CiAgICA8dGV4dCB4PSIyODUiIHk9IjE5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij5QIChUID0gY29uc3QsIFDigoEgJmd0OyBQ4oKCKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5OCIgeT0iMTEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAxOTggMTEwKSI+VDwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjIgJmFtcDsgMTIuMzogSXNvdGhlcm1hbCBQ4oCTViDihpIgVOKAk1AgTWFwcGluZzwvdGV4dD4KICAKICAgIDwhLS0gTGVmdDogUC1WIGh5cGVyYm9sYSAtLT4KICAgIDxsaW5lIHgxPSIzOCIgeTE9IjE3NSIgeDI9IjE3MCIgeTI9IjE3NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iMzgiIHkxPSIxNzUiIHgyPSIzOCIgeTI9IjQ1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxwYXRoIGQ9Ik0gNjUgNjUgUSA5MiAxMjUgMTUyIDE0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPGNpcmNsZSBjeD0iNjUiIGN5PSI2NSIgcj0iMyIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9Ijc0IiB5PSI2NSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4xPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMTUyIiBjeT0iMTQ1IiByPSIzIiBmaWxsPSIjMDU5NjY5Ii8+PHRleHQgeD0iMTU4IiB5PSIxNDIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+MjwvdGV4dD4KICAgIDx0ZXh0IHg9IjEwNCIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPlYgKFBWID0gY29uc3QpPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjExMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgMjIgMTEwKSI+UDwvdGV4dD4KICAgIDwhLS0gUmlnaHQ6IFQtUCBob3Jpem9udGFsIGxpbmUgKGNvbnN0YW50IFQsIFAxID4gUDIpIC0tPgogICAgPGxpbmUgeDE9IjIxNSIgeTE9IjE3NSIgeDI9IjM1NSIgeTI9IjE3NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iMjE1IiB5MT0iMTc1IiB4Mj0iMjE1IiB5Mj0iNDUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPGxpbmUgeDE9IjMzMCIgeTE9IjEwNSIgeDI9IjI1MCIgeTI9IjEwNSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuNSIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz4KICAgIDxjaXJjbGUgY3g9IjMzMCIgY3k9IjEwNSIgcj0iMy41IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMzMwIiB5PSI5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij4xPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMjUwIiBjeT0iMTA1IiByPSIzLjUiIGZpbGw9IiMwNTk2NjkiLz48dGV4dCB4PSIyNTAiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPjI8L3RleHQ+CiAgICA8dGV4dCB4PSIyODUiIHk9IjE5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij5QIChUID0gY29uc3QsIFDigoEgJmd0OyBQ4oKCKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5OCIgeT0iMTEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAxOTggMTEwKSI+VDwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-12-4",
+      "num": "12.4",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An ideal gas undergoes cyclic process ABCDA as shown in the given $P$–$V$ diagram (Fig. 12.4). The amount of work done by the gas is: (a) $6P_0 V_0$ (b) $-2P_0 V_0$ (c) $+2P_0 V_0$ (d) $+4P_0 V_0$.",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "The cyclic process $ABCDA$ is traced **anticlockwise** on the $P$–$V$ diagram, so the net work done by the gas is negative and equals minus the enclosed rectangular area:\n$$W = -(2P_0 - P_0)(3V_0 - V_0) = -P_0 (2V_0) = -2P_0 V_0$$\n\nCorrect option: **(b)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjQ6IEN5Y2xpYyBQcm9jZXNzIEFCQ0RBPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjY1IiB5MT0iMTg1IiB4Mj0iMzM1IiB5Mj0iMTg1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjY1IiB5Mj0iMzIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiPlZvbHVtZSBWPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlByZXNzdXJlIFA8L3RleHQ+CiAgICA8cmVjdCB4PSIxMjUiIHk9IjY1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9Ijc1IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8dGV4dCB4PSI1OCIgeT0iNjkiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzMzNDE1NSI+MlDigoA8L3RleHQ+CiAgICA8dGV4dCB4PSI1OCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPlDigoA8L3RleHQ+CiAgICA8dGV4dCB4PSIxMjUiIHk9IjE5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij5W4oKAPC90ZXh0PgogICAgPHRleHQgeD0iMjg1IiB5PSIxOTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzMzNDE1NSI+M1bigoA8L3RleHQ+CiAgICA8dGV4dCB4PSIxMTUiIHk9IjYwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5EPC90ZXh0PgogICAgPHRleHQgeD0iMjkwIiB5PSI2MCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QzwvdGV4dD4KICAgIDx0ZXh0IHg9IjI5MCIgeT0iMTUyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5CPC90ZXh0PgogICAgPHRleHQgeD0iMTE1IiB5PSIxNTIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkE8L3RleHQ+CiAgICA8dGV4dCB4PSIyMDUiIHk9IjEwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzk5MWIxYiI+QW50aWNsb2Nrd2lzZTogVyA9IOKIkjJQ4oKAVuKCgDwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjQ6IEN5Y2xpYyBQcm9jZXNzIEFCQ0RBPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjY1IiB5MT0iMTg1IiB4Mj0iMzM1IiB5Mj0iMTg1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjY1IiB5Mj0iMzIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiPlZvbHVtZSBWPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlByZXNzdXJlIFA8L3RleHQ+CiAgICA8cmVjdCB4PSIxMjUiIHk9IjY1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9Ijc1IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8dGV4dCB4PSI1OCIgeT0iNjkiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzMzNDE1NSI+MlDigoA8L3RleHQ+CiAgICA8dGV4dCB4PSI1OCIgeT0iMTQ0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPlDigoA8L3RleHQ+CiAgICA8dGV4dCB4PSIxMjUiIHk9IjE5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMzM0MTU1Ij5W4oKAPC90ZXh0PgogICAgPHRleHQgeD0iMjg1IiB5PSIxOTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzMzNDE1NSI+M1bigoA8L3RleHQ+CiAgICA8dGV4dCB4PSIxMTUiIHk9IjYwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5EPC90ZXh0PgogICAgPHRleHQgeD0iMjkwIiB5PSI2MCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+QzwvdGV4dD4KICAgIDx0ZXh0IHg9IjI5MCIgeT0iMTUyIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5CPC90ZXh0PgogICAgPHRleHQgeD0iMTE1IiB5PSIxNTIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPkE8L3RleHQ+CiAgICA8dGV4dCB4PSIyMDUiIHk9IjEwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzk5MWIxYiI+QW50aWNsb2Nrd2lzZTogVyA9IOKIkjJQ4oKAVuKCgDwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-12-5",
+      "num": "12.5",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider two containers A and B containing identical gases at the same pressure, volume and temperature. The gas in container A is compressed to half of its original volume isothermally while the gas in container B is compressed to half of its original volume adiabatically. The ratio of final pressure of gas in B to that of gas in A is: (a) $2^{\\gamma - 1}$ (b) $(1/2)^{\\gamma - 1}$ (c) $1/(1 - \\gamma)$ (d) $1/(\\gamma - 1)$.",
+      "options": [],
+      "answer": "(a)",
+      "answerText": "(a)",
+      "solution": "- Container A (isothermal): $P_A (V_0 / 2) = P_0 V_0 \\implies P_A = 2P_0$.\n- Container B (adiabatic): $P_B (V_0 / 2)^\\gamma = P_0 V_0^\\gamma \\implies P_B = 2^\\gamma P_0$.\n\nRatio of final pressures:\n$$\\dfrac{P_B}{P_A} = \\dfrac{2^\\gamma P_0}{2 P_0} = 2^{\\gamma - 1}$$\n\nCorrect option: **(a)**."
+    },
+    {
+      "id": "ex-12-6",
+      "num": "12.6",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three copper blocks of masses $M_1, M_2$ and $M_3\\ \\text{kg}$ respectively are brought into thermal contact till they reach equilibrium. Before contact, they were at $T_1, T_2, T_3$ ($T_1 > T_2 > T_3$). Assuming there is no heat loss to the surroundings, the equilibrium temperature $T$ is: (a) $\\dfrac{T_1 + T_2 + T_3}{3}$ (b) $\\dfrac{M_1 T_1 + M_2 T_2 + M_3 T_3}{M_1 + M_2 + M_3}$ (c) $\\dfrac{M_1 T_1 + M_2 T_2 + M_3 T_3}{3(M_1 + M_2 + M_3)}$ (d) $\\dfrac{M_1 T_1 s + M_2 T_2 s + M_3 T_3 s}{M_1 + M_2 + M_3}$.",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "By conservation of energy with no heat loss (net heat exchange $= 0$):\n$$M_1 s(T - T_1) + M_2 s(T - T_2) + M_3 s(T - T_3) = 0$$\nCancelling the common specific heat $s$ of copper:\n$$T = \\dfrac{M_1 T_1 + M_2 T_2 + M_3 T_3}{M_1 + M_2 + M_3}$$\n\nCorrect option: **(b)**."
+    },
+    {
+      "id": "ex-12-7",
+      "num": "12.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Which of the processes described below are irreversible?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The increase in temprature of an iron rod by hammering it"
+        },
+        {
+          "key": "b",
+          "text": "A gas in a small cantainer at a temprature T1 is brought in contact with a big reservoir at a higher temprature T2 which increases the temprature of the gas"
+        },
+        {
+          "key": "c",
+          "text": "A quasi-static isothermal expansion of an ideal gas in cylinder fitted with a frictionless piston"
+        },
+        {
+          "key": "d",
+          "text": "An ideal gas is enclosed in a piston cylinder arrangement with adiabatic walls. A weight W is added to the piston, resulting in compression of gas"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "answerText": "(a), (b) and (d).",
+      "solution": "A process is irreversible if it involves dissipative effects (friction/plastic deformation), finite temperature gradients, or sudden (non-quasi-static) changes:\n- **(a)** Hammering involves plastic deformation/friction $\\implies$ irreversible.\n- **(b)** Heat transfer across a finite temperature difference $(T_2 - T_1)$ $\\implies$ irreversible.\n- **(c)** Quasi-static isothermal expansion with a frictionless piston is reversible.\n- **(d)** Sudden addition of weight $W$ produces non-quasi-static adiabatic compression $\\implies$ irreversible.\n\nCorrect options: **(a), (b), (d)**."
+    },
+    {
+      "id": "ex-12-8",
+      "num": "12.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "An ideal gas undergoes isothermal process from some initial state i to final state f. Choose the correct alternatives.",
+      "options": [
+        {
+          "key": "a",
+          "text": "$dU = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$dQ = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$dQ = dU$"
+        },
+        {
+          "key": "d",
+          "text": "$dQ = dW$"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "For an ideal gas, internal energy $U$ depends solely on temperature $T$. In an isothermal process ($dT = 0$), we have $dU = 0$ $\\implies$ **(a)** is true.\n\nBy the first law of thermodynamics, $dQ = dU + dW = 0 + dW$, so $dQ = dW$ $\\implies$ **(d)** is true.\n\nCorrect options: **(a), (d)**."
+    },
+    {
+      "id": "ex-12-10",
+      "num": "12.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider a cycle followed by an engine (Fig. 12.6): $1 \\to 2$ is isothermal, $2 \\to 3$ is adiabatic, $3 \\to 1$ is adiabatic. Such a process does not exist because:",
+      "options": [
+        {
+          "key": "a",
+          "text": "heat is completely converted to mechanical energy in such a process, which is not possible"
+        },
+        {
+          "key": "b",
+          "text": "mechanical energy is completely converted to heat in this process,which is not possible"
+        },
+        {
+          "key": "c",
+          "text": "curves representing two adiabatic processes don’t intersect"
+        },
+        {
+          "key": "d",
+          "text": "curves representing an adiabatic process and an isothermal Fig. 12.6 process don’t intersect"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "If such a cycle existed, the engine would absorb heat from a single reservoir along the isotherm $1 \\to 2$ and convert it **100% into mechanical work** ($W = Q_{12}$), violating the Kelvin–Planck statement of the second law of thermodynamics $\\implies$ **(a)** is true.\n\nEquivalently, two distinct **adiabatic curves can never intersect** at point $3$ $\\implies$ **(c)** is true.\n\nCorrect options: **(a), (c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjY6IEltcG9zc2libGUgRW5naW5lIEN5Y2xlPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjY1IiB5MT0iMTg1IiB4Mj0iMzM1IiB5Mj0iMTg1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjY1IiB5Mj0iMzIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiPlZvbHVtZSBWPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlByZXNzdXJlIFA8L3RleHQ+CiAgICA8cGF0aCBkPSJNIDExMCA3NSBRIDE5MCAxMDAgMjg1IDExMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPHBhdGggZD0iTSAxMTAgNzUgUSAxNDUgMTQ1IDE4NSAxNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxwYXRoIGQ9Ik0gMjg1IDExMCBRIDIzNSAxNTAgMTg1IDE2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPGNpcmNsZSBjeD0iMTEwIiBjeT0iNzUiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjEwMCIgeT0iNzIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiPjE8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIyODUiIGN5PSIxMTAiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjI5MiIgeT0iMTEwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIj4yPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMTg1IiBjeT0iMTYyIiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTg1IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+MyAoVHdvIGFkaWFiYXRzIGludGVyc2VjdCDinJcpPC90ZXh0PgogICAgPHRleHQgeD0iMjA1IiB5PSI4NCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzI1NjNlYiIgZm9udC13ZWlnaHQ9IjYwMCI+SXNvdGhlcm1hbCAoMeKGkjIpPC90ZXh0PgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjY6IEltcG9zc2libGUgRW5naW5lIEN5Y2xlPC90ZXh0PgogIAogICAgPGxpbmUgeDE9IjY1IiB5MT0iMTg1IiB4Mj0iMzM1IiB5Mj0iMTg1IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjY1IiB5Mj0iMzIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiPlZvbHVtZSBWPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlByZXNzdXJlIFA8L3RleHQ+CiAgICA8cGF0aCBkPSJNIDExMCA3NSBRIDE5MCAxMDAgMjg1IDExMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPHBhdGggZD0iTSAxMTAgNzUgUSAxNDUgMTQ1IDE4NSAxNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxwYXRoIGQ9Ik0gMjg1IDExMCBRIDIzNSAxNTAgMTg1IDE2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIvPgogICAgPGNpcmNsZSBjeD0iMTEwIiBjeT0iNzUiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjEwMCIgeT0iNzIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiPjE8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIyODUiIGN5PSIxMTAiIHI9IjMuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjI5MiIgeT0iMTEwIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIj4yPC90ZXh0PgogICAgPGNpcmNsZSBjeD0iMTg1IiBjeT0iMTYyIiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTg1IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+MyAoVHdvIGFkaWFiYXRzIGludGVyc2VjdCDinJcpPC90ZXh0PgogICAgPHRleHQgeD0iMjA1IiB5PSI4NCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzI1NjNlYiIgZm9udC13ZWlnaHQ9IjYwMCI+SXNvdGhlcm1hbCAoMeKGkjIpPC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-12-11",
+      "num": "12.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider a heat engine as shown in Fig. 12.7. Q1 and Q2 are heat added to heat bath T1 and heat taken from T2 in one cycle of engine. W is the mechanical work done on the engine. If W > 0, then possibilities are:",
+      "options": [
+        {
+          "key": "a",
+          "text": "Q1 > Q2 > 0"
+        },
+        {
+          "key": "b",
+          "text": "Q2 > Q1 > 0"
+        },
+        {
+          "key": "c",
+          "text": "Q2 < Q1 < 0 Fig .12.7"
+        },
+        {
+          "key": "d",
+          "text": "Q1 < 0, Q2 > 0"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "In one complete cycle, $\\Delta U = 0$. Since $Q_1$ is heat added to the hot bath $T_1$, $Q_2$ is heat taken from the cold bath $T_2$, and $W > 0$ is work done **on** the device (acting as a refrigerator/heat pump), energy conservation gives $Q_1 = Q_2 + W$.\n- Since $W > 0$, we must have $Q_1 > Q_2$.\n- If $Q_2 > 0$, then $Q_1 > Q_2 > 0$ $\\implies$ **(a)** is possible.\n- If $Q_1 < 0$ (heat flows out of $T_1$ into $T_2$), then $Q_2 = Q_1 - W < Q_1 < 0$ $\\implies$ **(c)** is also possible.\n\nCorrect options: **(a), (c)**."
+    },
+    {
+      "id": "ex-12-12",
+      "num": "12.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Can a system be heated and its temperature remains constant?",
+      "options": [],
+      "answer": "If the system does work against the surroundings so that it compensates for the heat supplied, the temperature can remain constant.",
+      "answerText": "If the system does work against the surroundings so that it compensates for the heat supplied, the temperature can remain constant.",
+      "solution": "**Yes.** In an isothermal expansion of an ideal gas, all the heat supplied ($\\Delta Q$) is converted into work done by the system ($\\Delta W = \\Delta Q$), so $\\Delta U = 0$ and temperature stays constant. Similarly, during a phase change (melting or boiling), supplied heat goes into latent heat at constant temperature."
+    },
+    {
+      "id": "ex-12-13",
+      "num": "12.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A system goes from P to Q by two different paths in the P-V diagram as shown in Fig. 12.8. Heat given to the system in path 1 is 1000 J. The work done by the system along path 1 is more than path 2 by 100 J. What is the heat exchanged by the system in path 2? Fig. 12.8",
+      "options": [],
+      "answer": "$900\\ \\text{J}$",
+      "answerText": "$900\\ \\text{J}$",
+      "solution": "Since internal energy $U$ is a state function, $\\Delta U = U_Q - U_P$ is the same along both paths:\n$$Q_1 - W_1 = Q_2 - W_2 \\implies Q_2 = Q_1 - (W_1 - W_2)$$\n\nGiven $Q_1 = 1000\\ \\text{J}$ and $W_1 - W_2 = 100\\ \\text{J}$:\n$$Q_2 = 1000 - 100 = 900\\ \\text{J}$$"
+    },
+    {
+      "id": "ex-12-14",
+      "num": "12.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a refrigerator’s door is kept open, will the room become cool or hot? Explain.",
+      "options": [],
+      "answer": "Here heat removed is less than the heat supplied and hence the room, including the refrigerator (which is not insulated from the room) becomes hotter.",
+      "answerText": "Here heat removed is less than the heat supplied and hence the room, including the refrigerator (which is not insulated from the room) becomes hotter.",
+      "solution": "The room will become **hotter** (warm up). A refrigerator extracts heat $Q_2$ from inside the fridge and rejects a **larger** amount of heat $Q_1 = Q_2 + W$ to the room via its condenser coils, where $W$ is the electrical work consumed by the compressor. With the door open, the net heat added to the room per cycle is $+W > 0$, so the room temperature rises."
+    },
+    {
+      "id": "ex-12-15",
+      "num": "12.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is it possible to increase the temperature of a gas without adding heat to it? Explain.",
+      "options": [],
+      "answer": "Yes. When the gas undergoes adiabatic compression, its temperature increases. dQ = dU + dW As dQ = 0 (adiabatic process) so dU = -dW In compression, work is done on the system So, dW = -ve ⇒ dU = + ve So internal energy of the gas increases, i.e. its temperature increases.",
+      "answerText": "Yes. When the gas undergoes adiabatic compression, its temperature increases. dQ = dU + dW As dQ = 0 (adiabatic process) so dU = -dW In compression, work is done on the system So, dW = -ve ⇒ dU = + ve So internal energy of the gas increases, i.e. its temperature increases.",
+      "solution": "**Yes**, by **adiabatic compression** ($\\Delta Q = 0$). When work is done **on** the gas ($\\Delta W < 0$), the first law gives $\\Delta U = -\\Delta W > 0$. Since internal energy of a gas increases with temperature, its temperature rises without adding any heat."
+    },
+    {
+      "id": "ex-12-16",
+      "num": "12.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Air pressure in a car tyre increases during driving. Explain.",
+      "options": [],
+      "answer": "During driving, temperature of the gas increases while its volume remains constant. So according to Charle’s law, at constant V, P α T. Therefore, pressure of gas increases. Q T2 3",
+      "answerText": "During driving, temperature of the gas increases while its volume remains constant. So according to Charle’s law, at constant V, P α T. Therefore, pressure of gas increases. Q T2 3",
+      "solution": "During driving, work done against friction between the tyre and the road generates heat, raising the temperature $T$ of the air inside the tyre. Because the volume $V$ of the tyre stays nearly constant, by Gay-Lussac's law ($P \\propto T$), the air pressure inside the tyre increases."
+    },
+    {
+      "id": "ex-12-17",
+      "num": "12.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider a Carnot’s cycle operating between T1 = 500 K and T2=300K producing 1 k J of mechanical work per cycle. Find the heat transferred to the engine by the reservoirs.",
+      "options": [],
+      "answer": "$Q_1 = 2500\\ \\text{J}$ absorbed from hot reservoir; $Q_2 = 1500\\ \\text{J}$ rejected to cold reservoir.",
+      "answerText": "$Q_1 = 2500\\ \\text{J}$, $Q_2 = 1500\\ \\text{J}$",
+      "solution": "Given: $T_1 = 500\\ \\text{K}$, $T_2 = 300\\ \\text{K}$, $W = 1\\ \\text{kJ} = 1000\\ \\text{J}$.\n\nEfficiency of the Carnot engine:\n$$\\eta = 1 - \\dfrac{T_2}{T_1} = 1 - \\dfrac{300}{500} = 0.40$$\n\nHeat absorbed from the hot reservoir:\n$$Q_1 = \\dfrac{W}{\\eta} = \\dfrac{1000}{0.40} = 2500\\ \\text{J}$$\n\nHeat rejected to the cold reservoir:\n$$Q_2 = Q_1 - W = 2500 - 1000 = 1500\\ \\text{J}$$"
+    },
+    {
+      "id": "ex-12-18",
+      "num": "12.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A person of mass 60 kg wants to lose 5kg by going up and down a 10m high stairs. Assume he burns twice as much fat while going up than coming down. If 1 kg of fat is burnt on expending 7000 kilo calories, how many times must he go up and down to reduce his weight by 5 kg?",
+      "options": [],
+      "answer": "$1.63 \\times 10^{4}$ times",
+      "answerText": "$1.63 \\times 10^{4}$ times",
+      "solution": "Total energy to be expended to burn $5\\ \\text{kg}$ of fat:\n$$E = 5 \\times 7000 \\times 10^{3}\\ \\text{cal} \\times 4.2\\ \\text{J cal}^{-1} = 1.47 \\times 10^{8}\\ \\text{J}$$\n\nEnergy spent in going up once ($h = 10\\ \\text{m}$, $m = 60\\ \\text{kg}$, $g = 10\\ \\text{m s}^{-2}$): $mgh = 60 \\times 10 \\times 10 = 6000\\ \\text{J}$.\nSince coming down burns half as much fat as going up, energy spent per complete up-and-down trip is:\n$$E_1 = mgh + \\dfrac{1}{2}mgh = \\dfrac{3}{2}mgh = 9000\\ \\text{J}$$\n\nNumber of trips required:\n$$N = \\dfrac{E}{E_1} = \\dfrac{1.47 \\times 10^{8}}{9000} \\approx 1.63 \\times 10^{4}\\ \\text{times}$$"
+    },
+    {
+      "id": "ex-12-19",
+      "num": "12.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Consider a cycle tyre being filled with air by a pump. Let V be the volume of the tyre (fixed) and at each stroke of the pump ∆V ( V ) of air is transferred to the tube adiabatically. What is the work done when the pressure in the tube is increased from P1 to P2?",
+      "options": [],
+      "answer": "$W = \\dfrac{V(P_2^2 - P_1^2)}{2\\gamma P_1}$ (or $\\dfrac{V(P_2 - P_1)}{\\gamma}$ in the small-increment approximation)",
+      "answerText": "$W = \\dfrac{V(P_2 - P_1)}{\\gamma}$",
+      "solution": "In one adiabatic stroke, air of volume $V + \\Delta V$ at pressure $P$ is compressed to volume $V$ at pressure $P + \\Delta P$:\n$$P(V + \\Delta V)^\\gamma = (P + \\Delta P)V^\\gamma \\implies P\\left(1 + \\gamma\\dfrac{\\Delta V}{V}\\right) \\approx P\\left(1 + \\dfrac{\\Delta P}{P}\\right)$$\n$$\\Delta V = \\dfrac{V}{\\gamma P}\\Delta P$$\n\nWork done in pumping volume $dV$ against pressure $P$ is $dW = P\\,dV = \\dfrac{V}{\\gamma}\\,dP$. Integrating from $P_1$ to $P_2$:\n$$W = \\int_{P_1}^{P_2} \\dfrac{V}{\\gamma}\\,dP = \\dfrac{V(P_2 - P_1)}{\\gamma}$$"
+    },
+    {
+      "id": "ex-12-20",
+      "num": "12.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a refrigerator one removes heat from a lower temperature and deposits to the surroundings at a higher temperature. In this process, mechanical work has to be done, which is provided by an electric motor. If the motor is of 1kW power, and heat is transferred from –3°C to 27°C, find the heat taken out of the refrigerator per second assuming its efficiency is 50% of a perfect engine.",
+      "options": [],
+      "answer": "$19\\ \\text{kJ s}^{-1}$ (or $19\\ \\text{kW}$)",
+      "answerText": "$19\\ \\text{kJ s}^{-1}$",
+      "solution": "Given: $T_2 = -3 + 273 = 270\\ \\text{K}$, $T_1 = 27 + 273 = 300\\ \\text{K}$, power $W/t = 1\\ \\text{kW} = 1\\ \\text{kJ s}^{-1}$.\n\nIdeal Carnot engine efficiency between $T_1$ and $T_2$:\n$$\\eta = 1 - \\dfrac{T_2}{T_1} = 1 - \\dfrac{270}{300} = 0.10$$\n\nAt $50\\%$ of ideal efficiency, $\\eta' = 0.50 \\times 0.10 = 0.05$. Thus heat rejected per second at the higher temperature is:\n$$Q_1 = \\dfrac{W}{\\eta'} = \\dfrac{1\\ \\text{kJ s}^{-1}}{0.05} = 20\\ \\text{kJ s}^{-1}$$\n\nHeat taken out of the refrigerator per second:\n$$Q_2 = Q_1 - W = 20 - 1 = 19\\ \\text{kJ s}^{-1}$$"
+    },
+    {
+      "id": "ex-12-21",
+      "num": "12.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the co-efficient of performance of a refrigerator is 5 and operates at the room temperature (27 °C), find the temperature inside the refrigerator.",
+      "options": [],
+      "answer": "$250\\ \\text{K} = -23^\\circ\\text{C}$",
+      "answerText": "$-23^\\circ\\text{C}$ ($250\\ \\text{K}$)",
+      "solution": "Given: Coefficient of performance $\\beta = 5$, room temperature $T_1 = 27 + 273 = 300\\ \\text{K}$.\n\nUsing $\\beta = \\dfrac{T_2}{T_1 - T_2}$:\n$$5 = \\dfrac{T_2}{300 - T_2} \\implies 1500 - 5T_2 = T_2 \\implies 6T_2 = 1500 \\implies T_2 = 250\\ \\text{K} = -23^\\circ\\text{C}$$"
+    },
+    {
+      "id": "ex-12-22",
+      "num": "12.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The initial state of a certain gas is (Pi, Vi, Ti). It undergoes expansion till its volume becoms Vf . Consider the following two cases: (a) the expansion takes place at constant temperature. (b) the expansion takes place at constant pressure. Plot the P-V diagram for each case. In which of the two cases, is the work done by the gas more?",
+      "options": [],
+      "answer": "Work done is **more in the isobaric (constant pressure) expansion**.",
+      "answerText": "More in constant-pressure (isobaric) expansion.",
+      "solution": "Starting from $(P_i, V_i)$ and expanding to final volume $V_f$:\n- **Isobaric (constant pressure):** Horizontal line on the $P$–$V$ diagram at $P = P_i$. Work done is $W_{\\text{isobaric}} = P_i(V_f - V_i)$.\n- **Isothermal (constant temperature):** Rectangular hyperbola $PV = P_i V_i$, which lies **below** the horizontal line $P = P_i$ for all $V > V_i$. Work done is $W_{\\text{isothermal}} = P_i V_i \\ln(V_f / V_i)$.\n\nSince work done equals the area under the $P$–$V$ curve, and the isobaric line encloses a larger area than the downward-sloping isotherm, **work done is more in the constant-pressure expansion**."
+    },
+    {
+      "id": "ex-12-24",
+      "num": "12.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A cycle followed by an engine (made of one mole of perfect gas in a cylinder with a piston) is shown in Fig. 12.10: $A \\to B$ isochoric, $B \\to C$ adiabatic, $C \\to D$ isochoric, $D \\to A$ adiabatic, with $V_C = V_D = 2V_A = 2V_B$. (a) In which part of the cycle is heat supplied to the engine from outside? (b) In which part is heat given to the surroundings? (c) What is the work done by the engine in one cycle in terms of $P_A, P_B, V_A$? (d) What is the efficiency of the engine? ($\\gamma = 5/3$, $C_v = \\frac{3}{2}R$.)",
+      "options": [],
+      "answer": "(a) $A \\to B$  (b) $C \\to D$  (c) $W = \\dfrac{3}{2}(P_B - P_A)V_A\\left(1 - 2^{-2/3}\\right)$  (d) $\\eta = 1 - 2^{-2/3} \\approx 37\\%$",
+      "answerText": "(a) $A \\to B$; (b) $C \\to D$; (c) $\\frac{3}{2}(P_B - P_A)V_A(1 - 2^{-2/3})$; (d) $37\\%$",
+      "solution": "(a) Along $A \\to B$, volume is constant and pressure (hence temperature) increases, so heat is **supplied** along $A \\to B$.\n(b) Along $C \\to D$, volume is constant and pressure (hence temperature) decreases, so heat is **rejected** along $C \\to D$. ($B \\to C$ and $D \\to A$ are adiabatic with $Q = 0$.)\n\n(c) For adiabatic curves $B \\to C$ and $D \\to A$ with $V_C / V_B = 2$ and $\\gamma = 5/3$:\n$$P_C = P_B \\cdot 2^{-5/3}, \\qquad P_D = P_A \\cdot 2^{-5/3}$$\nWork done along isochores is $W_{AB} = W_{CD} = 0$. Along the two adiabats:\n$$W = W_{BC} + W_{DA} = \\dfrac{P_B V_B - P_C V_C}{\\gamma - 1} + \\dfrac{P_D V_D - P_A V_A}{\\gamma - 1} = \\dfrac{(P_B - P_A)V_A - (P_C - P_D)(2V_A)}{2/3}$$\n$$W = \\dfrac{3}{2}(P_B - P_A)V_A\\left(1 - 2^{-2/3}\\right)$$\n\n(d) Heat supplied along $A \\to B$: $Q_{AB} = C_v(T_B - T_A) = \\dfrac{3}{2}(P_B - P_A)V_A$.\nTherefore, efficiency:\n$$\\eta = \\dfrac{W}{Q_{AB}} = 1 - 2^{-2/3} \\approx 1 - 0.630 = 0.370 = 37\\%$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjEwOiBFbmdpbmUgQ3ljbGUgKElzb2Nob3JlcyArIEFkaWFiYXRzKTwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjMzNSIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSI2NSIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjIwMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5Wb2x1bWUgVjwvdGV4dD4KICAgIDx0ZXh0IHg9IjIyIiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAyMiAxMDgpIj5QcmVzc3VyZSBQPC90ZXh0PgogICAgPCEtLSBBKDEyNSwxMzUpIC0+IEIoMTI1LDU1KSAtPiBDKDI2NSw5OCkgLT4gRCgyNjUsMTYwKSAtPiBBKDEyNSwxMzUpIC0tPgogICAgPGxpbmUgeDE9IjEyNSIgeTE9IjEzNSIgeDI9IjEyNSIgeTI9IjU1IiBzdHJva2U9IiMwNTk2NjkiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8cGF0aCBkPSJNIDEyNSA1NSBRIDE5MCA4NSAyNjUgOTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICAgIDxsaW5lIHgxPSIyNjUiIHkxPSI5OCIgeDI9IjI2NSIgeTI9IjE2MCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgPHBhdGggZD0iTSAyNjUgMTYwIFEgMTk1IDE1MiAxMjUgMTM1IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8dGV4dCB4PSIxMTUiIHk9IjE0MCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCI+QTwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNSIgeT0iNTYiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiPkI8L3RleHQ+CiAgICA8dGV4dCB4PSIyNzUiIHk9IjEwMCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCI+QzwvdGV4dD4KICAgIDx0ZXh0IHg9IjI3NSIgeT0iMTY0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIj5EPC90ZXh0PgogICAgPHRleHQgeD0iMTI1IiB5PSIxOTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0NzU1NjkiPlZfQTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI2NSIgeT0iMTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5Ij4yVl9BPC90ZXh0PgogICAgPHRleHQgeD0iMTk1IiB5PSI2OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzI1NjNlYiI+QWRpYWJhdGljPC90ZXh0PgogICAgPHRleHQgeD0iMTk1IiB5PSIxNjgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMyNTYzZWIiPkFkaWFiYXRpYzwvdGV4dD4KICAgIAo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjEwOiBFbmdpbmUgQ3ljbGUgKElzb2Nob3JlcyArIEFkaWFiYXRzKTwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjMzNSIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSI2NSIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjIwMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5Wb2x1bWUgVjwvdGV4dD4KICAgIDx0ZXh0IHg9IjIyIiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAyMiAxMDgpIj5QcmVzc3VyZSBQPC90ZXh0PgogICAgPCEtLSBBKDEyNSwxMzUpIC0+IEIoMTI1LDU1KSAtPiBDKDI2NSw5OCkgLT4gRCgyNjUsMTYwKSAtPiBBKDEyNSwxMzUpIC0tPgogICAgPGxpbmUgeDE9IjEyNSIgeTE9IjEzNSIgeDI9IjEyNSIgeTI9IjU1IiBzdHJva2U9IiMwNTk2NjkiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8cGF0aCBkPSJNIDEyNSA1NSBRIDE5MCA4NSAyNjUgOTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICAgIDxsaW5lIHgxPSIyNjUiIHkxPSI5OCIgeDI9IjI2NSIgeTI9IjE2MCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgPHBhdGggZD0iTSAyNjUgMTYwIFEgMTk1IDE1MiAxMjUgMTM1IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8dGV4dCB4PSIxMTUiIHk9IjE0MCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCI+QTwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNSIgeT0iNTYiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiPkI8L3RleHQ+CiAgICA8dGV4dCB4PSIyNzUiIHk9IjEwMCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCI+QzwvdGV4dD4KICAgIDx0ZXh0IHg9IjI3NSIgeT0iMTY0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIj5EPC90ZXh0PgogICAgPHRleHQgeD0iMTI1IiB5PSIxOTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0NzU1NjkiPlZfQTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI2NSIgeT0iMTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5Ij4yVl9BPC90ZXh0PgogICAgPHRleHQgeD0iMTk1IiB5PSI2OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzI1NjNlYiI+QWRpYWJhdGljPC90ZXh0PgogICAgPHRleHQgeD0iMTk1IiB5PSIxNjgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMyNTYzZWIiPkFkaWFiYXRpYzwvdGV4dD4KICAgIAo8L3N2Zz4="
+    },
+    {
+      "id": "ex-12-25",
+      "num": "12.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A cycle followed by an engine (made of one mole of an ideal gas in a cylinder with a piston) is shown in Fig. 12.11. Find heat exchanged by the engine, with the surroundings for each section of the cycle. (Cv = (3/2) R) AB : constant volume BC : constant pressure CD : adiabatic DA : constant pressure Fig. 12.11",
+      "options": [],
+      "answer": "$Q_{AB} = \\frac{3}{2}V_A(P_B - P_A)$, $Q_{BC} = \\frac{5}{2}P_B(V_C - V_A)$, $Q_{CD} = 0$, $Q_{DA} = \\frac{5}{2}P_A(V_A - V_D)$",
+      "answerText": "$Q_{AB} = \\frac{3}{2}V_A(P_B - P_A)$, $Q_{BC} = \\frac{5}{2}P_B(V_C - V_A)$, $Q_{CD} = 0$, $Q_{DA} = \\frac{5}{2}P_A(V_A - V_D)$",
+      "solution": "For $1\\ \\text{mol}$ of ideal gas with $C_v = \\dfrac{3}{2}R$ and $C_p = C_v + R = \\dfrac{5}{2}R$:\n- $A \\to B$ (isochoric, $V_B = V_A$): $W_{AB} = 0$, so\n$$Q_{AB} = \\Delta U_{AB} = \\dfrac{3}{2}R(T_B - T_A) = \\dfrac{3}{2}V_A(P_B - P_A)$$\n- $B \\to C$ (isobaric, $P_C = P_B$):\n$$Q_{BC} = C_p(T_C - T_B) = \\dfrac{5}{2}P_B(V_C - V_B) = \\dfrac{5}{2}P_B(V_C - V_A)$$\n- $C \\to D$ (adiabatic): $Q_{CD} = 0$.\n- $D \\to A$ (isobaric, $P_D = P_A$):\n$$Q_{DA} = C_p(T_A - T_D) = \\dfrac{5}{2}P_A(V_A - V_D)$$"
+    },
+    {
+      "id": "ex-12-26",
+      "num": "12.26",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider that an ideal gas (n moles) is expanding in a process given by P = f ( V ), which passes through a point (V0, P0 ). Show that the gas is absorbing heat at (P0, V0 ) if the slope of the curve P = f (V ) is larger than the slope of the adiabat passing through (P0, V0 ).",
+      "options": [],
+      "answer": "Proven: $\\dfrac{dQ}{dV}\\Big|_{(P_0,V_0)} = \\dfrac{V_0}{\\gamma - 1}\\left[f'(V_0) - \\left(-\\dfrac{\\gamma P_0}{V_0}\\right)\\right] > 0$ when $f'(V_0) > -\\dfrac{\\gamma P_0}{V_0}$.",
+      "answerText": "Gas absorbs heat when $f'(V_0) > -\\gamma P_0 / V_0$.",
+      "solution": "For $n$ moles of an ideal gas, $T = \\dfrac{PV}{nR} = \\dfrac{V f(V)}{nR}$, so:\n$$dT = \\dfrac{1}{nR}\\bigl[f(V) + V f'(V)\\bigr]\\,dV$$\n\nBy the first law of thermodynamics, $dQ = n C_v\\,dT + P\\,dV$. Using $\\dfrac{C_v}{R} = \\dfrac{1}{\\gamma - 1}$ and evaluating at $(V_0, P_0)$ where $f(V_0) = P_0$:\n$$\\dfrac{dQ}{dV}\\Bigg|_{(P_0, V_0)} = \\dfrac{1}{\\gamma - 1}\\bigl[P_0 + V_0 f'(V_0)\\bigr] + P_0 = \\dfrac{\\gamma P_0 + V_0 f'(V_0)}{\\gamma - 1} = \\dfrac{V_0}{\\gamma - 1}\\left[f'(V_0) - \\left(-\\dfrac{\\gamma P_0}{V_0}\\right)\\right]$$\n\nSince the slope of the adiabat ($PV^\\gamma = \\text{const}$) at $(V_0, P_0)$ is $-\\dfrac{\\gamma P_0}{V_0}$ and $V_0 / (\\gamma - 1) > 0$, during expansion ($dV > 0$) we have $dQ > 0$ (gas absorbs heat) if and only if $f'(V_0) > -\\dfrac{\\gamma P_0}{V_0}$."
+    },
+    {
+      "id": "ex-12-27",
+      "num": "12.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider one mole of perfect gas in a cylinder of unit cross-section with a piston attached (Fig. 12.12). A spring (spring constant $k$, unstretched length $L$) is attached to the piston and to the bottom of the cylinder. Initially the spring is unstretched and the gas is in equilibrium. A certain amount of heat $Q$ is supplied to the gas causing an increase of volume from $V_0$ to $V_1$. (a) What is the initial pressure of the system? (b) What is the final pressure of the system? (c) Using the first law of thermodynamics, write down a relation between $Q, P_a, V_1, V_0$ and $k$.",
+      "options": [],
+      "answer": "(a) $P_i = P_a$  (b) $P_f = P_a + k(V_1 - V_0)$  (c) $Q = C_v(T_1 - T_0) + P_a(V_1 - V_0) + \\dfrac{1}{2}k(V_1 - V_0)^2$",
+      "answerText": "(a) $P_a$; (b) $P_a + k(V_1 - V_0)$; (c) $Q = C_v(T_1 - T_0) + P_a(V_1 - V_0) + \\frac{1}{2}k(V_1 - V_0)^2$",
+      "solution": "(a) Initially the spring is unstretched (exerts zero force), so the gas balances only atmospheric pressure:\n$$P_i = P_a$$\n\n(b) For unit cross-section ($A = 1$), the piston displacement is $x = V_1 - V_0$. The stretched spring pulls the piston inward with force $kx = k(V_1 - V_0)$, so final pressure is:\n$$P_f = P_a + k(V_1 - V_0)$$\n\n(c) Total work done by the gas against atmosphere and spring:\n$$W = \\int_{V_0}^{V_1} \\bigl[P_a + k(V - V_0)\\bigr]\\,dV = P_a(V_1 - V_0) + \\dfrac{1}{2}k(V_1 - V_0)^2$$\nBy the first law of thermodynamics ($Q = \\Delta U + W$ for 1 mole):\n$$Q = C_v(T_1 - T_0) + P_a(V_1 - V_0) + \\dfrac{1}{2}k(V_1 - V_0)^2$$\nwhere $T_0 = \\dfrac{P_a V_0}{R}$ and $T_1 = \\dfrac{[P_a + k(V_1 - V_0)]V_1}{R}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjEyOiBHYXMgaW4gQ3lsaW5kZXIgd2l0aCBTcHJpbmctTG9hZGVkIFBpc3RvbjwvdGV4dD4KICAKICAgIDxyZWN0IHg9Ijk1IiB5PSI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNDUiIGZpbGw9IiNlZmY2ZmYiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxyZWN0IHg9Ijk3IiB5PSI4OCIgd2lkdGg9IjE4NiIgaGVpZ2h0PSIxNCIgZmlsbD0iIzY0NzQ4YiIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjEuMyIvPgogICAgPCEtLSBTcHJpbmcgYmV0d2VlbiBwaXN0b24gYW5kIGJvdHRvbSAtLT4KICAgIDxwb2x5bGluZSBwb2ludHM9IjE5MCwxMDIgMTkwLDExMiAxNzUsMTE4IDIwNSwxMjYgMTc1LDEzNCAyMDUsMTQyIDE3NSwxNTAgMjA1LDE1OCAxNzUsMTY2IDE5MCwxNzIgMTkwLDE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIxOTAiIHkxPSI1NCIgeDI9IjE5MCIgeTI9Ijg0IiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz4KICAgIDx0ZXh0IHg9IjIwMCIgeT0iNzIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyNTYzZWIiPlBfYSAoYXRtKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEzNSIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUzYThhIj5JZGVhbCBHYXM8L3RleHQ+CiAgICA8dGV4dCB4PSIyNDUiIHk9IjE1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+U3ByaW5nIGs8L3RleHQ+CiAgICAKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjEyOiBHYXMgaW4gQ3lsaW5kZXIgd2l0aCBTcHJpbmctTG9hZGVkIFBpc3RvbjwvdGV4dD4KICAKICAgIDxyZWN0IHg9Ijk1IiB5PSI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNDUiIGZpbGw9IiNlZmY2ZmYiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICAgIDxyZWN0IHg9Ijk3IiB5PSI4OCIgd2lkdGg9IjE4NiIgaGVpZ2h0PSIxNCIgZmlsbD0iIzY0NzQ4YiIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjEuMyIvPgogICAgPCEtLSBTcHJpbmcgYmV0d2VlbiBwaXN0b24gYW5kIGJvdHRvbSAtLT4KICAgIDxwb2x5bGluZSBwb2ludHM9IjE5MCwxMDIgMTkwLDExMiAxNzUsMTE4IDIwNSwxMjYgMTc1LDEzNCAyMDUsMTQyIDE3NSwxNTAgMjA1LDE1OCAxNzUsMTY2IDE5MCwxNzIgMTkwLDE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIxOTAiIHkxPSI1NCIgeDI9IjE5MCIgeTI9Ijg0IiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnItYmx1ZSkiLz4KICAgIDx0ZXh0IHg9IjIwMCIgeT0iNzIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyNTYzZWIiPlBfYSAoYXRtKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjEzNSIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUzYThhIj5JZGVhbCBHYXM8L3RleHQ+CiAgICA8dGV4dCB4PSIyNDUiIHk9IjE1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+U3ByaW5nIGs8L3RleHQ+CiAgICAKPC9zdmc+"
+    }
+  ]
+}

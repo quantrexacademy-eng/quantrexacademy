@@ -1,0 +1,600 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch3-current-electricity",
+  "chapterTitle": "Current Electricity",
+  "section": "exemplar",
+  "count": 31,
+  "questions": [
+    {
+      "id": "ex-3-1",
+      "num": "3.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider a current carrying wire (current I ) in the shape of a circle. Note that as the current progresses along the wire, the direction of j (current density) changes in an exact manner, while the current I remain unaffected. The agent that is essentially responsible for is",
+      "options": [
+        {
+          "key": "a",
+          "text": "source of emf"
+        },
+        {
+          "key": "b",
+          "text": "electric field produced by charges accumulated on the surface of wire"
+        },
+        {
+          "key": "c",
+          "text": "the charges just behind a given segment of wire which push them just the right way by repulsion"
+        },
+        {
+          "key": "d",
+          "text": "the charges ahead"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "In a curved current-carrying wire, surface charges accumulate along the bend so that the resulting electric field inside the wire always points tangentially along the wire, guiding the current density $\\vec{j}$ around the circle while keeping $I$ constant.\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-3-2",
+      "num": "3.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two batteries of emf $\\varepsilon_1$ and $\\varepsilon_2$ ($\\varepsilon_2 > \\varepsilon_1$) and internal resistances $r_1$ and $r_2$ respectively are connected in parallel as shown in Fig. 3.1.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The equivalent emf $\\varepsilon_{\\text{eq}}$ of the two cells is between $\\varepsilon_1$ and $\\varepsilon_2$, i.e. $\\varepsilon_1 < \\varepsilon_{\\text{eq}} < \\varepsilon_2$"
+        },
+        {
+          "key": "b",
+          "text": "The equivalent emf $\\varepsilon_{\\text{eq}}$ is smaller than $\\varepsilon_1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\varepsilon_{\\text{eq}}$ is given by $\\varepsilon_{\\text{eq}} = \\varepsilon_1 + \\varepsilon_2$ always"
+        },
+        {
+          "key": "d",
+          "text": "$\\varepsilon_{\\text{eq}}$ is independent of internal resistances $r_1$ and $r_2$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "For two cells in parallel, $\\varepsilon_{\\text{eq}} = \\dfrac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2}$, which is a weighted average of $\\varepsilon_1$ and $\\varepsilon_2$ with positive weights. Hence $\\varepsilon_1 < \\varepsilon_{\\text{eq}} < \\varepsilon_2$.\n\n**Correct Answer:** (a)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDMuMSBUd28gY2VsbHMgaW4gcGFyYWxsZWwiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjY1IiB5MT0iNjUiIHgyPSIzMTUiIHkyPSI2NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI2NSIgeTE9IjE0NSIgeDI9IjMxNSIgeTI9IjE0NSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSI2NSIgeTE9IjY1IiB4Mj0iNjUiIHkyPSIxNDUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMzE1IiB5MT0iNjUiIHgyPSIzMTUiIHkyPSIxNDUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMjUiIHkxPSIxMDUiIHgyPSI2NSIgeTI9IjEwNSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxsaW5lIHgxPSIzMTUiIHkxPSIxMDUiIHgyPSIzNTUiIHkyPSIxMDUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cmVjdCB4PSIxMzAiIHk9IjU1IiB3aWR0aD0iMTQiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTMzIiB5MT0iNTIiIHgyPSIxMzMiIHkyPSI3OCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNiIvPjxsaW5lIHgxPSIxNDIiIHkxPSI1OCIgeDI9IjE0MiIgeTI9IjcyIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PHRleHQgeD0iMTM3IiB5PSI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+zrXigoE8L3RleHQ+PHJlY3QgeD0iMTk1IiB5PSI2MSIgd2lkdGg9IjUyIiBoZWlnaHQ9IjgiIGZpbGw9IiNmZmZmZmYiLz48cG9seWxpbmUgcG9pbnRzPSIxOTUuMCw2NS4wIDE5OC43LDU5LjAgMjA2LjEsNzEuMCAyMTMuNiw1OS4wIDIyMS4wLDcxLjAgMjI4LjQsNTkuMCAyMzUuOSw3MS4wIDI0My4zLDU5LjAgMjQ3LjAsNjUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIyMjEuMCIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPnLigoE8L3RleHQ+PHJlY3QgeD0iMTMwIiB5PSIxMzUiIHdpZHRoPSIxNCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZmZmZiIvPjxsaW5lIHgxPSIxMzMiIHkxPSIxMzIiIHgyPSIxMzMiIHkyPSIxNTgiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMTQyIiB5MT0iMTM4IiB4Mj0iMTQyIiB5Mj0iMTUyIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PHRleHQgeD0iMTM3IiB5PSIxNzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPs614oKCPC90ZXh0PjxyZWN0IHg9IjE5NSIgeT0iMTQxIiB3aWR0aD0iNTIiIGhlaWdodD0iOCIgZmlsbD0iI2ZmZmZmZiIvPjxwb2x5bGluZSBwb2ludHM9IjE5NS4wLDE0NS4wIDE5OC43LDEzOS4wIDIwNi4xLDE1MS4wIDIxMy42LDEzOS4wIDIyMS4wLDE1MS4wIDIyOC40LDEzOS4wIDIzNS45LDE1MS4wIDI0My4zLDEzOS4wIDI0Ny4wLDE0NS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjIyMS4wIiB5PSIxNjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPnLigoI8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gMy4xOiDOtV9lcSA9ICjOteKCgXLigoIgKyDOteKCgnLigoEpLyhy4oKBICsgcuKCgikg4oeSIM614oKBICZsdDsgzrVfZXEgJmx0OyDOteKCgjwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-3-3",
+      "num": "3.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A resistance R is to be measured using a meter bridge. Student chooses the standard resistance S to be 100Ω. He finds the null point at l1 = 2.9 cm. He is told to attempt to improve the accuracy. Which of the following is a useful way?",
+      "options": [
+        {
+          "key": "a",
+          "text": "He should measure l1 more accurately"
+        },
+        {
+          "key": "b",
+          "text": "He should change S to 1000Ω and repeat the experiment"
+        },
+        {
+          "key": "c",
+          "text": "He should change S to 3Ω and repeat the experiment"
+        },
+        {
+          "key": "d",
+          "text": "He should give up hope of a more accurate measurement with a meter bridge"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "From the meter bridge balance condition, $R = S\\dfrac{l_1}{100 - l_1} = 100 \\times \\dfrac{2.9}{97.1} \\approx 3\\ \\Omega$.\n\nPercentage error in $R$ is minimised when the null point is near the middle of the wire ($l_1 \\approx 50\\text{ cm}$), which requires choosing $S \\approx R \\approx 3\\ \\Omega$.\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-3-4",
+      "num": "3.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Two cells of emf’s approximately 5V and 10V are to be accurately compared using a potentiometer of length 400cm.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The battery that runs the potentiometer should have voltage of 8V"
+        },
+        {
+          "key": "b",
+          "text": "The battery of potentiometer can have a voltage of 15V and R adjusted so that the potential drop across the wire slightly exceeds 10V"
+        },
+        {
+          "key": "c",
+          "text": "The first portion of 50 cm of wire itself should have a potential drop of 10V"
+        },
+        {
+          "key": "d",
+          "text": "Potentiometer is usually used for comparing resistances and not voltages"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "To measure emfs of $5\\text{ V}$ and $10\\text{ V}$ on a potentiometer, the total potential drop across the $400\\text{ cm}$ wire must exceed $10\\text{ V}$ (so a null point exists) while staying close to $10\\text{ V}$ for high sensitivity (small potential gradient). Using a $15\\text{ V}$ driver battery with series resistance $R$ adjusted so the drop across the wire slightly exceeds $10\\text{ V}$ achieves this.\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-3-5",
+      "num": "3.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A metal rod of length $10\\text{ cm}$ and a rectangular cross-section of $1\\text{ cm} \\times \\tfrac{1}{2}\\text{ cm}$ is connected to a battery across opposite faces. The resistance will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "maximum when the battery is connected across $1\\text{ cm} \\times \\tfrac{1}{2}\\text{ cm}$ faces"
+        },
+        {
+          "key": "b",
+          "text": "maximum when the battery is connected across $10\\text{ cm} \\times 1\\text{ cm}$ faces"
+        },
+        {
+          "key": "c",
+          "text": "maximum when the battery is connected across $10\\text{ cm} \\times \\tfrac{1}{2}\\text{ cm}$ faces"
+        },
+        {
+          "key": "d",
+          "text": "same irrespective of the three faces"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Resistance $R = \\rho\\dfrac{l}{A}$ is maximum when length $l$ is largest ($10\\text{ cm}$) and cross-sectional area $A$ is smallest ($1\\text{ cm} \\times \\tfrac{1}{2}\\text{ cm}$).\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-3-6",
+      "num": "3.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following characteristics of electrons determines the current in a conductor?",
+      "options": [
+        {
+          "key": "a",
+          "text": "Drift velocity alone"
+        },
+        {
+          "key": "b",
+          "text": "Thermal velocity alone"
+        },
+        {
+          "key": "c",
+          "text": "Both drift velocity and thermal velocity"
+        },
+        {
+          "key": "d",
+          "text": "Neither drift nor thermal velocity."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Random thermal velocities of free electrons average to zero and produce no net transport of charge. Current is determined solely by the net **drift velocity** ($I = n e A v_d$).\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-3-7",
+      "num": "3.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Kirchhoff ’s junction rule is a reflection of",
+      "options": [
+        {
+          "key": "a",
+          "text": "conservation of current density vector"
+        },
+        {
+          "key": "b",
+          "text": "conservation of charge"
+        },
+        {
+          "key": "c",
+          "text": "the fact that the momentum with which a charged particle approaches a junction is unchanged (as a vector) as the charged particle leaves the junction"
+        },
+        {
+          "key": "d",
+          "text": "the fact that there is no accumulation of charges at a junction"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b), (d)",
+      "solution": "Kirchhoff's junction rule ($\\sum I_{\\text{in}} = \\sum I_{\\text{out}}$) expresses **conservation of electric charge** and the steady-state condition that **no charge accumulates at a junction**.\n\n**Correct Answer:** (b), (d)"
+    },
+    {
+      "id": "ex-3-8",
+      "num": "3.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Consider a simple circuit shown in Fig. 3.2, where $R'$ is a variable resistance in parallel with $R$ across a battery of emf $V$ and internal resistance $r$ ($r \\ll R \\ll R_0$, and $R'$ varies from $R_0$ to $\\infty$). Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "Potential drop across $AB$ is nearly constant as $R'$ is varied"
+        },
+        {
+          "key": "b",
+          "text": "Current through $R'$ is nearly a constant as $R'$ is varied"
+        },
+        {
+          "key": "c",
+          "text": "Current $I$ depends sensitively on $R'$"
+        },
+        {
+          "key": "d",
+          "text": "$I \\ge \\dfrac{V}{r + R}$ always"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Since $R' \\ge R_0 \\gg R$, the parallel combination $R_{\\text{eq}} = \\dfrac{R R'}{R + R'} \\approx R$ (slightly less than $R$). Also $r \\ll R$, so:\n- The potential drop across $AB$ is $V_{AB} = V\\dfrac{R_{\\text{eq}}}{R_{\\text{eq}} + r} \\approx V$, nearly constant — **(a)** is true.\n- Since $R_{\\text{eq}} \\le R$, the total current $I = \\dfrac{V}{r + R_{\\text{eq}}} \\ge \\dfrac{V}{r + R}$ always — **(d)** is true.\n\n**Correct Answer:** (a), (d)"
+    },
+    {
+      "id": "ex-3-9",
+      "num": "3.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Temperature dependence of resistivity ρ(T) of semiconductors, insulators and metals is significantly based on the following factors:",
+      "options": [
+        {
+          "key": "a",
+          "text": "number of charge carriers can change with temperature T"
+        },
+        {
+          "key": "b",
+          "text": "time interval between two successive collisions can depend on T"
+        },
+        {
+          "key": "c",
+          "text": "length of material can be a function of T"
+        },
+        {
+          "key": "d",
+          "text": "mass of carriers is a function of T"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "answerText": "(a), (b)",
+      "solution": "Resistivity is $\\rho = \\dfrac{m}{n e^2 \\tau}$. As temperature $T$ changes, both the carrier concentration $n$ (especially in semiconductors/insulators) and the relaxation time $\\tau$ (collision interval, dominant in metals) vary significantly with $T$.\n\n**Correct Answer:** (a), (b)"
+    },
+    {
+      "id": "ex-3-10",
+      "num": "3.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The measurement of an unknown resistance R is to be carried out using Wheatstones bridge (see Fig. 3.25 of NCERT Book). Two students perform an experiment in two ways. The first students takes R2 = 10Ω and R1 = 5Ω. The other student takes R2 = 1000Ω and R1 = 500Ω. In the standard arm, both take R 3 = 5Ω. R2 Both find R = R 3 = 10Ω within errors. R1",
+      "options": [
+        {
+          "key": "a",
+          "text": "The errors of measurement of the two students are the same"
+        },
+        {
+          "key": "b",
+          "text": "Errors of measurement do depend on the accuracy with which R2 and R 1 can be measured"
+        },
+        {
+          "key": "c",
+          "text": "If the student uses large values of R2 and R 1, the currents through the arms will be feeble. This will make determination of null point accurately more difficult"
+        },
+        {
+          "key": "d",
+          "text": "Wheatstone bridge is a very accurate instrument and has no errors of measurement."
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "In a Wheatstone bridge, $R = R_3 (R_2 / R_1)$:\n- The measurement error depends on the accuracy with which $R_1, R_2, R_3$ are known — **(b)** is true.\n- Using very large resistances ($1000\\ \\Omega, 500\\ \\Omega$) reduces the branch currents, making galvanometer deflections feeble and accurate null-point detection harder — **(c)** is true.\n\n**Correct Answer:** (b), (c)"
+    },
+    {
+      "id": "ex-3-11",
+      "num": "3.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In a meter bridge, the point $D$ is a neutral point (Fig. 3.3). Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "The meter bridge can have no other neutral point for this set of resistances"
+        },
+        {
+          "key": "b",
+          "text": "When the jockey contacts a point on the meter wire left of $D$, current flows to $B$ from the wire"
+        },
+        {
+          "key": "c",
+          "text": "When the jockey contacts a point on the meter wire to the right of $D$, current flows from $B$ to the wire through the galvanometer"
+        },
+        {
+          "key": "d",
+          "text": "When $R$ is increased, the neutral point shifts to the left"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "At the null point $D$, $V_D = V_B$ and $l_1/(100-l_1) = R/S$ is uniquely determined, so there is no other neutral point — **(a)** is true.\n\nPotential falls monotonically from $A$ to $C$. To the right of $D$, the wire potential is lower than $V_D = V_B$, so current flows from $B$ to the wire through the galvanometer — **(c)** is true. (If $R$ increases, $l_1$ increases and $D$ shifts right, so (d) is false.)\n\n**Correct Answer:** (a), (c)",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDMuMyBNZXRlciBicmlkZ2Ugd2l0aCBuZXV0cmFsIHBvaW50IEQiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMDYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjQ1IiB5MT0iMTQ4IiB4Mj0iMzM1IiB5Mj0iMTQ4IiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMy4yIi8+PGNpcmNsZSBjeD0iNDUiIGN5PSIxNDgiIHI9IjQiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSIzNSIgeT0iMTY0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5BPC90ZXh0PjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE0OCIgcj0iNCIgZmlsbD0iIzFlMjkzYiIvPjx0ZXh0IHg9IjMzMiIgeT0iMTY0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5DPC90ZXh0Pjxwb2x5bGluZSBwb2ludHM9IjQ1LDE0OCA0NSw1OCAzMzUsNTggMzM1LDE0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxyZWN0IHg9IjkyIiB5PSI1NCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjgiIGZpbGw9IiNmZmZmZmYiLz48cG9seWxpbmUgcG9pbnRzPSI5Mi4wLDU4LjAgOTYuMCw1Mi4wIDEwNC4wLDY0LjAgMTEyLjAsNTIuMCAxMjAuMCw2NC4wIDEyOC4wLDUyLjAgMTM2LjAsNjQuMCAxNDQuMCw1Mi4wIDE0OC4wLDU4LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMTIwLjAiIHk9IjQ3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5SPC90ZXh0PjxyZWN0IHg9IjIzMiIgeT0iNTQiIHdpZHRoPSI1NiIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlsaW5lIHBvaW50cz0iMjMyLjAsNTguMCAyMzYuMCw1Mi4wIDI0NC4wLDY0LjAgMjUyLjAsNTIuMCAyNjAuMCw2NC4wIDI2OC4wLDUyLjAgMjc2LjAsNjQuMCAyODQuMCw1Mi4wIDI4OC4wLDU4LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMjYwLjAiIHk9IjQ3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5TPC90ZXh0PjxjaXJjbGUgY3g9IjE5MCIgY3k9IjU4IiByPSI0IiBmaWxsPSIjMWUyOTNiIi8+PHRleHQgeD0iMTkwIiB5PSI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+QjwvdGV4dD48bGluZSB4MT0iMTkwIiB5MT0iNTgiIHgyPSIxOTAiIHkyPSIxNDQiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjEwMiIgcj0iMTQiIGZpbGw9IiNkY2ZjZTciIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIxOTAiIHk9IjEwNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE1ODAzZCI+RzwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE2NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+RCAobnVsbCBwb2ludCk8L3RleHQ+PHRleHQgeD0iMTE4IiB5PSIxNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzFlMjkzYiI+bOKCgTwvdGV4dD48dGV4dCB4PSIyNjIiIHk9IjE0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMWUyOTNiIj4xMDAg4oiSIGzigoE8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIxOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gMy4zOiBNZXRlciBicmlkZ2UgYmFsYW5jZWQgYXQgRCDih5IgUi9TID0gbOKCgS8oMTAwIOKIkiBs4oKBKTwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-3-12",
+      "num": "3.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Is the momentum conserved when charge crosses a junction in an electric circuit? Why or why not?",
+      "options": [],
+      "answer": "No; surface charges accumulated at the junction exert an electric impulse that changes the direction of electron momentum.",
+      "answerText": "No; accumulated surface charges at the junction exert an electric force that changes electron momentum.",
+      "solution": "**No**, momentum is not conserved for a charge crossing a junction. At a junction where the wire bends or splits, surface charges accumulate and create an additional local electric field. This field exerts an electric force on the approaching electrons, changing the direction of their momentum vector (even though drift speed may remain steady)."
+    },
+    {
+      "id": "ex-3-13",
+      "num": "3.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The relaxation time τ is nearly independent of applied E field whereas it changes significantly with temperature T. First fact is (in part) responsible for Ohm’s law whereas the second fact leads to variation of ρ with temperature. Elaborate why?",
+      "options": [],
+      "answer": "Drift speed (~1 mm/s) is negligible compared to thermal speed (~10^5 m/s), so E hardly affects tau (giving Ohm's law), whereas T changes thermal speed and lattice vibrations significantly, altering tau and rho.",
+      "answerText": "E produces tiny drift speed (~1 mm/s << thermal speed ~10^5 m/s), so tau is E-independent (Ohm's law); T alters thermal speed and lattice vibrations, changing tau and rho.",
+      "solution": "Relaxation time $\\tau$ depends on electron speeds and lattice ion vibrations:\n- An applied electric field produces a drift speed $v_d \\sim 1\\text{ mm/s}$, which is negligible compared to the random thermal speed $v_{\\text{th}} \\sim 10^5\\text{ m/s}$. Hence $\\tau$ is practically independent of $E$, so $\\rho = m/(ne^2\\tau)$ is constant and $j = \\sigma E$ (Ohm's law) holds.\n- Increasing temperature $T$ increases both $v_{\\text{th}}$ and the amplitude of lattice vibrations, increasing collision frequency and reducing $\\tau$ significantly, thereby increasing resistivity $\\rho(T)$ in metals."
+    },
+    {
+      "id": "ex-3-14",
+      "num": "3.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What are the advantages of the null-point method in a Wheatstone bridge? What additional measurements would be required to calculate R unknown by any other method?",
+      "options": [],
+      "answer": "At null point, no current flows through the galvanometer, so its resistance does not affect balance and no calibration/ammeter/voltmeter readings are needed.",
+      "answerText": "Galvanometer resistance does not affect balance at null point; other methods require measuring currents and galvanometer/meter resistances.",
+      "solution": "**Advantage of null-point method:** At balance, zero current flows through the galvanometer, so neither the galvanometer resistance nor the exact battery emf (or internal resistance) affects the measurement of $R_{\\text{unknown}} = R_3 (R_2/R_1)$.\n\n**Additional measurements in non-null methods:** One would have to measure the galvanometer resistance $R_G$ and the branch currents accurately (e.g., via calibrated ammeter/voltmeter) and apply Kirchhoff's equations."
+    },
+    {
+      "id": "ex-3-15",
+      "num": "3.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "What is the advantage of using thick metallic strips to join wires in a potentiometer?",
+      "options": [],
+      "answer": "Thick metallic strips have negligible resistance, so their lengths do not contribute to potential drop and need not be included in the balance length.",
+      "answerText": "Thick metallic strips have negligible resistance and do not contribute to the balance length.",
+      "solution": "Thick metallic strips have large cross-sectional area and hence **negligible resistance** ($R = \\rho l/A \\approx 0$). Consequently, the potential drop across them is virtually zero, and only the lengths of the uniform straight potentiometer wire segments need to be measured."
+    },
+    {
+      "id": "ex-3-16",
+      "num": "3.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "For wiring in the home, one uses Cu wires or Al wires. What considerations are involved in this?",
+      "options": [],
+      "answer": "Two considerations are required: (i) cost of metal, and (ii) good conductivity of metal. Cost factor inhibits silver. Cu and Al are the next best conductors.",
+      "answerText": "Two considerations are required: (i) cost of metal, and (ii) good conductivity of metal. Cost factor inhibits silver. Cu and Al are the next best conductors.",
+      "solution": "Two main considerations govern household wiring:\n- **High electrical conductivity (low resistivity):** Minimises $I^2 R$ heating losses.\n- **Cost and availability:** Silver has the highest conductivity but is prohibitively expensive; **copper and aluminium** offer the best balance of high conductivity and reasonable cost."
+    },
+    {
+      "id": "ex-3-17",
+      "num": "3.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why are alloys used for making standard resistance coils?",
+      "options": [],
+      "answer": "Alloys have low value of temperature co-efficient (less temperature sensitivity) of resistance and high resistivity.",
+      "answerText": "Alloys have low value of temperature co-efficient (less temperature sensitivity) of resistance and high resistivity.",
+      "solution": "Alloys such as manganin and constantan are used for standard resistance coils because they have:\n- Very low temperature coefficient of resistance ($\\alpha$): Their resistance remains virtually constant despite small temperature fluctuations.\n- High resistivity ($\\rho$): Allows compact coils of required resistance using short wire lengths."
+    },
+    {
+      "id": "ex-3-18",
+      "num": "3.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Power $P$ is to be delivered to a device via transmission cables having resistance $R_C$. If $V$ is the voltage across the device and $I$ the current through it, find the power wasted and explain how it can be reduced.",
+      "options": [],
+      "answer": "$P_C = \\dfrac{P^2 R_C}{V^2}$; transmit power at high voltage $V$.",
+      "answerText": "$P_C = \\dfrac{P^2 R_C}{V^2}$; reduce by transmitting at high voltage.",
+      "solution": "Current drawn by the device is $I = \\dfrac{P}{V}$. The Joule heating power wasted in the transmission cables of resistance $R_C$ is\n$$P_C = I^2 R_C = \\dfrac{P^2 R_C}{V^2}.$$\n\nSince $P_C \\propto \\dfrac{1}{V^2}$ for a given power $P$, transmission losses are drastically reduced by **transmitting power at high voltage** (using step-up transformers)."
+    },
+    {
+      "id": "ex-3-19",
+      "num": "3.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "$AB$ is a potentiometer wire (Fig. 3.4) connected in series with a driver battery and variable resistance $R$. If the value of $R$ is increased, in which direction will the balance point $J$ shift?",
+      "options": [],
+      "answer": "Towards end B (balance length increases).",
+      "answerText": "Towards end B (balance length increases).",
+      "solution": "When the series resistance $R$ is increased, the current $I$ in the potentiometer wire decreases, which decreases the potential gradient $k = I \\rho / A$ along $AB$.\n\nSince the emf $E_1 = k l$ being measured is unchanged, the balance length $l = E_1 / k$ increases—so the balance point $J$ shifts towards end $B$."
+    },
+    {
+      "id": "ex-3-20",
+      "num": "3.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "While doing an experiment with a potentiometer (Fig. 3.5), it was found that the deflection is one-sided and (i) the deflection decreased while moving from end $A$ to end $B$; (ii) the deflection increased while moving towards end $B$. (i) Which terminal ($+$ or $-$) of cell $E_1$ is connected at $X$ in case (i), and how is $E_1$ related to $E$? (ii) Which terminal of cell $E_1$ is connected at $X$ in case (ii)?",
+      "options": [],
+      "answer": "(i) Positive terminal of $E_1$ at $X$, and $E_1 > E$; (ii) Negative terminal of $E_1$ at $X$.",
+      "answerText": "(i) Positive terminal at X and E1 > E; (ii) Negative terminal at X.",
+      "solution": "Assume the positive terminal of the driver cell $E$ is connected at end $A$.\n- **(i)** As the jockey moves from $A$ to $B$, $V_{AJ}$ increases from $0$ to $E$. Because the galvanometer deflection decreases monotonically without reaching zero, $V_{AJ}$ opposes $E_1$ (so the positive terminal of $E_1$ is at $X$), yet even at $B$ the drop $E$ is insufficient to balance $E_1$, meaning $E_1 > E$.\n- **(ii)** Since the deflection increases monotonically as $V_{AJ}$ increases towards $B$, the two voltages add instead of opposing—meaning the negative terminal of $E_1$ is connected at $X$."
+    },
+    {
+      "id": "ex-3-21",
+      "num": "3.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A cell of emf $E$ and internal resistance $r$ is connected across an external resistance $R$. Plot a graph showing the variation of potential difference $V$ across $R$ versus $R$.",
+      "options": [],
+      "answer": "$V = \\dfrac{E R}{R + r}$; starts at $0$ for $R=0$, equals $E/2$ at $R=r$, and approaches $E$ asymptotically as $R \\to \\infty$.",
+      "answerText": "$V = ER/(R+r)$; rises from 0 to asymptote E as R increases.",
+      "solution": "Current in the circuit is $I = \\dfrac{E}{R + r}$, so the potential difference across $R$ is\n$$V = I R = \\dfrac{E R}{R + r} = \\dfrac{E}{1 + r/R}.$$\n\n- At $R = 0$: $V = 0$.\n- At $R = r$: $V = E/2$.\n- As $R \\to \\infty$: $V \\to E$ asymptotically (shown in the plot).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHcmFwaCBvZiB0ZXJtaW5hbCB2b2x0YWdlIFYgdmVyc3VzIGV4dGVybmFsIHJlc2lzdGFuY2UgUiI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIxOCIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48bGluZSB4MT0iNTUiIHkxPSIxNzIiIHgyPSIzNDAiIHkyPSIxNzIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjxsaW5lIHgxPSI1NSIgeTE9IjE3MiIgeDI9IjU1IiB5Mj0iMjgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyLXNsYXRlKSIvPjx0ZXh0IHg9IjM0NiIgeT0iMTc2IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5SPC90ZXh0Pjx0ZXh0IHg9IjQ0IiB5PSIzNCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+VjwvdGV4dD48bGluZSB4MT0iNTUiIHkxPSI1NiIgeDI9IjMzNSIgeTI9IjU2IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS4zIiBzdHJva2UtZGFzaGFycmF5PSI1LDMiLz48dGV4dCB4PSI0NCIgeT0iNjAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+RTwvdGV4dD48cGF0aCBkPSJNNTUsMTcyIFE5NSw4OCAxNjUsNzAgUTI0NSw1OSAzMzAsNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48Y2lyY2xlIGN4PSIxMzUiIGN5PSIxMTQiIHI9IjQiIGZpbGw9IiMwZjc2NmUiLz48bGluZSB4MT0iMTM1IiB5MT0iMTE0IiB4Mj0iMTM1IiB5Mj0iMTcyIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz48bGluZSB4MT0iNTUiIHkxPSIxMTQiIHgyPSIxMzUiIHkyPSIxMTQiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPjx0ZXh0IHg9IjEzNSIgeT0iMTg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5SID0gcjwvdGV4dD48dGV4dCB4PSI0NCIgeT0iMTE4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPkUvMjwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiI+ViA9IEVSIC8gKFIgKyByKTogcmlzZXMgZnJvbSAwIGFuZCBhcHByb2FjaGVzIEUgYXMgUiDihpIg4oiePC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-3-22",
+      "num": "3.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "First a set of n equal resistors of R each are connected in series to a battery of emf E and internal resistance R. A current I is observed to flow. Then the n resistors are connected in parallel to the same battery. It is observed that the current is increased 10 times. What is ‘n’?",
+      "options": [],
+      "answer": "$n = 10$",
+      "answerText": "$n = 10$",
+      "solution": "In series, external resistance is $nR$, so $I_s = \\dfrac{E}{R + nR} = \\dfrac{E}{(1 + n)R}$.\n\nIn parallel, external resistance is $R/n$, so $I_p = \\dfrac{E}{R + R/n} = \\dfrac{n E}{(n + 1)R}$.\n\nGiven $I_p = 10 I_s$:\n$$\\dfrac{I_p}{I_s} = n = 10.$$\n\n**Answer:** $n = 10$."
+    },
+    {
+      "id": "ex-3-23",
+      "num": "3.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let there be n resistors R1 ............R n with R max = max (R1......... Rn) and Rmin = min {R1 ..... Rn}. Show that when they are connected in parallel, the resultant resistance RP< R min and when they are connected in series, the resultant resistance RS > R max. Interpret the result physically.",
+      "options": [],
+      "answer": "$R_P < R_{\\min}$ and $R_S > R_{\\max}$ (for $n \\ge 2$ positive resistors).",
+      "answerText": "$R_P < R_{\\min}$ and $R_S > R_{\\max}$.",
+      "solution": "**Parallel combination:**\n$$\\dfrac{1}{R_P} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2} + \\cdots + \\dfrac{1}{R_n} > \\dfrac{1}{R_{\\min}} \\implies R_P < R_{\\min}.$$\nPhysical interpretation: Adding parallel branches opens extra conducting paths for current alongside $R_{\\min}$, reducing the overall opposition below that of the smallest resistor.\n\n**Series combination:**\n$$R_S = R_1 + R_2 + \\cdots + R_n > R_{\\max} \\quad (\\text{for } n \\ge 2).$$\nPhysical interpretation: Current must pass sequentially through every resistor in addition to $R_{\\max}$, so the total opposition exceeds that of the largest resistor."
+    },
+    {
+      "id": "ex-3-24",
+      "num": "3.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The circuit in Fig. 3.6 shows two cells connected in opposition to each other. Cell $E_1$ is of emf $6\\text{ V}$ and internal resistance $2\\ \\Omega$; cell $E_2$ is of emf $4\\text{ V}$ and internal resistance $8\\ \\Omega$. Find the potential difference between the points $A$ and $B$.",
+      "options": [],
+      "answer": "$5.6\\text{ V}$ (point $B$ at higher potential than $A$)",
+      "answerText": "$5.6\\text{ V}$",
+      "solution": "Since $E_1 > E_2$, current flows anticlockwise (discharging $E_1$ and charging $E_2$):\n$$I = \\dfrac{E_1 - E_2}{r_1 + r_2} = \\dfrac{6 - 4}{2 + 8} = 0.2\\text{ A}.$$\n\nPotential difference across $A$ and $B$:\n$$V_B - V_A = E_1 - I r_1 = 6 - (0.2)(2) = 5.6\\text{ V}$$\n(Check via $E_2$: $V_B - V_A = E_2 + I r_2 = 4 + (0.2)(8) = 5.6\\text{ V}$.)\n\n**Answer:** $5.6\\text{ V}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDMuNiBUd28gb3Bwb3NpbmcgY2VsbHMgNiBWICgyIG9obSkgYW5kIDQgViAoOCBvaG0pIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjEwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxsaW5lIHgxPSI2NSIgeTE9IjYyIiB4Mj0iMzE1IiB5Mj0iNjIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNjUiIHkxPSIxNDIiIHgyPSIzMTUiIHkyPSIxNDIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNjUiIHkxPSI2MiIgeDI9IjY1IiB5Mj0iMTQyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjMxNSIgeTE9IjYyIiB4Mj0iMzE1IiB5Mj0iMTQyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGNpcmNsZSBjeD0iNjUiIGN5PSIxMDIiIHI9IjQiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSI1MCIgeT0iMTA2IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5BPC90ZXh0PjxjaXJjbGUgY3g9IjMxNSIgY3k9IjEwMiIgcj0iNCIgZmlsbD0iIzFlMjkzYiIvPjx0ZXh0IHg9IjMyOCIgeT0iMTA2IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5CPC90ZXh0PjxyZWN0IHg9IjEzNSIgeT0iNTIiIHdpZHRoPSIxNCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZmZmZmZiIvPjxsaW5lIHgxPSIxMzgiIHkxPSI1NiIgeDI9IjEzOCIgeTI9IjY4IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PGxpbmUgeDE9IjE0NyIgeTE9IjQ5IiB4Mj0iMTQ3IiB5Mj0iNzUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48dGV4dCB4PSIxNDIiIHk9IjQyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5F4oKBID0gNiBWPC90ZXh0PjxyZWN0IHg9IjIwMCIgeT0iNTgiIHdpZHRoPSI1MiIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlsaW5lIHBvaW50cz0iMjAwLjAsNjIuMCAyMDMuNyw1Ni4wIDIxMS4xLDY4LjAgMjE4LjYsNTYuMCAyMjYuMCw2OC4wIDIzMy40LDU2LjAgMjQwLjksNjguMCAyNDguMyw1Ni4wIDI1Mi4wLDYyLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMjI2LjAiIHk9IjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj4yIM6pPC90ZXh0PjxyZWN0IHg9IjEzNSIgeT0iMTMyIiB3aWR0aD0iMTQiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTM4IiB5MT0iMTM2IiB4Mj0iMTM4IiB5Mj0iMTQ4IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PGxpbmUgeDE9IjE0NyIgeTE9IjEyOSIgeDI9IjE0NyIgeTI9IjE1NSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNiIvPjx0ZXh0IHg9IjE0MiIgeT0iMTcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5F4oKCID0gNCBWPC90ZXh0PjxyZWN0IHg9IjIwMCIgeT0iMTM4IiB3aWR0aD0iNTIiIGhlaWdodD0iOCIgZmlsbD0iI2ZmZmZmZiIvPjxwb2x5bGluZSBwb2ludHM9IjIwMC4wLDE0Mi4wIDIwMy43LDEzNi4wIDIxMS4xLDE0OC4wIDIxOC42LDEzNi4wIDIyNi4wLDE0OC4wIDIzMy40LDEzNi4wIDI0MC45LDE0OC4wIDI0OC4zLDEzNi4wIDI1Mi4wLDE0Mi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjIyNi4wIiB5PSIxNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjggzqk8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gMy42OiBJID0gKDbiiJI0KS8oMis4KSA9IDAuMiBBIOKHkiBWX0Ig4oiSIFZfQSA9IDUuNiBWPC90ZXh0PjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "ex-3-25",
+      "num": "3.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two cells of the same emf $E$ but internal resistances $r_1$ and $r_2$ ($r_1 > r_2$) are connected in series to an external resistor $R$ (Fig. 3.7). What should be the value of $R$ so that the potential difference across the terminals of the first cell becomes zero?",
+      "options": [],
+      "answer": "$R = r_1 - r_2$",
+      "answerText": "$R = r_1 - r_2$",
+      "solution": "Total emf is $2E$ and total resistance is $R + r_1 + r_2$, so current $I = \\dfrac{2E}{R + r_1 + r_2}$.\n\nSetting the terminal voltage of the first cell to zero:\n$$V_1 = E - I r_1 = 0 \\implies E = \\dfrac{2E r_1}{R + r_1 + r_2} \\implies R + r_1 + r_2 = 2 r_1 \\implies R = r_1 - r_2.$$\n\n**Answer:** $R = r_1 - r_2$."
+    },
+    {
+      "id": "ex-3-26",
+      "num": "3.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two conductors are made of the same material and have the same length. Conductor A is a solid wire of diameter 1mm. Conductor B is a hollow tube of outer diameter 2mm and inner diameter 1mm. Find the ratio of resistance RA to RB.",
+      "options": [],
+      "answer": "$3 : 1$",
+      "answerText": "$3 : 1$",
+      "solution": "Both conductors have the same resistivity $\\rho$ and length $l$, so $R \\propto 1/A$:\n- Cross-sectional area of solid wire $A$ (radius $r_A = 0.5\\text{ mm}$): $A_A = \\pi (0.5)^2 = 0.25\\pi\\text{ mm}^2$.\n- Cross-sectional area of hollow tube $B$ (outer radius $1.0\\text{ mm}$, inner radius $0.5\\text{ mm}$): $A_B = \\pi (1.0^2 - 0.5^2) = 0.75\\pi\\text{ mm}^2$.\n\nTherefore,\n$$\\dfrac{R_A}{R_B} = \\dfrac{A_B}{A_A} = \\dfrac{0.75\\pi}{0.25\\pi} = \\dfrac{3}{1}.$$\n\n**Answer:** $3 : 1$."
+    },
+    {
+      "id": "ex-3-27",
+      "num": "3.27",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose there is a circuit consisting of only resistances and batteries and we have to double (or increase it to n-times) all voltages and all resistances. Show that currents are unaltered. Do this for circuit of Example 3.7 in the NCERT Text Book for Class XII. R",
+      "options": [],
+      "answer": "Scaling all emfs and resistances by n multiplies both numerator and denominator of every Kirchhoff loop equation by n, leaving all branch currents unaltered.",
+      "answerText": "All branch currents remain unaltered because Kirchhoff's loop equations are homogeneous of degree 1 in V and R.",
+      "solution": "In any linear resistive network, Kirchhoff's junction equations ($\\sum I = 0$) are independent of $V$ and $R$, while every loop equation has the form $\\sum I_k R_k = \\sum E_j$.\n\nIf every emf is replaced by $n E_j$ and every resistance by $n R_k$, each loop equation becomes\n$$\\sum I_k (n R_k) = \\sum (n E_j) \\iff n\\sum I_k R_k = n\\sum E_j,$$\nwhich divides through by $n$ to yield the exact same equations for the branch currents $I_k$.\n\nThus **all branch currents remain strictly unaltered** (including in NCERT Example 3.7, where doubling the $10\\text{ V}$ emf to $20\\text{ V}$ and every resistor keeps all currents identical)."
+    },
+    {
+      "id": "ex-3-28",
+      "num": "3.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two cells of voltage $10\\text{ V}$ and $2\\text{ V}$ and internal resistances $10\\ \\Omega$ and $5\\ \\Omega$ respectively are connected in parallel with the positive end of the $10\\text{ V}$ battery connected to the negative pole of the $2\\text{ V}$ battery (Fig. 3.8). Find the effective voltage and effective resistance of the combination.",
+      "options": [],
+      "answer": "$E_{\\text{eff}} = 2\\text{ V}$ (polarity of $10\\text{ V}$ cell), $r_{\\text{eff}} = \\dfrac{10}{3}\\ \\Omega \\approx 3.33\\ \\Omega$",
+      "answerText": "$E_{\\text{eff}} = 2\\text{ V}$, $r_{\\text{eff}} = 10/3\\ \\Omega$",
+      "solution": "For two cells connected in anti-parallel ($E_1 = +10\\text{ V}, r_1 = 10\\ \\Omega$ and $E_2 = -2\\text{ V}, r_2 = 5\\ \\Omega$):\n\nEffective internal resistance:\n$$r_{\\text{eff}} = \\dfrac{r_1 r_2}{r_1 + r_2} = \\dfrac{10 \\times 5}{10 + 5} = \\dfrac{50}{15} = \\dfrac{10}{3}\\ \\Omega \\approx 3.33\\ \\Omega.$$\n\nEffective emf:\n$$E_{\\text{eff}} = \\dfrac{E_1/r_1 + E_2/r_2}{1/r_1 + 1/r_2} = \\dfrac{10/10 - 2/5}{1/10 + 1/5} = \\dfrac{1 - 0.4}{0.3} = 2\\text{ V}$$\n(with the same polarity as the $10\\text{ V}$ battery).\n\n**Answer:** $E_{\\text{eff}} = 2\\text{ V}$, $r_{\\text{eff}} = \\dfrac{10}{3}\\ \\Omega$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDMuOCBBbnRpLXBhcmFsbGVsIGNlbGxzIDEwIFYgKDEwIG9obSkgYW5kIDIgViAoNSBvaG0pIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjEyIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxsaW5lIHgxPSI2NSIgeTE9IjU4IiB4Mj0iMzE1IiB5Mj0iNTgiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNjUiIHkxPSIxNDYiIHgyPSIzMTUiIHkyPSIxNDYiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iNjUiIHkxPSI1OCIgeDI9IjY1IiB5Mj0iMTQ2IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjMxNSIgeTE9IjU4IiB4Mj0iMzE1IiB5Mj0iMTQ2IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGxpbmUgeDE9IjI1IiB5MT0iMTAyIiB4Mj0iNjUiIHkyPSIxMDIiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48bGluZSB4MT0iMzE1IiB5MT0iMTAyIiB4Mj0iMzU1IiB5Mj0iMTAyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHJlY3QgeD0iMTMwIiB5PSI0OCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjIwIiBmaWxsPSIjZmZmZmZmIi8+PGxpbmUgeDE9IjEzMyIgeTE9IjQ1IiB4Mj0iMTMzIiB5Mj0iNzEiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48bGluZSB4MT0iMTQyIiB5MT0iNTIiIHgyPSIxNDIiIHkyPSI2NCIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjMuNiIvPjx0ZXh0IHg9IjEzNyIgeT0iMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPjEwIFYgKCsgbGVmdCk8L3RleHQ+PHJlY3QgeD0iMjAwIiB5PSI1NCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjgiIGZpbGw9IiNmZmZmZmYiLz48cG9seWxpbmUgcG9pbnRzPSIyMDAuMCw1OC4wIDIwMy43LDUyLjAgMjExLjEsNjQuMCAyMTguNiw1Mi4wIDIyNi4wLDY0LjAgMjMzLjQsNTIuMCAyNDAuOSw2NC4wIDI0OC4zLDUyLjAgMjUyLjAsNTguMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIyMjYuMCIgeT0iNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjEwIM6pPC90ZXh0PjxyZWN0IHg9IjEzMCIgeT0iMTM2IiB3aWR0aD0iMTQiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTMzIiB5MT0iMTQwIiB4Mj0iMTMzIiB5Mj0iMTUyIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMy42Ii8+PGxpbmUgeDE9IjE0MiIgeTE9IjEzMyIgeDI9IjE0MiIgeTI9IjE1OSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNiIvPjx0ZXh0IHg9IjEzNyIgeT0iMTc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij4yIFYgKCsgcmlnaHQpPC90ZXh0PjxyZWN0IHg9IjIwMCIgeT0iMTQyIiB3aWR0aD0iNTIiIGhlaWdodD0iOCIgZmlsbD0iI2ZmZmZmZiIvPjxwb2x5bGluZSBwb2ludHM9IjIwMC4wLDE0Ni4wIDIwMy43LDE0MC4wIDIxMS4xLDE1Mi4wIDIxOC42LDE0MC4wIDIyNi4wLDE1Mi4wIDIzMy40LDE0MC4wIDI0MC45LDE1Mi4wIDI0OC4zLDE0MC4wIDI1Mi4wLDE0Ni4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjIyNi4wIiB5PSIxNjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjUgzqk8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyMDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gMy44OiBFX2VmZiA9IDIgViwgcl9lZmYgPSAxMC8zIM6pICjiiYggMy4zMyDOqSk8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-3-29",
+      "num": "3.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A room has an AC run for $5\\text{ hours}$ a day at a voltage of $220\\text{ V}$. The wiring of the room consists of Cu of $1\\text{ mm}$ radius and a length of $10\\text{ m}$. Power consumption per day is $10\\text{ commercial units}$ ($10\\text{ kWh}$). What fraction of it goes in Joule heating in the wires? What would happen if the wiring is made of aluminium of the same dimensions? [$\\rho_{\\text{Cu}} = 1.7 \\times 10^{-8}\\ \\Omega\\text{ m}$, $\\rho_{\\text{Al}} = 2.7 \\times 10^{-8}\\ \\Omega\\text{ m}$]",
+      "options": [],
+      "answer": "Cu: $0.22\\%$ ($\\approx 4.5\\text{ W}$ out of $2000\\text{ W}$); Al: $0.36\\%$ ($\\approx 7.1\\text{ W}$).",
+      "answerText": "Cu: 0.22%; Al: 0.36%.",
+      "solution": "Average power consumed: $P = \\dfrac{10\\text{ kWh}}{5\\text{ h}} = 2\\text{ kW} = 2000\\text{ W}$.\n\nCurrent drawn: $I = \\dfrac{P}{V} = \\dfrac{2000}{220} = 9.09\\text{ A}$.\n\nResistance of copper wire ($l = 10\\text{ m}$, $r = 10^{-3}\\text{ m}$):\n$$R_{\\text{Cu}} = \\rho_{\\text{Cu}}\\dfrac{l}{\\pi r^2} = \\dfrac{1.7 \\times 10^{-8} \\times 10}{\\pi (10^{-3})^2} = 0.0541\\ \\Omega.$$\nJoule heating loss in Cu wire: $P_{\\text{loss,Cu}} = I^2 R_{\\text{Cu}} = (9.09)^2(0.0541) = 4.47\\text{ W}$.\nFraction lost: $\\dfrac{4.47}{2000} = 2.24 \\times 10^{-3} \\approx 0.22\\%$.\n\nFor aluminium of the same dimensions:\n$$\\text{Fraction lost} = 0.224\\% \\times \\dfrac{\\rho_{\\text{Al}}}{\\rho_{\\text{Cu}}} = 0.224\\% \\times \\dfrac{2.7}{1.7} \\approx 0.36\\% \\quad (P_{\\text{loss,Al}} \\approx 7.1\\text{ W}).$$"
+    },
+    {
+      "id": "ex-3-30",
+      "num": "3.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In an experiment with a potentiometer, $V_B = 10\\text{ V}$. $R$ is adjusted to be $50\\ \\Omega$ (Fig. 3.9). A student wanting to measure voltage $E_1$ of a battery (approx. $8\\text{ V}$) finds no null point possible. He then diminishes $R$ to $10\\ \\Omega$ and is able to locate the null point on the last ($4\\text{th}$) segment of the potentiometer wire. Find the resistance of the potentiometer wire and potential drop per unit length across the wire in the second case.",
+      "options": [],
+      "answer": "$40\\ \\Omega < R' < 200\\ \\Omega$ (specifically $160\\ \\Omega < R' < 200\\ \\Omega$ if null point is on the 4th segment of 4 segments).",
+      "answerText": "$40\\ \\Omega < R' < 200\\ \\Omega$ (for 4th segment: $160\\ \\Omega < R' < 200\\ \\Omega$).",
+      "solution": "Let $R'$ be the total resistance of the potentiometer wire. Potential drop across the wire is $V_w = V_B \\dfrac{R'}{R + R'}$.\n\n- With $R = 50\\ \\Omega$, no null point is possible for $E_1 = 8\\text{ V}$, so $V_w < 8\\text{ V}$:\n$$\\dfrac{10 R'}{50 + R'} < 8 \\implies 10 R' < 400 + 8 R' \\implies R' < 200\\ \\Omega.$$\n- With $R = 10\\ \\Omega$, a null point is obtained, so $V_w > 8\\text{ V}$:\n$$\\dfrac{10 R'}{10 + R'} > 8 \\implies 10 R' > 80 + 8 R' \\implies R' > 40\\ \\Omega.$$\n\nHence the wire resistance lies in the range $40\\ \\Omega < R' < 200\\ \\Omega$ (and potential gradient in the second case is $k = \\dfrac{10 R'}{(10 + R')L}$, exceeding $8/L$)."
+    },
+    {
+      "id": "ex-3-31",
+      "num": "3.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "(a) Consider a simple circuit with $V = 6\\text{ V}$ and $R = 6\\ \\Omega$ (Fig. 3.10). How much kinetic energy is absorbed by electrons from the initial state of no current (ignore thermal motion) to the state of drift velocity? (b) Electrons give up energy at the rate of $I^2 R$ per second to thermal energy. What time scale would one associate with the energy in (a)? Given: $n = 10^{29}\\text{ m}^{-3}$, length of circuit $l = 10\\text{ cm}$, cross-section $A = 1\\text{ mm}^2$.",
+      "options": [],
+      "answer": "(a) $1.78 \\times 10^{-17}\\text{ J}$, (b) $t \\approx 3 \\times 10^{-18}\\text{ s}$",
+      "answerText": "(a) $1.78 \\times 10^{-17}\\text{ J}$, (b) $3 \\times 10^{-18}\\text{ s}$",
+      "solution": "(a) Steady current: $I = \\dfrac{V}{R} = \\dfrac{6}{6} = 1\\text{ A}$.\n\nDrift velocity:\n$$v_d = \\dfrac{I}{n e A} = \\dfrac{1}{10^{29} \\times 1.6 \\times 10^{-19} \\times 10^{-6}} = 6.25 \\times 10^{-5}\\text{ m/s}.$$\n\nTotal number of free electrons in the circuit: $N = n A l = 10^{29} \\times 10^{-6} \\times 0.1 = 10^{22}$.\n\nTotal drift kinetic energy absorbed:\n$$K = N \\left(\\dfrac{1}{2} m_e v_d^2\\right) = 10^{22} \\times \\dfrac{1}{2}(9.11 \\times 10^{-31})(6.25 \\times 10^{-5})^2 = 1.78 \\times 10^{-17}\\text{ J}.$$\n\n(b) Rate of thermal dissipation: $P = I^2 R = 1^2 \\times 6 = 6\\text{ J/s}$.\nAssociated time scale:\n$$t = \\dfrac{K}{P} = \\dfrac{1.78 \\times 10^{-17}}{6} \\approx 3.0 \\times 10^{-18}\\text{ s}.$$"
+    }
+  ]
+}

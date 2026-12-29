@@ -1,0 +1,57 @@
+{
+  "bookId": "science-10",
+  "chapterId": "ch9-light-reflection-and-refraction",
+  "chapterTitle": "Light – Reflection and Refraction",
+  "section": "examples",
+  "count": 4,
+  "questions": [
+    {
+      "id": "eg-9-1",
+      "num": "9.1",
+      "tag": "Example 9.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A convex mirror used for rear-view on an automobile has a radius of curvature of 3.00 m. If a bus is located at 5.00 m from this mirror, find the position, nature and size of the image.",
+      "options": [],
+      "answer": "Image at $+1.15\\text{ m}$ behind the mirror; virtual, erect, and diminished ($m = +0.23$).",
+      "answerText": "Image at $+1.15\\text{ m}$ behind the mirror; virtual, erect, and diminished ($m = +0.23$).",
+      "solution": "Here $R = +3.00\\text{ m} \\implies f = \\dfrac{R}{2} = +1.50\\text{ m}$, $u = -5.00\\text{ m}$.\nUsing the mirror formula $\\dfrac{1}{v} + \\dfrac{1}{u} = \\dfrac{1}{f}$:\n$$\\frac{1}{v} = \\frac{1}{1.50} - \\frac{1}{-5.00} = \\frac{1}{1.50} + \\frac{1}{5.00} = \\frac{6.50}{7.50} \\implies v = +1.15\\text{ m}$$\n\nMagnification:\n$$m = -\\frac{v}{u} = -\\frac{1.15}{-5.00} = +0.23$$\nImage is virtual, erect, and smaller by a factor of $0.23$, located $1.15\\text{ m}$ behind the mirror."
+    },
+    {
+      "id": "eg-9-2",
+      "num": "9.2",
+      "tag": "Example 9.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An object, 4.0 cm in size, is placed at 25.0 cm in front of a concave mirror of focal length 15.0 cm. At what distance from the mirror should a screen be placed in order to obtain a sharp image? Find the nature and the size of the image.",
+      "options": [],
+      "answer": "Screen at $37.5\\text{ cm}$ in front of the mirror; real, inverted, enlarged image of height $6.0\\text{ cm}$.",
+      "answerText": "Screen at $37.5\\text{ cm}$ in front of the mirror; real, inverted, enlarged image of height $6.0\\text{ cm}$.",
+      "solution": "Here $h = +4.0\\text{ cm}$, $u = -25.0\\text{ cm}$, $f = -15.0\\text{ cm}$.\n$$\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{-15.0} - \\frac{1}{-25.0} = \\frac{-5 + 3}{75} = -\\frac{2}{75} \\implies v = -37.5\\text{ cm}$$\n\nImage height:\n$$h' = -\\frac{v}{u} h = -\\frac{-37.5}{-25.0}(4.0) = -6.0\\text{ cm}$$\nPlace the screen $37.5\\text{ cm}$ in front of the mirror; the image is real, inverted, and $6.0\\text{ cm}$ tall."
+    },
+    {
+      "id": "eg-9-3",
+      "num": "9.3",
+      "tag": "Example 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A concave lens has focal length of 15 cm. At what distance should the object from the lens be placed so that it forms an image at 10 cm from the lens? Also, find the magnification produced by the lens.",
+      "options": [],
+      "answer": "Object distance $u = -30\\text{ cm}$; magnification $m = +\\dfrac{1}{3}$ (virtual, erect, one-third size).",
+      "answerText": "Object distance $u = -30\\text{ cm}$; magnification $m = +\\dfrac{1}{3}$ (virtual, erect, one-third size).",
+      "solution": "Here $f = -15\\text{ cm}$, $v = -10\\text{ cm}$.\nUsing the lens formula $\\dfrac{1}{v} - \\dfrac{1}{u} = \\dfrac{1}{f}$:\n$$\\frac{1}{u} = \\frac{1}{v} - \\frac{1}{f} = \\frac{1}{-10} - \\frac{1}{-15} = \\frac{-3 + 2}{30} = -\\frac{1}{30} \\implies u = -30\\text{ cm}$$\n\nMagnification:\n$$m = \\frac{v}{u} = \\frac{-10}{-30} = +\\frac{1}{3} \\approx +0.33$$"
+    },
+    {
+      "id": "eg-9-4",
+      "num": "9.4",
+      "tag": "Example 9.4",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A 2.0 cm tall object is placed perpendicular to the principal axis of a convex lens of focal length 10 cm. The distance of the object from the lens is 15 cm. Find the nature, position and size of the image. Also find its magnification.",
+      "options": [],
+      "answer": "Image at $+30\\text{ cm}$ on the other side of the lens; real, inverted, magnified ($m = -2$, height $4.0\\text{ cm}$).",
+      "answerText": "Image at $+30\\text{ cm}$ on the other side of the lens; real, inverted, magnified ($m = -2$, height $4.0\\text{ cm}$).",
+      "solution": "Here $h = +2.0\\text{ cm}$, $f = +10\\text{ cm}$, $u = -15\\text{ cm}$.\n$$\\frac{1}{v} = \\frac{1}{f} + \\frac{1}{u} = \\frac{1}{10} + \\frac{1}{-15} = \\frac{3 - 2}{30} = \\frac{1}{30} \\implies v = +30\\text{ cm}$$\n\nMagnification and height:\n$$m = \\frac{v}{u} = \\frac{30}{-15} = -2, \\qquad h' = m h = (-2)(2.0) = -4.0\\text{ cm}$$"
+    }
+  ]
+}

@@ -1,0 +1,1083 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch9-differential-equations",
+  "chapterTitle": "Differential Equations",
+  "section": "exercise",
+  "count": 75,
+  "questions": [
+    {
+      "id": "tb-9-1-1",
+      "num": "9.1.1",
+      "tag": "Exercise 9.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Determine order and degree (if defined) of: (1) $\\dfrac{d^4 y}{dx^4} + \\sin(y''') = 0$, (2) $y' + 5y = 0$, (3) $\\left(\\dfrac{ds}{dt}\\right)^4 + 3s\\dfrac{d^2 s}{dt^2} = 0$.",
+      "options": [],
+      "answer": "(1) Order 4, Degree not defined; (2) Order 1, Degree 1; (3) Order 2, Degree 1",
+      "answerText": "(1) Order 4, Degree not defined; (2) Order 1, Degree 1; (3) Order 2, Degree 1",
+      "solution": "**Answer:** (1) Order $4$, Degree not defined; (2) Order $1$, Degree $1$; (3) Order $2$, Degree $1$\n\n- (1) Highest derivative is $y^{(4)}$, so order $= 4$. Because $\\sin(y''')$ is not a polynomial in derivatives, degree is not defined.\n- (2) Highest derivative is $y'$ with power $1$: order $= 1$, degree $= 1$.\n- (3) Highest derivative is $\\dfrac{d^2 s}{dt^2}$ with power $1$: order $= 2$, degree $= 1$."
+    },
+    {
+      "id": "tb-9-1-4",
+      "num": "9.1.4",
+      "tag": "Exercise 9.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Determine order and degree (if defined) of: (4) $\\left(\\dfrac{d^2 y}{dx^2}\\right)^2 + \\cos\\!\\left(\\dfrac{dy}{dx}\\right) = 0$, (5) $\\dfrac{d^2 y}{dx^2} = \\cos 3x + \\sin 3x$.",
+      "options": [],
+      "answer": "(4) Order 2, Degree not defined; (5) Order 2, Degree 1",
+      "answerText": "(4) Order 2, Degree not defined; (5) Order 2, Degree 1",
+      "solution": "**Answer:** (4) Order $2$, Degree not defined; (5) Order $2$, Degree $1$\n\n- (4) Highest derivative is $\\dfrac{d^2 y}{dx^2}$ (order $2$), and $\\cos(y')$ is not a polynomial in derivatives, so degree is not defined.\n- (5) Highest derivative is $\\dfrac{d^2 y}{dx^2}$ with power $1$: order $= 2$, degree $= 1$."
+    },
+    {
+      "id": "tb-9-1-6",
+      "num": "9.1.6",
+      "tag": "Exercise 9.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Determine order and degree (if defined) of: (6) $(y''')^2 + (y'')^3 + (y')^4 + y^5 = 0$, (7) $y''' + 2y'' + y' = 0$.",
+      "options": [],
+      "answer": "(6) Order 3, Degree 2; (7) Order 3, Degree 1",
+      "answerText": "(6) Order 3, Degree 2; (7) Order 3, Degree 1",
+      "solution": "**Answer:** (6) Order $3$, Degree $2$; (7) Order $3$, Degree $1$\n\n- (6) Highest derivative is $y'''$ raised to power $2$: order $= 3$, degree $= 2$.\n- (7) Highest derivative is $y'''$ raised to power $1$: order $= 3$, degree $= 1$."
+    },
+    {
+      "id": "tb-9-1-8",
+      "num": "9.1.8",
+      "tag": "Exercise 9.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Determine order and degree (if defined) of: (8) $y' + y = e^x$, (9) $y'' + (y')^2 + 2y = 0$, (10) $y'' + 2y' + \\sin y = 0$.",
+      "options": [],
+      "answer": "(8) Order 1, Degree 1; (9) Order 2, Degree 1; (10) Order 2, Degree 1",
+      "answerText": "(8) Order 1, Degree 1; (9) Order 2, Degree 1; (10) Order 2, Degree 1",
+      "solution": "**Answer:** (8) Order $1$, Degree $1$; (9) Order $2$, Degree $1$; (10) Order $2$, Degree $1$\n\n- (8) Highest derivative $y'$ has power $1$.\n- (9) Highest derivative $y''$ has power $1$.\n- (10) Polynomial in derivatives ($\\sin y$ involves $y$, not $y'$); highest derivative $y''$ has power $1$."
+    },
+    {
+      "id": "tb-9-1-11",
+      "num": "9.1.11",
+      "tag": "Exercise 9.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The degree of the differential equation $\\left(\\dfrac{d^2 y}{dx^2}\\right)^3 + \\left(\\dfrac{dy}{dx}\\right)^2 + \\sin\\!\\left(\\dfrac{dy}{dx}\\right) + 1 = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "3"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "1"
+        },
+        {
+          "key": "d",
+          "text": "not defined"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) not defined",
+      "solution": "**Answer:** (D) not defined\n\nBecause of the term $\\sin\\!\\left(\\dfrac{dy}{dx}\\right)$, the equation is not a polynomial in derivatives, so its degree is not defined."
+    },
+    {
+      "id": "tb-9-1-12",
+      "num": "9.1.12",
+      "tag": "Exercise 9.1",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The order of the differential equation $2x^2 \\dfrac{d^2 y}{dx^2} - 3\\dfrac{dy}{dx} + y = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "2"
+        },
+        {
+          "key": "b",
+          "text": "1"
+        },
+        {
+          "key": "c",
+          "text": "0"
+        },
+        {
+          "key": "d",
+          "text": "not defined"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $2$",
+      "solution": "**Answer:** (A) $2$\n\nThe highest-order derivative appearing in the equation is $\\dfrac{d^2 y}{dx^2}$, so the order is $2$."
+    },
+    {
+      "id": "tb-9-2-1",
+      "num": "9.2.1",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Verify that $y = e^x + 1$ is a solution of $y'' - y' = 0$.",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\nDifferentiating: $y' = e^x$ and $y'' = e^x$. Hence $y'' - y' = e^x - e^x = 0$."
+    },
+    {
+      "id": "tb-9-2-2",
+      "num": "9.2.2",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Verify that $y = x^2 + 2x + C$ is a solution of $y' - 2x - 2 = 0$.",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\nDifferentiating: $y' = 2x + 2$, so $y' - 2x - 2 = 0$."
+    },
+    {
+      "id": "tb-9-2-3",
+      "num": "9.2.3",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Verify that $y = \\cos x + C$ is a solution of $y' + \\sin x = 0$.",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\nDifferentiating: $y' = -\\sin x$, so $y' + \\sin x = 0$."
+    },
+    {
+      "id": "tb-9-2-4",
+      "num": "9.2.4",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Verify that $y = \\sqrt{1 + x^2}$ is a solution of $y' = \\dfrac{xy}{1 + x^2}$.",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\n$y' = \\dfrac{2x}{2\\sqrt{1 + x^2}} = \\dfrac{x}{\\sqrt{1 + x^2}} = \\dfrac{x\\sqrt{1 + x^2}}{1 + x^2} = \\dfrac{xy}{1 + x^2}$."
+    },
+    {
+      "id": "tb-9-2-5",
+      "num": "9.2.5",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Verify that $y = Ax$ is a solution of $xy' = y$ ($x \\neq 0$).",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\n$y' = A$, so $xy' = Ax = y$."
+    },
+    {
+      "id": "tb-9-2-6",
+      "num": "9.2.6",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify that $y = x\\sin x$ is a solution of $xy' = y + x\\sqrt{x^2 - y^2}$ ($x \\neq 0$ and $x > y$ or $x < -y$).",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\n$y' = \\sin x + x\\cos x$, so $xy' = x\\sin x + x^2\\cos x = y + x\\sqrt{x^2(1 - \\sin^2 x)} = y + x\\sqrt{x^2 - y^2}$."
+    },
+    {
+      "id": "tb-9-2-7",
+      "num": "9.2.7",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify that $xy = \\log y + C$ is a solution of $y' = \\dfrac{y^2}{1 - xy}$ ($xy \\neq 1$).",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\nDifferentiating implicitly: $x y' + y = \\dfrac{y'}{y} \\Rightarrow y'\\!\\left(\\dfrac{1}{y} - x\\right) = y \\Rightarrow y' = \\dfrac{y^2}{1 - xy}$."
+    },
+    {
+      "id": "tb-9-2-8",
+      "num": "9.2.8",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify that $y - \\cos y = x$ is a solution of $(y\\sin y + \\cos y + x)y' = y$.",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\nDifferentiating: $(1 + \\sin y)y' = 1 \\Rightarrow y' = \\dfrac{1}{1 + \\sin y}$. Substituting $x = y - \\cos y$ in LHS gives $(y\\sin y + y)\\cdot\\dfrac{1}{1 + \\sin y} = y$."
+    },
+    {
+      "id": "tb-9-2-9",
+      "num": "9.2.9",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify that $x + y = \\tan^{-1} y$ is a solution of $y^2 y' + y^2 + 1 = 0$.",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\nDifferentiating: $1 + y' = \\dfrac{y'}{1 + y^2} \\Rightarrow (1 + y^2)(1 + y') = y' \\Rightarrow y^2 y' + y^2 + 1 = 0$."
+    },
+    {
+      "id": "tb-9-2-10",
+      "num": "9.2.10",
+      "tag": "Exercise 9.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify that $y = \\sqrt{a^2 - x^2}$, $x \\in (-a, a)$ is a solution of $x + y\\dfrac{dy}{dx} = 0$ ($y \\neq 0$).",
+      "options": [],
+      "answer": "Verified",
+      "answerText": "Verified",
+      "solution": "**Answer:** Verified\n\n$y^2 = a^2 - x^2$. Differentiating: $2y\\dfrac{dy}{dx} = -2x \\Rightarrow x + y\\dfrac{dy}{dx} = 0$."
+    },
+    {
+      "id": "tb-9-2-11",
+      "num": "9.2.11",
+      "tag": "Exercise 9.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The number of arbitrary constants in the general solution of a differential equation of fourth order are:",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "3"
+        },
+        {
+          "key": "d",
+          "text": "4"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $4$",
+      "solution": "**Answer:** (D) $4$\n\nThe general solution of an $n$-th order differential equation contains exactly $n$ arbitrary constants; here $n = 4$."
+    },
+    {
+      "id": "tb-9-2-12",
+      "num": "9.2.12",
+      "tag": "Exercise 9.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The number of arbitrary constants in the particular solution of a differential equation of third order are:",
+      "options": [
+        {
+          "key": "a",
+          "text": "3"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "1"
+        },
+        {
+          "key": "d",
+          "text": "0"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $0$",
+      "solution": "**Answer:** (D) $0$\n\nA particular solution is obtained by assigning specific values to all arbitrary constants, so it contains $0$ arbitrary constants."
+    },
+    {
+      "id": "tb-9-3-1",
+      "num": "9.3.1",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the general solution of: (1) $\\dfrac{dy}{dx} = \\dfrac{1 - \\cos x}{1 + \\cos x}$, (2) $\\dfrac{dy}{dx} = \\sqrt{4 - y^2}$ ($-2 < y < 2$).",
+      "options": [],
+      "answer": "(1) $y = 2\\tan\\dfrac{x}{2} - x + C$; (2) $y = 2\\sin(x + C)$",
+      "answerText": "(1) $y = 2\\tan\\dfrac{x}{2} - x + C$; (2) $y = 2\\sin(x + C)$",
+      "solution": "**Answer:** (1) $y = 2\\tan\\dfrac{x}{2} - x + C$; (2) $y = 2\\sin(x + C)$\n\n- (1) $\\dfrac{dy}{dx} = \\tan^2\\dfrac{x}{2} = \\sec^2\\dfrac{x}{2} - 1 \\Rightarrow y = 2\\tan\\dfrac{x}{2} - x + C$.\n- (2) $\\displaystyle\\int \\dfrac{dy}{\\sqrt{4 - y^2}} = \\int dx \\Rightarrow \\sin^{-1}\\!\\left(\\dfrac{y}{2}\\right) = x + C \\Rightarrow y = 2\\sin(x + C)$."
+    },
+    {
+      "id": "tb-9-3-3",
+      "num": "9.3.3",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the general solution of: (3) $\\dfrac{dy}{dx} + y = 1$ ($y \\neq 1$), (4) $\\sec^2 x\\tan y\\,dx + \\sec^2 y\\tan x\\,dy = 0$.",
+      "options": [],
+      "answer": "(3) $y = 1 + Ae^{-x}$; (4) $\\tan x\\tan y = C$",
+      "answerText": "(3) $y = 1 + Ae^{-x}$; (4) $\\tan x\\tan y = C$",
+      "solution": "**Answer:** (3) $y = 1 + Ae^{-x}$; (4) $\\tan x\\tan y = C$\n\n- (3) $\\dfrac{dy}{1 - y} = dx \\Rightarrow -\\log|1 - y| = x + C_1 \\Rightarrow y = 1 + Ae^{-x}$.\n- (4) $\\dfrac{\\sec^2 x}{\\tan x}\\,dx + \\dfrac{\\sec^2 y}{\\tan y}\\,dy = 0 \\Rightarrow \\log|\\tan x| + \\log|\\tan y| = \\log|C| \\Rightarrow \\tan x\\tan y = C$."
+    },
+    {
+      "id": "tb-9-3-5",
+      "num": "9.3.5",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the general solution of: (5) $(e^x + e^{-x})\\,dy - (e^x - e^{-x})\\,dx = 0$, (6) $\\dfrac{dy}{dx} = (1 + x^2)(1 + y^2)$.",
+      "options": [],
+      "answer": "(5) $y = \\log(e^x + e^{-x}) + C$; (6) $\\tan^{-1} y = x + \\dfrac{x^3}{3} + C$",
+      "answerText": "(5) $y = \\log(e^x + e^{-x}) + C$; (6) $\\tan^{-1} y = x + \\dfrac{x^3}{3} + C$",
+      "solution": "**Answer:** (5) $y = \\log(e^x + e^{-x}) + C$; (6) $\\tan^{-1} y = x + \\dfrac{x^3}{3} + C$\n\n- (5) $dy = \\dfrac{e^x - e^{-x}}{e^x + e^{-x}}\\,dx \\Rightarrow y = \\log(e^x + e^{-x}) + C$.\n- (6) $\\dfrac{dy}{1 + y^2} = (1 + x^2)\\,dx \\Rightarrow \\tan^{-1} y = x + \\dfrac{x^3}{3} + C$."
+    },
+    {
+      "id": "tb-9-3-7",
+      "num": "9.3.7",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of: (7) $y\\log y\\,dx - x\\,dy = 0$, (8) $x^5 \\dfrac{dy}{dx} = -y^5$.",
+      "options": [],
+      "answer": "(7) $y = e^{Cx}$; (8) $x^{-4} + y^{-4} = C$",
+      "answerText": "(7) $y = e^{Cx}$; (8) $x^{-4} + y^{-4} = C$",
+      "solution": "**Answer:** (7) $y = e^{Cx}$; (8) $x^{-4} + y^{-4} = C$\n\n- (7) $\\dfrac{dy}{y\\log y} = \\dfrac{dx}{x} \\Rightarrow \\log|\\log y| = \\log|x| + \\log|C| \\Rightarrow \\log y = Cx \\Rightarrow y = e^{Cx}$.\n- (8) $y^{-5}\\,dy = -x^{-5}\\,dx \\Rightarrow -\\dfrac{y^{-4}}{4} = \\dfrac{x^{-4}}{4} + C_1 \\Rightarrow x^{-4} + y^{-4} = C$."
+    },
+    {
+      "id": "tb-9-3-9",
+      "num": "9.3.9",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of: (9) $\\dfrac{dy}{dx} = \\sin^{-1} x$, (10) $e^x \\tan y\\,dx + (1 - e^x)\\sec^2 y\\,dy = 0$.",
+      "options": [],
+      "answer": "(9) $y = x\\sin^{-1} x + \\sqrt{1 - x^2} + C$; (10) $\\tan y = C(1 - e^x)$",
+      "answerText": "(9) $y = x\\sin^{-1} x + \\sqrt{1 - x^2} + C$; (10) $\\tan y = C(1 - e^x)$",
+      "solution": "**Answer:** (9) $y = x\\sin^{-1} x + \\sqrt{1 - x^2} + C$; (10) $\\tan y = C(1 - e^x)$\n\n- (9) Integrating $\\sin^{-1} x$ by parts gives $y = x\\sin^{-1} x + \\sqrt{1 - x^2} + C$.\n- (10) $\\dfrac{\\sec^2 y}{\\tan y}\\,dy = -\\dfrac{e^x}{1 - e^x}\\,dx \\Rightarrow \\log|\\tan y| = \\log|1 - e^x| + \\log|C| \\Rightarrow \\tan y = C(1 - e^x)$."
+    },
+    {
+      "id": "tb-9-3-11",
+      "num": "9.3.11",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find a particular solution of $(x^3 + x^2 + x + 1)\\dfrac{dy}{dx} = 2x^2 + x$; $y = 1$ when $x = 0$.",
+      "options": [],
+      "answer": "$y = \\dfrac{1}{4}\\log|(x + 1)^2(x^2 + 1)^3| - \\dfrac{1}{2}\\tan^{-1} x + 1$",
+      "answerText": "$y = \\dfrac{1}{4}\\log|(x + 1)^2(x^2 + 1)^3| - \\dfrac{1}{2}\\tan^{-1} x + 1$",
+      "solution": "**Answer:** $y = \\dfrac{1}{4}\\log|(x + 1)^2(x^2 + 1)^3| - \\dfrac{1}{2}\\tan^{-1} x + 1$\n\nFactor $x^3 + x^2 + x + 1 = (x + 1)(x^2 + 1)$. Partial fractions give $\\dfrac{dy}{dx} = \\dfrac{1/2}{x + 1} + \\dfrac{\\frac{3}{2}x - \\frac{1}{2}}{x^2 + 1}$. Integrating: $y = \\dfrac{1}{2}\\log|x + 1| + \\dfrac{3}{4}\\log(x^2 + 1) - \\dfrac{1}{2}\\tan^{-1} x + C$. Putting $x = 0, y = 1$ gives $C = 1$."
+    },
+    {
+      "id": "tb-9-3-12",
+      "num": "9.3.12",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find a particular solution of $x(x^2 - 1)\\dfrac{dy}{dx} = 1$; $y = 0$ when $x = 2$.",
+      "options": [],
+      "answer": "$y = \\dfrac{1}{2}\\log\\left|\\dfrac{x^2 - 1}{x^2}\\right| - \\dfrac{1}{2}\\log\\dfrac{3}{4}$",
+      "answerText": "$y = \\dfrac{1}{2}\\log\\left|\\dfrac{x^2 - 1}{x^2}\\right| - \\dfrac{1}{2}\\log\\dfrac{3}{4}$",
+      "solution": "**Answer:** $y = \\dfrac{1}{2}\\log\\left|\\dfrac{x^2 - 1}{x^2}\\right| - \\dfrac{1}{2}\\log\\dfrac{3}{4}$\n\nPartial fractions: $\\dfrac{1}{x(x^2 - 1)} = \\dfrac{x}{x^2 - 1} - \\dfrac{1}{x}$. Integrating: $y = \\dfrac{1}{2}\\log|x^2 - 1| - \\log|x| + C = \\dfrac{1}{2}\\log\\left|\\dfrac{x^2 - 1}{x^2}\\right| + C$. At $x = 2, y = 0$: $C = -\\dfrac{1}{2}\\log\\dfrac{3}{4}$."
+    },
+    {
+      "id": "tb-9-3-13",
+      "num": "9.3.13",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find a particular solution of $\\cos\\!\\left(\\dfrac{dy}{dx}\\right) = a$ ($a \\in \\mathbb{R}$); $y = 1$ when $x = 0$.",
+      "options": [],
+      "answer": "$\\cos\\!\\left(\\dfrac{y - 1}{x}\\right) = a$",
+      "answerText": "$\\cos\\!\\left(\\dfrac{y - 1}{x}\\right) = a$",
+      "solution": "**Answer:** $\\cos\\!\\left(\\dfrac{y - 1}{x}\\right) = a$\n\n$\\dfrac{dy}{dx} = \\cos^{-1} a \\Rightarrow y = x\\cos^{-1} a + C$. Putting $x = 0, y = 1$ gives $C = 1$, so $y - 1 = x\\cos^{-1} a$, i.e., $\\cos\\!\\left(\\dfrac{y - 1}{x}\\right) = a$."
+    },
+    {
+      "id": "tb-9-3-14",
+      "num": "9.3.14",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find a particular solution of $\\dfrac{dy}{dx} = y\\tan x$; $y = 1$ when $x = 0$.",
+      "options": [],
+      "answer": "$y = \\sec x$",
+      "answerText": "$y = \\sec x$",
+      "solution": "**Answer:** $y = \\sec x$\n\n$\\dfrac{dy}{y} = \\tan x\\,dx \\Rightarrow \\log|y| = \\log|\\sec x| + \\log|C| \\Rightarrow y = C\\sec x$. At $x = 0, y = 1$: $C = 1$, so $y = \\sec x$."
+    },
+    {
+      "id": "tb-9-3-15",
+      "num": "9.3.15",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a curve passing through $(0, 0)$ and whose differential equation is $y' = e^x\\sin x$.",
+      "options": [],
+      "answer": "$2y - 1 = e^x(\\sin x - \\cos x)$",
+      "answerText": "$2y - 1 = e^x(\\sin x - \\cos x)$",
+      "solution": "**Answer:** $2y - 1 = e^x(\\sin x - \\cos x)$\n\nIntegrating by parts twice: $y = \\dfrac{e^x}{2}(\\sin x - \\cos x) + C$. Since it passes through $(0, 0)$, $0 = -\\dfrac{1}{2} + C \\Rightarrow C = \\dfrac{1}{2}$, giving $2y - 1 = e^x(\\sin x - \\cos x)$."
+    },
+    {
+      "id": "tb-9-3-16",
+      "num": "9.3.16",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For the differential equation $xy\\dfrac{dy}{dx} = (x + 2)(y + 2)$, find the solution curve passing through $(1, -1)$.",
+      "options": [],
+      "answer": "$y - x + 2 = \\log[x^2(y + 2)^2]$",
+      "answerText": "$y - x + 2 = \\log[x^2(y + 2)^2]$",
+      "solution": "**Answer:** $y - x + 2 = \\log[x^2(y + 2)^2]$\n\nSeparating variables: $\\left(1 - \\dfrac{2}{y + 2}\\right)dy = \\left(1 + \\dfrac{2}{x}\\right)dx \\Rightarrow y - 2\\log|y + 2| = x + 2\\log|x| + C$. At $(1, -1)$: $-1 - 0 = 1 + 0 + C \\Rightarrow C = -2$. Thus $y - x + 2 = \\log[x^2(y + 2)^2]$."
+    },
+    {
+      "id": "tb-9-3-17",
+      "num": "9.3.17",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a curve passing through $(0, -2)$ given that at any point $(x, y)$ on the curve, the product of the slope of its tangent and $y$-coordinate of the point is equal to the $x$-coordinate of the point.",
+      "options": [],
+      "answer": "$y^2 - x^2 = 4$",
+      "answerText": "$y^2 - x^2 = 4$",
+      "solution": "**Answer:** $y^2 - x^2 = 4$\n\nGiven $y\\dfrac{dy}{dx} = x \\Rightarrow y\\,dy = x\\,dx \\Rightarrow \\dfrac{y^2}{2} = \\dfrac{x^2}{2} + C$. Passing through $(0, -2)$ gives $C = 2$, so $y^2 - x^2 = 4$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjIwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxsaW5lIHgxPSIyNCIgeTE9IjExMCIgeDI9IjI4NiIgeTI9IjExMCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjE1NSIgeTE9IjIwMCIgeDI9IjE1NSIgeTI9IjIwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIyOTAiIHk9IjExNCIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij54PC90ZXh0Pjx0ZXh0IHg9IjE1MSIgeT0iMTQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIxNDUiIHk9IjEyMyIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48cG9seWxpbmUgcG9pbnRzPSI1MS4wLDEwLjggNTIuNiwxMS45IDU0LjIsMTMuMCA1NS44LDE0LjEgNTcuNCwxNS4yIDU5LjAsMTYuMyA2MC42LDE3LjMgNjIuMiwxOC40IDYzLjgsMTkuNSA2NS40LDIwLjUgNjcuMCwyMS42IDY4LjYsMjIuNiA3MC4yLDIzLjcgNzEuOCwyNC43IDczLjQsMjUuNyA3NS4wLDI2LjggNzYuNiwyNy44IDc4LjIsMjguOCA3OS44LDI5LjggODEuNCwzMC44IDgzLjAsMzEuNyA4NC42LDMyLjcgODYuMiwzMy43IDg3LjgsMzQuNiA4OS40LDM1LjUgOTEuMCwzNi41IDkyLjYsMzcuNCA5NC4yLDM4LjMgOTUuOCwzOS4yIDk3LjQsNDAuMCA5OS4wLDQwLjkgMTAwLjYsNDEuOCAxMDIuMiw0Mi42IDEwMy44LDQzLjQgMTA1LjQsNDQuMiAxMDcuMCw0NS4wIDEwOC42LDQ1LjggMTEwLjIsNDYuNSAxMTEuOCw0Ny4zIDExMy40LDQ4LjAgMTE1LjAsNDguNyAxMTYuNiw0OS40IDExOC4yLDUwLjAgMTE5LjgsNTAuNyAxMjEuNCw1MS4zIDEyMy4wLDUxLjkgMTI0LjYsNTIuNCAxMjYuMiw1My4wIDEyNy44LDUzLjUgMTI5LjQsNTQuMCAxMzEuMCw1NC41IDEzMi42LDU0LjkgMTM0LjIsNTUuMyAxMzUuOCw1NS43IDEzNy40LDU2LjEgMTM5LjAsNTYuNCAxNDAuNiw1Ni43IDE0Mi4yLDU3LjAgMTQzLjgsNTcuMiAxNDUuNCw1Ny40IDE0Ny4wLDU3LjYgMTQ4LjYsNTcuNyAxNTAuMiw1Ny45IDE1MS44LDU3LjkgMTUzLjQsNTguMCAxNTUuMCw1OC4wIDE1Ni42LDU4LjAgMTU4LjIsNTcuOSAxNTkuOCw1Ny45IDE2MS40LDU3LjcgMTYzLjAsNTcuNiAxNjQuNiw1Ny40IDE2Ni4yLDU3LjIgMTY3LjgsNTcuMCAxNjkuNCw1Ni43IDE3MS4wLDU2LjQgMTcyLjYsNTYuMSAxNzQuMiw1NS43IDE3NS44LDU1LjMgMTc3LjQsNTQuOSAxNzkuMCw1NC41IDE4MC42LDU0LjAgMTgyLjIsNTMuNSAxODMuOCw1My4wIDE4NS40LDUyLjQgMTg3LjAsNTEuOSAxODguNiw1MS4zIDE5MC4yLDUwLjcgMTkxLjgsNTAuMCAxOTMuNCw0OS40IDE5NS4wLDQ4LjcgMTk2LjYsNDguMCAxOTguMiw0Ny4zIDE5OS44LDQ2LjUgMjAxLjQsNDUuOCAyMDMuMCw0NS4wIDIwNC42LDQ0LjIgMjA2LjIsNDMuNCAyMDcuOCw0Mi42IDIwOS40LDQxLjggMjExLjAsNDAuOSAyMTIuNiw0MC4wIDIxNC4yLDM5LjIgMjE1LjgsMzguMyAyMTcuNCwzNy40IDIxOS4wLDM2LjUgMjIwLjYsMzUuNSAyMjIuMiwzNC42IDIyMy44LDMzLjcgMjI1LjQsMzIuNyAyMjcuMCwzMS43IDIyOC42LDMwLjggMjMwLjIsMjkuOCAyMzEuOCwyOC44IDIzMy40LDI3LjggMjM1LjAsMjYuOCAyMzYuNiwyNS43IDIzOC4yLDI0LjcgMjM5LjgsMjMuNyAyNDEuNCwyMi42IDI0My4wLDIxLjYgMjQ0LjYsMjAuNSAyNDYuMiwxOS41IDI0Ny44LDE4LjQgMjQ5LjQsMTcuMyAyNTEuMCwxNi4zIDI1Mi42LDE1LjIgMjU0LjIsMTQuMSAyNTUuOCwxMy4wIDI1Ny40LDExLjkgMjU5LjAsMTAuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PHBvbHlsaW5lIHBvaW50cz0iNTEuMCwyMDkuMiA1Mi42LDIwOC4xIDU0LjIsMjA3LjAgNTUuOCwyMDUuOSA1Ny40LDIwNC44IDU5LjAsMjAzLjcgNjAuNiwyMDIuNyA2Mi4yLDIwMS42IDYzLjgsMjAwLjUgNjUuNCwxOTkuNSA2Ny4wLDE5OC40IDY4LjYsMTk3LjQgNzAuMiwxOTYuMyA3MS44LDE5NS4zIDczLjQsMTk0LjMgNzUuMCwxOTMuMiA3Ni42LDE5Mi4yIDc4LjIsMTkxLjIgNzkuOCwxOTAuMiA4MS40LDE4OS4yIDgzLjAsMTg4LjMgODQuNiwxODcuMyA4Ni4yLDE4Ni4zIDg3LjgsMTg1LjQgODkuNCwxODQuNSA5MS4wLDE4My41IDkyLjYsMTgyLjYgOTQuMiwxODEuNyA5NS44LDE4MC44IDk3LjQsMTgwLjAgOTkuMCwxNzkuMSAxMDAuNiwxNzguMiAxMDIuMiwxNzcuNCAxMDMuOCwxNzYuNiAxMDUuNCwxNzUuOCAxMDcuMCwxNzUuMCAxMDguNiwxNzQuMiAxMTAuMiwxNzMuNSAxMTEuOCwxNzIuNyAxMTMuNCwxNzIuMCAxMTUuMCwxNzEuMyAxMTYuNiwxNzAuNiAxMTguMiwxNzAuMCAxMTkuOCwxNjkuMyAxMjEuNCwxNjguNyAxMjMuMCwxNjguMSAxMjQuNiwxNjcuNiAxMjYuMiwxNjcuMCAxMjcuOCwxNjYuNSAxMjkuNCwxNjYuMCAxMzEuMCwxNjUuNSAxMzIuNiwxNjUuMSAxMzQuMiwxNjQuNyAxMzUuOCwxNjQuMyAxMzcuNCwxNjMuOSAxMzkuMCwxNjMuNiAxNDAuNiwxNjMuMyAxNDIuMiwxNjMuMCAxNDMuOCwxNjIuOCAxNDUuNCwxNjIuNiAxNDcuMCwxNjIuNCAxNDguNiwxNjIuMyAxNTAuMiwxNjIuMSAxNTEuOCwxNjIuMSAxNTMuNCwxNjIuMCAxNTUuMCwxNjIuMCAxNTYuNiwxNjIuMCAxNTguMiwxNjIuMSAxNTkuOCwxNjIuMSAxNjEuNCwxNjIuMyAxNjMuMCwxNjIuNCAxNjQuNiwxNjIuNiAxNjYuMiwxNjIuOCAxNjcuOCwxNjMuMCAxNjkuNCwxNjMuMyAxNzEuMCwxNjMuNiAxNzIuNiwxNjMuOSAxNzQuMiwxNjQuMyAxNzUuOCwxNjQuNyAxNzcuNCwxNjUuMSAxNzkuMCwxNjUuNSAxODAuNiwxNjYuMCAxODIuMiwxNjYuNSAxODMuOCwxNjcuMCAxODUuNCwxNjcuNiAxODcuMCwxNjguMSAxODguNiwxNjguNyAxOTAuMiwxNjkuMyAxOTEuOCwxNzAuMCAxOTMuNCwxNzAuNiAxOTUuMCwxNzEuMyAxOTYuNiwxNzIuMCAxOTguMiwxNzIuNyAxOTkuOCwxNzMuNSAyMDEuNCwxNzQuMiAyMDMuMCwxNzUuMCAyMDQuNiwxNzUuOCAyMDYuMiwxNzYuNiAyMDcuOCwxNzcuNCAyMDkuNCwxNzguMiAyMTEuMCwxNzkuMSAyMTIuNiwxODAuMCAyMTQuMiwxODAuOCAyMTUuOCwxODEuNyAyMTcuNCwxODIuNiAyMTkuMCwxODMuNSAyMjAuNiwxODQuNSAyMjIuMiwxODUuNCAyMjMuOCwxODYuMyAyMjUuNCwxODcuMyAyMjcuMCwxODguMyAyMjguNiwxODkuMiAyMzAuMiwxOTAuMiAyMzEuOCwxOTEuMiAyMzMuNCwxOTIuMiAyMzUuMCwxOTMuMiAyMzYuNiwxOTQuMyAyMzguMiwxOTUuMyAyMzkuOCwxOTYuMyAyNDEuNCwxOTcuNCAyNDMuMCwxOTguNCAyNDQuNiwxOTkuNSAyNDYuMiwyMDAuNSAyNDcuOCwyMDEuNiAyNDkuNCwyMDIuNyAyNTEuMCwyMDMuNyAyNTIuNiwyMDQuOCAyNTQuMiwyMDUuOSAyNTUuOCwyMDcuMCAyNTcuNCwyMDguMSAyNTkuMCwyMDkuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMyIvPjxjaXJjbGUgY3g9IjE1NSIgY3k9IjE2MiIgcj0iNCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjE2MyIgeT0iMTc2IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4Ij4oMCwgLTIpPC90ZXh0Pjx0ZXh0IHg9IjE1NS4wIiB5PSIxNiIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Tb2x1dGlvbiBjdXJ2ZSB5wrIgLSB4wrIgPSA0IHRocm91Z2ggKDAsIC0yKTwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Hyperbola y² - x² = 4 passing through (0, -2)"
+    },
+    {
+      "id": "tb-9-3-18",
+      "num": "9.3.18",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "At any point $(x, y)$ of a curve, the slope of the tangent is twice the slope of the line segment joining the point of contact to the point $(-4, -3)$. Find the equation of the curve given that it passes through $(-2, 1)$.",
+      "options": [],
+      "answer": "$y + 3 = (x + 4)^2$",
+      "answerText": "$y + 3 = (x + 4)^2$",
+      "solution": "**Answer:** $y + 3 = (x + 4)^2$\n\n$\\dfrac{dy}{dx} = 2\\cdot\\dfrac{y + 3}{x + 4} \\Rightarrow \\dfrac{dy}{y + 3} = \\dfrac{2\\,dx}{x + 4} \\Rightarrow \\log|y + 3| = 2\\log|x + 4| + \\log|C| \\Rightarrow y + 3 = C(x + 4)^2$. At $(-2, 1)$: $4 = 4C \\Rightarrow C = 1$, so $y + 3 = (x + 4)^2$."
+    },
+    {
+      "id": "tb-9-3-19",
+      "num": "9.3.19",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The volume of a spherical balloon being inflated changes at a constant rate. If initially its radius is $3$ units and after $3$ seconds it is $6$ units, find the radius of the balloon after $t$ seconds.",
+      "options": [],
+      "answer": "$(63t + 27)^{1/3}$ units",
+      "answerText": "$(63t + 27)^{1/3}$ units",
+      "solution": "**Answer:** $(63t + 27)^{1/3}$ units\n\n$\\dfrac{d}{dt}\\left(\\dfrac{4}{3}\\pi r^3\\right) = k \\Rightarrow \\dfrac{4}{3}\\pi r^3 = kt + C$. At $t = 0, r = 3$: $C = 36\\pi$. At $t = 3, r = 6$: $288\\pi = 3k + 36\\pi \\Rightarrow k = 84\\pi$. Thus $\\dfrac{4}{3}\\pi r^3 = 84\\pi t + 36\\pi \\Rightarrow r^3 = 63t + 27 \\Rightarrow r = (63t + 27)^{1/3}$."
+    },
+    {
+      "id": "tb-9-3-20",
+      "num": "9.3.20",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a bank, principal increases continuously at the rate of $r\\%$ per year. Find the value of $r$ if Rs $100$ double itself in $10$ years ($\\log_e 2 = 0.6931$).",
+      "options": [],
+      "answer": "$6.931$",
+      "answerText": "$6.931$",
+      "solution": "**Answer:** $r = 6.931$\n\n$\\dfrac{dP}{dt} = \\dfrac{r}{100}P \\Rightarrow P = P_0 e^{rt/100}$. Since $P = 2P_0$ at $t = 10$: $e^{r/10} = 2 \\Rightarrow \\dfrac{r}{10} = \\log_e 2 = 0.6931 \\Rightarrow r = 6.931$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjEwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxsaW5lIHgxPSIzMCIgeTE9IjE3NSIgeDI9IjI5NSIgeTI9IjE3NSIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjUwIiB5MT0iMTkwIiB4Mj0iNTAiIHkyPSIyMCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMjk5IiB5PSIxNzkiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+dCAoeXJzKTwvdGV4dD48dGV4dCB4PSI0NiIgeT0iMTQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UDwvdGV4dD48dGV4dCB4PSI0MCIgeT0iMTg4IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0Pjxwb2x5bGluZSBwb2ludHM9IjUwLjAsMTA3LjAgNjAuMCwxMDQuNiA3MC4wLDEwMi4xIDgwLjAsOTkuNSA5MC4wLDk2LjkgMTAwLjAsOTQuMSAxMTAuMCw5MS4zIDEyMC4wLDg4LjMgMTMwLjAsODUuMyAxNDAuMCw4Mi4xIDE1MC4wLDc4LjggMTYwLjAsNzUuNCAxNzAuMCw3MS45IDE4MC4wLDY4LjMgMTkwLjAsNjQuNSAyMDAuMCw2MC42IDIxMC4wLDU2LjYgMjIwLjAsNTIuNCAyMzAuMCw0OC4xIDI0MC4wLDQzLjYgMjUwLjAsMzkuMCAyNjAuMCwzNC4yIDI3MC4wLDI5LjIgMjgwLjAsMjQuMSAyOTAuMCwxOC44IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMi4zIi8+PGxpbmUgeDE9IjI1MCIgeTE9IjE3NSIgeDI9IjI1MCIgeTI9IjM5LjAiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PGxpbmUgeDE9IjUwIiB5MT0iMzkuMCIgeDI9IjI1MCIgeTI9IjM5LjAiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+PGNpcmNsZSBjeD0iNTAiIGN5PSIxMDcuMCIgcj0iMy41IiBmaWxsPSIjMGQ5NDg4Ii8+PGNpcmNsZSBjeD0iMjUwIiBjeT0iMzkuMCIgcj0iMy41IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNTgiIHk9IjExMS4wIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZDk0ODgiPigwLCAxMDApPC90ZXh0Pjx0ZXh0IHg9IjI1NiIgeT0iNDMuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4Ij4oMTAsIDIwMCk8L3RleHQ+PHRleHQgeD0iMTU1LjAiIHk9IjE2IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNvbnRpbnVvdXMgY29tcG91bmRpbmc6IFAodCkgPSAxMDAgZV4ocnQpLCByIOKJiCA2LjkzJTwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Continuous compounding curve doubling in 10 years"
+    },
+    {
+      "id": "tb-9-3-21",
+      "num": "9.3.21",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a bank, principal increases continuously at the rate of $5\\%$ per year. An amount of Rs $1000$ is deposited with this bank; how much will it worth after $10$ years? ($e^{0.5} = 1.648$)",
+      "options": [],
+      "answer": "Rs $1648$",
+      "answerText": "Rs $1648$",
+      "solution": "**Answer:** Rs $1648$\n\n$P(t) = 1000 e^{0.05t}$. At $t = 10$: $P(10) = 1000 e^{0.5} = 1000 \\times 1.648 = \\text{Rs } 1648$."
+    },
+    {
+      "id": "tb-9-3-22",
+      "num": "9.3.22",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a culture, the bacteria count is $1,00,000$. The number is increased by $10\\%$ in $2$ hours. In how many hours will the count reach $2,00,000$, if the rate of growth of bacteria is proportional to the number present?",
+      "options": [],
+      "answer": "$\\dfrac{2\\log 2}{\\log(11/10)}$ hours",
+      "answerText": "$\\dfrac{2\\log 2}{\\log(11/10)}$ hours",
+      "solution": "**Answer:** $\\dfrac{2\\log 2}{\\log(11/10)}$ hours\n\n$y(t) = y_0 e^{kt}$. At $t = 2$, $y = 1.1 y_0 \\Rightarrow e^{2k} = \\dfrac{11}{10} \\Rightarrow k = \\dfrac{1}{2}\\log\\dfrac{11}{10}$. For $y = 2y_0$: $e^{kt} = 2 \\Rightarrow t = \\dfrac{\\log 2}{k} = \\dfrac{2\\log 2}{\\log(11/10)}$ hours."
+    },
+    {
+      "id": "tb-9-3-23",
+      "num": "9.3.23",
+      "tag": "Exercise 9.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The general solution of the differential equation $\\dfrac{dy}{dx} = e^{x+y}$ is",
+      "options": [],
+      "answer": "(A) $e^x + e^{-y} = C$",
+      "answerText": "(A) $e^x + e^{-y} = C$",
+      "solution": "**Answer:** (A) $e^x + e^{-y} = C$\n\n$e^{-y}\\,dy = e^x\\,dx \\Rightarrow -e^{-y} = e^x + C_1 \\Rightarrow e^x + e^{-y} = C$."
+    },
+    {
+      "id": "tb-9-4-1",
+      "num": "9.4.1",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that the differential equation is homogeneous and solve: (1) $(x^2 + xy)\\,dy = (x^2 + y^2)\\,dx$, (2) $y' = \\dfrac{x + y}{x}$.",
+      "options": [],
+      "answer": "(1) $(x - y)^2 = C x e^{-y/x}$; (2) $y = x\\log|x| + Cx$",
+      "answerText": "(1) $(x - y)^2 = C x e^{-y/x}$; (2) $y = x\\log|x| + Cx$",
+      "solution": "**Answer:** (1) $(x - y)^2 = C x e^{-y/x}$; (2) $y = x\\log|x| + Cx$\n\n- (1) Put $y = vx$: $v + x\\dfrac{dv}{dx} = \\dfrac{1 + v^2}{1 + v} \\Rightarrow \\dfrac{1 + v}{1 - v}\\,dv = \\dfrac{dx}{x}$. Integrating $-1 + \\dfrac{2}{1 - v}$ gives $-v - 2\\log|1 - v| = \\log|x| + C_1 \\Rightarrow (x - y)^2 = C x e^{-y/x}$.\n- (2) Put $y = vx$: $v + x\\dfrac{dv}{dx} = 1 + v \\Rightarrow dv = \\dfrac{dx}{x} \\Rightarrow v = \\log|x| + C \\Rightarrow y = x\\log|x| + Cx$."
+    },
+    {
+      "id": "tb-9-4-3",
+      "num": "9.4.3",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that the differential equation is homogeneous and solve: (3) $(x - y)\\,dy - (x + y)\\,dx = 0$, (4) $(x^2 - y^2)\\,dx + 2xy\\,dy = 0$.",
+      "options": [],
+      "answer": "(3) $\\tan^{-1}\\!\\left(\\dfrac{y}{x}\\right) = \\dfrac{1}{2}\\log(x^2 + y^2) + C$; (4) $x^2 + y^2 = Cx$",
+      "answerText": "(3) $\\tan^{-1}\\!\\left(\\dfrac{y}{x}\\right) = \\dfrac{1}{2}\\log(x^2 + y^2) + C$; (4) $x^2 + y^2 = Cx$",
+      "solution": "**Answer:** (3) $\\tan^{-1}\\!\\left(\\dfrac{y}{x}\\right) = \\dfrac{1}{2}\\log(x^2 + y^2) + C$; (4) $x^2 + y^2 = Cx$\n\n- (3) Put $y = vx$: $\\dfrac{1 - v}{1 + v^2}\\,dv = \\dfrac{dx}{x} \\Rightarrow \\tan^{-1} v - \\dfrac{1}{2}\\log(1 + v^2) = \\log|x| + C \\Rightarrow \\tan^{-1}\\!\\left(\\dfrac{y}{x}\\right) = \\dfrac{1}{2}\\log(x^2 + y^2) + C$.\n- (4) Put $y = vx$: $\\dfrac{2v}{1 + v^2}\\,dv = -\\dfrac{dx}{x} \\Rightarrow \\log(1 + v^2) = -\\log|x| + \\log|C| \\Rightarrow x^2 + y^2 = Cx$."
+    },
+    {
+      "id": "tb-9-4-5",
+      "num": "9.4.5",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that the differential equation is homogeneous and solve: (5) $x^2 \\dfrac{dy}{dx} = x^2 - 2y^2 + xy$, (6) $x\\,dy - y\\,dx = \\sqrt{x^2 + y^2}\\,dx$.",
+      "options": [],
+      "answer": "(5) $\\dfrac{1}{2\\sqrt{2}}\\log\\left|\\dfrac{x + \\sqrt{2}y}{x - \\sqrt{2}y}\\right| = \\log|x| + C$; (6) $y + \\sqrt{x^2 + y^2} = Cx^2$",
+      "answerText": "(5) $\\dfrac{1}{2\\sqrt{2}}\\log\\left|\\dfrac{x + \\sqrt{2}y}{x - \\sqrt{2}y}\\right| = \\log|x| + C$; (6) $y + \\sqrt{x^2 + y^2} = Cx^2$",
+      "solution": "**Answer:** (5) $\\dfrac{1}{2\\sqrt{2}}\\log\\left|\\dfrac{x + \\sqrt{2}y}{x - \\sqrt{2}y}\\right| = \\log|x| + C$; (6) $y + \\sqrt{x^2 + y^2} = Cx^2$\n\n- (5) Put $y = vx$: $x\\dfrac{dv}{dx} = 1 - 2v^2 \\Rightarrow \\dfrac{dv}{1 - 2v^2} = \\dfrac{dx}{x} \\Rightarrow \\dfrac{1}{2\\sqrt{2}}\\log\\left|\\dfrac{1 + \\sqrt{2}v}{1 - \\sqrt{2}v}\\right| = \\log|x| + C$.\n- (6) Put $y = vx$: $x\\dfrac{dv}{dx} = \\sqrt{1 + v^2} \\Rightarrow \\log|v + \\sqrt{1 + v^2}| = \\log|x| + \\log|C| \\Rightarrow y + \\sqrt{x^2 + y^2} = Cx^2$."
+    },
+    {
+      "id": "tb-9-4-7",
+      "num": "9.4.7",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $\\left\\{x\\cos\\!\\left(\\dfrac{y}{x}\\right) + y\\sin\\!\\left(\\dfrac{y}{x}\\right)\\right\\}y\\,dx = \\left\\{y\\sin\\!\\left(\\dfrac{y}{x}\\right) - x\\cos\\!\\left(\\dfrac{y}{x}\\right)\\right\\}x\\,dy$ is homogeneous and solve it.",
+      "options": [],
+      "answer": "$xy\\cos\\!\\left(\\dfrac{y}{x}\\right) = C$",
+      "answerText": "$xy\\cos\\!\\left(\\dfrac{y}{x}\\right) = C$",
+      "solution": "**Answer:** $xy\\cos\\!\\left(\\dfrac{y}{x}\\right) = C$\n\nPut $y = vx$: $x\\dfrac{dv}{dx} = \\dfrac{2v\\cos v}{v\\sin v - \\cos v} \\Rightarrow \\left(\\tan v - \\dfrac{1}{v}\\right)dv = \\dfrac{2\\,dx}{x} \\Rightarrow -\\log|\\cos v| - \\log|v| = 2\\log|x| + C_1 \\Rightarrow xy\\cos\\!\\left(\\dfrac{y}{x}\\right) = C$."
+    },
+    {
+      "id": "tb-9-4-8",
+      "num": "9.4.8",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the homogeneous differential equations: (8) $x\\dfrac{dy}{dx} - y + x\\sin\\!\\left(\\dfrac{y}{x}\\right) = 0$, (9) $y\\,dx + x\\log\\!\\left(\\dfrac{y}{x}\\right)dy - 2x\\,dy = 0$, (10) $\\left(1 + e^{x/y}\\right)dx + e^{x/y}\\left(1 - \\dfrac{x}{y}\\right)dy = 0$.",
+      "options": [],
+      "answer": "(8) $x\\left(1 - \\cos\\dfrac{y}{x}\\right) = C\\sin\\dfrac{y}{x}$; (9) $cy = \\log\\left|\\dfrac{y}{x}\\right| - 1$; (10) $x + y e^{x/y} = C$",
+      "answerText": "(8) $x\\left(1 - \\cos\\dfrac{y}{x}\\right) = C\\sin\\dfrac{y}{x}$; (9) $cy = \\log\\left|\\dfrac{y}{x}\\right| - 1$; (10) $x + y e^{x/y} = C$",
+      "solution": "**Answer:** (8) $x\\left(1 - \\cos\\dfrac{y}{x}\\right) = C\\sin\\dfrac{y}{x}$; (9) $cy = \\log\\left|\\dfrac{y}{x}\\right| - 1$; (10) $x + y e^{x/y} = C$\n\n- (8) Put $y = vx$: $\\csc v\\,dv = -\\dfrac{dx}{x} \\Rightarrow \\log|\\csc v - \\cot v| = -\\log|x| + \\log|C| \\Rightarrow x\\left(1 - \\cos\\dfrac{y}{x}\\right) = C\\sin\\dfrac{y}{x}$.\n- (9) Put $y = vx$: $\\dfrac{\\log v - 2}{v(\\log v - 1)}\\,dv = -\\dfrac{dx}{x}$; integrating gives $cy = \\log\\left|\\dfrac{y}{x}\\right| - 1$.\n- (10) Put $x = vy$: $\\dfrac{1 + e^v}{v + e^v}\\,dv = -\\dfrac{dy}{y} \\Rightarrow \\log|v + e^v| = -\\log|y| + \\log|C| \\Rightarrow x + y e^{x/y} = C$."
+    },
+    {
+      "id": "tb-9-4-11",
+      "num": "9.4.11",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the particular solution of $(x + y)\\,dy + (x - y)\\,dx = 0$; $y = 1$ when $x = 1$.",
+      "options": [],
+      "answer": "$\\log(x^2 + y^2) + 2\\tan^{-1}\\!\\left(\\dfrac{y}{x}\\right) = \\dfrac{\\pi}{2} + \\log 2$",
+      "answerText": "$\\log(x^2 + y^2) + 2\\tan^{-1}\\!\\left(\\dfrac{y}{x}\\right) = \\dfrac{\\pi}{2} + \\log 2$",
+      "solution": "**Answer:** $\\log(x^2 + y^2) + 2\\tan^{-1}\\!\\left(\\dfrac{y}{x}\\right) = \\dfrac{\\pi}{2} + \\log 2$\n\nPut $y = vx$: $\\dfrac{1 + v}{1 + v^2}\\,dv = -\\dfrac{dx}{x} \\Rightarrow \\tan^{-1} v + \\dfrac{1}{2}\\log(1 + v^2) = -\\log|x| + C \\Rightarrow \\log(x^2 + y^2) + 2\\tan^{-1}\\!\\left(\\dfrac{y}{x}\\right) = 2C$. At $(1, 1)$: $2C = \\log 2 + \\dfrac{\\pi}{2}$."
+    },
+    {
+      "id": "tb-9-4-12",
+      "num": "9.4.12",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the particular solution of $x^2\\,dy + (xy + y^2)\\,dx = 0$; $y = 1$ when $x = 1$.",
+      "options": [],
+      "answer": "$y + 2x = 3x^2 y$",
+      "answerText": "$y + 2x = 3x^2 y$",
+      "solution": "**Answer:** $y + 2x = 3x^2 y$\n\nPut $y = vx$: $\\dfrac{dv}{v(v + 2)} = -\\dfrac{dx}{x} \\Rightarrow \\dfrac{1}{2}\\log\\left|\\dfrac{v}{v + 2}\\right| = -\\log|x| + C \\Rightarrow \\dfrac{x^2 y}{y + 2x} = C_1$. At $(1, 1)$, $C_1 = \\dfrac{1}{3}$, so $y + 2x = 3x^2 y$."
+    },
+    {
+      "id": "tb-9-4-13",
+      "num": "9.4.13",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the particular solution of $\\left[x\\sin^2\\!\\left(\\dfrac{y}{x}\\right) - y\\right]dx + x\\,dy = 0$; $y = \\dfrac{\\pi}{4}$ when $x = 1$.",
+      "options": [],
+      "answer": "$\\cot\\!\\left(\\dfrac{y}{x}\\right) = \\log|ex|$",
+      "answerText": "$\\cot\\!\\left(\\dfrac{y}{x}\\right) = \\log|ex|$",
+      "solution": "**Answer:** $\\cot\\!\\left(\\dfrac{y}{x}\\right) = \\log|ex|$\n\nPut $y = vx$: $\\csc^2 v\\,dv = -\\dfrac{dx}{x} \\Rightarrow -\\cot v = -\\log|x| + C \\Rightarrow \\cot\\!\\left(\\dfrac{y}{x}\\right) = \\log|x| + C_1$. At $x = 1, y = \\dfrac{\\pi}{4}$: $C_1 = 1 = \\log e$, so $\\cot\\!\\left(\\dfrac{y}{x}\\right) = \\log|ex|$."
+    },
+    {
+      "id": "tb-9-4-14",
+      "num": "9.4.14",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the particular solution of $\\dfrac{dy}{dx} - \\dfrac{y}{x} + \\csc\\!\\left(\\dfrac{y}{x}\\right) = 0$; $y = 0$ when $x = 1$.",
+      "options": [],
+      "answer": "$\\cos\\!\\left(\\dfrac{y}{x}\\right) = \\log|ex|$",
+      "answerText": "$\\cos\\!\\left(\\dfrac{y}{x}\\right) = \\log|ex|$",
+      "solution": "**Answer:** $\\cos\\!\\left(\\dfrac{y}{x}\\right) = \\log|ex|$\n\nPut $y = vx$: $\\sin v\\,dv = -\\dfrac{dx}{x} \\Rightarrow -\\cos v = -\\log|x| + C$. At $x = 1, y = 0$: $C = -1$, so $\\cos\\!\\left(\\dfrac{y}{x}\\right) = \\log|x| + 1 = \\log|ex|$."
+    },
+    {
+      "id": "tb-9-4-15",
+      "num": "9.4.15",
+      "tag": "Exercise 9.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the particular solution of $2xy + y^2 - 2x^2 \\dfrac{dy}{dx} = 0$; $y = 2$ when $x = 1$.",
+      "options": [],
+      "answer": "$y = \\dfrac{2x}{1 - \\log|x|}$ ($x \\neq 0, x \\neq e$)",
+      "answerText": "$y = \\dfrac{2x}{1 - \\log|x|}$ ($x \\neq 0, x \\neq e$)",
+      "solution": "**Answer:** $y = \\dfrac{2x}{1 - \\log|x|}$ ($x \\neq 0, x \\neq e$)\n\nPut $y = vx$: $\\dfrac{2\\,dv}{v^2} = \\dfrac{dx}{x} \\Rightarrow -\\dfrac{2}{v} = \\log|x| + C$. At $x = 1, y = 2$ ($v = 2$): $C = -1$, giving $\\dfrac{2x}{y} = 1 - \\log|x| \\Rightarrow y = \\dfrac{2x}{1 - \\log|x|}$."
+    },
+    {
+      "id": "tb-9-4-16",
+      "num": "9.4.16",
+      "tag": "Exercise 9.4",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A homogeneous differential equation of the form $\\dfrac{dx}{dy} = h\\!\\left(\\dfrac{x}{y}\\right)$ can be solved by making the substitution",
+      "options": [
+        {
+          "key": "a",
+          "text": "y = vx"
+        },
+        {
+          "key": "b",
+          "text": "v = yx"
+        },
+        {
+          "key": "c",
+          "text": "x = vy"
+        },
+        {
+          "key": "d",
+          "text": "x = v"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $x = vy$",
+      "solution": "**Answer:** (C) $x = vy$\n\nFor $\\dfrac{dx}{dy} = h\\!\\left(\\dfrac{x}{y}\\right)$, setting $x = vy$ separates the variables $v$ and $y$."
+    },
+    {
+      "id": "tb-9-4-17",
+      "num": "9.4.17",
+      "tag": "Exercise 9.4",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is a homogeneous differential equation?",
+      "options": [
+        {
+          "key": "a",
+          "text": "(4x + 6y + 5) dy – (3y + 2x + 4) dx = 0"
+        },
+        {
+          "key": "b",
+          "text": "(xy) dx – (x3 + y3) dy = 0"
+        },
+        {
+          "key": "c",
+          "text": "(x3 + 2y2) dx + 2xy dy = 0"
+        },
+        {
+          "key": "d",
+          "text": "y2 dx + (x2 – xy – y2) dy = 0"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $y^2\\,dx + (x^2 - xy - y^2)\\,dy = 0$",
+      "solution": "**Answer:** (D) $y^2\\,dx + (x^2 - xy - y^2)\\,dy = 0$\n\nEvery term in $y^2$ and $x^2 - xy - y^2$ has degree $2$, so it is homogeneous of degree $2$."
+    },
+    {
+      "id": "tb-9-5-1",
+      "num": "9.5.1",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the general solution of: (1) $\\dfrac{dy}{dx} + 2y = \\sin x$, (2) $\\dfrac{dy}{dx} + 3y = e^{-2x}$, (3) $\\dfrac{dy}{dx} + \\dfrac{y}{x} = x^2$.",
+      "options": [],
+      "answer": "(1) $y = \\dfrac{1}{5}(2\\sin x - \\cos x) + Ce^{-2x}$; (2) $y = e^{-2x} + Ce^{-3x}$; (3) $y = \\dfrac{x^3}{4} + Cx^{-1}$",
+      "answerText": "(1) $y = \\dfrac{1}{5}(2\\sin x - \\cos x) + Ce^{-2x}$; (2) $y = e^{-2x} + Ce^{-3x}$; (3) $y = \\dfrac{x^3}{4} + Cx^{-1}$",
+      "solution": "**Answer:** (1) $y = \\dfrac{1}{5}(2\\sin x - \\cos x) + Ce^{-2x}$; (2) $y = e^{-2x} + Ce^{-3x}$; (3) $y = \\dfrac{x^3}{4} + Cx^{-1}$\n\n- (1) $\\text{IF} = e^{2x}$: $y e^{2x} = \\displaystyle\\int e^{2x}\\sin x\\,dx = \\dfrac{e^{2x}}{5}(2\\sin x - \\cos x) + C$.\n- (2) $\\text{IF} = e^{3x}$: $y e^{3x} = \\displaystyle\\int e^x\\,dx = e^x + C \\Rightarrow y = e^{-2x} + Ce^{-3x}$.\n- (3) $\\text{IF} = x$: $xy = \\displaystyle\\int x^3\\,dx = \\dfrac{x^4}{4} + C \\Rightarrow y = \\dfrac{x^3}{4} + Cx^{-1}$."
+    },
+    {
+      "id": "tb-9-5-4",
+      "num": "9.5.4",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the general solution of: (4) $\\dfrac{dy}{dx} + (\\sec x)y = \\tan x$ ($0 \\le x < \\dfrac{\\pi}{2}$), (5) $\\cos^2 x\\dfrac{dy}{dx} + y = \\tan x$ ($0 \\le x < \\dfrac{\\pi}{2}$).",
+      "options": [],
+      "answer": "(4) $y(\\sec x + \\tan x) = \\sec x + \\tan x - x + C$; (5) $y = \\tan x - 1 + Ce^{-\\tan x}$",
+      "answerText": "(4) $y(\\sec x + \\tan x) = \\sec x + \\tan x - x + C$; (5) $y = \\tan x - 1 + Ce^{-\\tan x}$",
+      "solution": "**Answer:** (4) $y(\\sec x + \\tan x) = \\sec x + \\tan x - x + C$; (5) $y = \\tan x - 1 + Ce^{-\\tan x}$\n\n- (4) $\\text{IF} = \\sec x + \\tan x$: $y(\\sec x + \\tan x) = \\displaystyle\\int (\\sec x\\tan x + \\sec^2 x - 1)\\,dx = \\sec x + \\tan x - x + C$.\n- (5) Divide by $\\cos^2 x$: $\\text{IF} = e^{\\tan x}$, $y e^{\\tan x} = \\displaystyle\\int e^{\\tan x}\\tan x\\sec^2 x\\,dx = e^{\\tan x}(\\tan x - 1) + C$."
+    },
+    {
+      "id": "tb-9-5-6",
+      "num": "9.5.6",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of: (6) $x\\dfrac{dy}{dx} + 2y = x^2\\log x$, (7) $x\\log x\\dfrac{dy}{dx} + y = \\dfrac{2}{x}\\log x$.",
+      "options": [],
+      "answer": "(6) $y = \\dfrac{x^2}{16}(4\\log x - 1) + Cx^{-2}$; (7) $y\\log x = -\\dfrac{2}{x}(1 + \\log x) + C$",
+      "answerText": "(6) $y = \\dfrac{x^2}{16}(4\\log x - 1) + Cx^{-2}$; (7) $y\\log x = -\\dfrac{2}{x}(1 + \\log x) + C$",
+      "solution": "**Answer:** (6) $y = \\dfrac{x^2}{16}(4\\log x - 1) + Cx^{-2}$; (7) $y\\log x = -\\dfrac{2}{x}(1 + \\log x) + C$\n\n- (6) $\\text{IF} = x^2$: $x^2 y = \\displaystyle\\int x^3\\log x\\,dx = \\dfrac{x^4}{4}\\log x - \\dfrac{x^4}{16} + C$.\n- (7) $\\text{IF} = \\log x$: $y\\log x = \\displaystyle\\int \\dfrac{2\\log x}{x^2}\\,dx = -\\dfrac{2}{x}(1 + \\log x) + C$."
+    },
+    {
+      "id": "tb-9-5-8",
+      "num": "9.5.8",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of $(1 + x^2)\\,dy + 2xy\\,dx = \\cot x\\,dx$ ($x \\neq 0$).",
+      "options": [],
+      "answer": "$y = (1 + x^2)^{-1}\\log|\\sin x| + C(1 + x^2)^{-1}$",
+      "answerText": "$y = (1 + x^2)^{-1}\\log|\\sin x| + C(1 + x^2)^{-1}$",
+      "solution": "**Answer:** $y = (1 + x^2)^{-1}\\log|\\sin x| + C(1 + x^2)^{-1}$\n\nRecognizing LHS as $d[(1 + x^2)y]$, integrating both sides gives $(1 + x^2)y = \\log|\\sin x| + C$."
+    },
+    {
+      "id": "tb-9-5-9",
+      "num": "9.5.9",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of: (9) $x\\dfrac{dy}{dx} + y - x + xy\\cot x = 0$ ($x \\neq 0$), (10) $(x + y)\\dfrac{dy}{dx} = 1$, (12) $(x + 3y^2)\\dfrac{dy}{dx} = y$ ($y > 0$).",
+      "options": [],
+      "answer": "(9) $y = \\dfrac{1}{x} - \\cot x + \\dfrac{C}{x\\sin x}$; (10) $x + y + 1 = Ce^y$; (12) $x = 3y^2 + Cy$",
+      "answerText": "(9) $y = \\dfrac{1}{x} - \\cot x + \\dfrac{C}{x\\sin x}$; (10) $x + y + 1 = Ce^y$; (12) $x = 3y^2 + Cy$",
+      "solution": "**Answer:** (9) $y = \\dfrac{1}{x} - \\cot x + \\dfrac{C}{x\\sin x}$; (10) $x + y + 1 = Ce^y$; (12) $x = 3y^2 + Cy$\n\n- (9) $\\text{IF} = x\\sin x$: $xy\\sin x = \\displaystyle\\int x\\sin x\\,dx = -x\\cos x + \\sin x + C$.\n- (10) $\\dfrac{dx}{dy} - x = y$, $\\text{IF} = e^{-y}$: $x e^{-y} = -(y + 1)e^{-y} + C \\Rightarrow x + y + 1 = Ce^y$.\n- (12) $\\dfrac{dx}{dy} - \\dfrac{x}{y} = 3y$, $\\text{IF} = \\dfrac{1}{y}$: $\\dfrac{x}{y} = 3y + C \\Rightarrow x = 3y^2 + Cy$."
+    },
+    {
+      "id": "tb-9-5-11",
+      "num": "9.5.11",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the general solution of $y\\,dx + (x - y^2)\\,dy = 0$.",
+      "options": [],
+      "answer": "$x = \\dfrac{y^2}{3} + \\dfrac{C}{y}$",
+      "answerText": "$x = \\dfrac{y^2}{3} + \\dfrac{C}{y}$",
+      "solution": "**Answer:** $x = \\dfrac{y^2}{3} + \\dfrac{C}{y}$\n\nWrite as $\\dfrac{dx}{dy} + \\dfrac{x}{y} = y$ ($\\text{IF} = y$): $xy = \\displaystyle\\int y^2\\,dy = \\dfrac{y^3}{3} + C \\Rightarrow x = \\dfrac{y^2}{3} + \\dfrac{C}{y}$."
+    },
+    {
+      "id": "tb-9-5-13",
+      "num": "9.5.13",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the particular solution of $\\dfrac{dy}{dx} + 2y\\tan x = \\sin x$; $y = 0$ when $x = \\dfrac{\\pi}{3}$.",
+      "options": [],
+      "answer": "$y = \\cos x - 2\\cos^2 x$",
+      "answerText": "$y = \\cos x - 2\\cos^2 x$",
+      "solution": "**Answer:** $y = \\cos x - 2\\cos^2 x$\n\n$\\text{IF} = \\sec^2 x$: $y\\sec^2 x = \\displaystyle\\int \\sec x\\tan x\\,dx = \\sec x + C \\Rightarrow y = \\cos x + C\\cos^2 x$. At $x = \\dfrac{\\pi}{3}, y = 0$: $\\dfrac{1}{2} + \\dfrac{C}{4} = 0 \\Rightarrow C = -2$."
+    },
+    {
+      "id": "tb-9-5-14",
+      "num": "9.5.14",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the particular solution of $(1 + x^2)\\dfrac{dy}{dx} + 2xy = \\dfrac{1}{1 + x^2}$; $y = 0$ when $x = 1$.",
+      "options": [],
+      "answer": "$y(1 + x^2) = \\tan^{-1} x - \\dfrac{\\pi}{4}$",
+      "answerText": "$y(1 + x^2) = \\tan^{-1} x - \\dfrac{\\pi}{4}$",
+      "solution": "**Answer:** $y(1 + x^2) = \\tan^{-1} x - \\dfrac{\\pi}{4}$\n\n$\\dfrac{d}{dx}[(1 + x^2)y] = \\dfrac{1}{1 + x^2} \\Rightarrow (1 + x^2)y = \\tan^{-1} x + C$. At $x = 1, y = 0$: $C = -\\dfrac{\\pi}{4}$."
+    },
+    {
+      "id": "tb-9-5-15",
+      "num": "9.5.15",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the particular solution of $\\dfrac{dy}{dx} - 3y\\cot x = \\sin 2x$; $y = 2$ when $x = \\dfrac{\\pi}{2}$.",
+      "options": [],
+      "answer": "$y = 4\\sin^3 x - 2\\sin^2 x$",
+      "answerText": "$y = 4\\sin^3 x - 2\\sin^2 x$",
+      "solution": "**Answer:** $y = 4\\sin^3 x - 2\\sin^2 x$\n\n$\\text{IF} = \\csc^3 x$: $y\\csc^3 x = \\displaystyle\\int 2\\cos x\\csc^2 x\\,dx = -2\\csc x + C \\Rightarrow y = -2\\sin^2 x + C\\sin^3 x$. At $x = \\dfrac{\\pi}{2}, y = 2$: $2 = -2 + C \\Rightarrow C = 4$."
+    },
+    {
+      "id": "tb-9-5-16",
+      "num": "9.5.16",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a curve passing through the origin given that the slope of the tangent to the curve at any point $(x, y)$ is equal to the sum of the coordinates of the point.",
+      "options": [],
+      "answer": "$x + y + 1 = e^x$",
+      "answerText": "$x + y + 1 = e^x$",
+      "solution": "**Answer:** $x + y + 1 = e^x$\n\n$\\dfrac{dy}{dx} - y = x$ ($\\text{IF} = e^{-x}$): $y e^{-x} = -(x + 1)e^{-x} + C \\Rightarrow x + y + 1 = Ce^x$. Passing through $(0, 0)$ gives $C = 1$."
+    },
+    {
+      "id": "tb-9-5-17",
+      "num": "9.5.17",
+      "tag": "Exercise 9.5",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a curve passing through $(0, 2)$ given that the sum of the coordinates of any point on the curve exceeds the magnitude of the slope of the tangent to the curve at that point by $5$.",
+      "options": [],
+      "answer": "$y = 4 - x - 2e^x$",
+      "answerText": "$y = 4 - x - 2e^x$",
+      "solution": "**Answer:** $y = 4 - x - 2e^x$\n\n$x + y = \\dfrac{dy}{dx} + 5 \\Rightarrow \\dfrac{dy}{dx} - y = x - 5$ ($\\text{IF} = e^{-x}$): $y e^{-x} = (4 - x)e^{-x} + C \\Rightarrow y = 4 - x + Ce^x$. At $(0, 2)$, $C = -2$, so $y = 4 - x - 2e^x$."
+    },
+    {
+      "id": "tb-9-5-19",
+      "num": "9.5.19",
+      "tag": "Exercise 9.5",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The Integrating Factor of the differential equation $(1 - y^2)\\dfrac{dx}{dy} + yx = ay$ ($-1 < y < 1$) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{y^2-1}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{\\sqrt{y^2-1}}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{1-y^2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{\\sqrt{1-y^2}}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\dfrac{1}{\\sqrt{1 - y^2}}$",
+      "solution": "**Answer:** (D) $\\dfrac{1}{\\sqrt{1 - y^2}}$\n\n$P(y) = \\dfrac{y}{1 - y^2}$, so $\\text{IF} = e^{\\int \\frac{y}{1 - y^2}\\,dy} = e^{-\\frac{1}{2}\\log(1 - y^2)} = \\dfrac{1}{\\sqrt{1 - y^2}}$."
+    },
+    {
+      "id": "tb-9-M-1",
+      "num": "9.M.1",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Indicate order and degree (if defined) of: (i) $\\dfrac{d^2 y}{dx^2} + 5x\\left(\\dfrac{dy}{dx}\\right)^2 - 6y = \\log x$, (ii) $\\left(\\dfrac{dy}{dx}\\right)^3 - 4\\left(\\dfrac{dy}{dx}\\right)^2 + 7y = \\sin x$, (iii) $\\dfrac{d^4 y}{dx^4} - \\sin\\!\\left(\\dfrac{d^3 y}{dx^3}\\right) = 0$.",
+      "options": [],
+      "answer": "(i) Order 2, Degree 1; (ii) Order 1, Degree 3; (iii) Order 4, Degree not defined",
+      "answerText": "(i) Order 2, Degree 1; (ii) Order 1, Degree 3; (iii) Order 4, Degree not defined",
+      "solution": "**Answer:** (i) Order $2$, Degree $1$; (ii) Order $1$, Degree $3$; (iii) Order $4$, Degree not defined\n\n- (i) Highest derivative $y''$ has power $1$.\n- (ii) Highest derivative $y'$ has power $3$.\n- (iii) Highest derivative is $y^{(4)}$, and $\\sin(y''')$ makes degree undefined."
+    },
+    {
+      "id": "tb-9-M-2",
+      "num": "9.M.2",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Verify that: (i) $xy = a e^x + b e^{-x} + x^2$ satisfies $x\\dfrac{d^2 y}{dx^2} + 2\\dfrac{dy}{dx} - xy + x^2 - 2 = 0$; (ii) $y = e^x(a\\cos x + b\\sin x)$ satisfies $\\dfrac{d^2 y}{dx^2} - 2\\dfrac{dy}{dx} + 2y = 0$; (iii) $y = x\\sin 3x$ satisfies $\\dfrac{d^2 y}{dx^2} + 9y - 6\\cos 3x = 0$; (iv) $x^2 = 2y^2\\log y$ satisfies $(x^2 + y^2)\\dfrac{dy}{dx} - xy = 0$.",
+      "options": [],
+      "answer": "All verified",
+      "answerText": "All verified",
+      "solution": "**Answer:** All verified\n\n- (i) Differentiating $xy$ twice: $xy'' + 2y' = a e^x + b e^{-x} + 2 = xy - x^2 + 2$.\n- (ii) $y' = y + e^x(-a\\sin x + b\\cos x)$, $y'' = 2y' - 2y$.\n- (iii) $y' = \\sin 3x + 3x\\cos 3x$, $y'' = 6\\cos 3x - 9x\\sin 3x = 6\\cos 3x - 9y$.\n- (iv) Differentiating $x^2 = 2y^2\\log y$: $2x = (4y\\log y + 2y)y' = \\left(\\dfrac{2x^2}{y} + 2y\\right)y' \\Rightarrow (x^2 + y^2)y' = xy$."
+    },
+    {
+      "id": "tb-9-M-3",
+      "num": "9.M.3",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $x^2 - y^2 = c(x^2 + y^2)^2$ is the general solution of $(x^3 - 3xy^2)\\,dx = (y^3 - 3x^2 y)\\,dy$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nPut $y = vx$: $\\dfrac{v^3 - 3v}{(1 - 3v^2) - v(v^3 - 3v)}$ simplifies directly via $\\dfrac{dy}{dx} = \\dfrac{x^3 - 3xy^2}{y^3 - 3x^2 y} \\Rightarrow \\dfrac{v(v^2 - 3)}{1 - v^4}\\,dv = \\dfrac{dx}{x}$. Partial fractions give $-\\dfrac{1}{1 - v^2} + \\dfrac{2v}{1 + v^2}$... integrating $\\dfrac{v(v^2 - 3)}{(1 - v^2)(1 + v^2)} = \\dfrac{-v}{1 - v^2} + \\dfrac{-2v}{1 + v^2}$ yields $\\dfrac{1}{2}\\log|1 - v^2| - \\log(1 + v^2) = \\log|x| + C_1 \\Rightarrow x^2 - y^2 = c(x^2 + y^2)^2$."
+    },
+    {
+      "id": "tb-9-M-4",
+      "num": "9.M.4",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the general solution of $\\dfrac{dy}{dx} + \\sqrt{\\dfrac{1 - y^2}{1 - x^2}} = 0$.",
+      "options": [],
+      "answer": "$\\sin^{-1} y + \\sin^{-1} x = C$",
+      "answerText": "$\\sin^{-1} y + \\sin^{-1} x = C$",
+      "solution": "**Answer:** $\\sin^{-1} y + \\sin^{-1} x = C$\n\nSeparating variables: $\\dfrac{dy}{\\sqrt{1 - y^2}} + \\dfrac{dx}{\\sqrt{1 - x^2}} = 0 \\Rightarrow \\sin^{-1} y + \\sin^{-1} x = C$."
+    },
+    {
+      "id": "tb-9-M-5",
+      "num": "9.M.5",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the general solution of $\\dfrac{dy}{dx} + \\dfrac{y^2 + y + 1}{x^2 + x + 1} = 0$ is $(x + y + 1) = A(1 - x - y - 2xy)$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nIntegrating $\\dfrac{dy}{(y + 1/2)^2 + 3/4} + \\dfrac{dx}{(x + 1/2)^2 + 3/4} = 0$ gives $\\tan^{-1}\\!\\left(\\dfrac{2y + 1}{\\sqrt{3}}\\right) + \\tan^{-1}\\!\\left(\\dfrac{2x + 1}{\\sqrt{3}}\\right) = C$. Taking $\\tan$ of both sides yields $\\dfrac{\\frac{2(x + y + 1)}{\\sqrt{3}}}{1 - \\frac{(2x + 1)(2y + 1)}{3}} = \\tan C \\Rightarrow x + y + 1 = A(1 - x - y - 2xy)$."
+    },
+    {
+      "id": "tb-9-M-6",
+      "num": "9.M.6",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the curve passing through $\\left(0, \\dfrac{\\pi}{4}\\right)$ whose differential equation is $\\sin x\\cos y\\,dx + \\cos x\\sin y\\,dy = 0$.",
+      "options": [],
+      "answer": "$\\cos x\\cos y = \\dfrac{1}{\\sqrt{2}}$",
+      "answerText": "$\\cos x\\cos y = \\dfrac{1}{\\sqrt{2}}$",
+      "solution": "**Answer:** $\\cos x\\cos y = \\dfrac{1}{\\sqrt{2}}$\n\nNotice $-d(\\cos x\\cos y) = \\sin x\\cos y\\,dx + \\cos x\\sin y\\,dy = 0 \\Rightarrow \\cos x\\cos y = C$. At $\\left(0, \\dfrac{\\pi}{4}\\right)$: $C = 1 \\cdot \\dfrac{1}{\\sqrt{2}} = \\dfrac{1}{\\sqrt{2}}$."
+    },
+    {
+      "id": "tb-9-M-7",
+      "num": "9.M.7",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the particular solution of $(1 + e^{2x})\\,dy + (1 + y^2)e^x\\,dx = 0$, given that $y = 1$ when $x = 0$.",
+      "options": [],
+      "answer": "$\\tan^{-1} y + \\tan^{-1}(e^x) = \\dfrac{\\pi}{2}$",
+      "answerText": "$\\tan^{-1} y + \\tan^{-1}(e^x) = \\dfrac{\\pi}{2}$",
+      "solution": "**Answer:** $\\tan^{-1} y + \\tan^{-1}(e^x) = \\dfrac{\\pi}{2}$\n\n$\\dfrac{dy}{1 + y^2} + \\dfrac{e^x\\,dx}{1 + (e^x)^2} = 0 \\Rightarrow \\tan^{-1} y + \\tan^{-1}(e^x) = C$. At $x = 0, y = 1$: $C = \\dfrac{\\pi}{4} + \\dfrac{\\pi}{4} = \\dfrac{\\pi}{2}$."
+    },
+    {
+      "id": "tb-9-M-8",
+      "num": "9.M.8",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve $y e^{x/y}\\,dx = \\left(x e^{x/y} + y^2\\right)dy$ ($y \\neq 0$).",
+      "options": [],
+      "answer": "$e^{x/y} = y + C$",
+      "answerText": "$e^{x/y} = y + C$",
+      "solution": "**Answer:** $e^{x/y} = y + C$\n\nRewrite as $e^{x/y}\\dfrac{y\\,dx - x\\,dy}{y^2} = dy$, i.e., $d\\left(e^{x/y}\\right) = dy$. Integrating gives $e^{x/y} = y + C$."
+    },
+    {
+      "id": "tb-9-M-9",
+      "num": "9.M.9",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find a particular solution of $(x - y)(dx + dy) = dx - dy$, given that $y = -1$ when $x = 0$.",
+      "options": [],
+      "answer": "$\\log|x - y| = x + y + 1$",
+      "answerText": "$\\log|x - y| = x + y + 1$",
+      "solution": "**Answer:** $\\log|x - y| = x + y + 1$\n\nPut $t = x - y$: $t(dx + dy) = dt \\Rightarrow dx + dy = \\dfrac{dt}{t} \\Rightarrow x + y = \\log|x - y| + C$. At $(0, -1)$: $-1 = 0 + C \\Rightarrow C = -1$, so $\\log|x - y| = x + y + 1$."
+    },
+    {
+      "id": "tb-9-M-10",
+      "num": "9.M.10",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve $\\left[\\dfrac{e^{-2\\sqrt{x}}}{\\sqrt{x}} - \\dfrac{y}{\\sqrt{x}}\\right]\\dfrac{dx}{dy} = 1$ ($x \\neq 0$).",
+      "options": [],
+      "answer": "$y e^{2\\sqrt{x}} = 2\\sqrt{x} + C$",
+      "answerText": "$y e^{2\\sqrt{x}} = 2\\sqrt{x} + C$",
+      "solution": "**Answer:** $y e^{2\\sqrt{x}} = 2\\sqrt{x} + C$\n\nRewrite as $\\dfrac{dy}{dx} + \\dfrac{y}{\\sqrt{x}} = \\dfrac{e^{-2\\sqrt{x}}}{\\sqrt{x}}$. Here $\\text{IF} = e^{2\\sqrt{x}}$, so $y e^{2\\sqrt{x}} = \\displaystyle\\int \\dfrac{dx}{\\sqrt{x}} = 2\\sqrt{x} + C$."
+    },
+    {
+      "id": "tb-9-M-11",
+      "num": "9.M.11",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find a particular solution of $\\dfrac{dy}{dx} + y\\cot x = 4x\\csc x$ ($x \\neq 0$), given that $y = 0$ when $x = \\dfrac{\\pi}{2}$.",
+      "options": [],
+      "answer": "$y\\sin x = 2x^2 - \\dfrac{\\pi^2}{2}$",
+      "answerText": "$y\\sin x = 2x^2 - \\dfrac{\\pi^2}{2}$",
+      "solution": "**Answer:** $y\\sin x = 2x^2 - \\dfrac{\\pi^2}{2}$\n\n$\\text{IF} = \\sin x$: $y\\sin x = \\displaystyle\\int 4x\\,dx = 2x^2 + C$. At $x = \\dfrac{\\pi}{2}, y = 0$: $C = -\\dfrac{\\pi^2}{2}$."
+    },
+    {
+      "id": "tb-9-M-12",
+      "num": "9.M.12",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find a particular solution of $(x + 1)\\dfrac{dy}{dx} = 2e^{-y} - 1$, given that $y = 0$ when $x = 0$.",
+      "options": [],
+      "answer": "$y = \\log\\left|\\dfrac{2x + 1}{x + 1}\\right|$ ($x \\neq -1$)",
+      "answerText": "$y = \\log\\left|\\dfrac{2x + 1}{x + 1}\\right|$ ($x \\neq -1$)",
+      "solution": "**Answer:** $y = \\log\\left|\\dfrac{2x + 1}{x + 1}\\right|$ ($x \\neq -1$)\n\nSeparating variables: $\\dfrac{e^y\\,dy}{2 - e^y} = \\dfrac{dx}{x + 1} \\Rightarrow -\\log|2 - e^y| = \\log|x + 1| + C_1 \\Rightarrow (x + 1)(2 - e^y) = C$. At $x = 0, y = 0$: $C = 1$, so $e^y = 2 - \\dfrac{1}{x + 1} = \\dfrac{2x + 1}{x + 1} \\Rightarrow y = \\log\\left|\\dfrac{2x + 1}{x + 1}\\right|$."
+    },
+    {
+      "id": "tb-9-M-13",
+      "num": "9.M.13",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The general solution of $\\dfrac{y\\,dx - x\\,dy}{y} = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$xy = C$"
+        },
+        {
+          "key": "b",
+          "text": "$x = Cy^2$"
+        },
+        {
+          "key": "c",
+          "text": "$y = Cx$"
+        },
+        {
+          "key": "d",
+          "text": "$y = Cx^2$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $y = Cx$",
+      "solution": "**Answer:** (C) $y = Cx$\n\n$\\dfrac{dx}{x} - \\dfrac{dy}{y} = 0 \\Rightarrow \\log|y| = \\log|x| + \\log|C| \\Rightarrow y = Cx$."
+    },
+    {
+      "id": "tb-9-M-14",
+      "num": "9.M.14",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The general solution of a differential equation of the type $\\dfrac{dx}{dy} + P_1 x = Q_1$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$y\\,e^{\\int P_1\\,dy} = \\displaystyle\\int \\left(Q_1 e^{\\int P_1\\,dy}\\right)dy + C$"
+        },
+        {
+          "key": "b",
+          "text": "$y\\,e^{\\int P_1\\,dx} = \\displaystyle\\int \\left(Q_1 e^{\\int P_1\\,dx}\\right)dx + C$"
+        },
+        {
+          "key": "c",
+          "text": "$x\\,e^{\\int P_1\\,dy} = \\displaystyle\\int \\left(Q_1 e^{\\int P_1\\,dy}\\right)dy + C$"
+        },
+        {
+          "key": "d",
+          "text": "$x\\,e^{\\int P_1\\,dx} = \\displaystyle\\int \\left(Q_1 e^{\\int P_1\\,dx}\\right)dx + C$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $x e^{\\int P_1\\,dy} = \\displaystyle\\int \\left(Q_1 e^{\\int P_1\\,dy}\\right)dy + C$",
+      "solution": "**Answer:** (C) $x e^{\\int P_1\\,dy} = \\displaystyle\\int \\left(Q_1 e^{\\int P_1\\,dy}\\right)dy + C$\n\nStandard linear differential equation in $x$ with integrating factor $e^{\\int P_1\\,dy}$."
+    },
+    {
+      "id": "tb-9-M-15",
+      "num": "9.M.15",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The general solution of $e^x\\,dy + (y e^x + 2x)\\,dx = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "x ey + x2 = C"
+        },
+        {
+          "key": "b",
+          "text": "x ey + y2 = C"
+        },
+        {
+          "key": "c",
+          "text": "y ex + x2 = C"
+        },
+        {
+          "key": "d",
+          "text": "y ey + x2 = C"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $y e^x + x^2 = C$",
+      "solution": "**Answer:** (C) $y e^x + x^2 = C$\n\nNotice $d(y e^x) + d(x^2) = 0 \\Rightarrow y e^x + x^2 = C$."
+    }
+  ]
+}

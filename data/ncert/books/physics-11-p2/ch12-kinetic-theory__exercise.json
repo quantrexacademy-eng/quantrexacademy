@@ -1,0 +1,119 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch12-kinetic-theory",
+  "chapterTitle": "Kinetic Theory",
+  "section": "exercise",
+  "count": 9,
+  "questions": [
+    {
+      "id": "tb-12-1",
+      "num": "12.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Estimate the fraction of molecular volume to the actual volume occupied by oxygen gas at STP. Take the diameter of an oxygen molecule to be 3 Å.",
+      "options": [],
+      "answer": "$4 \\times 10^{-4}$",
+      "answerText": "$4 \\times 10^{-4}$",
+      "solution": "Given: Molecular diameter $d = 3\\ \\text{\\AA} \\implies$ radius $r = 1.5 \\times 10^{-10}\\ \\text{m}$.\n\nVolume of $1\\ \\text{mol}$ of $\\text{O}_2$ molecules (actual molecular volume):\n$$V_{\\text{mol}} = N_A \\cdot \\dfrac{4}{3}\\pi r^3 = (6.022 \\times 10^{23}) \\times \\dfrac{4}{3}\\pi (1.5 \\times 10^{-10})^3 = 8.51 \\times 10^{-6}\\ \\text{m}^3$$\n\nMolar volume of oxygen gas at STP: $V_{\\text{gas}} = 22.4\\ \\text{L} = 22.4 \\times 10^{-3}\\ \\text{m}^3$.\nRequired fraction:\n$$\\dfrac{V_{\\text{mol}}}{V_{\\text{gas}}} = \\dfrac{8.51 \\times 10^{-6}}{22.4 \\times 10^{-3}} \\approx 3.8 \\times 10^{-4} \\approx 4 \\times 10^{-4}$$"
+    },
+    {
+      "id": "tb-12-2",
+      "num": "12.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Molar volume is the volume occupied by 1 mol of any (ideal) gas at standard temperature and pressure (STP : 1 atmospheric pressure, 0 °C). Show that it is 22.4 litres.",
+      "options": [],
+      "answer": "$V = 22.4\\ \\text{litres}$",
+      "answerText": "$22.4\\ \\text{litres}$",
+      "solution": "At STP: $P = 1\\ \\text{atm} = 1.013 \\times 10^{5}\\ \\text{Pa}$, $T = 0^\\circ\\text{C} = 273.15\\ \\text{K}$, $n = 1\\ \\text{mol}$, $R = 8.314\\ \\text{J mol}^{-1}\\text{ K}^{-1}$.\n\nFrom the ideal gas equation $PV = nRT$:\n$$V = \\dfrac{nRT}{P} = \\dfrac{1 \\times 8.314 \\times 273.15}{1.013 \\times 10^{5}} = 2.242 \\times 10^{-2}\\ \\text{m}^3 = 22.4\\ \\text{litres}$$"
+    },
+    {
+      "id": "tb-12-3",
+      "num": "12.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Figure 12.8 shows a plot of $PV/T$ versus $P$ for $1.00 \\times 10^{-3}\\ \\text{kg}$ of oxygen gas at two different temperatures. (a) What does the dotted plot signify? (b) Which is true: $T_1 > T_2$ or $T_1 < T_2$? (c) What is the value of $PV/T$ where the curves meet on the $y$-axis? (d) If we obtained similar plots for $1.00 \\times 10^{-3}\\ \\text{kg}$ of hydrogen, would we get the same value of $PV/T$ at the point where the curves meet on the $y$-axis? If not, what mass of hydrogen yields the same value of $PV/T$? (Molecular mass of $\\text{H}_2 = 2.02\\ \\text{u}$, of $\\text{O}_2 = 32.0\\ \\text{u}$, $R = 8.31\\ \\text{J mol}^{-1}\\text{ K}^{-1}$.)",
+      "options": [],
+      "answer": "(a) The dotted plot corresponds to ‘ideal’ gas behaviour; (b) T1 > T2; (c) 0.26 J $\\text{K}^{-1}$; (d) No, $6.3 \\times 10^{-5}$ kg of H2 would yield the same value",
+      "answerText": "(a) The dotted plot corresponds to ‘ideal’ gas behaviour; (b) T1 > T2; (c) 0.26 J $\\text{K}^{-1}$; (d) No, $6.3 \\times 10^{-5}$ kg of H2 would yield the same value",
+      "solution": "(a) The horizontal dotted line signifies **ideal gas behaviour**, for which $PV/T = \\mu R$ is independent of pressure $P$.\n\n(b) A real gas approaches ideal gas behaviour more closely at **higher temperature**. Since the curve for $T_1$ is closer to the ideal dotted line than $T_2$, we have $T_1 > T_2$.\n\n(c) At $P \\to 0$, both curves meet on the $y$-axis at $PV/T = \\mu R$. For $1.00\\ \\text{g}$ of $\\text{O}_2$ ($M = 32.0\\ \\text{g mol}^{-1}$):\n$$\\dfrac{PV}{T} = \\dfrac{1.00}{32.0} \\times 8.31 = 0.26\\ \\text{J K}^{-1}$$\n\n(d) **No**, because $1.00\\ \\text{g}$ of $\\text{H}_2$ contains far more moles than $1.00\\ \\text{g}$ of $\\text{O}_2$. To get the same $\\mu R$, the number of moles must be identical:\n$$m_{\\text{H}_2} = \\mu M_{\\text{H}_2} = \\dfrac{1.00 \\times 10^{-3}}{32.0} \\times 2.02 = 6.3 \\times 10^{-5}\\ \\text{kg}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjg6IFBWL1QgdnMgUCBmb3IgT3h5Z2VuIEdhczwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjM0MCIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSI2NSIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjIwMiIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5QcmVzc3VyZSBQPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlBWIC8gVCAoSiBL4oG7wrkpPC90ZXh0PgogICAgPCEtLSBJZGVhbCBnYXMgZG90dGVkIGhvcml6b250YWwgbGluZSAtLT4KICAgIDxsaW5lIHgxPSI2NSIgeTE9IjEyNSIgeDI9IjMyNSIgeTI9IjEyNSIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYsNCIvPgogICAgPHRleHQgeD0iMzI4IiB5PSIxMjkiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwNTk2NjkiPklkZWFsPC90ZXh0PgogICAgPCEtLSBUMSBjdXJ2ZSAoY2xvc2VyIHRvIGlkZWFsLCBoaWdoZXIgVCkgLS0+CiAgICA8cGF0aCBkPSJNIDY1IDEyNSBRIDE4NSAxMTQgMzE1IDg4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8dGV4dCB4PSIzMjAiIHk9Ijg4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5U4oKBPC90ZXh0PgogICAgPCEtLSBUMiBjdXJ2ZSAoZmFydGhlciBmcm9tIGlkZWFsLCBsb3dlciBUKSAtLT4KICAgIDxwYXRoIGQ9Ik0gNjUgMTI1IFEgMTgwIDk1IDI5NSA0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgPHRleHQgeD0iMzAyIiB5PSI0OCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+VOKCgjwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjY1IiBjeT0iMTI1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz4KICAgIDx0ZXh0IHg9IjU4IiB5PSIxMjkiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPs68UjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5Ij5SZWFsIGdhcyBhcHByb2FjaGVzIGlkZWFsIGJlaGF2aW91ciBhdCBoaWdoZXIgVCDih5IgVOKCgSAmZ3Q7IFTigoI8L3RleHQ+CiAgICAKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEyLjg6IFBWL1QgdnMgUCBmb3IgT3h5Z2VuIEdhczwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjM0MCIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSI2NSIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjIwMiIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5QcmVzc3VyZSBQPC90ZXh0PgogICAgPHRleHQgeD0iMjIiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzNDE1NSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwOCkiPlBWIC8gVCAoSiBL4oG7wrkpPC90ZXh0PgogICAgPCEtLSBJZGVhbCBnYXMgZG90dGVkIGhvcml6b250YWwgbGluZSAtLT4KICAgIDxsaW5lIHgxPSI2NSIgeTE9IjEyNSIgeDI9IjMyNSIgeTI9IjEyNSIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYsNCIvPgogICAgPHRleHQgeD0iMzI4IiB5PSIxMjkiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwNTk2NjkiPklkZWFsPC90ZXh0PgogICAgPCEtLSBUMSBjdXJ2ZSAoY2xvc2VyIHRvIGlkZWFsLCBoaWdoZXIgVCkgLS0+CiAgICA8cGF0aCBkPSJNIDY1IDEyNSBRIDE4NSAxMTQgMzE1IDg4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNTYzZWIiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8dGV4dCB4PSIzMjAiIHk9Ijg4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMjU2M2ViIj5U4oKBPC90ZXh0PgogICAgPCEtLSBUMiBjdXJ2ZSAoZmFydGhlciBmcm9tIGlkZWFsLCBsb3dlciBUKSAtLT4KICAgIDxwYXRoIGQ9Ik0gNjUgMTI1IFEgMTgwIDk1IDI5NSA0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgPHRleHQgeD0iMzAyIiB5PSI0OCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RjMjYyNiI+VOKCgjwvdGV4dD4KICAgIDxjaXJjbGUgY3g9IjY1IiBjeT0iMTI1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz4KICAgIDx0ZXh0IHg9IjU4IiB5PSIxMjkiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiPs68UjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNDc1NTY5Ij5SZWFsIGdhcyBhcHByb2FjaGVzIGlkZWFsIGJlaGF2aW91ciBhdCBoaWdoZXIgVCDih5IgVOKCgSAmZ3Q7IFTigoI8L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "tb-12-4",
+      "num": "12.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An oxygen cylinder of volume 30 litre has an initial gauge pressure of 15 atm and a temperature of 27 °C. After some oxygen is withdrawn from the cylinder, the gauge pressure drops to 11 atm and its temperature drops to 17 °C. Estimate the mass of oxygen taken out of the cylinder (R = 8.31 J $\\text{mol}^{-1} \\text{K}^{-1}$, molecular mass of O2 = 32 u).",
+      "options": [],
+      "answer": "0.14 kg",
+      "answerText": "0.14 kg",
+      "solution": "Given: $V = 30\\ \\text{L} = 30 \\times 10^{-3}\\ \\text{m}^3$, $P_1 = 15\\ \\text{atm}$, $T_1 = 27 + 273 = 300\\ \\text{K}$; $P_2 = 11\\ \\text{atm}$, $T_2 = 17 + 273 = 290\\ \\text{K}$; $M = 32\\ \\text{g mol}^{-1} = 32 \\times 10^{-3}\\ \\text{kg mol}^{-1}$.\n\nUsing $PV = \\dfrac{m}{M}RT$, the mass of oxygen withdrawn is $\\Delta m = m_1 - m_2 = \\dfrac{MV}{R}\\left(\\dfrac{P_1}{T_1} - \\dfrac{P_2}{T_2}\\right)$:\n$$\\Delta m = \\dfrac{(32 \\times 10^{-3})(30 \\times 10^{-3})(1.013 \\times 10^{5})}{8.31}\\left(\\dfrac{15}{300} - \\dfrac{11}{290}\\right)$$\n$$\\Delta m = 11.703 \\times (0.05000 - 0.03793) = 0.141\\ \\text{kg} \\approx 0.14\\ \\text{kg}$$"
+    },
+    {
+      "id": "tb-12-5",
+      "num": "12.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An air bubble of volume $1.0\\ \\text{cm}^3$ rises from the bottom of a lake $40\\ \\text{m}$ deep at a temperature of $12^\\circ\\text{C}$. To what volume does it grow when it reaches the surface, which is at a temperature of $35^\\circ\\text{C}$?",
+      "options": [],
+      "answer": "$5.3 \\times 10^{-6}$ m3",
+      "answerText": "$5.3 \\times 10^{-6}$ m3",
+      "solution": "Given: $V_1 = 1.0\\ \\text{cm}^3 = 1.0 \\times 10^{-6}\\ \\text{m}^3$, $T_1 = 12 + 273 = 285\\ \\text{K}$, $T_2 = 35 + 273 = 308\\ \\text{K}$, $P_2 = 1.013 \\times 10^{5}\\ \\text{Pa}$.\n\nPressure at $40\\ \\text{m}$ depth:\n$$P_1 = P_2 + \\rho g h = 1.013 \\times 10^{5} + (10^{3})(9.8)(40) = 4.933 \\times 10^{5}\\ \\text{Pa}$$\n\nUsing $\\dfrac{P_1 V_1}{T_1} = \\dfrac{P_2 V_2}{T_2}$:\n$$V_2 = V_1 \\dfrac{P_1}{P_2}\\dfrac{T_2}{T_1} = (1.0 \\times 10^{-6}) \\times \\dfrac{4.933 \\times 10^{5}}{1.013 \\times 10^{5}} \\times \\dfrac{308}{285} \\approx 5.3 \\times 10^{-6}\\ \\text{m}^3 = 5.3\\ \\text{cm}^3$$"
+    },
+    {
+      "id": "tb-12-6",
+      "num": "12.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Estimate the total number of air molecules (inclusive of oxygen, nitrogen, water vapour and other constituents) in a room of capacity $25.0\\ \\text{m}^3$ at a temperature of $27^\\circ\\text{C}$ and $1\\ \\text{atm}$ pressure.",
+      "options": [],
+      "answer": "$6.10 \\times 10^{26}$",
+      "answerText": "$6.10 \\times 10^{26}$",
+      "solution": "Given: $V = 25.0\\ \\text{m}^3$, $T = 27 + 273 = 300\\ \\text{K}$, $P = 1\\ \\text{atm} = 1.013 \\times 10^{5}\\ \\text{Pa}$, $k_B = 1.38 \\times 10^{-23}\\ \\text{J K}^{-1}$.\n\nFrom $PV = N k_B T$:\n$$N = \\dfrac{PV}{k_B T} = \\dfrac{1.013 \\times 10^{5} \\times 25.0}{1.38 \\times 10^{-23} \\times 300} = 6.12 \\times 10^{26}\\ \\text{molecules}$$"
+    },
+    {
+      "id": "tb-12-7",
+      "num": "12.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Estimate the average thermal energy of a helium atom at (i) room temperature (27 °C), (ii) the temperature on the surface of the Sun (6000 K), (iii) the temperature of 10 million kelvin (the typical core temperature in the case of a star).",
+      "options": [],
+      "answer": "(a) $6.2 \\times 10^{-21}$ J (b) $1.24 \\times 10^{-19}$ J (c) $2.1 \\times 10^{-16}$ J",
+      "answerText": "(a) $6.2 \\times 10^{-21}$ J (b) $1.24 \\times 10^{-19}$ J (c) $2.1 \\times 10^{-16}$ J",
+      "solution": "A helium atom is monatomic with $3$ translational degrees of freedom, so its average thermal kinetic energy is $E = \\dfrac{3}{2} k_B T$, where $k_B = 1.38 \\times 10^{-23}\\ \\text{J K}^{-1}$.\n\n- (i) At $T = 27^\\circ\\text{C} = 300\\ \\text{K}$:\n$$E = \\dfrac{3}{2}(1.38 \\times 10^{-23})(300) = 6.21 \\times 10^{-21}\\ \\text{J}$$\n- (ii) At $T = 6000\\ \\text{K}$:\n$$E = \\dfrac{3}{2}(1.38 \\times 10^{-23})(6000) = 1.24 \\times 10^{-19}\\ \\text{J}$$\n- (iii) At $T = 10^{7}\\ \\text{K}$:\n$$E = \\dfrac{3}{2}(1.38 \\times 10^{-23})(10^{7}) = 2.07 \\times 10^{-16}\\ \\text{J} \\approx 2.1 \\times 10^{-16}\\ \\text{J}$$"
+    },
+    {
+      "id": "tb-12-8",
+      "num": "12.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three vessels of equal capacity have gases at the same temperature and pressure. The first vessel contains neon (monatomic), the second contains chlorine (diatomic), and the third contains uranium hexafluoride (polyatomic). Do the vessels contain equal number of respective molecules ? Is the root mean square speed of molecules the same in the three cases? If not, in which case is vrms the largest ?",
+      "options": [],
+      "answer": "Yes, according to Avogadro’s law. No, vrms is largest for the lightest of the three gases; neon.",
+      "answerText": "Yes, according to Avogadro’s law. No, vrms is largest for the lightest of the three gases; neon.",
+      "solution": "- **Equal number of molecules? Yes.** By Avogadro's law ($N = PV / k_B T$), equal volumes of all ideal gases at the same temperature and pressure contain the exact same number of molecules.\n\n- Same $v_{\\text{rms}}$? No. Since $v_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}}$, at the same temperature $v_{\\text{rms}} \\propto \\dfrac{1}{\\sqrt{M}}$. Therefore, $v_{\\text{rms}}$ is **largest for neon**, which has the smallest molar mass ($20.2\\ \\text{g mol}^{-1}$, vs $\\text{Cl}_2 = 71$ and $\\text{UF}_6 = 352$)."
+    },
+    {
+      "id": "tb-12-9",
+      "num": "12.9",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "At what temperature is the root mean square speed of an atom in an argon gas cylinder equal to the rms speed of a helium gas atom at $-20^\\circ\\text{C}$? (Atomic mass of $\\text{Ar} = 39.9\\ \\text{u}$, of $\\text{He} = 4.0\\ \\text{u}$.)",
+      "options": [],
+      "answer": "$2.52 \\times 10^{3}$ K",
+      "answerText": "$2.52 \\times 10^{3}$ K",
+      "solution": "Given: $T_{\\text{He}} = -20 + 273.15 = 253.15\\ \\text{K}$, $M_{\\text{He}} = 4.0\\ \\text{u}$, $M_{\\text{Ar}} = 39.9\\ \\text{u}$.\n\nEquating rms speeds $\\sqrt{\\dfrac{3RT_{\\text{Ar}}}{M_{\\text{Ar}}}} = \\sqrt{\\dfrac{3RT_{\\text{He}}}{M_{\\text{He}}}}$:\n$$T_{\\text{Ar}} = T_{\\text{He}} \\dfrac{M_{\\text{Ar}}}{M_{\\text{He}}} = 253.15 \\times \\dfrac{39.9}{4.0} = 2525\\ \\text{K} \\approx 2.52 \\times 10^{3}\\ \\text{K}$$"
+    }
+  ]
+}

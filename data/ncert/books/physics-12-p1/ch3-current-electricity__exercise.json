@@ -1,0 +1,118 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch3-current-electricity",
+  "chapterTitle": "Current Electricity",
+  "section": "exercise",
+  "count": 9,
+  "questions": [
+    {
+      "id": "tb-3-1",
+      "num": "3.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The storage battery of a car has an emf of 12 V. If the internal resistance of the battery is 0.4 Ω, what is the maximum current that can be drawn from the battery?",
+      "options": [],
+      "answer": "30 A",
+      "answerText": "30 A",
+      "solution": "Given: $E = 12\\text{ V}$, internal resistance $r = 0.4\\ \\Omega$.\n\nCurrent is maximum when the external resistance is zero ($R = 0$):\n$$I_{\\max} = \\dfrac{E}{r} = \\dfrac{12}{0.4} = 30\\text{ A}.$$\n\n**Answer:** $30\\text{ A}$."
+    },
+    {
+      "id": "tb-3-2",
+      "num": "3.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A battery of emf 10 V and internal resistance 3 Ω is connected to a resistor. If the current in the circuit is 0.5 A, what is the resistance of the resistor? What is the terminal voltage of the battery when the circuit is closed?",
+      "options": [],
+      "answer": "17 Ω, 8.5 V",
+      "answerText": "17 Ω, 8.5 V",
+      "solution": "Given: $E = 10\\text{ V}$, $r = 3\\ \\Omega$, $I = 0.5\\text{ A}$.\n\nFrom $I = \\dfrac{E}{R + r}$:\n$$R + r = \\dfrac{E}{I} = \\dfrac{10}{0.5} = 20\\ \\Omega \\implies R = 20 - 3 = 17\\ \\Omega.$$\n\nTerminal voltage of the battery when the circuit is closed:\n$$V = I R = 0.5 \\times 17 = 8.5\\text{ V} \\quad (\\text{also } E - Ir = 10 - 1.5 = 8.5\\text{ V}).$$\n\n**Answer:** $R = 17\\ \\Omega$, $V = 8.5\\text{ V}$."
+    },
+    {
+      "id": "tb-3-3",
+      "num": "3.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "At room temperature ($27.0\\ ^\\circ\\text{C}$) the resistance of a heating element is $100\\ \\Omega$. What is the temperature of the element if the resistance is found to be $117\\ \\Omega$, given that the temperature coefficient of the material of the resistor is $1.70 \\times 10^{-4}\\ ^\\circ\\text{C}^{-1}$?",
+      "options": [],
+      "answer": "1027 °C",
+      "answerText": "1027 °C",
+      "solution": "Given: $T_1 = 27.0\\ ^\\circ\\text{C}$, $R_1 = 100\\ \\Omega$, $R_2 = 117\\ \\Omega$, $\\alpha = 1.70 \\times 10^{-4}\\ ^\\circ\\text{C}^{-1}$.\n\nUsing $R_2 = R_1[1 + \\alpha(T_2 - T_1)]$:\n$$T_2 - T_1 = \\dfrac{R_2 - R_1}{R_1 \\alpha} = \\dfrac{117 - 100}{100 \\times 1.70 \\times 10^{-4}} = \\dfrac{17}{1.70 \\times 10^{-2}} = 1000\\ ^\\circ\\text{C}.$$\n$$T_2 = 27.0 + 1000 = 1027\\ ^\\circ\\text{C}.$$\n\n**Answer:** $1027\\ ^\\circ\\text{C}$."
+    },
+    {
+      "id": "tb-3-4",
+      "num": "3.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A negligibly small current is passed through a wire of length $15\\text{ m}$ and uniform cross-section $6.0 \\times 10^{-7}\\text{ m}^2$, and its resistance is measured to be $5.0\\ \\Omega$. What is the resistivity of the material at the temperature of the experiment?",
+      "options": [],
+      "answer": "$2.0 \\times 10^{-7}$ Ω m",
+      "answerText": "$2.0 \\times 10^{-7}$ Ω m",
+      "solution": "Given: $l = 15\\text{ m}$, $A = 6.0 \\times 10^{-7}\\text{ m}^2$, $R = 5.0\\ \\Omega$.\n\nFrom $R = \\rho\\dfrac{l}{A}$:\n$$\\rho = \\dfrac{R A}{l} = \\dfrac{5.0 \\times 6.0 \\times 10^{-7}}{15} = 2.0 \\times 10^{-7}\\ \\Omega\\text{ m}.$$\n\n**Answer:** $2.0 \\times 10^{-7}\\ \\Omega\\text{ m}$."
+    },
+    {
+      "id": "tb-3-5",
+      "num": "3.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A silver wire has a resistance of $2.1\\ \\Omega$ at $27.5\\ ^\\circ\\text{C}$, and a resistance of $2.7\\ \\Omega$ at $100\\ ^\\circ\\text{C}$. Determine the temperature coefficient of resistivity of silver.",
+      "options": [],
+      "answer": "0.0039 °$\\text{C}^{-1}$",
+      "answerText": "0.0039 °$\\text{C}^{-1}$",
+      "solution": "Given: $R_1 = 2.1\\ \\Omega$ at $T_1 = 27.5\\ ^\\circ\\text{C}$, $R_2 = 2.7\\ \\Omega$ at $T_2 = 100\\ ^\\circ\\text{C}$.\n\n$$\\alpha = \\dfrac{R_2 - R_1}{R_1 (T_2 - T_1)} = \\dfrac{2.7 - 2.1}{2.1 \\times (100 - 27.5)} = \\dfrac{0.6}{2.1 \\times 72.5} = \\dfrac{0.6}{152.25} = 0.00394\\ ^\\circ\\text{C}^{-1} \\approx 0.0039\\ ^\\circ\\text{C}^{-1}.$$\n\n**Answer:** $0.0039\\ ^\\circ\\text{C}^{-1}$."
+    },
+    {
+      "id": "tb-3-6",
+      "num": "3.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A heating element using nichrome connected to a 230 V supply draws an initial current of 3.2 A which settles after a few seconds to a steady value of 2.8 A. What is the steady temperature of the heating element if the room temperature is 27.0 °C? Temperature coefficient of resistance of nichrome averaged over the temperature range involved is $1.70 \\times 10^{-4}$ °$\\text{C}^{-1}$.",
+      "options": [],
+      "answer": "867 °C",
+      "answerText": "867 °C",
+      "solution": "Given: $V = 230\\text{ V}$, $I_1 = 3.2\\text{ A}$ at $T_1 = 27.0\\ ^\\circ\\text{C}$, $I_2 = 2.8\\text{ A}$ at steady temperature $T_2$, $\\alpha = 1.70 \\times 10^{-4}\\ ^\\circ\\text{C}^{-1}$.\n\nInitial and steady resistances:\n$$R_1 = \\dfrac{230}{3.2} = 71.875\\ \\Omega, \\qquad R_2 = \\dfrac{230}{2.8} = 82.143\\ \\Omega.$$\n\nUsing $R_2 - R_1 = R_1 \\alpha (T_2 - T_1)$:\n$$T_2 - T_1 = \\dfrac{R_2/R_1 - 1}{\\alpha} = \\dfrac{3.2/2.8 - 1}{1.70 \\times 10^{-4}} = \\dfrac{1/7}{1.70 \\times 10^{-4}} = 840.3\\ ^\\circ\\text{C}.$$\n$$T_2 = 27.0 + 840.3 = 867.3\\ ^\\circ\\text{C} \\approx 867\\ ^\\circ\\text{C}.$$\n\n**Answer:** $867\\ ^\\circ\\text{C}$."
+    },
+    {
+      "id": "tb-3-7",
+      "num": "3.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Determine the current in each branch of the network shown in Fig. 3.20.",
+      "options": [],
+      "answer": "Current in branch AB = (4/17) A, in BC = (6/17) A, in CD = (–4/17) A, in AD = (6/17) A, in BD. = (–2/17) A, total current = (10/17) A.",
+      "answerText": "Current in branch AB = (4/17) A, in BC = (6/17) A, in CD = (–4/17) A, in AD = (6/17) A, in BD. = (–2/17) A, total current = (10/17) A.",
+      "solution": "Let total current from the $10\\text{ V}$ battery be $I = I_1 + I_2$, where $I_1$ flows in $AB$ ($10\\ \\Omega$), $I_2$ in $AD$ ($5\\ \\Omega$), and $I_3$ in $BD$ ($5\\ \\Omega$). Then current in $BC$ ($5\\ \\Omega$) is $I_1 - I_3$ and in $DC$ ($10\\ \\Omega$) is $I_2 + I_3$.\n\nApplying Kirchhoff's loop rule:\n- Loop $ABDA$: $10 I_1 + 5 I_3 - 5 I_2 = 0 \\implies 2 I_1 + I_3 = I_2$.\n- Loop $BCDB$: $5(I_1 - I_3) - 10(I_2 + I_3) - 5 I_3 = 0 \\implies I_1 - 2 I_2 - 4 I_3 = 0$.\nSubstituting $I_2 = 2 I_1 + I_3$ into the second equation:\n$$I_1 - 2(2 I_1 + I_3) - 4 I_3 = 0 \\implies -3 I_1 - 6 I_3 = 0 \\implies I_3 = -\\dfrac{I_1}{2}, \\quad I_2 = \\dfrac{3}{2} I_1.$$\n- Outer loop through battery, $10\\ \\Omega$ series resistor, $AB$, and $BC$:\n$$10(I_1 + I_2) + 10 I_1 + 5(I_1 - I_3) = 10 \\implies 10\\left(\\dfrac{5}{2}I_1\\right) + 10 I_1 + 5\\left(\\dfrac{3}{2}I_1\\right) = 10$$\n$$\\dfrac{85}{2} I_1 = 10 \\implies I_1 = \\dfrac{4}{17}\\text{ A}.$$\n\nHence:\n- $I_{AB} = I_1 = \\dfrac{4}{17}\\text{ A}$, $I_{AD} = I_2 = \\dfrac{6}{17}\\text{ A}$, $I_{BD} = I_3 = -\\dfrac{2}{17}\\text{ A}$ (i.e. $\\dfrac{2}{17}\\text{ A}$ from $D$ to $B$)\n- $I_{BC} = I_1 - I_3 = \\dfrac{6}{17}\\text{ A}$, $I_{DC} = I_2 + I_3 = \\dfrac{4}{17}\\text{ A}$ ($I_{CD} = -\\dfrac{4}{17}\\text{ A}$)\n- Total current $I = I_1 + I_2 = \\dfrac{10}{17}\\text{ A}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjI4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDMuMjAgS2lyY2hob2ZmIGJyaWRnZSBuZXR3b3JrIHdpdGggYnJhbmNoIGN1cnJlbnRzIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjI2IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPjxwb2x5Z29uIHBvaW50cz0iMTA1LDEwNSAxOTAsNDIgMjc1LDEwNSAxOTAsMTY4IiBmaWxsPSIjZGJlYWZlIiBmaWxsLW9wYWNpdHk9IjAuMTYiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE5MCIgeTE9IjQyIiB4Mj0iMTkwIiB5Mj0iMTY4IiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5bGluZSBwb2ludHM9IjEwNSwxMDUgNDUsMTA1IDQ1LDIwNSAzMzUsMjA1IDMzNSwxMDUgMjc1LDEwNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxyZWN0IHg9IjExMiIgeT0iMjAxIiB3aWR0aD0iNTYiIGhlaWdodD0iOCIgZmlsbD0iI2ZmZmZmZiIvPjxwb2x5bGluZSBwb2ludHM9IjExMi4wLDIwNS4wIDExNi4wLDE5OS4wIDEyNC4wLDIxMS4wIDEzMi4wLDE5OS4wIDE0MC4wLDIxMS4wIDE0OC4wLDE5OS4wIDE1Ni4wLDIxMS4wIDE2NC4wLDE5OS4wIDE2OC4wLDIwNS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjE0MC4wIiB5PSIxOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxZTI5M2IiPjEwIM6pPC90ZXh0PjxyZWN0IHg9IjIxNSIgeT0iMTk1IiB3aWR0aD0iMTQiIGhlaWdodD0iMjAiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMjE4IiB5MT0iMTkyIiB4Mj0iMjE4IiB5Mj0iMjE4IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGxpbmUgeDE9IjIyOCIgeTE9IjE5OCIgeDI9IjIyOCIgeTI9IjIxMiIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjMuNiIvPjx0ZXh0IHg9IjIyMyIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj4xMCBWPC90ZXh0PjxjaXJjbGUgY3g9IjEwNSIgY3k9IjEwNSIgcj0iNCIgZmlsbD0iIzFlMjkzYiIvPjx0ZXh0IHg9IjkzIiB5PSIxMDAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPkE8L3RleHQ+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNDIiIHI9IjQiIGZpbGw9IiMxZTI5M2IiLz48dGV4dCB4PSIxOTAiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5CPC90ZXh0PjxjaXJjbGUgY3g9IjI3NSIgY3k9IjEwNSIgcj0iNCIgZmlsbD0iIzFlMjkzYiIvPjx0ZXh0IHg9IjI4NiIgeT0iMTAwIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5DPC90ZXh0PjxjaXJjbGUgY3g9IjE5MCIgY3k9IjE2OCIgcj0iNCIgZmlsbD0iIzFlMjkzYiIvPjx0ZXh0IHg9IjE5MCIgeT0iMTg0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWUyOTNiIj5EPC90ZXh0Pjx0ZXh0IHg9IjEzNCIgeT0iNjQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQzMzhjYSI+MTAgzqkgKDQvMTcgQSk8L3RleHQ+PHRleHQgeD0iMjQ2IiB5PSI2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj41IM6pICg2LzE3IEEpPC90ZXh0Pjx0ZXh0IHg9IjEzMCIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPjUgzqkgKDYvMTcgQSk8L3RleHQ+PHRleHQgeD0iMjUwIiB5PSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+MTAgzqkgKDQvMTcgQSk8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIxMDkiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+NSDOqSAoMi8xNyBBIOKGkSk8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "tb-3-8",
+      "num": "3.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A storage battery of emf $8.0\\text{ V}$ and internal resistance $0.5\\ \\Omega$ is being charged by a $120\\text{ V}$ dc supply using a series resistor of $15.5\\ \\Omega$. What is the terminal voltage of the battery during charging? What is the purpose of having a series resistor in the charging circuit?",
+      "options": [],
+      "answer": "11.5 V; the series resistor limits the current drawn from the external source. In its absence, the current will be dangerously high.",
+      "answerText": "11.5 V; the series resistor limits the current drawn from the external source. In its absence, the current will be dangerously high.",
+      "solution": "Given: $E_{\\text{supply}} = 120\\text{ V}$, $E_{\\text{bat}} = 8.0\\text{ V}$, $r = 0.5\\ \\Omega$, $R = 15.5\\ \\Omega$.\n\nDuring charging, the battery opposes the supply, so the charging current is\n$$I = \\dfrac{E_{\\text{supply}} - E_{\\text{bat}}}{R + r} = \\dfrac{120 - 8.0}{15.5 + 0.5} = \\dfrac{112}{16} = 7.0\\text{ A}.$$\n\nTerminal voltage of the battery during charging:\n$$V = E_{\\text{bat}} + I r = 8.0 + (7.0)(0.5) = 11.5\\text{ V}.$$\n\n**Purpose of series resistor:** It limits the charging current drawn from the $120\\text{ V}$ supply; without it, the current would be dangerously high ($224\\text{ A}$) and could damage the battery.\n\n**Answer:** $11.5\\text{ V}$; limits the charging current to a safe value."
+    },
+    {
+      "id": "tb-3-9",
+      "num": "3.9",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The number density of free electrons in a copper conductor is $8.5 \\times 10^{28}\\text{ m}^{-3}$. How long does an electron take to drift from one end of a wire $3.0\\text{ m}$ long to its other end? The area of cross-section of the wire is $2.0 \\times 10^{-6}\\text{ m}^2$ and it is carrying a current of $3.0\\text{ A}$.",
+      "options": [],
+      "answer": "$2.7 \\times 10^{4}$ s (7.5 h)",
+      "answerText": "$2.7 \\times 10^{4}$ s (7.5 h)",
+      "solution": "Given: $n = 8.5 \\times 10^{28}\\text{ m}^{-3}$, $l = 3.0\\text{ m}$, $A = 2.0 \\times 10^{-6}\\text{ m}^2$, $I = 3.0\\text{ A}$.\n\nUsing $I = n e A v_d$, the drift velocity is\n$$v_d = \\dfrac{I}{n e A} = \\dfrac{3.0}{(8.5 \\times 10^{28})(1.6 \\times 10^{-19})(2.0 \\times 10^{-6})} = 1.103 \\times 10^{-4}\\text{ m/s}.$$\n\nTime taken to drift across length $l = 3.0\\text{ m}$:\n$$t = \\dfrac{l}{v_d} = \\dfrac{3.0}{1.103 \\times 10^{-4}} = 2.72 \\times 10^4\\text{ s} \\approx 7.5\\text{ h}.$$\n\n**Answer:** $2.7 \\times 10^4\\text{ s}$ ($\\approx 7.5\\text{ h}$)."
+    }
+  ]
+}

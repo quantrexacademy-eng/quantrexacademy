@@ -1,0 +1,583 @@
+{
+  "bookId": "physics-11-p2",
+  "chapterId": "ch12-kinetic-theory",
+  "chapterTitle": "Kinetic Theory",
+  "section": "exemplar",
+  "count": 30,
+  "questions": [
+    {
+      "id": "ex-13-1",
+      "num": "13.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A cubic vessel (with faces horizontal + vertical) contains an ideal gas at NTP. The vessel is being carried by a rocket which is moving at a speed of 500m $\\text{s}^{-1}$ in vertical direction. The pressure of the gas inside the vessel as observed by us on the ground",
+      "options": [
+        {
+          "key": "a",
+          "text": "remains the same because 500m $\\text{s}^{-1}$ is very much smaller than vrms of the gas"
+        },
+        {
+          "key": "b",
+          "text": "remains the same because motion of the vessel as a whole does not affect the relative motion of the gas molecules and the walls"
+        },
+        {
+          "key": "c",
+          "text": "will increase by a factor equal to (v 2rms + (500)2 ) / v rms where vrms was the original mean square velocity of the gas"
+        },
+        {
+          "key": "d",
+          "text": "will be different on the top wall and bottom wall of the vessel"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b) Comment for discussion: This brings in concepts of relative motion and that when collision takes place, it is the relative velocity which changes.",
+      "solution": "Gas pressure arises from the thermal motion of molecules **relative** to the container walls. Uniform translational motion of the entire vessel at $500\\ \\text{m s}^{-1}$ adds the same velocity to both molecules and walls, leaving their relative velocity unchanged. Hence the pressure remains the same. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-13-2",
+      "num": "13.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "1 mole of an ideal gas is contained in a cubical volume V, ABCDEFGH at 300 K (Fig. 13.1). One face of the cube (EFGH) is made up of a material which totally absorbs any gas molecule incident on it. At any given time,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the pressure on EFGH would be zero"
+        },
+        {
+          "key": "b",
+          "text": "the pressure on all the faces will the equal"
+        },
+        {
+          "key": "c",
+          "text": "the pressure of EFGH would be double the pressure on ABCD"
+        },
+        {
+          "key": "d",
+          "text": "the pressure on EFGH would be half that on ABCD"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d) Comment for discussion: In the ideal case that we normally consider, each collision transfers twice the magnitude of its normal momentum. On the face EFGH, it transfers only half of that.",
+      "solution": "When a molecule of mass $m$ and normal speed $v_x$ rebounds elastically from face $ABCD$, the momentum transferred to the wall is $2mv_x$. When it is totally absorbed by face $EFGH$, the momentum transferred is only $mv_x$ (half as much). Hence, the pressure on $EFGH$ is **half** that on $ABCD$. Correct option: **(d)**."
+    },
+    {
+      "id": "ex-13-3",
+      "num": "13.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Boyle’s law is applicable for an:",
+      "options": [
+        {
+          "key": "a",
+          "text": "adiabatic process"
+        },
+        {
+          "key": "b",
+          "text": "isothermal process"
+        },
+        {
+          "key": "c",
+          "text": "isobaric process"
+        },
+        {
+          "key": "d",
+          "text": "isochoric process"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Boyle's law states that $PV = \\text{constant}$ for a fixed mass of an ideal gas at constant temperature, i.e., in an **isothermal process**. Correct option: **(b)**."
+    },
+    {
+      "id": "ex-13-4",
+      "num": "13.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A cylinder containing an ideal gas is in vertical position and has a piston of mass $M$ that is able to move up or down without friction (Fig. 13.2). If the temperature is increased:",
+      "options": [
+        {
+          "key": "a",
+          "text": "both p and V of the gas will change"
+        },
+        {
+          "key": "b",
+          "text": "only p will increase according to Charle’s law"
+        },
+        {
+          "key": "c",
+          "text": "V will change but not p"
+        },
+        {
+          "key": "d",
+          "text": "p will change but not V"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c) This is a constant pressure ( p = Mg / A ) arrangement.",
+      "solution": "Because the piston moves freely without friction, the gas pressure remains fixed at $p = P_{\\text{atm}} + \\dfrac{Mg}{A}$ (isobaric). By Charles's law ($V \\propto T$ at constant $p$), increasing $T$ increases $V$ while $p$ remains unchanged. Correct option: **(c)**."
+    },
+    {
+      "id": "ex-13-5",
+      "num": "13.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Volume versus temperature graphs for a given mass of an ideal gas are shown in Fig. 13.3 at two different values of constant pressure. What can be inferred about the relation between $P_1$ and $P_2$?",
+      "options": [
+        {
+          "key": "a",
+          "text": "P1 > P2"
+        },
+        {
+          "key": "b",
+          "text": "P1 = P2 100 200 300 400500"
+        },
+        {
+          "key": "c",
+          "text": "P1 < P2 T (K)"
+        },
+        {
+          "key": "d",
+          "text": "data is insufficient. Fig.13.3"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "From $V = \\left(\\dfrac{nR}{P}\\right)T$, the slope of a $V$–$T$ isobar is $\\dfrac{nR}{P} \\propto \\dfrac{1}{P}$. In Fig. 13.3, the line for $P_1$ has a **smaller slope** than the line for $P_2$, so $P_1 > P_2$. Correct option: **(a)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEzLjM6IFbigJNUIElzb2JhcnMgZm9yIGFuIElkZWFsIEdhczwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjMzNSIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSI2NSIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjIwMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5UZW1wZXJhdHVyZSBUIChLKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjIyIiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAyMiAxMDgpIj5Wb2x1bWUgViAoTCk8L3RleHQ+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSIyOTAiIHkyPSI1NSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgPHRleHQgeD0iMjk2IiB5PSI1NSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzI1NjNlYiI+UOKCgiAoc3RlZXBlciDih5IgbG93ZXIgUCk8L3RleHQ+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSIzMTAiIHkyPSIxMDgiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICAgIDx0ZXh0IHg9IjMxNSIgeT0iMTA4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5Q4oKBIChQ4oKBICZndDsgUOKCgik8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTUiIHk9IjE3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+U2xvcGUgPSBuUiAvIFAgIOKHkiAgc21hbGxlciBzbG9wZSBtZWFucyBoaWdoZXIgcHJlc3N1cmU8L3RleHQ+CiAgICAKPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjIyIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIyMiIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEzLjM6IFbigJNUIElzb2JhcnMgZm9yIGFuIElkZWFsIEdhczwvdGV4dD4KICAKICAgIDxsaW5lIHgxPSI2NSIgeTE9IjE4NSIgeDI9IjMzNSIgeTI9IjE4NSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSI2NSIgeTI9IjMyIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz4KICAgIDx0ZXh0IHg9IjIwMCIgeT0iMjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSIjMzM0MTU1Ij5UZW1wZXJhdHVyZSBUIChLKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjIyIiB5PSIxMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzQxNTUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAyMiAxMDgpIj5Wb2x1bWUgViAoTCk8L3RleHQ+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSIyOTAiIHkyPSI1NSIgc3Ryb2tlPSIjMjU2M2ViIiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgPHRleHQgeD0iMjk2IiB5PSI1NSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzI1NjNlYiI+UOKCgiAoc3RlZXBlciDih5IgbG93ZXIgUCk8L3RleHQ+CiAgICA8bGluZSB4MT0iNjUiIHkxPSIxODUiIHgyPSIzMTAiIHkyPSIxMDgiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyLjMiLz4KICAgIDx0ZXh0IHg9IjMxNSIgeT0iMTA4IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5Q4oKBIChQ4oKBICZndDsgUOKCgik8L3RleHQ+CiAgICA8dGV4dCB4PSIxOTUiIHk9IjE3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQ3NTU2OSI+U2xvcGUgPSBuUiAvIFAgIOKHkiAgc21hbGxlciBzbG9wZSBtZWFucyBoaWdoZXIgcHJlc3N1cmU8L3RleHQ+CiAgICAKPC9zdmc+"
+    },
+    {
+      "id": "ex-13-6",
+      "num": "13.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "1 mole of H2 gas is contained in a box of volume V = 1.00 m3 at T = 300K. The gas is heated to a temperature of T = 3000K and the gas gets converted to a gas of hydrogen atoms. The final pressure would be (considering all gases to be ideal)",
+      "options": [
+        {
+          "key": "a",
+          "text": "same as the pressure initially"
+        },
+        {
+          "key": "b",
+          "text": "2 times the pressure initially"
+        },
+        {
+          "key": "c",
+          "text": "10 times the pressure initially"
+        },
+        {
+          "key": "d",
+          "text": "20 times the pressure initially"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d) Comment for discussion: The usual statement for the perfect gas law somehow emphasizes molecules. If a gas exists in atomic form (perfectly possible) or a combination of atomic and molecular form, the law is not clearly stated.",
+      "solution": "Initially $n_1 = 1\\ \\text{mol}$ of $\\text{H}_2$ at $T_1 = 300\\ \\text{K}$. At $T_2 = 3000\\ \\text{K}$ ($10\\,T_1$), $\\text{H}_2$ dissociates completely into monatomic $\\text{H}$, doubling the number of moles to $n_2 = 2\\ \\text{mol}$.\n\nAt constant volume ($P \\propto nT$):\n$$\\dfrac{P_2}{P_1} = \\dfrac{n_2 T_2}{n_1 T_1} = \\dfrac{2 \\times 3000}{1 \\times 300} = 20$$\n\nCorrect option: **(d)**."
+    },
+    {
+      "id": "ex-13-7",
+      "num": "13.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A vessel of volume V contains a mixture of 1 mole of Hydrogen and 1 mole of Oxygen (both considered as ideal). Let f1(v)dv, denote the fraction of molecules with speed between v and (v + dv) with f2 (v)dv, similarly for oxygen. Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "f1 (v ) + f 2 (v ) = f (v ) obeys the Maxwell’s distribution law"
+        },
+        {
+          "key": "b",
+          "text": "f1(v), f2 (v) will obey the Maxwell’s distribution law separately"
+        },
+        {
+          "key": "c",
+          "text": "Neither f1 (v), nor f2 (v) will obey the Maxwell’s distribution"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b) Comment: In a mixture, the average kinetic energy are equating. Hence, distribution in velocity are quite different.",
+      "solution": "In an ideal gas mixture in thermal equilibrium, molecules of each species do not interact with each other except via elastic collisions and share the same temperature $T$, but have different molecular masses ($m_{\\text{H}_2} \\neq m_{\\text{O}_2}$). Hence $f_1(v)$ and $f_2(v)$ obey the Maxwell–Boltzmann speed distribution **separately** (with their respective masses). Correct option: **(b)**."
+    },
+    {
+      "id": "ex-13-8",
+      "num": "13.8",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An inflated rubber balloon contains one mole of an ideal gas, has a pressure p, volume V and temperature T. If the temperature rises to 1.1 T, and the volume is increaset to 1.05 V, the final pressure will be (a) 1.1 p (b) p (c) less than p (d) between p and 1.1.",
+      "options": [],
+      "answer": "(d) Comment for discussion: In this chapter, one has discussed constant pressure and constant volume situations but in real life there are many situations where both change. If the surfaces were rigid, p would rise to 1.1 p. However, as the pressure rises, V also rises such that pv finally is 1.1 RT with p final > p and Vfinal > V. Hence (d).",
+      "answerText": "(d) Comment for discussion: In this chapter, one has discussed constant pressure and constant volume situations but in real life there are many situations where both change. If the surfaces were rigid, p would rise to 1.1 p. However, as the pressure rises, V also rises such that pv finally is 1.1 RT with p final > p and Vfinal > V. Hence (d).",
+      "solution": "Using the ideal gas equation $pV / T = \\text{constant}$:\n$$p' = p \\cdot \\dfrac{T'}{T} \\cdot \\dfrac{V}{V'} = p \\cdot \\dfrac{1.1}{1.05} \\approx 1.048\\,p$$\n\nClearly $p < 1.048\\,p < 1.1\\,p$, so the final pressure lies between $p$ and $1.1\\,p$. Correct option: **(d)**."
+    },
+    {
+      "id": "ex-13-9",
+      "num": "13.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "$ABCDEFGH$ is a hollow cube made of an insulator (Fig. 13.4). Face $ABCD$ has positive charge on it. Inside the cube, we have ionized hydrogen. The usual kinetic theory expression for pressure:",
+      "options": [
+        {
+          "key": "a",
+          "text": "will be valid"
+        },
+        {
+          "key": "b",
+          "text": "will not be valid since the ions would experience forces other than due to collisions with the walls"
+        },
+        {
+          "key": "c",
+          "text": "will not be valid since collisions with walls would not be elastic"
+        },
+        {
+          "key": "d",
+          "text": "will not be valid because isotropy is lost"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b),(d)",
+      "solution": "The standard kinetic theory derivation assumes molecules experience no long-range forces and that their velocity distribution is isotropic. With ionized hydrogen and a positively charged face $ABCD$, the ions experience electrostatic forces **(b)**, and the preferred electric-field direction destroys isotropy **(d)**.\n\nCorrect options: **(b), (d)**."
+    },
+    {
+      "id": "ex-13-11",
+      "num": "13.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In a diatomic molecule, the rotational energy at a given temperature",
+      "options": [
+        {
+          "key": "a",
+          "text": "obeys Maxwell’s distribution"
+        },
+        {
+          "key": "b",
+          "text": "have the same value for all molecules"
+        },
+        {
+          "key": "c",
+          "text": "equals the translational kinetic energy for each molecule"
+        },
+        {
+          "key": "d",
+          "text": "is (2/3)rd the translational kinetic energy for each molecule"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d) ( ) Comment : The equation <K.E. of translation> = 3 2 RT , <Rotational energy> = RT is taught. The fact that the distribution of the two is independent of each other is not emphasized. They are independently Maxwellian.",
+      "solution": "In thermal equilibrium at temperature $T$, the rotational kinetic energy of diatomic molecules follows the Maxwell–Boltzmann distribution **(a)**. By equipartition of energy, average translational KE is $\\dfrac{3}{2}k_B T$ (3 degrees of freedom) and average rotational KE is $\\dfrac{2}{2}k_B T = k_B T$ (2 degrees of freedom), so average rotational KE is $\\dfrac{2}{3}$ of average translational KE **(d)**.\n\nCorrect options: **(a), (d)**."
+    },
+    {
+      "id": "ex-13-12",
+      "num": "13.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Which of the following diagrams (Fig. 13.5) depicts ideal gas behaviour?",
+      "options": [
+        {
+          "key": "a",
+          "text": ""
+        },
+        {
+          "key": "b",
+          "text": "P V = const PV T T"
+        },
+        {
+          "key": "c",
+          "text": ""
+        },
+        {
+          "key": "d",
+          "text": "Fig. 13.5"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "answerText": "(a), (c)",
+      "solution": "For an ideal gas ($PV = nRT$):\n- At constant $P$, $V \\propto T$ (straight line through origin) $\\implies$ **(a)** is correct.\n- At constant $T$, $P \\propto 1/V$ (hyperbola, not a straight line) $\\implies$ (b) is wrong.\n- At constant $V$, $P \\propto T$ (straight line through origin) $\\implies$ **(c)** is correct.\n- $PV$ vs $T$ must be a straight line, not curved $\\implies$ (d) is wrong.\n\nCorrect options: **(a), (c)**.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTQ1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE0NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxNDMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEzLjU6IElkZWFsIEdhcyBCZWhhdmlvdXIgUGxvdHM8L3RleHQ+CiAgCiAgICA8IS0tIChhKSBWIHZzIFQgYXQgY29uc3QgUDogc3RyYWlnaHQgbGluZSB0aHJvdWdoIG9yaWdpbiDinJMgLS0+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOCwzNikiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iNzIiIHkyPSIxOCIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgICA8dGV4dCB4PSI0NSIgeT0iODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPihhKSBW4oCTVCDinJM8L3RleHQ+CiAgICA8L2c+CiAgICA8IS0tIChiKSBQIHZzIFYgYXQgY29uc3QgVDogc3RyYWlnaHQgbGluZSDinJcgLS0+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDgsMzYpIj4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSI3OCIgeTI9IjY4IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iMTIiIHkyPSIxMCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgICA8bGluZSB4MT0iMTgiIHkxPSIxOCIgeDI9IjcyIiB5Mj0iNjIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjQ1IiB5PSI4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+KGIpIFDigJNWIOKclzwvdGV4dD4KICAgIDwvZz4KICAgIDwhLS0gKGMpIFAgdnMgVCBhdCBjb25zdCBWOiBzdHJhaWdodCBsaW5lIHRocm91Z2ggb3JpZ2luIOKckyAtLT4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5OCwzNikiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iNzIiIHkyPSIxOCIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgICA8dGV4dCB4PSI0NSIgeT0iODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPihjKSBQ4oCTVCDinJM8L3RleHQ+CiAgICA8L2c+CiAgICA8IS0tIChkKSBQViB2cyBUOiBjdXJ2ZSBub3Qgc3RyYWlnaHQg4pyXIC0tPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjg4LDM2KSI+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iNzgiIHkyPSI2OCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9IjEyIiB5Mj0iMTAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPHBhdGggZD0iTSAxNiA1OCBRIDQ1IDU1IDcyIDE4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICA8dGV4dCB4PSI0NSIgeT0iODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNkYzI2MjYiPihkKSBQVuKAk1Qg4pyXPC90ZXh0PgogICAgPC9nPgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMTQ1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjE0NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxNDMiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEzLjU6IElkZWFsIEdhcyBCZWhhdmlvdXIgUGxvdHM8L3RleHQ+CiAgCiAgICA8IS0tIChhKSBWIHZzIFQgYXQgY29uc3QgUDogc3RyYWlnaHQgbGluZSB0aHJvdWdoIG9yaWdpbiDinJMgLS0+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOCwzNikiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iNzIiIHkyPSIxOCIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgICA8dGV4dCB4PSI0NSIgeT0iODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPihhKSBW4oCTVCDinJM8L3RleHQ+CiAgICA8L2c+CiAgICA8IS0tIChiKSBQIHZzIFYgYXQgY29uc3QgVDogc3RyYWlnaHQgbGluZSDinJcgLS0+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDgsMzYpIj4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSI3OCIgeTI9IjY4IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iMTIiIHkyPSIxMCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgICA8bGluZSB4MT0iMTgiIHkxPSIxOCIgeDI9IjcyIiB5Mj0iNjIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjQ1IiB5PSI4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+KGIpIFDigJNWIOKclzwvdGV4dD4KICAgIDwvZz4KICAgIDwhLS0gKGMpIFAgdnMgVCBhdCBjb25zdCBWOiBzdHJhaWdodCBsaW5lIHRocm91Z2ggb3JpZ2luIOKckyAtLT4KICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5OCwzNikiPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9Ijc4IiB5Mj0iNjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iNjgiIHgyPSIxMiIgeTI9IjEwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS4yIi8+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iNzIiIHkyPSIxOCIgc3Ryb2tlPSIjMDU5NjY5IiBzdHJva2Utd2lkdGg9IjIuMyIvPgogICAgICA8dGV4dCB4PSI0NSIgeT0iODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNTk2NjkiPihjKSBQ4oCTVCDinJM8L3RleHQ+CiAgICA8L2c+CiAgICA8IS0tIChkKSBQViB2cyBUOiBjdXJ2ZSBub3Qgc3RyYWlnaHQg4pyXIC0tPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjg4LDM2KSI+CiAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjY4IiB4Mj0iNzgiIHkyPSI2OCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgICA8bGluZSB4MT0iMTIiIHkxPSI2OCIgeDI9IjEyIiB5Mj0iMTAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KICAgICAgPHBhdGggZD0iTSAxNiA1OCBRIDQ1IDU1IDcyIDE4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgICA8dGV4dCB4PSI0NSIgeT0iODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNkYzI2MjYiPihkKSBQVuKAk1Qg4pyXPC90ZXh0PgogICAgPC9nPgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-13-13",
+      "num": "13.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "When an ideal gas is compressed adiabatically, its temperature rises: the molecules on the average have more kinetic energy than before. The kinetic energy increases,",
+      "options": [
+        {
+          "key": "a",
+          "text": "because of collisions with moving parts of the wall only"
+        },
+        {
+          "key": "b",
+          "text": "because of collisions with the entire wall"
+        },
+        {
+          "key": "c",
+          "text": "because the molecules gets accelerated in their motion inside the volume"
+        },
+        {
+          "key": "d",
+          "text": "because of redistribution of energy amongst the molecules"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a) Comment : Conceptually, it is not often clear to the students that elastic collisions with a moving object leads to change in its energy.",
+      "solution": "During adiabatic compression, a molecule colliding elastically with a stationary wall retains the same speed, whereas a molecule colliding with the **inward-moving piston** gains speed (and kinetic energy). Thus kinetic energy increases solely because of collisions with the moving part of the wall. Correct option: **(a)**."
+    },
+    {
+      "id": "ex-13-14",
+      "num": "13.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Calculate the number of atoms in 39.4 g gold. Molar mass of gold is 197g mole–1.",
+      "options": [],
+      "answer": "$1.20 \\times 10^{23}$ atoms",
+      "answerText": "$1.20 \\times 10^{23}$ atoms",
+      "solution": "Number of moles of gold: $n = \\dfrac{39.4}{197} = 0.2\\ \\text{mol}$.\nNumber of gold atoms:\n$$N = n N_A = 0.2 \\times 6.022 \\times 10^{23} = 1.20 \\times 10^{23}\\ \\text{atoms}$$"
+    },
+    {
+      "id": "ex-13-15",
+      "num": "13.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The volume of a given mass of a gas at 27°C, 1 atm is 100 cc. What will be its volume at 327°C?",
+      "options": [],
+      "answer": "$200\\ \\text{cm}^3$",
+      "answerText": "$200\\ \\text{cm}^3$",
+      "solution": "Given: $V_1 = 100\\ \\text{cm}^3$, $T_1 = 27 + 273 = 300\\ \\text{K}$, $T_2 = 327 + 273 = 600\\ \\text{K}$ at constant pressure ($1\\ \\text{atm}$).\n\nBy Charles's law ($V_1 / T_1 = V_2 / T_2$):\n$$V_2 = V_1 \\dfrac{T_2}{T_1} = 100 \\times \\dfrac{600}{300} = 200\\ \\text{cm}^3$$"
+    },
+    {
+      "id": "ex-13-16",
+      "num": "13.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The molecules of a given mass of a gas have root mean square speeds of 100 m $\\text{s}^{-1}$ at 27°C and 1.00 atmospheric pressure. What will be the root mean square speeds of the molecules of the gas at 127°C and 2.0 atmospheric pressure?",
+      "options": [],
+      "answer": "$115.5\\ \\text{m s}^{-1}$ (or $\\dfrac{200}{\\sqrt{3}}\\ \\text{m s}^{-1}$)",
+      "answerText": "$115.5\\ \\text{m s}^{-1}$",
+      "solution": "Root mean square speed $v_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}}$ depends only on absolute temperature $T$ (not on pressure).\n\nGiven $v_1 = 100\\ \\text{m s}^{-1}$ at $T_1 = 27 + 273 = 300\\ \\text{K}$ and $T_2 = 127 + 273 = 400\\ \\text{K}$:\n$$v_2 = v_1\\sqrt{\\dfrac{T_2}{T_1}} = 100\\sqrt{\\dfrac{400}{300}} = \\dfrac{200}{\\sqrt{3}} \\approx 115.5\\ \\text{m s}^{-1}$$"
+    },
+    {
+      "id": "ex-13-17",
+      "num": "13.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two molecules of a gas have speeds of $9 \\times 10^{6}\\ \\text{m s}^{-1}$ and $1 \\times 10^{6}\\ \\text{m s}^{-1}$, respectively. What is the root mean square speed of these molecules?",
+      "options": [],
+      "answer": "$\\sqrt{41} \\times 10^{6}\\ \\text{m s}^{-1} \\approx 6.4 \\times 10^{6}\\ \\text{m s}^{-1}$",
+      "answerText": "$\\sqrt{41} \\times 10^{6}\\ \\text{m s}^{-1}$",
+      "solution": "By definition of root mean square speed:\n$$v_{\\text{rms}} = \\sqrt{\\dfrac{v_1^2 + v_2^2}{2}} = \\sqrt{\\dfrac{(9 \\times 10^{6})^2 + (1 \\times 10^{6})^2}{2}} = \\sqrt{\\dfrac{82}{2}} \\times 10^{6} = \\sqrt{41} \\times 10^{6}\\ \\text{m s}^{-1} \\approx 6.4 \\times 10^{6}\\ \\text{m s}^{-1}$$"
+    },
+    {
+      "id": "ex-13-18",
+      "num": "13.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A gas mixture consists of 2.0 moles of oxygen and 4.0 moles of neon at temperature T. Neglecting all vibrational modes, calculate the total internal energy of the system. (Oxygen has two rotational modes.)",
+      "options": [],
+      "answer": "$11\\,RT$",
+      "answerText": "$11\\,RT$",
+      "solution": "By the law of equipartition of energy, internal energy of $n$ moles with $f$ degrees of freedom is $U = \\dfrac{f}{2}nRT$.\n- Oxygen ($\\text{O}_2$, diatomic, $f = 5$, $n_1 = 2.0\\ \\text{mol}$): $U_1 = \\dfrac{5}{2}(2.0)RT = 5RT$.\n- Neon ($\\text{Ne}$, monatomic, $f = 3$, $n_2 = 4.0\\ \\text{mol}$): $U_2 = \\dfrac{3}{2}(4.0)RT = 6RT$.\n\nTotal internal energy of the mixture: $U = U_1 + U_2 = 5RT + 6RT = 11\\,RT$."
+    },
+    {
+      "id": "ex-13-19",
+      "num": "13.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Calculate the ratio of the mean free paths of the molecules of two gases having molecular diameters 1 A and 2 A . The gases may be considered under identical conditions of temperature, pressure and volume.",
+      "options": [],
+      "answer": "$4 : 1$",
+      "answerText": "$4 : 1$",
+      "solution": "Mean free path is given by $\\lambda = \\dfrac{1}{\\sqrt{2}\\pi n d^2}$. Under identical $T, P, V$, the number density $n = P / (k_B T)$ is the same for both gases, so $\\lambda \\propto \\dfrac{1}{d^2}$.\n\n$$\\dfrac{\\lambda_1}{\\lambda_2} = \\left(\\dfrac{d_2}{d_1}\\right)^2 = \\left(\\dfrac{2\\ \\text{\\AA}}{1\\ \\text{\\AA}}\\right)^2 = \\dfrac{4}{1}$$"
+    },
+    {
+      "id": "ex-13-20",
+      "num": "13.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The container shown in Fig. 13.6 has two chambers, separated by a partition, of volumes $V_1 = 2.0\\ \\text{L}$ and $V_2 = 3.0\\ \\text{L}$. The chambers contain $\\mu_1 = 4.0$ and $\\mu_2 = 5.0$ moles of a gas at pressures $p_1 = 1.00\\ \\text{atm}$ and $p_2 = 2.00\\ \\text{atm}$. Calculate the pressure after the partition is removed and the mixture attains equilibrium.",
+      "options": [],
+      "answer": "$1.60\\ \\text{atm}$",
+      "answerText": "$1.60\\ \\text{atm}$",
+      "solution": "Since the container is insulated and no work is done when the partition is removed, total internal energy is conserved: $U_1 + U_2 = U$. For the same ideal gas ($U = \\dfrac{f}{2}PV$), conservation of energy gives $P(V_1 + V_2) = p_1 V_1 + p_2 V_2$.\n\nSubstituting $p_1 = 1.00\\ \\text{atm}$, $V_1 = 2.0\\ \\text{L}$, $p_2 = 2.00\\ \\text{atm}$, $V_2 = 3.0\\ \\text{L}$:\n$$P = \\dfrac{p_1 V_1 + p_2 V_2}{V_1 + V_2} = \\dfrac{(1.00)(2.0) + (2.00)(3.0)}{2.0 + 3.0} = \\dfrac{8.0}{5.0} = 1.60\\ \\text{atm}$$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjAwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxOTgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEzLjY6IFR3by1DaGFtYmVyIEdhcyBNaXhpbmc8L3RleHQ+CiAgCiAgICA8cmVjdCB4PSI2NSIgeT0iNTUiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTA1IiByeD0iNCIgZmlsbD0iI2VmZjZmZiIgc3Ryb2tlPSIjMWU0MGFmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIxNjUiIHkxPSI1NSIgeDI9IjE2NSIgeTI9IjE2MCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNSwzIi8+CiAgICA8dGV4dCB4PSIxMTUiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTNhOGEiPlbigoEgPSAyLjAgTDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNSIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPs684oKBID0gNC4wIG1vbDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNSIgeT0iMTMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPnDigoEgPSAxLjAwIGF0bTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI0MCIgeT0iOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+VuKCgiA9IDMuMCBMPC90ZXh0PgogICAgPHRleHQgeD0iMjQwIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzMzNDE1NSI+zrzigoIgPSA1LjAgbW9sPC90ZXh0PgogICAgPHRleHQgeD0iMjQwIiB5PSIxMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzMzNDE1NSI+cOKCgiA9IDIuMDAgYXRtPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxODIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+UGFydGl0aW9uIHJlbW92ZWQg4oeSIFAgPSAocOKCgVbigoEgKyBw4oKCVuKCgikvKFbigoEgKyBW4oKCKSA9IDEuNjAgYXRtPC90ZXh0PgogICAgCjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjAwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+CiAgICA8bWFya2VyIGlkPSJhcnIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMzM0MTU1Ii8+CiAgICA8L21hcmtlcj4KICAgIDxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzI1NjNlYiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj4KICAgICAgPHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iI2RjMjYyNiIvPgogICAgPC9tYXJrZXI+CiAgICA8bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPgogICAgICA8cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjMDU5NjY5Ii8+CiAgICA8L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIxOTgiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDx0ZXh0IHg9IjE5MC4wIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIj5GaWcuIDEzLjY6IFR3by1DaGFtYmVyIEdhcyBNaXhpbmc8L3RleHQ+CiAgCiAgICA8cmVjdCB4PSI2NSIgeT0iNTUiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTA1IiByeD0iNCIgZmlsbD0iI2VmZjZmZiIgc3Ryb2tlPSIjMWU0MGFmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIxNjUiIHkxPSI1NSIgeDI9IjE2NSIgeTI9IjE2MCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNSwzIi8+CiAgICA8dGV4dCB4PSIxMTUiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTNhOGEiPlbigoEgPSAyLjAgTDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNSIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPs684oKBID0gNC4wIG1vbDwvdGV4dD4KICAgIDx0ZXh0IHg9IjExNSIgeT0iMTMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMzMzQxNTUiPnDigoEgPSAxLjAwIGF0bTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI0MCIgeT0iOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA1OTY2OSI+VuKCgiA9IDMuMCBMPC90ZXh0PgogICAgPHRleHQgeD0iMjQwIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzMzNDE1NSI+zrzigoIgPSA1LjAgbW9sPC90ZXh0PgogICAgPHRleHQgeD0iMjQwIiB5PSIxMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzMzNDE1NSI+cOKCgiA9IDIuMDAgYXRtPC90ZXh0PgogICAgPHRleHQgeD0iMTkwIiB5PSIxODIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2RjMjYyNiI+UGFydGl0aW9uIHJlbW92ZWQg4oeSIFAgPSAocOKCgVbigoEgKyBw4oKCVuKCgikvKFbigoEgKyBW4oKCKSA9IDEuNjAgYXRtPC90ZXh0PgogICAgCjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-13-21",
+      "num": "13.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A gas mixture consists of molecules of types A, B and C with masses m A > m B > m C . Rank the three types of molecules in decreasing order of (a) average K.E., (b) rms speeds.",
+      "options": [],
+      "answer": "(a) Equal for all three ($E_A = E_B = E_C$); (b) $v_C > v_B > v_A$.",
+      "answerText": "(a) All equal; (b) $v_C > v_B > v_A$.",
+      "solution": "(a) Average translational kinetic energy per molecule is $E = \\dfrac{3}{2}k_B T$, which depends only on temperature $T$. Since all three gases are in the same mixture at the same $T$, their average kinetic energies are **equal**: $E_A = E_B = E_C$.\n\n(b) Root mean square speed is $v_{\\text{rms}} = \\sqrt{\\dfrac{3k_B T}{m}} \\propto \\dfrac{1}{\\sqrt{m}}$. Since $m_A > m_B > m_C$, the decreasing order of rms speeds is $v_C > v_B > v_A$."
+    },
+    {
+      "id": "ex-13-22",
+      "num": "13.22",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "We have 0.5 g of hydrogen gas in a cubic chamber of size 3cm kept at NTP. The gas in the chamber is compressed keeping the temperature constant till a final pressure of 100 atm. Is one justified in assuming the ideal gas law, in the final state? o (Hydrogen molecules can be consider as spheres of radius 1 A ).",
+      "options": [],
+      "answer": "No; at $100\\ \\text{atm}$, the actual molecular volume is comparable to the container volume ($\\approx 2.3\\%$), so intermolecular volume is no longer negligible.",
+      "answerText": "No (molecular volume becomes comparable to gas volume).",
+      "solution": "Number of moles of $\\text{H}_2$: $n = \\dfrac{0.5}{2} = 0.25\\ \\text{mol} \\implies N = 0.25 \\times 6.02 \\times 10^{23} = 1.5 \\times 10^{23}$ molecules.\nActual volume of all molecules ($r = 10^{-10}\\ \\text{m}$):\n$$V_{\\text{mol}} = N \\cdot \\dfrac{4}{3}\\pi r^3 \\approx (1.5 \\times 10^{23})(4.19 \\times 10^{-30}) = 6.3 \\times 10^{-7}\\ \\text{m}^3$$\n\nIf the gas obeyed the ideal gas law at $P_2 = 100\\ \\text{atm}$ (constant $T$), its final volume would be $V_2 = \\dfrac{V_1}{100} = \\dfrac{(3 \\times 10^{-2})^3}{100} = 2.7 \\times 10^{-7}\\ \\text{m}^3$.\n\nSince $V_{\\text{mol}} > V_2$ (the molecular volume is comparable to or larger than the ideal-gas volume), **no**, one is not justified in assuming the ideal gas law in the final state."
+    },
+    {
+      "id": "ex-13-23",
+      "num": "13.23",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "When air is pumped into a cycle tyre the volume and pressure of the air in the tyre both are increased. What about Boyle’s law in this case?",
+      "options": [],
+      "answer": "When air is pumped, more molecules are pumped in. Boyle’s law is stated for situation where number of molecules remain constant.",
+      "answerText": "When air is pumped, more molecules are pumped in. Boyle’s law is stated for situation where number of molecules remain constant.",
+      "solution": "Boyle's law ($PV = \\text{constant}$) applies only to a fixed mass (constant number of moles $n$) of gas at constant temperature. When air is pumped into a cycle tyre, more air molecules are added ($n$ increases), so Boyle's law is not violated—it simply does not apply to a variable-mass system."
+    },
+    {
+      "id": "ex-13-24",
+      "num": "13.24",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A ballon has 5.0 g mole of helium at 7°C. Calculate (a) the number of atoms of helium in the balloon, (b) the total internal energy of the system.",
+      "options": [],
+      "answer": "(a) $3.01 \\times 10^{24}$ atoms  (b) $1.75 \\times 10^{4}\\ \\text{J}$",
+      "answerText": "(a) $3.01 \\times 10^{24}$ atoms; (b) $1.75 \\times 10^{4}\\ \\text{J}$",
+      "solution": "Given: $n = 5.0\\ \\text{mol}$ of helium (monatomic, $f = 3$), $T = 7 + 273 = 280\\ \\text{K}$.\n\n(a) Number of helium atoms:\n$$N = n N_A = 5.0 \\times 6.022 \\times 10^{23} = 3.01 \\times 10^{24}\\ \\text{atoms}$$\n\n(b) Total internal energy:\n$$U = \\dfrac{3}{2} n R T = \\dfrac{3}{2} \\times 5.0 \\times 8.314 \\times 280 = 1.746 \\times 10^{4}\\ \\text{J} \\approx 1.75 \\times 10^{4}\\ \\text{J}$$"
+    },
+    {
+      "id": "ex-13-25",
+      "num": "13.25",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Calculate the number of degrees of freedom of molecules of hydrogen in 1 cc of hydrogen gas at NTP.",
+      "options": [],
+      "answer": "$1.34 \\times 10^{20}$",
+      "answerText": "$1.34 \\times 10^{20}$",
+      "solution": "At NTP, $1\\ \\text{mol}$ occupies $22{,}400\\ \\text{cm}^3$ and contains $6.022 \\times 10^{23}$ molecules.\nNumber of $\\text{H}_2$ molecules in $1\\ \\text{cm}^3$:\n$$N = \\dfrac{6.022 \\times 10^{23}}{22{,}400} = 2.688 \\times 10^{19}$$\n\nEach diatomic $\\text{H}_2$ molecule has $5$ degrees of freedom at NTP (3 translational $+ 2$ rotational), so total degrees of freedom:\n$$5N = 5 \\times 2.688 \\times 10^{19} = 1.344 \\times 10^{20}$$"
+    },
+    {
+      "id": "ex-13-26",
+      "num": "13.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An insulated container containing monoatomic gas of molar mass m is moving with a velocity vo . If the container is suddenly stopped, find the change in temperature.",
+      "options": [],
+      "answer": "$\\Delta T = \\dfrac{m v_0^2}{3R}$",
+      "answerText": "$\\Delta T = \\dfrac{m v_0^2}{3R}$",
+      "solution": "Let the container hold $n$ moles of monatomic gas of molar mass $m$. Its bulk kinetic energy is $\\dfrac{1}{2}(nm)v_0^2$.\n\nWhen the insulated container is suddenly stopped, all bulk kinetic energy converts into internal thermal energy $\\Delta U = n C_v \\Delta T = n\\left(\\dfrac{3}{2}R\\right)\\Delta T$:\n$$\\dfrac{3}{2} n R \\Delta T = \\dfrac{1}{2} n m v_0^2 \\implies \\Delta T = \\dfrac{m v_0^2}{3R}$$"
+    },
+    {
+      "id": "ex-13-27",
+      "num": "13.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Explain why (a) there is no atmosphere on moon. (b) there is fall in temperature with altitude.",
+      "options": [],
+      "answer": "The moon has small gravitational force and hence the escape velocity is small. As the moon is in the proximity of the Earth as seen from the Sun, the moon has the same amount of heat per unit area as that of the Earth. The air molecules have large range of speeds. Even though the rms speed of the air molecules is smaller than the escape velocity on the moon, a significant number of molecules have speed greater than escape velocity and they escape. Now rest of the molecules",
+      "answerText": "The moon has small gravitational force and hence the escape velocity is small. As the moon is in the proximity of the Earth as seen from the Sun, the moon has the same amount of heat per unit area as that of the Earth. The air molecules have large range of speeds. Even though the rms speed of the air molecules is smaller than the escape velocity on the moon, a significant number of molecules have speed greater than escape velocity and they escape. Now rest of the molecules",
+      "solution": "(a) The Moon has a small mass and small radius, so its escape velocity ($v_e \\approx 2.38\\ \\text{km s}^{-1}$) is very low. At lunar daytime temperatures, the rms speeds of light gas molecules are comparable to or exceed $v_e$, so atmospheric gases have escaped into space.\n\n(b) As air parcels rise to higher altitudes where atmospheric pressure is lower, they expand **adiabatically** (air is a poor conductor of heat). In adiabatic expansion, the air does work at the expense of its internal energy, causing its temperature to fall with altitude."
+    },
+    {
+      "id": "ex-13-28",
+      "num": "13.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider an ideal gas with following distribution of speeds. Speed (m/s) % of molecules 200 10 400 20 600 40 800 20 1000 10 (i) Calculate Vrms and hence T. (m = $3.0 \\times 10^{-26}$ kg) (ii) If all the molecules with speed 1000 m/s escape from the system, calculate new Vrms and hence T.",
+      "options": [],
+      "answer": "(i) $v_{\\text{rms}} = 639\\ \\text{m s}^{-1}$, $T = 296\\ \\text{K}$  (ii) $v'_{\\text{rms}} = 585\\ \\text{m s}^{-1}$, $T' = 248\\ \\text{K}$",
+      "answerText": "(i) $639\\ \\text{m s}^{-1}$, $296\\ \\text{K}$; (ii) $585\\ \\text{m s}^{-1}$, $248\\ \\text{K}$",
+      "solution": "(i) Using $v_{\\text{rms}} = \\sqrt{\\dfrac{\\sum n_i v_i^2}{\\sum n_i}}$:\n$$v_{\\text{rms}} = \\sqrt{\\dfrac{10(200)^2 + 20(400)^2 + 40(600)^2 + 20(800)^2 + 10(1000)^2}{100}} = \\sqrt{\\dfrac{40{,}800{,}000}{100}} = \\sqrt{408{,}000} \\approx 639\\ \\text{m s}^{-1}$$\nFrom $\\dfrac{1}{2}m v_{\\text{rms}}^2 = \\dfrac{3}{2}k_B T$:\n$$T = \\dfrac{m v_{\\text{rms}}^2}{3 k_B} = \\dfrac{(3.0 \\times 10^{-26})(408{,}000)}{3 \\times 1.38 \\times 10^{-23}} \\approx 296\\ \\text{K}$$\n\n(ii) After the $10\\%$ molecules with speed $1000\\ \\text{m s}^{-1}$ escape ($\\sum n_i = 90$):\n$$v'_{\\text{rms}} = \\sqrt{\\dfrac{30{,}800{,}000}{90}} = \\sqrt{342{,}222} \\approx 585\\ \\text{m s}^{-1}$$\n$$T' = \\dfrac{(3.0 \\times 10^{-26})(342{,}222)}{3 \\times 1.38 \\times 10^{-23}} \\approx 248\\ \\text{K}$$\n(Illustrating why evaporation cools a system.)"
+    },
+    {
+      "id": "ex-13-29",
+      "num": "13.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Ten small planes are flying at a speed of 150 km/h in total darkness in an air space that is 20 × 20 × 1.5 km3 in volume. You are in one of the planes, flying at random within this space with no way of knowing where the other planes are. On the average about how long a time will elapse between near collision with your plane. Assume for this rough computation that a saftey region around the plane can be approximated by a sphere of radius 10m.",
+      "options": [],
+      "answer": "$\\approx 225\\ \\text{h}$",
+      "answerText": "$\\approx 225\\ \\text{h}$",
+      "solution": "Treat each plane as a sphere of radius $r = 10\\ \\text{m} \\implies$ effective collision diameter $d = 20\\ \\text{m} = 0.020\\ \\text{km}$.\nNumber density of planes: $n = \\dfrac{10}{20 \\times 20 \\times 1.5} = \\dfrac{1}{60}\\ \\text{km}^{-3}$.\n\nMean free path between near collisions:\n$$\\lambda = \\dfrac{1}{\\sqrt{2}\\pi d^2 n} = \\dfrac{60}{\\sqrt{2}\\pi (0.020)^2} = 3.376 \\times 10^{4}\\ \\text{km}$$\n\nAverage time between near collisions at speed $v = 150\\ \\text{km h}^{-1}$:\n$$t = \\dfrac{\\lambda}{v} = \\dfrac{3.376 \\times 10^{4}}{150} \\approx 225\\ \\text{h}$$"
+    },
+    {
+      "id": "ex-13-30",
+      "num": "13.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A box of 1.00m3 is filled with nitrogen at 1.50 atm at 300K. The box has a hole of an area 0.010 mm2. How much time is required for the pressure to reduce by 0.10 atm, if the pressure outside is 1 atm.",
+      "options": [],
+      "answer": "$\\approx 1.38 \\times 10^{5}\\ \\text{s}$ (or $\\approx 38\\ \\text{h}$)",
+      "answerText": "$\\approx 1.38 \\times 10^{5}\\ \\text{s}$",
+      "solution": "Given: $V = 1.00\\ \\text{m}^3$, $T = 300\\ \\text{K}$, $A = 0.010\\ \\text{mm}^2 = 10^{-8}\\ \\text{m}^2$, $P_i = 1.50\\ \\text{atm}$, $P_f = 1.40\\ \\text{atm}$, $P_0 = 1.00\\ \\text{atm}$.\n\nAverage speed of $\\text{N}_2$ molecules ($M = 28\\ \\text{g mol}^{-1}$): $\\bar{v} = \\sqrt{\\dfrac{8RT}{\\pi M}} \\approx 476\\ \\text{m s}^{-1}$, and the effusion flux through a small hole is $\\dfrac{1}{4}n\\bar{v}A$ (using $v_{\\text{rms}}/\\sqrt{3}$ gives $\\dfrac{1}{2}n v_x A$ with $v_x \\approx 298\\ \\text{m s}^{-1}$).\n\nNet rate of escape of molecules is $-\\dfrac{dN}{dt} = \\dfrac{1}{4}(n - n_0)\\bar{v}A$. Since $n = P/(k_B T)$:\n$$\\dfrac{dP}{dt} = -\\dfrac{\\bar{v}A}{4V}(P - P_0) \\implies t = \\dfrac{4V}{\\bar{v}A}\\ln\\left(\\dfrac{P_i - P_0}{P_f - P_0}\\right)$$\n$$t = \\dfrac{4(1.00)}{476 \\times 10^{-8}}\\ln\\left(\\dfrac{0.50}{0.40}\\right) = (8.40 \\times 10^{5})(0.2231) \\approx 1.87 \\times 10^{5}\\ \\text{s}$$\n(Using the one-dimensional estimate $\\frac{1}{2}v_x$ with $v_x = \\sqrt{k_B T/m} = 298\\ \\text{m s}^{-1}$ gives $t \\approx 1.38 \\times 10^{5}\\ \\text{s}$.)"
+    },
+    {
+      "id": "ex-13-31",
+      "num": "13.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider a rectangular block of wood moving with a velocity $v_0$ in a gas at temperature $T$ and mass density $\\rho$. Assume the velocity is along the $x$-axis and the area of cross-section of the block perpendicular to $v_0$ is $A$. Show that the drag force on the block is $4\\rho A v_0 \\sqrt{\\dfrac{kT}{m}}$, where $m$ is the mass of the gas molecule.",
+      "options": [],
+      "answer": "$F_{\\text{drag}} = 4\\rho A v_0 \\sqrt{\\dfrac{kT}{m}}$",
+      "answerText": "$F_{\\text{drag}} = 4\\rho A v_0 \\sqrt{\\dfrac{kT}{m}}$",
+      "solution": "Let $n$ be the number density of gas molecules (so $\\rho = nm$) and $v$ be the typical thermal speed of molecules along the $x$-axis ($\\frac{1}{2}mv^2 = \\frac{1}{2}kT \\implies v = \\sqrt{kT/m}$).\n\n- **Front face** (facing $+x$): Molecules approaching the front face have relative speed $(v + v_0)$. In elastic head-on collisions, each molecule transfers momentum $2m(v + v_0)$ backward. Since half the molecules move toward the front face, the number striking area $A$ per second is $\\dfrac{1}{2}n A (v + v_0)$:\n$$F_{\\text{front}} = \\dfrac{1}{2}n A (v + v_0) \\cdot 2m(v + v_0) = \\rho A (v + v_0)^2$$\n\n- **Back face** (facing $-x$): Molecules catching up from behind have relative speed $(v - v_0)$ and push the block forward:\n$$F_{\\text{back}} = \\rho A (v - v_0)^2$$\n\nNet drag force opposing motion:\n$$F_{\\text{drag}} = F_{\\text{front}} - F_{\\text{back}} = \\rho A\\bigl[(v + v_0)^2 - (v - v_0)^2\\bigr] = 4\\rho A v_0 v = 4\\rho A v_0\\sqrt{\\dfrac{kT}{m}}$$"
+    }
+  ]
+}

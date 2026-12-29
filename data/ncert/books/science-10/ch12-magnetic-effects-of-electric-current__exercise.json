@@ -1,0 +1,191 @@
+{
+  "bookId": "science-10",
+  "chapterId": "ch12-magnetic-effects-of-electric-current",
+  "chapterTitle": "Magnetic Effects of Electric Current",
+  "section": "exercise",
+  "count": 12,
+  "questions": [
+    {
+      "id": "ex-12-1",
+      "num": "Intext 1.1",
+      "tag": "Intext Set 1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Name two safety measures commonly used in electric circuits and appliances.",
+      "options": [],
+      "answer": "1. **Electric fuse** (protects against overloading and short-circuiting)\n2. **Earthing** (prevents electric shock from metallic appliances)",
+      "answerText": "1. **Electric fuse** (protects against overloading and short-circuiting)\n2. **Earthing** (prevents electric shock from metallic appliances)",
+      "solution": "- **Fuse:** Melts and breaks the circuit if current exceeds a safe limit.\n- **Earthing:** Connects metallic bodies of appliances to the earth so any leaked current flows harmlessly to ground instead of giving a shock."
+    },
+    {
+      "id": "ex-12-2",
+      "num": "Intext 1.2",
+      "tag": "Intext Set 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An electric oven of 2 kW power rating is operated in a domestic electric circuit (220 V) that has a current rating of 5 A. What result do you expect? Explain.",
+      "options": [],
+      "answer": "The circuit will **overload** and the **$5\\text{ A}$ fuse will blow/melt** (oven draws $9.09\\text{ A} > 5\\text{ A}$).",
+      "answerText": "The circuit will **overload** and the **$5\\text{ A}$ fuse will blow/melt** (oven draws $9.09\\text{ A} > 5\\text{ A}$).",
+      "solution": "Current drawn by the $2\\text{ kW}$ ($2000\\text{ W}$) oven at $220\\text{ V}$:\n$$I = \\frac{P}{V} = \\frac{2000}{220} = 9.09\\text{ A}$$\nSince $9.09\\text{ A}$ exceeds the $5\\text{ A}$ circuit rating, overloading occurs and the fuse melts (or fire hazard arises if no fuse is present)."
+    },
+    {
+      "id": "ex-12-3",
+      "num": "Intext 1.3",
+      "tag": "Intext Set 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What precautions should be taken to avoid the overloading of domestic electric circuits?",
+      "options": [],
+      "answer": "Avoid connecting too many high-power appliances to a single socket, use proper fuses/MCBs, avoid faulty appliances, and keep high-power appliances on separate $15\\text{ A}$ circuits.",
+      "answerText": "Avoid connecting too many high-power appliances to a single socket, use proper fuses/MCBs, avoid faulty appliances, and keep high-power appliances on separate $15\\text{ A}$ circuits.",
+      "solution": "- Do not plug too many appliances into one socket.\n- Do not run multiple high-power devices simultaneously on a low-rating circuit.\n- Always install a proper fuse or MCB in series with the live wire and inspect insulation regularly."
+    },
+    {
+      "id": "ex-12-4",
+      "num": "12.1",
+      "tag": "NCERT Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following correctly describes the magnetic field near a long straight wire?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The field consists of straight lines perpendicular to the wire."
+        },
+        {
+          "key": "B",
+          "text": "The field consists of straight lines parallel to the wire."
+        },
+        {
+          "key": "C",
+          "text": "The field consists of radial lines originating from the wire."
+        },
+        {
+          "key": "D",
+          "text": "The field consists of concentric circles centred on the wire."
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "(D) The field consists of concentric circles centred on the wire.",
+      "solution": "By the Right-Hand Thumb Rule, magnetic field lines around a straight current-carrying wire form **concentric circles** in planes perpendicular to the wire."
+    },
+    {
+      "id": "ex-12-5",
+      "num": "12.2",
+      "tag": "NCERT Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "At the time of short circuit, the current in the circuit",
+      "options": [
+        {
+          "key": "A",
+          "text": "reduces substantially."
+        },
+        {
+          "key": "B",
+          "text": "does not change."
+        },
+        {
+          "key": "C",
+          "text": "increases heavily."
+        },
+        {
+          "key": "D",
+          "text": "vary continuously."
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "(C) increases heavily.",
+      "solution": "During a short circuit, live and neutral wires touch directly, dropping resistance nearly to zero so the current **increases heavily**."
+    },
+    {
+      "id": "ex-12-6",
+      "num": "12.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "State whether the following statements are true or false.\n(a) The field at the centre of a long circular coil carrying current will be parallel straight lines.\n(b) A wire with a green insulation is usually the live wire of an electric supply.",
+      "options": [],
+      "answer": "(a) True\n(b) False",
+      "answerText": "(a) True\n(b) False",
+      "solution": "**(a) True:** Inside a long current-carrying solenoid (circular coil), the magnetic field is uniform and represented by parallel straight lines.\n**(b) False:** Green insulation is used for the **earth wire** (live wire has red/brown insulation)."
+    },
+    {
+      "id": "ex-12-7",
+      "num": "12.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "List two methods of producing magnetic fields.",
+      "options": [],
+      "answer": "1. Using a permanent magnet (e.g., bar or horseshoe magnet)\n2. Passing electric current through a conductor or solenoid (electromagnet)",
+      "answerText": "1. Using a permanent magnet (e.g., bar or horseshoe magnet)\n2. Passing electric current through a conductor or solenoid (electromagnet)",
+      "solution": "Magnetic fields can be produced by:\n- **Permanent magnets** (bar magnet, circular magnet).\n- **Current-carrying conductors** (straight wire, circular loop, or solenoid)."
+    },
+    {
+      "id": "ex-12-8",
+      "num": "12.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "When is the force experienced by a current–carrying conductor placed in a magnetic field largest?",
+      "options": [],
+      "answer": "When the direction of current is **perpendicular ($90^\\circ$)** to the direction of the magnetic field.",
+      "answerText": "When the direction of current is **perpendicular ($90^\\circ$)** to the direction of the magnetic field.",
+      "solution": "Magnetic force on a current-carrying conductor is maximum when the angle between current and magnetic field is **$90^\\circ$** (and zero when parallel)."
+    },
+    {
+      "id": "ex-12-9",
+      "num": "12.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Imagine that you are sitting in a chamber with your back to one wall. An electron beam, moving horizontally from back wall towards the front wall, is deflected by a strong magnetic field to your right side. What is the direction of magnetic field?",
+      "options": [],
+      "answer": "**Vertically downwards**.",
+      "answerText": "**Vertically downwards**.",
+      "solution": "Electrons move from back wall to front wall, so **conventional current** flows from front wall to back wall. Force (deflection) is to your right.\nBy **Fleming's Left-Hand Rule** (thumb to right, middle finger towards back wall), the forefinger (magnetic field) points **vertically downwards**."
+    },
+    {
+      "id": "ex-12-10",
+      "num": "12.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "State the rule to determine the direction of a (i) magnetic field produced around a straight conductor-carrying current, (ii) force experienced by a current-carrying straight conductor placed in a magnetic field which is perpendicular to it, and\n(iii) current induced in a coil due to its rotation in a magnetic field.",
+      "options": [],
+      "answer": "(i) **Right-Hand Thumb Rule** (Maxwell's corkscrew rule)\n(ii) **Fleming's Left-Hand Rule**",
+      "answerText": "(i) **Right-Hand Thumb Rule** (Maxwell's corkscrew rule)\n(ii) **Fleming's Left-Hand Rule**",
+      "solution": "**(i) Magnetic field around a straight conductor:** **Right-Hand Thumb Rule** — thumb along current, curled fingers give field direction.\n**(ii) Force on a current-carrying conductor in a magnetic field:** **Fleming's Left-Hand Rule** — forefinger along field, middle finger along current, thumb gives force direction."
+    },
+    {
+      "id": "ex-12-11",
+      "num": "12.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "When does an electric short circuit occur?",
+      "options": [],
+      "answer": "When the **live wire** and **neutral wire** come into direct contact due to damaged insulation or a fault in an appliance, causing a sudden huge surge of current.",
+      "answerText": "When the **live wire** and **neutral wire** come into direct contact due to damaged insulation or a fault in an appliance, causing a sudden huge surge of current.",
+      "solution": "Direct contact between live and neutral wires lowers circuit resistance abruptly to nearly zero, producing an excessively large current that can cause sparks or fire."
+    },
+    {
+      "id": "ex-12-12",
+      "num": "12.9",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What is the function of an earth wire? Why is it necessary to earth metallic appliances?",
+      "options": [],
+      "answer": "An earth wire provides a low-resistance conducting path to the ground for leaked current; earthing metallic appliances protects users from severe electric shocks if the live wire touches the metal body.",
+      "answerText": "An earth wire provides a low-resistance conducting path to the ground for leaked current; earthing metallic appliances protects users from severe electric shocks if the live wire touches the metal body.",
+      "solution": "The earth wire connects the metallic casing of appliances (iron, toaster, refrigerator) to a metal plate buried deep in the earth. If insulation fails and the live wire touches the body, current flows safely to earth instead of through the user, keeping the casing at earth potential ($0\\text{ V}$)."
+    }
+  ]
+}

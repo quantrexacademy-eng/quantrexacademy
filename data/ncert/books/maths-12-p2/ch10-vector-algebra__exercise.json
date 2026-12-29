@@ -1,0 +1,1046 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch10-vector-algebra",
+  "chapterTitle": "Vector Algebra",
+  "section": "exercise",
+  "count": 73,
+  "questions": [
+    {
+      "id": "tb-10-1-1",
+      "num": "10.1.1",
+      "tag": "Exercise 10.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Represent graphically a displacement of 40 km, 30° east of north.",
+      "options": [],
+      "answer": "Vector $\\overrightarrow{OP}$ of length $40$ km making $30^\\circ$ east of north",
+      "answerText": "Directed line segment $\\overrightarrow{OP}$ ($40$ km, $30^\\circ$ east of north)",
+      "solution": "**Answer:** Vector $\\overrightarrow{OP}$ of length $40$ km inclined at $30^\\circ$ east of the north axis\n\nChoosing a scale of $1\\text{ cm} = 10\\text{ km}$, draw a directed line segment $\\overrightarrow{OP}$ of length $4\\text{ cm}$ in the first quadrant making an angle of $30^\\circ$ with the north axis towards the east.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjIwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxsaW5lIHgxPSIzNSIgeTE9IjEzMCIgeDI9IjI2NSIgeTI9IjEzMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjE0NSIgeTE9IjIwNSIgeDI9IjE0NSIgeTI9IjI4IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48bGluZSB4MT0iMTQ1IiB5MT0iMTMwIiB4Mj0iMTg2LjAiIHkyPSI1OS4wIiBzdHJva2U9IiMwZDk0ODgiIHN0cm9rZS13aWR0aD0iMi42IiBtYXJrZXItZW5kPSJ1cmwoI2FyclRlYWwpIi8+PHBhdGggZD0iTTE0NSwxMDAgQTMwLDMwIDAgMCwxIDE2MCwxMDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIxNTYiIHk9Ijk2IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTExZDQ4Ij4zMMKwPC90ZXh0Pjx0ZXh0IHg9IjE0NSIgeT0iMjIiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk48L3RleHQ+PHRleHQgeD0iMTQ1IiB5PSIyMTYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiM2NDc0OGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+PHRleHQgeD0iMjcyIiB5PSIxMzQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMzMzQxNTUiPkU8L3RleHQ+PHRleHQgeD0iMjIiIHk9IjEzNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzY0NzQ4YiI+VzwvdGV4dD48dGV4dCB4PSIxOTQuMCIgeT0iNTcuMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4Ij5QICg0MCBrbSk8L3RleHQ+PHRleHQgeD0iMTMzIiB5PSIxNDQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPk88L3RleHQ+PHRleHQgeD0iMTUwLjAiIHk9IjE0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40MCBrbSwgMzDCsCBFYXN0IG9mIE5vcnRoIChTY2FsZTogMSBjbSA9IDEwIGttKTwvdGV4dD48L3N2Zz4=",
+      "solutionFigureCaption": "Graphical representation of 40 km, 30° east of north"
+    },
+    {
+      "id": "tb-10-1-2",
+      "num": "10.1.2",
+      "tag": "Exercise 10.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Classify the following measures as scalars and vectors. (i) 10 kg (ii) 2 meters north-west (iii) 40° (iv) 40 watt (v) 10–19 coulomb (vi) 20 m/s2",
+      "options": [],
+      "answer": "Scalars: (i), (iii), (iv), (v); Vectors: (ii), (vi)",
+      "answerText": "Scalars: (i), (iii), (iv), (v); Vectors: (ii), (vi)",
+      "solution": "**Answer:** Scalars: (i), (iii), (iv), (v); Vectors: (ii), (vi)\n\n(i) $10\\text{ kg}$ (mass) — Scalar\n\n(ii) $2\\text{ m}$ north-west (displacement) — Vector\n\n(iii) $40^\\circ$ (angle) — Scalar\n\n(iv) $40\\text{ watt}$ (power) — Scalar\n\n(v) $10^{-19}\\text{ coulomb}$ (charge) — Scalar\n\n(vi) $20\\text{ m/s}^2$ (acceleration) — Vector."
+    },
+    {
+      "id": "tb-10-1-3",
+      "num": "10.1.3",
+      "tag": "Exercise 10.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Classify the following as scalar and vector quantities. (i) time period (ii) distance (iii) force (iv) velocity (v) work done",
+      "options": [],
+      "answer": "Scalars: (i), (ii), (v); Vectors: (iii), (iv)",
+      "answerText": "Scalars: (i), (ii), (v); Vectors: (iii), (iv)",
+      "solution": "**Answer:** Scalars: (i), (ii), (v); Vectors: (iii), (iv)\n\n(i) Time period — Scalar\n\n(ii) Distance — Scalar\n\n(iii) Force — Vector\n\n(iv) Velocity — Vector\n\n(v) Work done — Scalar."
+    },
+    {
+      "id": "tb-10-1-4",
+      "num": "10.1.4",
+      "tag": "Exercise 10.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In Fig 10.6 (a square), identify the following vectors. (i) Coinitial (ii) Equal (iii) Collinear but not equal",
+      "options": [],
+      "answer": "(i) $\\vec{a}$ and $\\vec{d}$; (ii) $\\vec{b}$ and $\\vec{d}$; (iii) $\\vec{a}$ and $\\vec{c}$",
+      "answerText": "(i) $\\vec{a}, \\vec{d}$; (ii) $\\vec{b}, \\vec{d}$; (iii) $\\vec{a}, \\vec{c}$",
+      "solution": "**Answer:** (i) $\\vec{a}$ and $\\vec{d}$; (ii) $\\vec{b}$ and $\\vec{d}$; (iii) $\\vec{a}$ and $\\vec{c}$\n\n(i) Coinitial vectors start from the same initial point: $\\vec{a}$ and $\\vec{d}$.\n\n(ii) Equal vectors have the same magnitude and direction: $\\vec{b}$ and $\\vec{d}$.\n\n(iii) Collinear but not equal (parallel with opposite directions): $\\vec{a}$ and $\\vec{c}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMjEwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxsaW5lIHgxPSI4MCIgeTE9IjQ2IiB4Mj0iMjAwIiB5Mj0iNDYiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyVGVhbCkiLz48bGluZSB4MT0iMjAwIiB5MT0iNDYiIHgyPSIyMDAiIHkyPSIxNjYiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyQmx1ZSkiLz48bGluZSB4MT0iMjAwIiB5MT0iMTY2IiB4Mj0iODAiIHkyPSIxNjYiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyUm9zZSkiLz48bGluZSB4MT0iODAiIHkxPSI0NiIgeDI9IjgwIiB5Mj0iMTY2IiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2FyckJsdWUpIi8+PHRleHQgeD0iMTQwLjAiIHk9IjM2IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGQ5NDg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5h4oOXPC90ZXh0Pjx0ZXh0IHg9IjIxNCIgeT0iMTEwLjAiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciPmLig5c8L3RleHQ+PHRleHQgeD0iMTQwLjAiIHk9IjE4NCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2UxMWQ0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Y+KDlzwvdGV4dD48dGV4dCB4PSI2NCIgeT0iMTEwLjAiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciPmTig5c8L3RleHQ+PHRleHQgeD0iMTQwLjAiIHk9IjIwIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpZy4gMTAuNiAoU3F1YXJlKTwvdGV4dD48L3N2Zz4=",
+      "figureCaption": "Fig. 10.6"
+    },
+    {
+      "id": "tb-10-1-5",
+      "num": "10.1.5",
+      "tag": "Exercise 10.1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Answer the following as true or false: (i) $\\vec{a}$ and $-\\vec{a}$ are collinear. (ii) Two collinear vectors are always equal in magnitude. (iii) Two vectors having same magnitude are collinear. (iv) Two collinear vectors having the same magnitude are equal.",
+      "options": [],
+      "answer": "(i) True; (ii) False; (iii) False; (iv) False",
+      "answerText": "(i) True, (ii) False, (iii) False, (iv) False",
+      "solution": "**Answer:** (i) True; (ii) False; (iii) False; (iv) False\n\n(i) True — $\\vec{a}$ and $-\\vec{a}$ are parallel to the same line.\n\n(ii) False — collinear vectors can have different magnitudes (e.g., $\\vec{a}$ and $2\\vec{a}$).\n\n(iii) False — equal-magnitude vectors can point in different directions (e.g., $\\hat{i}$ and $\\hat{j}$).\n\n(iv) False — they may have opposite directions (e.g., $\\vec{a}$ and $-\\vec{a}$)."
+    },
+    {
+      "id": "tb-10-2-1",
+      "num": "10.2.1",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Compute the magnitude of the following vectors: $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$; $\\vec{b} = 2\\hat{i} - 7\\hat{j} - 3\\hat{k}$; $\\vec{c} = \\dfrac{1}{\\sqrt{3}}\\hat{i} + \\dfrac{1}{\\sqrt{3}}\\hat{j} - \\dfrac{1}{\\sqrt{3}}\\hat{k}$.",
+      "options": [],
+      "answer": "$|\\vec{a}| = \\sqrt{3}$, $|\\vec{b}| = \\sqrt{62}$, $|\\vec{c}| = 1$",
+      "answerText": "$|\\vec{a}| = \\sqrt{3}$, $|\\vec{b}| = \\sqrt{62}$, $|\\vec{c}| = 1$",
+      "solution": "**Answer:** $|\\vec{a}| = \\sqrt{3}$, $|\\vec{b}| = \\sqrt{62}$, $|\\vec{c}| = 1$\n\n- $|\\vec{a}| = \\sqrt{1^2 + 1^2 + 1^2} = \\sqrt{3}$\n- $|\\vec{b}| = \\sqrt{2^2 + (-7)^2 + (-3)^2} = \\sqrt{4 + 49 + 9} = \\sqrt{62}$\n- $|\\vec{c}| = \\sqrt{\\dfrac{1}{3} + \\dfrac{1}{3} + \\dfrac{1}{3}} = \\sqrt{1} = 1$."
+    },
+    {
+      "id": "tb-10-2-2",
+      "num": "10.2.2",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Write two different vectors having same magnitude.",
+      "options": [],
+      "answer": "For example, $\\vec{a} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$ and $\\vec{b} = 3\\hat{i} + 2\\hat{j} + \\hat{k}$ (both have magnitude $\\sqrt{14}$)",
+      "answerText": "$\\hat{i} + 2\\hat{j} + 3\\hat{k}$ and $3\\hat{i} + 2\\hat{j} + \\hat{k}$",
+      "solution": "**Answer:** $\\vec{a} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$ and $\\vec{b} = 3\\hat{i} + 2\\hat{j} + \\hat{k}$\n\nBoth vectors are distinct and have equal magnitude $|\\vec{a}| = |\\vec{b}| = \\sqrt{1 + 4 + 9} = \\sqrt{14}$."
+    },
+    {
+      "id": "tb-10-2-3",
+      "num": "10.2.3",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Write two different vectors having same direction.",
+      "options": [],
+      "answer": "For example, $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{b} = 2\\hat{i} + 2\\hat{j} + 2\\hat{k}$",
+      "answerText": "$\\hat{i} + \\hat{j} + \\hat{k}$ and $2\\hat{i} + 2\\hat{j} + 2\\hat{k}$",
+      "solution": "**Answer:** $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{b} = 2\\hat{i} + 2\\hat{j} + 2\\hat{k}$\n\nBoth vectors have the same direction cosines $\\left(\\dfrac{1}{\\sqrt{3}}, \\dfrac{1}{\\sqrt{3}}, \\dfrac{1}{\\sqrt{3}}\\right)$ since $\\vec{b} = 2\\vec{a}$."
+    },
+    {
+      "id": "tb-10-2-4",
+      "num": "10.2.4",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the values of x and y so that the vectors 2$\\hat{i}$ + 3 $\\hat{j}$ and x$\\hat{i}$ + y$\\hat{j}$ are equal.",
+      "options": [],
+      "answer": "$x = 2, y = 3$",
+      "answerText": "$x = 2, y = 3$",
+      "solution": "**Answer:** $x = 2, y = 3$\n\nComparing corresponding components of $2\\hat{i} + 3\\hat{j} = x\\hat{i} + y\\hat{j}$ gives $x = 2$ and $y = 3$."
+    },
+    {
+      "id": "tb-10-2-5",
+      "num": "10.2.5",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the scalar and vector components of the vector with initial point (2, 1) and terminal point (– 5, 7).",
+      "options": [],
+      "answer": "Scalar components: $-7, 6$; Vector components: $-7\\hat{i}, 6\\hat{j}$",
+      "answerText": "Scalar: $-7, 6$; Vector: $-7\\hat{i}, 6\\hat{j}$",
+      "solution": "**Answer:** Scalar components: $-7, 6$; Vector components: $-7\\hat{i}, 6\\hat{j}$\n\n$\\overrightarrow{PQ} = (-5 - 2)\\hat{i} + (7 - 1)\\hat{j} = -7\\hat{i} + 6\\hat{j}$. Thus scalar components are $-7, 6$ and vector components are $-7\\hat{i}, 6\\hat{j}$."
+    },
+    {
+      "id": "tb-10-2-6",
+      "num": "10.2.6",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the sum of the vectors $\\vec{a} = \\hat{i} - 2\\hat{j} + \\hat{k}$, $\\vec{b} = -2\\hat{i} + 4\\hat{j} + 5\\hat{k}$ and $\\vec{c} = \\hat{i} - 6\\hat{j} - 7\\hat{k}$.",
+      "options": [],
+      "answer": "$-4\\hat{j} - \\hat{k}$",
+      "answerText": "$-4\\hat{j} - \\hat{k}$",
+      "solution": "**Answer:** $-4\\hat{j} - \\hat{k}$\n\n$\\vec{a} + \\vec{b} + \\vec{c} = (1 - 2 + 1)\\hat{i} + (-2 + 4 - 6)\\hat{j} + (1 + 5 - 7)\\hat{k} = -4\\hat{j} - \\hat{k}$."
+    },
+    {
+      "id": "tb-10-2-7",
+      "num": "10.2.7",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the unit vector in the direction of the vector a = $\\hat{i}$ + $\\hat{j}$ + 2$\\hat{k}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{6}}\\hat{i} + \\dfrac{1}{\\sqrt{6}}\\hat{j} + \\dfrac{2}{\\sqrt{6}}\\hat{k}$",
+      "answerText": "$\\dfrac{1}{\\sqrt{6}}(\\hat{i} + \\hat{j} + 2\\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{1}{\\sqrt{6}}\\hat{i} + \\dfrac{1}{\\sqrt{6}}\\hat{j} + \\dfrac{2}{\\sqrt{6}}\\hat{k}$\n\n$|\\vec{a}| = \\sqrt{1^2 + 1^2 + 2^2} = \\sqrt{6}$, so $\\hat{a} = \\dfrac{\\vec{a}}{|\\vec{a}|} = \\dfrac{1}{\\sqrt{6}}\\hat{i} + \\dfrac{1}{\\sqrt{6}}\\hat{j} + \\dfrac{2}{\\sqrt{6}}\\hat{k}$."
+    },
+    {
+      "id": "tb-10-2-8",
+      "num": "10.2.8",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the unit vector in the direction of vector $\\overrightarrow{PQ}$, where $P$ and $Q$ are the points $(1, 2, 3)$ and $(4, 5, 6)$, respectively.",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{3}}\\hat{i} + \\dfrac{1}{\\sqrt{3}}\\hat{j} + \\dfrac{1}{\\sqrt{3}}\\hat{k}$",
+      "answerText": "$\\dfrac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{1}{\\sqrt{3}}\\hat{i} + \\dfrac{1}{\\sqrt{3}}\\hat{j} + \\dfrac{1}{\\sqrt{3}}\\hat{k}$\n\n$\\overrightarrow{PQ} = 3\\hat{i} + 3\\hat{j} + 3\\hat{k}$, $|\\overrightarrow{PQ}| = 3\\sqrt{3}$, so the unit vector is $\\dfrac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})$."
+    },
+    {
+      "id": "tb-10-2-9",
+      "num": "10.2.9",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "For given vectors $\\vec{a} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$ and $\\vec{b} = -\\hat{i} + \\hat{j} - \\hat{k}$, find the unit vector in the direction of the vector $\\vec{a} + \\vec{b}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{2}}\\hat{i} + \\dfrac{1}{\\sqrt{2}}\\hat{k}$",
+      "answerText": "$\\dfrac{1}{\\sqrt{2}}(\\hat{i} + \\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{1}{\\sqrt{2}}\\hat{i} + \\dfrac{1}{\\sqrt{2}}\\hat{k}$\n\n$\\vec{a} + \\vec{b} = \\hat{i} + \\hat{k}$, $|\\vec{a} + \\vec{b}| = \\sqrt{2}$, so the unit vector is $\\dfrac{1}{\\sqrt{2}}\\hat{i} + \\dfrac{1}{\\sqrt{2}}\\hat{k}$."
+    },
+    {
+      "id": "tb-10-2-10",
+      "num": "10.2.10",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find a vector in the direction of vector 5$\\hat{i}$ – $\\hat{j}$ + 2$\\hat{k}$ which has magnitude 8 units.",
+      "options": [],
+      "answer": "$\\dfrac{40}{\\sqrt{30}}\\hat{i} - \\dfrac{8}{\\sqrt{30}}\\hat{j} + \\dfrac{16}{\\sqrt{30}}\\hat{k}$",
+      "answerText": "$\\dfrac{8}{\\sqrt{30}}(5\\hat{i} - \\hat{j} + 2\\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{40}{\\sqrt{30}}\\hat{i} - \\dfrac{8}{\\sqrt{30}}\\hat{j} + \\dfrac{16}{\\sqrt{30}}\\hat{k}$\n\nLet $\\vec{a} = 5\\hat{i} - \\hat{j} + 2\\hat{k}$. Then $|\\vec{a}| = \\sqrt{25 + 1 + 4} = \\sqrt{30}$, so $8\\hat{a} = \\dfrac{40}{\\sqrt{30}}\\hat{i} - \\dfrac{8}{\\sqrt{30}}\\hat{j} + \\dfrac{16}{\\sqrt{30}}\\hat{k}$."
+    },
+    {
+      "id": "tb-10-2-11",
+      "num": "10.2.11",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the vectors 2$\\hat{i}$ – 3 $\\hat{j}$ + 4$\\hat{k}$ and – 4$\\hat{i}$ + 6 $\\hat{j}$ – 8$\\hat{k}$ are collinear.",
+      "options": [],
+      "answer": "Proved ($\\vec{b} = -2\\vec{a}$)",
+      "answerText": "Proved (collinear)",
+      "solution": "**Answer:** The two vectors are collinear\n\nLet $\\vec{a} = 2\\hat{i} - 3\\hat{j} + 4\\hat{k}$ and $\\vec{b} = -4\\hat{i} + 6\\hat{j} - 8\\hat{k}$. Since $\\vec{b} = -2\\vec{a}$, the vectors are collinear."
+    },
+    {
+      "id": "tb-10-2-12",
+      "num": "10.2.12",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the direction cosines of the vector $\\hat{i}$ + 2 $\\hat{j}$ + 3$\\hat{k}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{14}}, \\dfrac{2}{\\sqrt{14}}, \\dfrac{3}{\\sqrt{14}}$",
+      "answerText": "$\\dfrac{1}{\\sqrt{14}}, \\dfrac{2}{\\sqrt{14}}, \\dfrac{3}{\\sqrt{14}}$",
+      "solution": "**Answer:** $\\dfrac{1}{\\sqrt{14}}, \\dfrac{2}{\\sqrt{14}}, \\dfrac{3}{\\sqrt{14}}$\n\nSince $|\\hat{i} + 2\\hat{j} + 3\\hat{k}| = \\sqrt{1 + 4 + 9} = \\sqrt{14}$, the direction cosines are $\\dfrac{1}{\\sqrt{14}}, \\dfrac{2}{\\sqrt{14}}, \\dfrac{3}{\\sqrt{14}}$."
+    },
+    {
+      "id": "tb-10-2-13",
+      "num": "10.2.13",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the direction cosines of the vector joining the points A (1, 2, –3) and B (–1, –2, 1), directed from A to B.",
+      "options": [],
+      "answer": "$-\\dfrac{1}{3}, -\\dfrac{2}{3}, \\dfrac{2}{3}$",
+      "answerText": "$-\\dfrac{1}{3}, -\\dfrac{2}{3}, \\dfrac{2}{3}$",
+      "solution": "**Answer:** $-\\dfrac{1}{3}, -\\dfrac{2}{3}, \\dfrac{2}{3}$\n\n$\\overrightarrow{AB} = -2\\hat{i} - 4\\hat{j} + 4\\hat{k}$, $|\\overrightarrow{AB}| = \\sqrt{4 + 16 + 16} = 6$, so DCs are $-\\dfrac{1}{3}, -\\dfrac{2}{3}, \\dfrac{2}{3}$."
+    },
+    {
+      "id": "tb-10-2-14",
+      "num": "10.2.14",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the vector $\\hat{i}$ + $\\hat{j}$ + $\\hat{k}$ is equally inclined to the axes OX, OY and OZ.",
+      "options": [],
+      "answer": "Proved ($l = m = n = \\dfrac{1}{\\sqrt{3}}$)",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nDirection cosines of $\\hat{i} + \\hat{j} + \\hat{k}$ are $\\cos\\alpha = \\cos\\beta = \\cos\\gamma = \\dfrac{1}{\\sqrt{3}}$, so $\\alpha = \\beta = \\gamma$; hence it is equally inclined to $OX, OY, OZ$."
+    },
+    {
+      "id": "tb-10-2-15",
+      "num": "10.2.15",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the position vector of a point $R$ which divides the line joining two points $P$ and $Q$ whose position vectors are $\\hat{i} + 2\\hat{j} - \\hat{k}$ and $-\\hat{i} + \\hat{j} + \\hat{k}$ respectively, in the ratio $2 : 1$ (i) internally (ii) externally.",
+      "options": [],
+      "answer": "(i) $-\\dfrac{1}{3}\\hat{i} + \\dfrac{4}{3}\\hat{j} + \\dfrac{1}{3}\\hat{k}$; (ii) $-3\\hat{i} + 3\\hat{k}$",
+      "answerText": "(i) $-\\dfrac{1}{3}\\hat{i} + \\dfrac{4}{3}\\hat{j} + \\dfrac{1}{3}\\hat{k}$; (ii) $-3\\hat{i} + 3\\hat{k}$",
+      "solution": "**Answer:** (i) $-\\dfrac{1}{3}\\hat{i} + \\dfrac{4}{3}\\hat{j} + \\dfrac{1}{3}\\hat{k}$; (ii) $-3\\hat{i} + 3\\hat{k}$\n\n(i) Internally: $\\dfrac{2\\vec{b} + 1\\vec{a}}{2 + 1} = \\dfrac{(-2\\hat{i} + 2\\hat{j} + 2\\hat{k}) + (\\hat{i} + 2\\hat{j} - \\hat{k})}{3} = -\\dfrac{1}{3}\\hat{i} + \\dfrac{4}{3}\\hat{j} + \\dfrac{1}{3}\\hat{k}$.\n\n(ii) Externally: $\\dfrac{2\\vec{b} - 1\\vec{a}}{2 - 1} = (-2\\hat{i} + 2\\hat{j} + 2\\hat{k}) - (\\hat{i} + 2\\hat{j} - \\hat{k}) = -3\\hat{i} + 3\\hat{k}$."
+    },
+    {
+      "id": "tb-10-2-16",
+      "num": "10.2.16",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the position vector of the mid point of the vector joining the points P(2, 3, 4) and Q(4, 1, –2).",
+      "options": [],
+      "answer": "$3\\hat{i} + 2\\hat{j} + \\hat{k}$",
+      "answerText": "$3\\hat{i} + 2\\hat{j} + \\hat{k}$",
+      "solution": "**Answer:** $3\\hat{i} + 2\\hat{j} + \\hat{k}$\n\nMidpoint position vector $= \\dfrac{(2 + 4)\\hat{i} + (3 + 1)\\hat{j} + (4 - 2)\\hat{k}}{2} = 3\\hat{i} + 2\\hat{j} + \\hat{k}$."
+    },
+    {
+      "id": "tb-10-2-17",
+      "num": "10.2.17",
+      "tag": "Exercise 10.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the points A, B and C with position vectors, = 3$\\hat{i}$ – 4 $\\hat{j}$ – 4$\\hat{k}$, = 2$\\hat{i}$ – $\\hat{j}$ + $\\hat{k}$ and = $\\hat{i}$ – 3 $\\hat{j}$ – 5$\\hat{k}$, respectively form the vertices of a right angled triangle.",
+      "options": [],
+      "answer": "Proved ($|\\overrightarrow{AB}|^2 + |\\overrightarrow{CA}|^2 = |\\overrightarrow{BC}|^2$, i.e., $35 + 6 = 41$)",
+      "answerText": "Proved (right-angled triangle)",
+      "solution": "**Answer:** Proved\n\n$\\overrightarrow{AB} = -\\hat{i} + 3\\hat{j} + 5\\hat{k}$ ($|\\overrightarrow{AB}|^2 = 35$), $\\overrightarrow{BC} = -\\hat{i} - 2\\hat{j} - 6\\hat{k}$ ($|\\overrightarrow{BC}|^2 = 41$), $\\overrightarrow{CA} = 2\\hat{i} - \\hat{j} + \\hat{k}$ ($|\\overrightarrow{CA}|^2 = 6$). Since $35 + 6 = 41$, $\\triangle ABC$ is right-angled at $A$."
+    },
+    {
+      "id": "tb-10-2-18",
+      "num": "10.2.18",
+      "tag": "Exercise 10.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In triangle ABC (Fig 10.18), which of the following is not true:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA} = \\vec{0}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\overrightarrow{AB} + \\overrightarrow{BC} - \\overrightarrow{AC} = \\vec{0}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\overrightarrow{AB} + \\overrightarrow{BC} - \\overrightarrow{CA} = \\vec{0}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\overrightarrow{AB} - \\overrightarrow{CB} + \\overrightarrow{CA} = \\vec{0}$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $\\overrightarrow{AB} + \\overrightarrow{BC} - \\overrightarrow{CA} = \\vec{0}$",
+      "solution": "**Answer:** (C) $\\overrightarrow{AB} + \\overrightarrow{BC} - \\overrightarrow{CA} = \\vec{0}$\n\nBy the triangle law, $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC} = -\\overrightarrow{CA}$, so $\\overrightarrow{AB} + \\overrightarrow{BC} - \\overrightarrow{CA} = -2\\overrightarrow{CA} \\ne \\vec{0}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTAgMjAwIiB3aWR0aD0iMjkwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxsaW5lIHgxPSI2MCIgeTE9IjE1NSIgeDI9IjIzMCIgeTI9IjE1NSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJUZWFsKSIvPjxsaW5lIHgxPSIyMzAiIHkxPSIxNTUiIHgyPSIxNTUiIHkyPSI0OCIgc3Ryb2tlPSIjMDI4NGM3IiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJCbHVlKSIvPjxsaW5lIHgxPSI2MCIgeTE9IjE1NSIgeDI9IjE1NSIgeTI9IjQ4IiBzdHJva2U9IiNlMTFkNDgiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2FyclJvc2UpIi8+PHRleHQgeD0iNDYiIHk9IjE2NiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QTwvdGV4dD48dGV4dCB4PSIyMzYiIHk9IjE2NiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSI+QjwvdGV4dD48dGV4dCB4PSIxNTUiIHk9IjM4IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DPC90ZXh0Pjx0ZXh0IHg9IjE0NS4wIiB5PSIxODYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiM0NzU1NjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpZy4gMTAuMTg6IEFC4oOXICsgQkPig5cgPSBBQ+KDlzwvdGV4dD48L3N2Zz4=",
+      "figureCaption": "Fig. 10.18"
+    },
+    {
+      "id": "tb-10-2-19",
+      "num": "10.2.19",
+      "tag": "Exercise 10.2",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\vec{a}$ and $\\vec{b}$ are two collinear vectors, then which of the following are incorrect:",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\vec{b} = \\lambda\\vec{a}$, for some scalar $\\lambda$"
+        },
+        {
+          "key": "b",
+          "text": "$\\vec{a} = \\pm\\vec{b}$"
+        },
+        {
+          "key": "c",
+          "text": "the respective components of $\\vec{a}$ and $\\vec{b}$ are proportional"
+        },
+        {
+          "key": "d",
+          "text": "both the vectors $\\vec{a}$ and $\\vec{b}$ have same direction, but different magnitudes"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) (Note: (B) and (D) are not generally true; in NCERT key (D) is marked)",
+      "solution": "**Answer:** (D)\n\nCollinear vectors satisfy $\\vec{b} = \\lambda\\vec{a}$ for any nonzero real $\\lambda$ (positive or negative), so they need not have the same direction (they can be opposite) nor equal magnitude."
+    },
+    {
+      "id": "tb-10-3-1",
+      "num": "10.3.1",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the angle between two vectors $\\vec{a}$ and $\\vec{b}$ with magnitudes $\\sqrt{3}$ and $2$, respectively having $\\vec{a} \\cdot \\vec{b} = \\sqrt{6}$.",
+      "options": [],
+      "answer": "$\\dfrac{\\pi}{4}$",
+      "answerText": "$\\dfrac{\\pi}{4}$",
+      "solution": "**Answer:** $\\dfrac{\\pi}{4}$\n\n$\\cos\\theta = \\dfrac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|\\,|\\vec{b}|} = \\dfrac{\\sqrt{6}}{2\\sqrt{3}} = \\dfrac{1}{\\sqrt{2}} \\Rightarrow \\theta = \\dfrac{\\pi}{4}$."
+    },
+    {
+      "id": "tb-10-3-2",
+      "num": "10.3.2",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the angle between the vectors $\\hat{i} - 2\\hat{j} + 3\\hat{k}$ and $3\\hat{i} - 2\\hat{j} + \\hat{k}$.",
+      "options": [],
+      "answer": "$\\cos^{-1}\\!\\left(\\dfrac{5}{7}\\right)$",
+      "answerText": "$\\cos^{-1}\\!\\left(\\dfrac{5}{7}\\right)$",
+      "solution": "**Answer:** $\\cos^{-1}\\!\\left(\\dfrac{5}{7}\\right)$\n\n$\\cos\\theta = \\dfrac{1(3) + (-2)(-2) + 3(1)}{\\sqrt{14}\\cdot\\sqrt{14}} = \\dfrac{10}{14} = \\dfrac{5}{7} \\Rightarrow \\theta = \\cos^{-1}\\!\\left(\\dfrac{5}{7}\\right)$."
+    },
+    {
+      "id": "tb-10-3-3",
+      "num": "10.3.3",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the projection of the vector $\\hat{i}$ – $\\hat{j}$ on the vector $\\hat{i}$ + $\\hat{j}$.",
+      "options": [],
+      "answer": "$0$",
+      "answerText": "$0$",
+      "solution": "**Answer:** $0$\n\nProjection $= \\dfrac{(\\hat{i} - \\hat{j}) \\cdot (\\hat{i} + \\hat{j})}{|\\hat{i} + \\hat{j}|} = \\dfrac{1 - 1}{\\sqrt{2}} = 0$."
+    },
+    {
+      "id": "tb-10-3-4",
+      "num": "10.3.4",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the projection of the vector $\\hat{i}$ + 3 $\\hat{j}$ + 7$\\hat{k}$ on the vector 7$\\hat{i}$ – $\\hat{j}$ + 8$\\hat{k}$.",
+      "options": [],
+      "answer": "$\\dfrac{60}{\\sqrt{114}}$",
+      "answerText": "$\\dfrac{60}{\\sqrt{114}}$",
+      "solution": "**Answer:** $\\dfrac{60}{\\sqrt{114}}$\n\nProjection $= \\dfrac{1(7) + 3(-1) + 7(8)}{\\sqrt{49 + 1 + 64}} = \\dfrac{60}{\\sqrt{114}}$."
+    },
+    {
+      "id": "tb-10-3-5",
+      "num": "10.3.5",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that each of the given three vectors is a unit vector: $\\dfrac{1}{7}(2\\hat{i} + 3\\hat{j} + 6\\hat{k})$, $\\dfrac{1}{7}(3\\hat{i} - 6\\hat{j} + 2\\hat{k})$, $\\dfrac{1}{7}(6\\hat{i} + 2\\hat{j} - 3\\hat{k})$. Also, show that they are mutually perpendicular to each other.",
+      "options": [],
+      "answer": "Proved (each has magnitude $1$ and all pairwise dot products are $0$)",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nEach vector has magnitude $\\dfrac{\\sqrt{4 + 9 + 36}}{7} = \\dfrac{7}{7} = 1$. Pairwise dot products: $\\dfrac{6 - 18 + 12}{49} = 0$, $\\dfrac{18 - 12 - 6}{49} = 0$, $\\dfrac{12 + 6 - 18}{49} = 0$. Hence they are mutually perpendicular unit vectors."
+    },
+    {
+      "id": "tb-10-3-6",
+      "num": "10.3.6",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $|\\vec{a}|$ and $|\\vec{b}|$, if $(\\vec{a} + \\vec{b}) \\cdot (\\vec{a} - \\vec{b}) = 8$ and $|\\vec{a}| = 8|\\vec{b}|$.",
+      "options": [],
+      "answer": "$|\\vec{a}| = \\dfrac{16\\sqrt{2}}{3\\sqrt{7}}$, $|\\vec{b}| = \\dfrac{2\\sqrt{2}}{3\\sqrt{7}}$",
+      "answerText": "$|\\vec{a}| = \\dfrac{16\\sqrt{2}}{3\\sqrt{7}}, |\\vec{b}| = \\dfrac{2\\sqrt{2}}{3\\sqrt{7}}$",
+      "solution": "**Answer:** $|\\vec{a}| = \\dfrac{16\\sqrt{2}}{3\\sqrt{7}}$, $|\\vec{b}| = \\dfrac{2\\sqrt{2}}{3\\sqrt{7}}$\n\n$|\\vec{a}|^2 - |\\vec{b}|^2 = 8 \\Rightarrow 64|\\vec{b}|^2 - |\\vec{b}|^2 = 8 \\Rightarrow 63|\\vec{b}|^2 = 8 \\Rightarrow |\\vec{b}| = \\dfrac{2\\sqrt{2}}{3\\sqrt{7}}$ and $|\\vec{a}| = 8|\\vec{b}| = \\dfrac{16\\sqrt{2}}{3\\sqrt{7}}$."
+    },
+    {
+      "id": "tb-10-3-7",
+      "num": "10.3.7",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Evaluate the product $(3\\vec{a} - 5\\vec{b}) \\cdot (2\\vec{a} + 7\\vec{b})$.",
+      "options": [],
+      "answer": "$6|\\vec{a}|^2 + 11(\\vec{a} \\cdot \\vec{b}) - 35|\\vec{b}|^2$",
+      "answerText": "$6|\\vec{a}|^2 + 11(\\vec{a} \\cdot \\vec{b}) - 35|\\vec{b}|^2$",
+      "solution": "**Answer:** $6|\\vec{a}|^2 + 11(\\vec{a} \\cdot \\vec{b}) - 35|\\vec{b}|^2$\n\nExpanding by distributivity: $6(\\vec{a} \\cdot \\vec{a}) + 21(\\vec{a} \\cdot \\vec{b}) - 10(\\vec{b} \\cdot \\vec{a}) - 35(\\vec{b} \\cdot \\vec{b}) = 6|\\vec{a}|^2 + 11(\\vec{a} \\cdot \\vec{b}) - 35|\\vec{b}|^2$."
+    },
+    {
+      "id": "tb-10-3-8",
+      "num": "10.3.8",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the magnitude of two vectors $\\vec{a}$ and $\\vec{b}$, having the same magnitude and such that the angle between them is $60^\\circ$ and their scalar product is $\\dfrac{1}{2}$.",
+      "options": [],
+      "answer": "$|\\vec{a}| = |\\vec{b}| = 1$",
+      "answerText": "$1$",
+      "solution": "**Answer:** $|\\vec{a}| = |\\vec{b}| = 1$\n\n$\\vec{a} \\cdot \\vec{b} = |\\vec{a}|^2 \\cos 60^\\circ \\Rightarrow \\dfrac{1}{2} = |\\vec{a}|^2 \\cdot \\dfrac{1}{2} \\Rightarrow |\\vec{a}| = |\\vec{b}| = 1$."
+    },
+    {
+      "id": "tb-10-3-9",
+      "num": "10.3.9",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $|\\vec{x}|$, if for a unit vector $\\vec{a}$, $(\\vec{x} - \\vec{a}) \\cdot (\\vec{x} + \\vec{a}) = 12$.",
+      "options": [],
+      "answer": "$|\\vec{x}| = \\sqrt{13}$",
+      "answerText": "$\\sqrt{13}$",
+      "solution": "**Answer:** $|\\vec{x}| = \\sqrt{13}$\n\n$|\\vec{x}|^2 - |\\vec{a}|^2 = 12 \\Rightarrow |\\vec{x}|^2 - 1 = 12 \\Rightarrow |\\vec{x}| = \\sqrt{13}$."
+    },
+    {
+      "id": "tb-10-3-10",
+      "num": "10.3.10",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\vec{a} = 2\\hat{i} + 2\\hat{j} + 3\\hat{k}$, $\\vec{b} = -\\hat{i} + 2\\hat{j} + \\hat{k}$ and $\\vec{c} = 3\\hat{i} + \\hat{j}$ are such that $\\vec{a} + \\lambda\\vec{b}$ is perpendicular to $\\vec{c}$, then find the value of $\\lambda$.",
+      "options": [],
+      "answer": "$\\lambda = 8$",
+      "answerText": "$\\lambda = 8$",
+      "solution": "**Answer:** $\\lambda = 8$\n\n$\\vec{a} + \\lambda\\vec{b} = (2 - \\lambda)\\hat{i} + (2 + 2\\lambda)\\hat{j} + (3 + \\lambda)\\hat{k}$. Setting $(\\vec{a} + \\lambda\\vec{b}) \\cdot \\vec{c} = 0$: $3(2 - \\lambda) + 1(2 + 2\\lambda) = 0 \\Rightarrow 8 - \\lambda = 0 \\Rightarrow \\lambda = 8$."
+    },
+    {
+      "id": "tb-10-3-11",
+      "num": "10.3.11",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $|\\vec{a}|\\vec{b} + |\\vec{b}|\\vec{a}$ is perpendicular to $|\\vec{a}|\\vec{b} - |\\vec{b}|\\vec{a}$, for any two nonzero vectors $\\vec{a}$ and $\\vec{b}$.",
+      "options": [],
+      "answer": "Proved (dot product equals $0$)",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\n$(|\\vec{a}|\\vec{b} + |\\vec{b}|\\vec{a}) \\cdot (|\\vec{a}|\\vec{b} - |\\vec{b}|\\vec{a}) = |\\vec{a}|^2|\\vec{b}|^2 - |\\vec{b}|^2|\\vec{a}|^2 = 0$. Hence they are perpendicular."
+    },
+    {
+      "id": "tb-10-3-12",
+      "num": "10.3.12",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\vec{a} \\cdot \\vec{a} = 0$ and $\\vec{a} \\cdot \\vec{b} = 0$, then what can be concluded about the vector $\\vec{b}$?",
+      "options": [],
+      "answer": "$\\vec{b}$ can be any vector",
+      "answerText": "$\\vec{b}$ can be any vector",
+      "solution": "**Answer:** $\\vec{b}$ can be any vector\n\nFrom $\\vec{a} \\cdot \\vec{a} = |\\vec{a}|^2 = 0$, we get $\\vec{a} = \\vec{0}$. Then $\\vec{0} \\cdot \\vec{b} = 0$ holds for every vector $\\vec{b}$."
+    },
+    {
+      "id": "tb-10-3-13",
+      "num": "10.3.13",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are unit vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$, find the value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$.",
+      "options": [],
+      "answer": "$-\\dfrac{3}{2}$",
+      "answerText": "$-\\dfrac{3}{2}$",
+      "solution": "**Answer:** $-\\dfrac{3}{2}$\n\nSquaring $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$: $|\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{c}|^2 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0 \\Rightarrow 3 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0 \\Rightarrow \\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a} = -\\dfrac{3}{2}$."
+    },
+    {
+      "id": "tb-10-3-14",
+      "num": "10.3.14",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If either vector $\\vec{a} = \\vec{0}$ or $\\vec{b} = \\vec{0}$, then $\\vec{a} \\cdot \\vec{b} = 0$. But the converse need not be true. Justify your answer with an example.",
+      "options": [],
+      "answer": "For example, $\\vec{a} = \\hat{i}$ and $\\vec{b} = \\hat{j}$ are non-zero, yet $\\vec{a} \\cdot \\vec{b} = 0$",
+      "answerText": "Take $\\vec{a} = \\hat{i}, \\vec{b} = \\hat{j}$",
+      "solution": "**Answer:** Take $\\vec{a} = \\hat{i}$ and $\\vec{b} = \\hat{j}$\n\nHere $|\\vec{a}| = 1 \\ne 0$ and $|\\vec{b}| = 1 \\ne 0$, yet $\\vec{a} \\cdot \\vec{b} = 0$ because they are perpendicular. Hence the converse is false."
+    },
+    {
+      "id": "tb-10-3-15",
+      "num": "10.3.15",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the vertices A, B, C of a triangle ABC are (1, 2, 3), (–1, 0, 0), (0, 1, 2), respectively, then find ∠ABC. [∠ABC is the angle between the vectors and ].",
+      "options": [],
+      "answer": "$\\cos^{-1}\\!\\left(\\dfrac{10}{\\sqrt{102}}\\right)$",
+      "answerText": "$\\cos^{-1}\\!\\left(\\dfrac{10}{\\sqrt{102}}\\right)$",
+      "solution": "**Answer:** $\\cos^{-1}\\!\\left(\\dfrac{10}{\\sqrt{102}}\\right)$\n\n$\\overrightarrow{BA} = (2, 2, 3)$ ($|\\overrightarrow{BA}| = \\sqrt{17}$) and $\\overrightarrow{BC} = (1, 1, 2)$ ($|\\overrightarrow{BC}| = \\sqrt{6}$).\n\n$\\cos(\\angle ABC) = \\dfrac{2 + 2 + 6}{\\sqrt{17}\\cdot\\sqrt{6}} = \\dfrac{10}{\\sqrt{102}} \\Rightarrow \\angle ABC = \\cos^{-1}\\!\\left(\\dfrac{10}{\\sqrt{102}}\\right)$."
+    },
+    {
+      "id": "tb-10-3-16",
+      "num": "10.3.16",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the points A(1, 2, 7), B(2, 6, 3) and C(3, 10, –1) are collinear.",
+      "options": [],
+      "answer": "Proved ($|\\overrightarrow{AB}| + |\\overrightarrow{BC}| = |\\overrightarrow{AC}|$)",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\n$\\overrightarrow{AB} = (1, 4, -4)$, $\\overrightarrow{BC} = (1, 4, -4)$, $\\overrightarrow{AC} = (2, 8, -8) = 2\\overrightarrow{AB}$. Thus $|\\overrightarrow{AB}| = \\sqrt{33}$, $|\\overrightarrow{BC}| = \\sqrt{33}$, $|\\overrightarrow{AC}| = 2\\sqrt{33}$, so $A, B, C$ are collinear."
+    },
+    {
+      "id": "tb-10-3-17",
+      "num": "10.3.17",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the vectors 2$\\hat{i}$ – $\\hat{j}$ + $\\hat{k}$, $\\hat{i}$ – 3 $\\hat{j}$ – 5$\\hat{k}$ and 3$\\hat{i}$ – 4 $\\hat{j}$ – 4$\\hat{k}$ form the vertices of a right angled triangle.",
+      "options": [],
+      "answer": "Proved ($|\\overrightarrow{AB}|^2 + |\\overrightarrow{CA}|^2 = |\\overrightarrow{BC}|^2$)",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nLet $A(2, -1, 1)$, $B(1, -3, -5)$, $C(3, -4, -4)$. Then $\\overrightarrow{AB} = (-1, -2, -6)$ ($41$), $\\overrightarrow{BC} = (2, -1, 1)$ ($6$), $\\overrightarrow{CA} = (-1, 3, 5)$ ($35$). Since $6 + 35 = 41$, the vertices form a right-angled triangle at $C$."
+    },
+    {
+      "id": "tb-10-3-18",
+      "num": "10.3.18",
+      "tag": "Exercise 10.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\vec{a}$ is a nonzero vector of magnitude $a$ and $\\lambda$ a nonzero scalar, then $\\lambda\\vec{a}$ is unit vector if",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\lambda = 1$"
+        },
+        {
+          "key": "b",
+          "text": "$\\lambda = -1$"
+        },
+        {
+          "key": "c",
+          "text": "$a = |\\lambda|$"
+        },
+        {
+          "key": "d",
+          "text": "$a = \\dfrac{1}{|\\lambda|}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $a = \\dfrac{1}{|\\lambda|}$",
+      "solution": "**Answer:** (D) $a = \\dfrac{1}{|\\lambda|}$\n\n$|\\lambda\\vec{a}| = 1 \\iff |\\lambda|\\,|\\vec{a}| = 1 \\iff |\\lambda|a = 1 \\iff a = \\dfrac{1}{|\\lambda|}$."
+    },
+    {
+      "id": "tb-10-4-1",
+      "num": "10.4.1",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find $|\\vec{a} \\times \\vec{b}|$, if $\\vec{a} = \\hat{i} - 7\\hat{j} + 7\\hat{k}$ and $\\vec{b} = 3\\hat{i} - 2\\hat{j} + 2\\hat{k}$.",
+      "options": [],
+      "answer": "$19\\sqrt{2}$",
+      "answerText": "$19\\sqrt{2}$",
+      "solution": "**Answer:** $19\\sqrt{2}$\n\n$\\vec{a} \\times \\vec{b} = 0\\hat{i} + 19\\hat{j} + 19\\hat{k}$, so $|\\vec{a} \\times \\vec{b}| = \\sqrt{19^2 + 19^2} = 19\\sqrt{2}$."
+    },
+    {
+      "id": "tb-10-4-2",
+      "num": "10.4.2",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find a unit vector perpendicular to each of the vectors $\\vec{a} + \\vec{b}$ and $\\vec{a} - \\vec{b}$, where $\\vec{a} = 3\\hat{i} + 2\\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{i} + 2\\hat{j} - 2\\hat{k}$.",
+      "options": [],
+      "answer": "$\\pm\\left(\\dfrac{2}{3}\\hat{i} - \\dfrac{2}{3}\\hat{j} - \\dfrac{1}{3}\\hat{k}\\right)$",
+      "answerText": "$\\pm\\left(\\dfrac{2}{3}\\hat{i} - \\dfrac{2}{3}\\hat{j} - \\dfrac{1}{3}\\hat{k}\\right)$",
+      "solution": "**Answer:** $\\pm\\left(\\dfrac{2}{3}\\hat{i} - \\dfrac{2}{3}\\hat{j} - \\dfrac{1}{3}\\hat{k}\\right)$\n\n$\\vec{a} + \\vec{b} = (4, 4, 0)$ and $\\vec{a} - \\vec{b} = (2, 0, 4)$. Their cross product is $(16, -16, -8) = 8(2, -2, -1)$, whose magnitude is $8 \\times 3 = 24$. Hence the unit vectors are $\\pm\\dfrac{1}{3}(2\\hat{i} - 2\\hat{j} - \\hat{k})$."
+    },
+    {
+      "id": "tb-10-4-3",
+      "num": "10.4.3",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If a unit vector $\\vec{a}$ makes angles $\\dfrac{\\pi}{3}$ with $\\hat{i}$, $\\dfrac{\\pi}{4}$ with $\\hat{j}$ and an acute angle $\\theta$ with $\\hat{k}$, then find $\\theta$ and hence, the components of $\\vec{a}$.",
+      "options": [],
+      "answer": "$\\theta = \\dfrac{\\pi}{3}$; components $\\dfrac{1}{2}, \\dfrac{1}{\\sqrt{2}}, \\dfrac{1}{2}$",
+      "answerText": "$\\theta = \\dfrac{\\pi}{3}$; components $\\dfrac{1}{2}, \\dfrac{1}{\\sqrt{2}}, \\dfrac{1}{2}$",
+      "solution": "**Answer:** $\\theta = \\dfrac{\\pi}{3}$; components $\\dfrac{1}{2}, \\dfrac{1}{\\sqrt{2}}, \\dfrac{1}{2}$\n\n$\\cos^2\\dfrac{\\pi}{3} + \\cos^2\\dfrac{\\pi}{4} + \\cos^2\\theta = 1 \\Rightarrow \\dfrac{1}{4} + \\dfrac{1}{2} + \\cos^2\\theta = 1 \\Rightarrow \\cos\\theta = \\dfrac{1}{2}$ (acute) $\\Rightarrow \\theta = \\dfrac{\\pi}{3}$. Components of $\\vec{a}$ are $\\dfrac{1}{2}, \\dfrac{1}{\\sqrt{2}}, \\dfrac{1}{2}$."
+    },
+    {
+      "id": "tb-10-4-4",
+      "num": "10.4.4",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Show that $(\\vec{a} - \\vec{b}) \\times (\\vec{a} + \\vec{b}) = 2(\\vec{a} \\times \\vec{b})$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\n$(\\vec{a} - \\vec{b}) \\times (\\vec{a} + \\vec{b}) = \\vec{a}\\times\\vec{a} + \\vec{a}\\times\\vec{b} - \\vec{b}\\times\\vec{a} - \\vec{b}\\times\\vec{b} = \\vec{0} + \\vec{a}\\times\\vec{b} + \\vec{a}\\times\\vec{b} - \\vec{0} = 2(\\vec{a}\\times\\vec{b})$."
+    },
+    {
+      "id": "tb-10-4-5",
+      "num": "10.4.5",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find $\\lambda$ and $\\mu$ if $(2\\hat{i} + 6\\hat{j} + 27\\hat{k}) \\times (\\hat{i} + \\lambda\\hat{j} + \\mu\\hat{k}) = \\vec{0}$.",
+      "options": [],
+      "answer": "$\\lambda = 3, \\mu = \\dfrac{27}{2}$",
+      "answerText": "$\\lambda = 3, \\mu = \\dfrac{27}{2}$",
+      "solution": "**Answer:** $\\lambda = 3, \\mu = \\dfrac{27}{2}$\n\nThe cross product is $(6\\mu - 27\\lambda)\\hat{i} - (2\\mu - 27)\\hat{j} + (2\\lambda - 6)\\hat{k} = \\vec{0}$, giving $2\\lambda - 6 = 0 \\Rightarrow \\lambda = 3$ and $2\\mu - 27 = 0 \\Rightarrow \\mu = \\dfrac{27}{2}$."
+    },
+    {
+      "id": "tb-10-4-6",
+      "num": "10.4.6",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given that $\\vec{a} \\cdot \\vec{b} = 0$ and $\\vec{a} \\times \\vec{b} = \\vec{0}$. What can you conclude about the vectors $\\vec{a}$ and $\\vec{b}$?",
+      "options": [],
+      "answer": "Either $\\vec{a} = \\vec{0}$ or $\\vec{b} = \\vec{0}$",
+      "answerText": "Either $\\vec{a} = \\vec{0}$ or $\\vec{b} = \\vec{0}$",
+      "solution": "**Answer:** Either $\\vec{a} = \\vec{0}$ or $\\vec{b} = \\vec{0}$\n\nTwo non-zero vectors cannot be simultaneously perpendicular ($\\vec{a}\\cdot\\vec{b} = 0$) and parallel ($\\vec{a}\\times\\vec{b} = \\vec{0}$). Hence at least one of $\\vec{a}, \\vec{b}$ must be the zero vector."
+    },
+    {
+      "id": "tb-10-4-7",
+      "num": "10.4.7",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let the vectors $\\vec{a}, \\vec{b}, \\vec{c}$ be given as $a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k}$, $b_1\\hat{i} + b_2\\hat{j} + b_3\\hat{k}$, $c_1\\hat{i} + c_2\\hat{j} + c_3\\hat{k}$. Then show that $\\vec{a} \\times (\\vec{b} + \\vec{c}) = \\vec{a} \\times \\vec{b} + \\vec{a} \\times \\vec{c}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nExpanding the determinant for $\\vec{a} \\times (\\vec{b} + \\vec{c})$: its $\\hat{i}$-component is $a_2(b_3 + c_3) - a_3(b_2 + c_2) = (a_2b_3 - a_3b_2) + (a_2c_3 - a_3c_2)$, which equals the $\\hat{i}$-component of $\\vec{a}\\times\\vec{b} + \\vec{a}\\times\\vec{c}$. Identical splitting holds for the $\\hat{j}$ and $\\hat{k}$ components."
+    },
+    {
+      "id": "tb-10-4-8",
+      "num": "10.4.8",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If either $\\vec{a} = \\vec{0}$ or $\\vec{b} = \\vec{0}$, then $\\vec{a} \\times \\vec{b} = \\vec{0}$. Is the converse true? Justify your answer with an example.",
+      "options": [],
+      "answer": "No; take any two non-zero collinear vectors such as $\\vec{a} = \\hat{i}$ and $\\vec{b} = 2\\hat{i}$",
+      "answerText": "No (e.g., $\\vec{a} = \\hat{i}, \\vec{b} = 2\\hat{i}$)",
+      "solution": "**Answer:** No\n\nTake $\\vec{a} = \\hat{i}$ and $\\vec{b} = 2\\hat{i}$. Both are non-zero, yet $\\vec{a} \\times \\vec{b} = \\vec{0}$ since they are collinear."
+    },
+    {
+      "id": "tb-10-4-9",
+      "num": "10.4.9",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the triangle with vertices A(1, 1, 2), B(2, 3, 5) and C(1, 5, 5).",
+      "options": [],
+      "answer": "$\\dfrac{\\sqrt{61}}{2}$ sq. units",
+      "answerText": "$\\dfrac{\\sqrt{61}}{2}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{\\sqrt{61}}{2}$ sq. units\n\n$\\overrightarrow{AB} = (1, 2, 3)$ and $\\overrightarrow{AC} = (0, 4, 3)$. $\\overrightarrow{AB} \\times \\overrightarrow{AC} = (-6, -3, 4)$, so Area $= \\dfrac{1}{2}\\sqrt{36 + 9 + 16} = \\dfrac{\\sqrt{61}}{2}$ sq. units."
+    },
+    {
+      "id": "tb-10-4-10",
+      "num": "10.4.10",
+      "tag": "Exercise 10.4",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the parallelogram whose adjacent sides are determined by the vectors $\\vec{a} = \\hat{i} - \\hat{j} + 3\\hat{k}$ and $\\vec{b} = 2\\hat{i} - 7\\hat{j} + \\hat{k}$.",
+      "options": [],
+      "answer": "$15\\sqrt{2}$ sq. units",
+      "answerText": "$15\\sqrt{2}$ sq. units",
+      "solution": "**Answer:** $15\\sqrt{2}$ sq. units\n\n$\\vec{a} \\times \\vec{b} = (20, 5, -5)$, so Area $= |\\vec{a} \\times \\vec{b}| = \\sqrt{400 + 25 + 25} = \\sqrt{450} = 15\\sqrt{2}$ sq. units."
+    },
+    {
+      "id": "tb-10-4-11",
+      "num": "10.4.11",
+      "tag": "Exercise 10.4",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let the vectors $\\vec{a}$ and $\\vec{b}$ be such that $|\\vec{a}| = 3$ and $|\\vec{b}| = \\dfrac{\\sqrt{2}}{3}$, then $\\vec{a} \\times \\vec{b}$ is a unit vector, if the angle between $\\vec{a}$ and $\\vec{b}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "π/6"
+        },
+        {
+          "key": "b",
+          "text": "π/4"
+        },
+        {
+          "key": "c",
+          "text": "π/3"
+        },
+        {
+          "key": "d",
+          "text": "π/2"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\dfrac{\\pi}{4}$",
+      "solution": "**Answer:** (B) $\\dfrac{\\pi}{4}$\n\n$|\\vec{a}\\times\\vec{b}| = 1 \\Rightarrow 3 \\cdot \\dfrac{\\sqrt{2}}{3} \\sin\\theta = 1 \\Rightarrow \\sin\\theta = \\dfrac{1}{\\sqrt{2}} \\Rightarrow \\theta = \\dfrac{\\pi}{4}$."
+    },
+    {
+      "id": "tb-10-4-12",
+      "num": "10.4.12",
+      "tag": "Exercise 10.4",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Area of a rectangle having vertices $A, B, C$ and $D$ with position vectors $-\\hat{i} + \\dfrac{1}{2}\\hat{j} + 4\\hat{k}$, $\\hat{i} + \\dfrac{1}{2}\\hat{j} + 4\\hat{k}$, $\\hat{i} - \\dfrac{1}{2}\\hat{j} + 4\\hat{k}$ and $-\\hat{i} - \\dfrac{1}{2}\\hat{j} + 4\\hat{k}$, respectively is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$2$"
+        },
+        {
+          "key": "d",
+          "text": "$4$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $2$",
+      "solution": "**Answer:** (C) $2$\n\n$\\overrightarrow{AB} = 2\\hat{i}$ (length $2$) and $\\overrightarrow{BC} = -\\hat{j}$ (length $1$). Area $= |\\overrightarrow{AB} \\times \\overrightarrow{BC}| = 2 \\times 1 = 2$ sq. units."
+    },
+    {
+      "id": "tb-10-M-1",
+      "num": "10.M.1",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Write down a unit vector in XY-plane, making an angle of 30° with the positive direction of x-axis.",
+      "options": [],
+      "answer": "$\\dfrac{\\sqrt{3}}{2}\\hat{i} + \\dfrac{1}{2}\\hat{j}$",
+      "answerText": "$\\dfrac{\\sqrt{3}}{2}\\hat{i} + \\dfrac{1}{2}\\hat{j}$",
+      "solution": "**Answer:** $\\dfrac{\\sqrt{3}}{2}\\hat{i} + \\dfrac{1}{2}\\hat{j}$\n\nA unit vector in the $XY$-plane at angle $\\theta = 30^\\circ$ is $\\cos 30^\\circ\\hat{i} + \\sin 30^\\circ\\hat{j} = \\dfrac{\\sqrt{3}}{2}\\hat{i} + \\dfrac{1}{2}\\hat{j}$."
+    },
+    {
+      "id": "tb-10-M-2",
+      "num": "10.M.2",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the scalar components and magnitude of the vector joining the points P(x1, y1, z1) and Q (x2, y2, z2).",
+      "options": [],
+      "answer": "Scalar components: $x_2 - x_1, y_2 - y_1, z_2 - z_1$; Magnitude: $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$",
+      "answerText": "$x_2 - x_1, y_2 - y_1, z_2 - z_1$; $|\\overrightarrow{PQ}| = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$",
+      "solution": "**Answer:** Scalar components: $x_2 - x_1, y_2 - y_1, z_2 - z_1$; Magnitude: $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$\n\n$\\overrightarrow{PQ} = (x_2 - x_1)\\hat{i} + (y_2 - y_1)\\hat{j} + (z_2 - z_1)\\hat{k}$, giving the scalar components and Euclidean magnitude directly."
+    },
+    {
+      "id": "tb-10-M-3",
+      "num": "10.M.3",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A girl walks 4 km towards west, then she walks 3 km in a direction 30° east of north and stops. Determine the girl’s displacement from her initial point of departure.",
+      "options": [],
+      "answer": "$-\\dfrac{5}{2}\\hat{i} + \\dfrac{3\\sqrt{3}}{2}\\hat{j}$ km (magnitude $\\sqrt{13}$ km)",
+      "answerText": "$-\\dfrac{5}{2}\\hat{i} + \\dfrac{3\\sqrt{3}}{2}\\hat{j}$ km",
+      "solution": "**Answer:** $-\\dfrac{5}{2}\\hat{i} + \\dfrac{3\\sqrt{3}}{2}\\hat{j}$ km\n\nTaking East as $+\\hat{i}$ and North as $+\\hat{j}$: $\\overrightarrow{OA} = -4\\hat{i}$ and $\\overrightarrow{AB} = 3\\sin 30^\\circ\\hat{i} + 3\\cos 30^\\circ\\hat{j} = \\dfrac{3}{2}\\hat{i} + \\dfrac{3\\sqrt{3}}{2}\\hat{j}$.\nResultant displacement $\\overrightarrow{OB} = \\overrightarrow{OA} + \\overrightarrow{AB} = -\\dfrac{5}{2}\\hat{i} + \\dfrac{3\\sqrt{3}}{2}\\hat{j}$ km.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMjEwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxsaW5lIHgxPSIzMCIgeTE9IjE1NSIgeDI9IjI4NSIgeTI9IjE1NSIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjIxNSIgeTE9IjE5MCIgeDI9IjIxNSIgeTI9IjI0IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIyODkiIHk9IjE1OSIgZm9udC1zaXplPSIxMiIgZm9udC1zdHlsZT0iaXRhbGljIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij5FPC90ZXh0Pjx0ZXh0IHg9IjIxMSIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TjwvdGV4dD48dGV4dCB4PSIyMDUiIHk9IjE2OCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48bGluZSB4MT0iMjE1IiB5MT0iMTU1IiB4Mj0iODciIHkyPSIxNTUiIHN0cm9rZT0iIzAyODRjNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyQmx1ZSkiLz48bGluZSB4MT0iODciIHkxPSIxNTUiIHgyPSIxMzUuMCIgeTI9IjcxLjkiIHN0cm9rZT0iI2Q5NzcwNiIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyQW1iZXIpIi8+PGxpbmUgeDE9IjIxNSIgeTE9IjE1NSIgeDI9IjEzNS4wIiB5Mj0iNzEuOSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWRhc2hhcnJheT0iNSAzIiBtYXJrZXItZW5kPSJ1cmwoI2FyclRlYWwpIi8+PHRleHQgeD0iMTUxLjAiIHk9IjE3MSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzAyODRjNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NCBrbSAoVyk8L3RleHQ+PHRleHQgeD0iMTI5LjAiIHk9IjYzLjkiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZDk0ODgiPkIoLTUvMiwgM+KImjMvMik8L3RleHQ+PHRleHQgeD0iNzMiIHk9IjE2OSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+QSgtNCwgMCk8L3RleHQ+PHRleHQgeD0iMTU1LjAiIHk9IjE2IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJlc3VsdGFudCBEaXNwbGFjZW1lbnQgT0Lig5cgPSBPQeKDlyArIEFC4oOXPC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Resultant displacement OB⃗ = OA⃗ + AB⃗"
+    },
+    {
+      "id": "tb-10-M-4",
+      "num": "10.M.4",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\vec{a} = \\vec{b} + \\vec{c}$, then is it true that $|\\vec{a}| = |\\vec{b}| + |\\vec{c}|$? Justify your answer.",
+      "options": [],
+      "answer": "No (in general $|\\vec{b} + \\vec{c}| \\le |\\vec{b}| + |\\vec{c}|$, with equality only when $\\vec{b}, \\vec{c}$ have the same direction)",
+      "answerText": "No",
+      "solution": "**Answer:** No\n\nTake $\\vec{b} = \\hat{i}$ and $\\vec{c} = \\hat{j}$, so $\\vec{a} = \\hat{i} + \\hat{j}$. Here $|\\vec{a}| = \\sqrt{2} \\ne 1 + 1 = |\\vec{b}| + |\\vec{c}|$. Equality holds only when $\\vec{b}$ and $\\vec{c}$ point in the same direction."
+    },
+    {
+      "id": "tb-10-M-5",
+      "num": "10.M.5",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the value of x for which x($\\hat{i}$ + $\\hat{j}$ + $\\hat{k}$) is a unit vector.",
+      "options": [],
+      "answer": "$x = \\pm\\dfrac{1}{\\sqrt{3}}$",
+      "answerText": "$x = \\pm\\dfrac{1}{\\sqrt{3}}$",
+      "solution": "**Answer:** $x = \\pm\\dfrac{1}{\\sqrt{3}}$\n\n$|x(\\hat{i} + \\hat{j} + \\hat{k})| = 1 \\Rightarrow |x|\\sqrt{3} = 1 \\Rightarrow x = \\pm\\dfrac{1}{\\sqrt{3}}$."
+    },
+    {
+      "id": "tb-10-M-6",
+      "num": "10.M.6",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find a vector of magnitude $5$ units, and parallel to the resultant of the vectors $\\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{b} = \\hat{i} - 2\\hat{j} + \\hat{k}$.",
+      "options": [],
+      "answer": "$\\dfrac{15}{\\sqrt{10}}\\hat{i} + \\dfrac{5}{\\sqrt{10}}\\hat{j}$ (or $\\dfrac{3\\sqrt{10}}{2}\\hat{i} + \\dfrac{\\sqrt{10}}{2}\\hat{j}$)",
+      "answerText": "$\\dfrac{3\\sqrt{10}}{2}\\hat{i} + \\dfrac{\\sqrt{10}}{2}\\hat{j}$",
+      "solution": "**Answer:** $\\dfrac{3\\sqrt{10}}{2}\\hat{i} + \\dfrac{\\sqrt{10}}{2}\\hat{j}$\n\nResultant $\\vec{c} = \\vec{a} + \\vec{b} = 3\\hat{i} + \\hat{j}$, $|\\vec{c}| = \\sqrt{10}$. Required vector $= 5\\hat{c} = \\dfrac{5}{\\sqrt{10}}(3\\hat{i} + \\hat{j}) = \\dfrac{3\\sqrt{10}}{2}\\hat{i} + \\dfrac{\\sqrt{10}}{2}\\hat{j}$."
+    },
+    {
+      "id": "tb-10-M-7",
+      "num": "10.M.7",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$, $\\vec{b} = 2\\hat{i} - \\hat{j} + 3\\hat{k}$ and $\\vec{c} = \\hat{i} - 2\\hat{j} + \\hat{k}$, find a unit vector parallel to the vector $2\\vec{a} - \\vec{b} + 3\\vec{c}$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{22}}(3\\hat{i} - 3\\hat{j} + 2\\hat{k})$",
+      "answerText": "$\\dfrac{1}{\\sqrt{22}}(3\\hat{i} - 3\\hat{j} + 2\\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{3}{\\sqrt{22}}\\hat{i} - \\dfrac{3}{\\sqrt{22}}\\hat{j} + \\dfrac{2}{\\sqrt{22}}\\hat{k}$\n\n$2\\vec{a} - \\vec{b} + 3\\vec{c} = 3\\hat{i} - 3\\hat{j} + 2\\hat{k}$, whose magnitude is $\\sqrt{9 + 9 + 4} = \\sqrt{22}$. Dividing by $\\sqrt{22}$ gives the required unit vector."
+    },
+    {
+      "id": "tb-10-M-8",
+      "num": "10.M.8",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the points A (1, – 2, – 8), B (5, 0, – 2) and C (11, 3, 7) are collinear, and find the ratio in which B divides AC.",
+      "options": [],
+      "answer": "Collinear; $B$ divides $AC$ internally in the ratio $2 : 3$",
+      "answerText": "Ratio $2 : 3$",
+      "solution": "**Answer:** Collinear; $B$ divides $AC$ internally in the ratio $2 : 3$\n\n$\\overrightarrow{AB} = (4, 2, 6)$, $\\overrightarrow{BC} = (6, 3, 9) = \\dfrac{3}{2}\\overrightarrow{AB}$, so $A, B, C$ are collinear and $AB : BC = 2 : 3$."
+    },
+    {
+      "id": "tb-10-M-9",
+      "num": "10.M.9",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the position vector of a point $R$ which divides the line joining two points $P$ and $Q$ whose position vectors are $2\\vec{a} + \\vec{b}$ and $\\vec{a} - 3\\vec{b}$ externally in the ratio $1 : 2$. Also, show that $P$ is the mid point of the line segment $RQ$.",
+      "options": [],
+      "answer": "$3\\vec{a} + 5\\vec{b}$",
+      "answerText": "$3\\vec{a} + 5\\vec{b}$",
+      "solution": "**Answer:** $3\\vec{a} + 5\\vec{b}$\n\nPosition vector of $R$: $\\dfrac{1(\\vec{a} - 3\\vec{b}) - 2(2\\vec{a} + \\vec{b})}{1 - 2} = \\dfrac{-3\\vec{a} - 5\\vec{b}}{-1} = 3\\vec{a} + 5\\vec{b}$.\nMidpoint of $RQ$: $\\dfrac{(3\\vec{a} + 5\\vec{b}) + (\\vec{a} - 3\\vec{b})}{2} = 2\\vec{a} + \\vec{b} = \\overrightarrow{OP}$. Hence $P$ is the midpoint of $RQ$."
+    },
+    {
+      "id": "tb-10-M-10",
+      "num": "10.M.10",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The two adjacent sides of a parallelogram are 2$\\hat{i}$ – 4 $\\hat{j}$ + 5$\\hat{k}$ and $\\hat{i}$ – 2 $\\hat{j}$ – 3$\\hat{k}$. Find the unit vector parallel to its diagonal. Also, find its area.",
+      "options": [],
+      "answer": "Unit vector along diagonal: $\\dfrac{1}{7}(3\\hat{i} - 6\\hat{j} + 2\\hat{k})$; Area: $11\\sqrt{5}$ sq. units",
+      "answerText": "$\\dfrac{1}{7}(3\\hat{i} - 6\\hat{j} + 2\\hat{k})$; Area $= 11\\sqrt{5}$ sq. units",
+      "solution": "**Answer:** $\\dfrac{1}{7}(3\\hat{i} - 6\\hat{j} + 2\\hat{k})$; Area $= 11\\sqrt{5}$ sq. units\n\nDiagonal $\\vec{d} = \\vec{a} + \\vec{b} = 3\\hat{i} - 6\\hat{j} + 2\\hat{k}$, $|\\vec{d}| = 7$, so $\\hat{d} = \\dfrac{1}{7}(3\\hat{i} - 6\\hat{j} + 2\\hat{k})$.\n$\\vec{a} \\times \\vec{b} = (22, 11, 0)$, so Area $= \\sqrt{484 + 121} = 11\\sqrt{5}$ sq. units."
+    },
+    {
+      "id": "tb-10-M-11",
+      "num": "10.M.11",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the direction cosines of a vector equally inclined to the axes OX, OY 1 1 1 and OZ are ±,,. 3 3 3",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nSince $l = m = n = \\cos\\alpha$ and $l^2 + m^2 + n^2 = 1$, we get $3\\cos^2\\alpha = 1 \\Rightarrow l = m = n = \\pm\\dfrac{1}{\\sqrt{3}}$."
+    },
+    {
+      "id": "tb-10-M-12",
+      "num": "10.M.12",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $\\vec{a} = \\hat{i} + 4\\hat{j} + 2\\hat{k}$, $\\vec{b} = 3\\hat{i} - 2\\hat{j} + 7\\hat{k}$ and $\\vec{c} = 2\\hat{i} - \\hat{j} + 4\\hat{k}$. Find a vector $\\vec{d}$ which is perpendicular to both $\\vec{a}$ and $\\vec{b}$, and $\\vec{c} \\cdot \\vec{d} = 15$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{3}(160\\hat{i} - 5\\hat{j} - 70\\hat{k})$",
+      "answerText": "$\\dfrac{1}{3}(160\\hat{i} - 5\\hat{j} - 70\\hat{k})$",
+      "solution": "**Answer:** $\\dfrac{1}{3}(160\\hat{i} - 5\\hat{j} - 70\\hat{k})$\n\nSince $\\vec{d} \\perp \\vec{a}$ and $\\vec{d} \\perp \\vec{b}$, $\\vec{d} = \\lambda(\\vec{a} \\times \\vec{b}) = \\lambda(32\\hat{i} - \\hat{j} - 14\\hat{k})$.\nUsing $\\vec{c} \\cdot \\vec{d} = 15$: $\\lambda(64 + 1 - 56) = 15 \\Rightarrow 9\\lambda = 15 \\Rightarrow \\lambda = \\dfrac{5}{3}$.\nHence $\\vec{d} = \\dfrac{1}{3}(160\\hat{i} - 5\\hat{j} - 70\\hat{k})$."
+    },
+    {
+      "id": "tb-10-M-13",
+      "num": "10.M.13",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The scalar product of the vector $\\hat{i}$ + $\\hat{j}$ + $\\hat{k}$ with a unit vector along the sum of vectors 2$\\hat{i}$ + 4 $\\hat{j}$ – 5$\\hat{k}$ and λ$\\hat{i}$ + 2 $\\hat{j}$ + 3$\\hat{k}$ is equal to one. Find the value of λ.",
+      "options": [],
+      "answer": "$\\lambda = 1$",
+      "answerText": "$\\lambda = 1$",
+      "solution": "**Answer:** $\\lambda = 1$\n\nSum vector $\\vec{s} = (2 + \\lambda)\\hat{i} + 6\\hat{j} - 2\\hat{k}$. From $(\\hat{i} + \\hat{j} + \\hat{k}) \\cdot \\dfrac{\\vec{s}}{|\\vec{s}|} = 1$: $(2 + \\lambda) + 6 - 2 = \\sqrt{(2 + \\lambda)^2 + 36 + 4} \\Rightarrow (\\lambda + 6)^2 = (\\lambda + 2)^2 + 40 \\Rightarrow 8\\lambda = 8 \\Rightarrow \\lambda = 1$."
+    },
+    {
+      "id": "tb-10-M-14",
+      "num": "10.M.14",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are mutually perpendicular vectors of equal magnitudes, show that the vector $\\vec{a} + \\vec{b} + \\vec{c}$ is equally inclined to $\\vec{a}, \\vec{b}$ and $\\vec{c}$.",
+      "options": [],
+      "answer": "Proved (each angle equals $\\cos^{-1}\\!\\left(\\dfrac{1}{\\sqrt{3}}\\right)$)",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nLet $|\\vec{a}| = |\\vec{b}| = |\\vec{c}| = k$. Since they are mutually perpendicular, $|\\vec{a} + \\vec{b} + \\vec{c}| = \\sqrt{k^2 + k^2 + k^2} = \\sqrt{3}k$.\nThen $\\cos\\theta_1 = \\dfrac{(\\vec{a}+\\vec{b}+\\vec{c})\\cdot\\vec{a}}{(\\sqrt{3}k)(k)} = \\dfrac{k^2}{\\sqrt{3}k^2} = \\dfrac{1}{\\sqrt{3}}$, and similarly $\\cos\\theta_2 = \\cos\\theta_3 = \\dfrac{1}{\\sqrt{3}}$. Hence $\\theta_1 = \\theta_2 = \\theta_3$."
+    },
+    {
+      "id": "tb-10-M-15",
+      "num": "10.M.15",
+      "tag": "Misc. Exercise",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Prove that $(\\vec{a} + \\vec{b}) \\cdot (\\vec{a} + \\vec{b}) = |\\vec{a}|^2 + |\\vec{b}|^2$, if and only if $\\vec{a}, \\vec{b}$ are perpendicular, given $\\vec{a} \\ne \\vec{0}, \\vec{b} \\ne \\vec{0}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\n$(\\vec{a} + \\vec{b}) \\cdot (\\vec{a} + \\vec{b}) = |\\vec{a}|^2 + 2(\\vec{a} \\cdot \\vec{b}) + |\\vec{b}|^2$. This equals $|\\vec{a}|^2 + |\\vec{b}|^2$ if and only if $2(\\vec{a} \\cdot \\vec{b}) = 0 \\iff \\vec{a} \\cdot \\vec{b} = 0 \\iff \\vec{a} \\perp \\vec{b}$."
+    },
+    {
+      "id": "tb-10-M-16",
+      "num": "10.M.16",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\theta$ is the angle between two vectors $\\vec{a}$ and $\\vec{b}$, then $\\vec{a} \\cdot \\vec{b} \\ge 0$ only when",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0 < \\theta < \\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$0 \\le \\theta \\le \\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$0 < \\theta < \\pi$"
+        },
+        {
+          "key": "d",
+          "text": "$0 \\le \\theta \\le \\pi$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $0 \\le \\theta \\le \\dfrac{\\pi}{2}$",
+      "solution": "**Answer:** (B) $0 \\le \\theta \\le \\dfrac{\\pi}{2}$\n\n$\\vec{a} \\cdot \\vec{b} = |\\vec{a}|\\,|\\vec{b}|\\cos\\theta \\ge 0 \\iff \\cos\\theta \\ge 0 \\iff 0 \\le \\theta \\le \\dfrac{\\pi}{2}$."
+    },
+    {
+      "id": "tb-10-M-17",
+      "num": "10.M.17",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two unit vectors and $\\theta$ is the angle between them. Then $\\vec{a} + \\vec{b}$ is a unit vector if",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\theta = \\dfrac{\\pi}{4}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\theta = \\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\theta = \\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\theta = \\dfrac{2\\pi}{3}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\theta = \\dfrac{2\\pi}{3}$",
+      "solution": "**Answer:** (D) $\\theta = \\dfrac{2\\pi}{3}$\n\n$|\\vec{a} + \\vec{b}|^2 = 1 + 1 + 2\\cos\\theta = 1 \\Rightarrow \\cos\\theta = -\\dfrac{1}{2} \\Rightarrow \\theta = \\dfrac{2\\pi}{3}$."
+    },
+    {
+      "id": "tb-10-M-18",
+      "num": "10.M.18",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\hat{i}$.($\\hat{j}$ × $\\hat{k}$) + $\\hat{j}$ ⋅ ($\\hat{i}$ × $\\hat{k}$) + $\\hat{k}$ ⋅ ($\\hat{i}$ × $\\hat{j}$) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "–1"
+        },
+        {
+          "key": "c",
+          "text": "1"
+        },
+        {
+          "key": "d",
+          "text": "3"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $1$",
+      "solution": "**Answer:** (C) $1$\n\n$\\hat{i}\\cdot(\\hat{j}\\times\\hat{k}) + \\hat{j}\\cdot(\\hat{i}\\times\\hat{k}) + \\hat{k}\\cdot(\\hat{i}\\times\\hat{j}) = \\hat{i}\\cdot\\hat{i} + \\hat{j}\\cdot(-\\hat{j}) + \\hat{k}\\cdot\\hat{k} = 1 - 1 + 1 = 1$."
+    },
+    {
+      "id": "tb-10-M-19",
+      "num": "10.M.19",
+      "tag": "Misc. Exercise",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\theta$ is the angle between any two vectors $\\vec{a}$ and $\\vec{b}$, then $|\\vec{a} \\cdot \\vec{b}| = |\\vec{a} \\times \\vec{b}|$ when $\\theta$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\pi}{4}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\pi$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $\\dfrac{\\pi}{4}$",
+      "solution": "**Answer:** (B) $\\dfrac{\\pi}{4}$\n\n$|\\vec{a}|\\,|\\vec{b}|\\,|\\cos\\theta| = |\\vec{a}|\\,|\\vec{b}|\\sin\\theta \\Rightarrow \\tan\\theta = 1 \\Rightarrow \\theta = \\dfrac{\\pi}{4}$."
+    }
+  ]
+}

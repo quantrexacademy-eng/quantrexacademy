@@ -1,0 +1,122 @@
+{
+  "bookId": "maths-7-p2",
+  "chapterId": "ch3-finding-common-ground",
+  "chapterTitle": "Finding Common Ground",
+  "section": "exercise",
+  "count": 8,
+  "questions": [
+    {
+      "id": "ex-3-1",
+      "num": "3.1",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "(a) Is 5 × 7 × 11 × 11 a multiple of 5 × 7 × 7 × 11 × 2? (b) Is 5 × 7 × 11 × 11 a factor of 5 × 7 × 7 × 11 × 2?",
+      "options": [],
+      "answer": "(a) No\n(b) No",
+      "answerText": "(a) No\n(b) No",
+      "solution": "- **(a)** $5 \\times 7^2 \\times 11 \\times 2$ contains factors $2$ and $7^2$, which are missing from $5 \\times 7 \\times 11^2$. So $5 \\times 7 \\times 11 \\times 11$ is **not** a multiple.\n- **(b)** $5 \\times 7 \\times 11^2$ contains $11^2$, whereas $5 \\times 7^2 \\times 11 \\times 2$ has only $11^1$. So $5 \\times 7 \\times 11 \\times 11$ is **not** a factor either."
+    },
+    {
+      "id": "ex-3-2",
+      "num": "3.2",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the HCF and LCM in prime factorisation form: (a) 3 × 3 × 5 × 7 × 7 and 12 × 7 × 11 (b) 45 and 36.",
+      "options": [],
+      "answer": "(a) $\\text{HCF} = 3 \\times 7 = 21$; $\\text{LCM} = 2^2 \\times 3^2 \\times 5 \\times 7^2 \\times 11$\n(b) $\\text{HCF} = 3^2 = 9$; $\\text{LCM} = 2^2 \\times 3^2 \\times 5 = 180$",
+      "answerText": "(a) $\\text{HCF} = 3 \\times 7$; $\\text{LCM} = 2^2 \\times 3^2 \\times 5 \\times 7^2 \\times 11$\n(b) $\\text{HCF} = 3^2$; $\\text{LCM} = 2^2 \\times 3^2 \\times 5$",
+      "solution": "**(a)** Write both in full prime factorisation:\n$$3^2 \\times 5 \\times 7^2 \\quad \\text{and} \\quad 2^2 \\times 3 \\times 7 \\times 11$$\n- $\\text{HCF}$ (lowest powers of common primes) $= 3 \\times 7$ ($= 21$)\n- $\\text{LCM}$ (highest powers of all primes) $= 2^2 \\times 3^2 \\times 5 \\times 7^2 \\times 11$\n\n**(b)** $45 = 3^2 \\times 5$ and $36 = 2^2 \\times 3^2$:\n- $\\text{HCF} = 3^2 = 9$\n- $\\text{LCM} = 2^2 \\times 3^2 \\times 5 = 180$"
+    },
+    {
+      "id": "ex-3-3",
+      "num": "3.3",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find two numbers whose HCF is 1 and LCM is 66.",
+      "options": [],
+      "answer": "$6$ and $11$ (other valid co-prime pairs: $1$ and $66$; $2$ and $33$; $3$ and $22$).",
+      "answerText": "$6$ and $11$ (or $2$ & $33$, $3$ & $22$, $1$ & $66$).",
+      "solution": "For co-prime numbers ($\\text{HCF} = 1$), their product equals their LCM $= 66 = 2 \\times 3 \\times 11$.\n\nSplitting the prime factors with no shared prime gives $(6, 11)$, $(2, 33)$, $(3, 22)$, or $(1, 66)$."
+    },
+    {
+      "id": "ex-3-4",
+      "num": "3.4",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A cowherd’s cows passed equally through 3 gates, then equally through 5 gates, and then equally through 7 gates. If he had fewer than 200 cows, how many cows did he have?",
+      "options": [],
+      "answer": "$105$ cows.",
+      "answerText": "$105$ cows.",
+      "solution": "The number of cows must be a common multiple of $3$, $5$, and $7$.\n\nSince $3, 5, 7$ are prime:\n$$\\text{LCM}(3, 5, 7) = 3 \\times 5 \\times 7 = 105$$\n\nThe next multiple is $210 > 200$, so the cowherd had **$105$ cows**."
+    },
+    {
+      "id": "ex-3-5",
+      "num": "3.5",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The length, width, and height of a box are 12 cm, 18 cm, and 36 cm. Which of the following cube side lengths can pack the box without gaps: (a) 9 cm (b) 6 cm (c) 4 cm (d) 3 cm (e) 2 cm?",
+      "options": [],
+      "answer": "(b) $6\\text{ cm}$, (d) $3\\text{ cm}$, and (e) $2\\text{ cm}$.",
+      "answerText": "(b) $6\\text{ cm}$, (d) $3\\text{ cm}$, and (e) $2\\text{ cm}$.",
+      "solution": "A cube of side $s$ fits without gaps if and only if $s$ divides $12$, $18$, and $36$ — i.e., $s$ is a factor of $\\text{HCF}(12, 18, 36) = 6$.\n\nThe factors of $6$ among the choices are **$6\\text{ cm}$**, **$3\\text{ cm}$**, and **$2\\text{ cm}$**."
+    },
+    {
+      "id": "ex-3-6",
+      "num": "3.6",
+      "tag": "Figure it Out",
+      "type": "mcq",
+      "difficulty": "Easy",
+      "question": "Which is the largest number that perfectly divides both 306 and 36?",
+      "options": [
+        {
+          "key": "a",
+          "text": "36"
+        },
+        {
+          "key": "b",
+          "text": "612"
+        },
+        {
+          "key": "c",
+          "text": "18"
+        },
+        {
+          "key": "d",
+          "text": "3"
+        }
+      ],
+      "answer": "(c) $18$",
+      "answerText": "(c) $18$",
+      "solution": "Prime factorisations:\n$$306 = 2 \\times 3^2 \\times 17$$\n$$36 = 2^2 \\times 3^2$$\n$$\\text{HCF}(306, 36) = 2 \\times 3^2 = 18$$"
+    },
+    {
+      "id": "ex-3-7",
+      "num": "3.7",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the smallest number that is divisible by 3, 4, 5 and 7, but leaves a remainder of 10 when divided by 11.",
+      "options": [],
+      "answer": "$2100$",
+      "answerText": "$2100$",
+      "solution": "First find the LCM of $3, 4, 5, 7$:\n$$\\text{LCM}(3, 4, 5, 7) = 3 \\times 4 \\times 5 \\times 7 = 420$$\n\nTest multiples $420k$ for remainder $10$ when divided by $11$ (note $420 = 11 \\times 38 + 2$, so $420k$ has the same remainder as $2k$ mod $11$):\n- $k = 1: 2(1) = 2$\n- $k = 2: 4$\n- $k = 3: 6$\n- $k = 4: 8$\n- $k = 5: 10$ ✓\n\nHence the smallest such number is:\n$$420 \\times 5 = 2100$$"
+    },
+    {
+      "id": "ex-3-8",
+      "num": "3.8",
+      "tag": "Figure it Out",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A dog is chasing a rabbit that has a head start of 150 feet. The dog jumps 9 feet every time the rabbit jumps 7 feet. In how many leaps does the dog catch up with the rabbit?",
+      "options": [],
+      "answer": "$75$ leaps.",
+      "answerText": "$75$ leaps.",
+      "solution": "In each leap, the dog closes the gap by:\n$$9 - 7 = 2\\text{ feet}$$\n\nLeaps needed to close the $150$-foot head start:\n$$\\frac{150}{2} = 75\\text{ leaps}$$"
+    }
+  ]
+}

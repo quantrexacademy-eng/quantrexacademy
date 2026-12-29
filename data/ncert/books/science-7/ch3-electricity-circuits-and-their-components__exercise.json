@@ -1,0 +1,170 @@
+{
+  "bookId": "science-7",
+  "chapterId": "ch3-electricity-circuits-and-their-components",
+  "chapterTitle": "Electricity: Circuits and their Components",
+  "section": "exercise",
+  "count": 11,
+  "questions": [
+    {
+      "id": "ex-3-1",
+      "num": "3.1",
+      "tag": "NCERT Exercise",
+      "type": "mcq",
+      "difficulty": "Easy",
+      "question": "Choose the incorrect statement.",
+      "options": [
+        {
+          "key": "i",
+          "text": "A switch is the source of electric current in a circuit."
+        },
+        {
+          "key": "ii",
+          "text": "A switch helps to complete or break the circuit."
+        },
+        {
+          "key": "iii",
+          "text": "A switch helps us to use electricity as per our requirement."
+        },
+        {
+          "key": "iv",
+          "text": "When the switch is in ‘OFF’ position, there is an air gap between its terminals."
+        }
+      ],
+      "answer": "(i) A switch is the source of electric current in a circuit.",
+      "answerText": "(i) A switch is the source of electric current in a circuit.",
+      "solution": "An electric cell or battery is the source of electric current in a circuit, not a switch.\n\nA switch only completes (ON) or breaks (OFF) the conducting path, creating an air gap when OFF so electricity is used only when needed.\n\nHence statement (i) is incorrect."
+    },
+    {
+      "id": "ex-3-2",
+      "num": "3.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Observe Fig. 3.16. With which material connected between the ends A and B, the lamp will not glow?",
+      "figure": "assets/ncert-figures/science-7/fig-3-16.svg",
+      "figureCaption": "Fig. 3.16 — Circuit with gap between ends A and B",
+      "options": [],
+      "answer": "Any electrical insulator (poor conductor), such as rubber, plastic, dry wood, glass, or dry paper.",
+      "answerText": "Any electrical insulator (poor conductor), such as rubber, plastic, dry wood, glass, or dry paper.",
+      "solution": "Electric current flows through the circuit and lights the lamp only when a good conductor (like copper, iron, or aluminium) bridges the gap between A and B.\n\nIf an insulator such as plastic, rubber, dry wood, or glass is placed between A and B, it blocks the flow of electric current and the lamp will not glow."
+    },
+    {
+      "id": "ex-3-3",
+      "num": "3.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In Fig. 3.17, if the filament of one of the lamps is broken, will the other glow? Justify your answer.",
+      "figure": "assets/ncert-figures/science-7/fig-3-17.svg",
+      "figureCaption": "Fig. 3.17 — Two lamps connected in series",
+      "options": [],
+      "answer": "No, the other lamp will not glow.",
+      "answerText": "No, the other lamp will not glow.",
+      "solution": "In Fig. 3.17, both lamps are connected in a single continuous loop (in series) with the battery.\n\nIf the filament of one lamp breaks, the circuit becomes open (incomplete) at that point, stopping the flow of electric current through the entire loop. Therefore, the second lamp will not glow either."
+    },
+    {
+      "id": "ex-3-4",
+      "num": "3.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A student forgot to remove the insulator covering from the connecting wires while making a circuit. If the lamp and the cell are working properly, will the lamp glow?",
+      "options": [],
+      "answer": "No, the lamp will not glow.",
+      "answerText": "No, the lamp will not glow.",
+      "solution": "The plastic or rubber covering on connecting wires is an electrical insulator that does not allow electric current to pass through it.\n\nBecause the bare metal ends are not touching the terminals of the cell and lamp, the circuit remains incomplete and no current flows, so the lamp will not glow."
+    },
+    {
+      "id": "ex-3-5",
+      "num": "3.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Draw a circuit diagram for a simple torch using symbols for electric components.",
+      "options": [],
+      "answer": "A closed rectangular loop containing a 2-cell battery symbol (two pairs of long thin + and short thick – lines in series), a switch symbol, and an incandescent lamp symbol (circle with a cross inside).",
+      "answerText": "A closed rectangular loop containing a 2-cell battery symbol (two pairs of long thin + and short thick – lines in series), a switch symbol, and an incandescent lamp symbol (circle with a cross inside).",
+      "solution": "A simple torch circuit consists of three standard symbolic components connected in one continuous loop by straight lines (connecting wires):\n- Battery: two electric cells connected in series (long thin line for positive terminal, short thick line for negative terminal).\n- Switch: two terminal dots with a hinged line that closes to turn the torch ON.\n- Lamp: a circle with a cross ($\\otimes$) representing the torch bulb.\n\nWhen the switch is closed, current flows from the positive terminal of the battery through the lamp back to the negative terminal."
+    },
+    {
+      "id": "ex-3-6",
+      "num": "3.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In Fig. 3.18: (i) If S2 is in ‘ON’ position, S1 is in ‘OFF’ position, which lamp(s) will glow? (ii) If S2 is in ‘OFF’ position, S1 is in ‘ON’ position, which lamp(s) will glow? (iii) If S1 and S2 both are in ‘ON’ position, which lamp(s) will glow? (iv) If both S1 and S2 are in ‘OFF’ position, which lamp(s) will glow?",
+      "figure": "assets/ncert-figures/science-7/fig-3-18.svg",
+      "figureCaption": "Fig. 3.18 — Series circuit with lamps L₁, L₂ and switches S₁, S₂",
+      "options": [],
+      "answer": "(i) Neither lamp will glow\n(ii) Neither lamp will glow\n(iii) Both lamps L₁ and L₂ will glow\n(iv) Neither lamp will glow",
+      "answerText": "(i) Neither lamp will glow\n(ii) Neither lamp will glow\n(iii) Both lamps L₁ and L₂ will glow\n(iv) Neither lamp will glow",
+      "solution": "Both lamps $L_1, L_2$ and both switches $S_1, S_2$ are connected in a single series loop with the battery, so current flows only when every switch in the loop is closed.\n\n- (i) $S_1$ is OFF, so the circuit is broken; neither lamp glows.\n- (ii) $S_2$ is OFF, so the circuit is broken; neither lamp glows.\n- (iii) Both $S_1$ and $S_2$ are ON, completing the closed path; both $L_1$ and $L_2$ glow.\n- (iv) Both switches are OFF, so no current flows; neither lamp glows."
+    },
+    {
+      "id": "ex-3-7",
+      "num": "3.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Vidyut has made the circuit as shown in Fig. 3.19. Even after closing the circuit, the lamp does not glow. What can be the possible reasons? List as many possible reasons as you can for this faulty operation. What will you do to find out why the lamp did not glow?",
+      "figure": "assets/ncert-figures/science-7/fig-3-19.svg",
+      "figureCaption": "Fig. 3.19 — Vidyut’s circuit with cell, lamp, and safety-pin switch",
+      "options": [],
+      "answer": "Possible reasons: fused lamp filament, discharged/dead cell, loose wire connections, insulation not stripped from wire ends, or rusted/poor contact at the safety-pin switch.",
+      "answerText": "Possible reasons: fused lamp filament, discharged/dead cell, loose wire connections, insulation not stripped from wire ends, or rusted/poor contact at the safety-pin switch.",
+      "solution": "Possible reasons for the lamp not glowing:\n- The lamp is fused (broken filament).\n- The electric cell is used up (discharged).\n- Wire connections at the cell, lamp holder, or drawing pins are loose.\n- Plastic insulation was not removed cleanly from the ends of the connecting wires.\n- The safety pin is not making firm metallic contact with both drawing pins.\n\nTo diagnose the fault systematically:\n- Check that all bare wire ends are tightly connected and the safety pin firmly touches both pins.\n- Replace the cell with a known working cell; if it still does not glow, test with a known working lamp."
+    },
+    {
+      "id": "ex-3-8",
+      "num": "3.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In Fig. 3.20, in which case(s) the lamp/LED will not glow when the switch is closed?",
+      "figure": "assets/ncert-figures/science-7/fig-3-20.svg",
+      "figureCaption": "Fig. 3.20 — Four circuit diagrams (a), (b), (c), and (d)",
+      "options": [],
+      "answer": "Case (d) only.",
+      "answerText": "Case (d) only.",
+      "solution": "An incandescent lamp glows regardless of the direction of electric current, so both (a) and (b) glow when their switches are closed.\n\nAn LED allows current to flow in only one direction: its positive terminal (triangle side) must connect to the positive terminal (long line) of the battery, and its negative terminal (bar side) to the negative terminal (short thick line).\n\n- In (c), the battery positive terminal on the left connects to the triangle side of the LED, so it glows.\n- In (d), the battery is reversed (negative on the left, positive on the right), connecting the battery positive terminal to the bar side of the LED. Hence the LED in (d) will not glow."
+    },
+    {
+      "id": "ex-3-9",
+      "num": "3.9",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose the ‘+’ and ‘–’ symbols cannot be read on a battery. Suggest a method to identify the two terminals of this battery.",
+      "options": [],
+      "answer": "Connect an LED to the battery terminals: when the LED glows, the terminal connected to its longer wire is positive (+) and the terminal connected to its shorter wire is negative (–).",
+      "answerText": "Connect an LED to the battery terminals: when the LED glows, the terminal connected to its longer wire is positive (+) and the terminal connected to its shorter wire is negative (–).",
+      "solution": "An LED conducts current in only one direction and has a longer positive lead and a shorter negative lead.\n\nConnect the two terminals of the battery to the two leads of an LED:\n- If the LED glows, the battery terminal connected to the longer lead is the positive ($+$) terminal and the one connected to the shorter lead is the negative ($-$) terminal.\n- If the LED does not glow, reverse the connections; once it glows, mark the terminal touching the longer lead as $+$ and the other as $-$."
+    },
+    {
+      "id": "ex-3-10",
+      "num": "3.10",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "You are given six cells marked A, B, C, D, E, and F. Some of these are working and some are not. Design an activity to identify which of them are working: (i) List the items that you require. (ii) Write the procedure that you will follow. (iii) Explain how you identify the working cells.",
+      "options": [],
+      "answer": "(i) A working torch lamp with holder, connecting wires, and a single-cell holder (or tape).\n(ii) Build a simple test circuit and insert each cell A–F one by one.\n(iii) Cells that make the lamp glow are working; cells that fail to light the lamp are dead.",
+      "answerText": "(i) A working torch lamp with holder, connecting wires, and a single-cell holder (or tape).\n(ii) Build a simple test circuit and insert each cell A–F one by one.\n(iii) Cells that make the lamp glow are working; cells that fail to light the lamp are dead.",
+      "solution": "**(i)** Required items: a working incandescent torch lamp in a holder, two insulated copper connecting wires with stripped ends, and a single-cell holder (or adhesive tape).\n\n**(ii)** Connect one wire from each terminal of the lamp holder to the two ends of the cell holder. Place cell A in the holder, ensure firm contact, and observe the lamp. Repeat the same test separately for cells B, C, D, E, and F.\n\n**(iii)** Record the result for each cell in a table. Every cell that lights up the lamp is a working cell, while any cell that does not light the lamp is discharged or faulty."
+    },
+    {
+      "id": "ex-3-11",
+      "num": "3.11",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using an LED that requires two cells in series to glow, Tanya made the circuit as shown in Fig. 3.21. Will the lamp glow? If not, explain the correct wire connections.",
+      "figure": "assets/ncert-figures/science-7/fig-3-21.svg",
+      "figureCaption": "Fig. 3.21 — Tanya’s two-cell LED circuit",
+      "options": [],
+      "answer": "No, the LED will not glow. Connect the + terminal of the first cell to the – terminal of the second cell, then connect the free + terminal to the + (longer) lead of the LED and the free – terminal to the – (shorter) lead of the LED.",
+      "answerText": "No, the LED will not glow. Connect the + terminal of the first cell to the – terminal of the second cell, then connect the free + terminal to the + (longer) lead of the LED and the free – terminal to the – (shorter) lead of the LED.",
+      "solution": "In Fig. 3.21, the negative ($-$) terminals of both cells are joined together on the left, and both positive ($+$) terminals are connected to the LED on the right. Because like terminals are joined together, the two cells oppose each other and no net current flows through the LED.\n\nCorrect connections for two cells in series:\n- Reverse one cell so the positive ($+$) terminal of Cell 1 connects to the negative ($-$) terminal of Cell 2.\n- Connect the remaining free positive ($+$) terminal to the longer ($+$) lead of the LED.\n- Connect the remaining free negative ($-$) terminal to the shorter ($-$) lead of the LED."
+    }
+  ]
+}

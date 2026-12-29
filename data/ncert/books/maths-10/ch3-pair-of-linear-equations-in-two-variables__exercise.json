@@ -1,0 +1,153 @@
+{
+  "bookId": "maths-10",
+  "chapterId": "ch3-pair-of-linear-equations-in-two-variables",
+  "chapterTitle": "Pair of Linear Equations in Two Variables",
+  "section": "exercise",
+  "count": 12,
+  "questions": [
+    {
+      "id": "ex-3-1",
+      "num": "3.1.1",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Form the pair of linear equations in the following problems, and find their solutions graphically.\n(i) 10 students of Class X took part in a Mathematics quiz. If the number of girls is 4 more than the number of boys, find the number of boys and girls who took part in the quiz.\n(ii) 5 pencils and 7 pens together cost ₹ 50, whereas 7 pencils and 5 pens together cost ₹ 46. Find the cost of one pencil and that of one pen.",
+      "options": [],
+      "answer": "(i) $3$ boys and $7$ girls\n(ii) Cost of $1$ pencil $=$ ₹$3$, cost of $1$ pen $=$ ₹$5$",
+      "answerText": "(i) $3$ boys and $7$ girls\n(ii) Cost of $1$ pencil $=$ ₹$3$, cost of $1$ pen $=$ ₹$5$",
+      "solution": "**(i)** Let the number of boys be $x$ and girls be $y$.\n$$x + y = 10 \\qquad (1)$$\n$$y - x = 4 \\qquad (2)$$\nPoints for $(1)$: $(0, 10), (10, 0), (3, 7)$.\nPoints for $(2)$: $(0, 4), (4, 8), (3, 7)$.\nThe lines intersect at $(3, 7)$, so there are $3$ boys and $7$ girls.\n\n**(ii)** Let the cost of $1$ pencil be ₹$x$ and $1$ pen be ₹$y$.\n$$5x + 7y = 50 \\qquad (1)$$\n$$7x + 5y = 46 \\qquad (2)$$\nPoints for $(1)$: $(10, 0), (3, 5)$.\nPoints for $(2)$: $(8, -2), (3, 5)$.\nThe lines intersect at $(3, 5)$, so $1$ pencil costs ₹$3$ and $1$ pen costs ₹$5$."
+    },
+    {
+      "id": "ex-3-2",
+      "num": "3.1.2",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "On comparing the ratios $\\dfrac{a_1}{a_2}, \\dfrac{b_1}{b_2}$ and $\\dfrac{c_1}{c_2}$, find out whether the lines representing the following pairs of linear equations intersect at a point, are parallel or coincident:\n(i) $5x - 4y + 8 = 0$; $7x + 6y - 9 = 0$\n(ii) $9x + 3y + 12 = 0$; $18x + 6y + 24 = 0$\n(iii) $6x - 3y + 10 = 0$; $2x - y + 9 = 0$",
+      "options": [],
+      "answer": "(i) Intersect at a point\n(ii) Coincident\n(iii) Parallel",
+      "answerText": "(i) Intersect at a point\n(ii) Coincident\n(iii) Parallel",
+      "solution": "**(i)**\n$$\\frac{a_1}{a_2} = \\frac{5}{7}, \\qquad \\frac{b_1}{b_2} = \\frac{-4}{6} = -\\frac{2}{3}$$\nSince $\\dfrac{a_1}{a_2} \\neq \\dfrac{b_1}{b_2}$, the lines intersect at a point.\n\n**(ii)**\n$$\\frac{a_1}{a_2} = \\frac{9}{18} = \\frac{1}{2}, \\quad \\frac{b_1}{b_2} = \\frac{3}{6} = \\frac{1}{2}, \\quad \\frac{c_1}{c_2} = \\frac{12}{24} = \\frac{1}{2}$$\nSince $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} = \\dfrac{c_1}{c_2}$, the lines are coincident.\n\n**(iii)**\n$$\\frac{a_1}{a_2} = \\frac{6}{2} = 3, \\quad \\frac{b_1}{b_2} = \\frac{-3}{-1} = 3, \\quad \\frac{c_1}{c_2} = \\frac{10}{9}$$\nSince $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} \\neq \\dfrac{c_1}{c_2}$, the lines are parallel."
+    },
+    {
+      "id": "ex-3-3",
+      "num": "3.1.3",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "On comparing the ratios $\\dfrac{a_1}{a_2}, \\dfrac{b_1}{b_2}$ and $\\dfrac{c_1}{c_2}$, find out whether the following pairs of linear equations are consistent, or inconsistent:\n(i) $3x + 2y = 5$; $2x - 3y = 7$\n(ii) $2x - 3y = 8$; $4x - 6y = 9$\n(iii) $\\dfrac{3}{2}x + \\dfrac{5}{3}y = 7$; $9x - 10y = 14$\n(iv) $5x - 3y = 11$; $-10x + 6y = -22$\n(v) $\\dfrac{4}{3}x + 2y = 8$; $2x + 3y = 12$",
+      "options": [],
+      "answer": "(i) Consistent\n(ii) Inconsistent\n(iii) Consistent\n(iv) Consistent\n(v) Consistent",
+      "answerText": "(i) Consistent\n(ii) Inconsistent\n(iii) Consistent\n(iv) Consistent\n(v) Consistent",
+      "solution": "**(i)** $\\dfrac{a_1}{a_2} = \\dfrac{3}{2}$, $\\dfrac{b_1}{b_2} = -\\dfrac{2}{3}$. Since $\\dfrac{a_1}{a_2} \\neq \\dfrac{b_1}{b_2}$, consistent.\n\n**(ii)** $\\dfrac{a_1}{a_2} = \\dfrac{2}{4} = \\dfrac{1}{2}$, $\\dfrac{b_1}{b_2} = \\dfrac{-3}{-6} = \\dfrac{1}{2}$, $\\dfrac{c_1}{c_2} = \\dfrac{8}{9}$. Since $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} \\neq \\dfrac{c_1}{c_2}$, inconsistent.\n\n**(iii)** $\\dfrac{a_1}{a_2} = \\dfrac{3/2}{9} = \\dfrac{1}{6}$, $\\dfrac{b_1}{b_2} = \\dfrac{5/3}{-10} = -\\dfrac{1}{6}$. Since $\\dfrac{a_1}{a_2} \\neq \\dfrac{b_1}{b_2}$, consistent.\n\n**(iv)** $\\dfrac{a_1}{a_2} = \\dfrac{5}{-10} = -\\dfrac{1}{2}$, $\\dfrac{b_1}{b_2} = \\dfrac{-3}{6} = -\\dfrac{1}{2}$, $\\dfrac{c_1}{c_2} = \\dfrac{11}{-22} = -\\dfrac{1}{2}$. Since $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} = \\dfrac{c_1}{c_2}$, consistent (dependent).\n\n**(v)** $\\dfrac{a_1}{a_2} = \\dfrac{4/3}{2} = \\dfrac{2}{3}$, $\\dfrac{b_1}{b_2} = \\dfrac{2}{3}$, $\\dfrac{c_1}{c_2} = \\dfrac{8}{12} = \\dfrac{2}{3}$. Since $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} = \\dfrac{c_1}{c_2}$, consistent (dependent)."
+    },
+    {
+      "id": "ex-3-4",
+      "num": "3.1.4",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Which of the following pairs of linear equations are consistent/inconsistent? If consistent, obtain the solution graphically:\n(i) $x + y = 5$, $2x + 2y = 10$\n(ii) $x - y = 8$, $3x - 3y = 16$\n(iii) $2x + y - 6 = 0$, $4x - 2y - 4 = 0$\n(iv) $2x - 2y - 2 = 0$, $4x - 4y - 5 = 0$",
+      "options": [],
+      "answer": "(i) Consistent; infinitely many solutions (all points on $x + y = 5$)\n(ii) Inconsistent\n(iii) Consistent; $x = 2, y = 2$\n(iv) Inconsistent",
+      "answerText": "(i) Consistent; infinitely many solutions (all points on $x + y = 5$)\n(ii) Inconsistent\n(iii) Consistent; $x = 2, y = 2$\n(iv) Inconsistent",
+      "solution": "**(i)** $\\dfrac{1}{2} = \\dfrac{1}{2} = \\dfrac{5}{10}$, so the lines are coincident and consistent.\nPoints on $x + y = 5$: $(0, 5), (5, 0), (2, 3)$. Every point $(x, 5 - x)$ on this line is a solution.\n\n**(ii)** $\\dfrac{1}{3} = \\dfrac{-1}{-3} \\neq \\dfrac{8}{16}$, so the lines are parallel and inconsistent (no solution).\n\n**(iii)** $\\dfrac{2}{4} = \\dfrac{1}{2} \\neq \\dfrac{1}{-2}$, so the lines intersect and are consistent.\nPoints for $2x + y = 6$: $(0, 6), (3, 0), (2, 2)$.\nPoints for $4x - 2y = 4$: $(1, 0), (0, -2), (2, 2)$.\nThe lines intersect at $(2, 2)$, so $x = 2, y = 2$.\n\n**(iv)** $\\dfrac{2}{4} = \\dfrac{-2}{-4} = \\dfrac{1}{2} \\neq \\dfrac{-2}{-5}$, so the lines are parallel and inconsistent (no solution)."
+    },
+    {
+      "id": "ex-3-5",
+      "num": "3.1.5",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Half the perimeter of a rectangular garden, whose length is 4 m more than its width, is 36 m. Find the dimensions of the garden.",
+      "options": [],
+      "answer": "Length $= 20\\text{ m}$, width $= 16\\text{ m}$",
+      "answerText": "Length $= 20\\text{ m}$, width $= 16\\text{ m}$",
+      "solution": "Let the width be $x\\text{ m}$ and the length be $y\\text{ m}$.\nHalf the perimeter is $36\\text{ m}$:\n$$x + y = 36 \\qquad (1)$$\nLength is $4\\text{ m}$ more than width:\n$$y - x = 4 \\qquad (2)$$\n\nAdding $(1)$ and $(2)$:\n$$2y = 40$$\n$$y = 20$$\n$$x = 36 - 20 = 16$$\n\nHence, the length is $20\\text{ m}$ and the width is $16\\text{ m}$."
+    },
+    {
+      "id": "ex-3-6",
+      "num": "3.1.6",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given the linear equation $2x + 3y - 8 = 0$, write another linear equation in two variables such that the geometrical representation of the pair so formed is:\n(i) intersecting lines\n(ii) parallel lines\n(iii) coincident lines",
+      "options": [],
+      "answer": "(i) $3x + 2y - 7 = 0$ (any equation with $\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$)\n(ii) $2x + 3y - 12 = 0$ (any equation with $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$)\n(iii) $4x + 6y - 16 = 0$ (any non-zero multiple of $2x + 3y - 8 = 0$)",
+      "answerText": "(i) $3x + 2y - 7 = 0$ (any equation with $\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$)\n(ii) $2x + 3y - 12 = 0$ (any equation with $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$)\n(iii) $4x + 6y - 16 = 0$ (any non-zero multiple of $2x + 3y - 8 = 0$)",
+      "solution": "**(i)** For intersecting lines, we need $\\dfrac{a_1}{a_2} \\neq \\dfrac{b_1}{b_2}$.\nChoosing $3x + 2y - 7 = 0$: $\\dfrac{2}{3} \\neq \\dfrac{3}{2}$.\n\n**(ii)** For parallel lines, we need $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} \\neq \\dfrac{c_1}{c_2}$.\nChoosing $2x + 3y - 12 = 0$: $\\dfrac{2}{2} = \\dfrac{3}{3} = 1 \\neq \\dfrac{-8}{-12}$.\n\n**(iii)** For coincident lines, we need $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} = \\dfrac{c_1}{c_2}$.\nMultiplying by $2$ gives $4x + 6y - 16 = 0$: $\\dfrac{2}{4} = \\dfrac{3}{6} = \\dfrac{-8}{-16} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-3-7",
+      "num": "3.1.7",
+      "tag": "Exercise 3.1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Draw the graphs of the equations $x - y + 1 = 0$ and $3x + 2y - 12 = 0$. Determine the coordinates of the vertices of the triangle formed by these lines and the $x$-axis, and shade the triangular region.",
+      "options": [],
+      "answer": "Vertices of the triangle are $(2, 3)$, $(-1, 0)$, and $(4, 0)$.",
+      "answerText": "Vertices of the triangle are $(2, 3)$, $(-1, 0)$, and $(4, 0)$.",
+      "solution": "Find intercepts and intersection point:\n\nFor $x - y + 1 = 0$:\n- $x$-intercept ($y = 0$): $x = -1 \\implies (-1, 0)$\n- $y$-intercept ($x = 0$): $y = 1 \\implies (0, 1)$\n\nFor $3x + 2y - 12 = 0$:\n- $x$-intercept ($y = 0$): $x = 4 \\implies (4, 0)$\n- $y$-intercept ($x = 0$): $y = 6 \\implies (0, 6)$\n\nIntersection of the two lines: substitute $y = x + 1$ into $3x + 2y = 12$:\n$$3x + 2(x + 1) = 12$$\n$$5x = 10$$\n$$x = 2, \\quad y = 3$$\n\nThus the vertices of the triangle formed with the $x$-axis are $(2, 3)$, $(-1, 0)$, and $(4, 0)$."
+    },
+    {
+      "id": "ex-3-8",
+      "num": "3.2.1",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Solve the following pair of linear equations by the substitution method:\n(i) $x + y = 14$; $x - y = 4$\n(ii) $s - t = 3$; $\\dfrac{s}{3} + \\dfrac{t}{2} = 6$\n(iii) $3x - y = 3$; $9x - 3y = 9$\n(iv) $0.2x + 0.3y = 1.3$; $0.4x + 0.5y = 2.3$\n(v) $\\sqrt{2}x + \\sqrt{3}y = 0$; $\\sqrt{3}x - \\sqrt{8}y = 0$\n(vi) $\\dfrac{3x}{2} - \\dfrac{5y}{3} = -2$; $\\dfrac{x}{3} + \\dfrac{y}{2} = \\dfrac{13}{6}$",
+      "options": [],
+      "answer": "(i) $x = 9, y = 5$\n(ii) $s = 9, t = 6$\n(iii) Infinitely many solutions ($y = 3x - 3$)\n(iv) $x = 2, y = 3$\n(v) $x = 0, y = 0$\n(vi) $x = 2, y = 3$",
+      "answerText": "(i) $x = 9, y = 5$\n(ii) $s = 9, t = 6$\n(iii) Infinitely many solutions ($y = 3x - 3$)\n(iv) $x = 2, y = 3$\n(v) $x = 0, y = 0$\n(vi) $x = 2, y = 3$",
+      "solution": "**(i)** From $x - y = 4$, $x = y + 4$.\n$$(y + 4) + y = 14$$\n$$2y = 10$$\n$$y = 5, \\quad x = 9$$\n\n**(ii)** From $s - t = 3$, $s = t + 3$. Substitute into $2s + 3t = 36$:\n$$2(t + 3) + 3t = 36$$\n$$5t = 30$$\n$$t = 6, \\quad s = 9$$\n\n**(iii)** From $3x - y = 3$, $y = 3x - 3$. Substitute into $9x - 3y = 9$:\n$$9x - 3(3x - 3) = 9$$\n$$9 = 9$$\nTrue for all $x$, so infinitely many solutions with $y = 3x - 3$.\n\n**(iv)** Multiply both equations by $10$: $2x + 3y = 13$ and $4x + 5y = 23$.\nFrom the first, $x = \\dfrac{13 - 3y}{2}$. Substitute into the second:\n$$2(13 - 3y) + 5y = 23$$\n$$26 - y = 23$$\n$$y = 3, \\quad x = 2$$\n\n**(v)** From $\\sqrt{2}x + \\sqrt{3}y = 0$, $x = -\\dfrac{\\sqrt{3}}{\\sqrt{2}}y$. Substitute into $\\sqrt{3}x - \\sqrt{8}y = 0$:\n$$\\left(-\\frac{3}{\\sqrt{2}} - 2\\sqrt{2}\\right)y = 0$$\n$$-\\frac{7}{\\sqrt{2}}y = 0$$\n$$y = 0, \\quad x = 0$$\n\n**(vi)** Clear fractions: $9x - 10y = -12$ and $2x + 3y = 13$.\nFrom the second, $x = \\dfrac{13 - 3y}{2}$. Substitute into the first:\n$$9\\left(\\frac{13 - 3y}{2}\\right) - 10y = -12$$\n$$117 - 27y - 20y = -24$$\n$$47y = 141$$\n$$y = 3, \\quad x = 2$$"
+    },
+    {
+      "id": "ex-3-9",
+      "num": "3.2.2",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve $2x + 3y = 11$ and $2x - 4y = -24$ and hence find the value of $m$ for which $y = mx + 3$.",
+      "options": [],
+      "answer": "$x = -2, y = 5$; $m = -1$",
+      "answerText": "$x = -2, y = 5$; $m = -1$",
+      "solution": "From $2x + 3y = 11$, $2x = 11 - 3y$.\nSubstitute into $2x - 4y = -24$:\n$$(11 - 3y) - 4y = -24$$\n$$-7y = -35$$\n$$y = 5$$\n\nThen\n$$2x = 11 - 3(5) = -4$$\n$$x = -2$$\n.\n\nSubstitute $x = -2, y = 5$ into $y = mx + 3$:\n$$5 = m(-2) + 3$$\n$$-2m = 2$$\n$$m = -1$$"
+    },
+    {
+      "id": "ex-3-10",
+      "num": "3.2.3",
+      "tag": "Exercise 3.2",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Form the pair of linear equations for the following problems and find their solution by substitution method:\n(i) The difference between two numbers is $26$ and one number is three times the other. Find them.\n(ii) The larger of two supplementary angles exceeds the smaller by $18$ degrees. Find them.\n(iii) The coach of a cricket team buys $7$ bats and $6$ balls for ₹$3800$. Later, she buys $3$ bats and $5$ balls for ₹$1750$. Find the cost of each bat and each ball.\n(iv) The taxi charges in a city consist of a fixed charge together with the charge for the distance covered. For a distance of $10\\text{ km}$, the charge paid is ₹$105$ and for a journey of $15\\text{ km}$, the charge paid is ₹$155$. What are the fixed charges and the charge per km? How much does a person have to pay for travelling a distance of $25\\text{ km}$?\n(v) A fraction becomes $\\dfrac{9}{11}$, if $2$ is added to both the numerator and the denominator. If $3$ is added to both the numerator and the denominator, it becomes $\\dfrac{5}{6}$. Find the fraction.\n(vi) Five years hence, the age of Jacob will be three times that of his son. Five years ago, Jacob's age was seven times that of his son. What are their present ages?",
+      "options": [],
+      "answer": "(i) $39$ and $13$\n(ii) $99^\\circ$ and $81^\\circ$\n(iii) Bat $=$ ₹$500$, ball $=$ ₹$50$\n(iv) Fixed charge $=$ ₹$5$, charge per km $=$ ₹$10$; for $25\\text{ km}$ $=$ ₹$255$\n(v) $\\dfrac{7}{9}$\n(vi) Jacob $= 40$ years, son $= 10$ years",
+      "answerText": "(i) $39$ and $13$\n(ii) $99^\\circ$ and $81^\\circ$\n(iii) Bat $=$ ₹$500$, ball $=$ ₹$50$\n(iv) Fixed charge $=$ ₹$5$, charge per km $=$ ₹$10$; for $25\\text{ km}$ $=$ ₹$255$\n(v) $\\dfrac{7}{9}$\n(vi) Jacob $= 40$ years, son $= 10$ years",
+      "solution": "**(i)** Let the numbers be $x$ and $y$ ($x > y$): $x - y = 26$ and $x = 3y$.\n$$3y - y = 26$$\n$$2y = 26$$\n$$y = 13, \\quad x = 39$$\n\n**(ii)** Let the angles be $x$ and $y$ ($x > y$): $x + y = 180^\\circ$ and $x = y + 18^\\circ$.\n$$(y + 18^\\circ) + y = 180^\\circ$$\n$$2y = 162^\\circ$$\n$$y = 81^\\circ, \\quad x = 99^\\circ$$\n\n**(iii)** Let $1$ bat cost ₹$x$ and $1$ ball cost ₹$y$: $7x + 6y = 3800$ and $3x + 5y = 1750$.\nFrom the second, $x = \\dfrac{1750 - 5y}{3}$. Substitute into the first:\n$$7(1750 - 5y) + 18y = 11400$$\n$$12250 - 17y = 11400$$\n$$17y = 850$$\n$$y = 50, \\quad x = 500$$\n\n**(iv)** Let fixed charge be ₹$x$ and charge per km be ₹$y$: $x + 10y = 105$ and $x + 15y = 155$.\nFrom the first, $x = 105 - 10y$. Substitute into the second:\n$$(105 - 10y) + 15y = 155$$\n$$5y = 50$$\n$$y = 10, \\quad x = 5$$\nCharge for $25\\text{ km} = 5 + 25(10) = $ ₹$255$.\n\n**(v)** Let the fraction be $\\dfrac{x}{y}$:\n$$\\frac{x + 2}{y + 2} = \\frac{9}{11}$$\n$$11x - 9y = -4$$\n$$\\frac{x + 3}{y + 3} = \\frac{5}{6}$$\n$$6x - 5y = -3$$\n$$x = \\frac{5y - 3}{6}$$\nSubstitute into the first:\n$$11(5y - 3) - 54y = -24$$\n$$y - 33 = -24$$\n$$y = 9, \\quad x = 7$$\nFraction $= \\dfrac{7}{9}$.\n\n**(vi)** Let Jacob's age be $x$ and his son's age be $y$:\n$$x + 5 = 3(y + 5)$$\n$$x = 3y + 10$$\n$$x - 5 = 7(y - 5)$$\n$$(3y + 10) - 5 = 7y - 35$$\n$$4y = 40$$\n$$y = 10, \\quad x = 40$$"
+    },
+    {
+      "id": "ex-3-11",
+      "num": "3.3.1",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Solve the following pair of linear equations by the elimination method and the substitution method:\n(i) $x + y = 5$ and $2x - 3y = 4$\n(ii) $3x + 4y = 10$ and $2x - 2y = 2$\n(iii) $3x - 5y - 4 = 0$ and $9x = 2y + 7$\n(iv) $\\dfrac{x}{2} + \\dfrac{2y}{3} = -1$ and $x - \\dfrac{y}{3} = 3$",
+      "options": [],
+      "answer": "(i) $x = \\dfrac{19}{5},\\; y = \\dfrac{6}{5}$\n(ii) $x = 2,\\; y = 1$\n(iii) $x = \\dfrac{9}{13},\\; y = -\\dfrac{5}{13}$\n(iv) $x = 2,\\; y = -3$",
+      "answerText": "(i) $x = \\dfrac{19}{5},\\; y = \\dfrac{6}{5}$\n(ii) $x = 2,\\; y = 1$\n(iii) $x = \\dfrac{9}{13},\\; y = -\\dfrac{5}{13}$\n(iv) $x = 2,\\; y = -3$",
+      "solution": "**(i)** Elimination: multiply $x + y = 5$ by $3$ to get $3x + 3y = 15$; add to $2x - 3y = 4$:\n$$5x = 19$$\n$$x = \\frac{19}{5}, \\quad y = 5 - \\frac{19}{5} = \\frac{6}{5}$$\nSubstitution:\n$$y = 5 - x$$\n$$2x - 3(5 - x) = 4$$\n$$5x = 19$$\n$$x = \\dfrac{19}{5}, y = \\dfrac{6}{5}$$\n.\n\n**(ii)** Elimination: multiply $2x - 2y = 2$ by $2$ to get $4x - 4y = 4$; add to $3x + 4y = 10$:\n$$7x = 14$$\n$$x = 2, \\quad y = 1$$\nSubstitution: from $2x - 2y = 2$,\n$$x = y + 1$$\n$$3(y + 1) + 4y = 10$$\n$$7y = 7$$\n$$y = 1, x = 2$$\n.\n\n**(iii)** Equations: $3x - 5y = 4$ and $9x - 2y = 7$.\nElimination: multiply first by $3$ to get $9x - 15y = 12$; subtract from $9x - 2y = 7$:\n$$13y = -5$$\n$$y = -\\frac{5}{13}, \\quad x = \\frac{4 + 5(-5/13)}{3} = \\frac{9}{13}$$\nSubstitution:\n$$x = \\dfrac{4 + 5y}{3}$$\n$$3(4 + 5y) - 2y = 7$$\n$$13y = -5$$\n$$y = -\\dfrac{5}{13}, x = \\dfrac{9}{13}$$\n.\n\n**(iv)** Clear fractions: $3x + 4y = -6$ and $3x - y = 9$.\nElimination: subtract second from first:\n$$5y = -15$$\n$$y = -3, \\quad 3x = 9 + (-3) = 6$$\n$$x = 2$$\nSubstitution:\n$$y = 3x - 9$$\n$$3x + 4(3x - 9) = -6$$\n$$15x = 30$$\n$$x = 2, y = -3$$\n."
+    },
+    {
+      "id": "ex-3-12",
+      "num": "3.3.2",
+      "tag": "Exercise 3.3",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Form the pair of linear equations in the following problems, and find their solutions (if they exist) by the elimination method:\n(i) If we add $1$ to the numerator and subtract $1$ from the denominator, a fraction reduces to $1$. It becomes $\\dfrac{1}{2}$ if we only add $1$ to the denominator. What is the fraction?\n(ii) Five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu. How old are Nuri and Sonu?\n(iii) The sum of the digits of a two-digit number is $9$. Also, nine times this number is twice the number obtained by reversing the order of the digits. Find the number.\n(iv) Meena went to a bank to withdraw ₹$2000$. She asked the cashier to give her ₹$50$ and ₹$100$ notes only. Meena got $25$ notes in all. Find how many notes of ₹$50$ and ₹$100$ she received.\n(v) A lending library has a fixed charge for the first three days and an additional charge for each day thereafter. Saritha paid ₹$27$ for a book kept for seven days, while Susy paid ₹$21$ for the book she kept for five days. Find the fixed charge and the charge for each extra day.",
+      "options": [],
+      "answer": "(i) $\\dfrac{3}{5}$\n(ii) Nuri $= 50$ years, Sonu $= 20$ years\n(iii) $18$\n(iv) $10$ notes of ₹$50$ and $15$ notes of ₹$100$\n(v) Fixed charge $=$ ₹$15$, extra day charge $=$ ₹$3$",
+      "answerText": "(i) $\\dfrac{3}{5}$\n(ii) Nuri $= 50$ years, Sonu $= 20$ years\n(iii) $18$\n(iv) $10$ notes of ₹$50$ and $15$ notes of ₹$100$\n(v) Fixed charge $=$ ₹$15$, extra day charge $=$ ₹$3$",
+      "solution": "**(i)** Let the fraction be $\\dfrac{x}{y}$:\n$$\\frac{x + 1}{y - 1} = 1$$\n$$x - y = -2 \\qquad (1)$$\n$$\\frac{x}{y + 1} = \\frac{1}{2}$$\n$$2x - y = 1 \\qquad (2)$$\nSubtract $(1)$ from $(2)$: $x = 3$, then $y = 5$. Fraction $= \\dfrac{3}{5}$.\n\n**(ii)** Let Nuri's age be $x$ and Sonu's age be $y$:\n$$x - 5 = 3(y - 5)$$\n$$x - 3y = -10 \\qquad (1)$$\n$$x + 10 = 2(y + 10)$$\n$$x - 2y = 10 \\qquad (2)$$\nSubtract $(1)$ from $(2)$: $y = 20$, then $x = 50$.\n\n**(iii)** Let tens digit be $x$ and units digit be $y$:\n$$x + y = 9 \\qquad (1)$$\n$$9(10x + y) = 2(10y + x)$$\n$$88x - 11y = 0$$\n$$8x - y = 0 \\qquad (2)$$\nAdd $(1)$ and $(2)$: $9x = 9 \\implies x = 1, y = 8$. Number $= 18$.\n\n**(iv)** Let number of ₹$50$ notes be $x$ and ₹$100$ notes be $y$:\n$$x + y = 25 \\qquad (1)$$\n$$50x + 100y = 2000$$\n$$x + 2y = 40 \\qquad (2)$$\nSubtract $(1)$ from $(2)$: $y = 15$, then $x = 10$.\n\n**(v)** Let fixed charge (3 days) be ₹$x$ and daily extra charge be ₹$y$:\n$$x + 4y = 27 \\qquad (1)$$\n$$x + 2y = 21 \\qquad (2)$$\nSubtract $(2)$ from $(1)$: $2y = 6 \\implies y = 3$, then $x = 15$."
+    }
+  ]
+}

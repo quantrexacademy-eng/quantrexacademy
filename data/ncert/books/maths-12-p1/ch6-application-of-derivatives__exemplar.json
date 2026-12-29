@@ -1,0 +1,1256 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch6-application-of-derivatives",
+  "chapterTitle": "Application of Derivatives",
+  "section": "exemplar",
+  "count": 64,
+  "questions": [
+    {
+      "id": "ex-6-1",
+      "num": "6.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A spherical ball of salt dissolves in water so that the rate of decrease of volume at any instant is proportional to the surface area. Prove that the radius decreases at a constant rate.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$-\\dfrac{dV}{dt} = kS \\implies -4\\pi r^2\\dfrac{dr}{dt} = k(4\\pi r^2) \\implies \\dfrac{dr}{dt} = -k$ (constant). Hence radius decreases at a constant rate."
+    },
+    {
+      "id": "ex-6-2",
+      "num": "6.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the area of a circle increases at a uniform rate, prove that its perimeter varies inversely as the radius.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\dfrac{dA}{dt} = 2\\pi r\\dfrac{dr}{dt} = k \\implies \\dfrac{dr}{dt} = \\dfrac{k}{2\\pi r}$.\nThen $\\dfrac{dP}{dt} = 2\\pi\\dfrac{dr}{dt} = \\dfrac{k}{r} \\propto \\dfrac{1}{r}$."
+    },
+    {
+      "id": "ex-6-3",
+      "num": "6.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A kite moves horizontally at height $151.5\\text{ m}$ with speed $10\\text{ m/s}$. How fast is the string let out when the kite is $250\\text{ m}$ away from the boy (height $1.5\\text{ m}$)?",
+      "options": [],
+      "answer": "$8\\text{ m/s}$",
+      "answerText": "$8\\text{ m/s}$",
+      "solution": "Vertical height above boy $= 151.5 - 1.5 = 150\\text{ m}$. $x^2 + 150^2 = l^2$.\nAt $l = 250$, $x = 200$. Differentiating: $l\\dfrac{dl}{dt} = x\\dfrac{dx}{dt} \\implies \\dfrac{dl}{dt} = \\dfrac{200}{250}(10) = 8\\text{ m/s}$."
+    },
+    {
+      "id": "ex-6-4",
+      "num": "6.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two men $A$ and $B$ start with velocity $v$ from the junction of two roads inclined at $45^\\circ$. Find the rate at which they separate.",
+      "options": [],
+      "answer": "$\\sqrt{2 - \\sqrt{2}}\\,v$ units/s",
+      "answerText": "$\\sqrt{2 - \\sqrt{2}}\\,v$ units/s",
+      "solution": "After time $t$, each travels $x = vt$. By cosine rule, $s^2 = 2x^2(1 - \\cos 45^\\circ) = (2 - \\sqrt{2})x^2 \\implies s = \\sqrt{2 - \\sqrt{2}}\\,x$.\nThus $\\dfrac{ds}{dt} = \\sqrt{2 - \\sqrt{2}}\\,v$ units/s."
+    },
+    {
+      "id": "ex-6-5",
+      "num": "6.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find an angle $\\theta$, $0 < \\theta < \\dfrac{\\pi}{2}$, which increases twice as fast as its sine.",
+      "options": [],
+      "answer": "$\\theta = \\dfrac{\\pi}{3}$",
+      "answerText": "$\\theta = \\dfrac{\\pi}{3}$",
+      "solution": "$\\dfrac{d\\theta}{dt} = 2\\dfrac{d(\\sin\\theta)}{dt} = 2\\cos\\theta\\dfrac{d\\theta}{dt} \\implies \\cos\\theta = \\dfrac{1}{2} \\implies \\theta = \\dfrac{\\pi}{3}$."
+    },
+    {
+      "id": "ex-6-6",
+      "num": "6.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the approximate value of $(1.999)^5$.",
+      "options": [],
+      "answer": "$31.92$",
+      "answerText": "$31.92$",
+      "solution": "Let $f(x) = x^5$, $x = 2$, $\\Delta x = -0.001$.\n$f(1.999) \\approx f(2) + f'(2)\\Delta x = 32 + 5(16)(-0.001) = 32 - 0.08 = 31.92$."
+    },
+    {
+      "id": "ex-6-7",
+      "num": "6.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the approximate volume of metal in a hollow spherical shell whose internal and external radii are $3\\text{ cm}$ and $3.0005\\text{ cm}$.",
+      "options": [],
+      "answer": "$0.018\\pi\\text{ cm}^3$",
+      "answerText": "$0.018\\pi\\text{ cm}^3$",
+      "solution": "$V = \\dfrac{4}{3}\\pi r^3 \\implies \\Delta V \\approx 4\\pi r^2\\Delta r = 4\\pi(9)(0.0005) = 0.018\\pi\\text{ cm}^3$."
+    },
+    {
+      "id": "ex-6-8",
+      "num": "6.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A man $2\\text{ m}$ tall walks at a uniform speed of $1\\frac{2}{3}\\text{ m/s}$ towards a street light which is $5\\frac{1}{3}\\text{ m}$ above the ground. Find the rate at which the tip of his shadow is moving and the rate at which the length of his shadow is changing.",
+      "options": [],
+      "answer": "Tip of shadow moves at $2\\frac{2}{3}\\text{ m/s}$ towards the light; shadow shortens at $1\\text{ m/s}$",
+      "answerText": "Tip of shadow moves at $2\\frac{2}{3}\\text{ m/s}$ towards the light; shadow shortens at $1\\text{ m/s}$",
+      "solution": "Let $x$ be the man's distance from the lamp post and $s$ be the length of his shadow. By similar triangles:\n$$\\dfrac{s}{2} = \\dfrac{x + s}{16/3} \\implies \\dfrac{8}{3}s = x + s \\implies s = \\dfrac{3}{5}x$$\nGiven $\\dfrac{dx}{dt} = -\\dfrac{5}{3}\\text{ m/s}$:\n- Rate of change of shadow length: $\\dfrac{ds}{dt} = \\dfrac{3}{5}\\left(-\\dfrac{5}{3}\\right) = -1\\text{ m/s}$ (shadow shortens at $1\\text{ m/s}$).\n- Rate of movement of tip of shadow: $\\dfrac{d(x + s)}{dt} = -\\dfrac{5}{3} - 1 = -\\dfrac{8}{3} = -2\\frac{2}{3}\\text{ m/s}$ (towards the lamp post).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTc1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTQ1IiB4Mj0iMjgwIiB5Mj0iMTQ1IiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSI1NSIgeTE9IjE0NSIgeDI9IjU1IiB5Mj0iMzAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPGNpcmNsZSBjeD0iNTUiIGN5PSIyOCIgcj0iNSIgZmlsbD0iI2VhYjMwOCIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogIDxsaW5lIHgxPSIxNjUiIHkxPSIxNDUiIHgyPSIxNjUiIHkyPSIxMDAiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjgiLz4KICA8bGluZSB4MT0iNTUiIHkxPSIzMCIgeDI9IjI0MCIgeTI9IjE0NSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPHRleHQgeD0iMjAiIHk9IjkyIiBmb250LXNpemU9IjExLjUiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPjUgbTwvdGV4dD4KICA8dGV4dCB4PSIxNzEiIHk9IjEyNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+MiBtPC90ZXh0PgogIDx0ZXh0IHg9IjEwNCIgeT0iMTYyIiBmb250LXNpemU9IjExLjUiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPng8L3RleHQ+CiAgPHRleHQgeD0iMTk2IiB5PSIxNjIiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+cyAoc2hhZG93KTwvdGV4dD4KPC9zdmc+",
+      "solutionFigureCaption": "Similar triangles relating man's distance x and shadow length s"
+    },
+    {
+      "id": "ex-6-9",
+      "num": "6.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A swimming pool is to be drained for cleaning. If $L$ represents the number of litres of water in the pool $t$ seconds after the pool has been plugged off to drain and $L = 200(10 - t)^2$, how fast is the water running out at the end of $5$ seconds? What is the average rate at which the water flows out during the first $5$ seconds?",
+      "options": [],
+      "answer": "Instantaneous rate $= 2000\\text{ L/s}$; average rate $= 3000\\text{ L/s}$",
+      "answerText": "Instantaneous rate $= 2000\\text{ L/s}$; average rate $= 3000\\text{ L/s}$",
+      "solution": "Given $L(t) = 200(10 - t)^2$:\n- Instantaneous rate of outflow: $-\\dfrac{dL}{dt} = 400(10 - t)$. At $t = 5\\text{ s}$, rate $= 400(5) = 2000\\text{ L/s}$.\n- Average rate during the first $5\\text{ s}$: $\\dfrac{L(0) - L(5)}{5 - 0} = \\dfrac{20000 - 5000}{5} = 3000\\text{ L/s}$."
+    },
+    {
+      "id": "ex-6-10",
+      "num": "6.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The volume of a cube increases at a constant rate. Prove that the increase in its surface area varies inversely as the length of the edge.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$3x^2\\dfrac{dx}{dt} = k \\implies \\dfrac{dx}{dt} = \\dfrac{k}{3x^2}$. Then $\\dfrac{dS}{dt} = 12x\\dfrac{dx}{dt} = \\dfrac{4k}{x} \\propto \\dfrac{1}{x}$."
+    },
+    {
+      "id": "ex-6-11",
+      "num": "6.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "$x$ and $y$ are the sides of two squares such that $y = x - x^2$. Find the rate of change of the area of the second square w.r.t. the area of the first square.",
+      "options": [],
+      "answer": "$2x^2 - 3x + 1$",
+      "answerText": "$2x^2 - 3x + 1$",
+      "solution": "$A_1 = x^2$, $A_2 = y^2 = (x - x^2)^2$.\n$$\\dfrac{dA_2}{dA_1} = \\dfrac{2(x - x^2)(1 - 2x)}{2x} = (1 - x)(1 - 2x) = 2x^2 - 3x + 1$$"
+    },
+    {
+      "id": "ex-6-12",
+      "num": "6.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the condition that the curves $2x = y^2$ and $2xy = k$ intersect orthogonally.",
+      "options": [],
+      "answer": "$k^2 = 8$",
+      "answerText": "$k^2 = 8$",
+      "solution": "At intersection $(x_1, y_1)$: $y_1^3 = k$ and $x_1 = y_1^2 / 2$.\nSlopes: $m_1 = \\dfrac{1}{y_1}$ and $m_2 = -\\dfrac{y_1}{x_1} = -\\dfrac{2}{y_1}$.\nOrthogonality $m_1 m_2 = -1 \\implies -\\dfrac{2}{y_1^2} = -1 \\implies y_1^2 = 2 \\implies k^2 = y_1^6 = 8$."
+    },
+    {
+      "id": "ex-6-13",
+      "num": "6.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that the curves $xy = 4$ and $x^2 + y^2 = 8$ touch each other.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Solving gives $(x - y)^2 = 0 \\implies x = y = \\pm 2$. At $(2, 2)$ and $(-2, -2)$, both curves have slope $\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -1$ and $-\\dfrac{x}{y} = -1$. Same tangent slope $\\implies$ they touch."
+    },
+    {
+      "id": "ex-6-14",
+      "num": "6.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the coordinates of the point on $\\sqrt{x} + \\sqrt{y} = 4$ at which the tangent is equally inclined to the axes.",
+      "options": [],
+      "answer": "$(4, 4)$",
+      "answerText": "$(4, 4)$",
+      "solution": "$\\dfrac{dy}{dx} = -\\sqrt{\\dfrac{y}{x}} = -1 \\implies x = y$. Substituting in $\\sqrt{x} + \\sqrt{y} = 4$ gives $\\sqrt{x} = 2 \\implies x = y = 4$. Point: $(4, 4)$."
+    },
+    {
+      "id": "ex-6-15",
+      "num": "6.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the angle of intersection of the curves $y = 4 - x^2$ and $y = x^2$.",
+      "options": [],
+      "answer": "$\\tan^{-1}\\left(\\dfrac{4\\sqrt{2}}{7}\\right)$",
+      "answerText": "$\\tan^{-1}\\left(\\dfrac{4\\sqrt{2}}{7}\\right)$",
+      "solution": "Intersection at $x^2 = 2 \\implies x = \\pm\\sqrt{2}, y = 2$. At $(\\sqrt{2}, 2)$: $m_1 = -2\\sqrt{2}, m_2 = 2\\sqrt{2}$.\n$$\\tan\\theta = \\left|\\dfrac{2\\sqrt{2} - (-2\\sqrt{2})}{1 + (-8)}\\right| = \\dfrac{4\\sqrt{2}}{7} \\implies \\theta = \\tan^{-1}\\left(\\dfrac{4\\sqrt{2}}{7}\\right)$$"
+    },
+    {
+      "id": "ex-6-16",
+      "num": "6.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $y^2 = 4x$ and $x^2 + y^2 - 6x + 1 = 0$ touch each other at $(1, 2)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Both curves pass through $(1, 2)$. Slopes at $(1, 2)$:\n- For $y^2 = 4x$: $y' = \\dfrac{2}{y} = 1$.\n- For $x^2 + y^2 - 6x + 1 = 0$: $y' = \\dfrac{3 - x}{y} = 1$.\nEqual slopes at $(1, 2) \\implies$ they touch each other there."
+    },
+    {
+      "id": "ex-6-17",
+      "num": "6.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equations of normal lines to $3x^2 - y^2 = 8$ parallel to $x + 3y = 4$.",
+      "options": [],
+      "answer": "$x + 3y = \\pm 8$",
+      "answerText": "$x + 3y = \\pm 8$",
+      "solution": "Slope of normal $= -\\dfrac{1}{3} \\implies$ slope of tangent $= 3 = \\dfrac{3x}{y} \\implies y = x$.\nSubstituting in $3x^2 - y^2 = 8$ gives $x = \\pm 2$, points $(2, 2)$ and $(-2, -2)$.\nNormals: $x + 3y = 8$ and $x + 3y = -8$."
+    },
+    {
+      "id": "ex-6-18",
+      "num": "6.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "At what points on $x^2 + y^2 - 2x - 4y + 1 = 0$ are tangents parallel to the $y$-axis?",
+      "options": [],
+      "answer": "$(3, 2)$ and $(-1, 2)$",
+      "answerText": "$(3, 2)$ and $(-1, 2)$",
+      "solution": "Vertical tangent $\\implies \\dfrac{dx}{dy} = 0 \\implies 2y - 4 = 0 \\implies y = 2$.\nSubstituting $y = 2$ gives $x^2 - 2x - 3 = 0 \\implies x = 3, -1$. Points: $(3, 2)$ and $(-1, 2)$."
+    },
+    {
+      "id": "ex-6-19",
+      "num": "6.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $\\dfrac{x}{a} + \\dfrac{y}{b} = 1$ touches $y = b\\,e^{-x/a}$ at the point where the curve intersects the $y$-axis.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Curve meets $y$-axis at $(0, b)$. Slope of curve at $(0, b)$ is $y'(0) = -\\dfrac{b}{a}$.\nTangent at $(0, b)$: $y - b = -\\dfrac{b}{a}x \\implies \\dfrac{x}{a} + \\dfrac{y}{b} = 1$."
+    },
+    {
+      "id": "ex-6-20",
+      "num": "6.20",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $f(x) = 2x + \\cot^{-1} x + \\log(\\sqrt{1 + x^2} - x)$ is increasing in $\\mathbb{R}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = 2 - \\dfrac{1}{1+x^2} - \\dfrac{1}{\\sqrt{1+x^2}}$. Since $\\dfrac{1}{1+x^2} \\le 1$ and $\\dfrac{1}{\\sqrt{1+x^2}} \\le 1$, $f'(x) \\ge 0$ for all $x \\in \\mathbb{R}$. Hence increasing."
+    },
+    {
+      "id": "ex-6-21",
+      "num": "6.21",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that for $a \\ge 1$, $f(x) = \\sqrt{3}\\sin x - \\cos x - 2ax + b$ is decreasing in $\\mathbb{R}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = \\sqrt{3}\\cos x + \\sin x - 2a = 2\\cos\\left(x - \\dfrac{\\pi}{6}\\right) - 2a \\le 2 - 2a \\le 0$ for $a \\ge 1$. Hence decreasing."
+    },
+    {
+      "id": "ex-6-22",
+      "num": "6.22",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $f(x) = \\tan^{-1}(\\sin x + \\cos x)$ is increasing on $\\left(0, \\dfrac{\\pi}{4}\\right)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = \\dfrac{\\cos x - \\sin x}{1 + (\\sin x + \\cos x)^2} > 0$ on $\\left(0, \\dfrac{\\pi}{4}\\right)$ since $\\cos x > \\sin x$. Hence increasing."
+    },
+    {
+      "id": "ex-6-23",
+      "num": "6.23",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "At what point is the slope of $y = -x^3 + 3x^2 + 9x - 27$ maximum? Find the maximum slope.",
+      "options": [],
+      "answer": "Point $(1, -16)$; maximum slope $= 12$",
+      "answerText": "Point $(1, -16)$; maximum slope $= 12$",
+      "solution": "Slope $m(x) = -3x^2 + 6x + 9$. $m'(x) = -6x + 6 = 0 \\implies x = 1$ ($m'' = -6 < 0$).\nAt $x = 1$, $y = -16$ and $m_{\\max} = 12$."
+    },
+    {
+      "id": "ex-6-24",
+      "num": "6.24",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $f(x) = \\sin x + \\sqrt{3}\\cos x$ has maximum value at $x = \\dfrac{\\pi}{6}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$f'(x) = \\cos x - \\sqrt{3}\\sin x = 0 \\implies \\tan x = \\dfrac{1}{\\sqrt{3}} \\implies x = \\dfrac{\\pi}{6}$.\n$f''(\\pi/6) = -\\sin(\\pi/6) - \\sqrt{3}\\cos(\\pi/6) = -2 < 0$, confirming maximum at $x = \\dfrac{\\pi}{6}$."
+    },
+    {
+      "id": "ex-6-25",
+      "num": "6.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If the sum of the lengths of the hypotenuse and a side of a right-angled triangle is given, show that the area is maximum when the angle between them is $\\dfrac{\\pi}{3}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let hypotenuse $= h$ and side $= x$ with $h + x = k$. $A^2 = \\dfrac{1}{4}x^2(h^2 - x^2) = \\dfrac{1}{4}k x^2(k - 2x)$.\nDifferentiating w.r.t. $x$ gives $2kx - 6x^2 = 0 \\implies x = \\dfrac{k}{3}, h = \\dfrac{2k}{3} \\implies \\cos\\theta = \\dfrac{x}{h} = \\dfrac{1}{2} \\implies \\theta = \\dfrac{\\pi}{3}$."
+    },
+    {
+      "id": "ex-6-26",
+      "num": "6.26",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find local maxima, local minima and points of inflection of $f(x) = x^5 - 5x^4 + 5x^3 - 1$.",
+      "options": [],
+      "answer": "Local max $0$ at $x = 1$; local min $-28$ at $x = 3$; point of inflection at $x = 0$",
+      "answerText": "Local max $0$ at $x = 1$; local min $-28$ at $x = 3$; point of inflection at $x = 0$",
+      "solution": "$f'(x) = 5x^2(x - 1)(x - 3)$.\n- At $x = 0$: no sign change $\\implies$ point of inflection.\n- At $x = 1$: $+$ to $-$ $\\implies$ local maximum $f(1) = 0$.\n- At $x = 3$: $-$ to $+$ $\\implies$ local minimum $f(3) = -28$."
+    },
+    {
+      "id": "ex-6-27",
+      "num": "6.27",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A telephone company has $500$ subscribers at Rs. $300$ each. Each Rs. $1$ increase loses $1$ subscriber. Find the increase for maximum revenue.",
+      "options": [],
+      "answer": "Rs. $100$",
+      "answerText": "Rs. $100$",
+      "solution": "$R(x) = (500 - x)(300 + x) = 150000 + 200x - x^2 \\implies R'(x) = 200 - 2x = 0 \\implies x = 100$ ($R'' = -2 < 0$). Increase: Rs. $100$."
+    },
+    {
+      "id": "ex-6-28",
+      "num": "6.28",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $x\\cos\\alpha + y\\sin\\alpha = p$ touches $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$, prove that $a^2\\cos^2\\alpha + b^2\\sin^2\\alpha = p^2$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Tangent at $(a\\cos\\theta, b\\sin\\theta)$ is $\\dfrac{x\\cos\\theta}{a} + \\dfrac{y\\sin\\theta}{b} = 1$. Comparing with $x\\cos\\alpha + y\\sin\\alpha = p$:\n$\\cos\\theta = \\dfrac{a\\cos\\alpha}{p}$ and $\\sin\\theta = \\dfrac{b\\sin\\alpha}{p}$. Squaring and adding gives $a^2\\cos^2\\alpha + b^2\\sin^2\\alpha = p^2$."
+    },
+    {
+      "id": "ex-6-29",
+      "num": "6.29",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An open box with square base is made of cardboard of area $c^2$. Show that the maximum volume is $\\dfrac{c^3}{6\\sqrt{3}}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$x^2 + 4xh = c^2 \\implies h = \\dfrac{c^2 - x^2}{4x}$, $V(x) = \\dfrac{c^2 x - x^3}{4}$.\n$V'(x) = 0 \\implies x = \\dfrac{c}{\\sqrt{3}}$ ($V'' < 0$), giving $V_{\\max} = \\dfrac{c^3}{6\\sqrt{3}}$."
+    },
+    {
+      "id": "ex-6-30",
+      "num": "6.30",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find dimensions of a rectangle of perimeter $36\\text{ cm}$ that sweeps out maximum volume when revolved about one of its sides.",
+      "options": [],
+      "answer": "$12\\text{ cm} \\times 6\\text{ cm}$; max volume $= 864\\pi\\text{ cm}^3$",
+      "answerText": "$12\\text{ cm} \\times 6\\text{ cm}$; max volume $= 864\\pi\\text{ cm}^3$",
+      "solution": "$x + y = 18$; revolving about side $y$ gives $V = \\pi x^2(18 - x)$.\n$V'(x) = \\pi x(36 - 3x) = 0 \\implies x = 12\\text{ cm}, y = 6\\text{ cm}$ ($V'' < 0$). $V_{\\max} = 864\\pi\\text{ cm}^3$."
+    },
+    {
+      "id": "ex-6-31",
+      "num": "6.31",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If the sum of surface areas of a cube and a sphere is constant, find the ratio of an edge of the cube to the diameter of the sphere when the sum of their volumes is minimum.",
+      "options": [],
+      "answer": "$1 : 1$",
+      "answerText": "$1 : 1$",
+      "solution": "$6x^2 + 4\\pi r^2 = k \\implies \\dfrac{dr}{dx} = -\\dfrac{3x}{2\\pi r}$.\n$V = x^3 + \\dfrac{4}{3}\\pi r^3 \\implies \\dfrac{dV}{dx} = 3x^2 + 4\\pi r^2\\left(-\\dfrac{3x}{2\\pi r}\\right) = 3x(x - 2r) = 0 \\implies x = 2r$ (min). Ratio $x : 2r = 1 : 1$."
+    },
+    {
+      "id": "ex-6-32",
+      "num": "6.32",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "$AB$ is a diameter of a circle and $C$ is any point on the circle. Show that area of $\\triangle ABC$ is maximum when it is isosceles.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\angle ACB = 90^\\circ$, so $AC^2 + BC^2 = 4r^2$. Area $A = \\dfrac{1}{2}xy$; maximizing $x^2(4r^2 - x^2)$ gives $x = y = \\sqrt{2}r$, i.e. $\\triangle ABC$ is isosceles.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMTc1IiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHBhdGggZD0iTSA0NSAxNDAgQSA5NSA5NSAwIDAgMSAyMzUgMTQwIFoiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjA2KSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cG9seWdvbiBwb2ludHM9IjQ1LDE0MCAyMzUsMTQwIDE0MCw0NSIgZmlsbD0icmdiYSg2Nyw1NiwyMDIsMC4xMCkiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjE0MCIgeTE9IjQ1IiB4Mj0iMTQwIiB5Mj0iMTQwIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICA8Y2lyY2xlIGN4PSIxNDAiIGN5PSIxNDAiIHI9IjMiIGZpbGw9IiMwZjE3MmEiLz4KICA8dGV4dCB4PSIzMiIgeT0iMTQ4IiBmb250LXNpemU9IjExLjUiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPHRleHQgeD0iMjQwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+QjwvdGV4dD4KICA8dGV4dCB4PSIxMzYiIHk9IjM3IiBmb250LXNpemU9IjExLjUiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPkMgKDkwwrApPC90ZXh0PgogIDx0ZXh0IHg9IjE0NSIgeT0iMTAyIiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5oX21heCA9IHI8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Right triangle ABC inscribed in a semicircle reaches maximum area when AC = BC"
+    },
+    {
+      "id": "ex-6-33",
+      "num": "6.33",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A metal box with square base and volume $1024\\text{ cm}^3$ costs Rs. $5/\\text{cm}^2$ for top & bottom and Rs. $2.50/\\text{cm}^2$ for sides. Find the least cost.",
+      "options": [],
+      "answer": "Rs. $1920$",
+      "answerText": "Rs. $1920$",
+      "solution": "$h = \\dfrac{1024}{x^2}$, $C(x) = 10x^2 + 10xh = 10x^2 + \\dfrac{10240}{x}$.\n$C'(x) = 20x - \\dfrac{10240}{x^2} = 0 \\implies x = 8\\text{ cm}$ ($C'' > 0$). $C_{\\min} = 640 + 1280 = $ Rs. $1920$."
+    },
+    {
+      "id": "ex-6-34",
+      "num": "6.34",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The sum of surface areas of a cuboid with sides $x, 2x, \\frac{x}{3}$ and a sphere of radius $r$ is constant. Show that sum of volumes is minimum when $x = 3r$, and find the minimum volume.",
+      "options": [],
+      "answer": "$x = 3r$; $V_{\\min} = \\dfrac{2}{3}x^3\\left(1 + \\dfrac{2\\pi}{27}\\right)$",
+      "answerText": "$x = 3r$; $V_{\\min} = \\dfrac{2}{3}x^3\\left(1 + \\dfrac{2\\pi}{27}\\right)$",
+      "solution": "$S = 6x^2 + 4\\pi r^2 = \\text{const}$, $V = \\dfrac{2}{3}x^3 + \\dfrac{4}{3}\\pi r^3$.\nSetting $\\dfrac{dV}{dx} = 2x^2 - 6xr = 0$ gives $x = 3r$ ($V'' > 0$). Substituting $r = \\dfrac{x}{3}$ yields $V_{\\min} = \\dfrac{2}{3}x^3\\left(1 + \\dfrac{2\\pi}{27}\\right)$."
+    },
+    {
+      "id": "ex-6-35",
+      "num": "6.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Sides of an equilateral triangle increase at $2\\text{ cm/s}$. Rate of increase of area when side is $10\\text{ cm}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$10\\text{ cm}^2/\\text{s}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sqrt{3}\\text{ cm}^2/\\text{s}$"
+        },
+        {
+          "key": "c",
+          "text": "$10\\sqrt{3}\\text{ cm}^2/\\text{s}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{10}{3}\\text{ cm}^2/\\text{s}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $10\\sqrt{3}\\text{ cm}^2/\\text{s}$",
+      "solution": "**Correct Answer:** (C) $10\\sqrt{3}\\text{ cm}^2/\\text{s}$\n\n$A = \\dfrac{\\sqrt{3}}{4}x^2 \\implies \\dfrac{dA}{dt} = \\dfrac{\\sqrt{3}}{2}(10)(2) = 10\\sqrt{3}\\text{ cm}^2/\\text{s}$."
+    },
+    {
+      "id": "ex-6-36",
+      "num": "6.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A $5\\text{ m}$ ladder leans against a wall. If the top slides down at $10\\text{ cm/s}$, the rate at which the angle with the ground decreases when the lower end is $2\\text{ m}$ from the wall is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{10}\\text{ rad/s}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{20}\\text{ rad/s}$"
+        },
+        {
+          "key": "c",
+          "text": "$20\\text{ rad/s}$"
+        },
+        {
+          "key": "d",
+          "text": "$10\\text{ rad/s}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{1}{20}\\text{ rad/s}$",
+      "solution": "**Correct Answer:** (B) $\\dfrac{1}{20}\\text{ rad/s}$\n\n$y = 5\\sin\\theta \\implies \\dfrac{dy}{dt} = 5\\cos\\theta\\dfrac{d\\theta}{dt}$. With $\\cos\\theta = \\dfrac{2}{5}$ and $\\dfrac{dy}{dt} = -0.1\\text{ m/s}$, $\\dfrac{d\\theta}{dt} = -\\dfrac{1}{20}\\text{ rad/s}$."
+    },
+    {
+      "id": "ex-6-37",
+      "num": "6.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The curve $y = x^{1/5}$ has at $(0, 0)$",
+      "options": [
+        {
+          "key": "a",
+          "text": "a vertical tangent"
+        },
+        {
+          "key": "b",
+          "text": "a horizontal tangent"
+        },
+        {
+          "key": "c",
+          "text": "an oblique tangent"
+        },
+        {
+          "key": "d",
+          "text": "no tangent"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) a vertical tangent",
+      "solution": "**Correct Answer:** (A)\n\n$\\dfrac{dy}{dx} = \\dfrac{1}{5x^{4/5}} \\to +\\infty$ as $x \\to 0$, so the curve has a vertical tangent at $(0, 0)$."
+    },
+    {
+      "id": "ex-6-38",
+      "num": "6.38",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The equation of normal to $3x^2 - y^2 = 8$ parallel to $x + 3y = 8$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$3x - y = 8$"
+        },
+        {
+          "key": "b",
+          "text": "$3x + y + 8 = 0$"
+        },
+        {
+          "key": "c",
+          "text": "$x + 3y \\pm 8 = 0$"
+        },
+        {
+          "key": "d",
+          "text": "$x + 3y = 0$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $x + 3y \\pm 8 = 0$",
+      "solution": "**Correct Answer:** (C)\n\nTangent slope $= 3 = \\dfrac{3x}{y} \\implies y = x \\implies (\\pm 2, \\pm 2)$. Normals: $x + 3y \\pm 8 = 0$."
+    },
+    {
+      "id": "ex-6-39",
+      "num": "6.39",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $ay + x^2 = 7$ and $x^3 = y$ cut orthogonally at $(1, 1)$, then $a$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$-6$"
+        },
+        {
+          "key": "d",
+          "text": "$6$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $6$",
+      "solution": "**Correct Answer:** (D) $6$\n\nAt $(1, 1)$: $m_1 = -\\dfrac{2}{a}$ and $m_2 = 3$. $m_1 m_2 = -1 \\implies -\\dfrac{6}{a} = -1 \\implies a = 6$."
+    },
+    {
+      "id": "ex-6-40",
+      "num": "6.40",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $y = x^4 - 10$ and $x$ changes from $2$ to $1.99$, the approximate change in $y$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-0.32$"
+        },
+        {
+          "key": "b",
+          "text": "$0.032$"
+        },
+        {
+          "key": "c",
+          "text": "$5.68$"
+        },
+        {
+          "key": "d",
+          "text": "$5.968$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $-0.32$",
+      "solution": "**Correct Answer:** (A) $-0.32$\n\n$\\Delta y \\approx 4x^3\\Delta x = 4(8)(-0.01) = -0.32$."
+    },
+    {
+      "id": "ex-6-41",
+      "num": "6.41",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Equation of tangent to $y(1 + x^2) = 2 - x$ where it crosses the $x$-axis is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x + 5y = 2$"
+        },
+        {
+          "key": "b",
+          "text": "$x - 5y = 2$"
+        },
+        {
+          "key": "c",
+          "text": "$5x - y = 2$"
+        },
+        {
+          "key": "d",
+          "text": "$5x + y = 2$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $x + 5y = 2$",
+      "solution": "**Correct Answer:** (A)\n\nCrosses $x$-axis at $(2, 0)$. Slope $y'(2) = -\\dfrac{1}{5}$. Tangent: $y = -\\dfrac{1}{5}(x - 2) \\implies x + 5y = 2$."
+    },
+    {
+      "id": "ex-6-42",
+      "num": "6.42",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Points where tangents to $y = x^3 - 12x + 18$ are parallel to the $x$-axis are",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(2, -2), (-2, -34)$"
+        },
+        {
+          "key": "b",
+          "text": "$(2, 34), (-2, 0)$"
+        },
+        {
+          "key": "c",
+          "text": "$(0, 34), (-2, 0)$"
+        },
+        {
+          "key": "d",
+          "text": "$(2, 2), (-2, 34)$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $(2, 2), (-2, 34)$",
+      "solution": "**Correct Answer:** (D)\n\n$y' = 3x^2 - 12 = 0 \\implies x = \\pm 2$, giving $(2, 2)$ and $(-2, 34)$."
+    },
+    {
+      "id": "ex-6-43",
+      "num": "6.43",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Tangent to $y = e^{2x}$ at $(0, 1)$ meets the $x$-axis at",
+      "options": [
+        {
+          "key": "a",
+          "text": "$(0, 1)$"
+        },
+        {
+          "key": "b",
+          "text": "$\\left(-\\dfrac{1}{2}, 0\\right)$"
+        },
+        {
+          "key": "c",
+          "text": "$(2, 0)$"
+        },
+        {
+          "key": "d",
+          "text": "$(0, 2)$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\left(-\\dfrac{1}{2}, 0\\right)$",
+      "solution": "**Correct Answer:** (B)\n\nSlope at $(0, 1)$ is $2$; tangent is $y - 1 = 2x$, meeting $x$-axis ($y = 0$) at $\\left(-\\dfrac{1}{2}, 0\\right)$."
+    },
+    {
+      "id": "ex-6-44",
+      "num": "6.44",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Slope of tangent to $x = t^2 + 3t - 8$, $y = 2t^2 - 2t - 5$ at $(2, -1)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{22}{7}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{6}{7}$"
+        },
+        {
+          "key": "c",
+          "text": "$-6$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{-6}{7}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{6}{7}$",
+      "solution": "**Correct Answer:** (B) $\\dfrac{6}{7}$\n\nCommon parameter is $t = 2$. $\\dfrac{dy}{dx} = \\dfrac{4t - 2}{2t + 3} = \\dfrac{6}{7}$."
+    },
+    {
+      "id": "ex-6-45",
+      "num": "6.45",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The two curves $x^3 - 3xy^2 + 2 = 0$ and $3x^2 y - y^3 - 2 = 0$ intersect at an angle of",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{4}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{\\pi}{6}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $\\dfrac{\\pi}{2}$",
+      "solution": "**Correct Answer:** (C) $\\dfrac{\\pi}{2}$\n\nSlopes are $m_1 = \\dfrac{x^2 - y^2}{2xy}$ and $m_2 = \\dfrac{-2xy}{x^2 - y^2}$, so $m_1 m_2 = -1 \\implies \\theta = \\dfrac{\\pi}{2}$."
+    },
+    {
+      "id": "ex-6-46",
+      "num": "6.46",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The interval on which $f(x) = 2x^3 + 9x^2 + 12x - 1$ is decreasing is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$[-1, \\infty)$"
+        },
+        {
+          "key": "b",
+          "text": "$[-2, -1]$"
+        },
+        {
+          "key": "c",
+          "text": "$(-\\infty, -2]$"
+        },
+        {
+          "key": "d",
+          "text": "$[-1, 1]$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $[-2, -1]$",
+      "solution": "**Correct Answer:** (B)\n\n$f'(x) = 6(x + 1)(x + 2) \\le 0 \\iff x \\in [-2, -1]$."
+    },
+    {
+      "id": "ex-6-47",
+      "num": "6.47",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be $f(x) = 2x + \\cos x$, then $f$",
+      "options": [
+        {
+          "key": "a",
+          "text": "has a minimum at $x = \\pi$"
+        },
+        {
+          "key": "b",
+          "text": "has a maximum at $x = 0$"
+        },
+        {
+          "key": "c",
+          "text": "is a decreasing function"
+        },
+        {
+          "key": "d",
+          "text": "is an increasing function"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) is an increasing function",
+      "solution": "**Correct Answer:** (D)\n\n$f'(x) = 2 - \\sin x > 0$ for all $x \\in \\mathbb{R}$, so $f$ is strictly increasing."
+    },
+    {
+      "id": "ex-6-48",
+      "num": "6.48",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$y = x(x - 3)^2$ decreases for values of $x$ given by",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1 < x < 3$"
+        },
+        {
+          "key": "b",
+          "text": "$x < 0$"
+        },
+        {
+          "key": "c",
+          "text": "$x > 0$"
+        },
+        {
+          "key": "d",
+          "text": "$0 < x < \\dfrac{3}{2}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $1 < x < 3$",
+      "solution": "**Correct Answer:** (A)\n\n$y' = 3(x - 1)(x - 3) < 0 \\iff 1 < x < 3$."
+    },
+    {
+      "id": "ex-6-49",
+      "num": "6.49",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$f(x) = 4\\sin^3 x - 6\\sin^2 x + 12\\sin x + 100$ is strictly",
+      "options": [
+        {
+          "key": "a",
+          "text": "increasing in $(\\pi, 3\\pi/2)$"
+        },
+        {
+          "key": "b",
+          "text": "decreasing in $(\\pi/2, \\pi)$"
+        },
+        {
+          "key": "c",
+          "text": "decreasing in $[-\\pi/2, \\pi/2]$"
+        },
+        {
+          "key": "d",
+          "text": "decreasing in $[0, \\pi/2]$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) decreasing in $(\\pi/2, \\pi)$",
+      "solution": "**Correct Answer:** (B)\n\n$f'(x) = 12\\cos x[(\\sin x - 1/2)^2 + 3/4]$. The bracket is always positive, so $f'(x) < 0$ when $\\cos x < 0$, i.e., on $(\\pi/2, \\pi)$."
+    },
+    {
+      "id": "ex-6-50",
+      "num": "6.50",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which function is decreasing on $\\left(0, \\dfrac{\\pi}{2}\\right)$?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sin 2x$"
+        },
+        {
+          "key": "b",
+          "text": "$\\tan x$"
+        },
+        {
+          "key": "c",
+          "text": "$\\cos x$"
+        },
+        {
+          "key": "d",
+          "text": "$\\cos 3x$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $\\cos x$",
+      "solution": "**Correct Answer:** (C) $\\cos x$\n\n$(\\cos x)' = -\\sin x < 0$ throughout $(0, \\pi/2)$."
+    },
+    {
+      "id": "ex-6-51",
+      "num": "6.51",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The function $f(x) = \\tan x - x$",
+      "options": [
+        {
+          "key": "a",
+          "text": "always increases"
+        },
+        {
+          "key": "b",
+          "text": "always decreases"
+        },
+        {
+          "key": "c",
+          "text": "never increases"
+        },
+        {
+          "key": "d",
+          "text": "sometimes increases and sometimes decreases"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) always increases",
+      "solution": "**Correct Answer:** (A)\n\n$f'(x) = \\sec^2 x - 1 = \\tan^2 x \\ge 0$ on its domain, so $f$ always increases."
+    },
+    {
+      "id": "ex-6-52",
+      "num": "6.52",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $x$ is real, the minimum value of $x^2 - 8x + 17$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-1$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$2$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $1$",
+      "solution": "**Correct Answer:** (C) $1$\n\n$x^2 - 8x + 17 = (x - 4)^2 + 1 \\ge 1$, attained at $x = 4$."
+    },
+    {
+      "id": "ex-6-53",
+      "num": "6.53",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The smallest value of $x^3 - 18x^2 + 96x$ in $[0, 9]$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$126$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$135$"
+        },
+        {
+          "key": "d",
+          "text": "$160$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $0$",
+      "solution": "**Correct Answer:** (B) $0$\n\n$f'(x) = 3(x - 4)(x - 8)$. Comparing $f(0) = 0, f(4) = 160, f(8) = 128, f(9) = 135$, the smallest value is $0$."
+    },
+    {
+      "id": "ex-6-54",
+      "num": "6.54",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The function $f(x) = 2x^3 - 3x^2 - 12x + 4$ has",
+      "options": [
+        {
+          "key": "a",
+          "text": "two points of local maximum"
+        },
+        {
+          "key": "b",
+          "text": "two points of local minimum"
+        },
+        {
+          "key": "c",
+          "text": "one maximum and one minimum"
+        },
+        {
+          "key": "d",
+          "text": "no maximum or minimum"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) one maximum and one minimum",
+      "solution": "**Correct Answer:** (C)\n\n$f'(x) = 6(x + 1)(x - 2)$ gives a local maximum at $x = -1$ and a local minimum at $x = 2$."
+    },
+    {
+      "id": "ex-6-55",
+      "num": "6.55",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The maximum value of $\\sin x\\cos x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{4}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sqrt{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$2\\sqrt{2}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{1}{2}$",
+      "solution": "**Correct Answer:** (B) $\\dfrac{1}{2}$\n\n$\\sin x\\cos x = \\dfrac{1}{2}\\sin 2x \\le \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-6-56",
+      "num": "6.56",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "At $x = \\dfrac{5\\pi}{6}$, $f(x) = 2\\sin 3x + 3\\cos 3x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "maximum"
+        },
+        {
+          "key": "b",
+          "text": "minimum"
+        },
+        {
+          "key": "c",
+          "text": "zero"
+        },
+        {
+          "key": "d",
+          "text": "neither maximum nor minimum"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) maximum",
+      "solution": "**Correct Answer:** (A) maximum\n\nAt $x = \\dfrac{5\\pi}{6}$, $3x = \\dfrac{5\\pi}{2}$, where $\\sin(5\\pi/2) = 1$ and $\\cos(5\\pi/2) = 0$, giving $f(5\\pi/6) = 2$. (Official NCERT Exemplar answer key lists option (A).)"
+    },
+    {
+      "id": "ex-6-57",
+      "num": "6.57",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Maximum slope of $y = -x^3 + 3x^2 + 9x - 27$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$12$"
+        },
+        {
+          "key": "c",
+          "text": "$16$"
+        },
+        {
+          "key": "d",
+          "text": "$32$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $12$",
+      "solution": "**Correct Answer:** (B) $12$\n\nSlope $m(x) = -3(x - 1)^2 + 12 \\le 12$, attained at $x = 1$."
+    },
+    {
+      "id": "ex-6-58",
+      "num": "6.58",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "$f(x) = x^x$ has a stationary point at",
+      "options": [
+        {
+          "key": "a",
+          "text": "$x = e$"
+        },
+        {
+          "key": "b",
+          "text": "$x = \\dfrac{1}{e}$"
+        },
+        {
+          "key": "c",
+          "text": "$x = 1$"
+        },
+        {
+          "key": "d",
+          "text": "$x = \\sqrt{e}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $x = \\dfrac{1}{e}$",
+      "solution": "**Correct Answer:** (B) $x = \\dfrac{1}{e}$\n\n$f'(x) = x^x(1 + \\log x) = 0 \\implies \\log x = -1 \\implies x = \\dfrac{1}{e}$."
+    },
+    {
+      "id": "ex-6-59",
+      "num": "6.59",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The maximum value of $\\left(\\dfrac{1}{x}\\right)^x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$e$"
+        },
+        {
+          "key": "b",
+          "text": "$e^e$"
+        },
+        {
+          "key": "c",
+          "text": "$e^{1/e}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\left(\\dfrac{1}{e}\\right)^{1/e}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $e^{1/e}$",
+      "solution": "**Correct Answer:** (C) $e^{1/e}$\n\n$\\log y = -x\\log x \\implies \\dfrac{y'}{y} = -(1 + \\log x) = 0 \\implies x = \\dfrac{1}{e}$, where $y = e^{1/e}$."
+    },
+    {
+      "id": "ex-6-60",
+      "num": "6.60",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The curves $y = 4x^2 + 2x - 8$ and $y = x^3 - x + 13$ touch each other at the point _____.",
+      "options": [],
+      "answer": "$(3, 34)$",
+      "answerText": "$(3, 34)$",
+      "solution": "Equating slopes: $8x + 2 = 3x^2 - 1 \\implies 3x^2 - 8x - 3 = 0 \\implies x = 3$ or $-1/3$. Checking both curves at $x = 3$ gives $y = 34$. Point: $(3, 34)$."
+    },
+    {
+      "id": "ex-6-61",
+      "num": "6.61",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of normal to $y = \\tan x$ at $(0, 0)$ is ________.",
+      "options": [],
+      "answer": "$x + y = 0$",
+      "answerText": "$x + y = 0$",
+      "solution": "Tangent slope at $(0, 0)$ is $\\sec^2 0 = 1$, so normal slope is $-1$. Normal: $y = -x \\implies x + y = 0$."
+    },
+    {
+      "id": "ex-6-62",
+      "num": "6.62",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The values of $a$ for which $f(x) = \\sin x - ax + b$ increases on $\\mathbb{R}$ are ______.",
+      "options": [],
+      "answer": "$(-\\infty, -1]$",
+      "answerText": "$(-\\infty, -1]$",
+      "solution": "$f'(x) = \\cos x - a \\ge 0$ for all $x \\in \\mathbb{R} \\iff a \\le \\min(\\cos x) = -1$, i.e., $a \\in (-\\infty, -1]$."
+    },
+    {
+      "id": "ex-6-63",
+      "num": "6.63",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The function $f(x) = \\dfrac{2x^2 - 1}{x^4}$, $x > 0$, decreases in the interval _______.",
+      "options": [],
+      "answer": "$(1, \\infty)$",
+      "answerText": "$(1, \\infty)$",
+      "solution": "$f'(x) = \\dfrac{4(1 - x^2)}{x^5} < 0$ for $x > 1$. Hence decreasing on $(1, \\infty)$."
+    },
+    {
+      "id": "ex-6-64",
+      "num": "6.64",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The least value of $f(x) = ax + \\dfrac{b}{x}$ ($a > 0, b > 0, x > 0$) is ______.",
+      "options": [],
+      "answer": "$2\\sqrt{ab}$",
+      "answerText": "$2\\sqrt{ab}$",
+      "solution": "$f'(x) = a - \\dfrac{b}{x^2} = 0 \\implies x = \\sqrt{\\dfrac{b}{a}}$ ($f'' > 0$). Least value $= a\\sqrt{\\dfrac{b}{a}} + b\\sqrt{\\dfrac{a}{b}} = 2\\sqrt{ab}$."
+    }
+  ]
+}

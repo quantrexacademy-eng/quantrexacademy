@@ -1,0 +1,1340 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch5-continuity-and-differentiability",
+  "chapterTitle": "Continuity and Differentiability",
+  "section": "exemplar",
+  "count": 90,
+  "questions": [
+    {
+      "id": "ex-5-1",
+      "num": "5.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine the continuity of $f(x) = x^3 + 2x^2 - 1$ at $x = 1$.",
+      "options": [],
+      "answer": "Continuous at $x = 1$.",
+      "answerText": "Continuous at $x = 1$.",
+      "solution": "$f(1) = 1 + 2 - 1 = 2$ and $\\lim_{x\\to 1}(x^3 + 2x^2 - 1) = 2 = f(1)$. Hence continuous at $x = 1$."
+    },
+    {
+      "id": "ex-5-2",
+      "num": "5.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine continuity: (2) $f(x) = \\begin{cases} 3x+5, & x \\ge 2 \\\\ x^2, & x < 2 \\end{cases}$ at $x = 2$; (3) $f(x) = \\begin{cases} \\frac{1-\\cos 2x}{x^2}, & x \\ne 0 \\\\ 5, & x = 0 \\end{cases}$ at $x = 0$.",
+      "options": [],
+      "answer": "(2) Discontinuous at $x = 2$; (3) Discontinuous at $x = 0$.",
+      "answerText": "(2) Discontinuous at $x = 2$; (3) Discontinuous at $x = 0$.",
+      "solution": "**(2)** $\\text{LHL} = 4$, $\\text{RHL} = 11 \\ne 4 \\implies$ Discontinuous at $x = 2$.\n**(3)** $\\lim_{x\\to 0}\\dfrac{2\\sin^2 x}{x^2} = 2 \\ne 5 = f(0) \\implies$ Discontinuous at $x = 0$."
+    },
+    {
+      "id": "ex-5-4",
+      "num": "5.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine continuity: (4) $f(x) = \\begin{cases} \\frac{2x^2-3x-2}{x-2}, & x \\ne 2 \\\\ 5, & x = 2 \\end{cases}$ at $x = 2$; (5) $f(x) = \\begin{cases} \\frac{|x-4|}{2(x-4)}, & x \\ne 4 \\\\ 0, & x = 4 \\end{cases}$ at $x = 4$.",
+      "options": [],
+      "answer": "(4) Continuous at $x = 2$; (5) Discontinuous at $x = 4$.",
+      "answerText": "(4) Continuous at $x = 2$; (5) Discontinuous at $x = 4$.",
+      "solution": "**(4)** $\\lim_{x\\to 2}\\dfrac{(2x+1)(x-2)}{x-2} = 5 = f(2) \\implies$ Continuous at $x = 2$.\n**(5)** $\\text{LHL} = -\\dfrac{1}{2}$ and $\\text{RHL} = \\dfrac{1}{2} \\implies$ Discontinuous at $x = 4$."
+    },
+    {
+      "id": "ex-5-6",
+      "num": "5.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine continuity: (6) $f(x) = \\begin{cases} |x|\\cos\\frac{1}{x}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases}$ at $x = 0$; (7) $f(x) = \\begin{cases} |x-a|\\sin\\frac{1}{x-a}, & x \\ne a \\\\ 0, & x = a \\end{cases}$ at $x = a$.",
+      "options": [],
+      "answer": "(6) Continuous at $x = 0$; (7) Continuous at $x = a$.",
+      "answerText": "(6) Continuous at $x = 0$; (7) Continuous at $x = a$.",
+      "solution": "**(6)** Since $|\\cos(1/x)| \\le 1$, $\\lim_{x\\to 0} |x|\\cos\\dfrac{1}{x} = 0 = f(0) \\implies$ Continuous at $x = 0$.\n**(7)** Similarly $|\\sin\\frac{1}{x-a}| \\le 1 \\implies \\lim_{x\\to a}|x-a|\\sin\\dfrac{1}{x-a} = 0 = f(a) \\implies$ Continuous at $x = a$."
+    },
+    {
+      "id": "ex-5-8",
+      "num": "5.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine continuity: (8) $f(x) = \\begin{cases} \\frac{e^{1/x}}{1+e^{1/x}}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases}$ at $x = 0$; (9) $f(x) = \\begin{cases} \\frac{x^2}{2}, & 0 \\le x \\le 1 \\\\ 2x^2 - 3x + \\frac{3}{2}, & 1 < x \\le 2 \\end{cases}$ at $x = 1$.",
+      "options": [],
+      "answer": "(8) Discontinuous at $x = 0$; (9) Continuous at $x = 1$.",
+      "answerText": "(8) Discontinuous at $x = 0$; (9) Continuous at $x = 1$.",
+      "solution": "**(8)** $\\text{LHL} = 0$ while $\\text{RHL} = \\lim_{x\\to 0^+}\\dfrac{1}{e^{-1/x} + 1} = 1 \\ne 0 \\implies$ Discontinuous at $x = 0$.\n**(9)** $\\text{LHL} = \\dfrac{1}{2}$, $\\text{RHL} = 2 - 3 + \\dfrac{3}{2} = \\dfrac{1}{2} = f(1) \\implies$ Continuous at $x = 1$."
+    },
+    {
+      "id": "ex-5-10",
+      "num": "5.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine continuity of $f(x) = |x| + |x - 1|$ at $x = 1$.",
+      "options": [],
+      "answer": "Continuous at $x = 1$.",
+      "answerText": "Continuous at $x = 1$.",
+      "solution": "Both $|x|$ and $|x - 1|$ are continuous at $x = 1$, so their sum $f$ is continuous at $x = 1$ (with $\\text{LHL} = \\text{RHL} = f(1) = 1$)."
+    },
+    {
+      "id": "ex-5-11",
+      "num": "5.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $k$ for continuity: (11) $f(x) = \\begin{cases} 3x - 8, & x \\le 5 \\\\ 2k, & x > 5 \\end{cases}$ at $x = 5$; (12) $f(x) = \\begin{cases} \\frac{2^{x+2} - 16}{4^x - 16}, & x \\ne 2 \\\\ k, & x = 2 \\end{cases}$ at $x = 2$.",
+      "options": [],
+      "answer": "(11) $k = \\dfrac{7}{2}$; (12) $k = \\dfrac{1}{2}$",
+      "answerText": "(11) $k = \\dfrac{7}{2}$; (12) $k = \\dfrac{1}{2}$",
+      "solution": "**(11)** $3(5) - 8 = 2k \\implies 7 = 2k \\implies k = \\dfrac{7}{2}$.\n**(12)** Put $u = 2^x \\to 4$: $\\lim_{u\\to 4}\\dfrac{4(u - 4)}{(u - 4)(u + 4)} = \\dfrac{4}{8} = \\dfrac{1}{2} \\implies k = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-5-13",
+      "num": "5.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $k$ so that $f(x) = \\begin{cases} \\frac{\\sqrt{1+kx}-\\sqrt{1-kx}}{x}, & -1 \\le x < 0 \\\\ \\frac{2x+1}{x-1}, & 0 \\le x \\le 1 \\end{cases}$ is continuous at $x = 0$.",
+      "options": [],
+      "answer": "$k = -1$",
+      "answerText": "$k = -1$",
+      "solution": "Rationalizing the numerator for $x < 0$: $\\text{LHL} = \\lim_{x\\to 0^-}\\dfrac{2kx}{x(\\sqrt{1+kx}+\\sqrt{1-kx})} = k$.\nMeanwhile $\\text{RHL} = f(0) = \\dfrac{1}{-1} = -1$. Hence $k = -1$."
+    },
+    {
+      "id": "ex-5-14",
+      "num": "5.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $k$ so that $f(x) = \\begin{cases} \\frac{1 - \\cos kx}{x\\sin x}, & x \\ne 0 \\\\ \\frac{1}{2}, & x = 0 \\end{cases}$ is continuous at $x = 0$.",
+      "options": [],
+      "answer": "$k = \\pm 1$",
+      "answerText": "$k = \\pm 1$",
+      "solution": "$$\\lim_{x\\to 0}\\dfrac{2\\sin^2(kx/2)}{x\\sin x} = \\dfrac{k^2}{2} = \\dfrac{1}{2} \\implies k^2 = 1 \\implies k = \\pm 1$$"
+    },
+    {
+      "id": "ex-5-15",
+      "num": "5.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $f(x) = \\begin{cases} \\frac{x}{|x| + 2x^2}, & x \\ne 0 \\\\ k, & x = 0 \\end{cases}$ remains discontinuous at $x = 0$ regardless of the choice of $k$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\text{LHL} = \\lim_{x\\to 0^-}\\dfrac{x}{-x + 2x^2} = -1$, while $\\text{RHL} = \\lim_{x\\to 0^+}\\dfrac{x}{x + 2x^2} = 1$. Since $\\text{LHL} \\ne \\text{RHL}$, $\\lim_{x\\to 0} f(x)$ does not exist, so no value of $k$ can make $f$ continuous at $x = 0$."
+    },
+    {
+      "id": "ex-5-16",
+      "num": "5.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $a$ and $b$ such that $f(x) = \\begin{cases} \\frac{x-4}{|x-4|} + a, & x < 4 \\\\ a + b, & x = 4 \\\\ \\frac{x-4}{|x-4|} + b, & x > 4 \\end{cases}$ is continuous at $x = 4$.",
+      "options": [],
+      "answer": "$a = 1, b = -1$",
+      "answerText": "$a = 1, b = -1$",
+      "solution": "$\\text{LHL} = -1 + a$, $\\text{RHL} = 1 + b$, $f(4) = a + b$.\nEquating: $-1 + a = a + b \\implies b = -1$, and $1 + b = a + b \\implies a = 1$."
+    },
+    {
+      "id": "ex-5-17",
+      "num": "5.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Given $f(x) = \\dfrac{1}{x - 1}$ (NCERT Exemplar $f(x) = \\frac{1}{x+2}$), find points of discontinuity of $y = f(f(x))$.",
+      "options": [],
+      "answer": "Discontinuous at $x = -2$ and $x = -\\dfrac{5}{2}$ (for $f(x) = \\frac{1}{x+2}$).",
+      "answerText": "Discontinuous at $x = -2$ and $x = -\\dfrac{5}{2}$ (for $f(x) = \\frac{1}{x+2}$).",
+      "solution": "For $f(x) = \\dfrac{1}{x + 2}$: $f$ is discontinuous at $x = -2$.\nAlso $f(f(x)) = \\dfrac{1}{\\frac{1}{x+2} + 2} = \\dfrac{x + 2}{2x + 5}$, which is undefined at $2x + 5 = 0 \\implies x = -\\dfrac{5}{2}$.\nHence discontinuous at $x = -2$ and $x = -\\dfrac{5}{2}$."
+    },
+    {
+      "id": "ex-5-18",
+      "num": "5.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find all points of discontinuity of $f(t) = \\dfrac{1}{t^2 + t - 2}$, where $t = \\dfrac{1}{x - 1}$.",
+      "options": [],
+      "answer": "Discontinuous at $x = 1$, $x = \\dfrac{1}{2}$, and $x = 2$.",
+      "answerText": "Discontinuous at $x = 1$, $x = \\dfrac{1}{2}$, and $x = 2$.",
+      "solution": "$t = \\dfrac{1}{x - 1}$ is undefined at $x = 1$.\nAlso $t^2 + t - 2 = (t + 2)(t - 1) = 0 \\implies t = 1$ (giving $x = 2$) or $t = -2$ (giving $x = \\dfrac{1}{2}$).\nHence discontinuous at $x = 1, \\dfrac{1}{2}, 2$."
+    },
+    {
+      "id": "ex-5-19",
+      "num": "5.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $f(x) = |\\sin x + \\cos x|$ is continuous at $x = \\pi$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Both $g(x) = \\sin x + \\cos x$ and $h(u) = |u|$ are continuous everywhere, so $f = h \\circ g$ is continuous at $x = \\pi$ (with $\\lim_{x\\to\\pi}|\\sin x + \\cos x| = |-1| = 1 = f(\\pi)$)."
+    },
+    {
+      "id": "ex-5-20",
+      "num": "5.20",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine differentiability of $f(x) = \\begin{cases} x[x], & 0 \\le x < 2 \\\\ (x - 1)x, & 2 \\le x < 3 \\end{cases}$ at $x = 2$.",
+      "options": [],
+      "answer": "Not differentiable at $x = 2$.",
+      "answerText": "Not differentiable at $x = 2$.",
+      "solution": "For $1 \\le x < 2$, $f(x) = x$, so $\\text{LHD} = \\lim_{h\\to 0^-}\\dfrac{(2+h) - 2}{h} = 1$.\nFor $2 \\le x < 3$, $f(x) = x^2 - x$, so $\\text{RHD} = \\lim_{h\\to 0^+}\\dfrac{(2+h)(1+h) - 2}{h} = 3 \\ne 1$. Not differentiable at $x = 2$."
+    },
+    {
+      "id": "ex-5-21",
+      "num": "5.21",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine differentiability of $f(x) = \\begin{cases} x^2\\sin\\frac{1}{x}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases}$ at $x = 0$.",
+      "options": [],
+      "answer": "Differentiable at $x = 0$ with $f'(0) = 0$.",
+      "answerText": "Differentiable at $x = 0$ with $f'(0) = 0$.",
+      "solution": "$$f'(0) = \\lim_{h\\to 0}\\dfrac{h^2\\sin(1/h) - 0}{h} = \\lim_{h\\to 0} h\\sin\\dfrac{1}{h} = 0$$\nSince the limit exists finitely, $f$ is differentiable at $x = 0$."
+    },
+    {
+      "id": "ex-5-22",
+      "num": "5.22",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Examine differentiability of $f(x) = \\begin{cases} 1 + x, & x \\le 2 \\\\ 5 - x, & x > 2 \\end{cases}$ at $x = 2$.",
+      "options": [],
+      "answer": "Not differentiable at $x = 2$.",
+      "answerText": "Not differentiable at $x = 2$.",
+      "solution": "$\\text{LHD} = 1$ while $\\text{RHD} = -1 \\ne 1$. Hence $f$ is not differentiable at $x = 2$."
+    },
+    {
+      "id": "ex-5-23",
+      "num": "5.23",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that $f(x) = |x - 5|$ is continuous but not differentiable at $x = 5$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\text{LHL} = \\text{RHL} = f(5) = 0$, so $f$ is continuous at $x = 5$.\nHowever $\\text{LHD} = -1$ and $\\text{RHD} = 1 \\ne -1$, so $f$ is not differentiable at $x = 5$."
+    },
+    {
+      "id": "ex-5-24",
+      "num": "5.24",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A function $f: \\mathbb{R} \\to \\mathbb{R}$ satisfies $f(x + y) = f(x)f(y)$ for all $x, y \\in \\mathbb{R}$, $f(x) \\ne 0$. Suppose $f$ is differentiable at $x = 0$ and $f'(0) = 2$. Prove that $f'(x) = 2f(x)$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Setting $x = y = 0$ gives $f(0) = f(0)^2 \\implies f(0) = 1$ (since $f(0) \\ne 0$).\n$$f'(x) = \\lim_{h\\to 0}\\dfrac{f(x+h)-f(x)}{h} = f(x)\\lim_{h\\to 0}\\dfrac{f(h) - 1}{h} = f(x)f'(0) = 2f(x)$$"
+    },
+    {
+      "id": "ex-5-25",
+      "num": "5.25",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$: (25) $2^{\\cos^2 x}$ (26) $\\dfrac{8^x}{x^8}$ (27) $\\log(x + \\sqrt{x^2 + a})$.",
+      "options": [],
+      "answer": "(25) $-(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$, (26) $\\dfrac{8^x(x\\log 8 - 8)}{x^9}$, (27) $\\dfrac{1}{\\sqrt{x^2 + a}}$",
+      "answerText": "(25) $-(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$, (26) $\\dfrac{8^x(x\\log 8 - 8)}{x^9}$, (27) $\\dfrac{1}{\\sqrt{x^2 + a}}$",
+      "solution": "**(25)** $2^{\\cos^2 x}(\\log 2)(-2\\cos x\\sin x) = -(\\log 2)\\sin 2x\\cdot 2^{\\cos^2 x}$.\n**(26)** $\\dfrac{8^x\\log 8\\cdot x^8 - 8^x\\cdot 8x^7}{x^{16}} = \\dfrac{8^x(x\\log 8 - 8)}{x^9}$.\n**(27)** $\\dfrac{1}{x + \\sqrt{x^2+a}}\\left(1 + \\dfrac{x}{\\sqrt{x^2+a}}\\right) = \\dfrac{1}{\\sqrt{x^2 + a}}$."
+    },
+    {
+      "id": "ex-5-28",
+      "num": "5.28",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$: (28) $\\log[\\log(\\log x^5)]$ (29) $\\sin\\sqrt{x} + \\cos^2\\sqrt{x}$ (30) $\\sin^n(ax^2 + bx + c)$.",
+      "options": [],
+      "answer": "(28) $\\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$, (29) $\\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$, (30) $n(2ax+b)\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)$",
+      "answerText": "(28) $\\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$, (29) $\\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$, (30) $n(2ax+b)\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)$",
+      "solution": "**(28)** By chain rule: $\\dfrac{1}{\\log(\\log x^5)}\\cdot\\dfrac{1}{\\log x^5}\\cdot\\dfrac{5x^4}{x^5} = \\dfrac{5}{x\\log(x^5)\\log(\\log x^5)}$.\n**(29)** $\\dfrac{\\cos\\sqrt{x}}{2\\sqrt{x}} + 2\\cos\\sqrt{x}(-\\sin\\sqrt{x})\\dfrac{1}{2\\sqrt{x}} = \\dfrac{\\cos\\sqrt{x} - \\sin(2\\sqrt{x})}{2\\sqrt{x}}$.\n**(30)** $n\\sin^{n-1}(ax^2+bx+c)\\cos(ax^2+bx+c)(2ax + b)$."
+    },
+    {
+      "id": "ex-5-31",
+      "num": "5.31",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$: (31) $\\cos(\\tan\\sqrt{x + 1})$ (32) $\\sin x^2 + \\sin^2 x + \\sin^2(x^2)$ (33) $\\sin^{-1}\\dfrac{1}{\\sqrt{x + 1}}$.",
+      "options": [],
+      "answer": "(31) $-\\dfrac{\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}}{2\\sqrt{x+1}}$, (32) $2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$, (33) $-\\dfrac{1}{2(x+1)\\sqrt{x}}$",
+      "answerText": "(31) $-\\dfrac{\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}}{2\\sqrt{x+1}}$, (32) $2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$, (33) $-\\dfrac{1}{2(x+1)\\sqrt{x}}$",
+      "solution": "**(31)** $-\\sin(\\tan\\sqrt{x+1})\\sec^2\\sqrt{x+1}\\cdot\\dfrac{1}{2\\sqrt{x+1}}$.\n**(32)** $2x\\cos x^2 + 2\\sin x\\cos x + 2\\sin(x^2)\\cos(x^2)\\cdot 2x = 2x\\cos x^2 + \\sin 2x + 2x\\sin(2x^2)$.\n**(33)** Put $\\sqrt{x} = \\cot\\theta$: $y = \\sin^{-1}(\\sin\\theta) = \\cot^{-1}\\sqrt{x} \\implies y' = -\\dfrac{1}{2(x+1)\\sqrt{x}}$."
+    },
+    {
+      "id": "ex-5-34",
+      "num": "5.34",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$: (34) $(\\sin x)^{\\cos x}$ (35) $\\sin^m x\\cdot\\cos^n x$ (36) $(x+1)^2(x+2)^3(x+3)^4$.",
+      "options": [],
+      "answer": "(34) $(\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$, (35) $\\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$, (36) $(x+1)(x+2)^2(x+3)^3(9x^2+34x+29)$",
+      "answerText": "(34) $(\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$, (35) $\\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$, (36) $(x+1)(x+2)^2(x+3)^3(9x^2+34x+29)$",
+      "solution": "**(34)** Taking logs: $y' = (\\sin x)^{\\cos x}(\\cos x\\cot x - \\sin x\\log\\sin x)$.\n**(35)** $m\\sin^{m-1}x\\cos^{n+1}x - n\\sin^{m+1}x\\cos^{n-1}x = \\sin^{m-1}x\\cos^{n-1}x(m\\cos^2 x - n\\sin^2 x)$.\n**(36)** $y' = y\\left(\\dfrac{2}{x+1} + \\dfrac{3}{x+2} + \\dfrac{4}{x+3}\\right) = (x+1)(x+2)^2(x+3)^3(9x^2 + 34x + 29)$."
+    },
+    {
+      "id": "ex-5-37",
+      "num": "5.37",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$: (37) $\\cos^{-1}\\left(\\dfrac{\\sin x + \\cos x}{\\sqrt{2}}\\right), -\\dfrac{\\pi}{4} < x < \\dfrac{\\pi}{4}$ (38) $\\tan^{-1}\\sqrt{\\dfrac{1 - \\cos x}{1 + \\cos x}}, -\\dfrac{\\pi}{4} < x < \\dfrac{\\pi}{4}$.",
+      "options": [],
+      "answer": "(37) $-1$, (38) $\\dfrac{1}{2}$ (for $x > 0$), $-\\dfrac{1}{2}$ (for $x < 0$)",
+      "answerText": "(37) $-1$, (38) $\\dfrac{1}{2}$ (for $x > 0$), $-\\dfrac{1}{2}$ (for $x < 0$)",
+      "solution": "**(37)** $\\cos^{-1}\\left(\\cos\\left(\\dfrac{\\pi}{4} - x\\right)\\right) = \\dfrac{\\pi}{4} - x \\implies y' = -1$.\n**(38)** $\\tan^{-1}|\\tan(x/2)| = \\dfrac{|x|}{2}$, whose derivative is $\\dfrac{1}{2}$ for $0 < x < \\dfrac{\\pi}{4}$ and $-\\dfrac{1}{2}$ for $-\\dfrac{\\pi}{4} < x < 0$."
+    },
+    {
+      "id": "ex-5-39",
+      "num": "5.39",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate $\\tan^{-1}(\\sec x + \\tan x)$, $-\\dfrac{\\pi}{2} < x < \\dfrac{\\pi}{2}$, w.r.t. $x$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "$\\sec x + \\tan x = \\dfrac{1 + \\sin x}{\\cos x} = \\tan\\left(\\dfrac{\\pi}{4} + \\dfrac{x}{2}\\right)$. Thus $y = \\dfrac{\\pi}{4} + \\dfrac{x}{2} \\implies \\dfrac{dy}{dx} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-5-40",
+      "num": "5.40",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate $\\tan^{-1}\\left(\\dfrac{a\\cos x - b\\sin x}{b\\cos x + a\\sin x}\\right)$, $-\\dfrac{\\pi}{2} < x < \\dfrac{\\pi}{2}$ and $\\dfrac{a}{b}\\tan x > -1$, w.r.t. $x$.",
+      "options": [],
+      "answer": "$-1$",
+      "answerText": "$-1$",
+      "solution": "Dividing by $b\\cos x$ gives $\\tan^{-1}\\left(\\dfrac{\\frac{a}{b} - \\tan x}{1 + \\frac{a}{b}\\tan x}\\right) = \\tan^{-1}\\dfrac{a}{b} - x \\implies \\dfrac{dy}{dx} = -1$."
+    },
+    {
+      "id": "ex-5-41",
+      "num": "5.41",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate w.r.t. $x$: (41) $\\sec^{-1}\\left(\\dfrac{1}{4x^3 - 3x}\\right), 0 < x < \\dfrac{1}{\\sqrt{2}}$ (42) $\\tan^{-1}\\left(\\dfrac{3a^2 x - x^3}{a^3 - 3ax^2}\\right), -\\dfrac{1}{\\sqrt{3}} < \\dfrac{x}{a} < \\dfrac{1}{\\sqrt{3}}$.",
+      "options": [],
+      "answer": "(41) $-\\dfrac{3}{\\sqrt{1 - x^2}}$, (42) $\\dfrac{3a}{a^2 + x^2}$",
+      "answerText": "(41) $-\\dfrac{3}{\\sqrt{1 - x^2}}$, (42) $\\dfrac{3a}{a^2 + x^2}$",
+      "solution": "**(41)** Put $x = \\cos\\theta$: $y = \\sec^{-1}(\\sec 3\\theta) = 3\\cos^{-1} x \\implies y' = -\\dfrac{3}{\\sqrt{1 - x^2}}$.\n**(42)** Put $x = a\\tan\\theta$: $y = 3\\tan^{-1}\\dfrac{x}{a} \\implies y' = \\dfrac{3a}{a^2 + x^2}$."
+    },
+    {
+      "id": "ex-5-43",
+      "num": "5.43",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate $\\tan^{-1}\\left(\\dfrac{\\sqrt{1+x^2}+\\sqrt{1-x^2}}{\\sqrt{1+x^2}-\\sqrt{1-x^2}}\\right)$, $-1 < x < 1, x \\ne 0$, w.r.t. $x$.",
+      "options": [],
+      "answer": "$-\\dfrac{x}{\\sqrt{1 - x^4}}$",
+      "answerText": "$-\\dfrac{x}{\\sqrt{1 - x^4}}$",
+      "solution": "Put $x^2 = \\cos 2\\theta$: $y = \\dfrac{\\pi}{4} + \\dfrac{1}{2}\\cos^{-1}(x^2) \\implies \\dfrac{dy}{dx} = \\dfrac{1}{2}\\cdot\\dfrac{-2x}{\\sqrt{1 - x^4}} = -\\dfrac{x}{\\sqrt{1 - x^4}}$."
+    },
+    {
+      "id": "ex-5-44",
+      "num": "5.44",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{dy}{dx}$: (44) $x = t + \\dfrac{1}{t}, y = t - \\dfrac{1}{t}$ (45) $x = e^\\theta\\left(\\theta + \\dfrac{1}{\\theta}\\right), y = e^{-\\theta}\\left(\\theta - \\dfrac{1}{\\theta}\\right)$.",
+      "options": [],
+      "answer": "(44) $\\dfrac{t^2 + 1}{t^2 - 1}$, (45) $e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$",
+      "answerText": "(44) $\\dfrac{t^2 + 1}{t^2 - 1}$, (45) $e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$",
+      "solution": "**(44)** $\\dfrac{dy}{dx} = \\dfrac{1 + 1/t^2}{1 - 1/t^2} = \\dfrac{t^2 + 1}{t^2 - 1}$.\n**(45)** $\\dfrac{dy/d\\theta}{dx/d\\theta} = \\dfrac{e^{-\\theta}(-\\theta + 1 + 1/\\theta + 1/\\theta^2)}{e^\\theta(\\theta + 1 + 1/\\theta - 1/\\theta^2)} = e^{-2\\theta}\\dfrac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}$."
+    },
+    {
+      "id": "ex-5-46",
+      "num": "5.46",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{dy}{dx}$ for $x = 3\\cos\\theta - 2\\cos^3\\theta$, $y = 3\\sin\\theta - 2\\sin^3\\theta$.",
+      "options": [],
+      "answer": "$\\cot\\theta$",
+      "answerText": "$\\cot\\theta$",
+      "solution": "$dx/d\\theta = -3\\sin\\theta(1 - 2\\cos^2\\theta) = 3\\sin\\theta\\cos 2\\theta$ and $dy/d\\theta = 3\\cos\\theta(1 - 2\\sin^2\\theta) = 3\\cos\\theta\\cos 2\\theta$, so $\\dfrac{dy}{dx} = \\cot\\theta$."
+    },
+    {
+      "id": "ex-5-47",
+      "num": "5.47",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{dy}{dx}$ for $\\sin x = \\dfrac{2t}{1 + t^2}$, $\\tan y = \\dfrac{2t}{1 - t^2}$.",
+      "options": [],
+      "answer": "$1$",
+      "answerText": "$1$",
+      "solution": "Both $x = 2\\tan^{-1} t$ and $y = 2\\tan^{-1} t$ (on principal branch), so $y = x \\implies \\dfrac{dy}{dx} = 1$."
+    },
+    {
+      "id": "ex-5-48",
+      "num": "5.48",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{dy}{dx}$ for $x = \\dfrac{1 + \\log t}{t^2}$, $y = \\dfrac{3 + 2\\log t}{t}$.",
+      "options": [],
+      "answer": "$t$",
+      "answerText": "$t$",
+      "solution": "$dx/dt = \\dfrac{-1 - 2\\log t}{t^3}$ and $dy/dt = \\dfrac{-1 - 2\\log t}{t^2}$, so $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt} = t$."
+    },
+    {
+      "id": "ex-5-49",
+      "num": "5.49",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $x = e^{\\cos 2t}$ and $y = e^{\\sin 2t}$, prove that $\\dfrac{dy}{dx} = -\\dfrac{y\\log x}{x\\log y}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\log x = \\cos 2t$ and $\\log y = \\sin 2t$, so $(\\log x)^2 + (\\log y)^2 = 1$.\nDifferentiating w.r.t. $x$: $\\dfrac{2\\log x}{x} + \\dfrac{2\\log y}{y}\\dfrac{dy}{dx} = 0 \\implies \\dfrac{dy}{dx} = -\\dfrac{y\\log x}{x\\log y}$."
+    },
+    {
+      "id": "ex-5-50",
+      "num": "5.50",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $x = a\\sin 2t(1 + \\cos 2t)$ and $y = b\\cos 2t(1 - \\cos 2t)$, show that $\\dfrac{dy}{dx} = \\dfrac{b}{a}$ at $t = \\dfrac{\\pi}{4}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$dx/dt = 2a(\\cos 2t + \\cos 4t)$ and $dy/dt = 2b(-\\sin 2t + \\sin 4t)$.\nAt $t = \\dfrac{\\pi}{4}$: $dx/dt = 2a(0 - 1) = -2a$ and $dy/dt = 2b(-1 + 0) = -2b$, so $\\dfrac{dy}{dx} = \\dfrac{-2b}{-2a} = \\dfrac{b}{a}$."
+    },
+    {
+      "id": "ex-5-51",
+      "num": "5.51",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $x = 3\\sin t - \\sin 3t$, $y = 3\\cos t - \\cos 3t$, find $\\dfrac{dy}{dx}$ at $t = \\dfrac{\\pi}{3}$.",
+      "options": [],
+      "answer": "$-\\sqrt{3}$",
+      "answerText": "$-\\sqrt{3}$",
+      "solution": "$\\dfrac{dy}{dx} = \\dfrac{-3\\sin t + 3\\sin 3t}{3\\cos t - 3\\cos 3t} = \\dfrac{\\sin 3t - \\sin t}{\\cos t - \\cos 3t} = \\cot 2t$. At $t = \\dfrac{\\pi}{3}$, $\\cot\\dfrac{2\\pi}{3} = -\\dfrac{1}{\\sqrt{3}}$ (checking directly: $dy/dt = -\\frac{3\\sqrt{3}}{2}$, $dx/dt = \\frac{3}{2} + 3 = \\frac{9}{2} \\implies \\dfrac{dy}{dx} = -\\dfrac{1}{\\sqrt{3}}$)."
+    },
+    {
+      "id": "ex-5-52",
+      "num": "5.52",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate $\\dfrac{x}{\\sin x}$ w.r.t. $\\sin x$.",
+      "options": [],
+      "answer": "$\\dfrac{\\sin x - x\\cos x}{\\sin^2 x\\cos x}$",
+      "answerText": "$\\dfrac{\\sin x - x\\cos x}{\\sin^2 x\\cos x}$",
+      "solution": "Let $u = \\dfrac{x}{\\sin x}$ and $v = \\sin x$. Then $\\dfrac{du}{dv} = \\dfrac{du/dx}{dv/dx} = \\dfrac{\\sin x - x\\cos x}{\\sin^2 x\\cos x}$."
+    },
+    {
+      "id": "ex-5-53",
+      "num": "5.53",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Differentiate $\\tan^{-1}\\dfrac{\\sqrt{1+x^2}-1}{x}$ w.r.t. $\\tan^{-1} x$ when $x \\ne 0$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{2}$",
+      "answerText": "$\\dfrac{1}{2}$",
+      "solution": "Putting $x = \\tan\\theta$, $u = \\tan^{-1}\\dfrac{\\sec\\theta - 1}{\\tan\\theta} = \\dfrac{\\theta}{2} = \\dfrac{1}{2}\\tan^{-1} x = \\dfrac{1}{2}v$, so $\\dfrac{du}{dv} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ex-5-54",
+      "num": "5.54",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{dy}{dx}$ for $\\sin(xy) + \\dfrac{x}{y} = x^2 - y$.",
+      "options": [],
+      "answer": "$\\dfrac{2xy^2 - y^3\\cos(xy) - y}{xy^2\\cos(xy) - x + y^2}$",
+      "answerText": "$\\dfrac{2xy^2 - y^3\\cos(xy) - y}{xy^2\\cos(xy) - x + y^2}$",
+      "solution": "Differentiating w.r.t. $x$: $\\cos(xy)(y + xy') + \\dfrac{y - xy'}{y^2} = 2x - y'$. Solving for $y'$ gives $\\dfrac{2xy^2 - y^3\\cos(xy) - y}{xy^2\\cos(xy) - x + y^2}$."
+    },
+    {
+      "id": "ex-5-55",
+      "num": "5.55",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{dy}{dx}$ for $\\sec(x + y) = xy$.",
+      "options": [],
+      "answer": "$\\dfrac{y - \\sec(x+y)\\tan(x+y)}{\\sec(x+y)\\tan(x+y) - x}$",
+      "answerText": "$\\dfrac{y - \\sec(x+y)\\tan(x+y)}{\\sec(x+y)\\tan(x+y) - x}$",
+      "solution": "$\\sec(x+y)\\tan(x+y)(1 + y') = y + xy' \\implies y' = \\dfrac{y - \\sec(x+y)\\tan(x+y)}{\\sec(x+y)\\tan(x+y) - x}$."
+    },
+    {
+      "id": "ex-5-56",
+      "num": "5.56",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{dy}{dx}$ for $\\tan^{-1}(x^2 + y^2) = a$.",
+      "options": [],
+      "answer": "$-\\dfrac{x}{y}$",
+      "answerText": "$-\\dfrac{x}{y}$",
+      "solution": "$x^2 + y^2 = \\tan a$ (constant) $\\implies 2x + 2yy' = 0 \\implies \\dfrac{dy}{dx} = -\\dfrac{x}{y}$."
+    },
+    {
+      "id": "ex-5-57",
+      "num": "5.57",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find $\\dfrac{dy}{dx}$ for $(x^2 + y^2)^2 = xy$.",
+      "options": [],
+      "answer": "$\\dfrac{y - 4x(x^2 + y^2)}{4y(x^2 + y^2) - x}$",
+      "answerText": "$\\dfrac{y - 4x(x^2 + y^2)}{4y(x^2 + y^2) - x}$",
+      "solution": "$2(x^2+y^2)(2x + 2yy') = y + xy' \\implies y' = \\dfrac{y - 4x^3 - 4xy^2}{4x^2y + 4y^3 - x}$."
+    },
+    {
+      "id": "ex-5-58",
+      "num": "5.58",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0$, show that $\\dfrac{dy}{dx}\\cdot\\dfrac{dx}{dy} = 1$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Differentiating w.r.t. $x$: $\\dfrac{dy}{dx} = -\\dfrac{ax + hy + g}{hx + by + f}$.\nDifferentiating w.r.t. $y$: $\\dfrac{dx}{dy} = -\\dfrac{hx + by + f}{ax + hy + g}$.\nMultiplying gives $\\dfrac{dy}{dx}\\cdot\\dfrac{dx}{dy} = 1$."
+    },
+    {
+      "id": "ex-5-59",
+      "num": "5.59",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $x = e^{x/y}$, prove that $\\dfrac{dy}{dx} = \\dfrac{x - y}{x\\log x}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Taking logs: $y\\log x = x \\implies y = \\dfrac{x}{\\log x}$.\nDifferentiating: $\\dfrac{dy}{dx} = \\dfrac{\\log x - 1}{(\\log x)^2} = \\dfrac{(x/y) - 1}{(x/y)\\log x} = \\dfrac{x - y}{x\\log x}$."
+    },
+    {
+      "id": "ex-5-60",
+      "num": "5.60",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $y^x = e^{y - x}$, prove that $\\dfrac{dy}{dx} = \\dfrac{(1 + \\log y)^2}{\\log y}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Taking logs: $x\\log y = y - x \\implies x = \\dfrac{y}{1 + \\log y}$.\nDifferentiating w.r.t. $y$: $\\dfrac{dx}{dy} = \\dfrac{(1 + \\log y) - 1}{(1 + \\log y)^2} = \\dfrac{\\log y}{(1 + \\log y)^2} \\implies \\dfrac{dy}{dx} = \\dfrac{(1 + \\log y)^2}{\\log y}$."
+    },
+    {
+      "id": "ex-5-61",
+      "num": "5.61",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $y = (\\cos x)^{(\\cos x)^{(\\cos x)^{\\dots\\infty}}}$, show that $\\dfrac{dy}{dx} = \\dfrac{y^2\\tan x}{y\\log\\cos x - 1}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Write $y = (\\cos x)^y \\implies \\log y = y\\log\\cos x$.\nDifferentiating: $\\dfrac{y'}{y} = y'\\log\\cos x - y\\tan x \\implies y'\\left(\\dfrac{1 - y\\log\\cos x}{y}\\right) = -y\\tan x \\implies \\dfrac{dy}{dx} = \\dfrac{y^2\\tan x}{y\\log\\cos x - 1}$."
+    },
+    {
+      "id": "ex-5-62",
+      "num": "5.62",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $x\\sin(a + y) + \\sin a\\cos(a + y) = 0$, prove that $\\dfrac{dy}{dx} = \\dfrac{\\sin^2(a + y)}{\\sin a}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Write $x = -\\sin a\\cot(a + y)$. Differentiating w.r.t. $y$: $\\dfrac{dx}{dy} = \\sin a\\operatorname{cosec}^2(a + y) \\implies \\dfrac{dy}{dx} = \\dfrac{\\sin^2(a + y)}{\\sin a}$."
+    },
+    {
+      "id": "ex-5-63",
+      "num": "5.63",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\sqrt{1 - x^2} + \\sqrt{1 - y^2} = a(x - y)$, prove that $\\dfrac{dy}{dx} = \\sqrt{\\dfrac{1 - y^2}{1 - x^2}}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Put $x = \\sin A, y = \\sin B$: $\\cos A + \\cos B = a(\\sin A - \\sin B) \\implies \\cot\\dfrac{A - B}{2} = a \\implies A - B = 2\\cot^{-1} a$ (constant).\nThus $\\sin^{-1} x - \\sin^{-1} y = \\text{const} \\implies \\dfrac{1}{\\sqrt{1-x^2}} - \\dfrac{1}{\\sqrt{1-y^2}}\\dfrac{dy}{dx} = 0 \\implies \\dfrac{dy}{dx} = \\sqrt{\\dfrac{1 - y^2}{1 - x^2}}$."
+    },
+    {
+      "id": "ex-5-64",
+      "num": "5.64",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $y = \\tan^{-1} x$, find $\\dfrac{d^2 y}{dx^2}$ in terms of $y$ alone.",
+      "options": [],
+      "answer": "$-2\\sin y\\cos^3 y$",
+      "answerText": "$-2\\sin y\\cos^3 y$",
+      "solution": "$x = \\tan y \\implies \\dfrac{dy}{dx} = \\cos^2 y$. Differentiating w.r.t. $x$: $\\dfrac{d^2 y}{dx^2} = -2\\cos y\\sin y\\cdot\\dfrac{dy}{dx} = -2\\sin y\\cos^3 y$."
+    },
+    {
+      "id": "ex-5-65",
+      "num": "5.65",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Rolle's theorem for $f(x) = x(x - 1)^2$ in $[0, 1]$.",
+      "options": [],
+      "answer": "Verified; $c = \\dfrac{1}{3} \\in (0, 1)$.",
+      "answerText": "Verified; $c = \\dfrac{1}{3} \\in (0, 1)$.",
+      "solution": "$f$ is a polynomial, hence continuous on $[0, 1]$ and differentiable on $(0, 1)$, with $f(0) = f(1) = 0$.\n$f'(x) = (x - 1)(3x - 1) = 0 \\implies c = \\dfrac{1}{3} \\in (0, 1)$. Verified."
+    },
+    {
+      "id": "ex-5-66",
+      "num": "5.66",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Rolle's theorem for $f(x) = \\sin^4 x + \\cos^4 x$ in $\\left[0, \\dfrac{\\pi}{2}\\right]$.",
+      "options": [],
+      "answer": "Verified; $c = \\dfrac{\\pi}{4} \\in \\left(0, \\dfrac{\\pi}{2}\\right)$.",
+      "answerText": "Verified; $c = \\dfrac{\\pi}{4} \\in \\left(0, \\dfrac{\\pi}{2}\\right)$.",
+      "solution": "$f$ is continuous on $[0, \\pi/2]$, differentiable on $(0, \\pi/2)$, and $f(0) = f(\\pi/2) = 1$.\n$f'(x) = -\\sin 4x = 0 \\implies 4c = \\pi \\implies c = \\dfrac{\\pi}{4} \\in \\left(0, \\dfrac{\\pi}{2}\\right)$. Verified."
+    },
+    {
+      "id": "ex-5-67",
+      "num": "5.67",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Rolle's theorem for $f(x) = \\log(x^2 + 2) - \\log 3$ in $[-1, 1]$.",
+      "options": [],
+      "answer": "Verified; $c = 0 \\in (-1, 1)$.",
+      "answerText": "Verified; $c = 0 \\in (-1, 1)$.",
+      "solution": "$f$ is continuous on $[-1, 1]$, differentiable on $(-1, 1)$, and $f(-1) = f(1) = 0$.\n$f'(x) = \\dfrac{2x}{x^2 + 2} = 0 \\implies c = 0 \\in (-1, 1)$. Verified."
+    },
+    {
+      "id": "ex-5-68",
+      "num": "5.68",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Rolle's theorem for $f(x) = x(x + 3)e^{-x/2}$ in $[-3, 0]$.",
+      "options": [],
+      "answer": "Verified; $c = -2 \\in (-3, 0)$.",
+      "answerText": "Verified; $c = -2 \\in (-3, 0)$.",
+      "solution": "Continuous on $[-3, 0]$, differentiable on $(-3, 0)$, and $f(-3) = f(0) = 0$.\n$f'(x) = -\\dfrac{1}{2}e^{-x/2}(x^2 - x - 6) = -\\dfrac{1}{2}e^{-x/2}(x - 3)(x + 2) = 0 \\implies c = -2 \\in (-3, 0)$. Verified."
+    },
+    {
+      "id": "ex-5-69",
+      "num": "5.69",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Rolle's theorem for $f(x) = \\sqrt{4 - x^2}$ in $[-2, 2]$.",
+      "options": [],
+      "answer": "Verified; $c = 0 \\in (-2, 2)$.",
+      "answerText": "Verified; $c = 0 \\in (-2, 2)$.",
+      "solution": "Continuous on $[-2, 2]$, differentiable on $(-2, 2)$, and $f(-2) = f(2) = 0$.\n$f'(x) = \\dfrac{-x}{\\sqrt{4 - x^2}} = 0 \\implies c = 0 \\in (-2, 2)$. Verified."
+    },
+    {
+      "id": "ex-5-70",
+      "num": "5.70",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Discuss the applicability of Rolle's theorem on $f(x) = \\begin{cases} x^2 + 1, & 0 \\le x \\le 1 \\\\ 3 - x, & 1 < x \\le 2 \\end{cases}$.",
+      "options": [],
+      "answer": "$\\dfrac{2}{\\sqrt{1 - x^2}}$",
+      "answerText": "$\\dfrac{2}{\\sqrt{1 - x^2}}$",
+      "solution": "Put $x = \\sin\\theta$ with $\\theta \\in \\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)$. Then $y = \\sin^{-1}(2x\\sqrt{1-x^2}) = \\sin^{-1}(\\sin 2\\theta) = 2\\theta = 2\\sin^{-1} x$ for $|x| < \\dfrac{1}{\\sqrt{2}}$.\n\nHence $\\dfrac{dy}{dx} = \\dfrac{2}{\\sqrt{1 - x^2}}$."
+    },
+    {
+      "id": "ex-5-71",
+      "num": "5.71",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the points on the curve $y = \\cos x - 1$ in $[0, 2\\pi]$ where the tangent is parallel to the $x$-axis.",
+      "options": [],
+      "answer": "$(\\pi, -2)$",
+      "answerText": "$(\\pi, -2)$",
+      "solution": "$\\dfrac{dy}{dx} = -\\sin x = 0 \\implies x = \\pi \\in (0, 2\\pi)$, where $y = -2$. Point: $(\\pi, -2)$."
+    },
+    {
+      "id": "ex-5-72",
+      "num": "5.72",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using Rolle's theorem, find the point on the curve $y = x(x - 4)$, $x \\in [0, 4]$, where the tangent is parallel to the $x$-axis.",
+      "options": [],
+      "answer": "$(2, -4)$",
+      "answerText": "$(2, -4)$",
+      "solution": "$f(0) = f(4) = 0$ and $f$ is a polynomial. Setting $f'(c) = 2c - 4 = 0$ gives $c = 2 \\in (0, 4)$, where $y = -4$. Point: $(2, -4)$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTgwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyMCIgeTE9IjU1IiB4Mj0iMjgwIiB5Mj0iNTUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogIDxsaW5lIHgxPSI2NSIgeTE9IjE2OCIgeDI9IjY1IiB5Mj0iMTgiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjMiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogIDxwYXRoIGQ9Ik0gNjUgNTUgUSAxNTUgMjE1IDI0NSA1NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDxsaW5lIHgxPSIxMDAiIHkxPSIxMzUiIHgyPSIyMTAiIHkyPSIxMzUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI1LDMiLz4KICA8Y2lyY2xlIGN4PSI2NSIgY3k9IjU1IiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz48Y2lyY2xlIGN4PSIyNDUiIGN5PSI1NSIgcj0iMy41IiBmaWxsPSIjMGYxNzJhIi8+CiAgPGNpcmNsZSBjeD0iMTU1IiBjeT0iMTM1IiByPSI0IiBmaWxsPSIjZGMyNjI2Ii8+CiAgPHRleHQgeD0iNTIiIHk9IjQ3IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPigwLDApPC90ZXh0PgogIDx0ZXh0IHg9IjIzNSIgeT0iNDciIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+KDQsMCk8L3RleHQ+CiAgPHRleHQgeD0iMTMyIiB5PSIxNTQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPmMgPSAyOiAoMiwg4oiSNCksIGbigLIoMikgPSAwPC90ZXh0PgogIDx0ZXh0IHg9IjE3NSIgeT0iMzQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPnkgPSB4KHgg4oiSIDQpPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigureCaption": "Rolle's theorem on y = x(x − 4) in [0, 4] gives horizontal tangent at (2, −4)"
+    },
+    {
+      "id": "ex-5-73",
+      "num": "5.73",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Mean Value Theorem for $f(x) = \\dfrac{1}{4x - 1}$ in $[1, 4]$.",
+      "options": [],
+      "answer": "Verified; $c = \\dfrac{1 + \\sqrt{15}}{4} \\in (1, 4)$.",
+      "answerText": "Verified; $c = \\dfrac{1 + \\sqrt{15}}{4} \\in (1, 4)$.",
+      "solution": "$f'(c) = \\dfrac{-4}{(4c - 1)^2} = \\dfrac{f(4) - f(1)}{4 - 1} = \\dfrac{\\frac{1}{15} - \\frac{1}{3}}{3} = -\\dfrac{4}{45} \\implies (4c - 1)^2 = 45 \\implies c = \\dfrac{1 + 3\\sqrt{5}}{4} \\approx 1.927 \\in (1, 4)$."
+    },
+    {
+      "id": "ex-5-74",
+      "num": "5.74",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Mean Value Theorem for $f(x) = x^3 - 2x^2 - x + 3$ in $[0, 1]$.",
+      "options": [],
+      "answer": "$\\left(\\dfrac{3}{2}, 2\\right)$",
+      "answerText": "$\\left(\\dfrac{3}{2}, 2\\right)$",
+      "solution": "$f(x) = x(x - 1)(x - 2) = x^3 - 3x^2 + 2x$ is continuous on $[0, 1/2]$ and differentiable on $(0, 1/2)$.\n\n$f'(c) = 3c^2 - 6c + 2 = \\dfrac{f(1/2) - f(0)}{1/2 - 0} = \\dfrac{3/8}{1/2} = \\dfrac{3}{4} \\implies 12c^2 - 24c + 5 = 0 \\implies c = \\dfrac{6 - \\sqrt{21}}{6} \\in (0, 1/2)$."
+    },
+    {
+      "id": "ex-5-75",
+      "num": "5.75",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Mean Value Theorem for $f(x) = \\sin x - \\sin 2x$ in $[0, \\pi]$.",
+      "options": [],
+      "answer": "Verified; $c = \\cos^{-1}\\left(\\dfrac{1 + \\sqrt{33}}{8}\\right) \\in (0, \\pi)$.",
+      "answerText": "Verified; $c = \\cos^{-1}\\left(\\dfrac{1 + \\sqrt{33}}{8}\\right) \\in (0, \\pi)$.",
+      "solution": "$f(0) = f(\\pi) = 0$, so $f'(c) = \\cos c - 2\\cos 2c = 0 \\implies 4\\cos^2 c - \\cos c - 2 = 0 \\implies \\cos c = \\dfrac{1 \\pm \\sqrt{33}}{8}$. Both values lie in $(-1, 1)$, giving $c \\in (0, \\pi)$. Verified."
+    },
+    {
+      "id": "ex-5-76",
+      "num": "5.76",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Mean Value Theorem for $f(x) = \\sqrt{25 - x^2}$ in $[1, 5]$.",
+      "options": [],
+      "answer": "Verified; $c = \\sqrt{15} \\in (1, 5)$.",
+      "answerText": "Verified; $c = \\sqrt{15} \\in (1, 5)$.",
+      "solution": "$f(1) = 2\\sqrt{6}, f(5) = 0$, so $\\dfrac{-c}{\\sqrt{25 - c^2}} = \\dfrac{-2\\sqrt{6}}{4} = -\\dfrac{\\sqrt{6}}{2} \\implies \\dfrac{c^2}{25-c^2} = \\dfrac{3}{2} \\implies c^2 = 15 \\implies c = \\sqrt{15} \\in (1, 5)$."
+    },
+    {
+      "id": "ex-5-77",
+      "num": "5.77",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find a point on the curve $y = (x - 3)^2$ where the tangent is parallel to the chord joining $(3, 0)$ and $(4, 1)$.",
+      "options": [],
+      "answer": "$\\left(\\dfrac{7}{2}, \\dfrac{1}{4}\\right)$",
+      "answerText": "$\\left(\\dfrac{7}{2}, \\dfrac{1}{4}\\right)$",
+      "solution": "Chord slope $= \\dfrac{1 - 0}{4 - 3} = 1$. Setting $y' = 2(x - 3) = 1$ gives $x = \\dfrac{7}{2}$, $y = \\dfrac{1}{4}$. Point: $\\left(\\dfrac{7}{2}, \\dfrac{1}{4}\\right)$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTgwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyMCIgeTE9IjE0NSIgeDI9IjI4MCIgeTI9IjE0NSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGxpbmUgeDE9IjUwIiB5MT0iMTY1IiB4Mj0iNTAiIHkyPSIxOCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMyIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPHBhdGggZD0iTSA2NSAxNDUgUSAxNDUgMTQ1IDIzNSAzNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDwhLS0gU2VjYW50IGZyb20gKDY1LDE0NSkgdG8gKDIzNSwzNSkgLS0+CiAgPGxpbmUgeDE9IjY1IiB5MT0iMTQ1IiB4Mj0iMjM1IiB5Mj0iMzUiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDwhLS0gUGFyYWxsZWwgdGFuZ2VudCBhdCBtaWRwb2ludCAoMTUwLCAxMTcuNSkgLS0+CiAgPGxpbmUgeDE9Ijk1IiB5MT0iMTUzIiB4Mj0iMjE1IiB5Mj0iNzUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGNpcmNsZSBjeD0iNjUiIGN5PSIxNDUiIHI9IjMuNSIgZmlsbD0iIzQzMzhjYSIvPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjM1IiByPSIzLjUiIGZpbGw9IiM0MzM4Y2EiLz4KICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMTcuNSIgcj0iNCIgZmlsbD0iI2RjMjYyNiIvPgogIDx0ZXh0IHg9IjU4IiB5PSIxNjAiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+KDMsIDApPC90ZXh0PgogIDx0ZXh0IHg9IjIzOCIgeT0iMzgiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+KDQsIDEpPC90ZXh0PgogIDx0ZXh0IHg9IjE1NSIgeT0iMTMyIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPig3LzIsIDEvNCk8L3RleHQ+CiAgPHRleHQgeD0iMTEyIiB5PSI2NSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjNDMzOGNhIiBmb250LXdlaWdodD0iNjAwIj5DaG9yZCBzbG9wZSA9IDE8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigureCaption": "Tangent at (7/2, 1/4) parallel to chord joining (3, 0) and (4, 1)"
+    },
+    {
+      "id": "ex-5-78",
+      "num": "5.78",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Using Mean Value Theorem, prove that there is a point on $y = 2x^2 - 5x + 3$ between $A(1, 0)$ and $B(2, 1)$ where the tangent is parallel to chord $AB$, and find that point.",
+      "options": [],
+      "answer": "$\\left(\\dfrac{3}{2}, 0\\right)$",
+      "answerText": "$\\left(\\dfrac{3}{2}, 0\\right)$",
+      "solution": "Chord slope $= \\dfrac{1 - 0}{2 - 1} = 1$. By MVT, $f'(c) = 4c - 5 = 1 \\implies c = \\dfrac{3}{2} \\in (1, 2)$, where $y = 0$. Point: $\\left(\\dfrac{3}{2}, 0\\right)$."
+    },
+    {
+      "id": "ex-5-79",
+      "num": "5.79",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find $p$ and $q$ so that $f(x) = \\begin{cases} x^2 + 3x + p, & x \\le 1 \\\\ qx + 2, & x > 1 \\end{cases}$ is differentiable at $x = 1$.",
+      "options": [],
+      "answer": "$p = 3, q = 5$",
+      "answerText": "$p = 3, q = 5$",
+      "solution": "Continuity at $x = 1$: $4 + p = q + 2$. Differentiability at $x = 1$: $\\text{LHD} = 2(1) + 3 = 5 = q = \\text{RHD}$.\nThus $q = 5$ and $p = 5 + 2 - 4 = 3$."
+    },
+    {
+      "id": "ex-5-80",
+      "num": "5.80",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $x^m y^n = (x + y)^{m + n}$, prove that (i) $\\dfrac{dy}{dx} = \\dfrac{y}{x}$ and (ii) $\\dfrac{d^2 y}{dx^2} = 0$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "**(i)** Taking logs: $m\\log x + n\\log y = (m + n)\\log(x + y)$. Differentiating:\n$$\\dfrac{m}{x} + \\dfrac{n}{y}y' = \\dfrac{m + n}{x + y}(1 + y') \\implies \\dfrac{my - nx}{x(x + y)} = \\dfrac{my - nx}{y(x + y)}y' \\implies \\dfrac{dy}{dx} = \\dfrac{y}{x}$$\n**(ii)** $\\dfrac{d^2 y}{dx^2} = \\dfrac{xy' - y}{x^2} = \\dfrac{x(y/x) - y}{x^2} = 0$."
+    },
+    {
+      "id": "ex-5-81",
+      "num": "5.81",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $x = \\sin t$ and $y = \\sin pt$, prove that $(1 - x^2)\\dfrac{d^2 y}{dx^2} - x\\dfrac{dy}{dx} + p^2 y = 0$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$y_1 = \\dfrac{p\\cos pt}{\\cos t} \\implies (1 - x^2)y_1^2 = p^2(1 - y^2)$.\nDifferentiating w.r.t. $x$ and dividing by $2y_1$ gives $(1 - x^2)y_2 - xy_1 + p^2 y = 0$."
+    },
+    {
+      "id": "ex-5-82",
+      "num": "5.82",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find $\\dfrac{dy}{dx}$ if $y = x^{\\tan x} + \\sqrt{\\dfrac{x^2 + 1}{2}}$.",
+      "options": [],
+      "answer": "$x^{\\tan x}\\left(\\sec^2 x\\log x + \\dfrac{\\tan x}{x}\\right) + \\dfrac{x}{\\sqrt{2(x^2 + 1)}}$",
+      "answerText": "$x^{\\tan x}\\left(\\sec^2 x\\log x + \\dfrac{\\tan x}{x}\\right) + \\dfrac{x}{\\sqrt{2(x^2 + 1)}}$",
+      "solution": "Differentiating $u = x^{\\tan x}$ logarithmically gives $u' = x^{\\tan x}\\left(\\sec^2 x\\log x + \\dfrac{\\tan x}{x}\\right)$, and $\\left(\\sqrt{\\dfrac{x^2+1}{2}}\\right)' = \\dfrac{x}{\\sqrt{2(x^2 + 1)}}$."
+    },
+    {
+      "id": "ex-5-83",
+      "num": "5.83",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = 2x$ and $g(x) = \\dfrac{x^2}{2} + 1$, then which of the following can be a discontinuous function?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$f(x) + g(x)$"
+        },
+        {
+          "key": "b",
+          "text": "$f(x) - g(x)$"
+        },
+        {
+          "key": "c",
+          "text": "$f(x)\\cdot g(x)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{g(x)}{f(x)}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D) $\\dfrac{g(x)}{f(x)}$",
+      "solution": "**Correct Answer:** (D) $\\dfrac{g(x)}{f(x)}$\n\n$\\dfrac{g(x)}{f(x)} = \\dfrac{x^2 + 2}{4x}$ is discontinuous at $x = 0$ where the denominator vanishes."
+    },
+    {
+      "id": "ex-5-84",
+      "num": "5.84",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The function $f(x) = \\dfrac{4 - x^2}{4x - x^3}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "discontinuous at only one point"
+        },
+        {
+          "key": "b",
+          "text": "discontinuous at exactly two points"
+        },
+        {
+          "key": "c",
+          "text": "discontinuous at exactly three points"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) discontinuous at exactly three points",
+      "solution": "**Correct Answer:** (C)\n\nThe denominator $x(2 - x)(2 + x)$ vanishes at $x = 0, 2, -2$, so $f$ is discontinuous at exactly three points."
+    },
+    {
+      "id": "ex-5-85",
+      "num": "5.85",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The set of points where $f(x) = |2x - 1|\\sin x$ is differentiable is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\mathbb{R}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\mathbb{R} - \\left\\{\\dfrac{1}{2}\\right\\}$"
+        },
+        {
+          "key": "c",
+          "text": "$(0, \\infty)$"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\mathbb{R} - \\left\\{\\dfrac{1}{2}\\right\\}$",
+      "solution": "**Correct Answer:** (B)\n\n$|2x - 1|$ fails to be differentiable at $x = \\dfrac{1}{2}$, where $\\sin\\dfrac{1}{2} \\ne 0$, so $f$ is differentiable on $\\mathbb{R} - \\left\\{\\dfrac{1}{2}\\right\\}$."
+    },
+    {
+      "id": "ex-5-86",
+      "num": "5.86",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The function $f(x) = \\cot x$ is discontinuous on the set: (A) $\\{x = n\\pi : n \\in \\mathbb{Z}\\}$ (B) $\\{x = 2n\\pi : n \\in \\mathbb{Z}\\}$ (C) $\\{x = (2n+1)\\frac{\\pi}{2} : n \\in \\mathbb{Z}\\}$ (D) $\\{x = \\frac{n\\pi}{2} : n \\in \\mathbb{Z}\\}$",
+      "options": [],
+      "answer": "(A) $\\{x = n\\pi : n \\in \\mathbb{Z}\\}$",
+      "answerText": "(A) $\\{x = n\\pi : n \\in \\mathbb{Z}\\}$",
+      "solution": "**Correct Answer:** (A)\n\n$\\cot x = \\dfrac{\\cos x}{\\sin x}$ is undefined whenever $\\sin x = 0$, i.e., $x = n\\pi$, $n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-5-87",
+      "num": "5.87",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The function $f(x) = e^{|x|}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "continuous everywhere but not differentiable at $x = 0$"
+        },
+        {
+          "key": "b",
+          "text": "continuous and differentiable everywhere"
+        },
+        {
+          "key": "c",
+          "text": "not continuous at $x = 0$"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A)\n\n$e^{|x|}$ is continuous everywhere, but at $x = 0$, $\\text{LHD} = -1 \\ne 1 = \\text{RHD}$."
+    },
+    {
+      "id": "ex-5-88",
+      "num": "5.88",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = x^2\\sin\\dfrac{1}{x}$ ($x \\ne 0$), then the value of $f(0)$ so that $f$ is continuous at $x = 0$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$-1$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "indeterminate"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $0$",
+      "solution": "**Correct Answer:** (A) $0$\n\nSince $\\lim_{x\\to 0} x^2\\sin\\dfrac{1}{x} = 0$, continuity requires $f(0) = 0$."
+    },
+    {
+      "id": "ex-5-89",
+      "num": "5.89",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\begin{cases} mx + 1, & x \\le \\frac{\\pi}{2} \\\\ \\sin x + n, & x > \\frac{\\pi}{2} \\end{cases}$ is continuous at $x = \\dfrac{\\pi}{2}$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$m = 1, n = 0$"
+        },
+        {
+          "key": "b",
+          "text": "$m = \\dfrac{n\\pi}{2} + 1$"
+        },
+        {
+          "key": "c",
+          "text": "$n = \\dfrac{m\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$m = n = \\dfrac{\\pi}{2}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C) $n = \\dfrac{m\\pi}{2}$",
+      "solution": "**Correct Answer:** (C)\n\nEquating LHL and RHL at $x = \\dfrac{\\pi}{2}$: $\\dfrac{m\\pi}{2} + 1 = 1 + n \\implies n = \\dfrac{m\\pi}{2}$."
+    },
+    {
+      "id": "ex-5-90",
+      "num": "5.90",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $f(x) = |\\sin x|$. Then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$f$ is everywhere differentiable"
+        },
+        {
+          "key": "b",
+          "text": "$f$ is everywhere continuous but not differentiable at $x = n\\pi, n \\in \\mathbb{Z}$"
+        },
+        {
+          "key": "c",
+          "text": "$f$ is everywhere continuous but not differentiable at $x = (2n+1)\\frac{\\pi}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B)\n\n$|\\sin x|$ is continuous everywhere, with sharp corners where $\\sin x = 0$, i.e., $x = n\\pi, n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-5-91",
+      "num": "5.91",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $y = \\log\\left(\\dfrac{1 - x^2}{1 + x^2}\\right)$, then $\\dfrac{dy}{dx}$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{4x^3}{1 - x^4}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{-4x}{1 - x^4}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{4 - x^4}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{-4x^3}{1 - x^4}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{-4x}{1 - x^4}$",
+      "solution": "**Correct Answer:** (B)\n\n$y = \\log(1-x^2) - \\log(1+x^2) \\implies y' = \\dfrac{-2x}{1-x^2} - \\dfrac{2x}{1+x^2} = \\dfrac{-4x}{1 - x^4}$."
+    },
+    {
+      "id": "ex-5-92",
+      "num": "5.92",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $y = \\sqrt{\\sin x + y}$, then $\\dfrac{dy}{dx}$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\cos x}{2y - 1}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\cos x}{1 - 2y}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\sin x}{1 - 2y}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{\\sin x}{2y - 1}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $\\dfrac{\\cos x}{2y - 1}$",
+      "solution": "**Correct Answer:** (A)\n\n$y^2 = \\sin x + y \\implies (2y - 1)y' = \\cos x \\implies y' = \\dfrac{\\cos x}{2y - 1}$."
+    },
+    {
+      "id": "ex-5-93",
+      "num": "5.93",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The derivative of $\\cos^{-1}(2x^2 - 1)$ w.r.t. $\\cos^{-1} x$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{-1}{2\\sqrt{1-x^2}}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2}{x}$"
+        },
+        {
+          "key": "d",
+          "text": "$1 - x^2$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $2$",
+      "solution": "**Correct Answer:** (A) $2$\n\nPutting $x = \\cos\\theta$, $\\cos^{-1}(2x^2 - 1) = 2\\theta = 2\\cos^{-1} x$, so its derivative w.r.t. $\\cos^{-1} x$ is $2$."
+    },
+    {
+      "id": "ex-5-94",
+      "num": "5.94",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $x = t^2, y = t^3$, then $\\dfrac{d^2 y}{dx^2}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{3}{4t}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{3}{2t}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3t}{2}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\dfrac{3}{4t}$",
+      "solution": "**Correct Answer:** (B)\n\n$\\dfrac{dy}{dx} = \\dfrac{3t^2}{2t} = \\dfrac{3}{2}t \\implies \\dfrac{d^2 y}{dx^2} = \\dfrac{3}{2}\\cdot\\dfrac{1}{2t} = \\dfrac{3}{4t}$."
+    },
+    {
+      "id": "ex-5-95",
+      "num": "5.95",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $c$ in Rolle's theorem for $f(x) = x^3 - 3x$ in $[0, \\sqrt{3}]$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$-1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{3}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A) $1$",
+      "solution": "**Correct Answer:** (A) $1$\n\n$f'(c) = 3c^2 - 3 = 0 \\implies c = 1 \\in (0, \\sqrt{3})$."
+    },
+    {
+      "id": "ex-5-96",
+      "num": "5.96",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "For $f(x) = x + \\dfrac{1}{x}$, $x \\in [1, 3]$, the value of $c$ for Mean Value Theorem is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sqrt{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$2$"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B) $\\sqrt{3}$",
+      "solution": "**Correct Answer:** (B) $\\sqrt{3}$\n\n$f'(c) = 1 - \\dfrac{1}{c^2} = \\dfrac{10/3 - 2}{3 - 1} = \\dfrac{2}{3} \\implies \\dfrac{1}{c^2} = \\dfrac{1}{3} \\implies c = \\sqrt{3} \\in (1, 3)$."
+    },
+    {
+      "id": "ex-5-97",
+      "num": "5.97",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An example of a function which is continuous everywhere but fails to be differentiable at exactly two points is _________.",
+      "options": [],
+      "answer": "$f(x) = |x| + |x - 1|$",
+      "answerText": "$f(x) = |x| + |x - 1|$",
+      "solution": "$f(x) = |x| + |x - 1|$ is continuous everywhere on $\\mathbb{R}$ and fails to be differentiable only at $x = 0$ and $x = 1$."
+    },
+    {
+      "id": "ex-5-98",
+      "num": "5.98",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Derivative of $x^2$ w.r.t. $x^3$ is _________.",
+      "options": [],
+      "answer": "$\\dfrac{2}{3x}$",
+      "answerText": "$\\dfrac{2}{3x}$",
+      "solution": "$\\dfrac{d(x^2)/dx}{d(x^3)/dx} = \\dfrac{2x}{3x^2} = \\dfrac{2}{3x}$."
+    },
+    {
+      "id": "ex-5-99",
+      "num": "5.99",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $f(x) = |\\cos x|$, then $f'\\left(\\dfrac{3\\pi}{4}\\right) = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$\\dfrac{1}{\\sqrt{2}}$",
+      "answerText": "$\\dfrac{1}{\\sqrt{2}}$",
+      "solution": "Near $x = \\dfrac{3\\pi}{4}$, $\\cos x < 0$, so $f(x) = -\\cos x \\implies f'(x) = \\sin x \\implies f'\\left(\\dfrac{3\\pi}{4}\\right) = \\dfrac{1}{\\sqrt{2}}$."
+    },
+    {
+      "id": "ex-5-100",
+      "num": "5.100",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $f(x) = |\\cos x - \\sin x|$, then $f'\\left(\\dfrac{\\pi}{3}\\right) = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "$\\dfrac{\\sqrt{3} + 1}{2}$",
+      "answerText": "$\\dfrac{\\sqrt{3} + 1}{2}$",
+      "solution": "Near $x = \\dfrac{\\pi}{3}$, $\\sin x > \\cos x$, so $f(x) = \\sin x - \\cos x \\implies f'(x) = \\cos x + \\sin x \\implies f'\\left(\\dfrac{\\pi}{3}\\right) = \\dfrac{1 + \\sqrt{3}}{2}$."
+    },
+    {
+      "id": "ex-5-101",
+      "num": "5.101",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "For the curve $\\sqrt{x} + \\sqrt{y} = 1$, $\\dfrac{dy}{dx}$ at $\\left(\\dfrac{1}{4}, \\dfrac{1}{4}\\right)$ is __________.",
+      "options": [],
+      "answer": "$-1$",
+      "answerText": "$-1$",
+      "solution": "$\\dfrac{1}{2\\sqrt{x}} + \\dfrac{1}{2\\sqrt{y}}\\dfrac{dy}{dx} = 0 \\implies \\dfrac{dy}{dx} = -\\sqrt{\\dfrac{y}{x}} = -1$ at $\\left(\\dfrac{1}{4}, \\dfrac{1}{4}\\right)$."
+    },
+    {
+      "id": "ex-5-102",
+      "num": "5.102",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Rolle's theorem is applicable for $f(x) = |x - 1|$ in $[0, 2]$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** $f(x) = |x - 1|$ is not differentiable at $x = 1 \\in (0, 2)$."
+    },
+    {
+      "id": "ex-5-103",
+      "num": "5.103",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $f$ is continuous on its domain $D$, then $|f|$ is also continuous on $D$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** $|f|$ is the composition of the continuous modulus function with $f$."
+    },
+    {
+      "id": "ex-5-104",
+      "num": "5.104",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: The composition of two continuous functions is a continuous function.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** Composition preserves continuity on the domain where it is defined."
+    },
+    {
+      "id": "ex-5-105",
+      "num": "5.105",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: Trigonometric and inverse-trigonometric functions are differentiable in their respective domains.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** (NCERT Exemplar official answer: True; note at boundary endpoints $\\pm 1$ of $\\sin^{-1} x, \\cos^{-1} x$ one-sided derivatives are infinite, while they are differentiable throughout the interior of their domains.)"
+    },
+    {
+      "id": "ex-5-106",
+      "num": "5.106",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $f \\cdot g$ is continuous at $x = a$, then $f$ and $g$ are separately continuous at $x = a$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** For example, $f(x) = 1$ ($x \\ge 0$), $-1$ ($x < 0$) and $g(x) = f(x)$ are both discontinuous at $x = 0$, yet $(f\\cdot g)(x) = 1$ is continuous everywhere."
+    }
+  ]
+}

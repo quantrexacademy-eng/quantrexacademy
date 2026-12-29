@@ -1,0 +1,508 @@
+{
+  "bookId": "physics-12-p1",
+  "chapterId": "ch5-magnetism-and-matter",
+  "chapterTitle": "Magnetism and Matter",
+  "section": "exemplar",
+  "count": 25,
+  "questions": [
+    {
+      "id": "ex-5-1",
+      "num": "5.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A toroid of n turns, mean radius R and cross-sectional radius a carries current I. It is placed on a horizontal table taken as x-y plane. Its magnetic moment m",
+      "options": [
+        {
+          "key": "a",
+          "text": "is non-zero and points in the $z$-direction by symmetry"
+        },
+        {
+          "key": "b",
+          "text": "points along the axis of the toroid ($\\vec{m} = m\\hat{\\phi}$)"
+        },
+        {
+          "key": "c",
+          "text": "is zero, otherwise there would be a field falling as $1/r^3$ at large distances outside the toroid"
+        },
+        {
+          "key": "d",
+          "text": "is pointing radially outwards"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "The magnetic field of an ideal toroid is completely confined inside its core ($\\vec{B} = \\vec{0}$ outside). If its net magnetic dipole moment $\\vec{m}$ were non-zero, it would produce a dipole field falling off as $1/r^3$ outside, which contradicts $\\vec{B}_{\\text{out}} = \\vec{0}$. By symmetry, the vector sum of individual loop moments around the ring is zero.\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-5-2",
+      "num": "5.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The magnetic field of Earth can be modelled by that of a point dipole placed at the centre of the Earth. The dipole axis makes an angle of 11.3° with the axis of Earth. At Mumbai, declination is nearly zero. Then,",
+      "options": [
+        {
+          "key": "a",
+          "text": "the declination varies between 11.3° W to 11.3° E"
+        },
+        {
+          "key": "b",
+          "text": "the least declination is 0°."
+        },
+        {
+          "key": "c",
+          "text": "the plane defined by dipole axis and Earth axis passes through Greenwich"
+        },
+        {
+          "key": "d",
+          "text": "declination averaged over Earth must be always negative"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Since the dipole axis is tilted by $11.3^\\circ$ to Earth's rotation axis, the magnetic declination across Earth varies between $11.3^\\circ\\text{ W}$ and $11.3^\\circ\\text{ E}$ (reaching $0^\\circ$ along the meridian plane containing both axes, which passes near Mumbai).\n\n**Correct Answer:** (a)"
+    },
+    {
+      "id": "ex-5-3",
+      "num": "5.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a permanent magnet at room temperature",
+      "options": [
+        {
+          "key": "a",
+          "text": "magnetic moment of each molecule is zero"
+        },
+        {
+          "key": "b",
+          "text": "the individual molecules have non-zero magnetic moment which are all perfectly aligned"
+        },
+        {
+          "key": "c",
+          "text": "domains are partially aligned"
+        },
+        {
+          "key": "d",
+          "text": "domains are all perfectly aligned"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "In a ferromagnetic permanent magnet at room temperature, thermal agitation prevents complete 100% alignment, so the magnetic **domains are partially aligned** (giving a large net permanent magnetisation).\n\n**Correct Answer:** (c)"
+    },
+    {
+      "id": "ex-5-4",
+      "num": "5.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider the two idealized systems: (i) a parallel plate capacitor with large plates and small separation and (ii) a long solenoid of length L >> R, radius of cross-section. In (i) E is ideally treated as a constant between plates and zero outside. In (ii) magnetic field is constant inside the solenoid and zero outside. These idealised assumptions, however, contradict fundamental laws as below:",
+      "options": [
+        {
+          "key": "a",
+          "text": "case (i) contradicts Gauss's law for electrostatic fields"
+        },
+        {
+          "key": "b",
+          "text": "case (ii) contradicts Gauss's law for magnetic fields"
+        },
+        {
+          "key": "c",
+          "text": "case (i) agrees with $\\oint \\vec{E}\\cdot d\\vec{l} = 0$"
+        },
+        {
+          "key": "d",
+          "text": "case (ii) contradicts $\\oint \\vec{H}\\cdot d\\vec{l} = I_{\\text{en}}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "If $\\vec{B}$ were constant inside a finite solenoid and abruptly zero outside, magnetic field lines would terminate at the ends of the solenoid. A closed Gaussian surface enclosing one end would have a non-zero net magnetic flux, contradicting **Gauss's law for magnetism** ($\\oint \\vec{B}\\cdot d\\vec{S} = 0$).\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-5-5",
+      "num": "5.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A paramagnetic sample shows a net magnetisation of 8 Am–1 when placed in an external magnetic field of 0.6T at a temperature of 4K. When the same sample is placed in an external magnetic field of 0.2 T at a temperature of 16 K, the magnetisation will be",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{32}{3}\\text{ A m}^{-1}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2}{3}\\text{ A m}^{-1}$"
+        },
+        {
+          "key": "c",
+          "text": "$6\\text{ A m}^{-1}$"
+        },
+        {
+          "key": "d",
+          "text": "$2.4\\text{ A m}^{-1}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "By Curie's law for a paramagnetic material, $M \\propto \\dfrac{B}{T}$. Therefore,\n$$M_2 = M_1 \\left(\\dfrac{B_2}{B_1}\\right)\\left(\\dfrac{T_1}{T_2}\\right) = 8 \\times \\dfrac{0.2}{0.6} \\times \\dfrac{4}{16} = 8 \\times \\dfrac{1}{3} \\times \\dfrac{1}{4} = \\dfrac{2}{3}\\text{ A m}^{-1}.$$\n\n**Correct Answer:** (b)"
+    },
+    {
+      "id": "ex-5-6",
+      "num": "5.6",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "S is the surface of a lump of magnetic material.",
+      "options": [
+        {
+          "key": "a",
+          "text": "Lines of B are necessarily continuous across S"
+        },
+        {
+          "key": "b",
+          "text": "Some lines of B must be discontinuous across S"
+        },
+        {
+          "key": "c",
+          "text": "Lines of H are necessarily continuous across S"
+        },
+        {
+          "key": "d",
+          "text": "Lines of H cannot all be continuous across S."
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Because $\\nabla\\cdot\\vec{B} = 0$ (no magnetic monopoles), lines of $\\vec{B}$ are always closed and **necessarily continuous** across $S$ — **(a)** is true. However, $\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ has a discontinuity in its normal component wherever the magnetisation $\\vec{M}$ jumps at the surface $S$, so lines of $\\vec{H}$ **cannot all be continuous** across $S$ — **(d)** is true.\n\n**Correct Answer:** (a), (d)"
+    },
+    {
+      "id": "ex-5-7",
+      "num": "5.7",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The primary origin(s) of magnetism lies in",
+      "options": [
+        {
+          "key": "a",
+          "text": "atomic currents"
+        },
+        {
+          "key": "b",
+          "text": "Pauli exclusion principle"
+        },
+        {
+          "key": "c",
+          "text": "polar nature of molecules"
+        },
+        {
+          "key": "d",
+          "text": "intrinsic spin of electron"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Magnetism in matter originates primarily from **(a) atomic orbital currents** of electrons and **(d) intrinsic spin magnetic moments of electrons**.\n\n**Correct Answer:** (a), (d)"
+    },
+    {
+      "id": "ex-5-8",
+      "num": "5.8",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "A long solenoid has 1000 turns per metre and carries a current of 1 A. It has a soft iron core of µr = 1000 . The core is heated beyond the Curie temperature, Tc.",
+      "options": [
+        {
+          "key": "a",
+          "text": "The H field in the solenoid is (nearly) unchanged but the B field decreases drastically"
+        },
+        {
+          "key": "b",
+          "text": "The H and B fields in the solenoid are nearly unchanged"
+        },
+        {
+          "key": "c",
+          "text": "The magnetisation in the core reverses direction"
+        },
+        {
+          "key": "d",
+          "text": "The magnetisation in the core diminishes by a factor of about 108"
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "answerText": "(a), (d)",
+      "solution": "Inside the solenoid, $H = n I = 1000 \\times 1 = 1000\\text{ A/m}$ depends only on the free current, so $H$ is unchanged when heated above $T_c$. Above $T_c$, soft iron becomes paramagnetic ($\\chi$ drops from $\\sim 10^3$ to $\\sim 10^{-5}$), so $B = \\mu_0(1+\\chi)H$ decreases drastically and magnetisation $M = \\chi H$ drops by a factor of $\\sim 10^8$.\n\n**Correct Answer:** (a), (d)"
+    },
+    {
+      "id": "ex-5-9",
+      "num": "5.9",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Essential difference between electrostatic shielding by a conducting shell and magnetostatic shielding is due to",
+      "options": [
+        {
+          "key": "a",
+          "text": "electrostatic field lines can end on charges and conductors have free charges"
+        },
+        {
+          "key": "b",
+          "text": "lines of B can also end but conductors cannot end them"
+        },
+        {
+          "key": "c",
+          "text": "lines of B cannot end on any material and perfect shielding is not possible"
+        },
+        {
+          "key": "d",
+          "text": "shells of high permeability materials can be used to divert lines of B from the interior region"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "answerText": "(a), (c), (d)",
+      "solution": "Electrostatic field lines can terminate on induced free charges on a conducting shell, giving complete electrostatic shielding — **(a)**. Magnetic monopoles do not exist, so lines of $\\vec{B}$ cannot end on any material, making perfect shielding impossible — **(c)**; instead, shells of high-permeability soft iron divert $\\vec{B}$ lines around the interior — **(d)**.\n\n**Correct Answer:** (a), (c), (d)"
+    },
+    {
+      "id": "ex-5-10",
+      "num": "5.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Let the magnetic field on earth be modelled by that of a point magnetic dipole at the centre of earth. The angle of dip at a point on the geographical equator",
+      "options": [
+        {
+          "key": "a",
+          "text": "is always zero"
+        },
+        {
+          "key": "b",
+          "text": "can be zero at specific points"
+        },
+        {
+          "key": "c",
+          "text": "can be positive or negative"
+        },
+        {
+          "key": "d",
+          "text": "is bounded"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "answerText": "(b), (c), (d) e e h µp ≈ µ ≈ , =",
+      "solution": "Because Earth's magnetic dipole axis is tilted by $11.3^\\circ$ to the geographical axis, the geographical equator crosses the magnetic equator at two points (where dip $= 0$, so **(b)** is true), lies north of it on one hemisphere (positive dip) and south on the other (negative dip, so **(c)** is true), and the dip angle stays bounded within $\\pm\\tan^{-1}(2\\tan 11.3^\\circ)$ (**d** is true).\n\n**Correct Answer:** (b), (c), (d)"
+    },
+    {
+      "id": "ex-5-11",
+      "num": "5.11",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A proton has spin and magnetic moment just like an electron. Why then its effect is neglected in magnetism of materials?",
+      "options": [],
+      "answer": "Because $\\mu_p / \\mu_e \\approx m_e / m_p \\approx 1/1836 \\ll 1$.",
+      "answerText": "$\\mu_p \\ll \\mu_e$ since $m_p \\approx 1836 m_e$.",
+      "solution": "The spin magnetic moment of a particle is inversely proportional to its mass ($\\mu \\propto \\dfrac{e h}{4\\pi m}$). Since a proton is about $1836$ times heavier than an electron ($m_p \\approx 1836\\,m_e$), its magnetic moment $\\mu_p$ is nearly $10^{-3}$ times the electron's magnetic moment $\\mu_e$ and is therefore negligible in the magnetism of materials."
+    },
+    {
+      "id": "ex-5-12",
+      "num": "5.12",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A permanent magnet in the shape of a thin cylinder of length 10 cm has M = 106 A/m. Calculate the magnetisation current IM.",
+      "options": [],
+      "answer": "$I_M = 10^5\\text{ A}$",
+      "answerText": "$10^5\\text{ A}$",
+      "solution": "Given: $l = 10\\text{ cm} = 0.10\\text{ m}$, $M = 10^6\\text{ A/m}$.\n\nFor a uniformly magnetised cylinder, the bound surface magnetisation current per unit length is $K_M = M$, so the total magnetisation current is\n$$I_M = M l = 10^6 \\times 0.10 = 10^5\\text{ A}.$$\n\n**Answer:** $10^5\\text{ A}$."
+    },
+    {
+      "id": "ex-5-13",
+      "num": "5.13",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Explain quantitatively the order of magnitude difference between the diamagnetic susceptibility of N2 (~$5 \\times 10^{-9}$) (at STP) and Cu (~$10^{-5}$).",
+      "options": [],
+      "answer": "Volume susceptibility $\\chi \\propto \\rho$ (density); $\\rho_{\\text{N}_2}/\\rho_{\\text{Cu}} \\approx 1.6 \\times 10^{-4}$ accounts for $\\chi_{\\text{N}_2}/\\chi_{\\text{Cu}} \\approx 5 \\times 10^{-4}$.",
+      "answerText": "$\\chi \\propto$ density $\\rho$; $\\rho_{\\text{N}_2}/\\rho_{\\text{Cu}} \\approx 1.6 \\times 10^{-4}$ matches $\\chi_{\\text{N}_2}/\\chi_{\\text{Cu}} \\approx 5 \\times 10^{-4}$.",
+      "solution": "Diamagnetic volume susceptibility $\\chi$ is proportional to the number of atoms per unit volume, hence roughly proportional to mass density $\\rho$.\n\nAt STP, $\\rho_{\\text{N}_2} = \\dfrac{28\\text{ g}}{22400\\text{ cm}^3} \\approx 1.25 \\times 10^{-3}\\text{ g/cm}^3$, while $\\rho_{\\text{Cu}} \\approx 8.9\\text{ g/cm}^3$:\n$$\\dfrac{\\rho_{\\text{N}_2}}{\\rho_{\\text{Cu}}} \\approx 1.4 \\times 10^{-4}, \\qquad \\dfrac{\\chi_{\\text{N}_2}}{\\chi_{\\text{Cu}}} = \\dfrac{5 \\times 10^{-9}}{10^{-5}} = 5 \\times 10^{-4}.$$\nThe four-order-of-magnitude difference is therefore primarily due to the huge density ratio between a gas and a solid metal."
+    },
+    {
+      "id": "ex-5-14",
+      "num": "5.14",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "From molecular view point, discuss the temperature dependence of susceptibility for diamagnetism, paramagnetism and ferromagnetism.",
+      "options": [],
+      "answer": "Diamagnetism: independent of T; Paramagnetism: $\\chi = C/T$; Ferromagnetism: drops with T and becomes paramagnetic above Curie temperature $T_c$ ($\\chi = C/(T - T_c)$).",
+      "answerText": "Diamagnetism: independent of T; Paramagnetism: $\\propto 1/T$; Ferromagnetism: decreases with T, becomes paramagnetic above $T_c$.",
+      "solution": "- **Diamagnetism:** Arises from induced orbital currents opposing the applied field within individual atoms/molecules; unaffected by thermal agitation, so $\\chi$ is independent of temperature $T$.\n- **Paramagnetism:** Permanent molecular dipoles tend to align with $\\vec{B}$ while thermal motion randomises them, giving **Curie's law**: $\\chi = \\dfrac{C}{T}$.\n- **Ferromagnetism:** Strong exchange coupling aligns domains; heating disrupts domain alignment, and above the Curie temperature $T_c$ the material turns paramagnetic obeying the Curie-Weiss law $\\chi = \\dfrac{C}{T - T_c}$."
+    },
+    {
+      "id": "ex-5-15",
+      "num": "5.15",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A ball of superconducting material is dipped in liquid nitrogen and placed near a bar magnet. (i) In which direction will it move? (ii) What will be the direction of it’s magnetic moment?",
+      "options": [],
+      "answer": "(i) Away from the magnet (repelled); (ii) Opposite to the applied magnetic field of the bar magnet.",
+      "answerText": "(i) Away from the magnet; (ii) Opposite to the magnet's field.",
+      "solution": "A superconductor exhibits **perfect diamagnetism** (Meissner effect, $\\chi = -1$):\n- **(i)** It is strongly repelled by a magnet and moves **away from the bar magnet**.\n- **(ii)** Its induced magnetic dipole moment points **opposite to the direction of the bar magnet's field** at its location."
+    },
+    {
+      "id": "ex-5-16",
+      "num": "5.16",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Verify Gauss's law for the magnetic field of a point dipole of dipole moment $\\vec{m} = m\\hat{k}$ at the origin for a spherical surface of radius $R$.",
+      "options": [],
+      "answer": "$\\oint_S \\vec{B}\\cdot d\\vec{S} = 0$",
+      "answerText": "$\\oint_S \\vec{B}\\cdot d\\vec{S} = 0$",
+      "solution": "The magnetic field of a point dipole $\\vec{m} = m\\hat{k}$ at position $\\vec{r}$ is\n$$\\vec{B} = \\dfrac{\\mu_0}{4\\pi r^3}\\big[3(\\vec{m}\\cdot\\hat{r})\\hat{r} - \\vec{m}\\big].$$\nOn a sphere of radius $R$, $d\\vec{S} = R^2 \\sin\\theta\\,d\\theta\\,d\\phi\\,\\hat{r}$ and $\\vec{m}\\cdot\\hat{r} = m\\cos\\theta$. Therefore,\n$$\\vec{B}\\cdot\\hat{r} = \\dfrac{\\mu_0}{4\\pi R^3}(3m\\cos\\theta - m\\cos\\theta) = \\dfrac{\\mu_0 m \\cos\\theta}{2\\pi R^3}.$$\n\nIntegrating over the sphere ($0 \\le \\theta \\le \\pi$, $0 \\le \\phi \\le 2\\pi$):\n$$\\oint_S \\vec{B}\\cdot d\\vec{S} = \\dfrac{\\mu_0 m}{2\\pi R}\\int_0^{2\\pi} d\\phi \\int_0^{\\pi} \\cos\\theta\\sin\\theta\\,d\\theta = \\dfrac{\\mu_0 m}{R}\\left[\\dfrac{\\sin^2\\theta}{2}\\right]_0^{\\pi} = 0.$$\nHence Gauss's law for magnetism is verified."
+    },
+    {
+      "id": "ex-5-17",
+      "num": "5.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Three identical bar magnets are rivetted together at the centre in the same plane at $60^\\circ$ intervals as shown in Fig. 5.1. This system is placed at rest in a slowly varying magnetic field and shows no motion. Given the poles of one magnet, determine the poles of the remaining two.",
+      "options": [],
+      "answer": "The three N-poles must point at $120^\\circ$ intervals from each other (net magnetic moment $\\vec{m}_{\\text{net}} = \\vec{0}$).",
+      "answerText": "The three N-poles must be $120^\\circ$ apart so that net magnetic moment is zero.",
+      "solution": "For the system to experience zero torque and zero force in any magnetic field, its **net magnetic dipole moment must be zero**: $\\vec{m}_1 + \\vec{m}_2 + \\vec{m}_3 = \\vec{0}$.\n\nSince all three bar magnets are identical ($|\\vec{m}_1| = |\\vec{m}_2| = |\\vec{m}_3| = m$), their dipole moment vectors must be separated by $120^\\circ$ from one another (equivalently, going around the 6 ends at $60^\\circ$ intervals, the poles alternate **N, S, N, S, N, S**, as shown in Fig. 5.1).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE4IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaWcuIDUuMSBUaHJlZSBpZGVudGljYWwgYmFyIG1hZ25ldHMgcml2ZXR0ZWQgYXQgMTIwIGRlZ3JlZSBpbnRlcnZhbHMgd2l0aCB6ZXJvIG5ldCBtYWduZXRpYyBtb21lbnQiPjxkZWZzPjxtYXJrZXIgaWQ9ImFyci1zbGF0ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZTI5M2IiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItcmVkIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ibHVlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFkNGVkOCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci10ZWFsIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzBmNzY2ZSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1hbWJlciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNiNDUzMDkiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItaW5kaWdvIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzQzMzhjYSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1ncmVlbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM3OCIgaGVpZ2h0PSIyMTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjEyNi4wIiB5MT0iMTA4LjAiIHgyPSIyNTQuMCIgeTI9IjEwOC4wIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjI1Ii8+PGxpbmUgeDE9IjE5MCIgeTE9IjEwOCIgeDI9IjI1NC4wIiB5Mj0iMTA4LjAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIzIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1yZWQpIi8+PGxpbmUgeDE9IjE5MCIgeTE9IjEwOCIgeDI9IjEyNi4wIiB5Mj0iMTA4LjAiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48dGV4dCB4PSIyNjguMCIgeT0iMTEyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPk48L3RleHQ+PHRleHQgeD0iMTEyLjAiIHk9IjExMi4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5TPC90ZXh0PjxsaW5lIHgxPSIyMjIuMCIgeTE9IjE2My40IiB4Mj0iMTU4LjAiIHkyPSI1Mi42IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjI1Ii8+PGxpbmUgeDE9IjE5MCIgeTE9IjEwOCIgeDI9IjE1OC4wIiB5Mj0iNTIuNiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjMiIG1hcmtlci1lbmQ9InVybCgjYXJyLXJlZCkiLz48bGluZSB4MT0iMTkwIiB5MT0iMTA4IiB4Mj0iMjIyLjAiIHkyPSIxNjMuNCIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjx0ZXh0IHg9IjE1MS4wIiB5PSI0NC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5OPC90ZXh0Pjx0ZXh0IHg9IjIyOS4wIiB5PSIxNzkuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFkNGVkOCI+UzwvdGV4dD48bGluZSB4MT0iMjIyLjAiIHkxPSI1Mi42IiB4Mj0iMTU4LjAiIHkyPSIxNjMuNCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC4yNSIvPjxsaW5lIHgxPSIxOTAiIHkxPSIxMDgiIHgyPSIxNTguMCIgeTI9IjE2My40IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMyIgbWFya2VyLWVuZD0idXJsKCNhcnItcmVkKSIvPjxsaW5lIHgxPSIxOTAiIHkxPSIxMDgiIHgyPSIyMjIuMCIgeTI9IjUyLjYiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48dGV4dCB4PSIxNTEuMCIgeT0iMTc5LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPk48L3RleHQ+PHRleHQgeD0iMjI5LjAiIHk9IjQ0LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZDRlZDgiPlM8L3RleHQ+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTA4IiByPSI2IiBmaWxsPSIjMWUyOTNiIi8+PHRleHQgeD0iMTkwIiB5PSIyMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkZpZy4gNS4xOiBUaHJlZSBpZGVudGljYWwgbWFnbmV0cyBhdCAxMjDCsCBpbnRlcnZhbHMg4oeSIG5ldCBtID0gMDwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-5-18",
+      "num": "5.18",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose we want to verify the analogy between electrostatics and magnetostatics by an explicit experiment. Consider the motion of (i) an electric dipole $\\vec{p}$ in an electrostatic field $\\vec{E}$ and (ii) a magnetic dipole $\\vec{m}$ in a magnetic field $\\vec{B}$. Write down a set of conditions on $\\vec{E}, \\vec{B}, \\vec{p}, \\vec{m}$ so that the two motions are identical (assuming identical initial conditions).",
+      "options": [],
+      "answer": "$\\vec{E}(\\vec{r}) = c\\vec{B}(\\vec{r})$, $\\vec{p} = \\vec{m}/c$, and equal mass and moment of inertia for both dipoles.",
+      "answerText": "$\\vec{E}(\\vec{r}) = c\\vec{B}(\\vec{r})$, $\\vec{p} = \\vec{m}/c$, equal mass and moment of inertia.",
+      "solution": "The torque and force on the two dipoles are:\n- Electric dipole: $\\vec{\\tau}_e = \\vec{p} \\times \\vec{E}$, $\\vec{F}_e = \\nabla(\\vec{p}\\cdot\\vec{E})$.\n- Magnetic dipole: $\\vec{\\tau}_m = \\vec{m} \\times \\vec{B}$, $\\vec{F}_m = \\nabla(\\vec{m}\\cdot\\vec{B})$.\n\nFor identical translational and rotational motion from the same initial conditions, we require:\n1. Equal masses ($M_e = M_m$) and equal moments of inertia ($I_e = I_m$).\n2. $\\vec{E}(\\vec{r}) = c\\,\\vec{B}(\\vec{r})$ everywhere and $\\vec{p} = \\dfrac{\\vec{m}}{c}$ (where $c$ is a constant with dimensions of speed), ensuring $\\vec{p} \\times \\vec{E} = \\vec{m} \\times \\vec{B}$ and $\\vec{p}\\cdot\\vec{E} = \\vec{m}\\cdot\\vec{B}$."
+    },
+    {
+      "id": "ex-5-19",
+      "num": "5.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A bar magnet of magnetic moment m and moment of inertia I (about centre, perpendicular to length) is cut into two equal pieces, perpendicular to length. Let T be the period of oscillations of the original magnet about an axis through the mid point, perpendicular to length, in a magnetic field B. What would be the similar period T′ for each piece?",
+      "options": [],
+      "answer": "$T' = \\dfrac{T}{2}$",
+      "answerText": "$T' = T/2$",
+      "solution": "Time period of oscillation is $T = 2\\pi\\sqrt{\\dfrac{I}{m B}}$, where $I = \\dfrac{M L^2}{12}$.\n\nWhen cut perpendicular to its length into two equal halves, each piece has mass $M' = M/2$, length $L' = L/2$, and magnetic moment $m' = m/2$. Its moment of inertia becomes\n$$I' = \\dfrac{(M/2)(L/2)^2}{12} = \\dfrac{I}{8}.$$\nHence the new time period is\n$$T' = 2\\pi\\sqrt{\\dfrac{I/8}{(m/2) B}} = \\dfrac{1}{2}\\left(2\\pi\\sqrt{\\dfrac{I}{m B}}\\right) = \\dfrac{T}{2}.$$\n\n**Answer:** $T' = \\dfrac{T}{2}$."
+    },
+    {
+      "id": "ex-5-20",
+      "num": "5.20",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Use (i) the Ampere’s law for H and (ii) continuity of lines of B, to conclude that inside a bar magnet, (a) lines of H run from the N pole to S pole, while (b) lines of B must run from the S pole to N pole.",
+      "options": [],
+      "answer": "Outside, $\\vec{B}$ and $\\vec{H}$ both run N→S. Continuity of $\\vec{B}$ forces $\\vec{B}$ inside to run S→N; Ampere's law $\\oint \\vec{H}\\cdot d\\vec{l} = 0$ (no free current) forces $\\vec{H}$ inside to run N→S.",
+      "answerText": "Continuity of B forces B to run S→N inside; $\\oint \\vec{H}\\cdot d\\vec{l} = 0$ forces H to run N→S inside.",
+      "solution": "Outside the bar magnet, $\\vec{B} = \\mu_0 \\vec{H}$, and both point from the North pole ($N$) to the South pole ($S$).\n\n- (b) Lines of $\\vec{B}$ inside: Because $\\nabla\\cdot\\vec{B} = 0$, magnetic field lines must form continuous closed loops. Since they go from $N$ to $S$ outside, they must return from $S$ to $N$ inside the bar magnet.\n- (a) Lines of $\\vec{H}$ inside: Consider a closed Amperian loop $C$ following a $\\vec{B}$ line from $N$ to $S$ outside and back from $S$ to $N$ inside. Since there is no free conduction current, Ampere's law gives\n$$\\oint_C \\vec{H}\\cdot d\\vec{l} = \\int_{N\\to S\\text{ (out)}} \\vec{H}\\cdot d\\vec{l} + \\int_{S\\to N\\text{ (in)}} \\vec{H}\\cdot d\\vec{l} = 0.$$\nSince the outside integral is strictly positive, the inside integral along $S \\to N$ must be negative—meaning $\\vec{H}$ inside runs from $N$ to $S$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjA0IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIwNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21wYXJpc29uIG9mIEIgYW5kIEggZmllbGQgbGluZXMgaW5zaWRlIGFuZCBvdXRzaWRlIGEgYmFyIG1hZ25ldCI+PGRlZnM+PG1hcmtlciBpZD0iYXJyLXNsYXRlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzFlMjkzYiIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1yZWQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjZGMyNjI2Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXRlYWwiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMGY3NjZlIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWFtYmVyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2I0NTMwOSIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImFyci1pbmRpZ28iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWdyZWVuIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMzc4IiBoZWlnaHQ9IjIwMiIgcng9IjEwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmIj48cmVjdCB4PSIxMTUiIHk9Ijc4IiB3aWR0aD0iNzUiIGhlaWdodD0iNDQiIGZpbGw9IiNkYmVhZmUiIHN0cm9rZT0iIzFkNGVkOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMTkwIiB5PSI3OCIgd2lkdGg9Ijc1IiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmVlMmUyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE0NSIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWQ0ZWQ4Ij5TPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZGMyNjI2Ij5OPC90ZXh0PjxwYXRoIGQ9Ik0yNjUsOTIgQzMxNSwzNSA2NSwzNSAxMTUsOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjxsaW5lIHgxPSIxMjUiIHkxPSI5MiIgeDI9IjI1NSIgeTI9IjkyIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI2Fyci10ZWFsKSIvPjx0ZXh0IHg9IjE5MCIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjc2NmUiPkIgJmFtcDsgSCBvdXRzaWRlIChOIOKGkiBTKTwvdGV4dD48dGV4dCB4PSIxOTAiIHk9Ijg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj5CIGluc2lkZSAoUyDihpIgTik8L3RleHQ+PGxpbmUgeDE9IjI1NSIgeTE9IjExMiIgeDI9IjEyNSIgeTI9IjExMiIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNhcnItYW1iZXIpIi8+PHRleHQgeD0iMTkwIiB5PSIxMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2I0NTMwOSI+SCBpbnNpZGUgKE4g4oaSIFMpIHNvIOKIriBIwrdkbCA9IDA8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiPkxpbmVzIG9mIEIgYXJlIGNsb3NlZCAoU+KGkk4gaW5zaWRlKTsgbGluZXMgb2YgSCBvcHBvc2UgaW5zaWRlIChO4oaSUyk8L3RleHQ+PC9nPjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-5-21",
+      "num": "5.21",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Verify the Ampere’s law for magnetic field of a point dipole of dipole moment m = m $\\hat{k}$ . Take C as the closed curve running clockwise along (i) the z-axis from z = a > 0 to z = R; (ii) along the quarter circle of radius R and centre at the origin, in the first quadrant of x-z plane; (iii) along the x-axis from x = R to x = a, and (iv) along the quarter circle of radius a and centre at the origin in the first quadrant of x-z plane.",
+      "options": [],
+      "answer": "$\\oint_C \\vec{B}\\cdot d\\vec{l} = 0$, verifying Ampere's law since $C$ encloses no current.",
+      "answerText": "$\\oint_C \\vec{B}\\cdot d\\vec{l} = 0$ (verifies Ampere's law with $I_{\\text{enc}} = 0$).",
+      "solution": "In spherical coordinates for $\\vec{m} = m\\hat{k}$, $\\vec{B} = \\dfrac{\\mu_0 m}{4\\pi r^3}(2\\cos\\theta\\,\\hat{r} + \\sin\\theta\\,\\hat{\\theta})$. Evaluating $\\int \\vec{B}\\cdot d\\vec{l}$ along each segment of $C$:\n\n(i) Along $z$-axis ($\\theta = 0$, $r = a \\to R$):\n$$I_1 = \\int_a^R \\dfrac{\\mu_0 (2m)}{4\\pi z^3}\\,dz = \\dfrac{\\mu_0 m}{4\\pi}\\left(\\dfrac{1}{a^2} - \\dfrac{1}{R^2}\\right).$$\n(ii) Quarter circle of radius $R$ ($\\theta = 0 \\to \\pi/2$, $d\\vec{l} = R\\,d\\theta\\,\\hat{\\theta}$):\n$$I_2 = \\int_0^{\\pi/2} \\dfrac{\\mu_0 m \\sin\\theta}{4\\pi R^3}(R\\,d\\theta) = \\dfrac{\\mu_0 m}{4\\pi R^2}[-\\cos\\theta]_0^{\\pi/2} = \\dfrac{\\mu_0 m}{4\\pi R^2}.$$\n(iii) Along $x$-axis ($\\theta = \\pi/2$, $r = R \\to a$): $B_r = 0$, so $\\vec{B} \\perp d\\vec{l} \\implies I_3 = 0$.\n(iv) Quarter circle of radius $a$ ($\\theta = \\pi/2 \\to 0$):\n$$I_4 = \\int_{\\pi/2}^{0} \\dfrac{\\mu_0 m \\sin\\theta}{4\\pi a^2}\\,d\\theta = -\\dfrac{\\mu_0 m}{4\\pi a^2}.$$\n\nSumming all four contributions:\n$$\\oint_C \\vec{B}\\cdot d\\vec{l} = I_1 + I_2 + I_3 + I_4 = \\dfrac{\\mu_0 m}{4\\pi}\\left(\\dfrac{1}{a^2} - \\dfrac{1}{R^2} + \\dfrac{1}{R^2} + 0 - \\dfrac{1}{a^2}\\right) = 0,$$\nverifying Ampere's law since no current is enclosed by $C$."
+    },
+    {
+      "id": "ex-5-22",
+      "num": "5.22",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "What are the dimensions of χ, the magnetic susceptibility? Consider an H-atom. Guess an expression for χ, upto a constant by constructing a quantity of dimensions of χ, out of parameters of the atom: e, m, v, R and µ 0 . Here, m is the electronic mass, v is electronic velocity, R is Bohr radius. Estimate the number so obtained and compare with the value of χ ~ 10 –5 for many solid materials.",
+      "options": [],
+      "answer": "$\\chi$ is dimensionless; $\\chi \\sim \\dfrac{\\mu_0 e^2}{m R} \\approx 6.7 \\times 10^{-5}$ (comparable to $\\sim 10^{-5}$ for solids).",
+      "answerText": "$\\chi$ is dimensionless; $\\chi \\sim \\dfrac{\\mu_0 e^2}{m R} \\sim 10^{-5}$.",
+      "solution": "Since $M = \\chi H$ and both $M$ and $H$ have units of $\\text{A m}^{-1}$, $\\chi$ is dimensionless.\n\nUsing $[\\mu_0] = [M L T^{-2} A^{-2}]$, $[e] = [AT]$, $[m] = [M]$, $[R] = [L]$, the dimensionless combination (independent of $v$) is\n$$\\chi \\sim \\dfrac{\\mu_0 e^2}{m R}.$$\nSubstituting $\\mu_0 = 4\\pi \\times 10^{-7}$, $e = 1.6 \\times 10^{-19}\\text{ C}$, $m = 9.11 \\times 10^{-31}\\text{ kg}$, $R \\approx 0.53 \\times 10^{-10}\\text{ m}$:\n$$\\chi \\sim \\dfrac{(4\\pi \\times 10^{-7})(1.6 \\times 10^{-19})^2}{(9.11 \\times 10^{-31})(0.53 \\times 10^{-10})} \\approx 6.7 \\times 10^{-5} \\sim 10^{-5},$$\nwhich matches the order of magnitude ($\\sim 10^{-5}$) of diamagnetic susceptibility in many solids."
+    },
+    {
+      "id": "ex-5-23",
+      "num": "5.23",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Assume the dipole model for earth’s magnetic field B which is given µ0 2m cos θ by B V = vertical component of magnetic field = 4π r3 µ0 sinθ m BH = Horizontal component of magnetic field = 4π r3 θ = 90° – lattitude as measured from magnetic equator. Find loci of points for which (i) B is minimum; (ii) dip angle is zero; and (iii) dip angle is ± 45°.",
+      "options": [],
+      "answer": "(i) Magnetic equator ($\\theta = 90^\\circ$); (ii) Magnetic equator ($\\theta = 90^\\circ$); (iii) Magnetic latitudes $\\lambda = \\pm\\tan^{-1}(1/2) \\approx \\pm 26.6^\\circ$ ($\\theta = 90^\\circ \\mp 26.6^\\circ$).",
+      "answerText": "(i) Magnetic equator; (ii) Magnetic equator; (iii) $\\tan\\theta = \\pm 2$ (magnetic latitude $\\pm 26.6^\\circ$).",
+      "solution": "Given $B_V = \\dfrac{\\mu_0 2m \\cos\\theta}{4\\pi R^3}$ and $B_H = \\dfrac{\\mu_0 m \\sin\\theta}{4\\pi R^3}$ (where $\\theta$ is colatitude from magnetic North pole):\n\n(i) Resultant field $B = \\sqrt{B_V^2 + B_H^2} = \\dfrac{\\mu_0 m}{4\\pi R^3}\\sqrt{3\\cos^2\\theta + 1}$, which is minimum at $\\theta = \\pi/2$ (magnetic equator).\n\n(ii) Dip angle $\\delta$ satisfies $\\tan\\delta = \\dfrac{B_V}{B_H} = 2\\cot\\theta$. Dip is zero when $\\cot\\theta = 0 \\implies \\theta = \\pi/2$ (**magnetic equator**).\n\n(iii) For $\\delta = \\pm 45^\\circ$, $\\tan\\delta = \\pm 1 \\implies 2\\cot\\theta = \\pm 1 \\implies \\tan\\theta = \\pm 2$, corresponding to magnetic latitude $\\lambda = 90^\\circ - \\theta = \\pm\\tan^{-1}(1/2) \\approx \\pm 26.6^\\circ$."
+    },
+    {
+      "id": "ex-5-24",
+      "num": "5.24",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Consider the plane S formed by the dipole axis and the axis of earth. Let P be point on the magnetic equator and in S. Let Q be the point of intersection of the geographical and magnetic equators. Obtain the declination and dip angles at P and Q.",
+      "options": [],
+      "answer": "At $P$: declination $= 0^\\circ$, dip $= 0^\\circ$; at $Q$: declination $= 11.3^\\circ$ (E or W), dip $= 0^\\circ$.",
+      "answerText": "At P: declination = 0°, dip = 0°; at Q: declination = 11.3°, dip = 0°.",
+      "solution": "- At point $P$ (on the magnetic equator and in plane $S$): Since $P$ lies on the magnetic equator, dip $= 0^\\circ$. Since $P$ lies in the plane $S$ containing both the geographic and magnetic axes, the geographic and magnetic meridians coincide, so declination $= 0^\\circ$.\n- At point $Q$ (intersection of geographical and magnetic equators): Since $Q$ lies on the magnetic equator, dip $= 0^\\circ$. The angle between the magnetic meridian and geographic meridian at the intersection of the two equators equals the tilt between the two axes, so declination $= 11.3^\\circ$ (East or West depending on which intersection)."
+    },
+    {
+      "id": "ex-5-25",
+      "num": "5.25",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "There are two current carrying planar coils made each from identical wires of length L. C1 is circular (radius R ) and C2 is square (side a). They are so constructed that they have same frequency of oscillation when they are placed in the same uniform B and carry the same current. Find a in terms of R.",
+      "options": [],
+      "answer": "$a = 3R$",
+      "answerText": "$a = 3R$",
+      "solution": "Both coils are made from identical wires of length $L$ and mass $M$ carrying the same current $I$:\n- Circular coil $C_1$ (radius $R$): Turns $n_1 = \\dfrac{L}{2\\pi R}$, area $A_1 = \\pi R^2$, so $m_1 = n_1 I A_1 = \\dfrac{L I R}{2}$. Moment of inertia about a diameter: $I_1 = \\dfrac{M R^2}{2}$.\n- Square coil $C_2$ (side $a$): Turns $n_2 = \\dfrac{L}{4a}$, area $A_2 = a^2$, so $m_2 = n_2 I A_2 = \\dfrac{L I a}{4}$. Moment of inertia about a central axis in its plane: $I_2 = \\dfrac{M a^2}{12}$.\n\nFor equal oscillation frequencies ($\\omega = \\sqrt{m B / I}$):\n$$\\dfrac{m_1}{I_1} = \\dfrac{m_2}{I_2} \\implies \\dfrac{L I R / 2}{M R^2 / 2} = \\dfrac{L I a / 4}{M a^2 / 12} \\implies \\dfrac{1}{R} = \\dfrac{3}{a} \\implies a = 3R.$$\n\n**Answer:** $a = 3R$."
+    }
+  ]
+}

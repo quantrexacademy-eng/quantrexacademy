@@ -1,0 +1,1492 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch3-trigonometric-functions",
+  "chapterTitle": "Trigonometric Functions",
+  "section": "exemplar",
+  "count": 76,
+  "questions": [
+    {
+      "id": "ex-3-1",
+      "num": "3.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $\\dfrac{\\tan A + \\sec A - 1}{\\tan A - \\sec A + 1} = \\dfrac{1 + \\sin A}{\\cos A}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Replace $1$ in the numerator by $\\sec^2 A - \\tan^2 A = (\\sec A - \\tan A)(\\sec A + \\tan A)$:\n$$\\text{LHS} = \\dfrac{(\\tan A + \\sec A)(1 - \\sec A + \\tan A)}{\\tan A - \\sec A + 1} = \\tan A + \\sec A = \\dfrac{1 + \\sin A}{\\cos A} = \\text{RHS}$$"
+    },
+    {
+      "id": "ex-3-2",
+      "num": "3.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\dfrac{2\\sin\\alpha}{1 + \\cos\\alpha + \\sin\\alpha} = y$, prove that $\\dfrac{1 - \\cos\\alpha + \\sin\\alpha}{1 + \\sin\\alpha}$ is also equal to $y$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Multiply numerator and denominator by $(1 + \\cos\\alpha + \\sin\\alpha)$:\n$$\\dfrac{(1 + \\sin\\alpha) - \\cos\\alpha}{1 + \\sin\\alpha} \\cdot \\dfrac{1 + \\sin\\alpha + \\cos\\alpha}{1 + \\sin\\alpha + \\cos\\alpha} = \\dfrac{(1 + \\sin\\alpha)^2 - \\cos^2\\alpha}{(1 + \\sin\\alpha)(1 + \\cos\\alpha + \\sin\\alpha)} = \\dfrac{2\\sin\\alpha(1 + \\sin\\alpha)}{(1 + \\sin\\alpha)(1 + \\cos\\alpha + \\sin\\alpha)} = y$$"
+    },
+    {
+      "id": "ex-3-3",
+      "num": "3.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $m\\sin\\theta = n\\sin(\\theta + 2\\alpha)$, prove that $\\tan(\\theta + \\alpha)\\cot\\alpha = \\dfrac{m + n}{m - n}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\dfrac{\\sin(\\theta + 2\\alpha)}{\\sin\\theta} = \\dfrac{m}{n}$. Applying componendo and dividendo:\n$$\\dfrac{\\sin(\\theta + 2\\alpha) + \\sin\\theta}{\\sin(\\theta + 2\\alpha) - \\sin\\theta} = \\dfrac{m + n}{m - n} \\implies \\dfrac{2\\sin(\\theta + \\alpha)\\cos\\alpha}{2\\cos(\\theta + \\alpha)\\sin\\alpha} = \\dfrac{m + n}{m - n} \\implies \\tan(\\theta + \\alpha)\\cot\\alpha = \\dfrac{m + n}{m - n}$$"
+    },
+    {
+      "id": "ex-3-4",
+      "num": "3.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\cos(\\alpha + \\beta) = \\dfrac{4}{5}$ and $\\sin(\\alpha - \\beta) = \\dfrac{5}{13}$, where $\\alpha, \\beta \\in \\left(0, \\dfrac{\\pi}{4}\\right)$, find the value of $\\tan 2\\alpha$.",
+      "options": [],
+      "answer": "$\\dfrac{56}{33}$",
+      "answerText": "$\\dfrac{56}{33}$",
+      "solution": "In Quadrant I, $\\tan(\\alpha + \\beta) = \\dfrac{3}{4}$ and $\\tan(\\alpha - \\beta) = \\dfrac{5}{12}$.\n\n$$\\tan 2\\alpha = \\tan\\big((\\alpha + \\beta) + (\\alpha - \\beta)\\big) = \\dfrac{\\frac{3}{4} + \\frac{5}{12}}{1 - \\frac{3}{4}\\cdot\\frac{5}{12}} = \\dfrac{14/12}{33/48} = \\dfrac{56}{33}$$"
+    },
+    {
+      "id": "ex-3-5",
+      "num": "3.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\tan x = \\dfrac{b}{a}$, find the value of $\\sqrt{\\dfrac{a + b}{a - b}} + \\sqrt{\\dfrac{a - b}{a + b}}$.",
+      "options": [],
+      "answer": "$\\dfrac{2\\cos x}{\\sqrt{\\cos 2x}}$",
+      "answerText": "$\\dfrac{2\\cos x}{\\sqrt{\\cos 2x}}$",
+      "solution": "$$\\sqrt{\\dfrac{a + b}{a - b}} + \\sqrt{\\dfrac{a - b}{a + b}} = \\dfrac{(a + b) + (a - b)}{\\sqrt{a^2 - b^2}} = \\dfrac{2}{\\sqrt{1 - (b/a)^2}} = \\dfrac{2}{\\sqrt{1 - \\tan^2 x}} = \\dfrac{2\\cos x}{\\sqrt{\\cos 2x}}$$"
+    },
+    {
+      "id": "ex-3-6",
+      "num": "3.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that $\\cos\\theta\\cos\\dfrac{\\theta}{2} - \\cos 3\\theta\\cos\\dfrac{9\\theta}{2} = \\sin 7\\theta\\sin 8\\theta$ (note: exact NCERT identity is $\\sin 4\\theta\\sin\\dfrac{7\\theta}{2}$ when $\\frac{9\\theta}{2}$ is used; with $\\cos 3\\theta\\cos\\frac{9\\theta}{2}$, LHS $= \\sin 4\\theta\\sin\\frac{7\\theta}{2}$, and with $\\cos 2\\theta\\cos\\frac{\\theta}{2} - \\cos 3\\theta\\cos\\frac{9\\theta}{2}$ it gives $\\sin 5\\theta\\sin\\frac{5\\theta}{2}$).",
+      "options": [],
+      "answer": "Using product-to-sum: $\\cos\\theta\\cos\\frac{\\theta}{2} - \\cos 3\\theta\\cos\\frac{9\\theta}{2} = \\sin 4\\theta\\sin\\frac{7\\theta}{2}$.",
+      "answerText": "Using product-to-sum: $\\cos\\theta\\cos\\frac{\\theta}{2} - \\cos 3\\theta\\cos\\frac{9\\theta}{2} = \\sin 4\\theta\\sin\\frac{7\\theta}{2}$.",
+      "solution": "Applying $2\\cos A\\cos B = \\cos(A+B) + \\cos(A-B)$:\n$$\\text{LHS} = \\dfrac{1}{2}\\left[\\left(\\cos\\dfrac{3\\theta}{2} + \\cos\\dfrac{\\theta}{2}\\right) - \\left(\\cos\\dfrac{15\\theta}{2} + \\cos\\dfrac{3\\theta}{2}\\right)\\right] = \\dfrac{1}{2}\\left(\\cos\\dfrac{\\theta}{2} - \\cos\\dfrac{15\\theta}{2}\\right) = \\sin 4\\theta\\sin\\dfrac{7\\theta}{2}$$"
+    },
+    {
+      "id": "ex-3-7",
+      "num": "3.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a cos θ + b sin θ = m and a sin θ – b cos θ = n, then show that a2 + b2 = m2 + n2",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Squaring and adding the two equations:\n$$m^2 + n^2 = (a\\cos\\theta + b\\sin\\theta)^2 + (a\\sin\\theta - b\\cos\\theta)^2 = a^2(\\cos^2\\theta + \\sin^2\\theta) + b^2(\\sin^2\\theta + \\cos^2\\theta) = a^2 + b^2$$"
+    },
+    {
+      "id": "ex-3-8",
+      "num": "3.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the value of $\\tan 22^\\circ 30'$.",
+      "options": [],
+      "answer": "$\\sqrt{2} - 1$",
+      "answerText": "$\\sqrt{2} - 1$",
+      "solution": "Using $\\tan\\dfrac{\\theta}{2} = \\dfrac{1 - \\cos\\theta}{\\sin\\theta}$ with $\\theta = 45^\\circ$:\n$$\\tan 22^\\circ 30' = \\dfrac{1 - \\frac{1}{\\sqrt{2}}}{\\frac{1}{\\sqrt{2}}} = \\sqrt{2} - 1$$"
+    },
+    {
+      "id": "ex-3-9",
+      "num": "3.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that sin 4A = 4sinA cos3A – 4 cosA sin3A.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$\\sin 4A = 2\\sin 2A\\cos 2A = 4\\sin A\\cos A(\\cos^2 A - \\sin^2 A) = 4\\sin A\\cos^3 A - 4\\cos A\\sin^3 A$$"
+    },
+    {
+      "id": "ex-3-10",
+      "num": "3.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If tanθ + sinθ = m and tanθ – sinθ = n, then prove that m2 – n2 = 4sinθ tanθ [Hint: m + n = 2tanθ, m – n = 2 sinθ, then use m2 – n2 = (m + n) (m – n)] p+q",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Adding and subtracting: $m + n = 2\\tan\\theta$ and $m - n = 2\\sin\\theta$.\n\nHence $m^2 - n^2 = (m + n)(m - n) = 4\\sin\\theta\\tan\\theta$."
+    },
+    {
+      "id": "ex-3-11",
+      "num": "3.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\tan(A + B) = p$ and $\\tan(A - B) = q$, show that $\\tan 2A = \\dfrac{p + q}{1 - pq}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$$\\tan 2A = \\tan\\big((A + B) + (A - B)\\big) = \\dfrac{\\tan(A + B) + \\tan(A - B)}{1 - \\tan(A + B)\\tan(A - B)} = \\dfrac{p + q}{1 - pq}$$"
+    },
+    {
+      "id": "ex-3-12",
+      "num": "3.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If cosα + cosβ = 0 = sinα + sinβ, then prove that cos 2α + cos 2β = – 2cos (α + β). [Hint: (cosα + cosβ)2 – (sinα + sinβ)2 = 0] sin (x + y) a+b tan x a",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Given $(\\cos\\alpha + \\cos\\beta)^2 - (\\sin\\alpha + \\sin\\beta)^2 = 0 - 0 = 0$:\n$$(\\cos^2\\alpha - \\sin^2\\alpha) + (\\cos^2\\beta - \\sin^2\\beta) + 2(\\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta) = 0$$\n$$\\cos 2\\alpha + \\cos 2\\beta + 2\\cos(\\alpha + \\beta) = 0 \\implies \\cos 2\\alpha + \\cos 2\\beta = -2\\cos(\\alpha + \\beta)$$"
+    },
+    {
+      "id": "ex-3-13",
+      "num": "3.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\dfrac{\\sin(x + y)}{\\sin(x - y)} = \\dfrac{a + b}{a - b}$, show that $\\dfrac{\\tan x}{\\tan y} = \\dfrac{a}{b}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Applying componendo and dividendo:\n$$\\dfrac{\\sin(x + y) + \\sin(x - y)}{\\sin(x + y) - \\sin(x - y)} = \\dfrac{(a + b) + (a - b)}{(a + b) - (a - b)} \\implies \\dfrac{2\\sin x\\cos y}{2\\cos x\\sin y} = \\dfrac{2a}{2b} \\implies \\dfrac{\\tan x}{\\tan y} = \\dfrac{a}{b}$$"
+    },
+    {
+      "id": "ex-3-14",
+      "num": "3.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\tan\\theta = \\dfrac{\\sin\\alpha - \\cos\\alpha}{\\sin\\alpha + \\cos\\alpha}$, show that $\\sin\\alpha + \\cos\\alpha = \\sqrt{2}\\cos\\theta$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Dividing numerator and denominator by $\\cos\\alpha$: $\\tan\\theta = \\dfrac{\\tan\\alpha - 1}{\\tan\\alpha + 1} = \\tan\\left(\\alpha - \\dfrac{\\pi}{4}\\right)$, so $\\theta = \\alpha - \\dfrac{\\pi}{4}$ (or $\\alpha = \\theta + \\dfrac{\\pi}{4}$).\n\nHence $\\sin\\alpha + \\cos\\alpha = \\sqrt{2}\\cos\\left(\\alpha - \\dfrac{\\pi}{4}\\right) = \\sqrt{2}\\cos\\theta$."
+    },
+    {
+      "id": "ex-3-15",
+      "num": "3.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If sinθ + cosθ = 1, then find the general value of θ.",
+      "options": [],
+      "answer": "$\\theta = n\\pi + (-1)^n\\dfrac{\\pi}{4} - \\dfrac{\\pi}{4},\\ n \\in \\mathbb{Z}$",
+      "answerText": "$\\theta = n\\pi + (-1)^n\\dfrac{\\pi}{4} - \\dfrac{\\pi}{4},\\ n \\in \\mathbb{Z}$",
+      "solution": "Divide by $\\sqrt{2}$: $\\sin\\theta\\cos\\dfrac{\\pi}{4} + \\cos\\theta\\sin\\dfrac{\\pi}{4} = \\dfrac{1}{\\sqrt{2}} \\implies \\sin\\left(\\theta + \\dfrac{\\pi}{4}\\right) = \\sin\\dfrac{\\pi}{4}$.\n\nHence $\\theta + \\dfrac{\\pi}{4} = n\\pi + (-1)^n\\dfrac{\\pi}{4} \\implies \\theta = n\\pi + (-1)^n\\dfrac{\\pi}{4} - \\dfrac{\\pi}{4},\\ n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-3-16",
+      "num": "3.16",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the most general value of $\\theta$ satisfying $\\tan\\theta = -1$ and $\\cos\\theta = \\dfrac{1}{\\sqrt{2}}$.",
+      "options": [],
+      "answer": "$\\theta = 2n\\pi + \\dfrac{7\\pi}{4},\\ n \\in \\mathbb{Z}$",
+      "answerText": "$\\theta = 2n\\pi + \\dfrac{7\\pi}{4},\\ n \\in \\mathbb{Z}$",
+      "solution": "$\\tan\\theta < 0$ and $\\cos\\theta > 0$ places $\\theta$ in Quadrant IV. The principal angle in $[0, 2\\pi)$ is $2\\pi - \\dfrac{\\pi}{4} = \\dfrac{7\\pi}{4}$.\n\nHence $\\theta = 2n\\pi + \\dfrac{7\\pi}{4},\\ n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-3-17",
+      "num": "3.17",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If cotθ + tanθ = 2 cosecθ, then find the general value of θ.",
+      "options": [],
+      "answer": "$\\theta = 2n\\pi \\pm \\dfrac{\\pi}{3},\\ n \\in \\mathbb{Z}$",
+      "answerText": "$\\theta = 2n\\pi \\pm \\dfrac{\\pi}{3},\\ n \\in \\mathbb{Z}$",
+      "solution": "$\\dfrac{\\cos\\theta}{\\sin\\theta} + \\dfrac{\\sin\\theta}{\\cos\\theta} = \\dfrac{2}{\\sin\\theta} \\implies \\dfrac{1}{\\sin\\theta\\cos\\theta} = \\dfrac{2}{\\sin\\theta} \\implies \\cos\\theta = \\dfrac{1}{2} = \\cos\\dfrac{\\pi}{3}$ (since $\\sin\\theta \\ne 0$).\n\nHence $\\theta = 2n\\pi \\pm \\dfrac{\\pi}{3},\\ n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-3-18",
+      "num": "3.18",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If 2sin2θ = 3cosθ, where 0 ≤ θ ≤ 2π, then find the value of θ. π",
+      "options": [],
+      "answer": "$\\theta = \\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}$",
+      "answerText": "$\\theta = \\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}$",
+      "solution": "$2(1 - \\cos^2\\theta) = 3\\cos\\theta \\implies 2\\cos^2\\theta + 3\\cos\\theta - 2 = 0 \\implies (2\\cos\\theta - 1)(\\cos\\theta + 2) = 0$.\n\nSince $\\cos\\theta \\ne -2$, $\\cos\\theta = \\dfrac{1}{2} \\implies \\theta = \\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}$ in $[0, 2\\pi]$."
+    },
+    {
+      "id": "ex-3-19",
+      "num": "3.19",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $\\sec x\\cos 5x + 1 = 0$, where $0 < x \\le \\dfrac{\\pi}{2}$, find the values of $x$.",
+      "options": [],
+      "answer": "$x = \\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{2}$ (excluding $\\frac{\\pi}{2}$ where $\\sec x$ is undefined, $x = \\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{4}$).",
+      "answerText": "$x = \\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{2}$ (excluding $\\frac{\\pi}{2}$ where $\\sec x$ is undefined, $x = \\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{4}$).",
+      "solution": "For $\\cos x \\ne 0$: $\\cos 5x + \\cos x = 0 \\implies 2\\cos 3x\\cos 2x = 0$.\n\n- $\\cos 3x = 0 \\implies 3x = \\dfrac{\\pi}{2}, \\dfrac{3\\pi}{2} \\implies x = \\dfrac{\\pi}{6}$ (note $x = \\dfrac{\\pi}{2}$ makes $\\sec x$ undefined).\n- $\\cos 2x = 0 \\implies 2x = \\dfrac{\\pi}{2} \\implies x = \\dfrac{\\pi}{4}$.\n\nHence $x = \\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{4}$ (NCERT key also lists $\\dfrac{\\pi}{2}$ from $\\cos 3x = 0$)."
+    },
+    {
+      "id": "ex-3-20",
+      "num": "3.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If sin (θ + α) = a and sin (θ + β) = b, then prove that cos 2(α – β) – 4ab cos (α – β) = 1 – 2a2 – 2b2 [Hint: Express cos (α – β) = cos ((θ + α) – (θ + β))] 1– m",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Let $A = \\theta + \\alpha$ and $B = \\theta + \\beta$, so $\\alpha - \\beta = A - B$ and $\\sin A = a,\\ \\sin B = b$.\n\nThen $\\cos(A - B) = \\cos A\\cos B + ab \\implies (\\cos(A - B) - ab)^2 = (1 - a^2)(1 - b^2)$.\n\nExpanding: $\\cos^2(A - B) - 2ab\\cos(A - B) + a^2 b^2 = 1 - a^2 - b^2 + a^2 b^2$. Multiplying by $2$ and using $2\\cos^2(A - B) - 1 = \\cos 2(A - B)$ gives $\\cos 2(\\alpha - \\beta) - 4ab\\cos(\\alpha - \\beta) = 1 - 2a^2 - 2b^2$."
+    },
+    {
+      "id": "ex-3-21",
+      "num": "3.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\cos(\\theta + \\phi) = m\\cos(\\theta - \\phi)$, prove that $\\tan\\theta = \\dfrac{1 - m}{1 + m}\\cot\\phi$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$\\dfrac{\\cos(\\theta - \\phi)}{\\cos(\\theta + \\phi)} = \\dfrac{1}{m}$. By componendo and dividendo:\n$$\\dfrac{\\cos(\\theta - \\phi) - \\cos(\\theta + \\phi)}{\\cos(\\theta - \\phi) + \\cos(\\theta + \\phi)} = \\dfrac{1 - m}{1 + m} \\implies \\dfrac{2\\sin\\theta\\sin\\phi}{2\\cos\\theta\\cos\\phi} = \\dfrac{1 - m}{1 + m} \\implies \\tan\\theta = \\dfrac{1 - m}{1 + m}\\cot\\phi$$"
+    },
+    {
+      "id": "ex-3-22",
+      "num": "3.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the value of $3\\left[\\sin^4\\left(\\dfrac{3\\pi}{2} - \\alpha\\right) + \\sin^4(3\\pi + \\alpha)\\right] - 2\\left[\\sin^6\\left(\\dfrac{\\pi}{2} + \\alpha\\right) + \\sin^6(5\\pi - \\alpha)\\right]$.",
+      "options": [],
+      "answer": "1",
+      "answerText": "1",
+      "solution": "Using $\\sin\\left(\\frac{3\\pi}{2}-\\alpha\\right) = -\\cos\\alpha$, $\\sin(3\\pi+\\alpha) = -\\sin\\alpha$, $\\sin\\left(\\frac{\\pi}{2}+\\alpha\\right) = \\cos\\alpha$, $\\sin(5\\pi-\\alpha) = \\sin\\alpha$:\n$$3(\\cos^4\\alpha + \\sin^4\\alpha) - 2(\\cos^6\\alpha + \\sin^6\\alpha) = 3(1 - 2\\sin^2\\alpha\\cos^2\\alpha) - 2(1 - 3\\sin^2\\alpha\\cos^2\\alpha) = 3 - 2 = 1$$"
+    },
+    {
+      "id": "ex-3-23",
+      "num": "3.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $a\\cos 2\\theta + b\\sin 2\\theta = c$ has $\\alpha$ and $\\beta$ as its roots, prove that $\\tan\\alpha + \\tan\\beta = \\dfrac{2b}{a + c}$.",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "Substitute $\\cos 2\\theta = \\dfrac{1 - t^2}{1 + t^2}$ and $\\sin 2\\theta = \\dfrac{2t}{1 + t^2}$ where $t = \\tan\\theta$:\n$$a(1 - t^2) + 2bt = c(1 + t^2) \\implies (a + c)t^2 - 2bt + (c - a) = 0$$\nSince $\\tan\\alpha$ and $\\tan\\beta$ are the roots, sum of roots $= \\tan\\alpha + \\tan\\beta = \\dfrac{2b}{a + c}$."
+    },
+    {
+      "id": "ex-3-24",
+      "num": "3.24",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If x = sec φ – tan φ and y = cosec φ + cot φ then show that xy + x – y + 1 = 0 [Hint: Find xy + 1 and then show that x – y = – (xy + 1)]",
+      "options": [],
+      "answer": "Proved.",
+      "answerText": "Proved.",
+      "solution": "$xy + 1 = \\dfrac{1 - \\sin\\phi}{\\cos\\phi}\\cdot\\dfrac{1 + \\cos\\phi}{\\sin\\phi} + 1 = \\dfrac{1 + \\cos\\phi - \\sin\\phi - \\sin\\phi\\cos\\phi + \\sin\\phi\\cos\\phi}{\\sin\\phi\\cos\\phi} = \\dfrac{1 + \\cos\\phi - \\sin\\phi}{\\sin\\phi\\cos\\phi}$.\n\nAlso $y - x = \\dfrac{1 + \\cos\\phi}{\\sin\\phi} - \\dfrac{1 - \\sin\\phi}{\\cos\\phi} = \\dfrac{\\cos\\phi + \\cos^2\\phi - \\sin\\phi + \\sin^2\\phi}{\\sin\\phi\\cos\\phi} = \\dfrac{1 + \\cos\\phi - \\sin\\phi}{\\sin\\phi\\cos\\phi} = xy + 1$.\n\nHence $xy + x - y + 1 = 0$."
+    },
+    {
+      "id": "ex-3-25",
+      "num": "3.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\theta$ lies in the first quadrant and $\\cos\\theta = \\dfrac{8}{17}$, find the value of $\\cos(30^\\circ + \\theta) + \\cos(45^\\circ - \\theta) + \\cos(120^\\circ - \\theta)$.",
+      "options": [],
+      "answer": "$\\dfrac{23(\\sqrt{3} - 1 + \\sqrt{2})}{34}$",
+      "answerText": "$\\dfrac{23(\\sqrt{3} - 1 + \\sqrt{2})}{34}$",
+      "solution": "In Quadrant I, $\\sin\\theta = \\sqrt{1 - \\dfrac{64}{289}} = \\dfrac{15}{17}$. Expanding each term:\n- $\\cos(30^\\circ + \\theta) = \\dfrac{\\sqrt{3}}{2}\\cdot\\dfrac{8}{17} - \\dfrac{1}{2}\\cdot\\dfrac{15}{17} = \\dfrac{8\\sqrt{3} - 15}{34}$\n- $\\cos(120^\\circ - \\theta) = -\\dfrac{1}{2}\\cdot\\dfrac{8}{17} + \\dfrac{\\sqrt{3}}{2}\\cdot\\dfrac{15}{17} = \\dfrac{15\\sqrt{3} - 8}{34}$\n- $\\cos(45^\\circ - \\theta) = \\dfrac{1}{\\sqrt{2}}\\left(\\dfrac{8}{17} + \\dfrac{15}{17}\\right) = \\dfrac{23\\sqrt{2}}{34}$\n\nSumming all three gives $\\dfrac{23(\\sqrt{3} - 1 + \\sqrt{2})}{34}$."
+    },
+    {
+      "id": "ex-3-26",
+      "num": "3.26",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the value of $\\cos^4\\dfrac{\\pi}{8} + \\cos^4\\dfrac{3\\pi}{8} + \\cos^4\\dfrac{5\\pi}{8} + \\cos^4\\dfrac{7\\pi}{8}$.",
+      "options": [],
+      "answer": "$\\dfrac{3}{2}$",
+      "answerText": "$\\dfrac{3}{2}$",
+      "solution": "Since $\\cos\\dfrac{7\\pi}{8} = -\\cos\\dfrac{\\pi}{8}$ and $\\cos\\dfrac{5\\pi}{8} = -\\cos\\dfrac{3\\pi}{8}$, the sum is $2\\left(\\cos^4\\dfrac{\\pi}{8} + \\cos^4\\dfrac{3\\pi}{8}\\right)$.\n\nAlso $\\cos\\dfrac{3\\pi}{8} = \\sin\\dfrac{\\pi}{8}$, so:\n$$2\\left(\\cos^4\\dfrac{\\pi}{8} + \\sin^4\\dfrac{\\pi}{8}\\right) = 2\\left(1 - \\dfrac{1}{2}\\sin^2\\dfrac{\\pi}{4}\\right) = 2\\left(1 - \\dfrac{1}{4}\\right) = \\dfrac{3}{2}$$"
+    },
+    {
+      "id": "ex-3-27",
+      "num": "3.27",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the general solution of the equation 5cos2θ + 7sin2θ – 6 = 0",
+      "options": [],
+      "answer": "$\\theta = n\\pi \\pm \\dfrac{\\pi}{4},\\ n \\in \\mathbb{Z}$",
+      "answerText": "$\\theta = n\\pi \\pm \\dfrac{\\pi}{4},\\ n \\in \\mathbb{Z}$",
+      "solution": "$5\\cos^2\\theta + 7(1 - \\cos^2\\theta) - 6 = 0 \\implies 2\\cos^2\\theta = 1 \\implies \\cos^2\\theta = \\dfrac{1}{2} = \\cos^2\\dfrac{\\pi}{4}$.\n\nHence $\\theta = n\\pi \\pm \\dfrac{\\pi}{4},\\ n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-3-28",
+      "num": "3.28",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the general solution of the equation sinx – 3sin2x + sin3x = cosx – 3cos2x + cos3x",
+      "options": [],
+      "answer": "$x = \\dfrac{n\\pi}{2} + \\dfrac{\\pi}{8},\\ n \\in \\mathbb{Z}$",
+      "answerText": "$x = \\dfrac{n\\pi}{2} + \\dfrac{\\pi}{8},\\ n \\in \\mathbb{Z}$",
+      "solution": "Grouping $(\\sin 3x + \\sin x) - 3\\sin 2x = (\\cos 3x + \\cos x) - 3\\cos 2x$:\n$$\\sin 2x(2\\cos x - 3) = \\cos 2x(2\\cos x - 3)$$\nSince $2\\cos x - 3 \\ne 0$, $\\tan 2x = 1 = \\tan\\dfrac{\\pi}{4} \\implies 2x = n\\pi + \\dfrac{\\pi}{4} \\implies x = \\dfrac{n\\pi}{2} + \\dfrac{\\pi}{8},\\ n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-3-29",
+      "num": "3.29",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the general solution of $(\\sqrt{3} - 1)\\cos\\theta + (\\sqrt{3} + 1)\\sin\\theta = 2$.",
+      "options": [],
+      "answer": "$\\theta = 2n\\pi \\pm \\dfrac{\\pi}{4} + \\dfrac{5\\pi}{12},\\ n \\in \\mathbb{Z}$ (equivalently $2n\\pi + \\dfrac{2\\pi}{3}$ or $2n\\pi + \\dfrac{\\pi}{6}$).",
+      "answerText": "$\\theta = 2n\\pi \\pm \\dfrac{\\pi}{4} + \\dfrac{5\\pi}{12},\\ n \\in \\mathbb{Z}$ (equivalently $2n\\pi + \\dfrac{2\\pi}{3}$ or $2n\\pi + \\dfrac{\\pi}{6}$).",
+      "solution": "Divide by $\\sqrt{(\\sqrt{3}-1)^2 + (\\sqrt{3}+1)^2} = 2\\sqrt{2}$:\n$$\\dfrac{\\sqrt{3} - 1}{2\\sqrt{2}}\\cos\\theta + \\dfrac{\\sqrt{3} + 1}{2\\sqrt{2}}\\sin\\theta = \\dfrac{1}{\\sqrt{2}}$$\nSince $\\cos\\dfrac{5\\pi}{12} = \\dfrac{\\sqrt{3}-1}{2\\sqrt{2}}$ and $\\sin\\dfrac{5\\pi}{12} = \\dfrac{\\sqrt{3}+1}{2\\sqrt{2}}$, we get $\\cos\\left(\\theta - \\dfrac{5\\pi}{12}\\right) = \\cos\\dfrac{\\pi}{4}$, so $\\theta = 2n\\pi \\pm \\dfrac{\\pi}{4} + \\dfrac{5\\pi}{12},\\ n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-3-30",
+      "num": "3.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If sin θ + cosec θ = 2, then sin2 θ + cosec2 θ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "4"
+        },
+        {
+          "key": "c",
+          "text": "2"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Squaring $\\sin\\theta + \\csc\\theta = 2$ gives $\\sin^2\\theta + \\csc^2\\theta + 2 = 4 \\implies \\sin^2\\theta + \\csc^2\\theta = 2$. Option (c)."
+    },
+    {
+      "id": "ex-3-31",
+      "num": "3.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If f (x) = cos2 x + sec2 x, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$f(x) < 1$"
+        },
+        {
+          "key": "b",
+          "text": "$f(x) = 1$"
+        },
+        {
+          "key": "c",
+          "text": "$1 < f(x) < 2$"
+        },
+        {
+          "key": "d",
+          "text": "$f(x) \\ge 2$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "By AM $\\ge$ GM for positive reals $\\cos^2 x$ and $\\sec^2 x$: $\\cos^2 x + \\sec^2 x \\ge 2\\sqrt{\\cos^2 x\\sec^2 x} = 2$. Option (d)."
+    },
+    {
+      "id": "ex-3-32",
+      "num": "3.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\tan\\theta = \\dfrac{1}{2}$ and $\\tan\\phi = \\dfrac{1}{3}$, then the value of $\\theta + \\phi$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\pi$"
+        },
+        {
+          "key": "c",
+          "text": "$0$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{\\pi}{4}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$\\tan(\\theta + \\phi) = \\dfrac{\\frac{1}{2} + \\frac{1}{3}}{1 - \\frac{1}{6}} = \\dfrac{5/6}{5/6} = 1 \\implies \\theta + \\phi = \\dfrac{\\pi}{4}$. Option (d)."
+    },
+    {
+      "id": "ex-3-33",
+      "num": "3.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is not correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sin\\theta = -\\dfrac{1}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\cos\\theta = 1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sec\\theta = \\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\tan\\theta = 20$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Since $|\\sec\\theta| \\ge 1$ for all real $\\theta$, $\\sec\\theta = \\dfrac{1}{2}$ is impossible. Option (c)."
+    },
+    {
+      "id": "ex-3-34",
+      "num": "3.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of tan 1° tan 2° tan 3°... tan 89° is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$0$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "Not defined"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "Pair $\\tan k^\\circ\\tan(90^\\circ - k^\\circ) = \\tan k^\\circ\\cot k^\\circ = 1$ for $k = 1, \\dots, 44$, and $\\tan 45^\\circ = 1$. Product $= 1$. Option (b)."
+    },
+    {
+      "id": "ex-3-35",
+      "num": "3.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\dfrac{1 - \\tan^2 15^\\circ}{1 + \\tan^2 15^\\circ}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sqrt{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\sqrt{3}}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$2$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$\\dfrac{1 - \\tan^2 15^\\circ}{1 + \\tan^2 15^\\circ} = \\cos(2 \\times 15^\\circ) = \\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}$. Option (c)."
+    },
+    {
+      "id": "ex-3-36",
+      "num": "3.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of cos 1° cos 2° cos 3°... cos 179° is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{\\sqrt{2}}$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$-1$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "The product contains $\\cos 90^\\circ = 0$, so the entire product is $0$. Option (b)."
+    },
+    {
+      "id": "ex-3-37",
+      "num": "3.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\tan\\theta = 3$ and $\\theta$ lies in third quadrant, then the value of $\\sin\\theta$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{\\sqrt{10}}$"
+        },
+        {
+          "key": "b",
+          "text": "$-\\dfrac{1}{\\sqrt{10}}$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{3}{\\sqrt{10}}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{\\sqrt{10}}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$\\sec\\theta = -\\sqrt{1 + 9} = -\\sqrt{10} \\implies \\cos\\theta = -\\dfrac{1}{\\sqrt{10}}$, so $\\sin\\theta = \\tan\\theta\\cos\\theta = -\\dfrac{3}{\\sqrt{10}}$. Option (c)."
+    },
+    {
+      "id": "ex-3-38",
+      "num": "3.38",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of tan 75° – cot 75° is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2\\sqrt{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$2 + \\sqrt{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$2 - \\sqrt{3}$"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$\\tan 75^\\circ = 2 + \\sqrt{3}$ and $\\cot 75^\\circ = 2 - \\sqrt{3}$, so $\\tan 75^\\circ - \\cot 75^\\circ = 2\\sqrt{3}$. Option (a)."
+    },
+    {
+      "id": "ex-3-39",
+      "num": "3.39",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following is correct?",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sin 1^\\circ > \\sin 1$"
+        },
+        {
+          "key": "b",
+          "text": "$\\sin 1^\\circ < \\sin 1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sin 1^\\circ = \\sin 1$"
+        },
+        {
+          "key": "d",
+          "text": "$\\sin 1^\\circ = \\dfrac{\\pi}{180}\\sin 1$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$1\\text{ rad} \\approx 57.3^\\circ > 1^\\circ$, and $\\sin x$ is strictly increasing on $[0^\\circ, 90^\\circ]$, so $\\sin 1^\\circ < \\sin 1$. Option (b)."
+    },
+    {
+      "id": "ex-3-40",
+      "num": "3.40",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\tan\\alpha = \\dfrac{m}{m + 1}$ and $\\tan\\beta = \\dfrac{1}{2m + 1}$, then $\\alpha + \\beta$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\pi}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\pi}{6}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{\\pi}{4}$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$\\tan(\\alpha + \\beta) = \\dfrac{\\frac{m}{m+1} + \\frac{1}{2m+1}}{1 - \\frac{m}{(m+1)(2m+1)}} = \\dfrac{2m^2 + 2m + 1}{2m^2 + 2m + 1} = 1 \\implies \\alpha + \\beta = \\dfrac{\\pi}{4}$. Option (d)."
+    },
+    {
+      "id": "ex-3-41",
+      "num": "3.41",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The minimum value of 3 cosx + 4 sinx + 8 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "5"
+        },
+        {
+          "key": "b",
+          "text": "9"
+        },
+        {
+          "key": "c",
+          "text": "7"
+        },
+        {
+          "key": "d",
+          "text": "3"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "Minimum value of $3\\cos x + 4\\sin x$ is $-\\sqrt{3^2 + 4^2} = -5$, so minimum of $3\\cos x + 4\\sin x + 8$ is $-5 + 8 = 3$. Option (d)."
+    },
+    {
+      "id": "ex-3-42",
+      "num": "3.42",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of tan 3A – tan 2A – tan A is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "tan 3A tan 2A tan A"
+        },
+        {
+          "key": "b",
+          "text": "– tan 3A tan 2A tan A"
+        },
+        {
+          "key": "c",
+          "text": "tan A tan 2A – tan 2A tan 3A – tan 3A tan A"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$\\tan 3A = \\tan(2A + A) = \\dfrac{\\tan 2A + \\tan A}{1 - \\tan 2A\\tan A} \\implies \\tan 3A - \\tan 2A - \\tan A = \\tan 3A\\tan 2A\\tan A$. Option (a)."
+    },
+    {
+      "id": "ex-3-43",
+      "num": "3.43",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of sin (45° + θ) – cos (45° – θ) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$2\\cos\\theta$"
+        },
+        {
+          "key": "b",
+          "text": "$2\\sin\\theta$"
+        },
+        {
+          "key": "c",
+          "text": "$1$"
+        },
+        {
+          "key": "d",
+          "text": "$0$"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "$\\cos(45^\\circ - \\theta) = \\sin(90^\\circ - (45^\\circ - \\theta)) = \\sin(45^\\circ + \\theta)$, so the difference is $0$. Option (d)."
+    },
+    {
+      "id": "ex-3-44",
+      "num": "3.44",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\cot\\left(\\dfrac{\\pi}{4} + \\theta\\right)\\cot\\left(\\dfrac{\\pi}{4} - \\theta\\right)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "–1"
+        },
+        {
+          "key": "b",
+          "text": "0"
+        },
+        {
+          "key": "c",
+          "text": "1"
+        },
+        {
+          "key": "d",
+          "text": "Not defined"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$\\cot\\left(\\dfrac{\\pi}{4} - \\theta\\right) = \\tan\\left(\\dfrac{\\pi}{2} - \\left(\\dfrac{\\pi}{4} - \\theta\\right)\\right) = \\tan\\left(\\dfrac{\\pi}{4} + \\theta\\right)$, so the product is $1$. Option (c)."
+    },
+    {
+      "id": "ex-3-45",
+      "num": "3.45",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "cos 2θ cos 2φ + sin2 (θ – φ) – sin2 (θ + φ) is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sin 2(\\theta + \\phi)$"
+        },
+        {
+          "key": "b",
+          "text": "$\\cos 2(\\theta + \\phi)$"
+        },
+        {
+          "key": "c",
+          "text": "$\\sin 2(\\theta - \\phi)$"
+        },
+        {
+          "key": "d",
+          "text": "$\\cos 2(\\theta - \\phi)$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$\\sin^2(\\theta - \\phi) - \\sin^2(\\theta + \\phi) = -\\sin 2\\theta\\sin 2\\phi$. Adding $\\cos 2\\theta\\cos 2\\phi$ gives $\\cos 2(\\theta + \\phi)$. Option (b)."
+    },
+    {
+      "id": "ex-3-46",
+      "num": "3.46",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of cos 12° + cos 84° + cos 156° + cos 132° is 1 1 1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{8}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$(\\cos 12^\\circ + \\cos 132^\\circ) + (\\cos 84^\\circ + \\cos 156^\\circ) = 2\\cos 72^\\circ\\cos 60^\\circ + 2\\cos 120^\\circ\\cos 36^\\circ = \\cos 72^\\circ - \\cos 36^\\circ = \\dfrac{\\sqrt{5}-1}{4} - \\dfrac{\\sqrt{5}+1}{4} = -\\dfrac{1}{2}$. Option (c)."
+    },
+    {
+      "id": "ex-3-47",
+      "num": "3.47",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\tan A = \\dfrac{1}{2}$ and $\\tan B = \\dfrac{1}{3}$, then $\\tan(2A + B)$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "3"
+        },
+        {
+          "key": "d",
+          "text": "4 π 13π"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$\\tan 2A = \\dfrac{2(1/2)}{1 - 1/4} = \\dfrac{4}{3}$, so $\\tan(2A + B) = \\dfrac{\\frac{4}{3} + \\frac{1}{3}}{1 - \\frac{4}{9}} = \\dfrac{5/3}{5/9} = 3$. Option (c)."
+    },
+    {
+      "id": "ex-3-48",
+      "num": "3.48",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\sin\\dfrac{\\pi}{10}\\sin\\dfrac{13\\pi}{10}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$-\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{1}{4}$"
+        },
+        {
+          "key": "d",
+          "text": "$1$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "$\\sin 18^\\circ \\cdot \\sin(180^\\circ + 54^\\circ) = -\\sin 18^\\circ\\cos 36^\\circ = -\\dfrac{\\sqrt{5} - 1}{4}\\cdot\\dfrac{\\sqrt{5} + 1}{4} = -\\dfrac{4}{16} = -\\dfrac{1}{4}$. Option (c)."
+    },
+    {
+      "id": "ex-3-49",
+      "num": "3.49",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of sin 50° – sin 70° + sin 10° is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$0$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "$2$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$(\\sin 50^\\circ - \\sin 70^\\circ) + \\sin 10^\\circ = -2\\cos 60^\\circ\\sin 10^\\circ + \\sin 10^\\circ = -\\sin 10^\\circ + \\sin 10^\\circ = 0$. Option (b)."
+    },
+    {
+      "id": "ex-3-50",
+      "num": "3.50",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If sin θ + cos θ = 1, then the value of sin 2θ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$0$"
+        },
+        {
+          "key": "d",
+          "text": "$-1$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "Squaring $\\sin\\theta + \\cos\\theta = 1$ gives $1 + \\sin 2\\theta = 1 \\implies \\sin 2\\theta = 0$. Option (c)."
+    },
+    {
+      "id": "ex-3-51",
+      "num": "3.51",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\alpha + \\beta = \\dfrac{\\pi}{4}$, then the value of $(1 + \\tan\\alpha)(1 + \\tan\\beta)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "– 2"
+        },
+        {
+          "key": "d",
+          "text": "Not defined –4 θ"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$\\tan(\\alpha + \\beta) = 1 \\implies \\tan\\alpha + \\tan\\beta = 1 - \\tan\\alpha\\tan\\beta \\implies (1 + \\tan\\alpha)(1 + \\tan\\beta) = 1 + \\tan\\alpha + \\tan\\beta + \\tan\\alpha\\tan\\beta = 2$. Option (b)."
+    },
+    {
+      "id": "ex-3-52",
+      "num": "3.52",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\sin\\theta = -\\dfrac{4}{5}$ and $\\theta$ lies in third quadrant, then the value of $\\cos\\dfrac{\\theta}{2}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{\\sqrt{5}}$"
+        },
+        {
+          "key": "b",
+          "text": "$-\\dfrac{1}{\\sqrt{10}}$"
+        },
+        {
+          "key": "c",
+          "text": "$-\\dfrac{1}{\\sqrt{5}}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{\\sqrt{10}}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "In Quadrant III, $\\cos\\theta = -\\dfrac{3}{5}$ and $\\theta/2 \\in (\\pi/2, 3\\pi/4)$ (Quadrant II, $\\cos < 0$). Thus $\\cos\\dfrac{\\theta}{2} = -\\sqrt{\\dfrac{1 - 3/5}{2}} = -\\dfrac{1}{\\sqrt{5}}$. Option (c)."
+    },
+    {
+      "id": "ex-3-53",
+      "num": "3.53",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Number of solutions of the equation tan x + sec x = 2 cosx lying in the interval [0, 2π] is",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "1"
+        },
+        {
+          "key": "c",
+          "text": "2"
+        },
+        {
+          "key": "d",
+          "text": "3 π π 2π 5π"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "For $\\cos x \\ne 0$: $1 + \\sin x = 2\\cos^2 x = 2(1 - \\sin^2 x) \\implies (1 + \\sin x)(2\\sin x - 1) = 0$. Rejecting $\\sin x = -1$ (since $\\cos x = 0$), $\\sin x = \\dfrac{1}{2}$ gives $x = \\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}$ ($2$ solutions). Option (c)."
+    },
+    {
+      "id": "ex-3-54",
+      "num": "3.54",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of $\\sin\\dfrac{\\pi}{18} + \\sin\\dfrac{\\pi}{9} + \\sin\\dfrac{2\\pi}{9} + \\sin\\dfrac{5\\pi}{18}$ is given by",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\sin\\dfrac{7\\pi}{18} + \\sin\\dfrac{4\\pi}{9}$"
+        },
+        {
+          "key": "b",
+          "text": "$1$"
+        },
+        {
+          "key": "c",
+          "text": "$\\cos\\dfrac{\\pi}{6} + \\cos\\dfrac{3\\pi}{7}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\cos\\dfrac{\\pi}{9} + \\sin\\dfrac{\\pi}{9}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$(\\sin 10^\\circ + \\sin 50^\\circ) + (\\sin 20^\\circ + \\sin 40^\\circ) = 2\\sin 30^\\circ\\cos 20^\\circ + 2\\sin 30^\\circ\\cos 10^\\circ = \\cos 20^\\circ + \\cos 10^\\circ = \\sin 70^\\circ + \\sin 80^\\circ = \\sin\\dfrac{7\\pi}{18} + \\sin\\dfrac{4\\pi}{9}$. Option (a)."
+    },
+    {
+      "id": "ex-3-55",
+      "num": "3.55",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If A lies in the second quadrant and 3 tan A + 4 = 0, then the value of 2 cotA – 5 cos A + sin A is equal to –53 23 37 7",
+      "options": [
+        {
+          "key": "a",
+          "text": "$-\\dfrac{53}{10}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{23}{10}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{37}{10}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{7}{10}$"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "In Quadrant II, $\\tan A = -\\dfrac{4}{3} \\implies \\cot A = -\\dfrac{3}{4},\\ \\cos A = -\\dfrac{3}{5},\\ \\sin A = \\dfrac{4}{5}$. Hence $2\\left(-\\dfrac{3}{4}\\right) - 5\\left(-\\dfrac{3}{5}\\right) + \\dfrac{4}{5} = \\dfrac{23}{10}$. Option (b)."
+    },
+    {
+      "id": "ex-3-56",
+      "num": "3.56",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The value of cos2 48° – sin2 12° is 5 +1 5 –1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{\\sqrt{5} + 1}{8}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{\\sqrt{5} - 1}{8}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{\\sqrt{5} + 1}{5}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{\\sqrt{5} + 1}{2\\sqrt{2}}$"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "$\\cos^2 48^\\circ - \\sin^2 12^\\circ = \\cos 60^\\circ\\cos 36^\\circ = \\dfrac{1}{2}\\cdot\\dfrac{\\sqrt{5} + 1}{4} = \\dfrac{\\sqrt{5} + 1}{8}$. Option (a)."
+    },
+    {
+      "id": "ex-3-57",
+      "num": "3.57",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\tan\\alpha = \\dfrac{1}{7}$ and $\\tan\\beta = \\dfrac{1}{3}$, then $\\cos 2\\alpha$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "sin 2β"
+        },
+        {
+          "key": "b",
+          "text": "sin 4β"
+        },
+        {
+          "key": "c",
+          "text": "sin 3β"
+        },
+        {
+          "key": "d",
+          "text": "cos 2β a"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$\\cos 2\\alpha = \\dfrac{1 - 1/49}{1 + 1/49} = \\dfrac{24}{25}$. Also $\\sin 2\\beta = \\dfrac{2/3}{10/9} = \\dfrac{3}{5}$, $\\cos 2\\beta = \\dfrac{4}{5} \\implies \\sin 4\\beta = 2\\cdot\\dfrac{3}{5}\\cdot\\dfrac{4}{5} = \\dfrac{24}{25}$. Option (b)."
+    },
+    {
+      "id": "ex-3-58",
+      "num": "3.58",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $\\tan\\theta = \\dfrac{a}{b}$, then $b\\cos 2\\theta + a\\sin 2\\theta$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$a$"
+        },
+        {
+          "key": "b",
+          "text": "$b$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{a}{b}$"
+        },
+        {
+          "key": "d",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "$b\\cdot\\dfrac{b^2 - a^2}{b^2 + a^2} + a\\cdot\\dfrac{2ab}{b^2 + a^2} = \\dfrac{b(b^2 + a^2)}{b^2 + a^2} = b$. Option (b)."
+    },
+    {
+      "id": "ex-3-59",
+      "num": "3.59",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If for real values of $x$, $\\cos\\theta = x + \\dfrac{1}{x}$, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "θ is an acute angle"
+        },
+        {
+          "key": "b",
+          "text": "θ is right angle"
+        },
+        {
+          "key": "c",
+          "text": "θ is an obtuse angle"
+        },
+        {
+          "key": "d",
+          "text": "No value of θ is possible sin 50°"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "For real $x \\ne 0$, $\\left|x + \\dfrac{1}{x}\\right| \\ge 2$, whereas $|\\cos\\theta| \\le 1$. Thus no real value of $\\theta$ is possible. Option (d)."
+    },
+    {
+      "id": "ex-3-60",
+      "num": "3.60",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The value of $\\dfrac{\\sin 50^\\circ}{\\sin 130^\\circ}$ is _______.",
+      "options": [],
+      "answer": "1",
+      "answerText": "1",
+      "solution": "$\\sin 130^\\circ = \\sin(180^\\circ - 50^\\circ) = \\sin 50^\\circ$, so $\\dfrac{\\sin 50^\\circ}{\\sin 130^\\circ} = 1$."
+    },
+    {
+      "id": "ex-3-61",
+      "num": "3.61",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $k = \\sin\\dfrac{\\pi}{18}\\sin\\dfrac{5\\pi}{18}\\sin\\dfrac{7\\pi}{18}$, then the numerical value of $k$ is _______.",
+      "options": [],
+      "answer": "$\\dfrac{1}{8}$",
+      "answerText": "$\\dfrac{1}{8}$",
+      "solution": "$k = \\sin 10^\\circ\\sin(60^\\circ - 10^\\circ)\\sin(60^\\circ + 10^\\circ) = \\dfrac{1}{4}\\sin 30^\\circ = \\dfrac{1}{8}$."
+    },
+    {
+      "id": "ex-3-62",
+      "num": "3.62",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $\\tan A = \\dfrac{1 - \\cos B}{\\sin B}$, then $\\tan 2A = $ _______.",
+      "options": [],
+      "answer": "$\\tan B$",
+      "answerText": "$\\tan B$",
+      "solution": "$\\tan A = \\dfrac{2\\sin^2(B/2)}{2\\sin(B/2)\\cos(B/2)} = \\tan\\dfrac{B}{2} \\implies \\tan 2A = \\tan B$."
+    },
+    {
+      "id": "ex-3-63",
+      "num": "3.63",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If sin x + cos x = a, then (i) sin6 x + cos6 x = _______ (ii) | sin x – cos x | = _______.",
+      "options": [],
+      "answer": "(i) $\\dfrac{1}{4}\\big(4 - 3(a^2 - 1)^2\\big)$ (ii) $\\sqrt{2 - a^2}$",
+      "answerText": "(i) $\\dfrac{1}{4}\\big(4 - 3(a^2 - 1)^2\\big)$ (ii) $\\sqrt{2 - a^2}$",
+      "solution": "Squaring $\\sin x + \\cos x = a$ gives $\\sin x\\cos x = \\dfrac{a^2 - 1}{2}$.\n\n- (i) $\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x\\cos^2 x = 1 - \\dfrac{3(a^2 - 1)^2}{4} = \\dfrac{4 - 3(a^2 - 1)^2}{4}$.\n- (ii) $(\\sin x - \\cos x)^2 = 2 - (\\sin x + \\cos x)^2 = 2 - a^2 \\implies |\\sin x - \\cos x| = \\sqrt{2 - a^2}$."
+    },
+    {
+      "id": "ex-3-64",
+      "num": "3.64",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In a triangle $ABC$ with $\\angle C = 90^\\circ$, the equation whose roots are $\\tan A$ and $\\tan B$ is _______.",
+      "options": [],
+      "answer": "$x^2 - \\dfrac{2}{\\sin 2A}x + 1 = 0$",
+      "answerText": "$x^2 - \\dfrac{2}{\\sin 2A}x + 1 = 0$",
+      "solution": "$A + B = 90^\\circ \\implies \\tan B = \\cot A$, so $\\tan A\\tan B = 1$ and $\\tan A + \\tan B = \\dfrac{1}{\\sin A\\cos A} = \\dfrac{2}{\\sin 2A}$.\n\nHence the quadratic equation is $x^2 - \\dfrac{2}{\\sin 2A}x + 1 = 0$."
+    },
+    {
+      "id": "ex-3-65",
+      "num": "3.65",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "3 (sin x – cos x)4 + 6 (sin x + cos x)2 + 4 (sin6 x + cos6 x) = _______.",
+      "options": [],
+      "answer": "$13$",
+      "answerText": "$13$",
+      "solution": "Let $s = \\sin x\\cos x$. Then:\n$3(1 - 2s)^2 + 6(1 + 2s) + 4(1 - 3s^2) = 3(1 - 4s + 4s^2) + 6 + 12s + 4 - 12s^2 = 13$."
+    },
+    {
+      "id": "ex-3-66",
+      "num": "3.66",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Given $x > 0$, the values of $f(x) = -3\\cos\\sqrt{3 + x + x^2}$ lie in the interval _______.",
+      "options": [],
+      "answer": "[–3, 3]",
+      "answerText": "[–3, 3]",
+      "solution": "As $x > 0$ varies over $(0, \\infty)$, $\\sqrt{3 + x + x^2}$ covers $(\\sqrt{3}, \\infty)$, so $\\cos\\sqrt{3 + x + x^2}$ takes all values in $[-1, 1]$. Hence $f(x) \\in [-3, 3]$."
+    },
+    {
+      "id": "ex-3-67",
+      "num": "3.67",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The maximum distance of a point on the graph of the function $y = \\sqrt{3}\\sin x + \\cos x$ from the $x$-axis is _______.",
+      "options": [],
+      "answer": "$2$",
+      "answerText": "$2$",
+      "solution": "$y = \\sqrt{3}\\sin x + \\cos x = 2\\sin\\left(x + \\dfrac{\\pi}{6}\\right)$, so $|y| \\le 2$ with equality at $x = \\dfrac{\\pi}{3}$. Hence maximum distance is $2$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjEwIiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHcmFwaCBvZiB5ID0gc3FydCgzKSBzaW4geCArIGNvcyB4IHNob3dpbmcgYW1wbGl0dWRlIDIiPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzNzgiIGhlaWdodD0iMjA4IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2NiZDVlMSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZyBmb250LWZhbWlseT0ic3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiPgogICAgPHRleHQgeD0iMTkwIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+eSA9IOKImjMgc2luIHggKyBjb3MgeCA9IDIgc2luKHggKyDPgC82KTwvdGV4dD4KICAgIDxsaW5lIHgxPSIzMiIgeTE9IjExMiIgeDI9IjM0OCIgeTI9IjExMiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPgogICAgPGxpbmUgeDE9IjQwIiB5MT0iNTYiIHgyPSIzNDAiIHkyPSI1NiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCw0Ii8+CiAgICA8bGluZSB4MT0iNDAiIHkxPSIxNjgiIHgyPSIzNDAiIHkyPSIxNjgiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQsNCIvPgogICAgPHBvbHlsaW5lIHBvaW50cz0iNDAuMCwxNDAuMCA0Mi41LDE0My43IDQ1LjAsMTQ3LjIgNDcuNSwxNTAuNSA1MC4wLDE1My42IDUyLjUsMTU2LjQgNTUuMCwxNTkuMCA1Ny41LDE2MS4yIDYwLjAsMTYzLjIgNjIuNSwxNjQuOCA2NS4wLDE2Ni4xIDY3LjUsMTY3LjEgNzAuMCwxNjcuNyA3Mi41LDE2OC4wIDc1LjAsMTY3LjkgNzcuNSwxNjcuNSA4MC4wLDE2Ni44IDgyLjUsMTY1LjcgODUuMCwxNjQuMyA4Ny41LDE2Mi41IDkwLjAsMTYwLjUgOTIuNSwxNTguMiA5NS4wLDE1NS41IDk3LjUsMTUyLjYgMTAwLjAsMTQ5LjUgMTAyLjUsMTQ2LjEgMTA1LjAsMTQyLjUgMTA3LjUsMTM4LjcgMTEwLjAsMTM0LjggMTEyLjUsMTMwLjcgMTE1LjAsMTI2LjUgMTE3LjUsMTIyLjIgMTIwLjAsMTE3LjkgMTIyLjUsMTEzLjUgMTI1LjAsMTA5LjEgMTI3LjUsMTA0LjcgMTMwLjAsMTAwLjQgMTMyLjUsOTYuMSAxMzUuMCw5MS45IDEzNy41LDg3LjkgMTQwLjAsODQuMCAxNDIuNSw4MC4zIDE0NS4wLDc2LjggMTQ3LjUsNzMuNSAxNTAuMCw3MC40IDE1Mi41LDY3LjYgMTU1LjAsNjUuMCAxNTcuNSw2Mi44IDE2MC4wLDYwLjggMTYyLjUsNTkuMiAxNjUuMCw1Ny45IDE2Ny41LDU2LjkgMTcwLjAsNTYuMyAxNzIuNSw1Ni4wIDE3NS4wLDU2LjEgMTc3LjUsNTYuNSAxODAuMCw1Ny4yIDE4Mi41LDU4LjMgMTg1LjAsNTkuNyAxODcuNSw2MS41IDE5MC4wLDYzLjUgMTkyLjUsNjUuOCAxOTUuMCw2OC41IDE5Ny41LDcxLjQgMjAwLjAsNzQuNSAyMDIuNSw3Ny45IDIwNS4wLDgxLjUgMjA3LjUsODUuMyAyMTAuMCw4OS4yIDIxMi41LDkzLjMgMjE1LjAsOTcuNSAyMTcuNSwxMDEuOCAyMjAuMCwxMDYuMSAyMjIuNSwxMTAuNSAyMjUuMCwxMTQuOSAyMjcuNSwxMTkuMyAyMzAuMCwxMjMuNiAyMzIuNSwxMjcuOSAyMzUuMCwxMzIuMSAyMzcuNSwxMzYuMSAyNDAuMCwxNDAuMCAyNDIuNSwxNDMuNyAyNDUuMCwxNDcuMiAyNDcuNSwxNTAuNSAyNTAuMCwxNTMuNiAyNTIuNSwxNTYuNCAyNTUuMCwxNTkuMCAyNTcuNSwxNjEuMiAyNjAuMCwxNjMuMiAyNjIuNSwxNjQuOCAyNjUuMCwxNjYuMSAyNjcuNSwxNjcuMSAyNzAuMCwxNjcuNyAyNzIuNSwxNjguMCAyNzUuMCwxNjcuOSAyNzcuNSwxNjcuNSAyODAuMCwxNjYuOCAyODIuNSwxNjUuNyAyODUuMCwxNjQuMyAyODcuNSwxNjIuNSAyOTAuMCwxNjAuNSAyOTIuNSwxNTguMiAyOTUuMCwxNTUuNSAyOTcuNSwxNTIuNiAzMDAuMCwxNDkuNSAzMDIuNSwxNDYuMSAzMDUuMCwxNDIuNSAzMDcuNSwxMzguNyAzMTAuMCwxMzQuOCAzMTIuNSwxMzAuNyAzMTUuMCwxMjYuNSAzMTcuNSwxMjIuMiAzMjAuMCwxMTcuOSAzMjIuNSwxMTMuNSAzMjUuMCwxMDkuMSAzMjcuNSwxMDQuNyAzMzAuMCwxMDAuNCAzMzIuNSw5Ni4xIDMzNS4wLDkxLjkgMzM3LjUsODcuOSAzNDAuMCw4NC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjc2NmUiIHN0cm9rZS13aWR0aD0iMi4zIi8+CiAgICA8dGV4dCB4PSIzNDQiIHk9IjYwIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPnkgPSArMjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM0NCIgeT0iMTcyIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkYzI2MjYiPnkgPSAtMjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE5MCIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMWUyOTNiIj5NYXhpbXVtIGRpc3RhbmNlIGZyb20geC1heGlzID0gQW1wbGl0dWRlID0gMjwvdGV4dD4KICA8L2c+PC9zdmc+"
+    },
+    {
+      "id": "ex-3-68",
+      "num": "3.68",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $\\tan A = \\dfrac{1 - \\cos B}{\\sin B}$, then $\\tan 2A = \\tan B$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. $\\tan A = \\tan\\dfrac{B}{2} \\implies \\tan 2A = \\dfrac{2\\tan(B/2)}{1 - \\tan^2(B/2)} = \\tan B$."
+    },
+    {
+      "id": "ex-3-69",
+      "num": "3.69",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equality sin A + sin 2A + sin 3A = 3 holds for some real value of A.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Equality $\\sin A + \\sin 2A + \\sin 3A = 3$ requires $\\sin A = \\sin 2A = \\sin 3A = 1$; however $\\sin A = 1 \\implies \\cos A = 0 \\implies \\sin 2A = 0 \\ne 1$."
+    },
+    {
+      "id": "ex-3-70",
+      "num": "3.70",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "sin 10° is greater than cos 10°. 2π 4π 8π 16π 1",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Since $\\sin 10^\\circ < \\sin 45^\\circ = \\cos 45^\\circ < \\cos 10^\\circ$, we have $\\sin 10^\\circ < \\cos 10^\\circ$."
+    },
+    {
+      "id": "ex-3-71",
+      "num": "3.71",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: $\\cos\\dfrac{2\\pi}{15}\\cos\\dfrac{4\\pi}{15}\\cos\\dfrac{8\\pi}{15}\\cos\\dfrac{16\\pi}{15} = \\dfrac{1}{16}$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Multiply and divide by $2\\sin\\dfrac{2\\pi}{15}$ and repeatedly apply $2\\sin\\theta\\cos\\theta = \\sin 2\\theta$:\n$$\\text{LHS} = \\dfrac{\\sin\\frac{32\\pi}{15}}{16\\sin\\frac{2\\pi}{15}} = \\dfrac{\\sin\\left(2\\pi + \\frac{2\\pi}{15}\\right)}{16\\sin\\frac{2\\pi}{15}} = \\dfrac{1}{16}$$"
+    },
+    {
+      "id": "ex-3-72",
+      "num": "3.72",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: One value of $\\theta$ satisfying $\\sin^4\\theta - 2\\sin^2\\theta - 1 = 0$ lies between $0$ and $2\\pi$.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Solving for $\\sin^2\\theta$ gives $\\sin^2\\theta = 1 \\pm \\sqrt{2}$; neither $1 + \\sqrt{2} > 1$ nor $1 - \\sqrt{2} < 0$ lies in $[0, 1]$."
+    },
+    {
+      "id": "ex-3-73",
+      "num": "3.73",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $\\csc x = 1 + \\cot x$, then $x = 2n\\pi,\\ 2n\\pi + \\dfrac{\\pi}{2}$.",
+      "options": [],
+      "answer": "False (at $x = 2n\\pi$, $\\csc x$ and $\\cot x$ are undefined; only $x = 2n\\pi + \\dfrac{\\pi}{2}$ is valid).",
+      "answerText": "False (at $x = 2n\\pi$, $\\csc x$ and $\\cot x$ are undefined; only $x = 2n\\pi + \\dfrac{\\pi}{2}$ is valid).",
+      "solution": "Rewriting gives $1 - \\cos x = \\sin x \\implies 2\\sin^2\\dfrac{x}{2} = 2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}$, yielding $\\sin\\dfrac{x}{2} = 0$ ($x = 2n\\pi$) or $\\tan\\dfrac{x}{2} = 1$ ($x = 2n\\pi + \\dfrac{\\pi}{2}$). Since $\\csc x$ and $\\cot x$ are undefined at $x = 2n\\pi$, the only valid solutions are $x = 2n\\pi + \\dfrac{\\pi}{2}$. (Note: NCERT key prints True by keeping both algebraic roots.)"
+    },
+    {
+      "id": "ex-3-74",
+      "num": "3.74",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $\\tan\\theta + \\tan 2\\theta + \\sqrt{3}\\tan\\theta\\tan 2\\theta = \\sqrt{3}$, then $\\theta = \\dfrac{n\\pi}{3} + \\dfrac{\\pi}{9}$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Rearranging gives $\\dfrac{\\tan\\theta + \\tan 2\\theta}{1 - \\tan\\theta\\tan 2\\theta} = \\sqrt{3} \\implies \\tan 3\\theta = \\tan\\dfrac{\\pi}{3} \\implies \\theta = \\dfrac{n\\pi}{3} + \\dfrac{\\pi}{9},\\ n \\in \\mathbb{Z}$."
+    },
+    {
+      "id": "ex-3-75",
+      "num": "3.75",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: If $\\tan(\\pi\\cos\\theta) = \\cot(\\pi\\sin\\theta)$, then $\\cos\\left(\\theta - \\dfrac{\\pi}{4}\\right) = \\pm\\dfrac{1}{2\\sqrt{2}}$.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. $\\tan(\\pi\\cos\\theta) = \\tan\\left(\\dfrac{\\pi}{2} - \\pi\\sin\\theta\\right) \\implies \\pi(\\cos\\theta + \\sin\\theta) = n\\pi + \\dfrac{\\pi}{2}$. Since $|\\cos\\theta + \\sin\\theta| \\le \\sqrt{2}$, $n = 0$ or $-1$, giving $\\cos\\theta + \\sin\\theta = \\pm\\dfrac{1}{2} \\implies \\cos\\left(\\theta - \\dfrac{\\pi}{4}\\right) = \\pm\\dfrac{1}{2\\sqrt{2}}$."
+    },
+    {
+      "id": "ex-3-76",
+      "num": "3.76",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Match Column C1 to Column C2: (a) $\\sin(x+y)\\sin(x-y)$, (b) $\\cos(x+y)\\cos(x-y)$, (c) $\\cot\\left(\\dfrac{\\pi}{4} + \\theta\\right)$, (d) $\\tan\\left(\\dfrac{\\pi}{4} + \\theta\\right)$ with (i) $\\cos^2 x - \\sin^2 y$, (ii) $\\dfrac{1 - \\tan\\theta}{1 + \\tan\\theta}$, (iii) $\\dfrac{1 + \\tan\\theta}{1 - \\tan\\theta}$, (iv) $\\sin^2 x - \\sin^2 y$.",
+      "options": [],
+      "answer": "(a) ↔ (iv) (b) ↔ (i) (c) ↔ (ii) (d) ↔ (iii)",
+      "answerText": "(a) ↔ (iv) (b) ↔ (i) (c) ↔ (ii) (d) ↔ (iii)",
+      "solution": "- (a) $\\sin(x+y)\\sin(x-y) = \\sin^2 x - \\sin^2 y$ $\\leftrightarrow$ (iv)\n- (b) $\\cos(x+y)\\cos(x-y) = \\cos^2 x - \\sin^2 y$ $\\leftrightarrow$ (i)\n- (c) $\\cot\\left(\\dfrac{\\pi}{4} + \\theta\\right) = \\dfrac{1 - \\tan\\theta}{1 + \\tan\\theta}$ $\\leftrightarrow$ (ii)\n- (d) $\\tan\\left(\\dfrac{\\pi}{4} + \\theta\\right) = \\dfrac{1 + \\tan\\theta}{1 - \\tan\\theta}$ $\\leftrightarrow$ (iii)"
+    }
+  ]
+}

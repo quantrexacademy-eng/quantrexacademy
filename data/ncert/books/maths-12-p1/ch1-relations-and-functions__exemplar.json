@@ -1,0 +1,1089 @@
+{
+  "bookId": "maths-12-p1",
+  "chapterId": "ch1-relations-and-functions",
+  "chapterTitle": "Relations and Functions",
+  "section": "exemplar",
+  "count": 61,
+  "questions": [
+    {
+      "id": "ex-1-1",
+      "num": "1.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let A = {a, b, c} and the relation R be defined on A as follows: R = {(a, a), (b, c), (a, b)}. Then, write minimum number of ordered pairs to be added in R to make R reflexive and transitive.",
+      "options": [],
+      "answer": "$3$ ordered pairs: $(b, b), (c, c), (a, c)$",
+      "answerText": "$3$ ordered pairs: $(b, b), (c, c), (a, c)$",
+      "solution": "Given $A = {a, b, c}$ and $R = {(a, a), (b, c), (a, b)}$.\n\n- For **reflexivity**, we need $(b, b)$ and $(c, c)$ (since $(a, a) \\in R$ already).\n- For **transitivity**, since $(a, b) \\in R$ and $(b, c) \\in R$, we must add $(a, c)$.\n\nAdding $(b, b), (c, c), (a, c)$ makes $R$ both reflexive and transitive. Hence, the minimum number of ordered pairs to be added is $3$."
+    },
+    {
+      "id": "ex-1-2",
+      "num": "1.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let D be the domain of the real valued function f defined by f (x) = 25 – x 2. Then, write D.",
+      "options": [],
+      "answer": "$D = [-5, 5]$",
+      "answerText": "$D = [-5, 5]$",
+      "solution": "Given $f(x) = \\sqrt{25 - x^2}$. For $f(x)$ to be real:\n$$25 - x^2 \\ge 0 \\implies x^2 \\le 25 \\implies -5 \\le x \\le 5$$\nHence, the domain is $D = [-5, 5]$."
+    },
+    {
+      "id": "ex-1-3",
+      "num": "1.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let f, g: R → R be defined by f (x) = 2x + 1 and g (x) = x2 – 2, ∀ x ∈ R, respectively. Then, find g o f.",
+      "options": [],
+      "answer": "$(g \\circ f)(x) = 4x^2 + 4x - 1$",
+      "answerText": "$(g \\circ f)(x) = 4x^2 + 4x - 1$",
+      "solution": "Given $f(x) = 2x + 1$ and $g(x) = x^2 - 2$:\n$$(g \\circ f)(x) = g(f(x)) = g(2x + 1) = (2x + 1)^2 - 2 = 4x^2 + 4x + 1 - 2 = 4x^2 + 4x - 1$$"
+    },
+    {
+      "id": "ex-1-4",
+      "num": "1.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let f: R → R be the function defined by f (x) = 2x – 3 ∀ x ∈ R. write f –1.",
+      "options": [],
+      "answer": "$f^{-1}(x) = \\dfrac{x + 3}{2}$",
+      "answerText": "$f^{-1}(x) = \\dfrac{x + 3}{2}$",
+      "solution": "Let $y = f(x) = 2x - 3$. Solving for $x$:\n$$2x = y + 3 \\implies x = \\frac{y + 3}{2}$$\nReplacing $y$ by $x$, we get $f^{-1}(x) = \\dfrac{x + 3}{2}$ for all $x \\in \\mathbb{R}$."
+    },
+    {
+      "id": "ex-1-5",
+      "num": "1.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If A = {a, b, c, d} and the function f = {(a, b), (b, d), (c, a), (d, c)}, write f –1.",
+      "options": [],
+      "answer": "$f^{-1} = {(b, a), (d, b), (a, c), (c, d)}$",
+      "answerText": "$f^{-1} = {(b, a), (d, b), (a, c), (c, d)}$",
+      "solution": "Since $f = {(a, b), (b, d), (c, a), (d, c)}$ is a bijection on $A = {a, b, c, d}$, reversing each ordered pair gives:\n$$f^{-1} = {(b, a), (d, b), (a, c), (c, d)}$$"
+    },
+    {
+      "id": "ex-1-6",
+      "num": "1.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If f: R → R is defined by f (x) = x2 – 3x + 2, write f (f (x)).",
+      "options": [],
+      "answer": "$f(f(x)) = x^4 - 6x^3 + 10x^2 - 3x$",
+      "answerText": "$f(f(x)) = x^4 - 6x^3 + 10x^2 - 3x$",
+      "solution": "Given $f(x) = x^2 - 3x + 2$:\n$$f(f(x)) = (x^2 - 3x + 2)^2 - 3(x^2 - 3x + 2) + 2$$\n$$= (x^4 + 9x^2 + 4 - 6x^3 - 12x + 4x^2) - 3x^2 + 9x - 6 + 2$$\n$$= x^4 - 6x^3 + 10x^2 - 3x$$"
+    },
+    {
+      "id": "ex-1-7",
+      "num": "1.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Is g = {(1, 1), (2, 3), (3, 5), (4, 7)} a function? If g is described by g (x) = αx + β, then what value should be assigned to α and β.",
+      "options": [],
+      "answer": "Yes, $g$ is a function; $\\alpha = 2,; \\beta = -1$",
+      "answerText": "Yes, $g$ is a function; $\\alpha = 2,; \\beta = -1$",
+      "solution": "Each element of the domain ${1, 2, 3, 4}$ has a unique image, so $g$ is a function.\n\nGiven $g(x) = \\alpha x + \\beta$:\n- $g(1) = 1 \\implies \\alpha + \\beta = 1$\n- $g(2) = 3 \\implies 2\\alpha + \\beta = 3$\n\nSubtracting gives $\\alpha = 2$, and hence $\\beta = 1 - 2 = -1$. Verification: $g(3) = 5$, $g(4) = 7$."
+    },
+    {
+      "id": "ex-1-8",
+      "num": "1.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Are the following set of ordered pairs functions? If so, examine whether the mapping is injective or surjective. (i) {(x, y): x is a person, y is the mother of x}. (ii){(a, b): a is a person, b is an ancestor of a}.",
+      "options": [],
+      "answer": "(i) Function; neither injective nor surjective\n(ii) Not a function",
+      "answerText": "(i) Function; neither injective nor surjective\n(ii) Not a function",
+      "solution": "(i) Every person $x$ has a unique biological mother $y$, so it is a function.\n- **Not Injective:** Two siblings $x_1 \\neq x_2$ share the same mother $y$.\n- **Not Surjective:** Males and women without children are not the mother of anyone.\n\n(ii) A person $a$ has multiple ancestors (parents, grandparents, etc.), so the image is not unique. Hence, it is not a function."
+    },
+    {
+      "id": "ex-1-9",
+      "num": "1.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the mappings f and g are given by f = {(1, 2), (3, 5), (4, 1)} and g = {(2, 3), (5, 1), (1, 3)}, write f o g.",
+      "options": [],
+      "answer": "$f \\circ g = {(2, 5), (5, 2), (1, 5)}$",
+      "answerText": "$f \\circ g = {(2, 5), (5, 2), (1, 5)}$",
+      "solution": "Given $f = {(1, 2), (3, 5), (4, 1)}$ and $g = {(2, 3), (5, 1), (1, 3)}$:\n- $(f \\circ g)(2) = f(g(2)) = f(3) = 5$\n- $(f \\circ g)(5) = f(g(5)) = f(1) = 2$\n- $(f \\circ g)(1) = f(g(1)) = f(3) = 5$\n\nHence, $f \\circ g = {(2, 5), (5, 2), (1, 5)}$."
+    },
+    {
+      "id": "ex-1-10",
+      "num": "1.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let C be the set of complex numbers. Prove that the mapping f: C → R given by f (z) = |z|, ∀ z ∈ C, is neither one-one nor onto.",
+      "options": [],
+      "answer": "Proved: $f(z) = |z|$ from $\\mathbb{C}$ to $\\mathbb{R}$ is neither one-one nor onto.",
+      "answerText": "Proved: $f(z) = |z|$ from $\\mathbb{C}$ to $\\mathbb{R}$ is neither one-one nor onto.",
+      "solution": "Given $f : \\mathbb{C} \\to \\mathbb{R}$, $f(z) = |z|$.\n\n- **Not One-one:** $f(1) = |1| = 1$ and $f(-1) = |-1| = 1$ (also $f(i) = 1$), while $1 \\neq -1$.\n- **Not Onto:** $|z| \\ge 0$ for all $z \\in \\mathbb{C}$, so negative reals such as $-1 \\in \\mathbb{R}$ have no pre-image.\n\nHence, $f$ is neither one-one nor onto."
+    },
+    {
+      "id": "ex-1-11",
+      "num": "1.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let the function f: R → R be defined by f (x) = cosx, ∀ x ∈ R. Show that f is neither one-one nor onto.",
+      "options": [],
+      "answer": "Proved: $f(x) = \\cos x$ from $\\mathbb{R}$ to $\\mathbb{R}$ is neither one-one nor onto.",
+      "answerText": "Proved: $f(x) = \\cos x$ from $\\mathbb{R}$ to $\\mathbb{R}$ is neither one-one nor onto.",
+      "solution": "Given $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = \\cos x$.\n\n- **Not One-one:** $f(0) = \\cos 0 = 1$ and $f(2\\pi) = \\cos 2\\pi = 1$, but $0 \\neq 2\\pi$.\n- **Not Onto:** Since $-1 \\le \\cos x \\le 1$, any real number outside $[-1, 1]$ (e.g., $2 \\in \\mathbb{R}$) has no pre-image.\n\nHence, $f$ is neither one-one nor onto."
+    },
+    {
+      "id": "ex-1-12",
+      "num": "1.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let X = {1, 2, 3}and Y = {4, 5}. Find whether the following subsets of X ×Y are functions from X to Y or not. (i) f = {(1, 4), (1, 5), (2, 4), (3, 5)} (ii) g = {(1, 4), (2, 4), (3, 4)} (iii) h = {(1,4), (2, 5), (3, 5)} (iv) k = {(1,4), (2, 5)}.",
+      "options": [],
+      "answer": "(i) f is not function (ii) g is function (iii) h is function (iv) k is not function 1",
+      "answerText": "(i) f is not function (ii) g is function (iii) h is function (iv) k is not function 1",
+      "solution": "A subset of $X \\times Y$ is a function from $X = {1, 2, 3}$ to $Y = {4, 5}$ if every element of $X$ has a unique image in $Y$.\n\n- (i) $f$: Not a function, because $1 \\in X$ has two images ($4$ and $5$).\n- (ii) $g$: Function, as every element of $X$ has a unique image ($4$).\n- (iii) $h$: Function, as $1 \\mapsto 4$, $2 \\mapsto 5$, $3 \\mapsto 5$ (each element of $X$ has a unique image).\n- (iv) $k$: Not a function, because $3 \\in X$ has no image in $Y$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDQgMjI0IiB3aWR0aD0iMzA0IiBoZWlnaHQ9IjIyNCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHJlY3QgeD0iNiIgeT0iNCIgd2lkdGg9IjE0MiIgaGVpZ2h0PSIxMDYiIHJ4PSI4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiLz48dGV4dCB4PSIxNCIgeT0iMjAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPihpKSBmOiBOb3QgYSBmdW5jdGlvbjwvdGV4dD48ZWxsaXBzZSBjeD0iNDIiIGN5PSI2NiIgcng9IjIwIiByeT0iMzQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZWxsaXBzZSBjeD0iMTEyIiBjeT0iNjYiIHJ4PSIyMCIgcnk9IjMwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGNpcmNsZSBjeD0iNDQiIGN5PSI0MiIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMzIiIHk9IjQ2IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjE8L3RleHQ+PGNpcmNsZSBjeD0iNDQiIGN5PSI2NiIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjI8L3RleHQ+PGNpcmNsZSBjeD0iNDQiIGN5PSI5MCIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMzIiIHk9Ijk0IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjM8L3RleHQ+PGNpcmNsZSBjeD0iMTEwIiBjeT0iNTIiIHI9IjIuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjExNyIgeT0iNTYiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+NDwvdGV4dD48Y2lyY2xlIGN4PSIxMTAiIGN5PSI4MCIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTE3IiB5PSI4NCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj41PC90ZXh0PjxsaW5lIHgxPSI0NyIgeTE9IjQyIiB4Mj0iMTA2IiB5Mj0iNTIiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iNDciIHkxPSI0MiIgeDI9IjEwNiIgeTI9IjgwIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjQ3IiB5MT0iNjYiIHgyPSIxMDYiIHkyPSI1MiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSI0NyIgeTE9IjkwIiB4Mj0iMTA2IiB5Mj0iODAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIxNTYiIHk9IjQiIHdpZHRoPSIxNDIiIGhlaWdodD0iMTA2IiByeD0iOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIi8+PHRleHQgeD0iMTY0IiB5PSIyMCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+KGlpKSBnOiBGdW5jdGlvbjwvdGV4dD48ZWxsaXBzZSBjeD0iMTkyIiBjeT0iNjYiIHJ4PSIyMCIgcnk9IjM0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGVsbGlwc2UgY3g9IjI2MiIgY3k9IjY2IiByeD0iMjAiIHJ5PSIzMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxjaXJjbGUgY3g9IjE5NCIgY3k9IjQyIiByPSIyLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxODIiIHk9IjQ2IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjE8L3RleHQ+PGNpcmNsZSBjeD0iMTk0IiBjeT0iNjYiIHI9IjIuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjE4MiIgeT0iNzAiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+MjwvdGV4dD48Y2lyY2xlIGN4PSIxOTQiIGN5PSI5MCIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTgyIiB5PSI5NCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj4zPC90ZXh0PjxjaXJjbGUgY3g9IjI2MCIgY3k9IjUyIiByPSIyLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyNjciIHk9IjU2IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjQ8L3RleHQ+PGNpcmNsZSBjeD0iMjYwIiBjeT0iODAiIHI9IjIuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjI2NyIgeT0iODQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+NTwvdGV4dD48bGluZSB4MT0iMTk3IiB5MT0iNDIiIHgyPSIyNTYiIHkyPSI1MiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSIxOTciIHkxPSI2NiIgeDI9IjI1NiIgeTI9IjUyIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjE5NyIgeTE9IjkwIiB4Mj0iMjU2IiB5Mj0iNTIiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSI2IiB5PSIxMTQiIHdpZHRoPSIxNDIiIGhlaWdodD0iMTA2IiByeD0iOCIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjZTJlOGYwIi8+PHRleHQgeD0iMTQiIHk9IjEzMCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+KGlpaSkgaDogRnVuY3Rpb248L3RleHQ+PGVsbGlwc2UgY3g9IjQyIiBjeT0iMTc2IiByeD0iMjAiIHJ5PSIzNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxlbGxpcHNlIGN4PSIxMTIiIGN5PSIxNzYiIHJ4PSIyMCIgcnk9IjMwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGNpcmNsZSBjeD0iNDQiIGN5PSIxNTIiIHI9IjIuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjMyIiB5PSIxNTYiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+MTwvdGV4dD48Y2lyY2xlIGN4PSI0NCIgY3k9IjE3NiIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMzIiIHk9IjE4MCIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj4yPC90ZXh0PjxjaXJjbGUgY3g9IjQ0IiBjeT0iMjAwIiByPSIyLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIzMiIgeT0iMjA0IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjM8L3RleHQ+PGNpcmNsZSBjeD0iMTEwIiBjeT0iMTYyIiByPSIyLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxMTciIHk9IjE2NiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj40PC90ZXh0PjxjaXJjbGUgY3g9IjExMCIgY3k9IjE5MCIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTE3IiB5PSIxOTQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+NTwvdGV4dD48bGluZSB4MT0iNDciIHkxPSIxNTIiIHgyPSIxMDYiIHkyPSIxNjIiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iNDciIHkxPSIxNzYiIHgyPSIxMDYiIHkyPSIxOTAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iNDciIHkxPSIyMDAiIHgyPSIxMDYiIHkyPSIxOTAiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIxNTYiIHk9IjExNCIgd2lkdGg9IjE0MiIgaGVpZ2h0PSIxMDYiIHJ4PSI4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiLz48dGV4dCB4PSIxNjQiIHk9IjEzMCIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+KGl2KSBrOiBOb3QgYSBmdW5jdGlvbjwvdGV4dD48ZWxsaXBzZSBjeD0iMTkyIiBjeT0iMTc2IiByeD0iMjAiIHJ5PSIzNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxlbGxpcHNlIGN4PSIyNjIiIGN5PSIxNzYiIHJ4PSIyMCIgcnk9IjMwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGNpcmNsZSBjeD0iMTk0IiBjeT0iMTUyIiByPSIyLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxODIiIHk9IjE1NiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj4xPC90ZXh0PjxjaXJjbGUgY3g9IjE5NCIgY3k9IjE3NiIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTgyIiB5PSIxODAiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+MjwvdGV4dD48Y2lyY2xlIGN4PSIxOTQiIGN5PSIyMDAiIHI9IjIuNSIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjE4MiIgeT0iMjA0IiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiPjM8L3RleHQ+PGNpcmNsZSBjeD0iMjYwIiBjeT0iMTYyIiByPSIyLjUiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyNjciIHk9IjE2NiIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGYxNzJhIj40PC90ZXh0PjxjaXJjbGUgY3g9IjI2MCIgY3k9IjE5MCIgcj0iMi41IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMjY3IiB5PSIxOTQiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmMTcyYSI+NTwvdGV4dD48bGluZSB4MT0iMTk3IiB5MT0iMTUyIiB4Mj0iMjU2IiB5Mj0iMTYyIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjE5NyIgeTE9IjE3NiIgeDI9IjI1NiIgeTI9IjE5MCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvc3ZnPg==",
+      "solutionFigureCaption": "Arrow diagrams of f, g, h, and k from X = {1, 2, 3} to Y = {4, 5}"
+    },
+    {
+      "id": "ex-1-13",
+      "num": "1.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If functions f: A → B and g: B → A satisfy g o f = IA, then show that f is one- one and g is onto.",
+      "options": [],
+      "answer": "Proved: $f$ is one-one and $g$ is onto.",
+      "answerText": "Proved: $f$ is one-one and $g$ is onto.",
+      "solution": "Given $f : A \\to B$, $g : B \\to A$, and $g \\circ f = I_A$, i.e., $g(f(a)) = a$ for all $a \\in A$.\n\n- $f$ is one-one: Let $f(a_1) = f(a_2)$ for $a_1, a_2 \\in A$. Applying $g$ to both sides:\n$$g(f(a_1)) = g(f(a_2)) \\implies I_A(a_1) = I_A(a_2) \\implies a_1 = a_2$$\nHence, $f$ is one-one.\n\n- $g$ is onto: For any $a \\in A$, let $b = f(a) \\in B$. Then $g(b) = g(f(a)) = a$. Thus every element of $A$ has a pre-image in $B$, so $g$ is onto."
+    },
+    {
+      "id": "ex-1-14",
+      "num": "1.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be the function defined by $f(x) = \\dfrac{1}{2 - \\cos x}\\; \\forall\\, x \\in \\mathbb{R}$. Then, find the range of $f$.",
+      "options": [],
+      "answer": ",1 3",
+      "answerText": ",1 3",
+      "solution": "Given $f(x) = \\dfrac{1}{2 - \\cos x}$ for all $x \\in \\mathbb{R}$.\n\nSince $-1 \\le \\cos x \\le 1$:\n$$-1 \\le -\\cos x \\le 1 \\implies 1 \\le 2 - \\cos x \\le 3$$\nTaking reciprocals (all terms positive):\n$$\\frac{1}{3} \\le \\frac{1}{2 - \\cos x} \\le 1$$\nHence, the range of $f$ is $\\left[\\dfrac{1}{3}, 1\\right]$."
+    },
+    {
+      "id": "ex-1-15",
+      "num": "1.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Let n be a fixed positive integer. Define a relation R in Z as follows: ∀ a, b ∈ Z, aRb if and only if a – b is divisible by n. Show that R is an equivalance relation.",
+      "options": [],
+      "answer": "Proved: $R$ is an equivalence relation on $\\mathbb{Z}$.",
+      "answerText": "Proved: $R$ is an equivalence relation on $\\mathbb{Z}$.",
+      "solution": "Given $a R b iff n \\mid (a - b)$ on $\\mathbb{Z}$ for a fixed $n \\in \\mathbb{Z}^+$.\n\n- **Reflexive:** $a - a = 0 = n \\cdot 0$ is divisible by $n \\implies a R a$.\n- **Symmetric:** If $a - b = nk$, then $b - a = n(-k)$ is divisible by $n \\implies b R a$.\n- **Transitive:** If $a - b = nk_1$ and $b - c = nk_2$, then $a - c = n(k_1 + k_2)$ is divisible by $n \\implies a R c$.\n\nHence, $R$ is an equivalence relation."
+    },
+    {
+      "id": "ex-1-16",
+      "num": "1.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If A = {1, 2, 3, 4 }, define relations on A which have properties of being: (a) reflexive, transitive but not symmetric (b) symmetric but neither reflexive nor transitive (c) reflexive, symmetric and transitive.",
+      "options": [],
+      "answer": "(a) $R_1 = {(1,1),(2,2),(3,3),(4,4),(1,2)}$\n(b) $R_2 = {(1,2),(2,1)}$\n(c) $R_3 = {(1,1),(2,2),(3,3),(4,4)}$",
+      "answerText": "(a) $R_1 = {(1,1),(2,2),(3,3),(4,4),(1,2)}$\n(b) $R_2 = {(1,2),(2,1)}$\n(c) $R_3 = {(1,1),(2,2),(3,3),(4,4)}$",
+      "solution": "On $A = {1, 2, 3, 4}$:\n\n**(a)** $R_1 = {(1, 1), (2, 2), (3, 3), (4, 4), (1, 2)}$.\nReflexive (contains all $(a, a)$) and transitive, but not symmetric since $(1, 2) \\in R_1$ and $(2, 1) \\notin R_1$.\n\n**(b)** $R_2 = {(1, 2), (2, 1)}$.\nSymmetric, but not reflexive ($(1, 1) \\notin R_2$) and not transitive ($(1, 2), (2, 1) \\in R_2$ yet $(1, 1) \\notin R_2$).\n\n**(c)** $R_3 = {(1, 1), (2, 2), (3, 3), (4, 4)}$ (identity relation).\nReflexive, symmetric, and transitive (an equivalence relation)."
+    },
+    {
+      "id": "ex-1-17",
+      "num": "1.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let R be relation defined on the set of natural number N as follows: R = {(x, y): x ∈ N, y ∈ N, 2x + y = 41}. Find the domain and range of the relation R. Also verify whether R is reflexive, symmetric and transitive.",
+      "options": [],
+      "answer": "Domain of R = {1,2,3,4,..... 20} and Range of R = {1,3,5,7,9,..... 39}. R is neither reflective, nor symmetric and nor transitive.",
+      "answerText": "Domain of R = {1,2,3,4,..... 20} and Range of R = {1,3,5,7,9,..... 39}. R is neither reflective, nor symmetric and nor transitive.",
+      "solution": "Given $R = {(x, y) \\in \\mathbb{N} \\times \\mathbb{N} : 2x + y = 41}$, so $y = 41 - 2x$.\n\nFor $y \\ge 1$: $41 - 2x \\ge 1 \\implies x \\le 20$.\n- **Domain** $= {1, 2, 3, \\dots, 20}$.\n- **Range** $= {41 - 2x : x = 1, \\dots, 20} = {1, 3, 5, \\dots, 39}$.\n\nProperties:\n- **Not Reflexive:** $(1, 1) \\notin R$ since $2(1) + 1 = 3 \\neq 41$.\n- **Not Symmetric:** $(1, 39) \\in R$, but $2(39) + 1 = 79 \\neq 41 \\implies (39, 1) \\notin R$.\n- **Not Transitive:** $(15, 11) \\in R$ and $(11, 19) \\in R$, but $2(15) + 19 = 49 \\neq 41 \\implies (15, 19) \\notin R$.\n\nHence, $R$ is neither reflexive, nor symmetric, nor transitive."
+    },
+    {
+      "id": "ex-1-18",
+      "num": "1.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Given A = {2, 3, 4}, B = {2, 5, 6, 7}. Construct an example of each of the following: (a) an injective mapping from A to B (b) a mapping from A to B which is not injective (c) a mapping from B to A.",
+      "options": [],
+      "answer": "(a) $f = {(2,2),(3,5),(4,6)}$\n(b) $g = {(2,2),(3,2),(4,5)}$\n(c) $h = {(2,2),(5,3),(6,4),(7,4)}$",
+      "answerText": "(a) $f = {(2,2),(3,5),(4,6)}$\n(b) $g = {(2,2),(3,2),(4,5)}$\n(c) $h = {(2,2),(5,3),(6,4),(7,4)}$",
+      "solution": "Given $A = {2, 3, 4}$ and $B = {2, 5, 6, 7}$:\n\n- (a) Injective ($A \\to B$): $f = {(2, 2), (3, 5), (4, 6)}$ — distinct elements of $A$ have distinct images in $B$.\n- (b) Not injective ($A \\to B$): $g = {(2, 2), (3, 2), (4, 5)}$ — since $g(2) = g(3) = 2$.\n- (c) Mapping ($B \\to A$): $h = {(2, 2), (5, 3), (6, 4), (7, 4)}$ — every element of $B$ has a unique image in $A$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjQgMTU0IiB3aWR0aD0iMzI0IiBoZWlnaHQ9IjE1NCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjEwMiIgaGVpZ2h0PSIxNDYiIHJ4PSI4IiBmaWxsPSIjZjhmYWZjIiBzdHJva2U9IiNlMmU4ZjAiLz48dGV4dCB4PSI1NSIgeT0iMTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+KGEpIEluamVjdGl2ZTwvdGV4dD48dGV4dCB4PSIzMCIgeT0iMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+PHRleHQgeD0iODAiIHk9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0PjxlbGxpcHNlIGN4PSIzMCIgY3k9IjkwIiByeD0iMTYiIHJ5PSI0OCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxlbGxpcHNlIGN4PSI4MCIgY3k9IjkwIiByeD0iMTYiIHJ5PSI0OCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iNTYiIHI9IjIuNCIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjIwIiB5PSI1OS41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj4yPC90ZXh0PjxjaXJjbGUgY3g9IjMyIiBjeT0iODgiIHI9IjIuNCIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjIwIiB5PSI5MS41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj4zPC90ZXh0PjxjaXJjbGUgY3g9IjMyIiBjeT0iMTIwIiByPSIyLjQiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyMCIgeT0iMTIzLjUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPjQ8L3RleHQ+PGNpcmNsZSBjeD0iNzgiIGN5PSI1NiIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iODQiIHk9IjU5LjUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPjI8L3RleHQ+PGNpcmNsZSBjeD0iNzgiIGN5PSI3OCIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iODQiIHk9IjgxLjUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPjU8L3RleHQ+PGNpcmNsZSBjeD0iNzgiIGN5PSIxMDAiIHI9IjIuNCIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9Ijg0IiB5PSIxMDMuNSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSI+NjwvdGV4dD48Y2lyY2xlIGN4PSI3OCIgY3k9IjEyMiIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iODQiIHk9IjEyNS41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj43PC90ZXh0PjxsaW5lIHgxPSIzNSIgeTE9IjU2IiB4Mj0iNzUiIHkyPSI1NiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxsaW5lIHgxPSIzNSIgeTE9Ijg4IiB4Mj0iNzUiIHkyPSI3OCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxsaW5lIHgxPSIzNSIgeTE9IjEyMCIgeDI9Ijc1IiB5Mj0iMTAwIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHJlY3QgeD0iMTExIiB5PSI0IiB3aWR0aD0iMTAyIiBoZWlnaHQ9IjE0NiIgcng9IjgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPjx0ZXh0IHg9IjE2MiIgeT0iMTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+KGIpIE5vbi1pbmplY3RpdmU8L3RleHQ+PHRleHQgeD0iMTM3IiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjcwMCI+QTwvdGV4dD48dGV4dCB4PSIxODciIHk9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0PjxlbGxpcHNlIGN4PSIxMzciIGN5PSI5MCIgcng9IjE2IiByeT0iNDgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48ZWxsaXBzZSBjeD0iMTg3IiBjeT0iOTAiIHJ4PSIxNiIgcnk9IjQ4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGNpcmNsZSBjeD0iMTM5IiBjeT0iNTYiIHI9IjIuNCIgZmlsbD0iIzBmMTcyYSIvPjx0ZXh0IHg9IjEyNyIgeT0iNTkuNSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSI+MjwvdGV4dD48Y2lyY2xlIGN4PSIxMzkiIGN5PSI4OCIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTI3IiB5PSI5MS41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj4zPC90ZXh0PjxjaXJjbGUgY3g9IjEzOSIgY3k9IjEyMCIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTI3IiB5PSIxMjMuNSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSI+NDwvdGV4dD48Y2lyY2xlIGN4PSIxODUiIGN5PSI1NiIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTkxIiB5PSI1OS41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj4yPC90ZXh0PjxjaXJjbGUgY3g9IjE4NSIgY3k9Ijc4IiByPSIyLjQiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxOTEiIHk9IjgxLjUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPjU8L3RleHQ+PGNpcmNsZSBjeD0iMTg1IiBjeT0iMTAwIiByPSIyLjQiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIxOTEiIHk9IjEwMy41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj42PC90ZXh0PjxjaXJjbGUgY3g9IjE4NSIgY3k9IjEyMiIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMTkxIiB5PSIxMjUuNSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSI+NzwvdGV4dD48bGluZSB4MT0iMTQyIiB5MT0iNTYiIHgyPSIxODIiIHkyPSI1NiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxsaW5lIHgxPSIxNDIiIHkxPSI4OCIgeDI9IjE4MiIgeTI9IjU2IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS40Ii8+PGxpbmUgeDE9IjE0MiIgeTE9IjEyMCIgeDI9IjE4MiIgeTI9Ijc4IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHJlY3QgeD0iMjE4IiB5PSI0IiB3aWR0aD0iMTAyIiBoZWlnaHQ9IjE0NiIgcng9IjgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iI2UyZThmMCIvPjx0ZXh0IHg9IjI2OSIgeT0iMTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+KGMpIEIgdG8gQTwvdGV4dD48dGV4dCB4PSIyNDQiIHk9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNzAwIj5CPC90ZXh0Pjx0ZXh0IHg9IjI5NCIgeT0iMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+PGVsbGlwc2UgY3g9IjI0NCIgY3k9IjkwIiByeD0iMTYiIHJ5PSI0OCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxlbGxpcHNlIGN4PSIyOTQiIGN5PSI5MCIgcng9IjE2IiByeT0iNDgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48Y2lyY2xlIGN4PSIyNDYiIGN5PSI1NiIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMjM0IiB5PSI1OS41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj4yPC90ZXh0PjxjaXJjbGUgY3g9IjI0NiIgY3k9Ijc4IiByPSIyLjQiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyMzQiIHk9IjgxLjUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPjU8L3RleHQ+PGNpcmNsZSBjeD0iMjQ2IiBjeT0iMTAwIiByPSIyLjQiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyMzQiIHk9IjEwMy41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj42PC90ZXh0PjxjaXJjbGUgY3g9IjI0NiIgY3k9IjEyMiIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMjM0IiB5PSIxMjUuNSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSI+NzwvdGV4dD48Y2lyY2xlIGN4PSIyOTIiIGN5PSI1NiIgcj0iMi40IiBmaWxsPSIjMGYxNzJhIi8+PHRleHQgeD0iMjk4IiB5PSI1OS41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj4yPC90ZXh0PjxjaXJjbGUgY3g9IjI5MiIgY3k9Ijg4IiByPSIyLjQiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyOTgiIHk9IjkxLjUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPjM8L3RleHQ+PGNpcmNsZSBjeD0iMjkyIiBjeT0iMTIwIiByPSIyLjQiIGZpbGw9IiMwZjE3MmEiLz48dGV4dCB4PSIyOTgiIHk9IjEyMy41IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj40PC90ZXh0PjxsaW5lIHgxPSIyNDkiIHkxPSI1NiIgeDI9IjI4OSIgeTI9IjU2IiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS40Ii8+PGxpbmUgeDE9IjI0OSIgeTE9Ijc4IiB4Mj0iMjg5IiB5Mj0iODgiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48bGluZSB4MT0iMjQ5IiB5MT0iMTAwIiB4Mj0iMjg5IiB5Mj0iMTIwIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS40Ii8+PGxpbmUgeDE9IjI0OSIgeTE9IjEyMiIgeDI9IjI4OSIgeTI9IjEyMCIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjEuNCIvPjwvc3ZnPg==",
+      "solutionFigureCaption": "Examples of mappings for (a) injective A -> B, (b) non-injective A -> B, and (c) B -> A"
+    },
+    {
+      "id": "ex-1-19",
+      "num": "1.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Give an example of a map (i) which is one-one but not onto (ii) which is not one-one but onto (iii) which is neither one-one nor onto. x–2",
+      "options": [],
+      "answer": "(i) $f : \\mathbb{N} \\to \\mathbb{N},; f(x) = x + 1$\n(ii) $g : \\mathbb{N} \\to \\mathbb{N},; g(1) = 1,; g(x) = x - 1; (x > 1)$\n(iii) $h : \\mathbb{R} \\to \\mathbb{R},; h(x) = x^2$",
+      "answerText": "(i) $f : \\mathbb{N} \\to \\mathbb{N},; f(x) = x + 1$\n(ii) $g : \\mathbb{N} \\to \\mathbb{N},; g(1) = 1,; g(x) = x - 1; (x > 1)$\n(iii) $h : \\mathbb{R} \\to \\mathbb{R},; h(x) = x^2$",
+      "solution": "**(i) One-one, not onto:** $f : \\mathbb{N} \\to \\mathbb{N}$ defined by $f(x) = x + 1$.\n$x_1 + 1 = x_2 + 1 \\implies x_1 = x_2$ (one-one), but $1 \\in \\mathbb{N}$ has no pre-image in $\\mathbb{N}$ (not onto).\n\n**(ii) Onto, not one-one:** $g : \\mathbb{N} \\to \\mathbb{N}$ defined by $g(1) = 1$ and $g(x) = x - 1$ for $x \\ge 2$.\n$g(1) = g(2) = 1$ (not one-one), while every $y \\in \\mathbb{N}$ has pre-image $y + 1$ (onto).\n\n**(iii) Neither one-one nor onto:** $h : \\mathbb{R} \\to \\mathbb{R}$ defined by $h(x) = x^2$.\n$h(-1) = h(1) = 1$ (not one-one), and $-1$ has no real pre-image (not onto)."
+    },
+    {
+      "id": "ex-1-20",
+      "num": "1.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let A = R – {3}, B = R – {1}. Let f: A → B be defined by f (x) = x – 3 ∀ x ∈ A. Then show that f is bijective.",
+      "options": [],
+      "answer": "Proved: $f$ is bijective.",
+      "answerText": "Proved: $f$ is bijective.",
+      "solution": "Given $A = \\mathbb{R} - {3}$, $B = \\mathbb{R} - {1}$, and $f : A \\to B$, $f(x) = \\dfrac{x - 2}{x - 3}$.\n\n- **One-one:** $\\frac{x_1 - 2}{x_1 - 3} = \\frac{x_2 - 2}{x_2 - 3} \\implies (x_1 - 2)(x_2 - 3) = (x_2 - 2)(x_1 - 3) \\implies x_1 = x_2$.\n- **Onto:** For any $y \\in B$, solving $y = \\frac{x - 2}{x - 3}$ gives $x = \\frac{3y - 2}{y - 1}$. Since $y \\neq 1$, $x$ exists and $x \\neq 3$ (else $3y - 2 = 3y - 3$), so $x \\in A$ with $f(x) = y$.\n\nHence, $f$ is bijective."
+    },
+    {
+      "id": "ex-1-21",
+      "num": "1.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $A = [-1, 1]$. Then, discuss whether the following functions defined on $A$ are one-one, onto or bijective: (i) $f(x) = \\dfrac{x}{2}$ (ii) $g(x) = |x|$ (iii) $h(x) = x|x|$ (iv) $k(x) = x^2$.",
+      "options": [],
+      "answer": "(i) f is one-one but not onto, (ii) g is neither one-one nor onto (iii) h is bijective, (iv) k is neither one-one nor onto.",
+      "answerText": "(i) f is one-one but not onto, (ii) g is neither one-one nor onto (iii) h is bijective, (iv) k is neither one-one nor onto.",
+      "solution": "Given $A = [-1, 1]$ and functions from $A$ to $A$:\n\n**(i)** $f(x) = \\dfrac{x}{2}$.\n- **One-one:** $\\frac{x_1}{2} = \\frac{x_2}{2} \\implies x_1 = x_2$.\n- **Not Onto:** Range is $\\left[-\\frac{1}{2}, \\frac{1}{2}\\right] \\neq [-1, 1]$ (e.g., $1 \\in A$ has no pre-image in $A$).\n\n**(ii)** $g(x) = |x|$.\n- **Not One-one:** $g(-1) = g(1) = 1$.\n- **Not Onto:** Range is $[0, 1] \\neq [-1, 1]$ (e.g., $-1$ has no pre-image).\n\n**(iii)** $h(x) = x|x| = \\begin{cases} x^2, & 0 \\le x \\le 1 \\ -x^2, & -1 \\le x < 0 \\end{cases}$.\n- **One-one:** Strictly increasing on $[-1, 1]$, so $h(x_1) = h(x_2) \\implies x_1 = x_2$.\n- **Onto:** For $y \\in [0, 1]$, $x = \\sqrt{y} \\in A$; for $y \\in [-1, 0)$, $x = -\\sqrt{-y} \\in A$.\nHence, $h$ is **bijective**.\n\n**(iv)** $k(x) = x^2$.\n- **Not One-one:** $k(-1) = k(1) = 1$.\n- **Not Onto:** Range is $[0, 1] \\neq [-1, 1]$."
+    },
+    {
+      "id": "ex-1-22",
+      "num": "1.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Each of the following defines a relation on N: (i) x is greater than y, x, y ∈ N (ii) x + y = 10, x, y ∈ N (iii) x y is square of an integer x, y ∈ N (iv) x + 4y = 10 x, y ∈ N. Determine which of the above relations are reflexive, symmetric and transitive.",
+      "options": [],
+      "answer": "(i) transitive (ii) symmetric (iii) reflexive, symmetric and transitive (iv) transitive.",
+      "answerText": "(i) transitive (ii) symmetric (iii) reflexive, symmetric and transitive (iv) transitive.",
+      "solution": "On $\\mathbb{N}$:\n\n**(i)** $x > y$.\n- Not reflexive ($x \\not> x$); not symmetric ($2 > 1$ but $1 \\not> 2$); **transitive** ($x > y$ and $y > z \\implies x > z$).\n\n**(ii)** $x + y = 10$.\n- Not reflexive ($1 + 1 \\neq 10$); **symmetric** ($x + y = 10 \\implies y + x = 10$); not transitive ($(2, 8), (8, 2) \\in R$ but $(2, 2) \\notin R$).\n\n**(iii)** $xy$ is the square of an integer.\n- **Reflexive:** $x \\cdot x = x^2$.\n- **Symmetric:** $xy = k^2 \\implies yx = k^2$.\n- **Transitive:** If $xy = k_1^2$ and $yz = k_2^2$, then $xz = \\left(\\frac{k_1 k_2}{y}\\right)^2$, and since $xz \\in \\mathbb{N}$ is a square of a rational, it is the square of an integer.\nHence, **reflexive, symmetric, and transitive**.\n\n**(iv)** $x + 4y = 10$, i.e., $R = {(6, 1), (2, 2)}$.\n- Not reflexive ($(1, 1) \\notin R$); not symmetric ($(6, 1) \\in R$ yet $(1, 6) \\notin R$); **transitive** (vacuously, since $(6, 1)$ has no continuation from $1$, and $(2, 2)$ only continues with $(2, 2)$)."
+    },
+    {
+      "id": "ex-1-23",
+      "num": "1.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let A = {1, 2, 3,... 9} and R be the relation in A ×A defined by (a, b) R (c, d) if a + d = b + c for (a, b), (c, d) in A ×A. Prove that R is an equivalence relation and also obtain the equivalent class [(2, 5)].",
+      "options": [],
+      "answer": "(2,5) = {(1, 4), (2,5), (3,6), (4,7) (5,8),(6,9)}",
+      "answerText": "(2,5) = {(1, 4), (2,5), (3,6), (4,7) (5,8),(6,9)}",
+      "solution": "Given $A = {1, 2, \\dots, 9}$ and $(a, b) R (c, d) iff a + d = b + c$.\n\n- **Reflexive:** $a + b = b + a \\implies (a, b) R (a, b)$.\n- **Symmetric:** $(a, b) R (c, d) \\implies a + d = b + c \\implies c + b = d + a \\implies (c, d) R (a, b)$.\n- **Transitive:** If $(a, b) R (c, d)$ and $(c, d) R (e, f)$, then $a + d = b + c$ and $c + f = d + e$. Adding:\n$$a + d + c + f = b + c + d + e \\implies a + f = b + e \\implies (a, b) R (e, f)$$\nHence, $R$ is an equivalence relation.\n\nEquivalence class $[(2, 5)]$:\n$$(a, b) R (2, 5) iff a + 5 = b + 2 iff b - a = 3$$\nFor $a, b \\in {1, 2, \\dots, 9}$:\n$$[(2, 5)] = {(1, 4), (2, 5), (3, 6), (4, 7), (5, 8), (6, 9)}$$"
+    },
+    {
+      "id": "ex-1-24",
+      "num": "1.24",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Using the definition, prove that the function f: A → B is invertible if and only if f is both one-one and onto.",
+      "options": [],
+      "answer": "Proved: $f : A \\to B$ is invertible $iff f$ is bijective.",
+      "answerText": "Proved: $f : A \\to B$ is invertible $iff f$ is bijective.",
+      "solution": "($\\Rightarrow$) Suppose $f : A \\to B$ is invertible.\nThen there exists $g : B \\to A$ such that $g \\circ f = I_A$ and $f \\circ g = I_B$.\n- **One-one:** $f(a_1) = f(a_2) \\implies g(f(a_1)) = g(f(a_2)) \\implies a_1 = a_2$.\n- **Onto:** For any $b \\in B$, $a = g(b) \\in A$ satisfies $f(a) = f(g(b)) = b$.\nThus $f$ is both one-one and onto.\n\n($Leftarrow$) Suppose $f : A \\to B$ is both one-one and onto.\nThen every $b \\in B$ has a unique pre-image $a \\in A$ such that $f(a) = b$. Define $g : B \\to A$ by $g(b) = a$.\n- For all $a \\in A$: $(g \\circ f)(a) = g(f(a)) = a \\implies g \\circ f = I_A$.\n- For all $b \\in B$: $(f \\circ g)(b) = f(g(b)) = b \\implies f \\circ g = I_B$.\nHence, $f$ is invertible with $f^{-1} = g$."
+    },
+    {
+      "id": "ex-1-25",
+      "num": "1.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Functions f, g: R → R are defined, respectively, by f (x) = x2 + 3x + 1, g (x) = 2x – 3, find (i) f o g (ii) g o f (iii) f o f (iv) g o g",
+      "options": [],
+      "answer": "(i) (fog)(x) = 4 x 2 – 6 x + 1 (ii) (gof)(x) = 2 x 2 + 6 x – 1 (iii) (fof)(x) = x 4 + 6 x 3 + 14 x 2 + 15 x + 5 (iv) (gog)(x) = 4 x – 9",
+      "answerText": "(i) (fog)(x) = 4 x 2 – 6 x + 1 (ii) (gof)(x) = 2 x 2 + 6 x – 1 (iii) (fof)(x) = x 4 + 6 x 3 + 14 x 2 + 15 x + 5 (iv) (gog)(x) = 4 x – 9",
+      "solution": "Given $f(x) = x^2 + 3x + 1$ and $g(x) = 2x - 3$:\n\n**(i)** $(f \\circ g)(x) = f(2x - 3) = (2x - 3)^2 + 3(2x - 3) + 1 = 4x^2 - 12x + 9 + 6x - 9 + 1 = 4x^2 - 6x + 1$.\n\n**(ii)** $(g \\circ f)(x) = g(x^2 + 3x + 1) = 2(x^2 + 3x + 1) - 3 = 2x^2 + 6x - 1$.\n\n**(iii)** $(f \\circ f)(x) = (x^2 + 3x + 1)^2 + 3(x^2 + 3x + 1) + 1 = x^4 + 6x^3 + 11x^2 + 6x + 1 + 3x^2 + 9x + 4 = x^4 + 6x^3 + 14x^2 + 15x + 5$.\n\n**(iv)** $(g \\circ g)(x) = 2(2x - 3) - 3 = 4x - 9$."
+    },
+    {
+      "id": "ex-1-26",
+      "num": "1.26",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $\\ast$ be the binary operation defined on Q. Find which of the following binary operations are commutative (i) a $\\ast$ b = a – b ∀ a, b ∈ Q (ii) a $\\ast$ b = a2 + b2 ∀ a, b ∈ Q (iii) a $\\ast$ b = a + ab ∀ a, b ∈ Q (iv) a $\\ast$ b = (a – b)2 ∀ a, b ∈ Q",
+      "options": [],
+      "answer": "(ii) & (iv)",
+      "answerText": "(ii) & (iv)",
+      "solution": "A binary operation $\\ast$ on $\\mathbb{Q}$ is commutative if $a \\ast b = b \\ast a$ for all $a, b \\in \\mathbb{Q}$.\n\n- **(i)** $a \\ast b = a - b \\neq b - a = b \\ast a$ (e.g., $2 - 1 \\neq 1 - 2$) — **not commutative**.\n- **(ii)** $a \\ast b = a^2 + b^2 = b^2 + a^2 = b \\ast a$ — **commutative**.\n- **(iii)** $a \\ast b = a + ab$, while $b \\ast a = b + ba$; for $a = 1, b = 2$, $1 \\ast 2 = 3 \\neq 4 = 2 \\ast 1$ — **not commutative**.\n- **(iv)** $a \\ast b = (a - b)^2 = (b - a)^2 = b \\ast a$ — **commutative**.\n\nHence, **(ii) and (iv)** are commutative."
+    },
+    {
+      "id": "ex-1-27",
+      "num": "1.27",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $\\ast$ be binary operation defined on R by $a \\ast b$ = 1 + ab, ∀ a, b ∈ R. Then the operation $\\ast$ is (i) commutative but not associative (ii) associative but not commutative (iii) neither commutative nor associative (iv) both commutative and associative 28 to 47 (M.C.Q.).",
+      "options": [],
+      "answer": "(i)",
+      "answerText": "(i)",
+      "solution": "Given $a \\ast b = 1 + ab$ on $\\mathbb{R}$.\n\n- **Commutative:** $a \\ast b = 1 + ab = 1 + ba = b \\ast a$ for all $a, b \\in \\mathbb{R}$.\n- **Not Associative:** Take $a = 1, b = 2, c = 3$:\n$$(1 \\ast 2) \\ast 3 = (1 + 2) \\ast 3 = 3 \\ast 3 = 1 + 9 = 10$$\n$$1 \\ast (2 \\ast 3) = 1 \\ast (1 + 6) = 1 \\ast 7 = 1 + 7 = 8$$\nSince $10 \\neq 8$, $\\ast$ is not associative.\n\nHence, **(i)** commutative but not associative."
+    },
+    {
+      "id": "ex-1-28",
+      "num": "1.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let T be the set of all triangles in the Euclidean plane, and let a relation R on T be defined as aRb if a is congruent to b ∀ a, b ∈ T. Then R is",
+      "options": [
+        {
+          "key": "a",
+          "text": "reflexive but not transitive"
+        },
+        {
+          "key": "b",
+          "text": "transitive but not symmetric"
+        },
+        {
+          "key": "c",
+          "text": "equivalence"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "**Correct Answer:** (C) — equivalence\n\nCongruence of triangles is reflexive ($a \\cong a$), symmetric ($a \\cong b \\implies b \\cong a$), and transitive ($a \\cong b, b \\cong c \\implies a \\cong c$). Hence $R$ is an equivalence relation."
+    },
+    {
+      "id": "ex-1-29",
+      "num": "1.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Consider the non-empty set consisting of children in a family and a relation R defined as aRb if a is brother of b. Then R is",
+      "options": [
+        {
+          "key": "a",
+          "text": "symmetric but not transitive"
+        },
+        {
+          "key": "b",
+          "text": "transitive but not symmetric"
+        },
+        {
+          "key": "c",
+          "text": "neither symmetric nor transitive"
+        },
+        {
+          "key": "d",
+          "text": "both symmetric and transitive"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — transitive but not symmetric\n\n- **Not Symmetric:** If $a$ is a boy and $b$ is his sister, then $a R b$ holds, but $b$ is sister (not brother) of $a$, so $b \\not R a$.\n- **Transitive:** If $a$ is brother of $b$ and $b$ is brother of $c$, then $a$ is male and shares parents with $c$, so $a$ is brother of $c$."
+    },
+    {
+      "id": "ex-1-30",
+      "num": "1.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The maximum number of equivalence relations on the set A = {1, 2, 3} are",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "3"
+        },
+        {
+          "key": "d",
+          "text": "5"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "**Correct Answer:** (D) — $5$\n\nThe number of equivalence relations on a set equals the number of its partitions (Bell number $B_3$). For $A = {1, 2, 3}$, the $5$ partitions are:\n${{1}, {2}, {3}}$, ${{1, 2}, {3}}$, ${{1, 3}, {2}}$, ${{2, 3}, {1}}$, and ${{1, 2, 3}}$.\n\nHence, the maximum number of equivalence relations is $5$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTI4IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjEyOCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHRleHQgeD0iMTYwIiB5PSIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMS41IiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5BbGwgNSBQYXJ0aXRpb25zIG9mIEEgPSB7MSwgMiwgM308L3RleHQ+CiAgPGcgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4KICAgIDxyZWN0IHg9IjgiIHk9IjMwIiB3aWR0aD0iOTYiIGhlaWdodD0iNDAiIHJ4PSI4IiBmaWxsPSIjZjBmZGZhIiBzdHJva2U9IiMwZTc0OTAiLz48dGV4dCB4PSI1NiIgeT0iNTQiPnsxfSwgezJ9LCB7M308L3RleHQ+CiAgICA8cmVjdCB4PSIxMTIiIHk9IjMwIiB3aWR0aD0iOTYiIGhlaWdodD0iNDAiIHJ4PSI4IiBmaWxsPSIjZjBmZGZhIiBzdHJva2U9IiMwZTc0OTAiLz48dGV4dCB4PSIxNjAiIHk9IjU0Ij57MSwgMn0sIHszfTwvdGV4dD4KICAgIDxyZWN0IHg9IjIxNiIgeT0iMzAiIHdpZHRoPSI5NiIgaGVpZ2h0PSI0MCIgcng9IjgiIGZpbGw9IiNmMGZkZmEiIHN0cm9rZT0iIzBlNzQ5MCIvPjx0ZXh0IHg9IjI2NCIgeT0iNTQiPnsxLCAzfSwgezJ9PC90ZXh0PgogICAgPHJlY3QgeD0iNTYiIHk9Ijc4IiB3aWR0aD0iOTgiIGhlaWdodD0iNDAiIHJ4PSI4IiBmaWxsPSIjZjBmZGZhIiBzdHJva2U9IiMwZTc0OTAiLz48dGV4dCB4PSIxMDUiIHk9IjEwMiI+ezIsIDN9LCB7MX08L3RleHQ+CiAgICA8cmVjdCB4PSIxNjYiIHk9Ijc4IiB3aWR0aD0iOTgiIGhlaWdodD0iNDAiIHJ4PSI4IiBmaWxsPSIjZWVmMmZmIiBzdHJva2U9IiM0MzM4Y2EiLz48dGV4dCB4PSIyMTUiIHk9IjEwMiIgZmlsbD0iIzQzMzhjYSI+ezEsIDIsIDN9PC90ZXh0PgogIDwvZz4KPC9zdmc+",
+      "solutionFigureCaption": "Each equivalence relation on {1, 2, 3} corresponds uniquely to one of its 5 partitions"
+    },
+    {
+      "id": "ex-1-31",
+      "num": "1.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If a relation R on the set {1, 2, 3} be defined by R = {(1, 2)}, then R is",
+      "options": [
+        {
+          "key": "a",
+          "text": "reflexive"
+        },
+        {
+          "key": "b",
+          "text": "transitive"
+        },
+        {
+          "key": "c",
+          "text": "symmetric"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — transitive\n\nGiven $R = {(1, 2)}$ on ${1, 2, 3}$:\n- Not reflexive since $(1, 1) \\notin R$; not symmetric since $(2, 1) \\notin R$.\n- **Transitive** vacuously, as there are no pairs $(a, b), (b, c) \\in R$ with matching middle element."
+    },
+    {
+      "id": "ex-1-32",
+      "num": "1.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let us define a relation R in R as aRb if a ≥ b. Then R is",
+      "options": [
+        {
+          "key": "a",
+          "text": "an equivalence relation"
+        },
+        {
+          "key": "b",
+          "text": "reflexive, transitive but not symmetric"
+        },
+        {
+          "key": "c",
+          "text": "symmetric, transitive but"
+        },
+        {
+          "key": "d",
+          "text": "neither transitive nor reflexive not reflexive but symmetric."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — reflexive, transitive but not symmetric\n\nOn $\\mathbb{R}$ with $a R b iff a \\ge b$:\n- Reflexive ($a \\ge a$) and transitive ($a \\ge b, b \\ge c \\implies a \\ge c$).\n- Not symmetric since $2 \\ge 1$ but $1 \\not\\ge 2$."
+    },
+    {
+      "id": "ex-1-33",
+      "num": "1.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let A = {1, 2, 3} and consider the relation R = {1, 1), (2, 2), (3, 3), (1, 2), (2, 3), (1,3)}. Then R is",
+      "options": [
+        {
+          "key": "a",
+          "text": "reflexive but not symmetric"
+        },
+        {
+          "key": "b",
+          "text": "reflexive but not transitive"
+        },
+        {
+          "key": "c",
+          "text": "symmetric and transitive"
+        },
+        {
+          "key": "d",
+          "text": "neither symmetric, nor transitive"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A) — reflexive but not symmetric\n\nGiven $R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 3), (1, 3)}$ on $A = {1, 2, 3}$:\n- **Reflexive:** Contains $(1, 1), (2, 2), (3, 3)$.\n- **Not Symmetric:** $(1, 2) \\in R$, but $(2, 1) \\notin R$. (It is also transitive, since $(1, 2), (2, 3) \\in R \\implies (1, 3) \\in R$.)"
+    },
+    {
+      "id": "ex-1-34",
+      "num": "1.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The identity element for the binary operation $\\ast$ defined on $\\mathbb{Q} \\setminus \\{0\\}$ as $a \\ast b = \\dfrac{ab}{2}\\; \\forall\\, a, b \\in \\mathbb{Q} \\setminus \\{0\\}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "1"
+        },
+        {
+          "key": "b",
+          "text": "0"
+        },
+        {
+          "key": "c",
+          "text": "2"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "**Correct Answer:** (C) — $2$\n\nGiven $a \\ast b = \\dfrac{ab}{2}$ on $\\mathbb{Q} \\setminus {0}$. For identity element $e$:\n$$a \\ast e = a \\implies \\frac{ae}{2} = a \\implies e = 2 \\quad (\\text{since } a \\neq 0)$$"
+    },
+    {
+      "id": "ex-1-35",
+      "num": "1.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the set A contains 5 elements and the set B contains 6 elements, then the number of one-one and onto mappings from A to B is",
+      "options": [
+        {
+          "key": "a",
+          "text": "720"
+        },
+        {
+          "key": "b",
+          "text": "120"
+        },
+        {
+          "key": "c",
+          "text": "0"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "**Correct Answer:** (C) — $0$\n\nA bijection (one-one and onto mapping) between two finite sets $A$ and $B$ exists only if $n(A) = n(B)$. Since $n(A) = 5 \\neq 6 = n(B)$, the number of bijections is $0$."
+    },
+    {
+      "id": "ex-1-36",
+      "num": "1.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let A = {1, 2, 3,...n} and B = {a, b}. Then the number of surjections from A into B is n",
+      "options": [
+        {
+          "key": "a",
+          "text": "P2"
+        },
+        {
+          "key": "b",
+          "text": "2n – 2"
+        },
+        {
+          "key": "c",
+          "text": "2n – 1"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — $2^n - 2$\n\nTotal functions from $A$ ($n$ elements) to $B = {a, b}$ ($2$ elements) is $2^n$. Excluding the $2$ constant functions (all mapped to $a$, or all mapped to $b$), the number of surjections is $2^n - 2$."
+    },
+    {
+      "id": "ex-1-37",
+      "num": "1.37",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\dfrac{1}{x}\\; \\forall\\, x \\in \\mathbb{R}$. Then $f$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "one-one"
+        },
+        {
+          "key": "b",
+          "text": "onto"
+        },
+        {
+          "key": "c",
+          "text": "bijective"
+        },
+        {
+          "key": "d",
+          "text": "f is not defined x"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(D)",
+      "solution": "**Correct Answer:** (D) — $f$ is not defined\n\nGiven $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = \\dfrac{1}{x}$. At $x = 0 \\in \\mathbb{R}$, $f(0) = \\frac{1}{0}$ is undefined, so $f$ is not a well-defined function on $\\mathbb{R}$."
+    },
+    {
+      "id": "ex-1-38",
+      "num": "1.38",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 3x^2 - 5$ and $g : \\mathbb{R} \\to \\mathbb{R}$ by $g(x) = \\dfrac{x}{x^2 + 1}$. Then $g \\circ f$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "Option A"
+        },
+        {
+          "key": "b",
+          "text": "9 x 4 – 30 x 2 + 26 9 x 4 – 6 x 2 + 26 3x 2 3x 2"
+        },
+        {
+          "key": "c",
+          "text": "Option C"
+        },
+        {
+          "key": "d",
+          "text": "x4 + 2 x2 – 4 9 x 4 + 30 x 2 – 2"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A) — $\\dfrac{3x^2 - 5}{9x^4 - 30x^2 + 26}$\n\nGiven $f(x) = 3x^2 - 5$ and $g(x) = \\dfrac{x}{x^2 + 1}$:\n$$(g \\circ f)(x) = g(3x^2 - 5) = \\frac{3x^2 - 5}{(3x^2 - 5)^2 + 1} = \\frac{3x^2 - 5}{9x^4 - 30x^2 + 26}$$"
+    },
+    {
+      "id": "ex-1-39",
+      "num": "1.39",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Which of the following functions from Z into Z are bijections?",
+      "options": [
+        {
+          "key": "a",
+          "text": "f (x) = x3"
+        },
+        {
+          "key": "b",
+          "text": "f (x) = x + 2"
+        },
+        {
+          "key": "c",
+          "text": "f (x) = 2x + 1"
+        },
+        {
+          "key": "d",
+          "text": "f (x) = x2 + 1"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — $f(x) = x + 2$\n\nOn $\\mathbb{Z} \\to \\mathbb{Z}$:\n- $f(x) = x + 2$: one-one ($x_1 + 2 = x_2 + 2 \\implies x_1 = x_2$) and onto (for any $y \\in \\mathbb{Z}$, $x = y - 2 \\in \\mathbb{Z}$).\n- Others fail surjectivity on $\\mathbb{Z}$ ($x^3 = 2$, $2x + 1 = 2$, $x^2 + 1 = 0$ have no integer solutions)."
+    },
+    {
+      "id": "ex-1-40",
+      "num": "1.40",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let f: R → R be the functions defined by f (x) = x3 + 5. Then f –1 (x) is 1 1",
+      "options": [
+        {
+          "key": "a",
+          "text": "(x + 5) 3"
+        },
+        {
+          "key": "b",
+          "text": "(x – 5) 3"
+        },
+        {
+          "key": "c",
+          "text": "(5 – x) 3"
+        },
+        {
+          "key": "d",
+          "text": "5 – x"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — $(x - 5)^{1/3}$\n\nLet $y = x^3 + 5 \\implies x^3 = y - 5 \\implies x = (y - 5)^{1/3}$. Thus $f^{-1}(x) = (x - 5)^{1/3}$."
+    },
+    {
+      "id": "ex-1-41",
+      "num": "1.41",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let f: A → B and g: B → C be the bijective functions. Then (g o f)–1 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "f –1 o g–1"
+        },
+        {
+          "key": "b",
+          "text": "f o g"
+        },
+        {
+          "key": "c",
+          "text": "g –1 o f–1"
+        },
+        {
+          "key": "d",
+          "text": "g o f 3 3x + 2"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A) — $f^{-1} \\circ g^{-1}$\n\nFor bijections $f : A \\to B$ and $g : B \\to C$:\n$$(g \\circ f) \\circ (f^{-1} \\circ g^{-1}) = g \\circ (f \\circ f^{-1}) \\circ g^{-1} = g \\circ I_B \\circ g^{-1} = I_C$$\nSimilarly $(f^{-1} \\circ g^{-1}) \\circ (g \\circ f) = I_A$. Hence $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$."
+    },
+    {
+      "id": "ex-1-42",
+      "num": "1.42",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let f: R –  → R be defined by f (x) = 5 x – 3. Then 5  –1",
+      "options": [
+        {
+          "key": "a",
+          "text": "f (x) = f (x)"
+        },
+        {
+          "key": "b",
+          "text": "f –1 (x) = – f (x)"
+        },
+        {
+          "key": "c",
+          "text": "(fof)x=–x"
+        },
+        {
+          "key": "d",
+          "text": "f –1 (x) = f (x) x,if x is rational"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A) — $f^{-1}(x) = f(x)$\n\nGiven $f(x) = \\dfrac{3x + 2}{5x - 3}$. Let $y = \\frac{3x + 2}{5x - 3}$:\n$$5xy - 3y = 3x + 2 \\implies x(5y - 3) = 3y + 2 \\implies x = \\frac{3y + 2}{5y - 3}$$\nThus $f^{-1}(x) = \\dfrac{3x + 2}{5x - 3} = f(x)$."
+    },
+    {
+      "id": "ex-1-43",
+      "num": "1.43",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let f: [0, 1] → [0, 1] be defined by f (x) = 1 – x, if x isirrational Then (f o f) x is",
+      "options": [
+        {
+          "key": "a",
+          "text": "constant"
+        },
+        {
+          "key": "b",
+          "text": "1 + x"
+        },
+        {
+          "key": "c",
+          "text": "x"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(C)",
+      "solution": "**Correct Answer:** (C) — $x$\n\n- If $x \\in [0, 1]$ is rational: $f(x) = x$ (rational) $\\implies f(f(x)) = f(x) = x$.\n- If $x \\in [0, 1]$ is irrational: $f(x) = 1 - x$ (irrational) $\\implies f(f(x)) = 1 - (1 - x) = x$.\n\nHence, $(f \\circ f)(x) = x$ for all $x \\in [0, 1]$."
+    },
+    {
+      "id": "ex-1-44",
+      "num": "1.44",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let f: [2, ∞) → R be the function defined by f (x) = x2 – 4x + 5, then the range of f is (A) R (B) [1, ∞) (C) [4, ∞) (B) [5, ∞) 2 x –1",
+      "options": [],
+      "answer": "B",
+      "answerText": "B",
+      "solution": "Given $f : [2, \\infty) \\to \\mathbb{R}$, $f(x) = x^2 - 4x + 5 = (x - 2)^2 + 1$.\n\nFor $x \\ge 2$, $(x - 2)^2 \\ge 0$, so $f(x) \\ge 1$, taking all values in $[1, \\infty)$.\nHence, the range of $f$ is $[1, \\infty)$ — option **(B)**."
+    },
+    {
+      "id": "ex-1-45",
+      "num": "1.45",
+      "tag": "MCQ",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Let $f : \\mathbb{N} \\to \\mathbb{R}$ be the function defined by $f(x) = \\dfrac{2x - 1}{2}$ and $g : \\mathbb{Q} \\to \\mathbb{R}$ be another function defined by $g(x) = x + 2$. Then $(g \\circ f)\\left(\\dfrac{3}{2}\\right)$ is",
+      "options": [],
+      "answer": "D",
+      "answerText": "D",
+      "solution": "Given $f : \\mathbb{N} \\to \\mathbb{R}$, $f(x) = \\dfrac{2x - 1}{2}$ and $g : \\mathbb{Q} \\to \\mathbb{R}$, $g(x) = x + 2$.\n\nThe expression asked is $(g \\circ f)\\left(\\dfrac{3}{2}\\right)$. But $\\dfrac{3}{2} \\notin \\mathbb{N}$, the domain of $f$, so $(g \\circ f)\\left(\\dfrac{3}{2}\\right)$ is not defined.\n\nHence, option **(D)** none of these."
+    },
+    {
+      "id": "ex-1-46",
+      "num": "1.46",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let f: R → R be defined by 2x: x > 3 f (x) = x 2:1< x ≤ 3 3 x: x ≤1 Then f (– 1) + f (2) + f (4) is",
+      "options": [
+        {
+          "key": "a",
+          "text": "9"
+        },
+        {
+          "key": "b",
+          "text": "14"
+        },
+        {
+          "key": "c",
+          "text": "5"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(A)",
+      "solution": "**Correct Answer:** (A) — $9$\n\nUsing the piecewise definition of $f(x)$:\n- $f(-1) = 3(-1) = -3$ (since $-1 \\le 1$)\n- $f(2) = 2^2 = 4$ (since $1 < 2 \\le 3$)\n- $f(4) = 2(4) = 8$ (since $4 > 3$)\n\nTherefore, $f(-1) + f(2) + f(4) = -3 + 4 + 8 = 9$."
+    },
+    {
+      "id": "ex-1-47",
+      "num": "1.47",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let f: R → R be given by f (x) = tan x. Then f –1 (1) is p p",
+      "options": [
+        {
+          "key": "a",
+          "text": "Option A"
+        },
+        {
+          "key": "b",
+          "text": "{n π +: n ∈ Z} 4 4"
+        },
+        {
+          "key": "c",
+          "text": "does not exist"
+        },
+        {
+          "key": "d",
+          "text": "none of these"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(B)",
+      "solution": "**Correct Answer:** (B) — $\\left\\{n\\pi + \\dfrac{\\pi}{4} : n \\in \\mathbb{Z}\\right\\}$\n\nThe pre-image set $f^{-1}(1)$ is all $x \\in \\mathbb{R}$ such that $\\tan x = 1 = \\tan\\frac{\\pi}{4}$:\n$$x = n\\pi + \\frac{\\pi}{4}, \\quad n \\in \\mathbb{Z}$$"
+    },
+    {
+      "id": "ex-1-48",
+      "num": "1.48",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let the relation R be defined in N by aRb if 2a + 3b = 30. Then R = ______.",
+      "options": [],
+      "answer": "R = {(3,8), (6,6), (9, 4), (12,2)}",
+      "answerText": "R = {(3,8), (6,6), (9, 4), (12,2)}",
+      "solution": "Given $2a + 3b = 30$ with $a, b \\in \\mathbb{N} \\implies b = \\dfrac{30 - 2a}{3} = 10 - \\dfrac{2a}{3}$.\n\nFor $b \\in \\mathbb{N}$, $a$ must be a multiple of $3$ with $10 - \\frac{2a}{3} \\ge 1 \\implies a \\le 13.5$:\n- $a = 3 \\implies b = 8$\n- $a = 6 \\implies b = 6$\n- $a = 9 \\implies b = 4$\n- $a = 12 \\implies b = 2$\n\nHence, $R = {(3, 8), (6, 6), (9, 4), (12, 2)}$."
+    },
+    {
+      "id": "ex-1-49",
+      "num": "1.49",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let the relation R be defined on the set A = {1, 2, 3, 4, 5} by R = {(a, b): |a2 – b2| < 8. Then R is given by _______.",
+      "options": [],
+      "answer": "R = {(1,1), (1, 2), (2,1),(2, 2),(2,3), (3,2), (3,3), (3,4), (4,3), (4,4), (5,5)}",
+      "answerText": "R = {(1,1), (1, 2), (2,1),(2, 2),(2,3), (3,2), (3,3), (3,4), (4,3), (4,4), (5,5)}",
+      "solution": "Squares of elements of $A = {1, 2, 3, 4, 5}$ are $1, 4, 9, 16, 25$. Selecting all pairs $(a, b)$ with $|a^2 - b^2| < 8$:\n- Diagonal pairs ($|a^2 - b^2| = 0$): $(1, 1), (2, 2), (3, 3), (4, 4), (5, 5)$.\n- Adjacent pairs: $|1 - 4| = 3 < 8 \\implies (1, 2), (2, 1)$; $|4 - 9| = 5 < 8 \\implies (2, 3), (3, 2)$; $|9 - 16| = 7 < 8 \\implies (3, 4), (4, 3)$.\n- $|16 - 25| = 9 \\not< 8$ and all non-adjacent pairs have difference $\\ge 8$.\n\nHence, $R = {(1, 1), (1, 2), (2, 1), (2, 2), (2, 3), (3, 2), (3, 3), (3, 4), (4, 3), (4, 4), (5, 5)}$."
+    },
+    {
+      "id": "ex-1-50",
+      "num": "1.50",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let f = {(1, 2), (3, 5), (4, 1) and g = {(2, 3), (5, 1), (1, 3)}. Then g o f = ______ and f o g = ______. x",
+      "options": [],
+      "answer": "gof = {(1,3), (3,1), (4,3)} and fog = {(2,5), (5, 2), (1,5)} x",
+      "answerText": "gof = {(1,3), (3,1), (4,3)} and fog = {(2,5), (5, 2), (1,5)} x",
+      "solution": "Given $f = {(1, 2), (3, 5), (4, 1)}$ and $g = {(2, 3), (5, 1), (1, 3)}$:\n\n- $g \\circ f$: $g(f(1)) = g(2) = 3$, $g(f(3)) = g(5) = 1$, $g(f(4)) = g(1) = 3 \\implies g \\circ f = {(1, 3), (3, 1), (4, 3)}$.\n- $f \\circ g$: $f(g(2)) = f(3) = 5$, $f(g(5)) = f(1) = 2$, $f(g(1)) = f(3) = 5 \\implies f \\circ g = {(2, 5), (5, 2), (1, 5)}$."
+    },
+    {
+      "id": "ex-1-51",
+      "num": "1.51",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\dfrac{x}{\\sqrt{1 + x^2}}$. Then $(f \\circ f \\circ f)(x) = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ }$",
+      "options": [],
+      "answer": "(fofof)(x) =",
+      "answerText": "(fofof)(x) =",
+      "solution": "Given $f(x) = \\dfrac{x}{\\sqrt{1 + x^2}}$:\n\n$$(f \\circ f)(x) = f\\left(\\frac{x}{\\sqrt{1 + x^2}}\\right) = \\frac{\\dfrac{x}{\\sqrt{1 + x^2}}}{\\sqrt{1 + \\dfrac{x^2}{1 + x^2}}} = \\frac{x}{\\sqrt{1 + 2x^2}}$$\n\n$$(f \\circ f \\circ f)(x) = f\\left(\\frac{x}{\\sqrt{1 + 2x^2}}\\right) = \\frac{\\dfrac{x}{\\sqrt{1 + 2x^2}}}{\\sqrt{1 + \\dfrac{x^2}{1 + 2x^2}}} = \\frac{x}{\\sqrt{1 + 3x^2}}$$"
+    },
+    {
+      "id": "ex-1-52",
+      "num": "1.52",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $f(x) = \\left(4 - (x - 7)^3\\right)^{1/5}$, then $f^{-1}(x) = \\text{\\_ \\_ \\_ \\_ \\_ \\_ \\_ }$.",
+      "options": [],
+      "answer": "f –1 (x) = 7 + (4 – x) 3x 2 + 1",
+      "answerText": "f –1 (x) = 7 + (4 – x) 3x 2 + 1",
+      "solution": "Given $f(x) = \\left(4 - (x - 7)^3\\right)^{1/5}$. Let $y = f(x)$:\n$$y^5 = 4 - (x - 7)^3 \\implies (x - 7)^3 = 4 - y^5 \\implies x = 7 + (4 - y^5)^{1/3}$$\nHence, $f^{-1}(x) = 7 + (4 - x^5)^{1/3}$."
+    },
+    {
+      "id": "ex-1-53",
+      "num": "1.53",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let R = {(3, 1), (1, 3), (3, 3)} be a relation defined on the set A = {1, 2, 3}. Then R is symmetric, transitive but not reflexive.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Although $R = {(3, 1), (1, 3), (3, 3)}$ is symmetric and not reflexive, it is not transitive: $(1, 3) \\in R$ and $(3, 1) \\in R$, yet $(1, 1) \\notin R$."
+    },
+    {
+      "id": "ex-1-54",
+      "num": "1.54",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let f: R → R be the function defined by f (x) = sin (3x+2) ∀ x ∈ R. Then f is invertible.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** $f(x) = \\sin(3x + 2)$ on $\\mathbb{R} \\to \\mathbb{R}$ is periodic (not one-one) and has range $[-1, 1] \\neq \\mathbb{R}$ (not onto), so it is not invertible."
+    },
+    {
+      "id": "ex-1-55",
+      "num": "1.55",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Every relation which is symmetric and transitive is also reflexive.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** Counterexample: on $A = {1, 2, 3}$, $R = {(1, 1), (2, 2), (1, 2), (2, 1)}$ is symmetric and transitive, but not reflexive since $(3, 3) \\notin R$."
+    },
+    {
+      "id": "ex-1-56",
+      "num": "1.56",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "An integer m is said to be related to another integer n if m is a integral multiple of n. This relation in Z is reflexive, symmetric and transitive.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. The relation \"$m$ is an integral multiple of $n$\" is reflexive and transitive, but not symmetric: $4$ is a multiple of $2$ ($(4, 2) \\in R$), whereas $2$ is not an integral multiple of $4$ ($(2, 4) \\notin R$)."
+    },
+    {
+      "id": "ex-1-57",
+      "num": "1.57",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "State True or False: (57) Let $A = \\{0, 1\\}$ and $\\mathbb{N}$ be the set of natural numbers. Then the mapping $f : \\mathbb{N} \\to A$ defined by $f(2n - 1) = 0$, $f(2n) = 1$, $\\forall\\, n \\in \\mathbb{N}$, is onto. (58) The relation $R$ on the set $A = \\{1, 2, 3\\}$ defined as $R = \\{(1, 1), (1, 2), (2, 1), (3, 3)\\}$ is reflexive, symmetric and transitive.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**(57)** **True.** Every element of $A = \\{0, 1\\}$ has a pre-image in $\\mathbb{N}$: every odd natural number maps to $0$ and every even natural number maps to $1$. Hence $f$ is onto.\n\n**(58)** **False.** $R = \\{(1, 1), (1, 2), (2, 1), (3, 3)\\}$ does not contain $(2, 2)$, so $R$ is not reflexive."
+    },
+    {
+      "id": "ex-1-59",
+      "num": "1.59",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The composition of functions is commutative.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** In general, $f \\circ g \\neq g \\circ f$. For example, if $f(x) = x^2$ and $g(x) = x + 1$, then $(f \\circ g)(x) = (x + 1)^2$ while $(g \\circ f)(x) = x^2 + 1$."
+    },
+    {
+      "id": "ex-1-60",
+      "num": "1.60",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The composition of functions is associative.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**True.** For any functions $f : A \\to B$, $g : B \\to C$, $h : C \\to D$ and any $x \\in A$:\n$$((h \\circ g) \\circ f)(x) = (h \\circ g)(f(x)) = h(g(f(x))) = (h \\circ (g \\circ f))(x)$$"
+    },
+    {
+      "id": "ex-1-61",
+      "num": "1.61",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Every function is invertible.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** A function is invertible if and only if it is bijective (both one-one and onto). For instance, $f : \\mathbb{R} \\to \\mathbb{R},; f(x) = x^2$ is not invertible."
+    },
+    {
+      "id": "ex-1-62",
+      "num": "1.62",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A binary operation on a set has always the identity element.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**False.** Not every binary operation has an identity element. For example, addition on $\\mathbb{N} = {1, 2, 3, \\dots}$ has no identity element since $0 \\notin \\mathbb{N}$."
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch9-sequences-and-series",
+  "chapterTitle": "Sequences and Series",
+  "section": "exemplar",
+  "count": 36,
+  "questions": [
+    {
+      "id": "ex-9-1",
+      "num": "9.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The first term of an A.P. is $a$, and the sum of the first $p$ terms is zero. Show that the sum of its next $q$ terms is $-\\dfrac{a(p + q)q}{p - 1}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Given $S_p = \\dfrac{p}{2}[2a + (p - 1)d] = 0 \\implies d = -\\dfrac{2a}{p - 1}$.\n\nSum of next $q$ terms $= S_{p+q} - S_p = \\dfrac{p+q}{2}\\left[2a - \\dfrac{2a(p+q-1)}{p-1}\\right] = -\\dfrac{a(p + q)q}{p - 1}$."
+    },
+    {
+      "id": "ex-9-2",
+      "num": "9.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A man saved Rs 66000 in 20 years. In each succeeding year after the first year he saved Rs 200 more than what he saved in the previous year. How much did he save in the first year?",
+      "options": [],
+      "answer": "Rs $1400$",
+      "answerText": "Rs $1400$",
+      "solution": "Here $n = 20, d = 200, S_{20} = 66000$.\n$10(2a + 3800) = 66000 \\implies 2a = 2800 \\implies a = \\text{Rs } 1400$."
+    },
+    {
+      "id": "ex-9-3",
+      "num": "9.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A man accepts a position with an initial salary of Rs 5200 per month. It is understood that he will receive an automatic increase of Rs 320 in the very next month and each month thereafter. (a) Find his salary for the tenth month (b) What is his total earnings during the first year?",
+      "options": [],
+      "answer": "(a) Rs $8080$; (b) Rs $83520$",
+      "answerText": "(a) Rs $8080$; (b) Rs $83520$",
+      "solution": "Here $a = 5200, d = 320$.\n(a) $a_{10} = 5200 + 9(320) = \\text{Rs } 8080$.\n(b) $S_{12} = 6[2(5200) + 11(320)] = 6 \\times 13920 = \\text{Rs } 83520$."
+    },
+    {
+      "id": "ex-9-4",
+      "num": "9.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the $p$th and $q$th terms of a G.P. are $q$ and $p$ respectively, show that its $(p + q)$th term is $\\left(\\dfrac{q^p}{p^q}\\right)^{\\frac{1}{p-q}}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Let $AR^{p-1} = q$ and $AR^{q-1} = p$. Dividing gives $R = \\left(\\dfrac{q}{p}\\right)^{\\frac{1}{p-q}}$.\n\nThen $a_{p+q} = (AR^{p-1})R^q = q\\left(\\dfrac{q}{p}\\right)^{\\frac{q}{p-q}} = \\left(\\dfrac{q^p}{p^q}\\right)^{\\frac{1}{p-q}}$."
+    },
+    {
+      "id": "ex-9-5",
+      "num": "9.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A carpenter was hired to build 192 window frames. The first day he made five frames and each day, thereafter he made two more frames than he made the day before. How many days did it take him to finish the job?",
+      "options": [],
+      "answer": "$12$ days",
+      "answerText": "$12$ days",
+      "solution": "Here $a = 5, d = 2, S_n = 192$.\n$\\dfrac{n}{2}[10 + 2(n - 1)] = 192 \\implies n^2 + 4n - 192 = 0 \\implies (n + 16)(n - 12) = 0 \\implies n = 12$ days."
+    },
+    {
+      "id": "ex-9-6",
+      "num": "9.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "We know the sum of the interior angles of a triangle is 180°. Show that the sums of the interior angles of polygons with 3, 4, 5, 6,... sides form an arithmetic progression. Find the sum of the interior angles for a 21 sided polygon.",
+      "options": [],
+      "answer": "$3420^\\circ$",
+      "answerText": "$3420^\\circ$",
+      "solution": "Interior angle sum of an $m$-gon is $(m - 2)180^\\circ$, giving $180^\\circ, 360^\\circ, 540^\\circ, \\dots$ (A.P. with $a = d = 180^\\circ$).\n\nFor $m = 21$: $(21 - 2) \\times 180^\\circ = 3420^\\circ$."
+    },
+    {
+      "id": "ex-9-7",
+      "num": "9.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A side of an equilateral triangle is 20cm long. A second equilateral triangle is inscribed in it by joining the mid points of the sides of the first triangle. The process is continued as shown in the accompanying diagram. Find the perimeter of the sixth inscribed equilateral triangle.",
+      "options": [],
+      "answer": "$\\dfrac{15}{8}\\text{ cm}$",
+      "answerText": "$\\dfrac{15}{8}\\text{ cm}$",
+      "solution": "Each inscribed triangle has side half the previous one, forming a G.P. with $a = 20\\text{ cm}, r = \\dfrac{1}{2}$.\n\nSide of 6th triangle $= 20\\left(\\dfrac{1}{2}\\right)^5 = \\dfrac{5}{8}\\text{ cm}$.\nPerimeter $= 3 \\times \\dfrac{5}{8} = \\dfrac{15}{8}\\text{ cm}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjIwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHBvbHlnb24gcG9pbnRzPSIxNTAsMTggMzUsMjAwIDI2NSwyMDAiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjA2KSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDxwb2x5Z29uIHBvaW50cz0iOTIuNSwxMDkgMjA3LjUsMTA5IDE1MCwyMDAiIGZpbGw9InJnYmEoNjcsNTYsMjAyLDAuMDgpIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHBvbHlnb24gcG9pbnRzPSIxNTAsMTA5IDEyMS4yNSwxNTQuNSAxNzguNzUsMTU0LjUiIGZpbGw9InJnYmEoMjIwLDM4LDM4LDAuMDkpIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMTUwIiB5PSIyMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPlNpZGUgYeKCgSA9IDIwIGNtLCBh4oKCID0gMTAgY20sIGHigoMgPSA1IGNtLCAuLi48L3RleHQ+CiAgPHRleHQgeD0iMTUwIiB5PSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMC41IiBmaWxsPSIjMGU3NDkwIiBmb250LXdlaWdodD0iNjAwIj5U4oKBICgyMCBjbSk8L3RleHQ+CiAgPHRleHQgeD0iMjIwIiB5PSIxMDYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI2MDAiPlTigoIgKDEwIGNtKTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-9-8",
+      "num": "9.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a potato race 20 potatoes are placed in a line at intervals of 4 metres with the first potato 24 metres from the starting point. A contestant is required to bring the potatoes back to the starting place one at a time. How far would he run in bringing back all the potatoes?",
+      "options": [],
+      "answer": "$2480\\text{ m}$",
+      "answerText": "$2480\\text{ m}$",
+      "solution": "Round-trip distances form an A.P.: $48, 56, 64, \\dots$ ($a = 48, d = 8, n = 20$).\n\nTotal distance $= S_{20} = 10[96 + 19(8)] = 2480\\text{ m}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMTI1IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjEyNSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgogIDxsaW5lIHgxPSIyNSIgeTE9Ijc1IiB4Mj0iMzIwIiB5Mj0iNzUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogIDxjaXJjbGUgY3g9IjQwIiBjeT0iNzUiIHI9IjUiIGZpbGw9IiNkYzI2MjYiLz4KICA8dGV4dCB4PSI0MCIgeT0iOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+U3RhcnQ8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMTMwIiBjeT0iNzUiIHI9IjQiIGZpbGw9IiMwZTc0OTAiLz4KICA8dGV4dCB4PSIxMzAiIHk9Ijk1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIj5Q4oKBICgyNG0pPC90ZXh0PgogIDxjaXJjbGUgY3g9IjE4NSIgY3k9Ijc1IiByPSI0IiBmaWxsPSIjMGU3NDkwIi8+CiAgPHRleHQgeD0iMTg1IiB5PSI5NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSI+UOKCgiAoMjhtKTwvdGV4dD4KICA8Y2lyY2xlIGN4PSIyNDAiIGN5PSI3NSIgcj0iNCIgZmlsbD0iIzBlNzQ5MCIvPgogIDx0ZXh0IHg9IjI0MCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZjE3MmEiPlDigoMgKDMybSk8L3RleHQ+CiAgPHRleHQgeD0iMjc4IiB5PSI3OSIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzBmMTcyYSI+Li4uPC90ZXh0PgogIDxjaXJjbGUgY3g9IjMwMiIgY3k9Ijc1IiByPSI0IiBmaWxsPSIjNDMzOGNhIi8+CiAgPHRleHQgeD0iMzAyIiB5PSI5NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSI+UOKCguKCgDwvdGV4dD4KICA8cGF0aCBkPSJNIDQwIDY1IFEgODUgMzUgMTMwIDY1IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSIzLDIiLz4KICA8dGV4dCB4PSI4NSIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI2MDAiPjI0IG08L3RleHQ+CiAgPHBhdGggZD0iTSAxMzAgNjUgUSAxNTcgNDggMTg1IDY1IiBmaWxsPSJub25lIiBzdHJva2U9IiM0MzM4Y2EiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgPHRleHQgeD0iMTU3IiB5PSI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSI+NCBtPC90ZXh0PgogIDx0ZXh0IHg9IjE3MCIgeT0iMTE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI2MDAiPlJvdW5kIHRyaXBzOiA0OCwgNTYsIDY0LCAuLi4gKDIwIHRlcm1zLCBBLlAuKTwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-9-9",
+      "num": "9.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a cricket tournament 16 school teams participated. A sum of Rs 8000 is to be awarded among themselves as prize money. If the last placed team is awarded Rs 275 in prize money and the award increases by the same amount for successive finishing places, how much amount will the first place team receive?",
+      "options": [],
+      "answer": "Rs $725$",
+      "answerText": "Rs $725$",
+      "solution": "Here $n = 16$, $a = 275$, $S_{16} = 8000$.\n$8(275 + l) = 8000 \\implies l = \\text{Rs } 725$."
+    },
+    {
+      "id": "ex-9-10",
+      "num": "9.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If $a_1, a_2, a_3, \\dots, a_n$ are in A.P., where $a_i > 0$ for all $i$, show that $\\dfrac{1}{\\sqrt{a_1} + \\sqrt{a_2}} + \\dfrac{1}{\\sqrt{a_2} + \\sqrt{a_3}} + \\dots + \\dfrac{1}{\\sqrt{a_{n-1}} + \\sqrt{a_n}} = \\dfrac{n - 1}{\\sqrt{a_1} + \\sqrt{a_n}}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Rationalising each term with $d = a_{k+1} - a_k$ gives $\\dfrac{\\sqrt{a_{k+1}} - \\sqrt{a_k}}{d}$.\n\nTelescoping sum $= \\dfrac{\\sqrt{a_n} - \\sqrt{a_1}}{d} = \\dfrac{a_n - a_1}{d(\\sqrt{a_n} + \\sqrt{a_1})} = \\dfrac{n - 1}{\\sqrt{a_1} + \\sqrt{a_n}}$."
+    },
+    {
+      "id": "ex-9-11",
+      "num": "9.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the sum of the series $(3^3 - 2^3) + (5^3 - 4^3) + (7^3 - 6^3) + \\dots$ to (i) $n$ terms, (ii) $10$ terms.",
+      "options": [],
+      "answer": "(i) $4n^3 + 9n^2 + 6n$; (ii) $4960$",
+      "answerText": "(i) $4n^3 + 9n^2 + 6n$; (ii) $4960$",
+      "solution": "$T_k = (2k + 1)^3 - (2k)^3 = 12k^2 + 6k + 1$.\n(i) $S_n = 12 \\cdot \\dfrac{n(n+1)(2n+1)}{6} + 6 \\cdot \\dfrac{n(n+1)}{2} + n = 4n^3 + 9n^2 + 6n$.\n(ii) $S_{10} = 4000 + 900 + 60 = 4960$."
+    },
+    {
+      "id": "ex-9-12",
+      "num": "9.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the $r$th term of an A.P. sum of whose first $n$ terms is $2n + 3n^2$.",
+      "options": [],
+      "answer": "$T_r = 6r - 1$",
+      "answerText": "$T_r = 6r - 1$",
+      "solution": "$T_r = S_r - S_{r-1} = (2r + 3r^2) - [2(r - 1) + 3(r - 1)^2] = 6r - 1$."
+    },
+    {
+      "id": "ex-9-13",
+      "num": "9.13",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $A$ is the arithmetic mean and $G_1, G_2$ be two geometric means between any two numbers, then prove that $2A = \\dfrac{G_1^2}{G_2} + \\dfrac{G_2^2}{G_1}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "Let the numbers be $a, b$. Since $a, G_1, G_2, b$ are in G.P., $a = \\dfrac{G_1^2}{G_2}$ and $b = \\dfrac{G_2^2}{G_1}$.\nAdding: $2A = a + b = \\dfrac{G_1^2}{G_2} + \\dfrac{G_2^2}{G_1}$."
+    },
+    {
+      "id": "ex-9-14",
+      "num": "9.14",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $\\theta_1, \\theta_2, \\theta_3, \\dots, \\theta_n$ are in A.P., whose common difference is $d$, show that $\\sec\\theta_1\\sec\\theta_2 + \\sec\\theta_2\\sec\\theta_3 + \\dots + \\sec\\theta_{n-1}\\sec\\theta_n = \\dfrac{\\tan\\theta_n - \\tan\\theta_1}{\\sin d}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "$\\sec\\theta_k \\sec\\theta_{k+1} = \\dfrac{\\sin(\\theta_{k+1} - \\theta_k)}{\\sin d \\cos\\theta_k \\cos\\theta_{k+1}} = \\dfrac{\\tan\\theta_{k+1} - \\tan\\theta_k}{\\sin d}$.\nSumming from $k = 1$ to $n - 1$ telescopes to $\\dfrac{\\tan\\theta_n - \\tan\\theta_1}{\\sin d}$."
+    },
+    {
+      "id": "ex-9-15",
+      "num": "9.15",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If the sum of $p$ terms of an A.P. is $q$ and the sum of $q$ terms is $p$, show that the sum of $p + q$ terms is $-(p + q)$. Also, find the sum of first $p - q$ terms ($p > q$).",
+      "options": [],
+      "answer": "$S_{p-q} = (p - q)\\left(1 + \\dfrac{2q}{p}\\right)$",
+      "answerText": "$S_{p-q} = (p - q)\\left(1 + \\dfrac{2q}{p}\\right)$",
+      "solution": "From $2a + (p - 1)d = \\dfrac{2q}{p}$ and $2a + (q - 1)d = \\dfrac{2p}{q}$, subtracting gives $d = -\\dfrac{2(p + q)}{pq}$.\n\nThen $S_{p+q} = \\dfrac{p+q}{2}\\left[\\dfrac{2q}{p} - \\dfrac{2(p+q)}{p}\\right] = -(p + q)$,\nand $S_{p-q} = \\dfrac{p-q}{2}\\left[\\dfrac{2q}{p} + \\dfrac{2(p+q)}{p}\\right] = (p - q)\\left(1 + \\dfrac{2q}{p}\\right)$."
+    },
+    {
+      "id": "ex-9-16",
+      "num": "9.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If $p$th, $q$th, and $r$th terms of an A.P. and G.P. are both $a, b$ and $c$ respectively, show that $a^{b-c} \\cdot b^{c-a} \\cdot c^{a-b} = 1$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "From the A.P., $b - c = (q - r)d$, $c - a = (r - p)d$, $a - b = (p - q)d$.\nFrom the G.P., $a = AR^{p-1}, b = AR^{q-1}, c = AR^{r-1}$.\n\nThen $a^{b-c} b^{c-a} c^{a-b} = A^0 R^{d[(p-1)(q-r)+(q-1)(r-p)+(r-1)(p-q)]} = 1$."
+    },
+    {
+      "id": "ex-9-17",
+      "num": "9.17",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the sum of $n$ terms of an A.P. is given by $S_n = 3n + 2n^2$, then the common difference of the A.P. is",
+      "options": [
+        {
+          "key": "a",
+          "text": "3"
+        },
+        {
+          "key": "b",
+          "text": "2"
+        },
+        {
+          "key": "c",
+          "text": "6"
+        },
+        {
+          "key": "d",
+          "text": "4"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$4$",
+      "solution": "$a_1 = S_1 = 5$, $S_2 = 14 \\implies a_2 = 9$, so $d = a_2 - a_1 = 4$. Correct option: (d)."
+    },
+    {
+      "id": "ex-9-18",
+      "num": "9.18",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The third term of G.P. is 4. The product of its first 5 terms is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$4^3$"
+        },
+        {
+          "key": "b",
+          "text": "$4^4$"
+        },
+        {
+          "key": "c",
+          "text": "$4^5$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$4^5$",
+      "solution": "With terms $\\dfrac{a}{r^2}, \\dfrac{a}{r}, a, ar, ar^2$ and $a = 4$, product $= a^5 = 4^5$. Correct option: (c)."
+    },
+    {
+      "id": "ex-9-19",
+      "num": "9.19",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If 9 times the 9th term of an A.P. is equal to 13 times the 13th term, then the 22nd term of the A.P. is",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "22"
+        },
+        {
+          "key": "c",
+          "text": "220"
+        },
+        {
+          "key": "d",
+          "text": "198"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$0$",
+      "solution": "$9(a + 8d) = 13(a + 12d) \\implies 4(a + 21d) = 0 \\implies a_{22} = 0$. Correct option: (a)."
+    },
+    {
+      "id": "ex-9-20",
+      "num": "9.20",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $x, 2y, 3z$ are in A.P., where the distinct numbers $x, y, z$ are in G.P., then the common ratio of the G.P. is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$3$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$2$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{2}$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\dfrac{1}{3}$",
+      "solution": "Put $y = xr, z = xr^2$ ($r \\neq 1$). Then $4xr = x + 3xr^2 \\implies (3r - 1)(r - 1) = 0 \\implies r = \\dfrac{1}{3}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-9-21",
+      "num": "9.21",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If in an A.P., $S_n = qn^2$ and $S_m = qm^2$, where $S_r$ denotes the sum of $r$ terms of the A.P., then $S_q$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{q^3}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$mnq$"
+        },
+        {
+          "key": "c",
+          "text": "$q^3$"
+        },
+        {
+          "key": "d",
+          "text": "$(m + n)q^2$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$q^3$",
+      "solution": "Since $S_r = qr^2$ for all $r$, $S_q = q(q^2) = q^3$. Correct option: (c)."
+    },
+    {
+      "id": "ex-9-22",
+      "num": "9.22",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $S_n$ denote the sum of the first $n$ terms of an A.P. If $S_{2n} = 3S_n$, then $S_{3n} : S_n$ is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "$4$"
+        },
+        {
+          "key": "b",
+          "text": "$6$"
+        },
+        {
+          "key": "c",
+          "text": "$8$"
+        },
+        {
+          "key": "d",
+          "text": "$10$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$6$",
+      "solution": "$S_{2n} = 3S_n \\implies 2a = (n + 1)d$. Then $\\dfrac{S_{3n}}{S_n} = \\dfrac{3[2a + (3n-1)d]}{2a + (n-1)d} = \\dfrac{3(4nd)}{2nd} = 6$. Correct option: (b)."
+    },
+    {
+      "id": "ex-9-23",
+      "num": "9.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The minimum value of $4^x + 4^{1-x}$, $x \\in \\mathbb{R}$, is",
+      "options": [
+        {
+          "key": "a",
+          "text": "2"
+        },
+        {
+          "key": "b",
+          "text": "4"
+        },
+        {
+          "key": "c",
+          "text": "1"
+        },
+        {
+          "key": "d",
+          "text": "0"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$4$",
+      "solution": "By A.M. $\\ge$ G.M., $4^x + 4^{1-x} \\ge 2\\sqrt{4^x \\cdot 4^{1-x}} = 2\\sqrt{4} = 4$ (attained at $x = \\dfrac{1}{2}$). Correct option: (b)."
+    },
+    {
+      "id": "ex-9-24",
+      "num": "9.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Let $S_n$ denote the sum of the cubes of the first $n$ natural numbers and $s_n$ denote the sum of the first $n$ natural numbers. Then $\\displaystyle\\sum_{r=1}^{n} \\dfrac{S_r}{s_r}$ equals",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{n(n+1)(n+2)}{6}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{n(n+1)}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{n^2+3n+2}{2}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$\\dfrac{n(n+1)(n+2)}{6}$",
+      "solution": "$\\dfrac{S_r}{s_r} = s_r = \\dfrac{r(r+1)}{2}$, so $\\sum_{r=1}^n \\dfrac{r^2+r}{2} = \\dfrac{n(n+1)(n+2)}{6}$. Correct option: (a)."
+    },
+    {
+      "id": "ex-9-25",
+      "num": "9.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If $t_n$ denotes the $n$th term of the series $2 + 3 + 6 + 11 + 18 + \\dots$, then $t_{50}$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$49^2 - 1$"
+        },
+        {
+          "key": "b",
+          "text": "$49^2$"
+        },
+        {
+          "key": "c",
+          "text": "$50^2 + 1$"
+        },
+        {
+          "key": "d",
+          "text": "$49^2 + 2$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$49^2 + 2$",
+      "solution": "Differences are $1, 3, 5, \\dots$, so $t_n = 2 + (n - 1)^2 \\implies t_{50} = 49^2 + 2$. Correct option: (d)."
+    },
+    {
+      "id": "ex-9-26",
+      "num": "9.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The lengths of three unequal edges of a rectangular solid block are in G.P. The volume of the block is 216 cm3 and the total surface area is 252cm2. The length of the longest edge is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$12\\text{ cm}$"
+        },
+        {
+          "key": "b",
+          "text": "$6\\text{ cm}$"
+        },
+        {
+          "key": "c",
+          "text": "$18\\text{ cm}$"
+        },
+        {
+          "key": "d",
+          "text": "$3\\text{ cm}$"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$12\\text{ cm}$",
+      "solution": "Edges $\\dfrac{a}{r}, a, ar$: volume $a^3 = 216 \\implies a = 6$. Surface area $2a^2\\left(r + 1 + \\dfrac{1}{r}\\right) = 252 \\implies r = 2$. Longest edge $= 12\\text{ cm}$. Correct option: (a).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMTc1IiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHBvbHlnb24gcG9pbnRzPSI0NSw2NSAxODUsNjUgMTg1LDE0MCA0NSwxNDAiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjA4KSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cG9seWdvbiBwb2ludHM9IjQ1LDY1IDk1LDMwIDIzNSwzMCAxODUsNjUiIGZpbGw9InJnYmEoNjcsNTYsMjAyLDAuMDgpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTg1LDY1IDIzNSwzMCAyMzUsMTA1IDE4NSwxNDAiIGZpbGw9InJnYmEoMTQsMTE2LDE0NCwwLjE0KSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iOTUiIHkxPSIzMCIgeDI9Ijk1IiB5Mj0iMTA1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDxsaW5lIHgxPSI5NSIgeTE9IjEwNSIgeDI9IjQ1IiB5Mj0iMTQwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDxsaW5lIHgxPSI5NSIgeTE9IjEwNSIgeDI9IjIzNSIgeTI9IjEwNSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz4KICA8dGV4dCB4PSIxMTUiIHk9IjE1OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMS41IiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj5hciA9IDEyIGNtPC90ZXh0PgogIDx0ZXh0IHg9IjI0MiIgeT0iNzIiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjYwMCI+YSA9IDY8L3RleHQ+CiAgPHRleHQgeD0iMjE4IiB5PSIxMzIiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjYwMCI+YS9yID0gMzwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-9-27",
+      "num": "9.27",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "For $a, b, c$ to be in G.P., the value of $\\dfrac{a - b}{b - c}$ is equal to ...............",
+      "options": [],
+      "answer": "$\\dfrac{a}{b}$ or $\\dfrac{b}{c}$",
+      "answerText": "$\\dfrac{a}{b}$ or $\\dfrac{b}{c}$",
+      "solution": "With $b = ar, c = ar^2$, $\\dfrac{a - b}{b - c} = \\dfrac{a(1 - r)}{ar(1 - r)} = \\dfrac{1}{r} = \\dfrac{a}{b} = \\dfrac{b}{c}$."
+    },
+    {
+      "id": "ex-9-28",
+      "num": "9.28",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The sum of terms equidistant from the beginning and end in an A.P. is equal to ...............",
+      "options": [],
+      "answer": "First term $+$ last term",
+      "answerText": "First term $+$ last term",
+      "solution": "$[a + (k - 1)d] + [l - (k - 1)d] = a + l$ (first term $+$ last term)."
+    },
+    {
+      "id": "ex-9-29",
+      "num": "9.29",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The third term of a G.P. is $4$. The product of the first five terms is ...............",
+      "options": [],
+      "answer": "$4^5$",
+      "answerText": "$4^5$",
+      "solution": "Product $= \\left(\\dfrac{a}{r^2}\\right)\\left(\\dfrac{a}{r}\\right)(a)(ar)(ar^2) = a^5 = 4^5$."
+    },
+    {
+      "id": "ex-9-30",
+      "num": "9.30",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Two sequences cannot be in both A.P. and G.P. together.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. A constant non-zero sequence $a, a, a, \\dots$ is both an A.P. ($d = 0$) and a G.P. ($r = 1$)."
+    },
+    {
+      "id": "ex-9-31",
+      "num": "9.31",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Every progression is a sequence but the converse, i.e., every sequence is also a progression need not necessarily be true.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Every progression follows a specific algebraic rule and is a sequence, but a sequence like prime numbers need not be a progression."
+    },
+    {
+      "id": "ex-9-32",
+      "num": "9.32",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Any term of an A.P. (except first) is equal to half the sum of terms which are equidistant from it.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Half the sum of $a_{n-k} = a_n - kd$ and $a_{n+k} = a_n + kd$ is $a_n$."
+    },
+    {
+      "id": "ex-9-33",
+      "num": "9.33",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The sum or difference of two G.P.s, is again a G.P.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. For example, $(1, 2, 4, \\dots) + (1, 3, 9, \\dots) = (2, 5, 13, \\dots)$ is not a G.P."
+    },
+    {
+      "id": "ex-9-34",
+      "num": "9.34",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the sum of $n$ terms of a sequence is a quadratic expression in $n$, then it always represents an A.P.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. $S_n = an^2 + bn + c$ represents an A.P. only when the constant term $c = 0$."
+    },
+    {
+      "id": "ex-9-35",
+      "num": "9.35",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match Column I with Column II:\n(a) $4, 1, \\dfrac{1}{4}, \\dfrac{1}{16}$ — (i) A.P.\n(b) $2, 3, 5, 7$ — (ii) sequence\n(c) $13, 8, 3, -2, -7$ — (iii) G.P.",
+      "options": [],
+      "answer": "(a) $\\leftrightarrow$ (iii), (b) $\\leftrightarrow$ (ii), (c) $\\leftrightarrow$ (i)",
+      "answerText": "(a) $\\leftrightarrow$ (iii), (b) $\\leftrightarrow$ (ii), (c) $\\leftrightarrow$ (i)",
+      "solution": "- (a) Ratio $r = \\dfrac{1}{4} \\implies$ G.P. (iii).\n- (b) Primes $\\implies$ sequence (ii).\n- (c) Common difference $d = -5 \\implies$ A.P. (i)."
+    },
+    {
+      "id": "ex-9-36",
+      "num": "9.36",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match Column I with Column II:\n(a) $1^2 + 2^2 + 3^2 + \\dots + n^2$ — (i) $\\left[\\dfrac{n(n+1)}{2}\\right]^2$\n(b) $1^3 + 2^3 + 3^3 + \\dots + n^3$ — (ii) $n(n + 1)$\n(c) $2 + 4 + 6 + \\dots + 2n$ — (iii) $\\dfrac{n(n+1)(2n+1)}{6}$\n(d) $1 + 2 + 3 + \\dots + n$ — (iv) $\\dfrac{n(n+1)}{2}$",
+      "options": [],
+      "answer": "(a) $\\leftrightarrow$ (iii), (b) $\\leftrightarrow$ (i), (c) $\\leftrightarrow$ (ii), (d) $\\leftrightarrow$ (iv)",
+      "answerText": "(a) $\\leftrightarrow$ (iii), (b) $\\leftrightarrow$ (i), (c) $\\leftrightarrow$ (ii), (d) $\\leftrightarrow$ (iv)",
+      "solution": "- (a) $\\sum k^2 = \\dfrac{n(n+1)(2n+1)}{6}$ (iii).\n- (b) $\\sum k^3 = \\left[\\dfrac{n(n+1)}{2}\\right]^2$ (i).\n- (c) $\\sum 2k = n(n+1)$ (ii).\n- (d) $\\sum k = \\dfrac{n(n+1)}{2}$ (iv)."
+    }
+  ]
+}

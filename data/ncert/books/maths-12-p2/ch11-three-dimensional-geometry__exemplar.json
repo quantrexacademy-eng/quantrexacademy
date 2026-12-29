@@ -1,0 +1,737 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch11-three-dimensional-geometry",
+  "chapterTitle": "Three Dimensional Geometry",
+  "section": "exemplar",
+  "count": 49,
+  "questions": [
+    {
+      "id": "ex-11-1",
+      "num": "11.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the position vector of a point A in space such that OA is inclined at 60º to OX and at 45° to OY and OA = 10 units.",
+      "options": [],
+      "answer": "$5\\hat{i} + 5\\sqrt{2}\\hat{j} \\pm 5\\hat{k}$",
+      "answerText": "$5\\hat{i} + 5\\sqrt{2}\\hat{j} \\pm 5\\hat{k}$",
+      "solution": "**Answer:** $5\\hat{i} + 5\\sqrt{2}\\hat{j} \\pm 5\\hat{k}$\n\n$l = \\cos 60^\\circ = \\dfrac{1}{2}$, $m = \\cos 45^\\circ = \\dfrac{1}{\\sqrt{2}}$, so $n^2 = 1 - \\dfrac{1}{4} - \\dfrac{1}{2} = \\dfrac{1}{4} \\Rightarrow n = \\pm\\dfrac{1}{2}$. Thus $\\overrightarrow{OA} = 10(l\\hat{i} + m\\hat{j} + n\\hat{k}) = 5\\hat{i} + 5\\sqrt{2}\\hat{j} \\pm 5\\hat{k}$."
+    },
+    {
+      "id": "ex-11-2",
+      "num": "11.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the vector equation of the line which is parallel to the vector 3$\\hat{i}$ – 2 $\\hat{j}$ + 6$\\hat{k}$ and which passes through the point (1,–2,3).",
+      "options": [],
+      "answer": "$\\vec{r} = (\\hat{i} - 2\\hat{j} + 3\\hat{k}) + \\lambda(3\\hat{i} - 2\\hat{j} + 6\\hat{k})$",
+      "answerText": "$\\vec{r} = (\\hat{i} - 2\\hat{j} + 3\\hat{k}) + \\lambda(3\\hat{i} - 2\\hat{j} + 6\\hat{k})$",
+      "solution": "**Answer:** $\\vec{r} = (\\hat{i} - 2\\hat{j} + 3\\hat{k}) + \\lambda(3\\hat{i} - 2\\hat{j} + 6\\hat{k})$\n\nUsing $\\vec{r} = \\vec{a} + \\lambda\\vec{b}$ with $\\vec{a} = \\hat{i} - 2\\hat{j} + 3\\hat{k}$ and $\\vec{b} = 3\\hat{i} - 2\\hat{j} + 6\\hat{k}$ gives the required equation."
+    },
+    {
+      "id": "ex-11-3",
+      "num": "11.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the lines $\\dfrac{x - 1}{2} = \\dfrac{y - 2}{3} = \\dfrac{z - 3}{4}$ and $\\dfrac{x - 4}{5} = \\dfrac{y - 1}{2} = z$ intersect. Also, find their point of intersection.",
+      "options": [],
+      "answer": "$(-1, -1, -1)$",
+      "answerText": "$(-1, -1, -1)$",
+      "solution": "**Answer:** $(-1, -1, -1)$\n\nEquating $(2\\lambda + 1, 3\\lambda + 2, 4\\lambda + 3) = (5\\mu + 4, 2\\mu + 1, \\mu)$ from the first two equations gives $\\lambda = -1, \\mu = -1$, which also satisfies $4(-1) + 3 = -1 = \\mu$. Point of intersection: $(-1, -1, -1)$."
+    },
+    {
+      "id": "ex-11-4",
+      "num": "11.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the angle between the lines r = 3$\\hat{i}$ – 2 $\\hat{j}$ + 6$\\hat{k}$ + l (2$\\hat{i}$ + $\\hat{j}$ + 2$\\hat{k}$) and r = (2 $\\hat{j}$ – 5$\\hat{k}$) + m (6$\\hat{i}$ + 3 $\\hat{j}$ + 2$\\hat{k}$)",
+      "options": [],
+      "answer": "$\\cos^{-1}\\!\\left(\\dfrac{19}{21}\\right)$",
+      "answerText": "$\\cos^{-1}\\!\\left(\\dfrac{19}{21}\\right)$",
+      "solution": "**Answer:** $\\cos^{-1}\\!\\left(\\dfrac{19}{21}\\right)$\n\n$\\cos\\theta = \\dfrac{|(2, 1, 2) \\cdot (6, 3, 2)|}{3 \\times 7} = \\dfrac{19}{21} \\Rightarrow \\theta = \\cos^{-1}\\!\\left(\\dfrac{19}{21}\\right)$."
+    },
+    {
+      "id": "ex-11-5",
+      "num": "11.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that the line through A (0, –1, –1) and B (4, 5, 1) intersects the line through C (3, 9, 4) and D (– 4, 4, 4).",
+      "options": [],
+      "answer": "Proved (lines intersect at $(10, 14, 4)$)",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nLine $AB$: $(4\\lambda, 6\\lambda - 1, 2\\lambda - 1)$; Line $CD$: $(3 - 7\\mu, 9 - 5\\mu, 4)$. Equating $z$ gives $\\lambda = \\dfrac{5}{2}$, equating $x$ gives $\\mu = -1$, and both yield $y = 14$. Hence they intersect at $(10, 14, 4)$."
+    },
+    {
+      "id": "ex-11-6",
+      "num": "11.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Prove that the lines x = py + q, z = ry + s and x = p′y + q′, z = r′y + s′ are perpendicular if pp′ + rr′ + 1 = 0.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nRewriting as $\\dfrac{x - q}{p} = \\dfrac{y}{1} = \\dfrac{z - s}{r}$ and $\\dfrac{x - q'}{p'} = \\dfrac{y}{1} = \\dfrac{z - s'}{r'}$, their DRs are $(p, 1, r)$ and $(p', 1, r')$. They are perpendicular iff $pp' + 1 + rr' = 0$."
+    },
+    {
+      "id": "ex-11-7",
+      "num": "11.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a plane which bisects perpendicularly the line joining the points A (2, 3, 4) and B (4, 5, 8) at right angles.",
+      "options": [],
+      "answer": "$x + y + 2z = 19$",
+      "answerText": "$x + y + 2z = 19$",
+      "solution": "**Answer:** $x + y + 2z = 19$\n\nMidpoint of $AB$ is $(3, 4, 6)$ and normal $\\overrightarrow{AB} = (2, 2, 4) = 2(1, 1, 2)$. Plane: $1(x - 3) + 1(y - 4) + 2(z - 6) = 0 \\Rightarrow x + y + 2z = 19$."
+    },
+    {
+      "id": "ex-11-8",
+      "num": "11.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of a plane which is at a distance $3\\sqrt{3}$ units from origin and the normal to which is equally inclined to coordinate axes.",
+      "options": [],
+      "answer": "$x + y + z = 9$",
+      "answerText": "$x + y + z = 9$",
+      "solution": "**Answer:** $x + y + z = 9$\n\nUnit normal equally inclined to the axes is $\\hat{n} = \\dfrac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})$ and $d = 3\\sqrt{3}$, giving $\\dfrac{x + y + z}{\\sqrt{3}} = 3\\sqrt{3} \\Rightarrow x + y + z = 9$."
+    },
+    {
+      "id": "ex-11-9",
+      "num": "11.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the line drawn from the point (–2, – 1, – 3) meets a plane at right angle at the point (1, – 3, 3), find the equation of the plane.",
+      "options": [],
+      "answer": "$3x - 2y + 6z - 27 = 0$",
+      "answerText": "$3x - 2y + 6z - 27 = 0$",
+      "solution": "**Answer:** $3x - 2y + 6z - 27 = 0$\n\nNormal vector is $(3, -2, 6)$ and plane passes through $(1, -3, 3)$: $3(x - 1) - 2(y + 3) + 6(z - 3) = 0 \\Rightarrow 3x - 2y + 6z - 27 = 0$."
+    },
+    {
+      "id": "ex-11-10",
+      "num": "11.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equation of the plane through the points (2, 1, 0), (3, –2, –2) and (3, 1, 7).",
+      "options": [],
+      "answer": "$7x + 3y - z - 17 = 0$",
+      "answerText": "$7x + 3y - z - 17 = 0$",
+      "solution": "**Answer:** $7x + 3y - z - 17 = 0$\n\nNormal $\\overrightarrow{AB} \\times \\overrightarrow{AC} = (1, -3, -2) \\times (1, 0, 7) = (-21, -9, 3) = -3(7, 3, -1)$. Through $(2, 1, 0)$: $7(x - 2) + 3(y - 1) - z = 0 \\Rightarrow 7x + 3y - z - 17 = 0$."
+    },
+    {
+      "id": "ex-11-11",
+      "num": "11.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the equations of the two lines through the origin which intersect the line $\\dfrac{x - 3}{2} = \\dfrac{y - 3}{1} = \\dfrac{z}{1}$ at angles of $\\dfrac{\\pi}{3}$ each.",
+      "options": [],
+      "answer": "$\\dfrac{x}{1} = \\dfrac{y}{2} = \\dfrac{z}{-1}$ and $\\dfrac{x}{-1} = \\dfrac{y}{1} = \\dfrac{z}{-2}$",
+      "answerText": "$\\dfrac{x}{1} = \\dfrac{y}{2} = \\dfrac{z}{-1}$ and $\\dfrac{x}{-1} = \\dfrac{y}{1} = \\dfrac{z}{-2}$",
+      "solution": "**Answer:** $\\dfrac{x}{1} = \\dfrac{y}{2} = \\dfrac{z}{-1}$ and $\\dfrac{x}{-1} = \\dfrac{y}{1} = \\dfrac{z}{-2}$\n\nAny point on the line is $P(2\\lambda + 3, \\lambda + 3, \\lambda)$. From $\\cos\\dfrac{\\pi}{3} = \\dfrac{|6\\lambda + 9|}{\\sqrt{6}\\sqrt{6(\\lambda^2 + 3\\lambda + 3)}} = \\dfrac{1}{2}$, we get $(2\\lambda + 3)^2 = \\lambda^2 + 3\\lambda + 3 \\Rightarrow 3\\lambda^2 + 9\\lambda + 6 = 0 \\Rightarrow \\lambda = -1, -2$.\n\nThus $P$ is $(1, 2, -1)$ or $(-1, 1, -2)$, giving the two lines through the origin."
+    },
+    {
+      "id": "ex-11-12",
+      "num": "11.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the angle between the lines whose direction cosines are given by the equations l + m + n = 0, l2 + m2 – n2 = 0.",
+      "options": [],
+      "answer": "$60^\\circ$",
+      "answerText": "$60^\\circ$",
+      "solution": "**Answer:** $60^\\circ$\n\nPutting $n = -(l + m)$ into $l^2 + m^2 - n^2 = 0$ gives $-2lm = 0 \\Rightarrow l = 0$ or $m = 0$, giving DRs $(0, 1, -1)$ and $(1, 0, -1)$. Thus $\\cos\\theta = \\dfrac{1}{2} \\Rightarrow \\theta = 60^\\circ$."
+    },
+    {
+      "id": "ex-11-13",
+      "num": "11.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a variable line in two adjacent positions has direction cosines l, m, n and l + δl, m + δm, n + δn, show that the small angle δθ between the two positions is given by δθ2 = δl2 + δm2 + δn2",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nFrom $(l + \\delta l)^2 + (m + \\delta m)^2 + (n + \\delta n)^2 = 1$ and $l^2 + m^2 + n^2 = 1$, we get $l\\,\\delta l + m\\,\\delta m + n\\,\\delta n = -\\dfrac{1}{2}(\\delta l^2 + \\delta m^2 + \\delta n^2)$.\nSince $\\cos(\\delta\\theta) = 1 + (l\\,\\delta l + m\\,\\delta m + n\\,\\delta n) \\approx 1 - \\dfrac{\\delta\\theta^2}{2}$, it follows that $\\delta\\theta^2 = \\delta l^2 + \\delta m^2 + \\delta n^2$."
+    },
+    {
+      "id": "ex-11-14",
+      "num": "11.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "O is the origin and A is (a, b, c).Find the direction cosines of the line OA and the equation of plane through A at right angle to OA.",
+      "options": [],
+      "answer": "DCs: $\\dfrac{a}{r}, \\dfrac{b}{r}, \\dfrac{c}{r}$ ($r = \\sqrt{a^2+b^2+c^2}$); Plane: $ax + by + cz = a^2 + b^2 + c^2$",
+      "answerText": "$ax + by + cz = a^2 + b^2 + c^2$",
+      "solution": "**Answer:** DCs: $\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}, \\dfrac{b}{\\sqrt{a^2+b^2+c^2}}, \\dfrac{c}{\\sqrt{a^2+b^2+c^2}}$; Plane: $ax + by + cz = a^2 + b^2 + c^2$\n\nThe plane through $A(a, b, c)$ with normal $\\overrightarrow{OA} = (a, b, c)$ is $a(x - a) + b(y - b) + c(z - c) = 0 \\Rightarrow ax + by + cz = a^2 + b^2 + c^2$."
+    },
+    {
+      "id": "ex-11-15",
+      "num": "11.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two systems of rectangular axes have the same origin. If a plane cuts them at distances $a, b, c$ and $a', b', c'$, respectively, from the origin, prove that $\\dfrac{1}{a^2} + \\dfrac{1}{b^2} + \\dfrac{1}{c^2} = \\dfrac{1}{a'^2} + \\dfrac{1}{b'^2} + \\dfrac{1}{c'^2}$.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nThe perpendicular distance $p$ of the plane from the common origin satisfies $\\dfrac{1}{p^2} = \\dfrac{1}{a^2} + \\dfrac{1}{b^2} + \\dfrac{1}{c^2}$ in the first system and $\\dfrac{1}{p^2} = \\dfrac{1}{a'^2} + \\dfrac{1}{b'^2} + \\dfrac{1}{c'^2}$ in the second, hence the two sums are equal."
+    },
+    {
+      "id": "ex-11-16",
+      "num": "11.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the foot of perpendicular from the point $(2, 3, -8)$ to the line $\\dfrac{4 - x}{2} = \\dfrac{y}{6} = \\dfrac{1 - z}{3}$. Also, find the perpendicular distance from the given point to the line.",
+      "options": [],
+      "answer": "Foot: $(2, 6, -2)$; Distance: $3\\sqrt{5}$ units",
+      "answerText": "Foot: $(2, 6, -2)$; Distance: $3\\sqrt{5}$",
+      "solution": "**Answer:** Foot: $(2, 6, -2)$; Distance: $3\\sqrt{5}$ units\n\nGeneral point on line: $M(4 - 2\\lambda, 6\\lambda, 1 - 3\\lambda)$. Setting $\\overrightarrow{PM} \\cdot (-2, 6, -3) = 0$ gives $49\\lambda = 49 \\Rightarrow \\lambda = 1$, so $M = (2, 6, -2)$ and $PM = \\sqrt{0 + 9 + 36} = 3\\sqrt{5}$ units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjAwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxsaW5lIHgxPSIzNiIgeTE9IjE1MCIgeDI9IjI4NCIgeTI9IjE1MCIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMyIgbWFya2VyLWVuZD0idXJsKCNhcnJUZWFsKSIvPjxsaW5lIHgxPSIxNjAiIHkxPSI1NCIgeDI9IjE2MCIgeTI9IjE1MCIgc3Ryb2tlPSIjZTExZDQ4IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjUgMyIvPjxyZWN0IHg9IjE2MCIgeT0iMTM4IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UxMWQ0OCIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48Y2lyY2xlIGN4PSIxNjAiIGN5PSI1NCIgcj0iNCIgZmlsbD0iIzAyODRjNyIvPjxjaXJjbGUgY3g9IjE2MCIgY3k9IjE1MCIgcj0iNCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjE3MCIgeT0iNTgiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAyODRjNyI+UCgyLCAzLCAtOCk8L3RleHQ+PHRleHQgeD0iMTYwIiB5PSIxNzAiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2UxMWQ0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TSgyLCA2LCAtMik8L3RleHQ+PHRleHQgeD0iMTcyIiB5PSIxMDYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPlBNID0gM+KImjU8L3RleHQ+PHRleHQgeD0iMTYwLjAiIHk9IjIyIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZvb3Qgb2YgUGVycGVuZGljdWxhciBmcm9tIGEgUG9pbnQgdG8gYSBMaW5lPC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Foot of perpendicular M from P(2, 3, -8) to the line"
+    },
+    {
+      "id": "ex-11-17",
+      "num": "11.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the distance of a point $(2, 4, -1)$ from the line $\\dfrac{x + 5}{1} = \\dfrac{y + 3}{4} = \\dfrac{z - 6}{-9}$.",
+      "options": [],
+      "answer": "$7$ units",
+      "answerText": "$7$ units",
+      "solution": "**Answer:** $7$ units\n\nGeneral point $M(\\lambda - 5, 4\\lambda - 3, -9\\lambda + 6)$. Setting $\\overrightarrow{PM} \\cdot (1, 4, -9) = 0$ gives $98\\lambda = 98 \\Rightarrow \\lambda = 1$, so $M(-4, 1, -3)$ and $PM = \\sqrt{36 + 9 + 4} = 7$ units."
+    },
+    {
+      "id": "ex-11-18",
+      "num": "11.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the length and the foot of perpendicular from the point $\\left(1, \\dfrac{3}{2}, 2\\right)$ to the plane $2x - 2y + 4z + 5 = 0$.",
+      "options": [],
+      "answer": "Length: $\\sqrt{6}$ units; Foot: $\\left(0, \\dfrac{5}{2}, 0\\right)$",
+      "answerText": "Length: $\\sqrt{6}$ units; Foot: $\\left(0, \\dfrac{5}{2}, 0\\right)$",
+      "solution": "**Answer:** Length $= \\sqrt{6}$ units; Foot $= \\left(0, \\dfrac{5}{2}, 0\\right)$\n\nNormal line: $\\left(1 + 2\\lambda, \\dfrac{3}{2} - 2\\lambda, 2 + 4\\lambda\\right)$. Substituting into $2x - 2y + 4z + 5 = 0$ gives $24\\lambda + 12 = 0 \\Rightarrow \\lambda = -\\dfrac{1}{2}$, yielding foot $M\\left(0, \\dfrac{5}{2}, 0\\right)$ and $PM = \\sqrt{1 + 1 + 4} = \\sqrt{6}$ units.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjEwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDUsMTY1IDExMCwxMjAgMjc1LDEyMCAyMTAsMTY1IiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMTgiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE2MCIgeTE9IjQ4IiB4Mj0iMTYwIiB5Mj0iMTQyIiBzdHJva2U9IiNlMTFkNDgiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtZGFzaGFycmF5PSI1IDMiLz48cmVjdCB4PSIxNjAiIHk9IjEzMCIgd2lkdGg9IjExIiBoZWlnaHQ9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNlMTFkNDgiIHN0cm9rZS13aWR0aD0iMS4zIi8+PGNpcmNsZSBjeD0iMTYwIiBjeT0iNDgiIHI9IjQiIGZpbGw9IiMwMjg0YzciLz48Y2lyY2xlIGN4PSIxNjAiIGN5PSIxNDIiIHI9IjQiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIxNzAiIHk9IjUyIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwMjg0YzciPlA8L3RleHQ+PHRleHQgeD0iMTcwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2UxMWQ0OCI+TSAoRm9vdCk8L3RleHQ+PHRleHQgeD0iMTcwIiB5PSI5OCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSI+UE0g4oilIG48L3RleHQ+PHRleHQgeD0iMTYwLjAiIHk9IjIwIiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZvb3Qgb2YgcGVycGVuZGljdWxhciBmcm9tICgxLCAzLzIsIDIpIHRvIDJ4IC0gMnkgKyA0eiArIDUgPSAwPC90ZXh0Pjwvc3ZnPg==",
+      "solutionFigureCaption": "Perpendicular from P to the plane"
+    },
+    {
+      "id": "ex-11-19",
+      "num": "11.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equations of the line passing through the point (3,0,1) and parallel to the planes x + 2y = 0 and 3y – z = 0.",
+      "options": [],
+      "answer": "$\\vec{r} = (3\\hat{i} + \\hat{k}) + \\lambda(-2\\hat{i} + \\hat{j} + 3\\hat{k})$",
+      "answerText": "$\\vec{r} = (3\\hat{i} + \\hat{k}) + \\lambda(-2\\hat{i} + \\hat{j} + 3\\hat{k})$",
+      "solution": "**Answer:** $\\vec{r} = (3\\hat{i} + \\hat{k}) + \\lambda(-2\\hat{i} + \\hat{j} + 3\\hat{k})$\n\nDirection vector is $(1, 2, 0) \\times (0, 3, -1) = (-2, 1, 3)$, passing through $(3, 0, 1)$."
+    },
+    {
+      "id": "ex-11-20",
+      "num": "11.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the plane through the points (2,1,–1) and (–1,3,4), and perpendicular to the plane x – 2y + 4z = 10. r",
+      "options": [],
+      "answer": "$18x + 17y + 4z = 49$",
+      "answerText": "$18x + 17y + 4z = 49$",
+      "solution": "**Answer:** $18x + 17y + 4z = 49$\n\nNormal vector is $\\overrightarrow{AB} \\times (1, -2, 4) = (-3, 2, 5) \\times (1, -2, 4) = (18, 17, 4)$. Passing through $(2, 1, -1)$ gives $18x + 17y + 4z = 49$."
+    },
+    {
+      "id": "ex-11-21",
+      "num": "11.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the shortest distance between the lines given by r = (8 + 3λ$\\hat{i}$ – (9 + 16λ) $\\hat{j}$ + r (10 + 7λ)$\\hat{k}$ and r =15 $\\hat{i}$ + 29 $\\hat{j}$ + 5 $\\hat{k}$ + µ (3$\\hat{i}$ + 8 $\\hat{j}$ – 5$\\hat{k}$).",
+      "options": [],
+      "answer": "$14$ units",
+      "answerText": "$14$ units",
+      "solution": "**Answer:** $14$ units\n\n$\\vec{a}_2 - \\vec{a}_1 = (7, 38, -5)$ and $\\vec{b}_1 \\times \\vec{b}_2 = (24, 36, 72)$ of length $84$. Thus $d = \\dfrac{|168 + 1368 - 360|}{84} = \\dfrac{1176}{84} = 14$ units."
+    },
+    {
+      "id": "ex-11-22",
+      "num": "11.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the plane which is perpendicular to the plane 5x + 3y + 6z + 8 = 0 and which contains the line of intersection of the planes x + 2y + 3z – 4 = 0 and 2x + y – z + 5 = 0.",
+      "options": [],
+      "answer": "$51x + 15y - 50z + 173 = 0$",
+      "answerText": "$51x + 15y - 50z + 173 = 0$",
+      "solution": "**Answer:** $51x + 15y - 50z + 173 = 0$\n\nPlane $(1 + 2\\lambda)x + (2 + \\lambda)y + (3 - \\lambda)z + (5\\lambda - 4) = 0$ perpendicular to $(5, 3, 6)$ gives $7\\lambda + 29 = 0 \\Rightarrow \\lambda = -\\dfrac{29}{7}$, yielding $51x + 15y - 50z + 173 = 0$."
+    },
+    {
+      "id": "ex-11-23",
+      "num": "11.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The plane ax + by = 0 is rotated about its line of intersection with the plane z = 0 through an angle α. Prove that the equation of the plane in its new position is ax + by ± (a 2 + b 2 tan α) z = 0.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nRotated plane has form $ax + by + \\lambda z = 0$. From $\\cos\\alpha = \\dfrac{\\sqrt{a^2 + b^2}}{\\sqrt{a^2 + b^2 + \\lambda^2}}$, we obtain $\\lambda = \\pm\\sqrt{a^2 + b^2}\\tan\\alpha$, giving $ax + by \\pm (\\sqrt{a^2 + b^2}\\tan\\alpha)z = 0$."
+    },
+    {
+      "id": "ex-11-24",
+      "num": "11.24",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Find the equation of the plane through the intersection of the planes . ($\\hat{i}$ + 3 $\\hat{j}$) – 6 = 0 and r. (3 $\\hat{i}$ – $\\hat{j}$ – 4 $\\hat{k}$) = 0, whose perpendicular distance from origin is unity.",
+      "options": [],
+      "answer": "$4x + 2y - 4z - 6 = 0$ and $-2x + 4y + 4z - 6 = 0$",
+      "answerText": "$4x + 2y - 4z - 6 = 0$ and $-2x + 4y + 4z - 6 = 0$",
+      "solution": "**Answer:** $4x + 2y - 4z - 6 = 0$ and $-2x + 4y + 4z - 6 = 0$\n\nPlane $(1 + 3\\lambda)x + (3 - \\lambda)y - 4\\lambda z - 6 = 0$ at unit distance from origin gives $26\\lambda^2 + 10 = 36 \\Rightarrow \\lambda = \\pm 1$, yielding the two planes."
+    },
+    {
+      "id": "ex-11-25",
+      "num": "11.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the points ($\\hat{i}$ – $\\hat{j}$ + 3$\\hat{k}$) and 3($\\hat{i}$ + $\\hat{j}$ + $\\hat{k}$) are equidistant from the plane .(5$\\hat{i}$ + 2 $\\hat{j}$ – 7 $\\hat{k}$) + 9 = 0 and lies on opposite side of it.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nSigned distances of $(1, -1, 3)$ and $(3, 3, 3)$ from $5x + 2y - 7z + 9 = 0$ are $\\dfrac{-9}{\\sqrt{78}}$ and $\\dfrac{+9}{\\sqrt{78}}$ — equal in magnitude and opposite in sign."
+    },
+    {
+      "id": "ex-11-26",
+      "num": "11.26",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "AB = 3$\\hat{i}$ – $\\hat{j}$ + $\\hat{k}$ and CD = – 3$\\hat{i}$ + 2 $\\hat{j}$ + 4$\\hat{k}$ are two vectors. The position vectors of the points A and C are 6$\\hat{i}$ + 7 $\\hat{j}$ + 4$\\hat{k}$ and – 9 $\\hat{j}$ + 2$\\hat{k}$, respectively. Find the position vector of a point P on the line AB and a point Q on the line CD such that PQ is perpendicular to AB and CD both.",
+      "options": [],
+      "answer": "$3\\hat{i} + 8\\hat{j} + 3\\hat{k}$ and $-3\\hat{i} - 7\\hat{j} + 6\\hat{k}$",
+      "answerText": "$3\\hat{i} + 8\\hat{j} + 3\\hat{k}$ and $-3\\hat{i} - 7\\hat{j} + 6\\hat{k}$",
+      "solution": "**Answer:** $3\\hat{i} + 8\\hat{j} + 3\\hat{k}$ and $-3\\hat{i} - 7\\hat{j} + 6\\hat{k}$\n\nSetting $\\overrightarrow{PQ}$ perpendicular to $\\overrightarrow{AB} = (3, -1, 1)$ and $\\overrightarrow{CD} = (-3, 2, 4)$ yields $\\lambda = -1, \\mu = 1$, giving $P(3, 8, 3)$ and $Q(-3, -7, 6)$."
+    },
+    {
+      "id": "ex-11-27",
+      "num": "11.27",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Show that the straight lines whose direction cosines are given by 2l + 2m – n = 0 and mn + nl + lm = 0 are at right angles.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nPutting $n = 2l + 2m$ into $mn + nl + lm = 0$ gives $(2l + m)(l + 2m) = 0$, yielding DRs $(1, -2, -2)$ and $(-2, 1, -2)$, whose dot product is $-2 - 2 + 4 = 0$."
+    },
+    {
+      "id": "ex-11-28",
+      "num": "11.28",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If l1, m1, n1; l2, m2, n2; l3, m3, n3 are the direction cosines of three mutually perpendicular lines, prove that the line whose direction cosines are proportional to l1 + l2 + l3, m1 + m2 + m3, n1 + n2 + n3 makes equal angles with them. 29 to 36.",
+      "options": [],
+      "answer": "Proved",
+      "answerText": "Proved",
+      "solution": "**Answer:** Proved\n\nFor mutually perpendicular unit vectors $\\hat{u}_1, \\hat{u}_2, \\hat{u}_3$, $|\\hat{u}_1 + \\hat{u}_2 + \\hat{u}_3| = \\sqrt{3}$ and $(\\hat{u}_1 + \\hat{u}_2 + \\hat{u}_3) \\cdot \\hat{u}_k = 1$, so $\\cos\\theta_k = \\dfrac{1}{\\sqrt{3}}$ for all $k = 1, 2, 3$."
+    },
+    {
+      "id": "ex-11-29",
+      "num": "11.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Distance of the point (α,β,γ) from y-axis is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\beta$"
+        },
+        {
+          "key": "b",
+          "text": "$|\\beta|$"
+        },
+        {
+          "key": "c",
+          "text": "$|\\beta| + |\\gamma|$"
+        },
+        {
+          "key": "d",
+          "text": "$\\sqrt{\\alpha^2 + \\gamma^2}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\sqrt{\\alpha^2 + \\gamma^2}$",
+      "solution": "**Answer:** (D) $\\sqrt{\\alpha^2 + \\gamma^2}$\n\nDistance from $(\\alpha, \\beta, \\gamma)$ to $(0, \\beta, 0)$ on the $y$-axis is $\\sqrt{\\alpha^2 + \\gamma^2}$."
+    },
+    {
+      "id": "ex-11-30",
+      "num": "11.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the directions cosines of a line are k,k,k, then 1 1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$k > 0$"
+        },
+        {
+          "key": "b",
+          "text": "$0 < k < 1$"
+        },
+        {
+          "key": "c",
+          "text": "$k = 1$"
+        },
+        {
+          "key": "d",
+          "text": "$k = \\dfrac{1}{\\sqrt{3}}$ or $-\\dfrac{1}{\\sqrt{3}}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $k = \\pm\\dfrac{1}{\\sqrt{3}}$",
+      "solution": "**Answer:** (D) $k = \\dfrac{1}{\\sqrt{3}}$ or $-\\dfrac{1}{\\sqrt{3}}$\n\nFrom $k^2 + k^2 + k^2 = 1$, we get $k = \\pm\\dfrac{1}{\\sqrt{3}}$."
+    },
+    {
+      "id": "ex-11-31",
+      "num": "11.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The distance of the plane $\\vec{r} \\cdot \\left(\\dfrac{2}{7}\\hat{i} + \\dfrac{3}{7}\\hat{j} - \\dfrac{6}{7}\\hat{k}\\right) = 1$ from the origin is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$1$"
+        },
+        {
+          "key": "b",
+          "text": "$7$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{7}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $1$",
+      "solution": "**Answer:** (A) $1$\n\nSince $\\left|\\dfrac{2}{7}\\hat{i} + \\dfrac{3}{7}\\hat{j} - \\dfrac{6}{7}\\hat{k}\\right| = 1$, the equation is in normal form with $d = 1$."
+    },
+    {
+      "id": "ex-11-32",
+      "num": "11.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The sine of the angle between the straight line $\\dfrac{x - 2}{3} = \\dfrac{y - 3}{4} = \\dfrac{z - 4}{5}$ and the plane $2x - 2y + z = 5$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{10}{6\\sqrt{5}}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{5\\sqrt{2}}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2\\sqrt{3}}{5}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{\\sqrt{2}}{10}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $\\dfrac{\\sqrt{2}}{10}$",
+      "solution": "**Answer:** (D) $\\dfrac{\\sqrt{2}}{10}$\n\n$\\sin\\theta = \\dfrac{|6 - 8 + 5|}{\\sqrt{50}\\cdot 3} = \\dfrac{3}{15\\sqrt{2}} = \\dfrac{\\sqrt{2}}{10}$."
+    },
+    {
+      "id": "ex-11-33",
+      "num": "11.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The reflection of the point (α,β,γ) in the xy– plane is",
+      "options": [
+        {
+          "key": "a",
+          "text": "(α,β,0)"
+        },
+        {
+          "key": "b",
+          "text": "(0,0,γ)"
+        },
+        {
+          "key": "c",
+          "text": "(–α,–β,γ)"
+        },
+        {
+          "key": "d",
+          "text": "(α,β,–γ)"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $(\\alpha, \\beta, -\\gamma)$",
+      "solution": "**Answer:** (D) $(\\alpha, \\beta, -\\gamma)$\n\nReflection in the $xy$-plane negates the $z$-coordinate, giving $(\\alpha, \\beta, -\\gamma)$."
+    },
+    {
+      "id": "ex-11-34",
+      "num": "11.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The area of the quadrilateral ABCD, where A(0,4,1), B (2, 3, –1), C(4, 5, 0) and D (2, 6, 2), is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "9 sq. units"
+        },
+        {
+          "key": "b",
+          "text": "18 sq. units"
+        },
+        {
+          "key": "c",
+          "text": "27 sq. units"
+        },
+        {
+          "key": "d",
+          "text": "81 sq. units"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $9$ sq. units",
+      "solution": "**Answer:** (A) $9$ sq. units\n\n$\\overrightarrow{AB} = \\overrightarrow{DC} = (2, -1, -2)$ and $\\overrightarrow{AD} = (2, 2, 1)$, so $ABCD$ is a parallelogram of area $|\\overrightarrow{AB} \\times \\overrightarrow{AD}| = |(3, -6, 6)| = 9$ sq. units."
+    },
+    {
+      "id": "ex-11-35",
+      "num": "11.35",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The locus represented by xy + yz = 0 is",
+      "options": [
+        {
+          "key": "a",
+          "text": "A pair of perpendicular lines"
+        },
+        {
+          "key": "b",
+          "text": "A pair of parallel lines"
+        },
+        {
+          "key": "c",
+          "text": "A pair of parallel planes"
+        },
+        {
+          "key": "d",
+          "text": "A pair of perpendicular planes"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) A pair of perpendicular planes",
+      "solution": "**Answer:** (D) A pair of perpendicular planes\n\n$y(x + z) = 0$ gives planes $y = 0$ and $x + z = 0$, whose normals $(0, 1, 0)$ and $(1, 0, 1)$ have dot product $0$."
+    },
+    {
+      "id": "ex-11-36",
+      "num": "11.36",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The plane 2x – 3y + 6z – 11 = 0 makes an angle sin–1(α) with x-axis. The value of α is equal to 3 2 2 3",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2}{3}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2}{7}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{7}$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $\\dfrac{2}{7}$",
+      "solution": "**Answer:** (C) $\\dfrac{2}{7}$\n\n$\\alpha = \\sin\\theta = \\dfrac{|(1, 0, 0) \\cdot (2, -3, 6)|}{1 \\cdot 7} = \\dfrac{2}{7}$."
+    },
+    {
+      "id": "ex-11-37",
+      "num": "11.37",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A plane passes through the points (2,0,0) (0,3,0) and (0,0,4). The equation of plane is __________.",
+      "options": [],
+      "answer": "$\\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{4} = 1$",
+      "answerText": "$\\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{4} = 1$",
+      "solution": "**Answer:** $\\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{4} = 1$\n\nUsing intercept form with $a = 2, b = 3, c = 4$ gives $\\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{4} = 1$."
+    },
+    {
+      "id": "ex-11-38",
+      "num": "11.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The direction cosines of the vector (2$\\hat{i}$ + 2 $\\hat{j}$ – $\\hat{k}$) are __________. x–5 y+4 z –6",
+      "options": [],
+      "answer": "$\\dfrac{2}{3}, \\dfrac{2}{3}, -\\dfrac{1}{3}$",
+      "answerText": "$\\dfrac{2}{3}, \\dfrac{2}{3}, -\\dfrac{1}{3}$",
+      "solution": "**Answer:** $\\dfrac{2}{3}, \\dfrac{2}{3}, -\\dfrac{1}{3}$\n\nDividing $(2, 2, -1)$ by its magnitude $\\sqrt{4 + 4 + 1} = 3$ gives $\\dfrac{2}{3}, \\dfrac{2}{3}, -\\dfrac{1}{3}$."
+    },
+    {
+      "id": "ex-11-39",
+      "num": "11.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The vector equation of the line $\\dfrac{x - 5}{3} = \\dfrac{y + 4}{7} = \\dfrac{z - 6}{2}$ is __________.",
+      "options": [],
+      "answer": "$\\vec{r} = (5\\hat{i} - 4\\hat{j} + 6\\hat{k}) + \\lambda(3\\hat{i} + 7\\hat{j} + 2\\hat{k})$",
+      "answerText": "$\\vec{r} = (5\\hat{i} - 4\\hat{j} + 6\\hat{k}) + \\lambda(3\\hat{i} + 7\\hat{j} + 2\\hat{k})$",
+      "solution": "**Answer:** $\\vec{r} = (5\\hat{i} - 4\\hat{j} + 6\\hat{k}) + \\lambda(3\\hat{i} + 7\\hat{j} + 2\\hat{k})$\n\nPassing through $(5, -4, 6)$ in direction $(3, 7, 2)$ gives the vector equation directly."
+    },
+    {
+      "id": "ex-11-40",
+      "num": "11.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The vector equation of the line through the points (3,4,–7) and (1,–1,6) is __________. r",
+      "options": [],
+      "answer": "$\\vec{r} = (3\\hat{i} + 4\\hat{j} - 7\\hat{k}) + \\lambda(-2\\hat{i} - 5\\hat{j} + 13\\hat{k})$",
+      "answerText": "$\\vec{r} = (3\\hat{i} + 4\\hat{j} - 7\\hat{k}) + \\lambda(-2\\hat{i} - 5\\hat{j} + 13\\hat{k})$",
+      "solution": "**Answer:** $\\vec{r} = (3\\hat{i} + 4\\hat{j} - 7\\hat{k}) + \\lambda(-2\\hat{i} - 5\\hat{j} + 13\\hat{k})$\n\nDirection vector is $(1 - 3, -1 - 4, 6 + 7) = (-2, -5, 13)$, passing through $(3, 4, -7)$."
+    },
+    {
+      "id": "ex-11-41",
+      "num": "11.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The cartesian equation of the plane $\\vec{r} \\cdot (\\hat{i} + \\hat{j} - \\hat{k}) = 2$ is __________.",
+      "options": [],
+      "answer": "$x + y - z = 2$",
+      "answerText": "$x + y - z = 2$",
+      "solution": "**Answer:** $x + y - z = 2$\n\nPutting $\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$ gives $x + y - z = 2$."
+    },
+    {
+      "id": "ex-11-42",
+      "num": "11.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The unit vector normal to the plane x + 2y +3z – 6 = 0 is 1 ˆ 2 ˆ 3 $\\hat{i}$+ j+ k. 14 14 14",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True\n\nNormal vector $(1, 2, 3)$ has length $\\sqrt{14}$, so the unit normal is $\\dfrac{1}{\\sqrt{14}}\\hat{i} + \\dfrac{2}{\\sqrt{14}}\\hat{j} + \\dfrac{3}{\\sqrt{14}}\\hat{k}$."
+    },
+    {
+      "id": "ex-11-43",
+      "num": "11.43",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The intercepts made by the plane 2x – 3y + 5z +4 = 0 on the co-ordinate axis 4 4 are –2,,–. 3 5 r",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True\n\nDividing $2x - 3y + 5z = -4$ by $-4$ gives $\\dfrac{x}{-2} + \\dfrac{y}{4/3} + \\dfrac{z}{-4/5} = 1$, so the intercepts are $-2, \\dfrac{4}{3}, -\\dfrac{4}{5}$."
+    },
+    {
+      "id": "ex-11-44",
+      "num": "11.44",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The angle between the line r = (5$\\hat{i}$ – $\\hat{j}$ – 4$\\hat{k}$) + l (2$\\hat{i}$ – $\\hat{j}$ + $\\hat{k}$) and the plane r –1 5 r.(3$\\hat{i}$ – 4 $\\hat{j}$ – $\\hat{k}$) + 5 = 0 is sin. 2 91 r",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\n$\\sin\\theta = \\dfrac{|(2, -1, 1) \\cdot (3, -4, -1)|}{\\sqrt{6}\\sqrt{26}} = \\dfrac{9}{2\\sqrt{39}} \\ne \\dfrac{5}{2\\sqrt{91}}$."
+    },
+    {
+      "id": "ex-11-45",
+      "num": "11.45",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The angle between the planes r.(2$\\hat{i}$ – 3 $\\hat{j}$ + $\\hat{k}$) = 1 and r.($\\hat{i}$ – $\\hat{j}$) = 4 is –5 cos –1 58.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\n$\\cos\\theta = \\dfrac{|2(1) + (-3)(-1) + 1(0)|}{\\sqrt{14}\\sqrt{2}} = \\dfrac{5}{2\\sqrt{7}} \\ne \\dfrac{-5}{\\sqrt{58}}$."
+    },
+    {
+      "id": "ex-11-46",
+      "num": "11.46",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The line r = 2$\\hat{i}$ – 3 $\\hat{j}$ – $\\hat{k}$ + l ($\\hat{i}$ – $\\hat{j}$ + 2$\\hat{k}$) lies in the plane r.(3$\\hat{i}$ + $\\hat{j}$ – $\\hat{k}$) + 2 = 0. x–5 y+4 z –6",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\nAlthough $\\vec{b} \\cdot \\vec{n} = 3 - 1 - 2 = 0$, the point $(2, -3, -1)$ gives $3(2) + (-3) - (-1) + 2 = 6 \\ne 0$, so the line is parallel to but does not lie in the plane."
+    },
+    {
+      "id": "ex-11-47",
+      "num": "11.47",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The vector equation of the line = = is 3 7 2 r = 5$\\hat{i}$ – 4 $\\hat{j}$ + 6$\\hat{k}$ + l (3$\\hat{i}$ + 7 $\\hat{j}$ + 2$\\hat{k}$).",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True\n\nThe line passes through $(5, -4, 6)$ with direction vector $(3, 7, 2)$."
+    },
+    {
+      "id": "ex-11-48",
+      "num": "11.48",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The equation of a line, which is parallel to 2$\\hat{i}$ + $\\hat{j}$ + 3$\\hat{k}$ and which passes through x–5 y+2 z –4 the point (5,–2,4), is = =. 2 –1 3",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\nThe given Cartesian equation has direction ratios $(2, -1, 3)$, not $(2, 1, 3)$."
+    },
+    {
+      "id": "ex-11-49",
+      "num": "11.49",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the foot of perpendicular drawn from the origin to a plane is (5, – 3, – 2), r then the equation of plane is r.(5$\\hat{i}$ – 3 $\\hat{j}$ – 2$\\hat{k}$) = 38.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True\n\nPlane through $(5, -3, -2)$ normal to $(5, -3, -2)$ is $\\vec{r} \\cdot (5\\hat{i} - 3\\hat{j} - 2\\hat{k}) = 25 + 9 + 4 = 38$."
+    }
+  ]
+}

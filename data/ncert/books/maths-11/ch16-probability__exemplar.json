@@ -1,0 +1,731 @@
+{
+  "bookId": "maths-11",
+  "chapterId": "ch16-probability",
+  "chapterTitle": "Probability",
+  "section": "exemplar",
+  "count": 43,
+  "questions": [
+    {
+      "id": "ex-16-1",
+      "num": "16.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If the letters of the word ALGORITHM are arranged at random in a row what is the probability the letters GOR must remain together as a unit?",
+      "options": [],
+      "answer": "$\\dfrac{1}{72}$",
+      "answerText": "$\\dfrac{1}{72}$",
+      "solution": "'ALGORITHM' has $9$ distinct letters ($9!$ total). Treating 'GOR' as a single unit gives $7!$ arrangements.\nProbability $= \\dfrac{7!}{9!} = \\dfrac{1}{72}$."
+    },
+    {
+      "id": "ex-16-2",
+      "num": "16.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Six new employees, two of whom are married to each other, are to be assigned six desks lined up in a row randomly. What is the probability that the married couple will have non-adjacent desks?",
+      "options": [],
+      "answer": "$\\dfrac{2}{3}$",
+      "answerText": "$\\dfrac{2}{3}$",
+      "solution": "Adjacent arrangements $= 5! \\times 2!$. So $P(\\text{adjacent}) = \\dfrac{5! \\cdot 2}{6!} = \\dfrac{1}{3}$, and $P(\\text{non-adjacent}) = 1 - \\dfrac{1}{3} = \\dfrac{2}{3}$."
+    },
+    {
+      "id": "ex-16-3",
+      "num": "16.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Suppose an integer from 1 through 1000 is chosen at random, find the probability that the integer is a multiple of 2 or a multiple of 9.",
+      "options": [],
+      "answer": "$0.556$",
+      "answerText": "$0.556$",
+      "solution": "Multiples of $2$: $500$; multiples of $9$: $111$; multiples of $18$: $55$.\n$P = \\dfrac{500 + 111 - 55}{1000} = \\dfrac{556}{1000} = 0.556$."
+    },
+    {
+      "id": "ex-16-4",
+      "num": "16.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "An experiment consists of rolling a die until a $2$ appears. (i) How many elements of the sample space correspond to the $2$ appearing on the $k$th roll? (ii) How many correspond to the $2$ appearing not later than the $k$th roll?",
+      "options": [],
+      "answer": "(i) $5^{k-1}$; (ii) $\\dfrac{5^k - 1}{4}$",
+      "answerText": "(i) $5^{k-1}$; (ii) $\\dfrac{5^k - 1}{4}$",
+      "solution": "(i) First $k - 1$ rolls have $5$ choices each (not $2$) and the $k$th roll is $2$: $5^{k-1}$ elements.\n(ii) Summing for $1, 2, \\dots, k$: $1 + 5 + 5^2 + \\dots + 5^{k-1} = \\dfrac{5^k - 1}{4}$."
+    },
+    {
+      "id": "ex-16-5",
+      "num": "16.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A die is loaded in such a way that each odd number is twice as likely to occur as each even number. Find P(G), where G is the event that a number greater than 3 occurs on a single roll of the die.",
+      "options": [],
+      "answer": "$\\dfrac{4}{9}$",
+      "answerText": "$\\dfrac{4}{9}$",
+      "solution": "Let $P(\\text{even}) = p$ and $P(\\text{odd}) = 2p$. Then $3(2p) + 3p = 1 \\implies p = \\dfrac{1}{9}$.\n$G = \\{4, 5, 6\\} \\implies P(G) = p + 2p + p = \\dfrac{4}{9}$."
+    },
+    {
+      "id": "ex-16-6",
+      "num": "16.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In a large metropolitan area, the probabilities are.87,.36,.30 that a family (randomly chosen for a sample survey) owns a colour television set, a black and white television set, or both kinds of sets. What is the probability that a family owns either anyone or both kinds of sets?",
+      "options": [],
+      "answer": "$0.93$",
+      "answerText": "$0.93$",
+      "solution": "$P(C \\cup B) = 0.87 + 0.36 - 0.30 = 0.93$."
+    },
+    {
+      "id": "ex-16-7",
+      "num": "16.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If A and B are mutually exclusive events, P (A) = 0.35 and P (B) = 0.45, find (a) P (A′) (b) P (B′) (c) P (A ∪ B) (d) P (A ∩ B) (e) P (A ∩ B′) (f) P (A′ ∩ B′)",
+      "options": [],
+      "answer": "(a) $0.65$, (b) $0.55$, (c) $0.80$, (d) $0$, (e) $0.35$, (f) $0.20$",
+      "answerText": "(a) $0.65$, (b) $0.55$, (c) $0.80$, (d) $0$, (e) $0.35$, (f) $0.20$",
+      "solution": "Since $A, B$ are mutually exclusive, $P(A \\cap B) = 0$.\n(a) $1 - 0.35 = 0.65$; (b) $1 - 0.45 = 0.55$; (c) $0.35 + 0.45 = 0.80$; (d) $0$; (e) $P(A) - 0 = 0.35$; (f) $1 - 0.80 = 0.20$."
+    },
+    {
+      "id": "ex-16-8",
+      "num": "16.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A team of medical students doing their internship have to assist during surgeries at a city hospital. The probabilities of surgeries rated as very complex, complex, routine, simple or very simple are respectively, 0.15, 0.20, 0.31, 0.26,.08. Find the probabilities that a particular surgery will be rated (a) complex or very complex; (b) neither very complex nor very simple; (c) routine or complex (d) routine or simple",
+      "options": [],
+      "answer": "(a) $0.35$, (b) $0.77$, (c) $0.51$, (d) $0.57$",
+      "answerText": "(a) $0.35$, (b) $0.77$, (c) $0.51$, (d) $0.57$",
+      "solution": "Ratings are mutually exclusive:\n(a) $0.20 + 0.15 = 0.35$; (b) $1 - (0.15 + 0.08) = 0.77$; (c) $0.31 + 0.20 = 0.51$; (d) $0.31 + 0.26 = 0.57$."
+    },
+    {
+      "id": "ex-16-9",
+      "num": "16.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Four candidates A, B, C, D have applied for the assignment to coach a school cricket team. If A is twice as likely to be selected as B, and B and C are given about the same chance of being selected, while C is twice as likely to be selected as D, what are the probabilities that (a) C will be selected? (b) A will not be selected?",
+      "options": [],
+      "answer": "(a) $\\dfrac{2}{9}$; (b) $\\dfrac{5}{9}$",
+      "answerText": "(a) $\\dfrac{2}{9}$; (b) $\\dfrac{5}{9}$",
+      "solution": "Let $P(D) = p$. Then $P(C) = 2p, P(B) = 2p, P(A) = 4p$. Sum $= 9p = 1 \\implies p = \\dfrac{1}{9}$.\n(a) $P(C) = \\dfrac{2}{9}$; (b) $P(A') = 1 - \\dfrac{4}{9} = \\dfrac{5}{9}$."
+    },
+    {
+      "id": "ex-16-10",
+      "num": "16.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "One of the four persons John, Rita, Aslam or Gurpreet will be promoted next month. Consequently the sample space consists of four elementary outcomes S = {John promoted, Rita promoted, Aslam promoted, Gurpreet promoted} You are told that the chances of John’s promotion is same as that of Gurpreet, Rita’s chances of promotion are twice as likely as Johns. Aslam’s chances are four times that of John. (a) Determine P (John promoted) P (Rita promoted) P (Aslam promoted) P (Gurpreet promoted) (b) If A = {John promoted or Gurpreet promoted}, find P (A).",
+      "options": [],
+      "answer": "(a) $\\dfrac{1}{8}, \\dfrac{1}{4}, \\dfrac{1}{2}, \\dfrac{1}{8}$; (b) $\\dfrac{1}{4}$",
+      "answerText": "(a) $\\dfrac{1}{8}, \\dfrac{1}{4}, \\dfrac{1}{2}, \\dfrac{1}{8}$; (b) $\\dfrac{1}{4}$",
+      "solution": "Let $P(\\text{John}) = p$. Then $P(\\text{Gurpreet}) = p, P(\\text{Rita}) = 2p, P(\\text{Aslam}) = 4p \\implies 8p = 1 \\implies p = \\dfrac{1}{8}$.\n(a) $\\dfrac{1}{8}, \\dfrac{1}{4}, \\dfrac{1}{2}, \\dfrac{1}{8}$. (b) $P(A) = \\dfrac{1}{8} + \\dfrac{1}{8} = \\dfrac{1}{4}$."
+    },
+    {
+      "id": "ex-16-11",
+      "num": "16.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The accompanying Venn diagram shows three events $A, B, C$ and the probabilities of the various regions. Determine (a) $P(A)$, (b) $P(B \\cap \\bar{C})$, (c) $P(A \\cup B)$, (d) $P(A \\cap \\bar{B})$, (e) $P(B \\cap C)$, (f) probability that exactly one of the three occurs.",
+      "options": [],
+      "answer": "(a) $0.20$, (b) $0.17$, (c) $0.45$, (d) $0.13$, (e) $0.15$, (f) $0.51$",
+      "answerText": "(a) $0.20$, (b) $0.17$, (c) $0.45$, (d) $0.13$, (e) $0.15$, (f) $0.51$",
+      "solution": "Reading the disjoint region probabilities from the Venn diagram:\n(a) $P(A) = 0.13 + 0.07 = 0.20$.\n(b) $P(B \\cap \\bar{C}) = 0.07 + 0.10 = 0.17$.\n(c) $P(A \\cup B) = 0.13 + 0.07 + 0.10 + 0.15 = 0.45$.\n(d) $P(A \\cap \\bar{B}) = 0.13$.\n(e) $P(B \\cap C) = 0.15$.\n(f) $P(\\text{exactly one}) = 0.13 + 0.10 + 0.28 = 0.51$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMTgwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjE4MCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHJlY3QgeD0iMTIiIHk9IjEyIiB3aWR0aD0iMjg2IiBoZWlnaHQ9IjE1NiIgcng9IjgiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICA8Y2lyY2xlIGN4PSI4OCIgY3k9IjkyIiByPSI0OCIgZmlsbD0icmdiYSgxNCwxMTYsMTQ0LDAuMTQpIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxjaXJjbGUgY3g9IjE1NSIgY3k9IjkyIiByPSI0OCIgZmlsbD0icmdiYSg2Nyw1NiwyMDIsMC4xNCkiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGNpcmNsZSBjeD0iMjIyIiBjeT0iOTIiIHI9IjQ4IiBmaWxsPSJyZ2JhKDIyMCwzOCwzOCwwLjEyKSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSI2OCIgeT0iMzgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPHRleHQgeD0iMTU1IiB5PSIzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+QjwvdGV4dD4KICA8dGV4dCB4PSIyMzYiIHk9IjM4IiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5DPC90ZXh0PgogIDx0ZXh0IHg9IjcyIiB5PSI5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+MC4xMzwvdGV4dD4KICA8dGV4dCB4PSIxMjEiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPjAuMDc8L3RleHQ+CiAgPHRleHQgeD0iMTU1IiB5PSI5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+MC4xMDwvdGV4dD4KICA8dGV4dCB4PSIxODkiIHk9Ijk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPjAuMTU8L3RleHQ+CiAgPHRleHQgeD0iMjQwIiB5PSI5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+MC4yODwvdGV4dD4KICA8dGV4dCB4PSIyNjAiIHk9IjE1NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSI+T3V0c2lkZTogMC4yNzwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-16-12",
+      "num": "16.12",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "One urn contains two black balls (labelled B1 and B2) and one white ball. A second urn contains one black ball and two white balls (labelled W1 and W2). Suppose the following experiment is performed. One of the two urns is chosen at random. Next a ball is randomly chosen from the urn. Then a second ball is chosen at random from the same urn without replacing the first ball. (a) Write the sample space showing all possible outcomes (b) What is the probability that two black balls are chosen? (c) What is the probability that two balls of opposite colour are chosen?",
+      "options": [],
+      "answer": "(a) $12$ outcomes; (b) $\\dfrac{1}{6}$; (c) $\\dfrac{2}{3}$",
+      "answerText": "(a) $12$ outcomes; (b) $\\dfrac{1}{6}$; (c) $\\dfrac{2}{3}$",
+      "solution": "(a) $S = \\{B_1B_2, B_1W, B_2B_1, B_2W, WB_1, WB_2, BW_1, BW_2, W_1B, W_1W_2, W_2B, W_2W_1\\}$ ($12$ equally likely outcomes).\n(b) Two black balls: $\\{B_1B_2, B_2B_1\\} \\implies P = \\dfrac{2}{12} = \\dfrac{1}{6}$.\n(c) Opposite colours: $8$ outcomes $\\implies P = \\dfrac{8}{12} = \\dfrac{2}{3}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTc1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE3NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+CiAgPHRleHQgeD0iMTUwIiB5PSIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+VHdvLVVybiBFeHBlcmltZW50ICgxMiBlcXVhbGx5IGxpa2VseSBvdXRjb21lcyk8L3RleHQ+CiAgPGNpcmNsZSBjeD0iMjgiIGN5PSI5NSIgcj0iNCIgZmlsbD0iIzBmMTcyYSIvPgogIDxsaW5lIHgxPSIyOCIgeTE9Ijk1IiB4Mj0iMTA1IiB5Mj0iNTUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8bGluZSB4MT0iMjgiIHkxPSI5NSIgeDI9IjEwNSIgeTI9IjEzNSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDx0ZXh0IHg9IjU4IiB5PSI2NCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+VXJuIDEgKDEvMik8L3RleHQ+CiAgPHRleHQgeD0iNTgiIHk9IjEzNiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+VXJuIDIgKDEvMik8L3RleHQ+CiAgPHRleHQgeD0iMTEyIiB5PSI0OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+e0LigoEsIELigoIsIFd9IOKGkiA2IHBhaXJzOjwvdGV4dD4KICA8dGV4dCB4PSIxMTIiIHk9IjY0IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzBlNzQ5MCI+QuKCgULigoIsIELigoJC4oKBICgyIGJsYWNrKTsgNCBvcHAuPC90ZXh0PgogIDx0ZXh0IHg9IjExMiIgeT0iMTI4IiBmb250LXNpemU9IjEwIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNjAwIj57QiwgV+KCgSwgV+KCgn0g4oaSIDYgcGFpcnM6PC90ZXh0PgogIDx0ZXh0IHg9IjExMiIgeT0iMTQ0IiBmb250LXNpemU9IjkuNSIgZmlsbD0iIzQzMzhjYSI+V+KCgVfigoIsIFfigoJX4oKBICgyIHdoaXRlKTsgNCBvcHAuPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-16-13",
+      "num": "16.13",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A bag contains 8 red and 5 white balls. Three balls are drawn at random. Find the Probability that (a) All the three balls are white (b) All the three balls are red (c) One ball is red and two balls are white",
+      "options": [],
+      "answer": "(a) $\\dfrac{5}{143}$; (b) $\\dfrac{28}{143}$; (c) $\\dfrac{40}{143}$",
+      "answerText": "(a) $\\dfrac{5}{143}$; (b) $\\dfrac{28}{143}$; (c) $\\dfrac{40}{143}$",
+      "solution": "Total ways $= ^{13}C_3 = 286$.\n(a) $\\dfrac{^5C_3}{286} = \\dfrac{10}{286} = \\dfrac{5}{143}$.\n(b) $\\dfrac{^8C_3}{286} = \\dfrac{56}{286} = \\dfrac{28}{143}$.\n(c) $\\dfrac{^8C_1 \\times ^5C_2}{286} = \\dfrac{80}{286} = \\dfrac{40}{143}$."
+    },
+    {
+      "id": "ex-16-14",
+      "num": "16.14",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "If the letters of the word ASSASSINATION are arranged at random. Find the Probability that (a) Four S’s come consecutively in the word (b) Two I’s and two N’s come together (c) All A’s are not coming together (d) No two A’s are coming together.",
+      "options": [],
+      "answer": "(a) $\\dfrac{2}{143}$; (b) $\\dfrac{2}{143}$; (c) $\\dfrac{25}{26}$; (d) $\\dfrac{15}{26}$",
+      "answerText": "(a) $\\dfrac{2}{143}$; (b) $\\dfrac{2}{143}$; (c) $\\dfrac{25}{26}$; (d) $\\dfrac{15}{26}$",
+      "solution": "Total arrangements of 'ASSASSINATION' ($13$ letters: $3A, 4S, 2I, 2N, 1T, 1O$): $N = \\dfrac{13!}{3!4!2!2!}$.\n(a) Four $S$'s together: $\\dfrac{10!}{3!2!2!} / N = \\dfrac{2}{143}$.\n(b) $I,I,N,N$ together ($4!/(2!2!) = 6$ internal ways): $\\dfrac{10! \\cdot 6}{3!4!} / N = \\dfrac{2}{143}$.\n(c) $1 - P(\\text{all } 3A \\text{ together}) = 1 - \\dfrac{11!/(4!2!2!)}{N} = 1 - \\dfrac{1}{26} = \\dfrac{25}{26}$.\n(d) Place $3A$ in $11$ gaps of the other $10$ letters: $\\dfrac{^{11}C_3 \\cdot 10!/(4!2!2!)}{N} = \\dfrac{15}{26}$."
+    },
+    {
+      "id": "ex-16-15",
+      "num": "16.15",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A card is drawn from a deck of 52 cards. Find the probability of getting a king or a heart or a red card.",
+      "options": [],
+      "answer": "$\\dfrac{7}{13}$",
+      "answerText": "$\\dfrac{7}{13}$",
+      "solution": "Hearts are already red cards, so (king or heart or red) $= 26 \\text{ red} + 2 \\text{ black kings} = 28$ cards.\nProbability $= \\dfrac{28}{52} = \\dfrac{7}{13}$."
+    },
+    {
+      "id": "ex-16-16",
+      "num": "16.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A sample space consists of 9 elementary outcomes e1, e2,..., e9 whose probabilities are P(e1) = P(e2) =.08, P(e3) = P(e4) = P(e5) =.1 P(e6) = P(e7) =.2, P(e8) = P(e9) =.07 SupposeA = {e1, e5, e8}, B = {e2, e5, e8, e9} (a) Calculate P (A), P (B), and P (A ∩ B) (b) Using the addition law of probability, calculate P (A ∪ B) (c) List the composition of the event A ∪ B, and calculate P (A ∪ B) by adding the probabilities of the elementary outcomes. (d) Calculate P (B) from P (B), also calculate P (B) directly from the elementary outcomes of B",
+      "options": [],
+      "answer": "(a) $0.25, 0.32, 0.17$; (b) $0.40$; (c) $0.40$; (d) $0.68$",
+      "answerText": "(a) $0.25, 0.32, 0.17$; (b) $0.40$; (c) $0.40$; (d) $0.68$",
+      "solution": "(a) $P(A) = 0.08 + 0.1 + 0.07 = 0.25$; $P(B) = 0.08 + 0.1 + 0.07 + 0.07 = 0.32$; $A \\cap B = \\{e_5, e_8\\} \\implies P(A \\cap B) = 0.17$.\n(b) $P(A \\cup B) = 0.25 + 0.32 - 0.17 = 0.40$.\n(c) $A \\cup B = \\{e_1, e_2, e_5, e_8, e_9\\} \\implies 0.08 + 0.08 + 0.1 + 0.07 + 0.07 = 0.40$.\n(d) $P(B') = 1 - 0.32 = 0.68$."
+    },
+    {
+      "id": "ex-16-17",
+      "num": "16.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Determine the probability p, for each of the following events. (a) An odd number appears in a single toss of a fair die. (b) At least one head appears in two tosses of a fair coin. (c) A king, 9 of hearts, or 3 of spades appears in drawing a single card from a well shuffled ordinary deck of 52 cards. (d) The sum of 6 appears in a single toss of a pair of fair dice. (M.C.Q.).",
+      "options": [],
+      "answer": "(a) $\\dfrac{1}{2}$; (b) $\\dfrac{3}{4}$; (c) $\\dfrac{3}{26}$; (d) $\\dfrac{5}{36}$",
+      "answerText": "(a) $\\dfrac{1}{2}$; (b) $\\dfrac{3}{4}$; (c) $\\dfrac{3}{26}$; (d) $\\dfrac{5}{36}$",
+      "solution": "(a) $\\dfrac{3}{6} = \\dfrac{1}{2}$.\n(b) $1 - \\dfrac{1}{4} = \\dfrac{3}{4}$.\n(c) $4$ kings $+ 1$ ($9$ of hearts) $+ 1$ ($3$ of spades) $= 6$ cards $\\implies \\dfrac{6}{52} = \\dfrac{3}{26}$.\n(d) $\\{(1,5),(2,4),(3,3),(4,2),(5,1)\\} \\implies \\dfrac{5}{36}$."
+    },
+    {
+      "id": "ex-16-18",
+      "num": "16.18",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In a non-leap year, the probability of having 53 tuesdays or 53 wednesdays is 1 2 3",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{7}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{2}{7}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{3}{7}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\dfrac{2}{7}$",
+      "solution": "A non-leap year has $52$ full weeks $+ 1$ extra day (equally likely to be any of the $7$ weekdays). Probability that the extra day is Tuesday or Wednesday is $\\dfrac{2}{7}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-16-19",
+      "num": "16.19",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Three numbers are chosen from 1 to 20. Find the probability that they are not consecutive 186 187 188 18",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{186}{190}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{187}{190}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{188}{190}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{18}{^{20}C_3}$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\dfrac{187}{190}$",
+      "solution": "Consecutive triples from $1\\text{--}20$ are $18$ in number. $P(\\text{not consecutive}) = 1 - \\dfrac{18}{1140} = \\dfrac{187}{190}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-16-20",
+      "num": "16.20",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "While shuffling a pack of 52 playing cards, 2 are accidentally dropped. Find the probability that the missing cards to be of different colours 29 1 26 27",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{29}{52}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{26}{51}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{27}{51}$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$\\dfrac{26}{51}$",
+      "solution": "$P(\\text{1 red, 1 black}) = \\dfrac{26 \\times 26}{^{52}C_2} = \\dfrac{676}{1326} = \\dfrac{26}{51}$. Correct option: (c)."
+    },
+    {
+      "id": "ex-16-21",
+      "num": "16.21",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Seven persons are to be seated in a row. The probability that two particular persons sit next to each other is 1 1 2 1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{1}{6}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2}{7}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{1}{2}$"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$\\dfrac{2}{7}$",
+      "solution": "$P = \\dfrac{6! \\times 2!}{7!} = \\dfrac{2}{7}$. Correct option: (c)."
+    },
+    {
+      "id": "ex-16-22",
+      "num": "16.22",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Without repetition of the numbers, four digit numbers are formed with the numbers 0, 2, 3, 5. The probability of such a number divisible by 5 is 1 4 1 5",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{5}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{5}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{30}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{5}{9}$"
+        }
+      ],
+      "answer": "d",
+      "answerText": "$\\dfrac{5}{9}$",
+      "solution": "Total $4$-digit numbers $= 3 \\times 3 \\times 2 \\times 1 = 18$. Divisible by $5$: ending in $0$ ($6$) $+$ ending in $5$ ($4$) $= 10$. $P = \\dfrac{10}{18} = \\dfrac{5}{9}$. Correct option: (d)."
+    },
+    {
+      "id": "ex-16-23",
+      "num": "16.23",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If A and B are mutually exclusive events, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$P(A) \\le P(\\bar{B})$"
+        },
+        {
+          "key": "b",
+          "text": "$P(A) \\ge P(\\bar{B})$"
+        },
+        {
+          "key": "c",
+          "text": "$P(A) < P(\\bar{B})$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$P(A) \\le P(\\bar{B})$",
+      "solution": "Since $A \\cap B = \\phi$, $A \\subseteq \\bar{B} \\implies P(A) \\le P(\\bar{B})$. Correct option: (a)."
+    },
+    {
+      "id": "ex-16-24",
+      "num": "16.24",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If P (A ∪ B) = P (A ∩ B) for any two events A and B, then",
+      "options": [
+        {
+          "key": "a",
+          "text": "$P(A) = P(B)$"
+        },
+        {
+          "key": "b",
+          "text": "$P(A) > P(B)$"
+        },
+        {
+          "key": "c",
+          "text": "$P(A) < P(B)$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "a",
+      "answerText": "$P(A) = P(B)$",
+      "solution": "$P(A \\cap B) \\le P(A) \\le P(A \\cup B)$ and similarly for $B$. Equality forces $P(A) = P(B)$. Correct option: (a)."
+    },
+    {
+      "id": "ex-16-25",
+      "num": "16.25",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "6 boys and 6 girls sit in a row at random. The probability that all the girls sit together is 1 12 1",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{432}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{12}{431}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{1}{132}$"
+        },
+        {
+          "key": "d",
+          "text": "None of these"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$\\dfrac{1}{132}$",
+      "solution": "$P = \\dfrac{7! \\cdot 6!}{12!} = \\dfrac{1}{132}$. Correct option: (c)."
+    },
+    {
+      "id": "ex-16-26",
+      "num": "16.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A single letter is selected at random from the word ‘PROBABILITY’. The probability that it is a vowel is 1 4 2 3",
+      "options": [
+        {
+          "key": "a",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "key": "b",
+          "text": "$\\dfrac{4}{11}$"
+        },
+        {
+          "key": "c",
+          "text": "$\\dfrac{2}{11}$"
+        },
+        {
+          "key": "d",
+          "text": "$\\dfrac{3}{11}$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$\\dfrac{4}{11}$",
+      "solution": "'PROBABILITY' has $11$ letters and $4$ vowels ($O, A, I, I$), so $P = \\dfrac{4}{11}$. Correct option: (b)."
+    },
+    {
+      "id": "ex-16-27",
+      "num": "16.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If the probabilities for A to fail in an examination is 0.2 and that for B is 0.3, then the probability that either A or B fails is",
+      "options": [
+        {
+          "key": "a",
+          "text": ">. 5"
+        },
+        {
+          "key": "b",
+          "text": ".5"
+        },
+        {
+          "key": "c",
+          "text": "≤.5"
+        },
+        {
+          "key": "d",
+          "text": "0"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$\\le 0.5$",
+      "solution": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0.5 - P(A \\cap B) \\le 0.5$. Correct option: (c)."
+    },
+    {
+      "id": "ex-16-28",
+      "num": "16.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The probability that at least one of the events $A$ and $B$ occurs is $0.6$. If $A$ and $B$ occur simultaneously with probability $0.2$, then $P(\\bar{A}) + P(\\bar{B})$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "0.4"
+        },
+        {
+          "key": "b",
+          "text": "0.8"
+        },
+        {
+          "key": "c",
+          "text": "1.2"
+        },
+        {
+          "key": "d",
+          "text": "1.6"
+        }
+      ],
+      "answer": "c",
+      "answerText": "$1.2$",
+      "solution": "$P(A) + P(B) = P(A \\cup B) + P(A \\cap B) = 0.6 + 0.2 = 0.8 \\implies P(\\bar{A}) + P(\\bar{B}) = 2 - 0.8 = 1.2$. Correct option: (c)."
+    },
+    {
+      "id": "ex-16-29",
+      "num": "16.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "If M and N are any two events, the probability that at least one of them occurs is",
+      "options": [
+        {
+          "key": "a",
+          "text": "P (M) + P (N) – 2 P (M ∩ N)"
+        },
+        {
+          "key": "b",
+          "text": "P (M) + P (N) – P (M ∩ N)"
+        },
+        {
+          "key": "c",
+          "text": "P (M) + P (N) + P (M ∩ N)"
+        },
+        {
+          "key": "d",
+          "text": "P (M) + P (N) + 2P (M ∩ N)"
+        }
+      ],
+      "answer": "b",
+      "answerText": "$P(M) + P(N) - P(M \\cap N)$",
+      "solution": "By the addition theorem of probability, $P(M \\cup N) = P(M) + P(N) - P(M \\cap N)$. Correct option: (b)."
+    },
+    {
+      "id": "ex-16-30",
+      "num": "16.30",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The probability that a person visiting a zoo will see the giraffee is 0.72, the probability that he will see the bears is 0.84 and the probability that he will see both is 0.52.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. $P(G \\cup B) = 0.72 + 0.84 - 0.52 = 1.04 > 1$, which is impossible."
+    },
+    {
+      "id": "ex-16-31",
+      "num": "16.31",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The probability that a student will pass his examination is 0.73, the probability of the student getting a compartment is 0.13, and the probability that the student will either pass or get compartment is 0.96.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. Passing and getting a compartment are mutually exclusive, so $P(A \\cup B) = 0.73 + 0.13 = 0.86 \\neq 0.96$."
+    },
+    {
+      "id": "ex-16-32",
+      "num": "16.32",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The probabilities that a typist will make 0, 1, 2, 3, 4, 5 or more mistakes in typing a report are, respectively, 0.12, 0.25, 0.36, 0.14, 0.08, 0.11.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. The sum of probabilities of all mutually exclusive and exhaustive outcomes is $0.12 + 0.25 + 0.36 + 0.14 + 0.08 + 0.11 = 1.06 > 1$, impossible."
+    },
+    {
+      "id": "ex-16-33",
+      "num": "16.33",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If A and B are two candidates seeking admission in an engineering College. The probability that A is selected is.5 and the probability that both A and B are selected is at most.3. Is it possible that the probability of B getting selected is 0.7?",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Since $P(A \\cup B) = P(A) + P(B) - P(A \\cap B) \\le 1$, taking $P(A \\cap B) = 0.2 \\le 0.3$ gives $P(A \\cup B) = 0.5 + 0.7 - 0.2 = 1.0 \\le 1$, which is valid."
+    },
+    {
+      "id": "ex-16-34",
+      "num": "16.34",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The probability of intersection of two events A and B is always less than or equal to those favourable to the event A.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. Since $A \\cap B \\subseteq A$, we always have $P(A \\cap B) \\le P(A)$."
+    },
+    {
+      "id": "ex-16-35",
+      "num": "16.35",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The probability of an occurrence of event A is.7 and that of the occurrence of event B is.3 and the probability of occurrence of both is.4.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "False. $P(A \\cap B) = 0.4 > 0.3 = P(B)$ is impossible."
+    },
+    {
+      "id": "ex-16-36",
+      "num": "16.36",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The sum of probabilities of two students getting distinction in their final examinations is 1.2.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "True. The two events are not mutually exclusive (both students can get distinction), so $P(A) + P(B)$ can exceed $1$ (up to $2$)."
+    },
+    {
+      "id": "ex-16-37",
+      "num": "16.37",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The probability that the home team will win an upcoming football game is 0.77, the probability that it will tie the game is 0.08, and the probability that it will lose the game is _____.",
+      "options": [],
+      "answer": "$0.15$",
+      "answerText": "$0.15$",
+      "solution": "$P(\\text{lose}) = 1 - (0.77 + 0.08) = 0.15$."
+    },
+    {
+      "id": "ex-16-38",
+      "num": "16.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If e1, e2, e3, e4 are the four elementary outcomes in a sample space and P(e1) =.1, P(e2) =.5, P (e3) =.1, then the probability of e4 is ______.",
+      "options": [],
+      "answer": "$0.3$",
+      "answerText": "$0.3$",
+      "solution": "$P(e_4) = 1 - (0.1 + 0.5 + 0.1) = 0.3$."
+    },
+    {
+      "id": "ex-16-39",
+      "num": "16.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Let $S = \\{1, 2, 3, 4, 5, 6\\}$ and $E = \\{1, 3, 5\\}$, then $\\bar{E}$ is _________.",
+      "options": [],
+      "answer": "$\\{2, 4, 6\\}$",
+      "answerText": "$\\{2, 4, 6\\}$",
+      "solution": "$\\bar{E} = S - E = \\{2, 4, 6\\}$."
+    },
+    {
+      "id": "ex-16-40",
+      "num": "16.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If $A$ and $B$ are two events such that $P(A) = 0.3$, $P(B) = 0.2$ and $P(A \\cap B) = 0.1$, then $P(A \\cap \\bar{B})$ is _______.",
+      "options": [],
+      "answer": "$0.2$",
+      "answerText": "$0.2$",
+      "solution": "$P(A \\cap \\bar{B}) = P(A) - P(A \\cap B) = 0.3 - 0.1 = 0.2$."
+    },
+    {
+      "id": "ex-16-41",
+      "num": "16.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The probability of happening of an event A is 0.5 and that of B is 0.3. If A and B are mutually exclusive events, then the probability of neither A nor B is ________.",
+      "options": [],
+      "answer": "$0.2$",
+      "answerText": "$0.2$",
+      "solution": "$P(A \\cup B) = 0.5 + 0.3 = 0.8$, so $P(\\text{neither } A \\text{ nor } B) = 1 - 0.8 = 0.2$."
+    },
+    {
+      "id": "ex-16-42",
+      "num": "16.42",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Match the proposed probability under Column C1 with the appropriate written description under column C2: C1 C2 Probability Written Description (a) 0.95 (i) An incorrect assignment (b) 0.02 (ii) No chance of happening (c) – 0.3 (iii) As much chance of happening as not. (d) 0.5 (iv) Very likely to happen (e) 0 (v) Very little chance of happening",
+      "options": [],
+      "answer": "(a)$\\leftrightarrow$(iv), (b)$\\leftrightarrow$(v), (c)$\\leftrightarrow$(i), (d)$\\leftrightarrow$(iii), (e)$\\leftrightarrow$(ii)",
+      "answerText": "(a)$\\leftrightarrow$(iv), (b)$\\leftrightarrow$(v), (c)$\\leftrightarrow$(i), (d)$\\leftrightarrow$(iii), (e)$\\leftrightarrow$(ii)",
+      "solution": "- (a) $0.95 \\to$ Very likely (iv).\n- (b) $0.02 \\to$ Very little chance (v).\n- (c) $-0.3 \\to$ Incorrect assignment (i).\n- (d) $0.5 \\to$ Equal chance (iii).\n- (e) $0 \\to$ No chance (ii)."
+    },
+    {
+      "id": "ex-16-43",
+      "num": "16.43",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Match the following (a) If E1 and E2 are the two mutually (i) E1 ∩ E2 = E1 exclusive events (b) If E1 and E2 are the mutually (ii) (E1 – E2) ∪ (E1 ∩ E2) = E1 exclusive and exhaustive events (c) If E1 and E2 have common (iii) E1 ∩ E2 = φ, E1 ∪ E2 = S outcomes, then (d) If E1 and E2 are two events (iv) E1 ∩ E2 = φ such that E1 ⊂ E2",
+      "options": [],
+      "answer": "(a)$\\leftrightarrow$(iv), (b)$\\leftrightarrow$(iii), (c)$\\leftrightarrow$(ii), (d)$\\leftrightarrow$(i)",
+      "answerText": "(a)$\\leftrightarrow$(iv), (b)$\\leftrightarrow$(iii), (c)$\\leftrightarrow$(ii), (d)$\\leftrightarrow$(i)",
+      "solution": "- (a) Mutually exclusive: $E_1 \\cap E_2 = \\phi$ (iv).\n- (b) Mutually exclusive & exhaustive: $E_1 \\cap E_2 = \\phi, E_1 \\cup E_2 = S$ (iii).\n- (c) Common outcomes: $(E_1 - E_2) \\cup (E_1 \\cap E_2) = E_1$ (ii).\n- (d) $E_1 \\subset E_2 \\implies E_1 \\cap E_2 = E_1$ (i)."
+    }
+  ]
+}

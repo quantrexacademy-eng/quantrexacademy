@@ -1,0 +1,39 @@
+{
+  "bookId": "maths-10",
+  "chapterId": "ch11-areas-related-to-circles",
+  "chapterTitle": "Areas Related to Circles",
+  "section": "examples",
+  "count": 2,
+  "questions": [
+    {
+      "id": "eg-11-1",
+      "num": "11.1",
+      "tag": "Example 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the sector of a circle with radius 4 cm and of angle 30°. Also, find the area of the corresponding major sector (Use π = 3.14).",
+      "options": [],
+      "answer": "Minor sector $= 4.19\\text{ cm}^2$; major sector $= 46.1\\text{ cm}^2$ (approx.)",
+      "answerText": "Minor sector $= 4.19\\text{ cm}^2$; major sector $= 46.1\\text{ cm}^2$ (approx.)",
+      "solution": "Area of minor sector ($r = 4\\text{ cm}, \\theta = 30^\\circ, \\pi = 3.14$):\n$$\\text{Area} = \\frac{30}{360} \\times 3.14 \\times 4^2 = \\frac{1}{12} \\times 50.24 \\approx 4.19\\text{ cm}^2$$\n\nArea of major sector:\n$$\\pi r^2 - 4.19 = 50.24 - 4.19 = 46.05 \\approx 46.1\\text{ cm}^2$$",
+      "solutionFigure": "data/ncert/figures/maths-10/fig-11-5.png",
+      "solutionFigureCaption": "Fig. 11.5"
+    },
+    {
+      "id": "eg-11-2",
+      "num": "11.2",
+      "tag": "Example 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the area of the segment $AYB$ shown in Fig. 11.6, if radius of the circle is $21\\text{ cm}$ and $\\angle AOB = 120^\\circ$. (Use $\\pi = \\dfrac{22}{7}$)",
+      "options": [],
+      "answer": "$\\dfrac{21}{4}(88 - 21\\sqrt{3})\\text{ cm}^2$ (approx. $271.05\\text{ cm}^2$)",
+      "answerText": "$\\dfrac{21}{4}(88 - 21\\sqrt{3})\\text{ cm}^2$ (approx. $271.05\\text{ cm}^2$)",
+      "solution": "Area of sector $OAYB$:\n$$\\frac{120}{360} \\times \\frac{22}{7} \\times 21 \\times 21 = 462\\text{ cm}^2$$\n\nArea of $\\triangle OAB$:\n$$\\frac{1}{2} r^2 \\sin 120^\\circ = \\frac{1}{2} \\times 441 \\times \\frac{\\sqrt{3}}{2} = \\frac{441\\sqrt{3}}{4}\\text{ cm}^2$$\n\nArea of segment $AYB$:\n$$462 - \\frac{441\\sqrt{3}}{4} = \\frac{21}{4}(88 - 21\\sqrt{3})\\text{ cm}^2$$",
+      "figure": "data/ncert/figures/maths-10/fig-11-6.png",
+      "figureCaption": "Fig. 11.6",
+      "solutionFigure": "data/ncert/figures/maths-10/fig-11-7.png",
+      "solutionFigureCaption": "Fig. 11.7"
+    }
+  ]
+}

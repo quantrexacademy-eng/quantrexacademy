@@ -1,0 +1,148 @@
+{
+  "bookId": "science-10",
+  "chapterId": "ch8-heredity",
+  "chapterTitle": "Heredity",
+  "section": "exercise",
+  "count": 10,
+  "questions": [
+    {
+      "id": "ex-8-1",
+      "num": "Intext 1.1",
+      "tag": "Intext Set 1",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "If a trait A exists in 10% of a population of an asexually reproducing species and a trait B exists in 60% of the same population, which trait is likely to have arisen earlier?",
+      "options": [],
+      "answer": "Trait **B** is likely to have arisen earlier.",
+      "answerText": "Trait **B** is likely to have arisen earlier.",
+      "solution": "In an asexually reproducing species, traits are copied directly to offspring and spread over generations. Because trait B is present in $60\\%$ of the population (vs $10\\%$ for A), it has been replicating for more generations and thus arose earlier."
+    },
+    {
+      "id": "ex-8-2",
+      "num": "Intext 1.2",
+      "tag": "Intext Set 1",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "How does the creation of variations in a species promote survival?",
+      "options": [],
+      "answer": "Variations give some individuals advantageous traits that enable them to survive sudden environmental changes, preventing extinction of the species.",
+      "answerText": "Variations give some individuals advantageous traits that enable them to survive sudden environmental changes, preventing extinction of the species.",
+      "solution": "Different variations suit different environmental conditions. When conditions shift (e.g., heatwave, disease, drought), individuals carrying favourable variations survive and reproduce, ensuring continuity of the species."
+    },
+    {
+      "id": "ex-8-3",
+      "num": "Intext 2.1",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "How do Mendel’s experiments show that traits may be dominant or recessive?",
+      "options": [],
+      "answer": "Crossing pure tall ($TT$) and pure short ($tt$) pea plants gave all tall ($Tt$) plants in $F_1$, while selfing $F_1$ gave $3$ tall : $1$ short in $F_2$ — proving tallness is dominant and shortness is recessive.",
+      "answerText": "Crossing pure tall ($TT$) and pure short ($tt$) pea plants gave all tall ($Tt$) plants in $F_1$, while selfing $F_1$ gave $3$ tall : $1$ short in $F_2$ — proving tallness is dominant and shortness is recessive.",
+      "solution": "In Mendel's monohybrid cross ($TT \\times tt$):\n- **$F_1$ generation:** All plants were tall ($Tt$), showing that one copy of $T$ is enough to express tallness (**dominant**).\n- **$F_2$ generation ($Tt \\times Tt$):** $TT, Tt, Tt, tt$ ($3$ tall : $1$ short), showing shortness ($t$) was hidden in $F_1$ and is expressed only when both copies are $t$ (**recessive**)."
+    },
+    {
+      "id": "ex-8-4",
+      "num": "Intext 2.2",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "How do Mendel’s experiments show that traits are inherited independently?",
+      "options": [],
+      "answer": "In Mendel's dihybrid cross ($RRYY \\times rryy$), the $F_2$ generation produced new recombinant combinations (round green and wrinkled yellow) in the ratio $9:3:3:1$, proving traits are inherited independently.",
+      "answerText": "In Mendel's dihybrid cross ($RRYY \\times rryy$), the $F_2$ generation produced new recombinant combinations (round green and wrinkled yellow) in the ratio $9:3:3:1$, proving traits are inherited independently.",
+      "solution": "Crossing round-yellow ($RRYY$) with wrinkled-green ($rryy$) gave all round-yellow ($RrYy$) in $F_1$.\nSelfing $F_1$ yielded $4$ phenotypes in $F_2$: $9$ round-yellow : $3$ round-green : $3$ wrinkled-yellow : $1$ wrinkled-green.\nAppearance of new combinations (round-green, wrinkled-yellow) proves seed shape and seed colour assort independently."
+    },
+    {
+      "id": "ex-8-5",
+      "num": "Intext 2.3",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A man with blood group A marries a woman with blood group O and their daughter has blood group O. Is this information enough to tell you which of the traits – blood group A or O – is dominant? Why or why not?",
+      "options": [],
+      "answer": "No, this information alone is not enough to determine which blood group trait (A or O) is dominant.",
+      "answerText": "No, this information alone is not enough to determine which blood group trait (A or O) is dominant.",
+      "solution": "The daughter's O blood group could occur if:\n- **A is dominant over O:** Father is $I^A I^O$, mother is $I^O I^O$, daughter inherits $I^O$ from both ($I^O I^O$).\n- **O is dominant over A:** Father is $I^A I^A$, mother is $I^O I^O$, daughter is $I^A I^O$ (showing O).\nSince both hypotheses fit the data, this single family cannot prove dominance."
+    },
+    {
+      "id": "ex-8-6",
+      "num": "Intext 2.4",
+      "tag": "Intext Set 2",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "How is the sex of the child determined in human beings?",
+      "options": [],
+      "answer": "Females have $XX$ and males have $XY$ sex chromosomes; all eggs carry $X$, while sperms carry either $X$ (producing a girl, $XX$) or $Y$ (producing a boy, $XY$).",
+      "answerText": "Females have $XX$ and males have $XY$ sex chromosomes; all eggs carry $X$, while sperms carry either $X$ (producing a girl, $XX$) or $Y$ (producing a boy, $XY$).",
+      "solution": "A child always inherits an $X$ chromosome from the mother.\n- If the egg ($X$) is fertilised by a sperm carrying **$X$** $\\rightarrow XX$ (**girl**).\n- If the egg ($X$) is fertilised by a sperm carrying **$Y$** $\\rightarrow XY$ (**boy**).\nThus, there is an equal $50\\%$ chance of a boy or a girl, determined by the chromosome contributed by the father."
+    },
+    {
+      "id": "ex-8-7",
+      "num": "8.1",
+      "tag": "NCERT Exercise",
+      "type": "single",
+      "difficulty": "Hard",
+      "question": "A Mendelian experiment consisted of breeding tall pea plants bearing violet flowers with short pea plants bearing white flowers. The progeny all bore violet flowers, but almost half of them were short. This suggests that the genetic make-up of the tall parent can be depicted as",
+      "options": [
+        {
+          "key": "A",
+          "text": "TTWW"
+        },
+        {
+          "key": "B",
+          "text": "TTww"
+        },
+        {
+          "key": "C",
+          "text": "TtWW"
+        },
+        {
+          "key": "D",
+          "text": "TtWw"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "(C) $TtWW$",
+      "solution": "All progeny have violet flowers $\\implies$ tall parent must be homozygous **$WW$** (so no white $ww$ appears).\nHalf the progeny are short ($tt$) $\\implies$ tall parent must be heterozygous **$Tt$**.\nHence, genotype of the tall parent is **$TtWW$**."
+    },
+    {
+      "id": "ex-8-8",
+      "num": "8.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A study found that children with light-coloured eyes are likely to have parents with light-coloured eyes. On this basis, can we say anything about whether the light eye colour trait is dominant or recessive? Why or why not?",
+      "options": [],
+      "answer": "No, we cannot say for certain whether light eye colour is dominant or recessive from this observation alone.",
+      "answerText": "No, we cannot say for certain whether light eye colour is dominant or recessive from this observation alone.",
+      "solution": "Children with light eyes having light-eyed parents is consistent with both possibilities:\n- If light eyes are **recessive** ($ll$), two $ll$ parents always produce $ll$ children.\n- If light eyes are **dominant** ($LL$ or $Ll$), light-eyed parents also frequently produce light-eyed children.\nControlled crosses or multi-generation pedigrees are needed to confirm dominance."
+    },
+    {
+      "id": "ex-8-9",
+      "num": "8.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Outline a project which aims to find the dominant coat colour in dogs.",
+      "options": [],
+      "answer": "Cross a pure-breeding black dog ($BB$) with a pure-breeding white/brown dog ($bb$); whichever coat colour appears in all $F_1$ puppies is dominant.",
+      "answerText": "Cross a pure-breeding black dog ($BB$) with a pure-breeding white/brown dog ($bb$); whichever coat colour appears in all $F_1$ puppies is dominant.",
+      "solution": "Select a homozygous black dog (from a line breeding true for black) and a homozygous white dog (breeding true for white) and cross them:\n- If all $F_1$ offspring are **black**, black is dominant over white.\n- If all $F_1$ offspring are **white**, white is dominant over black.\n(Confirm by crossing $F_1 \\times F_1$ to observe a $3:1$ ratio in $F_2$.)"
+    },
+    {
+      "id": "ex-8-10",
+      "num": "8.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "How is the equal genetic contribution of male and female parents ensured in the progeny?",
+      "options": [],
+      "answer": "During gamete formation (**meiosis**), chromosome number is halved ($2n \\rightarrow n$); fertilisation fuses one male gamete ($n$) with one female gamete ($n$) to restore the diploid ($2n$) set with one chromosome of each pair from each parent.",
+      "answerText": "During gamete formation (**meiosis**), chromosome number is halved ($2n \\rightarrow n$); fertilisation fuses one male gamete ($n$) with one female gamete ($n$) to restore the diploid ($2n$) set with one chromosome of each pair from each parent.",
+      "solution": "Humans have $23$ pairs of chromosomes ($46$ total). Meiosis reduces this to $23$ single chromosomes in each sperm and each egg. When sperm and egg fuse, the zygote receives exactly $23$ chromosomes from the father and $23$ from the mother, ensuring equal genetic contribution."
+    }
+  ]
+}

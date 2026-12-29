@@ -1,0 +1,142 @@
+{
+  "bookId": "physics-12-p2",
+  "chapterId": "ch11-dual-nature-of-radiation-and-matter",
+  "chapterTitle": "Dual Nature of Radiation and Matter",
+  "section": "exercise",
+  "count": 11,
+  "questions": [
+    {
+      "id": "tb-11-1",
+      "num": "11.1",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Find the (a) maximum frequency, and (b) minimum wavelength of X-rays produced by $30\\text{ kV}$ electrons.",
+      "options": [],
+      "answer": "(a) $7.24 \\times 10^{18}\\text{ Hz}$; (b) $0.0414\\text{ nm}$.",
+      "answerText": "(a) $7.24 \\times 10^{18}\\text{ Hz}$; (b) $0.0414\\text{ nm}$.",
+      "solution": "Given: $V = 30\\text{ kV} = 3.0 \\times 10^4\\text{ V}$. Maximum kinetic energy of electrons is $K_{\\max} = eV$.\n\n(a) Maximum frequency of X-rays:\n$$\\nu_{\\max} = \\dfrac{eV}{h} = \\dfrac{1.6 \\times 10^{-19} \\times 3.0 \\times 10^4}{6.626 \\times 10^{-34}} \\approx 7.24 \\times 10^{18}\\text{ Hz}$$\n\n(b) Minimum wavelength:\n$$\\lambda_{\\min} = \\dfrac{c}{\\nu_{\\max}} = \\dfrac{3.0 \\times 10^8}{7.24 \\times 10^{18}} \\approx 4.14 \\times 10^{-11}\\text{ m} = 0.0414\\text{ nm}$$"
+    },
+    {
+      "id": "tb-11-2",
+      "num": "11.2",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The work function of caesium metal is 2.14 eV. When light of frequency $6 \\times 10^{14}$Hz is incident on the metal surface, photoemission of electrons occurs. What is the (a) maximum kinetic energy of the emitted electrons, (b) Stopping potential, and (c) maximum speed of the emitted photoelectrons?",
+      "options": [],
+      "answer": "(a) $0.345\\text{ eV}$ ($5.5 \\times 10^{-20}\\text{ J}$); (b) $0.345\\text{ V}$; (c) $3.48 \\times 10^5\\text{ m/s}$ ($348\\text{ km/s}$).",
+      "answerText": "(a) $0.345\\text{ eV}$ ($5.5 \\times 10^{-20}\\text{ J}$); (b) $0.345\\text{ V}$; (c) $3.48 \\times 10^5\\text{ m/s}$ ($348\\text{ km/s}$).",
+      "solution": "Given: $\\phi_0 = 2.14\\text{ eV}$, $\\nu = 6.0 \\times 10^{14}\\text{ Hz}$.\nEnergy of incident photon:\n$$E = \\dfrac{h\\nu}{e} = \\dfrac{6.626 \\times 10^{-34} \\times 6.0 \\times 10^{14}}{1.6 \\times 10^{-19}} \\approx 2.485\\text{ eV}$$\n\n(a) Maximum kinetic energy:\n$$K_{\\max} = E - \\phi_0 = 2.485 - 2.14 = 0.345\\text{ eV} = 5.52 \\times 10^{-20}\\text{ J}$$\n\n(b) Stopping potential: $V_0 = \\dfrac{K_{\\max}}{e} = 0.345\\text{ V}$.\n\n(c) Maximum speed of emitted photoelectrons:\n$$v_{\\max} = \\sqrt{\\dfrac{2 K_{\\max}}{m_e}} = \\sqrt{\\dfrac{2 \\times 5.52 \\times 10^{-20}}{9.11 \\times 10^{-31}}} \\approx 3.48 \\times 10^5\\text{ m/s} = 348\\text{ km/s}$$"
+    },
+    {
+      "id": "tb-11-3",
+      "num": "11.3",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The photoelectric cut-off voltage in a certain experiment is 1.5 V. What is the maximum kinetic energy of photoelectrons emitted?",
+      "options": [],
+      "answer": "$1.5\\text{ eV} = 2.4 \\times 10^{-19}\\text{ J}$",
+      "answerText": "$1.5\\text{ eV} = 2.4 \\times 10^{-19}\\text{ J}$",
+      "solution": "Maximum kinetic energy of emitted photoelectrons:\n$$K_{\\max} = e V_0 = 1.5\\text{ eV} = 1.5 \\times 1.6 \\times 10^{-19}\\text{ J} = 2.4 \\times 10^{-19}\\text{ J}$$"
+    },
+    {
+      "id": "tb-11-4",
+      "num": "11.4",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Monochromatic light of wavelength 632.8 nm is produced by a helium-neon laser. The power emitted is 9.42 mW. (a) Find the energy and momentum of each photon in the light beam, (b) How many photons per second, on the average, arrive at a target irradiated by this beam? (Assume the beam to have uniform cross-section which is less than the target area ), and (c) How fast does a hydrogen atom have to travel in order to have the same momentum as that of the photon?",
+      "options": [],
+      "answer": "(a) $3.14 \\times 10^{-19}\\text{ J}$, $1.05 \\times 10^{-27}\\text{ kg m/s}$; (b) $3.0 \\times 10^{16}\\text{ photons/s}$; (c) $0.63\\text{ m/s}$.",
+      "answerText": "(a) $3.14 \\times 10^{-19}\\text{ J}$, $1.05 \\times 10^{-27}\\text{ kg m/s}$; (b) $3.0 \\times 10^{16}\\text{ photons/s}$; (c) $0.63\\text{ m/s}$.",
+      "solution": "Given: $\\lambda = 632.8\\text{ nm} = 6.328 \\times 10^{-7}\\text{ m}$, $P = 9.42\\text{ mW} = 9.42 \\times 10^{-3}\\text{ W}$.\n\n(a) Energy and momentum of each photon:\n$$E = \\dfrac{hc}{\\lambda} = \\dfrac{6.626 \\times 10^{-34} \\times 3.0 \\times 10^8}{6.328 \\times 10^{-7}} \\approx 3.14 \\times 10^{-19}\\text{ J}$$\n$$p = \\dfrac{h}{\\lambda} = \\dfrac{6.626 \\times 10^{-34}}{6.328 \\times 10^{-7}} \\approx 1.05 \\times 10^{-27}\\text{ kg m s}^{-1}$$\n\n(b) Number of photons arriving per second:\n$$N = \\dfrac{P}{E} = \\dfrac{9.42 \\times 10^{-3}}{3.14 \\times 10^{-19}} = 3.0 \\times 10^{16}\\text{ photons s}^{-1}$$\n\n(c) Speed of a hydrogen atom ($m_H = 1.67 \\times 10^{-27}\\text{ kg}$) with the same momentum:\n$$v = \\dfrac{p}{m_H} = \\dfrac{1.05 \\times 10^{-27}}{1.67 \\times 10^{-27}} \\approx 0.63\\text{ m s}^{-1}$$"
+    },
+    {
+      "id": "tb-11-5",
+      "num": "11.5",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In an experiment on photoelectric effect, the slope of the cut-off voltage versus frequency of incident light is found to be $4.12 \\times 10^{-15}$ V s. Calculate the value of Planck’s constant.",
+      "options": [],
+      "answer": "$h = 6.59 \\times 10^{-34}\\text{ J s}$",
+      "answerText": "$h = 6.59 \\times 10^{-34}\\text{ J s}$",
+      "solution": "From Einstein's photoelectric equation, $eV_0 = h\\nu - \\phi_0 \\implies V_0 = \\dfrac{h}{e}\\nu - \\dfrac{\\phi_0}{e}$.\n\nThus the slope of the $V_0$ vs $\\nu$ graph is $\\dfrac{h}{e} = 4.12 \\times 10^{-15}\\text{ V s}$:\n$$h = e \\times \\text{slope} = 1.6 \\times 10^{-19} \\times 4.12 \\times 10^{-15} \\approx 6.59 \\times 10^{-34}\\text{ J s}$$",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIyIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTdG9wcGluZyBwb3RlbnRpYWwgdnMgZnJlcXVlbmN5IGdyYXBoIj48ZGVmcz48bWFya2VyIGlkPSJhcnItc2xhdGUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMWUyOTNiIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXJlZCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYmx1ZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMxZDRlZDgiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItdGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiMwZjc2NmUiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItYW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjYjQ1MzA5Ii8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLWluZGlnbyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM0MzM4Y2EiLz48L21hcmtlcj48bWFya2VyIGlkPSJhcnItZ3JlZW4iIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYXJyLXB1cnBsZSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiM3ZTIyY2UiLz48L21hcmtlcj48L2RlZnM+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM5OCIgaGVpZ2h0PSIyMjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksLWFwcGxlLXN5c3RlbSxTZWdvZSBVSSxSb2JvdG8sc2Fucy1zZXJpZiI+PHRleHQgeD0iMjAwLjAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPlN0b3BwaW5nIFBvdGVudGlhbCAoVl8wKSB2cyBGcmVxdWVuY3kgKM69KSDigJQgU2xvcGUgPSBoL2U8L3RleHQ+PGxpbmUgeDE9IjY1IiB5MT0iMTc1IiB4Mj0iMzYwIiB5Mj0iMTc1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1zbGF0ZSkiLz48bGluZSB4MT0iNjUiIHkxPSIxNzUiIHgyPSI2NSIgeTI9IjQyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS44IiBtYXJrZXItZW5kPSJ1cmwoI2Fyci1zbGF0ZSkiLz48dGV4dCB4PSIzNTgiIHk9IjE5MSIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFlMjkzYiI+RnJlcXVlbmN5IM69IChIeik8L3RleHQ+PHRleHQgeD0iNzMiIHk9IjUwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxZTI5M2IiPlZfMCAoVik8L3RleHQ+PGxpbmUgeDE9IjEyNSIgeTE9IjE3NSIgeDI9IjMyNSIgeTI9IjU4IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGxpbmUgeDE9IjY1IiB5MT0iMjEwIiB4Mj0iMTI1IiB5Mj0iMTc1IiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtZGFzaGFycmF5PSI0LDMiLz48Y2lyY2xlIGN4PSIxMjUuMCIgY3k9IjE3NS4wIiByPSIzIiBmaWxsPSIjZGMyNjI2Ii8+PHRleHQgeD0iMTI1LjAiIHk9IjE5MS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNkYzI2MjYiPs69XzA8L3RleHQ+PGxpbmUgeDE9IjE5MCIgeTE9IjEzNyIgeDI9IjI3NSIgeTI9IjEzNyIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz48bGluZSB4MT0iMjc1IiB5MT0iMTM3IiB4Mj0iMjc1IiB5Mj0iODciIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+PHRleHQgeD0iMjMyIiB5PSIxNTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmNzY2ZSI+zpTOvTwvdGV4dD48dGV4dCB4PSIyOTgiIHk9IjExNiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGY3NjZlIj7OlFZfMDwvdGV4dD48dGV4dCB4PSIyMTAiIHk9Ijc0IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDMzOGNhIj5TbG9wZSA9IM6UVl8wL86Uzr0gPSBoL2UgPSA0LjEyw5cxMOKBu8K54oG1IFYgczwvdGV4dD48L2c+PC9zdmc+"
+    },
+    {
+      "id": "tb-11-6",
+      "num": "11.6",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The threshold frequency for a certain metal is $3.3 \\times 10^{14}$ Hz. If light of frequency $8.2 \\times 10^{14}$ Hz is incident on the metal, predict the cut- off voltage for the photoelectric emission.",
+      "options": [],
+      "answer": "$V_0 \\approx 2.03\\text{ V}$",
+      "answerText": "$V_0 \\approx 2.03\\text{ V}$",
+      "solution": "Given: $\\nu_0 = 3.3 \\times 10^{14}\\text{ Hz}$, $\\nu = 8.2 \\times 10^{14}\\text{ Hz}$.\n$$V_0 = \\dfrac{h(\\nu - \\nu_0)}{e} = \\dfrac{6.626 \\times 10^{-34} \\times (8.2 - 3.3) \\times 10^{14}}{1.6 \\times 10^{-19}} \\approx 2.03\\text{ V}$$"
+    },
+    {
+      "id": "tb-11-7",
+      "num": "11.7",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The work function for a certain metal is $4.2\\text{ eV}$. Will this metal give photoelectric emission for incident radiation of wavelength $330\\text{ nm}$?",
+      "options": [],
+      "answer": "No ($E = 3.77\\text{ eV} < 4.2\\text{ eV}$).",
+      "answerText": "No ($E = 3.77\\text{ eV} < 4.2\\text{ eV}$).",
+      "solution": "Energy of an incident photon of wavelength $\\lambda = 330\\text{ nm}$:\n$$E = \\dfrac{hc}{e\\lambda} = \\dfrac{6.626 \\times 10^{-34} \\times 3.0 \\times 10^8}{1.6 \\times 10^{-19} \\times 330 \\times 10^{-9}} \\approx 3.77\\text{ eV}$$\n\nSince $E < \\phi_0$ ($3.77\\text{ eV} < 4.2\\text{ eV}$), **no photoelectric emission** will occur."
+    },
+    {
+      "id": "tb-11-8",
+      "num": "11.8",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Light of frequency $7.21 \\times 10^{14}$ Hz is incident on a metal surface. Electrons with a maximum speed of $6.0 \\times 10^{5}$ m/s are ejected from the surface. What is the threshold frequency for photoemission of electrons?",
+      "options": [],
+      "answer": "$\\nu_0 = 4.74 \\times 10^{14}\\text{ Hz}$",
+      "answerText": "$\\nu_0 = 4.74 \\times 10^{14}\\text{ Hz}$",
+      "solution": "Given: $\\nu = 7.21 \\times 10^{14}\\text{ Hz}$, $v_{\\max} = 6.0 \\times 10^5\\text{ m s}^{-1}$.\nBy Einstein's photoelectric equation, $h\\nu_0 = h\\nu - \\dfrac{1}{2}m_e v_{\\max}^2$:\n$$\\nu_0 = \\nu - \\dfrac{m_e v_{\\max}^2}{2h} = 7.21 \\times 10^{14} - \\dfrac{9.11 \\times 10^{-31} \\times (6.0 \\times 10^5)^2}{2 \\times 6.626 \\times 10^{-34}}$$\n$$\\nu_0 = 7.21 \\times 10^{14} - 2.475 \\times 10^{14} \\approx 4.74 \\times 10^{14}\\text{ Hz}$$"
+    },
+    {
+      "id": "tb-11-9",
+      "num": "11.9",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Light of wavelength 488 nm is produced by an argon laser which is used in the photoelectric effect. When light from this spectral line is incident on the emitter, the stopping (cut-of f) potential of photoelectrons is 0.38 V. Find the work function of the material from which the emitter is made.",
+      "options": [],
+      "answer": "$\\phi_0 = 2.17\\text{ eV}$ ($3.47 \\times 10^{-19}\\text{ J}$)",
+      "answerText": "$\\phi_0 = 2.17\\text{ eV}$ ($3.47 \\times 10^{-19}\\text{ J}$)",
+      "solution": "Given: $\\lambda = 488\\text{ nm}$, $V_0 = 0.38\\text{ V}$.\nPhoton energy:\n$$E = \\dfrac{hc}{e\\lambda} = \\dfrac{6.626 \\times 10^{-34} \\times 3.0 \\times 10^8}{1.6 \\times 10^{-19} \\times 488 \\times 10^{-9}} \\approx 2.546\\text{ eV}$$\nWork function:\n$$\\phi_0 = E - eV_0 = 2.546 - 0.38 = 2.166\\text{ eV} \\approx 2.17\\text{ eV} = 3.47 \\times 10^{-19}\\text{ J}$$"
+    },
+    {
+      "id": "tb-11-10",
+      "num": "11.10",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "What is the de Broglie wavelength of (a) a bullet of mass 0.040 kg travelling at the speed of 1.0 km/s, (b) a ball of mass 0.060 kg moving at a speed of 1.0 m/s, and (c) a dust particle of mass $1.0 \\times 10^{-9}$ kg drifting with a speed of 2.2 m/s ?",
+      "options": [],
+      "answer": "(a) $1.66 \\times 10^{-35}\\text{ m}$; (b) $1.10 \\times 10^{-32}\\text{ m}$; (c) $3.01 \\times 10^{-23}\\text{ m}$.",
+      "answerText": "(a) $1.66 \\times 10^{-35}\\text{ m}$; (b) $1.10 \\times 10^{-32}\\text{ m}$; (c) $3.01 \\times 10^{-23}\\text{ m}$.",
+      "solution": "Using $\\lambda = \\dfrac{h}{mv}$ with $h = 6.626 \\times 10^{-34}\\text{ J s}$:\n\n(a) Bullet ($m = 0.040\\text{ kg}$, $v = 1000\\text{ m s}^{-1}$): $\\lambda = \\dfrac{6.626 \\times 10^{-34}}{0.040 \\times 1000} \\approx 1.66 \\times 10^{-35}\\text{ m}$.\n\n(b) Ball ($m = 0.060\\text{ kg}$, $v = 1.0\\text{ m s}^{-1}$): $\\lambda = \\dfrac{6.626 \\times 10^{-34}}{0.060 \\times 1.0} \\approx 1.10 \\times 10^{-32}\\text{ m}$.\n\n(c) Dust particle ($m = 1.0 \\times 10^{-9}\\text{ kg}$, $v = 2.2\\text{ m s}^{-1}$): $\\lambda = \\dfrac{6.626 \\times 10^{-34}}{1.0 \\times 10^{-9} \\times 2.2} \\approx 3.01 \\times 10^{-23}\\text{ m}$."
+    },
+    {
+      "id": "tb-11-11",
+      "num": "11.11",
+      "tag": "NCERT Exercise",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Show that the wavelength of electromagnetic radiation is equal to the de Broglie wavelength of its quantum (photon).",
+      "options": [],
+      "answer": "$\\lambda_{\\text{dB}} = \\dfrac{h}{p} = \\dfrac{c}{\\nu} = \\lambda_{\\text{EM}}$",
+      "answerText": "$\\lambda_{\\text{dB}} = \\dfrac{h}{p} = \\dfrac{c}{\\nu} = \\lambda_{\\text{EM}}$",
+      "solution": "For an electromagnetic wave of frequency $\\nu$ and wavelength $\\lambda_{\\text{EM}} = \\dfrac{c}{\\nu}$, a photon carries energy $E = h\\nu$ and momentum $p = \\dfrac{E}{c} = \\dfrac{h\\nu}{c}$.\n\nHence its de Broglie wavelength is:\n$$\\lambda_{\\text{dB}} = \\dfrac{h}{p} = \\dfrac{h}{h\\nu / c} = \\dfrac{c}{\\nu} = \\lambda_{\\text{EM}}$$"
+    }
+  ]
+}

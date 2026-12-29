@@ -1,0 +1,748 @@
+{
+  "bookId": "physics-11-p1",
+  "chapterId": "ch4-laws-of-motion",
+  "chapterTitle": "Laws of Motion",
+  "section": "exemplar",
+  "count": 42,
+  "questions": [
+    {
+      "id": "ex-5-1",
+      "num": "5.1",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A ball is travelling with uniform translatory motion. This means that",
+      "options": [
+        {
+          "key": "a",
+          "text": "it is at rest"
+        },
+        {
+          "key": "b",
+          "text": "the path can be a straight line or circular and the ball travels with uniform speed"
+        },
+        {
+          "key": "c",
+          "text": "all parts of the ball have the same velocity (magnitude and direction) and the velocity is constant"
+        },
+        {
+          "key": "d",
+          "text": "the centre of the ball moves with constant velocity and the ball spins about its centre uniformly"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "In **uniform translatory motion**, every particle of the rigid body has the exact same velocity vector (same magnitude and same direction) and that velocity remains constant in time.\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-5-2",
+      "num": "5.2",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A metre scale is moving with uniform velocity. This implies",
+      "options": [
+        {
+          "key": "a",
+          "text": "the force acting on the scale is zero, but a torque about the centre of mass can act on the scale"
+        },
+        {
+          "key": "b",
+          "text": "the force acting on the scale is zero and the torque acting about centre of mass of the scale is also zero"
+        },
+        {
+          "key": "c",
+          "text": "the total force acting on it need not be zero but the torque on it is zero"
+        },
+        {
+          "key": "d",
+          "text": "neither the force nor the torque need to be zero"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "answerText": "(b)",
+      "solution": "Uniform velocity means the centre of mass has zero linear acceleration ($\\vec{F}_{\\text{net}} = \\vec{0}$) and the scale has zero angular acceleration about its centre of mass ($\\vec{\\tau}_{\\text{cm}} = \\vec{0}$).\n\n**Correct option:** (B)."
+    },
+    {
+      "id": "ex-5-3",
+      "num": "5.3",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A cricket ball of mass 150 g has an initial velocity u = (3$\\hat{i}$ + 4 $\\hat{j}$) m $\\text{s}^{-1}$ and a final velocity v = – (3$\\hat{i}$ + 4 $\\hat{j}$) m $\\text{s}^{-1}$ after being hit. The change in momentum (final momentum-initial momentum) is (in kg m s1)",
+      "options": [
+        {
+          "key": "a",
+          "text": "zero"
+        },
+        {
+          "key": "b",
+          "text": "– (0.45$\\hat{i}$ + 0.6 $\\hat{j}$)"
+        },
+        {
+          "key": "c",
+          "text": "– (0.9$\\hat{i}$ + 1.2$\\hat{j}$)"
+        },
+        {
+          "key": "d",
+          "text": "– 5($\\hat{i}$ + $\\hat{j}$)"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Given $m = 150\\text{ g} = 0.15\\text{ kg}$, $\\vec{u} = (3\\hat{i} + 4\\hat{j})\\text{ m s}^{-1}$, and $\\vec{v} = -(3\\hat{i} + 4\\hat{j})\\text{ m s}^{-1}$.\n\nChange in momentum:\n$$\\Delta\\vec{p} = m(\\vec{v} - \\vec{u}) = 0.15\\bigl[-2(3\\hat{i} + 4\\hat{j})\\bigr] = -0.30(3\\hat{i} + 4\\hat{j}) = -(0.9\\hat{i} + 1.2\\hat{j})\\text{ kg m s}^{-1}$$\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-5-4",
+      "num": "5.4",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "In the previous problem (5.3), the magnitude of the momentum transferred during the hit is",
+      "options": [
+        {
+          "key": "a",
+          "text": "Zero"
+        },
+        {
+          "key": "b",
+          "text": "0.75 kg m $\\text{s}^{-1}$"
+        },
+        {
+          "key": "c",
+          "text": "1.5 kg m $\\text{s}^{-1}$"
+        },
+        {
+          "key": "d",
+          "text": "14 kg m $\\text{s}^{-1}$"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "From Ex 5.3, $\\Delta\\vec{p} = -(0.9\\hat{i} + 1.2\\hat{j})\\text{ kg m s}^{-1}$. Its magnitude is:\n$$|\\Delta\\vec{p}| = \\sqrt{(-0.9)^2 + (-1.2)^2} = \\sqrt{0.81 + 1.44} = \\sqrt{2.25} = 1.5\\text{ kg m s}^{-1}$$\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-5-5",
+      "num": "5.5",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Conservation of momentum in a collision between particles can be understood from",
+      "options": [
+        {
+          "key": "a",
+          "text": "conservation of energy"
+        },
+        {
+          "key": "b",
+          "text": "Newton’s first law only"
+        },
+        {
+          "key": "c",
+          "text": "Newton’s second law only"
+        },
+        {
+          "key": "d",
+          "text": "both Newton’s second and third law"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "answerText": "(d)",
+      "solution": "During a collision between two particles, the mutual forces are equal and opposite ($\\vec{F}_{12} = -\\vec{F}_{21}$, **Newton's Third Law**). Since $\\vec{F} = \\dfrac{d\\vec{p}}{dt}$ (**Newton's Second Law**), we obtain $\\dfrac{d}{dt}(\\vec{p}_1 + \\vec{p}_2) = \\vec{0}$, i.e., total momentum is conserved.\n\n**Correct option:** (D)."
+    },
+    {
+      "id": "ex-5-6",
+      "num": "5.6",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A hockey player is moving northward and suddenly turns westward with the same speed to avoid an opponent. The force that acts on the player is",
+      "options": [
+        {
+          "key": "a",
+          "text": "frictional force along westward"
+        },
+        {
+          "key": "b",
+          "text": "muscle force along southward"
+        },
+        {
+          "key": "c",
+          "text": "frictional force along south-west"
+        },
+        {
+          "key": "d",
+          "text": "muscle force along south-west"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "Initial velocity $\\vec{v}_i = v\\hat{j}$ (north) and final velocity $\\vec{v}_f = -v\\hat{i}$ (west). Change in velocity:\n$$\\Delta\\vec{v} = \\vec{v}_f - \\vec{v}_i = -v\\hat{i} - v\\hat{j}$$\nwhich points **south-west**. The external horizontal force responsible for turning the player on the ground is the **frictional force** exerted by the ground along the south-west direction.\n\n**Correct option:** (C)."
+    },
+    {
+      "id": "ex-5-7",
+      "num": "5.7",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "A body of mass 2kg travels according to the law x (t ) = pt + qt 2 + rt 3 where p = 3 m $\\text{s}^{-1}$ , q = 4 m $\\text{s}^{-2}$ and r = 5 m $\\text{s}^{-3}$ . The force acting on the body at t = 2 seconds is",
+      "options": [
+        {
+          "key": "a",
+          "text": "136 N"
+        },
+        {
+          "key": "b",
+          "text": "134 N"
+        },
+        {
+          "key": "c",
+          "text": "158 N"
+        },
+        {
+          "key": "d",
+          "text": "68 N"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "answerText": "(a)",
+      "solution": "Given $m = 2\\text{ kg}$ and $x(t) = 3t + 4t^2 + 5t^3$.\n\nVelocity and acceleration:\n$$v(t) = \\dfrac{dx}{dt} = 3 + 8t + 15t^2, \\qquad a(t) = \\dfrac{dv}{dt} = 8 + 30t$$\n\nAt $t = 2\\text{ s}$: $a(2) = 8 + 30(2) = 68\\text{ m s}^{-2}$, so:\n$$F = ma = 2 \\times 68 = 136\\text{ N}$$\n\n**Correct option:** (A)."
+    },
+    {
+      "id": "ex-5-8",
+      "num": "5.8",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A body with mass 5 kg is acted upon by a force F = ( –3$\\hat{i}$ + 4 $\\hat{j}$ ) N. If its initial velocity at t = 0 is v = ( 6$\\hat{i}$ -12 $\\hat{j}$ ) m $\\text{s}^{-1}$ , the time at which it will just have a velocity along the y-axis is (a) never (b) 10 s (c) 2 s (d) 15 s",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "Given $m = 5\\text{ kg}$, $\\vec{F} = (-3\\hat{i} + 4\\hat{j})\\text{ N}$, and $\\vec{u} = (6\\hat{i} - 12\\hat{j})\\text{ m s}^{-1}$.\n\nAcceleration along the $x$-axis:\n$$a_x = \\dfrac{F_x}{m} = \\dfrac{-3}{5} = -0.6\\text{ m s}^{-2}$$\n\nFor the velocity to be purely along the $y$-axis, $v_x = 0$:\n$$u_x + a_x t = 0 \\implies 6 - 0.6t = 0 \\implies t = 10\\text{ s}$$\n\n**Correct option:** (b) $10\\text{ s}$."
+    },
+    {
+      "id": "ex-5-9",
+      "num": "5.9",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A car of mass m starts from rest and acquires a velocity along east v = v $\\hat{i}$ ( v > 0 ) in two seconds. Assuming the car moves with uniform acceleration, the force exerted on the car is mv (a) eastward and is exerted by the car engine. mv (b) eastward and is due to the friction on the tyres exerted by the road. mv (c) more than eastward exerted due to the engine and overcomes the friction of the road. mv (d) exerted by the engine .",
+      "options": [],
+      "answer": "(b)",
+      "answerText": "(b)",
+      "solution": "Since the car starts from rest and reaches velocity $v\\hat{i}$ in $t = 2\\text{ s}$ with uniform acceleration:\n$$a = \\dfrac{v}{2} \\implies F_{\\text{net}} = ma = \\dfrac{mv}{2} \\text{ eastward.}$$\n\nThe internal force of the engine cannot accelerate the centre of mass; the external horizontal force accelerating the car eastward is the **static friction exerted by the road on the tyres**.\n\n**Correct option:** (b)."
+    },
+    {
+      "id": "ex-5-10",
+      "num": "5.10",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "The motion of a particle of mass m is given by x = 0 for t < 0 s, x( t ) = A sin4p t for 0 < t <(1/4) s (A > o), and x = 0 for t >(1/4) s. Which of the following statements is true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The force at t = (1/8) s on the particle is –16π2 A m"
+        },
+        {
+          "key": "b",
+          "text": "The particle is acted upon by on impulse of magnitude 4π2 A m at t = 0 s and t = (1/4) s"
+        },
+        {
+          "key": "c",
+          "text": "The particle is not acted upon by any force"
+        },
+        {
+          "key": "d",
+          "text": "The particle is not acted upon by a constant force"
+        },
+        {
+          "key": "e",
+          "text": "There is no impulse acting on the particle"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "answerText": "(a), (b) and (d)",
+      "solution": "For $0 < t < \\dfrac{1}{4}\\text{ s}$, $x(t) = A\\sin(4\\pi t)$:\n$$v(t) = \\dfrac{dx}{dt} = 4\\pi A\\cos(4\\pi t), \\qquad a(t) = \\dfrac{dv}{dt} = -16\\pi^2 A\\sin(4\\pi t)$$\n\n- **(A) Correct:** At $t = \\dfrac{1}{8}\\text{ s}$, $F = ma = -16\\pi^2 mA\\sin\\!\\left(\\dfrac{\\pi}{2}\\right) = -16\\pi^2 mA$.\n- **(B) Correct (per NCERT Exemplar key):** Velocity jumps abruptly from $0$ to $4\\pi A$ at $t = 0$ and from $-4\\pi A$ to $0$ at $t = \\dfrac{1}{4}\\text{ s}$, so impulses act at both instants (magnitude $4\\pi mA$; printed option B has a typo $4\\pi^2 Am$).\n- **(D) Correct:** Since $F(t) = -16\\pi^2 mA\\sin(4\\pi t)$ varies with time, the force is not constant.\n\n**Correct options:** (A), (B), and (D)."
+    },
+    {
+      "id": "ex-5-11",
+      "num": "5.11",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In Fig. 5.1, the co-efficient of friction between the floor and the body B is 0.1. The co-efficient of friction between the bodies B and A is 0.2. A force F is applied as shown on B. The mass of A is m/2 and of B is m. Which of the following statements are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "The bodies will move together if F = 0.25 mg"
+        },
+        {
+          "key": "b",
+          "text": "The body A will slip with respect to B if F = 0.5 mg"
+        },
+        {
+          "key": "c",
+          "text": "The bodies will move together if F = 0.5 mg"
+        },
+        {
+          "key": "d",
+          "text": "The bodies will be at rest if F = 0.1 mg"
+        },
+        {
+          "key": "e",
+          "text": "The maximum value of F for which the two bodies will move Fig. 5.1 together is 0.45 mg"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "answerText": "(a), (b), (d) and (e)",
+      "solution": "Given $m_A = \\dfrac{m}{2}$, $m_B = m$, $\\mu_{AB} = 0.2$, and $\\mu_{\\text{floor}} = 0.1$.\n\n- Limiting friction between $B$ and floor:\n  $$f_{\\text{floor,max}} = \\mu_{\\text{floor}}(m_A + m_B)g = 0.1(1.5mg) = 0.15mg$$\n  Hence for $F = 0.1mg < 0.15mg$, both bodies remain **at rest** $\\implies$ **(D) is true**.\n\n- Maximum acceleration of $A$ without slipping on $B$:\n  $$a_{\\max} = \\mu_{AB} g = 0.2g$$\n  Corresponding maximum force $F_{\\max}$ for moving together:\n  $$F_{\\max} = f_{\\text{floor,max}} + (m_A + m_B)a_{\\max} = 0.15mg + (1.5m)(0.2g) = 0.45mg$$\n  Thus **(E) is true**.\n\n- Since $0.15mg < 0.25mg < 0.45mg$, they move together when $F = 0.25mg$ $\\implies$ **(A) is true**.\n- Since $0.5mg > 0.45mg$, $A$ slips relative to $B$ when $F = 0.5mg$ $\\implies$ **(B) is true** and (C) is false.\n\n**Correct options:** (A), (B), (D), and (E).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTg1IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTUwIiB4Mj0iMjk1IiB5Mj0iMTUwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHJlY3QgeD0iODUiIHk9IjEwMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI2VlZjJmZiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iMTEwIiB5PSI2MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjZTBmMmZlIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIgcng9IjMiLz4KICA8bGluZSB4MT0iMjA1IiB5MT0iMTI1IiB4Mj0iMjc1IiB5Mj0iMTI1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDx0ZXh0IHg9IjEzMCIgeT0iODQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkEgKG0vMik8L3RleHQ+CiAgPHRleHQgeD0iMTMwIiB5PSIxMzAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPkIgKG0pPC90ZXh0PgogIDx0ZXh0IHg9IjI0MiIgeT0iMTE2IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5GPC90ZXh0PgogIDx0ZXh0IHg9IjI4IiB5PSI4OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2Q5NzcwNiIgZm9udC13ZWlnaHQ9IjYwMCI+zrzigoEgPSAwLjI8L3RleHQ+CiAgPHRleHQgeD0iMjgiIHk9IjE0MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2Q5NzcwNiIgZm9udC13ZWlnaHQ9IjYwMCI+zrzigoIgPSAwLjE8L3RleHQ+CiAgPHRleHQgeD0iNTgiIHk9IjE3MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+Zl9mbG9vcixtYXggPSAwLjE1IG1nIHwgRl9tYXggKHRvZ2V0aGVyKSA9IDAuNDUgbWc8L3RleHQ+Cjwvc3ZnPg==",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTg1IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjI1IiB5MT0iMTUwIiB4Mj0iMjk1IiB5Mj0iMTUwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHJlY3QgeD0iODUiIHk9IjEwMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI2VlZjJmZiIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjIiIHJ4PSIzIi8+CiAgPHJlY3QgeD0iMTEwIiB5PSI2MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjZTBmMmZlIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIgcng9IjMiLz4KICA8bGluZSB4MT0iMjA1IiB5MT0iMTI1IiB4Mj0iMjc1IiB5Mj0iMTI1IiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDx0ZXh0IHg9IjEzMCIgeT0iODQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkEgKG0vMik8L3RleHQ+CiAgPHRleHQgeD0iMTMwIiB5PSIxMzAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPkIgKG0pPC90ZXh0PgogIDx0ZXh0IHg9IjI0MiIgeT0iMTE2IiBmb250LXNpemU9IjEyIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5GPC90ZXh0PgogIDx0ZXh0IHg9IjI4IiB5PSI4OCIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2Q5NzcwNiIgZm9udC13ZWlnaHQ9IjYwMCI+zrzigoEgPSAwLjI8L3RleHQ+CiAgPHRleHQgeD0iMjgiIHk9IjE0MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iI2Q5NzcwNiIgZm9udC13ZWlnaHQ9IjYwMCI+zrzigoIgPSAwLjE8L3RleHQ+CiAgPHRleHQgeD0iNTgiIHk9IjE3MiIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzY0NzQ4YiI+Zl9mbG9vcixtYXggPSAwLjE1IG1nIHwgRl9tYXggKHRvZ2V0aGVyKSA9IDAuNDUgbWc8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-5-12",
+      "num": "5.12",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "Mass m1 moves on a slope making an angle θ with the horizontal and is attached to mass m2 by a string passing over a frictionless pulley as shown in Fig. 5.2. The co-efficient of friction between m1 and the sloping surface is µ. Which of the following statements are true? m1 m2",
+      "options": [
+        {
+          "key": "a",
+          "text": "If m 2 > m 1 sin θ , the body will move up the plane. B"
+        },
+        {
+          "key": "b",
+          "text": "If m 2 > m1 ( sin θ + µ cos θ ) , the body will move up the plane. q"
+        },
+        {
+          "key": "c",
+          "text": "If m 2 < m1 ( sin θ + µ cos θ ) , the body will move up the plane. Fig. 5.2"
+        },
+        {
+          "key": "d",
+          "text": "If m 2 < m 1 ( sin θ – µ cos θ ) , the body will move down the plane"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "answerText": "(b) and (d)",
+      "solution": "For mass $m_1$ on the rough incline of angle $\\theta$, the component of weight down the slope is $m_1 g\\sin\\theta$, and limiting friction is $f_{\\max} = \\mu m_1 g\\cos\\theta$. The hanging mass pulls up the slope with tension $T = m_2 g$.\n\n- **To move up the plane**, $m_2 g$ must overcome both $m_1 g\\sin\\theta$ and downward friction $\\mu m_1 g\\cos\\theta$:\n  $$m_2 g > m_1 g(\\sin\\theta + \\mu\\cos\\theta) \\implies m_2 > m_1(\\sin\\theta + \\mu\\cos\\theta) \\quad \\text{(Option B is true)}$$\n- **To move down the plane**, $m_1 g\\sin\\theta$ must overcome both $m_2 g$ and upward friction $\\mu m_1 g\\cos\\theta$:\n  $$m_1 g\\sin\\theta > m_2 g + \\mu m_1 g\\cos\\theta \\implies m_2 < m_1(\\sin\\theta - \\mu\\cos\\theta) \\quad \\text{(Option D is true)}$$\n\n**Correct options:** (B) and (D).",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjAwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPHBvbHlnb24gcG9pbnRzPSI0MCwxNzAgMjMwLDE3MCAyMzAsNjUiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8Y2lyY2xlIGN4PSIyMzYiIGN5PSI1OCIgcj0iMTEiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzgsMTE2KSByb3RhdGUoLTI5KSI+CiAgICA8cmVjdCB4PSItMjQiIHk9Ii0yNiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjI2IiBmaWxsPSIjZTBmMmZlIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIgcng9IjIiLz4KICAgIDx0ZXh0IHg9Ii0xMCIgeT0iLTkiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPm3igoE8L3RleHQ+CiAgPC9nPgogIDxsaW5lIHgxPSIxNTgiIHkxPSI5OCIgeDI9IjIyOCIgeTI9IjU5IiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgPGxpbmUgeDE9IjI0NyIgeTE9IjU4IiB4Mj0iMjQ3IiB5Mj0iMTEyIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgPHJlY3QgeD0iMjMwIiB5PSIxMTIiIHdpZHRoPSIzNCIgaGVpZ2h0PSIzMiIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiIHJ4PSIyIi8+CiAgPHRleHQgeD0iMjM5IiB5PSIxMzIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPm3igoI8L3RleHQ+CiAgPHRleHQgeD0iNzIiIHk9IjE2MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+zrg8L3RleHQ+CiAgPHRleHQgeD0iMTE1IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPlJvdWdoIGluY2xpbmUgKM68KTogVCA9IG3igoJnPC90ZXh0Pgo8L3N2Zz4=",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjAwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPHBvbHlnb24gcG9pbnRzPSI0MCwxNzAgMjMwLDE3MCAyMzAsNjUiIGZpbGw9IiNmOGZhZmMiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8Y2lyY2xlIGN4PSIyMzYiIGN5PSI1OCIgcj0iMTEiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzgsMTE2KSByb3RhdGUoLTI5KSI+CiAgICA8cmVjdCB4PSItMjQiIHk9Ii0yNiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjI2IiBmaWxsPSIjZTBmMmZlIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMiIgcng9IjIiLz4KICAgIDx0ZXh0IHg9Ii0xMCIgeT0iLTkiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPm3igoE8L3RleHQ+CiAgPC9nPgogIDxsaW5lIHgxPSIxNTgiIHkxPSI5OCIgeDI9IjIyOCIgeTI9IjU5IiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgPGxpbmUgeDE9IjI0NyIgeTE9IjU4IiB4Mj0iMjQ3IiB5Mj0iMTEyIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgPHJlY3QgeD0iMjMwIiB5PSIxMTIiIHdpZHRoPSIzNCIgaGVpZ2h0PSIzMiIgZmlsbD0iI2ZlZTJlMiIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIiIHJ4PSIyIi8+CiAgPHRleHQgeD0iMjM5IiB5PSIxMzIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPm3igoI8L3RleHQ+CiAgPHRleHQgeD0iNzIiIHk9IjE2MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+zrg8L3RleHQ+CiAgPHRleHQgeD0iMTE1IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPlJvdWdoIGluY2xpbmUgKM68KTogVCA9IG3igoJnPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-5-13",
+      "num": "5.13",
+      "tag": "MCQ II",
+      "type": "multi",
+      "difficulty": "Hard",
+      "question": "In Fig. 5.3, a body A of mass m slides on plane inclined at angle θ1 to the horizontal and µ1 is the coefficent of friction between A and the plane. A is connected by a light string passing over a frictionless pulley to another body B, also of mass m, sliding on a frictionless plane inclined at angle θ2 to the horizontal. Which of the following statements are true?",
+      "options": [
+        {
+          "key": "a",
+          "text": "A will never move up the plane"
+        },
+        {
+          "key": "b",
+          "text": "A will just start moving up the plane when sin θ2 – sin θ1 µ= . cos θ1"
+        },
+        {
+          "key": "c",
+          "text": "For A to move up the plane, θ2 must always be greater Fig. 5.3 than θ1"
+        },
+        {
+          "key": "d",
+          "text": "B will always slide down with constant speed"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "answerText": "(b), (c)",
+      "solution": "Body $A$ (mass $m$, rough slope $\\theta_1$, coefficient $\\mu$) is pulled up the slope by body $B$ (mass $m$, smooth slope $\\theta_2$) via string tension $T = mg\\sin\\theta_2$ (at the verge of motion).\n\nFor $A$ to just start moving up the plane:\n$$mg\\sin\\theta_2 = mg\\sin\\theta_1 + \\mu mg\\cos\\theta_1 \\implies \\mu = \\dfrac{\\sin\\theta_2 - \\sin\\theta_1}{\\cos\\theta_1}$$\nHence **(B) is true**. Since $\\mu \\ge 0$ and $\\cos\\theta_1 > 0$, this requires $\\sin\\theta_2 > \\sin\\theta_1$, i.e., $\\theta_2 > \\theta_1$, so **(C) is true**.\n\n**Correct options:** (B) and (C)."
+    },
+    {
+      "id": "ex-5-14",
+      "num": "5.14",
+      "tag": "MCQ II",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Two billiard balls A and B, each of mass 50g and moving in opposite directions with speed of 5m $\\text{s}^{-1}$ each, collide and rebound with the same speed. If the collision lasts for $10^{-3}$ s, which of the following statements are true? (a) The impulse imparted to each ball is 0.25 kg m $\\text{s}^{-1}$ and the force on each ball is 250 N.",
+      "options": [],
+      "answer": "(c), (d)",
+      "answerText": "(c), (d)",
+      "solution": "Given $m = 50\\text{ g} = 0.05\\text{ kg}$, initial speed $u = 5\\text{ m s}^{-1}$, rebound speed $v = -5\\text{ m s}^{-1}$, and collision duration $\\Delta t = 10^{-3}\\text{ s}$.\n\nMagnitude of impulse imparted to each ball:\n$$J = |\\Delta p| = m|v - u| = 0.05 \\times |{-5} - 5| = 0.5\\text{ kg m s}^{-1}$$\n\nAverage force on each ball:\n$$F = \\dfrac{J}{\\Delta t} = \\dfrac{0.5}{10^{-3}} = 500\\text{ N}$$\n\nBy Newton's Third Law, the impulses on the two balls are equal in magnitude ($0.5\\text{ kg m s}^{-1}$) and opposite in direction.\n\n**Correct options (NCERT Exemplar):** (c) and (d)."
+    },
+    {
+      "id": "ex-5-15",
+      "num": "5.15",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A body of mass 10kg is acted upon by two perpendicular forces, 6N and 8N. The resultant acceleration of the body is (a) 1 m $\\text{s}^{-2}$ at an angle of tan –1   w.r.t. 6N force. 3 (b) 0.2 m $\\text{s}^{-2}$ at an angle of tan –1   w.r.t. 6N force. 3 3 (c) 1 m $\\text{s}^{-2}$ at an angle of tan –1   w.r.t.8N force. 4 (d) 0.2 m $\\text{s}^{-2}$ at an angle of tan –1   w.r.t.8N force. 4",
+      "options": [],
+      "answer": "(a), (c)",
+      "answerText": "(a), (c)",
+      "solution": "Given $m = 10\\text{ kg}$ and perpendicular forces $F_1 = 6\\text{ N}$, $F_2 = 8\\text{ N}$.\n\nResultant force and acceleration:\n$$F = \\sqrt{6^2 + 8^2} = 10\\text{ N} \\implies a = \\dfrac{F}{m} = \\dfrac{10}{10} = 1\\text{ m s}^{-2}$$\n\nDirection of $\\vec{a}$:\n- Angle with $6\\text{ N}$ force: $\\theta_1 = \\tan^{-1}\\!\\left(\\dfrac{8}{6}\\right) = \\tan^{-1}\\!\\left(\\dfrac{4}{3}\\right)$ $\\implies$ **(a)**.\n- Angle with $8\\text{ N}$ force: $\\theta_2 = \\tan^{-1}\\!\\left(\\dfrac{6}{8}\\right) = \\tan^{-1}\\!\\left(\\dfrac{3}{4}\\right)$ $\\implies$ **(c)**.\n\n**Correct options:** (a) and (c)."
+    },
+    {
+      "id": "ex-5-16",
+      "num": "5.16",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A girl riding a bicycle along a straight road with a speed of 5 m $\\text{s}^{-1}$ throws a stone of mass 0.5 kg which has a speed of 15 m $\\text{s}^{-1}$ with respect to the ground along her direction of motion. The mass of the girl and bicycle is 50 kg. Does the speed of the bicycle change after the stone is thrown? What is the change in speed, if so?",
+      "options": [],
+      "answer": "Yes, due to the principle of conservation of momentum. Initial momentum = 50.5 × 5 kg m $\\text{s}^{-1}$ Final momentum = (50 v + 0.5 × 15) kg m $\\text{s}^{-1}$ v = 4.9 m $\\text{s}^{-1}$, change in speed = 0.1 m $\\text{s}^{-1}$",
+      "answerText": "Yes, due to the principle of conservation of momentum. Initial momentum = 50.5 × 5 kg m $\\text{s}^{-1}$ Final momentum = (50 v + 0.5 × 15) kg m $\\text{s}^{-1}$ v = 4.9 m $\\text{s}^{-1}$, change in speed = 0.1 m $\\text{s}^{-1}$",
+      "solution": "Yes, the speed changes by **conservation of linear momentum**.\n\nGiven mass of girl + bicycle $M = 50\\text{ kg}$, stone mass $m = 0.5\\text{ kg}$, initial common speed $u = 5\\text{ m s}^{-1}$, and stone's final speed $v_s = 15\\text{ m s}^{-1}$ in the same direction.\n\n$$(M + m)u = Mv + mv_s$$\n$$(50 + 0.5)(5) = 50v + 0.5(15)$$\n$$252.5 = 50v + 7.5 \\implies 50v = 245 \\implies v = 4.9\\text{ m s}^{-1}$$\n\nChange in speed: $\\Delta v = 4.9 - 5.0 = -0.1\\text{ m s}^{-1}$ (decreases by $0.1\\text{ m s}^{-1}$).\n\n**Answer:** Yes, the speed decreases by $0.1\\text{ m s}^{-1}$ (to $4.9\\text{ m s}^{-1}$)."
+    },
+    {
+      "id": "ex-5-17",
+      "num": "5.17",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A person of mass 50 kg stands on a weighing scale on a lift. If the lift is descending with a downward acceleration of 9 m $\\text{s}^{-2}$, what would be the reading of the weighing scale? (g = 10 m $\\text{s}^{-2}$ )",
+      "options": [],
+      "answer": "Let R be the reading of the scale, in newtons. Effective downward acceleration = 50 g – R = g R = 5g = 50N. (The weighing scale will show 5 kg).",
+      "answerText": "Let R be the reading of the scale, in newtons. Effective downward acceleration = 50 g – R = g R = 5g = 50N. (The weighing scale will show 5 kg).",
+      "solution": "Given $m = 50\\text{ kg}$, downward acceleration $a = 9\\text{ m s}^{-2}$, and $g = 10\\text{ m s}^{-2}$.\n\nEquation of motion for the descending lift:\n$$mg - R = ma \\implies R = m(g - a) = 50(10 - 9) = 50\\text{ N}$$\n\nIn kg-wt: $\\dfrac{R}{g} = \\dfrac{50}{10} = 5\\text{ kg}$.\n\n**Answer:** $50\\text{ N}$ (the scale reads $5\\text{ kg}$)."
+    },
+    {
+      "id": "ex-5-18",
+      "num": "5.18",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The position time graph of a body of mass 2 kg is as given in Fig. 5.4. What is the impulse on the body at t = 0 s and t = 4 s. Fig. 5.4",
+      "options": [],
+      "answer": "Zero; – kg m $\\text{s}^{-1}$",
+      "answerText": "Zero; – kg m $\\text{s}^{-1}$",
+      "solution": "Given $m = 2\\text{ kg}$. From the $x\\text{--}t$ graph (Fig. 5.4), for $0 \\le t \\le 4\\text{ s}$ the body moves with constant velocity $v = \\dfrac{3}{4}\\text{ m s}^{-1}$, and for $t > 4\\text{ s}$ it is at rest ($v = 0$).\n\n- **At** $t = 0\\text{ s}$: The body is already moving with constant velocity $v = \\dfrac{3}{4}\\text{ m s}^{-1}$ (no sudden slope change at $t = 0$ in Fig. 5.4), so impulse $= 0$. (If starting from rest at $t = 0$, $J_0 = +2 \\times \\dfrac{3}{4} = +1.5\\text{ kg m s}^{-1}$.)\n- **At** $t = 4\\text{ s}$: Velocity drops from $\\dfrac{3}{4}\\text{ m s}^{-1}$ to $0$:\n  $$J_4 = m(0 - v) = 2\\left(-\\dfrac{3}{4}\\right) = -\\dfrac{3}{2} = -1.5\\text{ kg m s}^{-1}$$\n\n**Answer:** $0$ at $t = 0\\text{ s}$; $-\\dfrac{3}{2}\\text{ kg m s}^{-1}$ at $t = 4\\text{ s}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTAgMTg1IiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjM1IiB5MT0iMTUwIiB4Mj0iMjkwIiB5Mj0iMTUwIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSI4NSIgeTE9IjE2OCIgeDI9Ijg1IiB5Mj0iMjAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHBvbHlsaW5lIHBvaW50cz0iNDIsMTUwIDg1LDE1MCAyMDUsNTQgMjc1LDU0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGxpbmUgeDE9IjIwNSIgeTE9IjU0IiB4Mj0iMjA1IiB5Mj0iMTUwIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDxsaW5lIHgxPSI4NSIgeTE9IjU0IiB4Mj0iMjA1IiB5Mj0iNTQiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iNCwzIi8+CiAgPHRleHQgeD0iMjkyIiB5PSIxNTQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM2NDc0OGIiIGZvbnQtd2VpZ2h0PSI2MDAiPnQgKHMpPC90ZXh0PgogIDx0ZXh0IHg9IjcyIiB5PSIxNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjYwMCI+eCAobSk8L3RleHQ+CiAgPHRleHQgeD0iNzQiIHk9IjE2NSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSI+MDwvdGV4dD4KICA8dGV4dCB4PSIxOTgiIHk9IjE2NSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+NCBzPC90ZXh0PgogIDx0ZXh0IHg9IjU4IiB5PSI1OCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjYwMCI+MyBtPC90ZXh0PgogIDx0ZXh0IHg9IjEzMCIgeT0iOTUiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI2MDAiPnYgPSAzLzQgbS9zPC90ZXh0Pgo8L3N2Zz4="
+    },
+    {
+      "id": "ex-5-19",
+      "num": "5.19",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A person driving a car suddenly applies the brakes on seeing a child on the road ahead. If he is not wearing seat belt, he falls forward and hits his head against the steering wheel. Why?",
+      "options": [],
+      "answer": "The only retarding force that acts on him, if he is not using a seat belt comes from the friction exerted by the seat. This is not enough to prevent him from moving forward when the vehicle is brought to a sudden halt.",
+      "answerText": "The only retarding force that acts on him, if he is not using a seat belt comes from the friction exerted by the seat. This is not enough to prevent him from moving forward when the vehicle is brought to a sudden halt.",
+      "solution": "When the brakes are applied suddenly, the car decelerates rapidly, while the driver's body tends to continue moving forward at the original speed due to **inertia of motion**.\n\nWithout a seat belt, the only retarding force on the driver is the small friction from the seat, which is insufficient to provide the large deceleration needed. Hence the driver pitches forward and hits the steering wheel."
+    },
+    {
+      "id": "ex-5-20",
+      "num": "5.20",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The velocity of a body of mass 2 kg as a function of t is given by v(t ) = 2t $\\hat{i}$ + t 2 $\\hat{j}$ . Find the momentum and the force acting on it, at time t= 2s.",
+      "options": [],
+      "answer": "p = 8$\\hat{i}$ + 8$\\hat{j}$, F = (4$\\hat{i}$ + 8$\\hat{j}$)N",
+      "answerText": "p = 8$\\hat{i}$ + 8$\\hat{j}$, F = (4$\\hat{i}$ + 8$\\hat{j}$)N",
+      "solution": "Given $m = 2\\text{ kg}$ and $\\vec{v}(t) = 2t\\,\\hat{i} + t^2\\,\\hat{j}\\text{ m s}^{-1}$.\n\nAt $t = 2\\text{ s}$:\n$$\\vec{v}(2) = 4\\hat{i} + 4\\hat{j}\\text{ m s}^{-1} \\implies \\vec{p} = m\\vec{v}(2) = 2(4\\hat{i} + 4\\hat{j}) = (8\\hat{i} + 8\\hat{j})\\text{ kg m s}^{-1}$$\n\nAcceleration:\n$$\\vec{a}(t) = \\dfrac{d\\vec{v}}{dt} = 2\\hat{i} + 2t\\,\\hat{j} \\implies \\vec{a}(2) = (2\\hat{i} + 4\\hat{j})\\text{ m s}^{-2}$$\n\nForce at $t = 2\\text{ s}$:\n$$\\vec{F} = m\\vec{a}(2) = 2(2\\hat{i} + 4\\hat{j}) = (4\\hat{i} + 8\\hat{j})\\text{ N}$$\n\n**Answer:** $\\vec{p} = (8\\hat{i} + 8\\hat{j})\\text{ kg m s}^{-1}$, $\\vec{F} = (4\\hat{i} + 8\\hat{j})\\text{ N}$."
+    },
+    {
+      "id": "ex-5-21",
+      "num": "5.21",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A block placed on a rough horizontal surface is pulled by a horizontal force F. Let f be the force applied by the rough surface on the block. Plot a graph of f versus F.",
+      "options": [],
+      "answer": "f = F until the block is stationary. f f remains constant if F increases beyond this point and the block starts moving. F",
+      "answerText": "f = F until the block is stationary. f f remains constant if F increases beyond this point and the block starts moving. F",
+      "solution": "- **Static region (**$0 \\le F \\le f_{s,\\max}$): The block remains at rest and static friction adjusts itself to equal the applied force: $f = F$ (a straight line of slope $1$ through the origin up to $f_{s,\\max} = \\mu_s N$).\n- **Kinetic region (**$F > f_{s,\\max}$): Once the block begins to slide, friction drops slightly to the constant kinetic value $f_k = \\mu_k N$ (a horizontal line independent of $F$).",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTg1IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE4NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjQwIiB5MT0iMTUyIiB4Mj0iMjc1IiB5Mj0iMTUyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMS41IiBtYXJrZXItZW5kPSJ1cmwoI2F4KSIvPgogIDxsaW5lIHgxPSI0MCIgeTE9IjE1MiIgeDI9IjQwIiB5Mj0iMjAiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXgpIi8+CiAgPHBvbHlsaW5lIHBvaW50cz0iNDAsMTUyIDE0NSw0OCAxNTgsNjQgMjY1LDY0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZTc0OTAiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGxpbmUgeDE9IjE0NSIgeTE9IjQ4IiB4Mj0iMTQ1IiB5Mj0iMTUyIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS1kYXNoYXJyYXk9IjQsMyIvPgogIDx0ZXh0IHg9IjI3OCIgeT0iMTU2IiBmb250LXNpemU9IjExIiBmaWxsPSIjNjQ3NDhiIiBmb250LXdlaWdodD0iNzAwIj5GPC90ZXh0PgogIDx0ZXh0IHg9IjMyIiB5PSIxNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzY0NzQ4YiIgZm9udC13ZWlnaHQ9IjcwMCI+ZjwvdGV4dD4KICA8dGV4dCB4PSI2OCIgeT0iOTYiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI2MDAiPmYgPSBGIChzdGF0aWMpPC90ZXh0PgogIDx0ZXh0IHg9IjE0OCIgeT0iNDIiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPmZfcyxtYXg8L3RleHQ+CiAgPHRleHQgeD0iMTgwIiB5PSI1NyIgZm9udC1zaXplPSIxMCIgZmlsbD0iIzQzMzhjYSIgZm9udC13ZWlnaHQ9IjcwMCI+Zl9rIChjb25zdGFudCk8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-5-22",
+      "num": "5.22",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why are porcelain objects wrapped in paper or straw before packing for transportation?",
+      "options": [],
+      "answer": "In transportation, the vehicle say a truck, may need to halt suddenly. To bring a fragile material, like porcelain object to a sudden halt means applying a large force and this is likely to damage the object. If it is wrapped up in say, straw, the object can travel some distance as the straw is soft before coming to a halt. The force needed to achieve this is less, thus reducing the possibility of damage.",
+      "answerText": "In transportation, the vehicle say a truck, may need to halt suddenly. To bring a fragile material, like porcelain object to a sudden halt means applying a large force and this is likely to damage the object. If it is wrapped up in say, straw, the object can travel some distance as the straw is soft before coming to a halt. The force needed to achieve this is less, thus reducing the possibility of damage.",
+      "solution": "During transportation, sudden jerks or braking impart a change in momentum $\\Delta p$ to the porcelain objects. Wrapping them in compressible paper or straw increases the impact/stopping time $\\Delta t$, thereby reducing the average impact force $F = \\dfrac{\\Delta p}{\\Delta t}$ and preventing breakage."
+    },
+    {
+      "id": "ex-5-23",
+      "num": "5.23",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why does a child feel more pain when she falls down on a hard cement floor, than when she falls on the soft muddy ground in the garden?",
+      "options": [],
+      "answer": "The body of the child is brought to a sudden halt when she/he falls on a cement floor. The mud floor yields and the body travels some distance before it comes to rest , which takes some time. This means the force which brings the child to rest is less for the fall on a mud floor, as the change in momentum is brought about over a longer period.",
+      "answerText": "The body of the child is brought to a sudden halt when she/he falls on a cement floor. The mud floor yields and the body travels some distance before it comes to rest , which takes some time. This means the force which brings the child to rest is less for the fall on a mud floor, as the change in momentum is brought about over a longer period.",
+      "solution": "In both falls from the same height, the child undergoes the same change in momentum $\\Delta p$ upon coming to rest. A hard cement floor stops the child almost instantaneously (very small $\\Delta t$), producing a very large average reaction force $F = \\dfrac{\\Delta p}{\\Delta t}$. Soft muddy ground yields, increasing $\\Delta t$ and significantly reducing the force felt."
+    },
+    {
+      "id": "ex-5-24",
+      "num": "5.24",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A woman throws an object of mass 500 g with a speed of 25 m s1. (a) What is the impulse imparted to the object? (b) If the object hits a wall and rebounds with half the original speed, what is the change in momentum of the object?",
+      "options": [],
+      "answer": "(a) 12.5 N s (b) 18.75 kg m $\\text{s}^{-1}$",
+      "answerText": "(a) 12.5 N s (b) 18.75 kg m $\\text{s}^{-1}$",
+      "solution": "Given $m = 500\\text{ g} = 0.5\\text{ kg}$ and throwing speed $v = 25\\text{ m s}^{-1}$.\n\n**(a) Impulse imparted during the throw:**\n$$J = \\Delta p = m(v - 0) = 0.5 \\times 25 = 12.5\\text{ N s}$$\n\n**(b) Change in momentum on rebounding from the wall** (rebound velocity $v' = -\\dfrac{25}{2} = -12.5\\text{ m s}^{-1}$):\n$$|\\Delta p'| = m|v' - v| = 0.5 \\times |-12.5 - 25| = 0.5 \\times 37.5 = 18.75\\text{ kg m s}^{-1}$$\n\n**Answer:** (a) $12.5\\text{ N s}$; (b) $18.75\\text{ kg m s}^{-1}$."
+    },
+    {
+      "id": "ex-5-25",
+      "num": "5.25",
+      "tag": "VSA",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Why are mountain roads generally made winding upwards rather than going straight up?",
+      "options": [],
+      "answer": "f = µ R = µ mg cosθ is the force of friction, if θ is angle made by the slope. If θ is small, force of friction is high and there is less chance of skidding. The road straight up would have a larger slope.",
+      "answerText": "f = µ R = µ mg cosθ is the force of friction, if θ is angle made by the slope. If θ is small, force of friction is high and there is less chance of skidding. The road straight up would have a larger slope.",
+      "solution": "On an inclined road of slope angle $\\theta$, the maximum static friction available to prevent skidding is $f_{\\max} = \\mu mg\\cos\\theta$, while the downward component of weight is $mg\\sin\\theta$.\n\nMaking mountain roads winding reduces the slope angle $\\theta$, which both **increases** the normal force (hence friction $\\mu mg\\cos\\theta$) and **decreases** the downhill component $mg\\sin\\theta$, preventing vehicles from skidding and reducing the required engine force."
+    },
+    {
+      "id": "ex-5-26",
+      "num": "5.26",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A mass of 2kg is suspended with thread AB (Fig. 5.5). Thread CD of the same type is attached to the other end of 2 kg mass. Lower thread is pulled gradually, harder and harder in the downward directon so as to Fig. 5.5 apply force on AB. Which of the threads will break and why?",
+      "options": [],
+      "answer": "AB, because force on the upper thread will be equal to sum of the weight of the body and the applied force.",
+      "answerText": "AB, because force on the upper thread will be equal to sum of the weight of the body and the applied force.",
+      "solution": "When the lower thread $CD$ is pulled **gradually** with downward force $F$, the tension is transmitted throughout the system so that:\n- Tension in lower thread $CD$: $T_{CD} = F$.\n- Tension in upper thread $AB$: $T_{AB} = F + mg$.\n\nSince $T_{AB} > T_{CD}$ at every instant, the **upper thread** $AB$ **breaks first**."
+    },
+    {
+      "id": "ex-5-27",
+      "num": "5.27",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In the above given problem if the lower thread is pulled with a jerk, what happens?",
+      "options": [],
+      "answer": "If the force is large and sudden, thread CD breaks because as CD is jerked, the pull is not transmitted to AB instantaneously (transmission depends on the elastic properties of the body). Therefore, before the mass moves, CD breaks.",
+      "answerText": "If the force is large and sudden, thread CD breaks because as CD is jerked, the pull is not transmitted to AB instantaneously (transmission depends on the elastic properties of the body). Therefore, before the mass moves, CD breaks.",
+      "solution": "When the lower thread $CD$ is pulled with a **sudden jerk**, the $2\\text{ kg}$ mass resists sudden motion due to its **inertia of rest**. Before the large impulsive pull can move the mass and stretch the upper thread $AB$, the tension in $CD$ exceeds its breaking limit. Hence the **lower thread** $CD$ **breaks**."
+    },
+    {
+      "id": "ex-5-28",
+      "num": "5.28",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Two masses of 5 kg and 3 kg are suspended with help of massless inextensible strings as shown in Fig. 5.6. Calculate T 1 and T 2 when whole system is going upwards with acceleration = 2 m s 2 (use g = 9.8 m $\\text{s}^{-2}$). Fig. 5.6",
+      "options": [],
+      "answer": "T1 = 94.4 N, T2 = 35.4 N",
+      "answerText": "T1 = 94.4 N, T2 = 35.4 N",
+      "solution": "Given $m_1 = 5\\text{ kg}$ (upper), $m_2 = 3\\text{ kg}$ (lower), upward acceleration $a = 2\\text{ m s}^{-2}$, and $g = 9.8\\text{ m s}^{-2}$.\n\nFor the lower $3\\text{ kg}$ mass:\n$$T_2 - m_2 g = m_2 a \\implies T_2 = m_2(g + a) = 3(9.8 + 2) = 3 \\times 11.8 = 35.4\\text{ N}$$\n\nFor the combined $(5 + 3) = 8\\text{ kg}$ system supported by the upper string:\n$$T_1 - (m_1 + m_2)g = (m_1 + m_2)a \\implies T_1 = 8(9.8 + 2) = 8 \\times 11.8 = 94.4\\text{ N}$$\n\n**Answer:** $T_1 = 94.4\\text{ N}$, $T_2 = 35.4\\text{ N}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMjIwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjE4IiB4Mj0iMTIwIiB5Mj0iNjIiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iOTIiIHk9IjYyIiB3aWR0aD0iNTYiIGhlaWdodD0iMzYiIGZpbGw9IiNlMGYyZmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iMyIvPgogIDxsaW5lIHgxPSIxMjAiIHkxPSI5OCIgeDI9IjEyMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSI5NiIgeT0iMTQwIiB3aWR0aD0iNDgiIGhlaWdodD0iMzQiIGZpbGw9IiNlZWYyZmYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iMyIvPgogIDx0ZXh0IHg9IjEwNiIgeT0iODQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPjUga2c8L3RleHQ+CiAgPHRleHQgeD0iMTA2IiB5PSIxNjEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPjMga2c8L3RleHQ+CiAgPHRleHQgeD0iMTI4IiB5PSI0NiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+VOKCgSA9IDk0LjQgTjwvdGV4dD4KICA8dGV4dCB4PSIxMjgiIHk9IjEyNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+VOKCgiA9IDM1LjQgTjwvdGV4dD4KICA8bGluZSB4MT0iNTUiIHkxPSIxNTAiIHgyPSI1NSIgeTI9IjY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI2duKSIvPgogIDx0ZXh0IHg9IjE4IiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMxNTgwM2QiIGZvbnQtd2VpZ2h0PSI3MDAiPmE9MjwvdGV4dD4KPC9zdmc+",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMjIwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjIyMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGxpbmUgeDE9IjEyMCIgeTE9IjE4IiB4Mj0iMTIwIiB5Mj0iNjIiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iOTIiIHk9IjYyIiB3aWR0aD0iNTYiIGhlaWdodD0iMzYiIGZpbGw9IiNlMGYyZmUiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iMyIvPgogIDxsaW5lIHgxPSIxMjAiIHkxPSI5OCIgeDI9IjEyMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSI5NiIgeT0iMTQwIiB3aWR0aD0iNDgiIGhlaWdodD0iMzQiIGZpbGw9IiNlZWYyZmYiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyIiByeD0iMyIvPgogIDx0ZXh0IHg9IjEwNiIgeT0iODQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPjUga2c8L3RleHQ+CiAgPHRleHQgeD0iMTA2IiB5PSIxNjEiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPjMga2c8L3RleHQ+CiAgPHRleHQgeD0iMTI4IiB5PSI0NiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+VOKCgSA9IDk0LjQgTjwvdGV4dD4KICA8dGV4dCB4PSIxMjgiIHk9IjEyNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+VOKCgiA9IDM1LjQgTjwvdGV4dD4KICA8bGluZSB4MT0iNTUiIHkxPSIxNTAiIHgyPSI1NSIgeTI9IjY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI2duKSIvPgogIDx0ZXh0IHg9IjE4IiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMxNTgwM2QiIGZvbnQtd2VpZ2h0PSI3MDAiPmE9MjwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-5-29",
+      "num": "5.29",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Block A of weight 100 N rests on a frictionless inclined plane of slope angle 30° (Fig. 5.7). A flexible cord attached NA F B to A passes over a frictonless pulley and is connected to w block B of weight W. Find the weight W for which the 30° 30° sin system is in equilibrium. mg mg cos 30° f",
+      "options": [],
+      "answer": "W = 50 N",
+      "answerText": "W = 50 N",
+      "solution": "Given weight of block $A$ is $W_A = 100\\text{ N}$ on a frictionless incline of angle $\\theta = 30^\\circ$.\n\nFor the system to be in equilibrium:\n- Along the incline for block $A$: $T = W_A\\sin 30^\\circ = 100 \\times \\dfrac{1}{2} = 50\\text{ N}$.\n- Vertically for hanging block $B$: $W = T = 50\\text{ N}$.\n\n**Answer:** $W = 50\\text{ N}$."
+    },
+    {
+      "id": "ex-5-30",
+      "num": "5.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A block of mass M is held against a rough vertical wall by pressing it with a finger. If the coefficient of friction between mg the block and the wall is µ and the acceleration due to Fig. 5.7 gravity is g, calculate the minimum force required to be applied by the finger to hold the block against the wall ?",
+      "options": [],
+      "answer": "If F is the force of the finger on the book, F = N, the normal reaction of the wall on the book. The minimum upward frictional force needed to ensure that the book does not fall is Mg. The frictional force = µN. Mg Thus, minimum value of F = . µ",
+      "answerText": "If F is the force of the finger on the book, F = N, the normal reaction of the wall on the book. The minimum upward frictional force needed to ensure that the book does not fall is Mg. The frictional force = µN. Mg Thus, minimum value of F = . µ",
+      "solution": "Let the horizontal force applied by the finger be $F$.\n\n- Horizontal equilibrium: the normal reaction of the wall on the block is $N = F$.\n- Vertical equilibrium: to prevent the block from sliding down, upward static friction $f \\le \\mu N$ must balance the weight $Mg$:\n  $$Mg \\le \\mu N = \\mu F \\implies F \\ge \\dfrac{Mg}{\\mu}$$\n\n**Answer:** Minimum force required is $F_{\\min} = \\dfrac{Mg}{\\mu}$.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMTk1IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE5NSIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPHJlY3QgeD0iMTc1IiB5PSIyMCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE1NSIgZmlsbD0iI2UyZThmMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjEuNCIvPgogIDxyZWN0IHg9IjEyNSIgeT0iNzIiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1NCIgZmlsbD0iI2UwZjJmZSIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIiIHJ4PSIzIi8+CiAgPHRleHQgeD0iMTQzIiB5PSIxMDMiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZTc0OTAiIGZvbnQtd2VpZ2h0PSI3MDAiPk08L3RleHQ+CiAgPGxpbmUgeDE9IjU1IiB5MT0iOTkiIHgyPSIxMjIiIHkyPSI5OSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNyZCkiLz4KICA8bGluZSB4MT0iMTc1IiB5MT0iOTkiIHgyPSIxMzIiIHkyPSI5OSIgc3Ryb2tlPSIjNDMzOGNhIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iMywyIi8+CiAgPGxpbmUgeDE9IjE3NSIgeTE9IjcyIiB4Mj0iMTc1IiB5Mj0iMzIiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyLjIiIG1hcmtlci1lbmQ9InVybCgjZ24pIi8+CiAgPGxpbmUgeDE9IjE1MCIgeTE9IjEyNiIgeDI9IjE1MCIgeTI9IjE3MiIgc3Ryb2tlPSIjZDk3NzA2IiBzdHJva2Utd2lkdGg9IjIuMiIgbWFya2VyLWVuZD0idXJsKCNheCkiLz4KICA8dGV4dCB4PSI1OCIgeT0iOTAiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiNkYzI2MjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkYgKGZpbmdlcik8L3RleHQ+CiAgPHRleHQgeD0iMTQ0IiB5PSI0NSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzE1ODAzZCIgZm9udC13ZWlnaHQ9IjcwMCI+ZiA9IM68TjwvdGV4dD4KICA8dGV4dCB4PSIxMTUiIHk9IjE2OCIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2Q5NzcwNiIgZm9udC13ZWlnaHQ9IjcwMCI+TWc8L3RleHQ+CiAgPHRleHQgeD0iMjAwIiB5PSIxMDMiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM2NDc0OGIiPldhbGw8L3RleHQ+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "ex-5-31",
+      "num": "5.31",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A 100 kg gun fires a ball of 1kg horizontally from a cliff of height 500m. It falls on the ground at a distance of 400m from the bottom of the cliff. Find the recoil velocity of the gun. (acceleration due to gravity = 10 m $\\text{s}^{-2}$)",
+      "options": [],
+      "answer": "0.4 m $\\text{s}^{-1}$",
+      "answerText": "0.4 m $\\text{s}^{-1}$",
+      "solution": "Given gun mass $M = 100\\text{ kg}$, ball mass $m = 1\\text{ kg}$, cliff height $H = 500\\text{ m}$, horizontal range $R = 400\\text{ m}$, and $g = 10\\text{ m s}^{-2}$.\n\nTime of fall of the ball:\n$$t = \\sqrt{\\dfrac{2H}{g}} = \\sqrt{\\dfrac{2 \\times 500}{10}} = \\sqrt{100} = 10\\text{ s}$$\n\nHorizontal muzzle velocity of the ball:\n$$v = \\dfrac{R}{t} = \\dfrac{400}{10} = 40\\text{ m s}^{-1}$$\n\nBy conservation of horizontal momentum:\n$$MV = mv \\implies V = \\dfrac{1 \\times 40}{100} = 0.4\\text{ m s}^{-1}$$\n\n**Answer:** $0.4\\text{ m s}^{-1}$ opposite to the direction of firing."
+    },
+    {
+      "id": "ex-5-32",
+      "num": "5.32",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Figure 5.8 shows (x, t), (y, t ) diagram of a particle moving in 2-dimensions. x 1s 2s 3s t (a) (b) Fig. 5.8 If the particle has a mass of 500 g, find the force (direction and magnitude) acting on the particle.",
+      "options": [],
+      "answer": "x = t, y = t 2 a x = 0, a y = 2 m $\\text{s}^{-1}$ F = 0.5×2 = 1N. along y-axis. 2V 2 × 20 40 10",
+      "answerText": "x = t, y = t 2 a x = 0, a y = 2 m $\\text{s}^{-1}$ F = 0.5×2 = 1N. along y-axis. 2V 2 × 20 40 10",
+      "solution": "Given $m = 500\\text{ g} = 0.5\\text{ kg}$. From Fig. 5.8:\n- The $x\\text{--}t$ graph is a straight line with unit slope: $x = t \\implies v_x = 1\\text{ m s}^{-1} \\implies a_x = 0$.\n- The $y\\text{--}t$ graph is a parabola: $y = t^2 \\implies v_y = 2t \\implies a_y = 2\\text{ m s}^{-2}$.\n\nNet force on the particle:\n$$\\vec{F} = m\\vec{a} = 0.5(2\\hat{j}) = 1.0\\,\\hat{j}\\text{ N}$$\n\n**Answer:** $1\\text{ N}$ along the positive $y$-axis."
+    },
+    {
+      "id": "ex-5-33",
+      "num": "5.33",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A person in an elevator accelerating upwards with an acceleration of 2 m $\\text{s}^{-2}$, tosses a coin vertically upwards with a speed of 20 m s1. After how much time will the coin fall back into his hand? ( g = 10 m $\\text{s}^{-2}$)",
+      "options": [],
+      "answer": "t= = = = = 3.33 s. g + a 10 + 2 12 3",
+      "answerText": "t= = = = = 3.33 s. g + a 10 + 2 12 3",
+      "solution": "Relative to the elevator accelerating upwards at $a = 2\\text{ m s}^{-2}$, the effective downward acceleration of the coin is:\n$$g_{\\text{eff}} = g + a = 10 + 2 = 12\\text{ m s}^{-2}$$\n\nTime of flight back to the person's hand (for initial upward speed $u = 20\\text{ m s}^{-1}$ relative to the elevator):\n$$T = \\dfrac{2u}{g_{\\text{eff}}} = \\dfrac{2 \\times 20}{12} = \\dfrac{10}{3} \\approx 3.33\\text{ s}$$\n\n**Answer:** $3.33\\text{ s}$."
+    },
+    {
+      "id": "ex-5-34",
+      "num": "5.34",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "There are three forces F1, F2 and F3 acting on a body, all acting on a point P on the body. The body is found to move with uniform speed. (a) Show that the forces are coplanar. (b) Show that the torque acting on the body about any point due to these three forces is zero.",
+      "options": [],
+      "answer": "(a) Since the body is moving with no acceleration, the sum of the F1 forces is zero F1 + F2 + F3 = 0 . Let F1 , F2 , F3 be the three forces F2 passing through a point. Let F1 and F2 be in the plane A (one can O P always draw a plane having two intersecting lines such that the two lines lie on the plane). Then F1 + F2 must be in the plane A. F3 Since F3 = – ( F1 + F2 ) , F3 is also in the plane A.",
+      "answerText": "(a) Since the body is moving with no acceleration, the sum of the F1 forces is zero F1 + F2 + F3 = 0 . Let F1 , F2 , F3 be the three forces F2 passing through a point. Let F1 and F2 be in the plane A (one can O P always draw a plane having two intersecting lines such that the two lines lie on the plane). Then F1 + F2 must be in the plane A. F3 Since F3 = – ( F1 + F2 ) , F3 is also in the plane A.",
+      "solution": "**(a) Coplanarity:** Since the body moves with uniform velocity (zero acceleration), the net force is zero:\n$$\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0} \\implies \\vec{F}_3 = -(\\vec{F}_1 + \\vec{F}_2)$$\nAny two vectors $\\vec{F}_1$ and $\\vec{F}_2$ define a plane, and their resultant $\\vec{F}_1 + \\vec{F}_2$ lies in that plane. Since $\\vec{F}_3 = -(\\vec{F}_1 + \\vec{F}_2)$, $\\vec{F}_3$ also lies in the same plane. Hence all three forces are **coplanar**.\n\n**(b) Zero torque about any point** $O$: Since all three forces act at the same point $P$ (position vector $\\vec{r}$ relative to $O$), the total torque about $O$ is:\n$$\\vec{\\tau} = \\vec{r}\\times\\vec{F}_1 + \\vec{r}\\times\\vec{F}_2 + \\vec{r}\\times\\vec{F}_3 = \\vec{r}\\times(\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3) = \\vec{r}\\times\\vec{0} = \\vec{0}$$"
+    },
+    {
+      "id": "ex-5-35",
+      "num": "5.35",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "When a body slides down from rest along a smooth inclined plane making an angle of 45° with the horizontal, it takes time T. When the same body slides down from rest along a rough inclined plane making the same angle and through the same distance, it is seen to take time pT, where p is some number greater than 1. Calculate the co-efficient of friction between the body and the rough plane.",
+      "options": [],
+      "answer": "General case 1 2 s= at ⇒ t = 2s / a Smooth case g Acceleration a = g sin θ = ∴t1 = 2 2s / g Rough case Acceleration a = g sin θ – µ g cos θ = (1 – µ ) g / 2 2 2s 2 2s ∴t 2 = = pt1 = p (1 – µ )g g 1 1 ⇒ = p2 ⇒ µ = 1 – 2 1– µ p",
+      "answerText": "General case 1 2 s= at ⇒ t = 2s / a Smooth case g Acceleration a = g sin θ = ∴t1 = 2 2s / g Rough case Acceleration a = g sin θ – µ g cos θ = (1 – µ ) g / 2 2 2s 2 2s ∴t 2 = = pt1 = p (1 – µ )g g 1 1 ⇒ = p2 ⇒ µ = 1 – 2 1– µ p",
+      "solution": "For sliding a distance $s$ from rest with constant acceleration $a$, $s = \\dfrac{1}{2}at^2 \\implies a t^2 = 2s = \\text{constant}$.\n\n- **Smooth incline (**$\\theta = 45^\\circ$): $a_1 = g\\sin 45^\\circ = \\dfrac{g}{\\sqrt{2}}$, time $t_1 = T$.\n- **Rough incline (**$\\theta = 45^\\circ$): $a_2 = g(\\sin 45^\\circ - \\mu\\cos 45^\\circ) = \\dfrac{g}{\\sqrt{2}}(1 - \\mu)$, time $t_2 = pT$.\n\nEquating $a_1 t_1^2 = a_2 t_2^2$:\n$$\\dfrac{g}{\\sqrt{2}}T^2 = \\dfrac{g}{\\sqrt{2}}(1 - \\mu)p^2 T^2 \\implies 1 - \\mu = \\dfrac{1}{p^2} \\implies \\mu = 1 - \\dfrac{1}{p^2}$$\n\n**Answer:** $\\mu = 1 - \\dfrac{1}{p^2}$."
+    },
+    {
+      "id": "ex-5-36",
+      "num": "5.36",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Figure 5.9 shows (v x ,t ),and(vy ,t ) diagrams for a body of unit mass. Find the force as a function of time. vx vy (m $\\text{s}^{-1}$) (m $\\text{s}^{-1}$) 1 1 1s 2s t O 1s 2s 3s t (a) (b) Fig. 5.9",
+      "options": [],
+      "answer": "v x = 2t 0 <t ≤1 vy = t 0 < t < 1s = 2 (2 – t ) 1<t < 2 = 11 < t =0 2<t Fx = 2; 0 < t < 1 Fy = 1 0 < t < 1s = –2; 1s < t < 2s =0 1s < t =0; 2s < t F = 2 $\\hat{i}$ + $\\hat{j}$ 0 < t < 1s = – 2 $\\hat{i}$ 1s < t < 2s =0 2s < t",
+      "answerText": "v x = 2t 0 <t ≤1 vy = t 0 < t < 1s = 2 (2 – t ) 1<t < 2 = 11 < t =0 2<t Fx = 2; 0 < t < 1 Fy = 1 0 < t < 1s = –2; 1s < t < 2s =0 1s < t =0; 2s < t F = 2 $\\hat{i}$ + $\\hat{j}$ 0 < t < 1s = – 2 $\\hat{i}$ 1s < t < 2s =0 2s < t",
+      "solution": "For unit mass ($m = 1\\text{ kg}$), $\\vec{F}(t) = \\vec{a}(t) = \\dfrac{dv_x}{dt}\\hat{i} + \\dfrac{dv_y}{dt}\\hat{j}$.\n\nFrom Fig. 5.9:\n- For $v_x(t)$: rises linearly from $0$ to $2\\text{ m s}^{-1}$ in $0 < t < 1\\text{ s}$ ($a_x = +2$), falls linearly from $2$ to $0$ in $1 < t < 2\\text{ s}$ ($a_x = -2$), and remains $0$ for $t > 2\\text{ s}$ ($a_x = 0$).\n- For $v_y(t)$: rises linearly from $0$ to $1\\text{ m s}^{-1}$ in $0 < t < 1\\text{ s}$ ($a_y = +1$), and remains constant at $1\\text{ m s}^{-1}$ for $t > 1\\text{ s}$ ($a_y = 0$).\n\nTherefore:\n- For $0 < t < 1\\text{ s}$: $\\vec{F} = (2\\hat{i} + \\hat{j})\\text{ N}$.\n- For $1\\text{ s} < t < 2\\text{ s}$: $\\vec{F} = -2\\hat{i}\\text{ N}$.\n- For $t > 2\\text{ s}$: $\\vec{F} = \\vec{0}$."
+    },
+    {
+      "id": "ex-5-37",
+      "num": "5.37",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A racing car travels on a track (without banking) ABCDEFA (Fig. 5.10). ABC is a circular arc of radius 2 R. CD and FA are straight paths of length R and DEF is a circular arc of radius R = 100 m. The co-effecient of friction on the road is µ = 0.1. The maximum speed of the car is 50 m $\\text{s}^{-1}$. Find the minimum time for completing one round. A F E R 90° R D C O 2R B Fig. 5.10",
+      "options": [],
+      "answer": "For DEF v2 m = m gµ R v max = g µ R = 100 = 10 m $\\text{s}^{-1}$ For ABC v2 = g µ, v = 200 = 14.14 m $\\text{s}^{-1}$ 2R 100π Time for DEF = = 5π s × 2 10 3π 200 300π Time for ABC = = s 2 14.14 14.14 For FA and DC = 2 × = 4s 300π Total time = 5π + + 4 = 86.3s",
+      "answerText": "For DEF v2 m = m gµ R v max = g µ R = 100 = 10 m $\\text{s}^{-1}$ For ABC v2 = g µ, v = 200 = 14.14 m $\\text{s}^{-1}$ 2R 100π Time for DEF = = 5π s × 2 10 3π 200 300π Time for ABC = = s 2 14.14 14.14 For FA and DC = 2 × = 4s 300π Total time = 5π + + 4 = 86.3s",
+      "solution": "Given $R = 100\\text{ m}$, $\\mu = 0.1$, $v_{\\text{car,max}} = 50\\text{ m s}^{-1}$, and $g = 10\\text{ m s}^{-2}$.\n\n- **Circular arc** $DEF$ **(radius** $R = 100\\text{ m}$**, angle** $\\dfrac{\\pi}{2}$):\n  $$v_{DEF} = \\sqrt{\\mu g R} = \\sqrt{0.1 \\times 10 \\times 100} = 10\\text{ m s}^{-1}$$\n  $$t_1 = \\dfrac{\\frac{\\pi}{2}R}{v_{DEF}} = \\dfrac{50\\pi}{10} = 5\\pi \\approx 15.71\\text{ s}$$\n\n- **Circular arc** $ABC$ **(radius** $2R = 200\\text{ m}$**, angle** $\\dfrac{3\\pi}{2}$):\n  $$v_{ABC} = \\sqrt{\\mu g (2R)} = \\sqrt{200} = 10\\sqrt{2} \\approx 14.14\\text{ m s}^{-1}$$\n  $$t_2 = \\dfrac{\\frac{3\\pi}{2}(2R)}{v_{ABC}} = \\dfrac{300\\pi}{10\\sqrt{2}} = 15\\sqrt{2}\\pi \\approx 66.64\\text{ s}$$\n\n- **Straight sections** $CD$ **and** $FA$ **(total length** $2R = 200\\text{ m}$ **at** $50\\text{ m s}^{-1}$):\n  $$t_3 = \\dfrac{200}{50} = 4.0\\text{ s}$$\n\nTotal minimum time for one round:\n$$T = t_1 + t_2 + t_3 = 15.71 + 66.64 + 4.0 \\approx 86.35\\text{ s}$$\n\n**Answer:** $\\approx 86.4\\text{ s}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODAgMjEwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjIxMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPHBhdGggZD0iTSAxMzAgNjIgQSA3NiA3NiAwIDEgMCAyMDYgMTM4IEwgMTY4IDEzOCBBIDM4IDM4IDAgMCAxIDEzMCAxMDAgWiIgZmlsbD0iI2Y4ZmFmYyIgc3Ryb2tlPSIjMGU3NDkwIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDxjaXJjbGUgY3g9IjEzMCIgY3k9IjEzOCIgcj0iMyIgZmlsbD0iIzBmMTcyYSIvPgogIDx0ZXh0IHg9IjExOCIgeT0iMTUyIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5PPC90ZXh0PgogIDx0ZXh0IHg9IjEyOCIgeT0iNTQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjE3MmEiIGZvbnQtd2VpZ2h0PSI3MDAiPkE8L3RleHQ+CiAgPHRleHQgeD0iNDIiIHk9IjE0MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+QiAoMlIpPC90ZXh0PgogIDx0ZXh0IHg9IjIxMCIgeT0iMTQyIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYxNzJhIiBmb250LXdlaWdodD0iNzAwIj5DPC90ZXh0PgogIDx0ZXh0IHg9IjE2NiIgeT0iMTUyIiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5EPC90ZXh0PgogIDx0ZXh0IHg9IjE0NCIgeT0iMTIyIiBmb250LXNpemU9IjExIiBmaWxsPSIjZGMyNjI2IiBmb250LXdlaWdodD0iNzAwIj5FIChSKTwvdGV4dD4KICA8dGV4dCB4PSIxMTgiIHk9IjEwMCIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+RjwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-5-38",
+      "num": "5.38",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "The displacement vector of a particle of mass m is given by r(t ) = $\\hat{i}$ A cos ω t + $\\hat{j}$ B sin ω t . (a) Show that the trajectory is an ellipse. (b) Show that F = –m ω 2 r.",
+      "options": [],
+      "answer": "= v = –$\\hat{i}$ ω A sin ωt + $\\hat{j}$ ω B cos ωt dt dv = a = –ω 2 r; F = –m ω 2 r dt x 2 y2 x = A cos ωt , y = B sin ωt ⇒ + =1 A2 B2 1 2",
+      "answerText": "= v = –$\\hat{i}$ ω A sin ωt + $\\hat{j}$ ω B cos ωt dt dv = a = –ω 2 r; F = –m ω 2 r dt x 2 y2 x = A cos ωt , y = B sin ωt ⇒ + =1 A2 B2 1 2",
+      "solution": "Given $\\vec{r}(t) = A\\cos\\omega t\\,\\hat{i} + B\\sin\\omega t\\,\\hat{j}$.\n\n**(a) Elliptical trajectory:**\nHere $x = A\\cos\\omega t \\implies \\dfrac{x}{A} = \\cos\\omega t$, and $y = B\\sin\\omega t \\implies \\dfrac{y}{B} = \\sin\\omega t$. Squaring and adding:\n$$\\dfrac{x^2}{A^2} + \\dfrac{y^2}{B^2} = \\cos^2\\omega t + \\sin^2\\omega t = 1$$\nwhich is the standard equation of an **ellipse** with semi-axes $A$ and $B$.\n\n**(b) Force expression:**\n$$\\vec{v} = \\dfrac{d\\vec{r}}{dt} = -A\\omega\\sin\\omega t\\,\\hat{i} + B\\omega\\cos\\omega t\\,\\hat{j}$$\n$$\\vec{a} = \\dfrac{d\\vec{v}}{dt} = -A\\omega^2\\cos\\omega t\\,\\hat{i} - B\\omega^2\\sin\\omega t\\,\\hat{j} = -\\omega^2\\vec{r}$$\nTherefore, by Newton's Second Law:\n$$\\vec{F} = m\\vec{a} = -m\\omega^2\\vec{r}$$"
+    },
+    {
+      "id": "ex-5-39",
+      "num": "5.39",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A cricket bowler releases the ball in two different ways (a) giving it only horizontal velocity, and (b) giving it horizontal velocity and a small downward velocity. The speed vs at the time of release is the same. Both are released at a height H from the ground. Which one will have greater speed when the ball hits the ground? Neglect air resistance.",
+      "options": [],
+      "answer": "For (a) v z = gH v z = 2gH Speed at ground = vs 2 + v z 2 = vs 2 + 2gH 2 1  For (b) also  mvs + mgH  is the total energy of the ball when it 2  hits the ground. So the speed would be the same for both (a) and (b).",
+      "answerText": "For (a) v z = gH v z = 2gH Speed at ground = vs 2 + v z 2 = vs 2 + 2gH 2 1  For (b) also  mvs + mgH  is the total energy of the ball when it 2  hits the ground. So the speed would be the same for both (a) and (b).",
+      "solution": "Both balls are released from the same height $H$ with the same initial speed $v_s$. Neglecting air resistance, mechanical energy is conserved in both cases:\n$$\\dfrac{1}{2}mv_{\\text{ground}}^2 = \\dfrac{1}{2}mv_s^2 + mgH \\implies v_{\\text{ground}} = \\sqrt{v_s^2 + 2gH}$$\n\nSince the final speed depends only on $v_s$ and $H$ (and not on the launch angle), **both balls hit the ground with the exact same speed** $\\sqrt{v_s^2 + 2gH}$."
+    },
+    {
+      "id": "ex-5-40",
+      "num": "5.40",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "There are four forces acting at a point P produced by strings as shown in Fig. 5.11, which is at rest. Find the forces F1 and F2 . 2N 1N 45° 45° 45° F1 90° F2 Fig. 5.11",
+      "options": [],
+      "answer": "F3 + F4 2 +1 3 N F2 = = = 2 2 2 F3 F4 F1 + = 2 2 F 4 – F3 1 F1 = = N 2 2",
+      "answerText": "F3 + F4 2 +1 3 N F2 = = = 2 2 2 F3 F4 F1 + = 2 2 F 4 – F3 1 F1 = = N 2 2",
+      "solution": "Resolving the four forces at point $P$ (in equilibrium) along the horizontal ($x$, right positive) and vertical ($y$, up positive) axes from Fig. 5.11:\n\n- **Horizontal equilibrium (**$\\sum F_x = 0$):\n  $$2\\cos 45^\\circ - 1\\cos 45^\\circ - F_1 = 0 \\implies F_1 = (2 - 1)\\dfrac{1}{\\sqrt{2}} = \\dfrac{1}{\\sqrt{2}}\\text{ N} \\approx 0.71\\text{ N}$$\n\n- **Vertical equilibrium (**$\\sum F_y = 0$):\n  $$2\\sin 45^\\circ + 1\\sin 45^\\circ - F_2 = 0 \\implies F_2 = (2 + 1)\\dfrac{1}{\\sqrt{2}} = \\dfrac{3}{\\sqrt{2}}\\text{ N} \\approx 2.12\\text{ N}$$\n\n**Answer:** $F_1 = \\dfrac{1}{\\sqrt{2}}\\text{ N}$, $F_2 = \\dfrac{3}{\\sqrt{2}}\\text{ N}$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMjAwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIwMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXgiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM2NDc0OGIiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJ0bCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBlNzQ5MCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImluIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDMzOGNhIi8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0icmQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJnbiIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPgo8L2RlZnM+CiAgPGNpcmNsZSBjeD0iMTMwIiBjeT0iMTAwIiByPSIzLjUiIGZpbGw9IiMwZjE3MmEiLz4KICA8bGluZSB4MT0iMTMwIiB5MT0iMTAwIiB4Mj0iMTg4IiB5Mj0iNDIiIHN0cm9rZT0iIzBlNzQ5MCIgc3Ryb2tlLXdpZHRoPSIyLjIiIG1hcmtlci1lbmQ9InVybCgjdGwpIi8+CiAgPGxpbmUgeDE9IjEzMCIgeTE9IjEwMCIgeDI9Ijg4IiB5Mj0iNTgiIHN0cm9rZT0iIzQzMzhjYSIgc3Ryb2tlLXdpZHRoPSIyLjIiIG1hcmtlci1lbmQ9InVybCgjaW4pIi8+CiAgPGxpbmUgeDE9IjEzMCIgeTE9IjEwMCIgeDI9IjYyIiB5Mj0iMTAwIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMi4yIiBtYXJrZXItZW5kPSJ1cmwoI3JkKSIvPgogIDxsaW5lIHgxPSIxMzAiIHkxPSIxMDAiIHgyPSIxMzAiIHkyPSIxNzIiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyLjIiIG1hcmtlci1lbmQ9InVybCgjZ24pIi8+CiAgPHRleHQgeD0iMTkyIiB5PSI0MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBlNzQ5MCIgZm9udC13ZWlnaHQ9IjcwMCI+MiBOICg0NcKwKTwvdGV4dD4KICA8dGV4dCB4PSI0OCIgeT0iNTQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0MzM4Y2EiIGZvbnQtd2VpZ2h0PSI3MDAiPjEgTiAoNDXCsCk8L3RleHQ+CiAgPHRleHQgeD0iNDIiIHk9IjExNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiIgZm9udC13ZWlnaHQ9IjcwMCI+RuKCgTwvdGV4dD4KICA8dGV4dCB4PSIxMzYiIHk9IjE3MiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzE1ODAzZCIgZm9udC13ZWlnaHQ9IjcwMCI+RuKCgjwvdGV4dD4KICA8dGV4dCB4PSIxMzYiIHk9IjExNCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmMTcyYSIgZm9udC13ZWlnaHQ9IjcwMCI+UDwvdGV4dD4KPC9zdmc+"
+    },
+    {
+      "id": "ex-5-41",
+      "num": "5.41",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A rectangular box lies on a rough inclined surface. The co-efficient of friction between the surface and the box is µ. Let the mass of the box be m. (a) At what angle of inclination θ of the plane to the horizontal will the box just start to slide down the plane? (b) What is the force acting on the box down the plane, if the angle of inclination of the plane is increased to α > θ ? (c) What is the force needed to be applied upwards along the plane to make the box either remain stationary or just move up with uniform speed? (d) What is the force needed to be applied upwards along the plane to make the box move up the plane with acceleration a?",
+      "options": [],
+      "answer": "(a) θ = tan –1 µ (b) mg sin α – µ mg cos α (c) mg ( sin α + µ cos α ) (d) mg ( sin θ + µ cos θ ) + ma.",
+      "answerText": "(a) θ = tan –1 µ (b) mg sin α – µ mg cos α (c) mg ( sin α + µ cos α ) (d) mg ( sin θ + µ cos θ ) + ma.",
+      "solution": "For a box of mass $m$ on a rough incline of angle $\\theta$ (coefficient of friction $\\mu$), the normal reaction is $N = mg\\cos\\theta$ and limiting friction is $f_{\\max} = \\mu mg\\cos\\theta$.\n\n- **(a) Angle of repose** $\\theta$: The box just begins to slide when $mg\\sin\\theta = \\mu mg\\cos\\theta$:\n  $$\\tan\\theta = \\mu \\implies \\theta = \\tan^{-1}(\\mu)$$\n- **(b) Net downward force when angle is** $\\alpha > \\theta$:\n  $$F_{\\text{net}} = mg\\sin\\alpha - \\mu mg\\cos\\alpha = mg(\\sin\\alpha - \\mu\\cos\\alpha)$$\n- **(c) Upward force to hold stationary or move up with uniform speed:**\n  To hold stationary (preventing downward slip): $F_{\\min} = mg(\\sin\\alpha - \\mu\\cos\\alpha)$.\n  To just move up with uniform speed (overcoming both gravity and downward friction):\n  $$F = mg(\\sin\\alpha + \\mu\\cos\\alpha)$$\n- **(d) Upward force to accelerate up the plane with acceleration** $a$:\n  $$F = mg(\\sin\\alpha + \\mu\\cos\\alpha) + ma$$"
+    },
+    {
+      "id": "ex-5-42",
+      "num": "5.42",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A helicopter of mass 2000kg rises with a vertical acceleration of 15 m $\\text{s}^{-2}$. The total mass of the crew and passengers is 500 kg. Give the magnitude and direction of the (g = 10 m $\\text{s}^{-2}$) (a) force on the floor of the helicopter by the crew and passengers. (b) action of the rotor of the helicopter on the surrounding air. (c) force on the helicopter due to the surrounding air.",
+      "options": [],
+      "answer": "(a) F - (500 ×10) = (500 × 15) or F = $12.5 \\times 10^{3}$ N, where F is the upward reaction of the floor and is equal to the force downwards on the floor, by Newton’s 3rd law of motion (b) R - (2500 × 10) = (2500 × 15) or R = $6.25 \\times 10^{4}$ N, action of the air on the system, upwards. The action of the rotor on the surrounding air is $6.25 \\times 10^{4}$ N downwards. (c) Force on the helicopter due to the air = $6.25 \\times 10^{4}$ N upwards.",
+      "answerText": "(a) F - (500 ×10) = (500 × 15) or F = $12.5 \\times 10^{3}$ N, where F is the upward reaction of the floor and is equal to the force downwards on the floor, by Newton’s 3rd law of motion (b) R - (2500 × 10) = (2500 × 15) or R = $6.25 \\times 10^{4}$ N, action of the air on the system, upwards. The action of the rotor on the surrounding air is $6.25 \\times 10^{4}$ N downwards. (c) Force on the helicopter due to the air = $6.25 \\times 10^{4}$ N upwards.",
+      "solution": "Given helicopter mass $M = 2000\\text{ kg}$, crew + passengers mass $m = 500\\text{ kg}$, upward acceleration $a = 15\\text{ m s}^{-2}$, and $g = 10\\text{ m s}^{-2}$.\n\n**(a) Force on the floor by crew and passengers:**\nBy Newton's Second Law on the crew/passengers, upward normal reaction $N$ of the floor satisfies:\n$$N - mg = ma \\implies N = m(g + a) = 500(10 + 15) = 12{,}500\\text{ N} = 1.25 \\times 10^4\\text{ N}$$\nBy Newton's Third Law, the crew and passengers exert $1.25 \\times 10^4\\text{ N}$ **vertically downwards** on the floor.\n\n**(b) Action of the rotor on the surrounding air:**\nTotal mass $M_{\\text{tot}} = 2000 + 500 = 2500\\text{ kg}$. Upward lift force $F_{\\text{air}}$ exerted by air on the helicopter satisfies:\n$$F_{\\text{air}} - M_{\\text{tot}}g = M_{\\text{tot}}a \\implies F_{\\text{air}} = 2500(10 + 15) = 62{,}500\\text{ N} = 6.25 \\times 10^4\\text{ N}$$\nBy Newton's Third Law, the rotor pushes the surrounding air with $6.25 \\times 10^4\\text{ N}$ **vertically downwards**.\n\n**(c) Force on the helicopter due to surrounding air:**\n$6.25 \\times 10^4\\text{ N}$ **vertically upwards.**"
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "bookId": "maths-12-p2",
+  "chapterId": "ch12-linear-programming",
+  "chapterTitle": "Linear Programming",
+  "section": "exemplar",
+  "count": 45,
+  "questions": [
+    {
+      "id": "ex-12-1",
+      "num": "12.1",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Determine the maximum value of Z = 11x + 7y subject to the constraints: 2x + y ≤ 6, x ≤ 2, x ≥ 0, y ≥ 0.",
+      "options": [],
+      "answer": "$42$ at $(0, 6)$",
+      "answerText": "$42$",
+      "solution": "**Answer:** $42$ at $(0, 6)$\n\nCorner points of the bounded feasible region $2x + y \\le 6, x \\le 2, x, y \\ge 0$ are $(0, 0)$, $(2, 0)$, $(2, 2)$, and $(0, 6)$.\n\n| Corner Point | $Z = 11x + 7y$ |\n|---|---|\n| $(0, 0)$ | $0$ |\n| $(2, 0)$ | $22$ |\n| $(2, 2)$ | $36$ |\n| $(0, 6)$ | $42$ (Maximum) |"
+    },
+    {
+      "id": "ex-12-2",
+      "num": "12.2",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Maximise Z = 3x + 4y, subject to the constraints: x + y ≤ 1, x ≥ 0, y ≥ 0.",
+      "options": [],
+      "answer": "$4$ at $(0, 1)$",
+      "answerText": "$4$",
+      "solution": "**Answer:** $4$ at $(0, 1)$\n\nCorner points of $x + y \\le 1, x, y \\ge 0$ are $(0, 0)$, $(1, 0)$, and $(0, 1)$.\n\nValues of $Z = 3x + 4y$: $Z(0,0) = 0$, $Z(1,0) = 3$, $Z(0,1) = 4$. Hence maximum $Z = 4$ at $(0, 1)$."
+    },
+    {
+      "id": "ex-12-3",
+      "num": "12.3",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Maximise the function Z = 11x + 7y, subject to the constraints: x ≤ 3, y ≤ 2, x ≥ 0, y ≥ 0.",
+      "options": [],
+      "answer": "$47$ at $(3, 2)$",
+      "answerText": "$47$",
+      "solution": "**Answer:** $47$ at $(3, 2)$\n\nCorner points of $0 \\le x \\le 3, 0 \\le y \\le 2$ are $(0, 0)$, $(3, 0)$, $(3, 2)$, and $(0, 2)$.\n\nValues of $Z = 11x + 7y$: $0, 33, 47, 14$. Hence maximum $Z = 47$ at $(3, 2)$."
+    },
+    {
+      "id": "ex-12-4",
+      "num": "12.4",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Minimise Z = 13x – 15y subject to the constraints: x + y ≤ 7, 2x – 3y + 6 ≥ 0, x ≥ 0, y ≥ 0.",
+      "options": [],
+      "answer": "$-30$ at $(0, 2)$",
+      "answerText": "$-30$",
+      "solution": "**Answer:** $-30$ at $(0, 2)$\n\nSolving $x + y = 7$ and $2x - 3y = -6$ gives $(3, 4)$. Corner points are $(0, 0)$, $(7, 0)$, $(3, 4)$, and $(0, 2)$.\n\n| Corner Point | $Z = 13x - 15y$ |\n|---|---|\n| $(0, 0)$ | $0$ |\n| $(7, 0)$ | $91$ |\n| $(3, 4)$ | $-21$ |\n| $(0, 2)$ | $-30$ (Minimum) |"
+    },
+    {
+      "id": "ex-12-5",
+      "num": "12.5",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Determine the maximum value of Z = 3x + 4y if the feasible region (shaded) for a LPP is shown in Fig.12.7.",
+      "options": [],
+      "answer": "$196$ at $(44, 16)$",
+      "answerText": "$196$",
+      "solution": "**Answer:** $196$ at $(44, 16)$\n\nSolving $x + 2y = 76$ and $2x + y = 104$ gives $E(44, 16)$. Corner points of the shaded region are $(0, 0)$, $(52, 0)$, $(44, 16)$, and $(0, 38)$.\n\nValues of $Z = 3x + 4y$: $0, 156, 196, 152$. Hence maximum $Z = 196$ at $(44, 16)$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCwxOTYuMCAyMzYuNCwxOTYuMCAyMDcuMSwxNDEuNCA0Ni4wLDY2LjQiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4yMiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIyNiIgeTE9IjE5NiIgeDI9IjI5NiIgeTI9IjE5NiIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjQ2IiB5MT0iMjEyIiB4Mj0iNDYiIHkyPSIyNCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzAwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSI0MiIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIzNiIgeT0iMjA5IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSIxOTYuMCIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNDAuMCIgeT0iMjEwLjAiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+TygwLDApPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi40IiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjI0Mi40IiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkEoNTIsMCk8L3RleHQ+PGNpcmNsZSBjeD0iMjA3LjEiIGN5PSIxNDEuNCIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMjEzLjEiIHk9IjEzNC40IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJzdGFydCI+RSg0NCwxNik8L3RleHQ+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjY2LjQiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjQyLjAiIHk9IjU5LjQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+RCgwLDM4KTwvdGV4dD48dGV4dCB4PSIxNjAuMCIgeT0iMTciIGZvbnQtc2l6ZT0iMTEuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RmlnLiAxMi43OiB4ICsgMnkgPSA3NiBhbmQgMnggKyB5ID0gMTA0PC90ZXh0Pjwvc3ZnPg==",
+      "figureCaption": "Fig. 12.7"
+    },
+    {
+      "id": "ex-12-6",
+      "num": "12.6",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Feasible region (shaded) for a LPP is shown in Fig. 12.8. Maximise Z = 5x + 7y.",
+      "options": [],
+      "answer": "$43$ at $(3, 4)$",
+      "answerText": "$43$",
+      "solution": "**Answer:** $43$ at $(3, 4)$\n\nCorner points from Fig. 12.8 are $(0, 0)$, $(7, 0)$, $(3, 4)$, and $(0, 2)$.\n\nValues of $Z = 5x + 7y$: $0, 35, 43, 14$. Hence maximum $Z = 43$ at $(3, 4)$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCwxOTYuMCAyMzYuNCwxOTYuMCAxMjcuNiw2Ni40IDQ2LjAsMTMxLjIiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4yMiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIyNiIgeTE9IjE5NiIgeDI9IjI5NiIgeTI9IjE5NiIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjQ2IiB5MT0iMjEyIiB4Mj0iNDYiIHkyPSIyNCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzAwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSI0MiIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIzNiIgeT0iMjA5IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSIxOTYuMCIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNDAuMCIgeT0iMjEwLjAiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+TygwLDApPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi40IiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjI0Mi40IiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkEoNywwKTwvdGV4dD48Y2lyY2xlIGN4PSIxMjcuNiIgY3k9IjY2LjQiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjEzMy42IiB5PSI1OS40IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJzdGFydCI+QigzLDQpPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSIxMzEuMiIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNDIuMCIgeT0iMTI0LjIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+QygwLDIpPC90ZXh0Pjx0ZXh0IHg9IjE2MC4wIiB5PSIxNyIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GaWcuIDEyLjg6IEZlYXNpYmxlIFJlZ2lvbjwvdGV4dD48L3N2Zz4=",
+      "figureCaption": "Fig. 12.8"
+    },
+    {
+      "id": "ex-12-7",
+      "num": "12.7",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The feasible region for a LPP is shown in Fig. 12.9. Find the minimum value of Z = 11x + 7y.",
+      "options": [],
+      "answer": "$21$ at $(0, 3)$",
+      "answerText": "$21$",
+      "solution": "**Answer:** $21$ at $(0, 3)$\n\nSolving $x + y = 5$ and $x + 3y = 9$ gives $(3, 2)$. Corner points of the shaded triangle are $(0, 3)$, $(0, 5)$, and $(3, 2)$.\n\nValues of $Z = 11x + 7y$: $Z(0,3) = 21$, $Z(0,5) = 35$, $Z(3,2) = 47$. Hence minimum $Z = 21$ at $(0, 3)$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCwxMTguMiAyMzYuNCwxNDQuMiA0Ni4wLDY2LjQiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4yMiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIyNiIgeTE9IjE5NiIgeDI9IjI5NiIgeTI9IjE5NiIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjQ2IiB5MT0iMjEyIiB4Mj0iNDYiIHkyPSIyNCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzAwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSI0MiIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIzNiIgeT0iMjA5IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSIxMTguMiIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNDIuMCIgeT0iMTExLjIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+KDAsMyk8L3RleHQ+PGNpcmNsZSBjeD0iMjM2LjQiIGN5PSIxNDQuMiIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMjQyLjQiIHk9IjEzNy4yIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJzdGFydCI+KDMsMik8L3RleHQ+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjY2LjQiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjQyLjAiIHk9IjU5LjQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+KDAsNSk8L3RleHQ+PHRleHQgeD0iMTYwLjAiIHk9IjE3IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpZy4gMTIuOTogeCArIHkgPSA1IGFuZCB4ICsgM3kgPSA5PC90ZXh0Pjwvc3ZnPg==",
+      "figureCaption": "Fig. 12.9"
+    },
+    {
+      "id": "ex-12-8",
+      "num": "12.8",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Refer to Exercise 7 above. Find the maximum value of Z.",
+      "options": [],
+      "answer": "$47$ at $(3, 2)$",
+      "answerText": "$47$",
+      "solution": "**Answer:** $47$ at $(3, 2)$\n\nAt the corner points $(0, 3)$, $(0, 5)$, and $(3, 2)$ of Fig. 12.9, $Z = 11x + 7y$ takes values $21$, $35$, and $47$. Hence maximum $Z = 47$ at $(3, 2)$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCwxMTguMiAyMzYuNCwxNDQuMiA0Ni4wLDY2LjQiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4yMiIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIyNiIgeTE9IjE5NiIgeDI9IjI5NiIgeTI9IjE5NiIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjQ2IiB5MT0iMjEyIiB4Mj0iNDYiIHkyPSIyNCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzAwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSI0MiIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIzNiIgeT0iMjA5IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSIxMTguMiIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNDIuMCIgeT0iMTExLjIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+KDAsMyk8L3RleHQ+PGNpcmNsZSBjeD0iMjM2LjQiIGN5PSIxNDQuMiIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMjQyLjQiIHk9IjEzNy4yIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJzdGFydCI+KDMsMik8L3RleHQ+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjY2LjQiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjQyLjAiIHk9IjU5LjQiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+KDAsNSk8L3RleHQ+PHRleHQgeD0iMTYwLjAiIHk9IjE3IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpZy4gMTIuOTogeCArIHkgPSA1IGFuZCB4ICsgM3kgPSA5PC90ZXh0Pjwvc3ZnPg==",
+      "figureCaption": "Fig. 12.9"
+    },
+    {
+      "id": "ex-12-9",
+      "num": "12.9",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "The feasible region for a LPP is shown in Fig. 12.10. Evaluate Z = 4x + y at each of the corner points of this region. Find the minimum value of Z, if it exists.",
+      "options": [],
+      "answer": "Minimum value $= 3$ at $(0, 3)$",
+      "answerText": "Minimum value $= 3$",
+      "solution": "**Answer:** Minimum value $= 3$ at $(0, 3)$\n\nCorner points of the unbounded region bounded by $x + 2y = 4$ and $x + y = 3$ are $(0, 3)$, $(2, 1)$, and $(4, 0)$.\n\nValues of $Z = 4x + y$: $Z(0,3) = 3$, $Z(2,1) = 9$, $Z(4,0) = 16$. Since the open half-plane $4x + y < 3$ has no point in common with the feasible region, the minimum value is $3$ at $(0, 3)$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCw2Ni40IDQ2LjAsMTA5LjYgMTE1LjIsMTY3LjIgMTg0LjUsMTk2LjAgMjM2LjQsMTk2LjAiIGZpbGw9IiMwZDk0ODgiIGZpbGwtb3BhY2l0eT0iMC4xNiIgc3Ryb2tlPSJub25lIi8+PHBvbHlsaW5lIHBvaW50cz0iNDYuMCw2Ni40IDQ2LjAsMTA5LjYgMTE1LjIsMTY3LjIgMTg0LjUsMTk2LjAgMjM2LjQsMTk2LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjYiIHkxPSIxOTYiIHgyPSIyOTYiIHkyPSIxOTYiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxsaW5lIHgxPSI0NiIgeTE9IjIxMiIgeDI9IjQ2IiB5Mj0iMjQiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjMwMCIgeT0iMjAwIiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjIwOSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48Y2lyY2xlIGN4PSI0Ni4wIiBjeT0iMTA5LjYiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjQyLjAiIHk9IjEwMi42IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJlbmQiPigwLDMpPC90ZXh0PjxjaXJjbGUgY3g9IjExNS4yIiBjeT0iMTY3LjIiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjEyMS4yIiB5PSIxNjAuMiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPigyLDEpPC90ZXh0PjxjaXJjbGUgY3g9IjE4NC41IiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjE5MC41IiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPig0LDApPC90ZXh0Pjx0ZXh0IHg9IjE2MC4wIiB5PSIxNyIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GaWcuIDEyLjEwOiBVbmJvdW5kZWQgcmVnaW9uICh4KzJ54omlNCwgeCt54omlMyk8L3RleHQ+PC9zdmc+",
+      "figureCaption": "Fig. 12.10"
+    },
+    {
+      "id": "ex-12-10",
+      "num": "12.10",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "In Fig. 12.11, the feasible region (shaded) for a LPP is shown. Determine the maximum and minimum value of Z = x + 2y",
+      "options": [],
+      "answer": "Maximum $= 9$; Minimum $= \\dfrac{22}{7}$",
+      "answerText": "Maximum $= 9$, Minimum $= \\dfrac{22}{7}$",
+      "solution": "**Answer:** Maximum $= 9$ at $Q\\left(\\dfrac{3}{2}, \\dfrac{15}{4}\\right)$; Minimum $= \\dfrac{22}{7}$ at $S\\left(\\dfrac{18}{7}, \\dfrac{2}{7}\\right)$\n\n| Corner Point | $Z = x + 2y$ |\n|---|---|\n| $P\\left(\\dfrac{3}{13}, \\dfrac{24}{13}\\right)$ | $\\dfrac{51}{13} \\approx 3.92$ |\n| $Q\\left(\\dfrac{3}{2}, \\dfrac{15}{4}\\right)$ | $9$ (Maximum) |\n| $R\\left(\\dfrac{7}{2}, \\dfrac{3}{4}\\right)$ | $5$ |\n| $S\\left(\\dfrac{18}{7}, \\dfrac{2}{7}\\right)$ | $\\dfrac{22}{7} = 3\\dfrac{1}{7}$ (Minimum) |",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNTguNiwxMzIuMiAxMjcuNiw2Ni40IDIzNi40LDE3MC4xIDE4NS45LDE4Ni4xIiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjYiIHkxPSIxOTYiIHgyPSIyOTYiIHkyPSIxOTYiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxsaW5lIHgxPSI0NiIgeTE9IjIxMiIgeDI9IjQ2IiB5Mj0iMjQiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjMwMCIgeT0iMjAwIiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjIwOSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48Y2lyY2xlIGN4PSI1OC42IiBjeT0iMTMyLjIiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjY0LjYiIHk9IjEyNS4yIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJzdGFydCI+UCgzLzEzLCAyNC8xMyk8L3RleHQ+PGNpcmNsZSBjeD0iMTI3LjYiIGN5PSI2Ni40IiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIxMzMuNiIgeT0iNTkuNCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlEoMy8yLCAxNS80KTwvdGV4dD48Y2lyY2xlIGN4PSIyMzYuNCIgY3k9IjE3MC4xIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIyNDIuNCIgeT0iMTYzLjEiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5SKDcvMiwgMy80KTwvdGV4dD48Y2lyY2xlIGN4PSIxODUuOSIgY3k9IjE4Ni4xIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIxOTEuOSIgeT0iMTc5LjEiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5TKDE4LzcsIDIvNyk8L3RleHQ+PHRleHQgeD0iMTYwLjAiIHk9IjE3IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpZy4gMTIuMTE6IEZlYXNpYmxlIFJlZ2lvbiBQUVJTPC90ZXh0Pjwvc3ZnPg==",
+      "figureCaption": "Fig. 12.11"
+    },
+    {
+      "id": "ex-12-11",
+      "num": "12.11",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A manufacturer of electronic circuits has a stock of 200 resistors, 120 transistors and 150 capacitors and is required to produce two types of circuits A and B. Type A requires 20 resistors, 10 transistors and 10 capacitors. Type B requires 10 resistors, 20 transistors and 30 capacitors. If the profit on type A circuit is Rs 50 and that on type B circuit is Rs 60, formulate this problem as a LPP so that the manufacturer can maximise his profit.",
+      "options": [],
+      "answer": "Maximise $Z = 50x + 60y$ subject to $2x + y \\le 20$, $x + 2y \\le 12$, $x + 3y \\le 15$, $x, y \\ge 0$",
+      "answerText": "Maximise $Z = 50x + 60y$ subject to $2x + y \\le 20$, $x + 2y \\le 12$, $x + 3y \\le 15$, $x, y \\ge 0$",
+      "solution": "**Answer:** Maximise $Z = 50x + 60y$ subject to $2x + y \\le 20$, $x + 2y \\le 12$, $x + 3y \\le 15$, $x, y \\ge 0$\n\nLet $x$ and $y$ be the number of Type A and Type B circuits.\n- Profit: $Z = 50x + 60y$\n- Resistors: $20x + 10y \\le 200 \\Rightarrow 2x + y \\le 20$\n- Transistors: $10x + 20y \\le 120 \\Rightarrow x + 2y \\le 12$\n- Capacitors: $10x + 30y \\le 150 \\Rightarrow x + 3y \\le 15$, with $x, y \\ge 0$."
+    },
+    {
+      "id": "ex-12-12",
+      "num": "12.12",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A firm has to transport 1200 packages using large vans which can carry 200 packages each and small vans which can take 80 packages each. The cost for engaging each large van is Rs 400 and each small van is Rs 200. Not more than Rs 3000 is to be spent on the job and the number of large vans can not exceed the number of small vans. Formulate this problem as a LPP given that the objective is to minimise cost.",
+      "options": [],
+      "answer": "Minimise $Z = 400x + 200y$ subject to $5x + 2y \\ge 30$, $2x + y \\le 15$, $x \\le y$, $x, y \\ge 0$",
+      "answerText": "Minimise $Z = 400x + 200y$ subject to $5x + 2y \\ge 30$, $2x + y \\le 15$, $x \\le y$, $x, y \\ge 0$",
+      "solution": "**Answer:** Minimise $Z = 400x + 200y$ subject to $5x + 2y \\ge 30$, $2x + y \\le 15$, $x \\le y$, $x, y \\ge 0$\n\nLet $x$ large vans and $y$ small vans be used.\n- Cost: $Z = 400x + 200y$\n- Packages: $200x + 80y \\ge 1200 \\Rightarrow 5x + 2y \\ge 30$\n- Budget: $400x + 200y \\le 3000 \\Rightarrow 2x + y \\le 15$\n- Van constraint: $x \\le y$, with $x, y \\ge 0$."
+    },
+    {
+      "id": "ex-12-13",
+      "num": "12.13",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A company manufactures two types of screws A and B. All the screws have to pass through a threading machine and a slotting machine. A box of Type A screws requires 2 minutes on the threading machine and 3 minutes on the slotting machine. A box of type B screws requires 8 minutes of threading on the threading machine and 2 minutes on the slotting machine. In a week, each machine is available for 60 hours. On selling these screws, the company gets a profit of Rs 100 per box on type A screws and Rs 170 per box on type B screws. Formulate this problem as a LPP given that the objective is to maximise profit.",
+      "options": [],
+      "answer": "Maximise $Z = 100x + 170y$ subject to $x + 4y \\le 1800$, $3x + 2y \\le 3600$, $x, y \\ge 0$",
+      "answerText": "Maximise $Z = 100x + 170y$ subject to $x + 4y \\le 1800$, $3x + 2y \\le 3600$, $x, y \\ge 0$",
+      "solution": "**Answer:** Maximise $Z = 100x + 170y$ subject to $x + 4y \\le 1800$, $3x + 2y \\le 3600$, $x, y \\ge 0$\n\nLet $x$ boxes of Type A and $y$ boxes of Type B be produced. Each machine runs for $60 \\times 60 = 3600$ minutes.\n- Profit: $Z = 100x + 170y$\n- Threading: $2x + 8y \\le 3600 \\Rightarrow x + 4y \\le 1800$\n- Slotting: $3x + 2y \\le 3600$, with $x, y \\ge 0$."
+    },
+    {
+      "id": "ex-12-14",
+      "num": "12.14",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A company manufactures two types of sweaters: type A and type B. It costs Rs 360 to make a type A sweater and Rs 120 to make a type B sweater. The company can make at most 300 sweaters and spend at most Rs 72000 a day. The number of sweaters of type B cannot exceed the number of sweaters of type A by more than 100. The company makes a profit of Rs 200 for each sweater of type A and Rs 120 for every sweater of type B. Formulate this problem as a LPP to maximise the profit to the company.",
+      "options": [],
+      "answer": "Maximise $Z = 200x + 120y$ subject to $x + y \\le 300$, $3x + y \\le 600$, $y \\le x + 100$, $x, y \\ge 0$",
+      "answerText": "Maximise $Z = 200x + 120y$ subject to $x + y \\le 300$, $3x + y \\le 600$, $y \\le x + 100$, $x, y \\ge 0$",
+      "solution": "**Answer:** Maximise $Z = 200x + 120y$ subject to $x + y \\le 300$, $3x + y \\le 600$, $y \\le x + 100$, $x, y \\ge 0$\n\nLet $x$ and $y$ be the daily counts of Type A and Type B sweaters.\n- Profit: $Z = 200x + 120y$\n- Total sweaters: $x + y \\le 300$\n- Cost: $360x + 120y \\le 72000 \\Rightarrow 3x + y \\le 600$\n- Relative limit: $y \\le x + 100$, with $x, y \\ge 0$."
+    },
+    {
+      "id": "ex-12-15",
+      "num": "12.15",
+      "tag": "Short Answer",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A man rides his motorcycle at the speed of 50 km/hour. He has to spend Rs 2 per km on petrol. If he rides it at a faster speed of 80 km/hour, the petrol cost increases to Rs 3 per km. He has atmost Rs 120 to spend on petrol and one hour’s time. He wishes to find the maximum distance that he can travel. Express this problem as a linear programming problem.",
+      "options": [],
+      "answer": "Maximise $Z = x + y$ subject to $2x + 3y \\le 120$, $8x + 5y \\le 400$, $x, y \\ge 0$",
+      "answerText": "Maximise $Z = x + y$ subject to $2x + 3y \\le 120$, $8x + 5y \\le 400$, $x, y \\ge 0$",
+      "solution": "**Answer:** Maximise $Z = x + y$ subject to $2x + 3y \\le 120$, $8x + 5y \\le 400$, $x, y \\ge 0$\n\nLet $x$ km be covered at $50$ km/h and $y$ km at $80$ km/h.\n- Total distance: $Z = x + y$\n- Petrol: $2x + 3y \\le 120$\n- Time: $\\dfrac{x}{50} + \\dfrac{y}{80} \\le 1 \\Rightarrow 8x + 5y \\le 400$, with $x, y \\ge 0$."
+    },
+    {
+      "id": "ex-12-16",
+      "num": "12.16",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Refer to Exercise 11. How many of circuits of Type A and of Type B, should be produced by the manufacturer so as to maximise his profit? Determine the maximum profit.",
+      "options": [],
+      "answer": "LP optimum: $\\text{Rs } \\dfrac{1640}{3}$ at $\\left(\\dfrac{28}{3}, \\dfrac{4}{3}\\right)$; integer optimum: Type A $= 9$, Type B $= 1$ ($\\text{Rs } 510$)",
+      "answerText": "LP optimum: $\\text{Rs } 546.67$ at $\\left(\\dfrac{28}{3}, \\dfrac{4}{3}\\right)$ (integer: $9$ Type A, $1$ Type B, $\\text{Rs } 510$)",
+      "solution": "**Answer:** LP maximum $= \\text{Rs } \\dfrac{1640}{3} \\approx \\text{Rs } 546.67$ at $\\left(\\dfrac{28}{3}, \\dfrac{4}{3}\\right)$ (for whole circuits: $9$ Type A and $1$ Type B give $\\text{Rs } 510$)\n\nFrom Q11, the bounded feasible region $2x + y \\le 20$, $x + 2y \\le 12$, $x + 3y \\le 15$, $x, y \\ge 0$ has corner points $(0, 0)$, $(10, 0)$, $\\left(\\dfrac{28}{3}, \\dfrac{4}{3}\\right)$, $(6, 3)$, and $(0, 5)$.\n\n| Corner Point | $Z = 50x + 60y$ |\n|---|---|\n| $(0, 0)$ | $0$ |\n| $(10, 0)$ | $500$ |\n| $\\left(\\dfrac{28}{3}, \\dfrac{4}{3}\\right)$ | $\\dfrac{1640}{3} \\approx 546.67$ (LP Maximum) |\n| $(6, 3)$ | $480$ |\n| $(0, 5)$ | $300$ |\n\nSince circuits must be whole numbers, checking nearby feasible lattice points gives $(9, 1)$ with profit $50(9) + 60(1) = \\text{Rs } 510$."
+    },
+    {
+      "id": "ex-12-17",
+      "num": "12.17",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Refer to Exercise 12. What will be the minimum cost?",
+      "options": [],
+      "answer": "Minimum cost $= \\text{Rs } \\dfrac{18000}{7} \\approx \\text{Rs } 2571.43$",
+      "answerText": "$\\text{Rs } 2571.43$",
+      "solution": "**Answer:** $\\text{Rs } \\dfrac{18000}{7} \\approx \\text{Rs } 2571.43$\n\nFrom Q12, the constraints are $5x + 2y \\ge 30$, $2x + y \\le 15$, $x \\le y$, $x, y \\ge 0$.\nSolving pairwise gives corner points $(0, 15)$, $(5, 5)$, and $\\left(\\dfrac{30}{7}, \\dfrac{30}{7}\\right)$.\n\n| Corner Point | $Z = 400x + 200y$ |\n|---|---|\n| $(0, 15)$ | $3000$ |\n| $(5, 5)$ | $3000$ |\n| $\\left(\\dfrac{30}{7}, \\dfrac{30}{7}\\right)$ | $\\dfrac{18000}{7} \\approx 2571.43$ (Minimum) |"
+    },
+    {
+      "id": "ex-12-18",
+      "num": "12.18",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Refer to Exercise 13. Solve the linear programming problem and determine the maximum profit to the manufacturer.",
+      "options": [],
+      "answer": "Maximum profit $= \\text{Rs } 138600$ ($1080$ boxes of Type A, $180$ boxes of Type B)",
+      "answerText": "$\\text{Rs } 138600$",
+      "solution": "**Answer:** $\\text{Rs } 138600$ at $(1080, 180)$\n\nFrom Q13, solving $x + 4y = 1800$ and $3x + 2y = 3600$ gives $x = 1080, y = 180$. Corner points: $(0, 0)$, $(1200, 0)$, $(1080, 180)$, and $(0, 450)$.\n\n| Corner Point | $Z = 100x + 170y$ |\n|---|---|\n| $(0, 0)$ | $0$ |\n| $(1200, 0)$ | $120000$ |\n| $(1080, 180)$ | $138600$ (Maximum) |\n| $(0, 450)$ | $76500$ |"
+    },
+    {
+      "id": "ex-12-19",
+      "num": "12.19",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Refer to Exercise 14. How many sweaters of each type should the company make in a day to get a maximum profit? What is the maximum profit.",
+      "options": [],
+      "answer": "$150$ sweaters of each type; Maximum profit $= \\text{Rs } 48000$",
+      "answerText": "$150$ sweaters of each type; Maximum profit $= \\text{Rs } 48000$",
+      "solution": "**Answer:** $150$ sweaters of each type; Maximum profit $= \\text{Rs } 48000$\n\nFrom Q14, corner points of $x + y \\le 300$, $3x + y \\le 600$, $y \\le x + 100$, $x, y \\ge 0$ are $(0, 0)$, $(200, 0)$, $(150, 150)$, $(100, 200)$, and $(0, 100)$.\n\n| Corner Point | $Z = 200x + 120y$ |\n|---|---|\n| $(0, 0)$ | $0$ |\n| $(200, 0)$ | $40000$ |\n| $(150, 150)$ | $48000$ (Maximum) |\n| $(100, 200)$ | $44000$ |\n| $(0, 100)$ | $12000$ |"
+    },
+    {
+      "id": "ex-12-20",
+      "num": "12.20",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Refer to Exercise 15. Determine the maximum distance that the man can travel.",
+      "options": [],
+      "answer": "$54\\dfrac{2}{7}$ km",
+      "answerText": "$54\\dfrac{2}{7}$ km",
+      "solution": "**Answer:** $54\\dfrac{2}{7}$ km\n\nFrom Q15, solving $2x + 3y = 120$ and $8x + 5y = 400$ gives $x = \\dfrac{300}{7}, y = \\dfrac{80}{7}$. Corner points: $(0, 0)$, $(50, 0)$, $\\left(\\dfrac{300}{7}, \\dfrac{80}{7}\\right)$, and $(0, 40)$.\n\nAt $\\left(\\dfrac{300}{7}, \\dfrac{80}{7}\\right)$, $Z = x + y = \\dfrac{380}{7} = 54\\dfrac{2}{7}$ km (Maximum)."
+    },
+    {
+      "id": "ex-12-21",
+      "num": "12.21",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Maximise Z = x + y subject to x + 4y ≤ 8, 2x + 3y ≤ 12, 3x + y ≤ 9, x ≥ 0, y ≥ 0.",
+      "options": [],
+      "answer": "$\\dfrac{43}{11} = 3\\dfrac{7}{11}$ at $\\left(\\dfrac{28}{11}, \\dfrac{15}{11}\\right)$",
+      "answerText": "$3\\dfrac{7}{11}$",
+      "solution": "**Answer:** $\\dfrac{43}{11} = 3\\dfrac{7}{11}$ at $\\left(\\dfrac{28}{11}, \\dfrac{15}{11}\\right)$\n\nSolving $x + 4y = 8$ and $3x + y = 9$ gives $x = \\dfrac{28}{11}, y = \\dfrac{15}{11}$ (which also satisfies $2x + 3y = \\dfrac{101}{11} \\le 12$). Corner points: $(0, 0)$, $(3, 0)$, $\\left(\\dfrac{28}{11}, \\dfrac{15}{11}\\right)$, and $(0, 2)$.\n\nValues of $Z = x + y$: $0$, $3$, $\\dfrac{43}{11}$, $2$. Hence maximum $Z = \\dfrac{43}{11} = 3\\dfrac{7}{11}$."
+    },
+    {
+      "id": "ex-12-22",
+      "num": "12.22",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A manufacturer produces two Models of bikes - Model X and Model Y. Model X takes a 6 man-hours to make per unit, while Model Y takes 10 man-hours per unit. There is a total of 450 man-hour available per week. Handling and Marketing costs are Rs 2000 and Rs 1000 per unit for Models X and Y respectively. The total funds available for these purposes are Rs 80,000 per week. Profits per unit for Models X and Y are Rs 1000 and Rs 500, respectively. How many bikes of each model should the manufacturer produce so as to yield a maximum profit? Find the maximum profit.",
+      "options": [],
+      "answer": "Model X: $25$, Model Y: $30$ (or any point on the segment from $(25, 30)$ to $(40, 0)$); Maximum profit $= \\text{Rs } 40000$",
+      "answerText": "Model X: $25$, Model Y: $30$; Maximum profit $= \\text{Rs } 40000$",
+      "solution": "**Answer:** Model X: $25$, Model Y: $30$; Maximum profit $= \\text{Rs } 40000$\n\nLet $x$ bikes of Model X and $y$ bikes of Model Y be produced. Maximise $Z = 1000x + 500y$ subject to:\n- Man-hours: $6x + 10y \\le 450 \\Rightarrow 3x + 5y \\le 225$\n- Funds: $2000x + 1000y \\le 80000 \\Rightarrow 2x + y \\le 80$, with $x, y \\ge 0$.\n\nCorner points: $(0, 0)$, $(40, 0)$, $(25, 30)$, and $(0, 45)$.\n\n| Corner Point | $Z = 1000x + 500y$ |\n|---|---|\n| $(0, 0)$ | $0$ |\n| $(40, 0)$ | $40000$ (Maximum) |\n| $(25, 30)$ | $40000$ (Maximum) |\n| $(0, 45)$ | $22500$ |\n\nMaximum profit is $\\text{Rs } 40000$, achieved at $(25, 30)$ (and every point on the segment joining $(25, 30)$ and $(40, 0)$)."
+    },
+    {
+      "id": "ex-12-23",
+      "num": "12.23",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "In order to supplement daily diet, a person wishes to take some X and some wishes Y tablets. The contents of iron, calcium and vitamins in X and Y (in milligrams per tablet) are given as below: Tablets Iron Calcium Vitamin X 6 3 2 Y 2 3 4 The person needs at least 18 milligrams of iron, 21 milligrams of calcium and 16 milligram of vitamins. The price of each tablet of X and Y is Rs 2 and Re 1 respectively. How many tablets of each should the person take inorder to satisfy the above requirement at the minimum cost?",
+      "options": [],
+      "answer": "Tablet X: $1$, Tablet Y: $6$ (Minimum cost $= \\text{Rs } 8$)",
+      "answerText": "Tablet X: $1$, Tablet Y: $6$",
+      "solution": "**Answer:** Tablet X: $1$, Tablet Y: $6$ (Minimum cost $= \\text{Rs } 8$)\n\nLet the person take $x$ tablets of X and $y$ tablets of Y. Minimise $Z = 2x + y$ subject to $3x + y \\ge 9$, $x + y \\ge 7$, $x + 2y \\ge 8$, $x, y \\ge 0$.\n\nCorner points of the unbounded feasible region: $(0, 9)$, $(1, 6)$, $(6, 1)$, and $(8, 0)$.\n\n| Corner Point | $Z = 2x + y$ |\n|---|---|\n| $(0, 9)$ | $9$ |\n| $(1, 6)$ | $8$ (Minimum) |\n| $(6, 1)$ | $13$ |\n| $(8, 0)$ | $16$ |\n\nSince $2x + y < 8$ has no point in common with the feasible region, minimum cost is $\\text{Rs } 8$ at $x = 1, y = 6$."
+    },
+    {
+      "id": "ex-12-24",
+      "num": "12.24",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A company makes 3 model of calculators: A, B and C at factory I and factory II. The company has orders for at least 6400 calculators of model A, 4000 calculator of model B and 4800 calculator of model C. At factory I, 50 calculators of model A, 50 of model B and 30 of model C are made every day; at factory II, 40 calculators of model A, 20 of model B and 40 of model C are made everyday. It costs Rs 12000 and Rs 15000 each day to operate factory I and II, respectively. Find the number of days each factory should operate to minimise the operating costs and still meet the demand.",
+      "options": [],
+      "answer": "Factory I: $80$ days, Factory II: $60$ days (Minimum cost $= \\text{Rs } 18,60,000$)",
+      "answerText": "Factory I: $80$ days, Factory II: $60$ days",
+      "solution": "**Answer:** Factory I: $80$ days, Factory II: $60$ days\n\nLet Factory I operate for $x$ days and Factory II for $y$ days. Minimise $Z = 12000x + 15000y$ subject to:\n$5x + 4y \\ge 640$, $5x + 2y \\ge 400$, $3x + 4y \\ge 480$, $x, y \\ge 0$.\n\nCorner points of the unbounded feasible region: $(0, 200)$, $(32, 120)$, $(80, 60)$, and $(160, 0)$.\n\n| Corner Point | $Z = 12000x + 15000y$ |\n|---|---|\n| $(0, 200)$ | $30,00,000$ |\n| $(32, 120)$ | $21,84,000$ |\n| $(80, 60)$ | $18,60,000$ (Minimum) |\n| $(160, 0)$ | $19,20,000$ |\n\nSince $12000x + 15000y < 1860000$ shares no point with the feasible region, Factory I should run $80$ days and Factory II $60$ days."
+    },
+    {
+      "id": "ex-12-25",
+      "num": "12.25",
+      "tag": "Long Answer",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "Maximise and Minimise Z = 3x – 4y subject to x – 2y ≤ 0 – 3x + y ≤ 4 x–y ≤ 6 x, y ≥ 0",
+      "options": [],
+      "answer": "Maximum $= 12$ at $(12, 6)$; Minimum does not exist",
+      "answerText": "Maximum: $12$, Minimum does not exist",
+      "solution": "**Answer:** Maximum $= 12$ at $(12, 6)$; Minimum does not exist\n\nThe constraints $x - 2y \\le 0$, $-3x + y \\le 4$, $x - y \\le 6$, $x, y \\ge 0$ define an unbounded feasible region with corner points $(0, 0)$, $(0, 4)$, and $(12, 6)$ (wait: $(12, 6)$ satisfies $12 - 12 = 0$, $-36 + 6 = -30 \\le 4$, $12 - 6 = 6$).\n\nValues of $Z = 3x - 4y$: $Z(0, 0) = 0$, $Z(0, 4) = -16$, $Z(12, 6) = 12$.\n- Open half-plane $3x - 4y > 12$ has no point in common with the feasible region, so Maximum $Z = 12$ at $(12, 6)$.\n- Open half-plane $3x - 4y < -16$ overlaps the unbounded region (e.g., $(4, 10)$ is feasible and gives $Z = -28$), so no minimum exists.",
+      "solutionFigure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCw3OC4yIDQ2LjAsMTQ4LjkgNDYuMCwxOTYuMCAyMzYuNCwxMjUuMyAyMzYuNCw2Ni40IiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMTYiIHN0cm9rZT0ibm9uZSIvPjxwb2x5bGluZSBwb2ludHM9IjQ2LjAsNzguMiA0Ni4wLDE0OC45IDQ2LjAsMTk2LjAgMjM2LjQsMTI1LjMgMjM2LjQsNjYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIyNiIgeTE9IjE5NiIgeDI9IjI5NiIgeTI9IjE5NiIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjQ2IiB5MT0iMjEyIiB4Mj0iNDYiIHkyPSIyNCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzAwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSI0MiIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIzNiIgeT0iMjA5IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSIxNDguOSIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNDIuMCIgeT0iMTQxLjkiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+KDAsNCk8L3RleHQ+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjE5Ni4wIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSI0MC4wIiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0iZW5kIj4oMCwwKTwvdGV4dD48Y2lyY2xlIGN4PSIyMzYuNCIgY3k9IjEyNS4zIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIyNDIuNCIgeT0iMTE4LjMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4oMTIsNik8L3RleHQ+PHRleHQgeD0iMTYwLjAiIHk9IjE3IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpZy4gMTIuMTM6IFVuYm91bmRlZCBGZWFzaWJsZSBSZWdpb248L3RleHQ+PC9zdmc+",
+      "solutionFigureCaption": "Unbounded feasible region for Q25"
+    },
+    {
+      "id": "ex-12-26",
+      "num": "12.26",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The corner points of the feasible region determined by the system of linear constraints are (0, 0), (0, 40), (20, 40), (60, 20), (60, 0). The objective function is Z = 4x + 3y. Compare the quantity in Column A and Column B Column A Column B Maximum of Z 325",
+      "options": [
+        {
+          "key": "a",
+          "text": "The quantity in column A is greater"
+        },
+        {
+          "key": "b",
+          "text": "The quantity in column B is greater"
+        },
+        {
+          "key": "c",
+          "text": "The two quantities are equal"
+        },
+        {
+          "key": "d",
+          "text": "The relationship can not be determined on the basis of the information supplied"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) The quantity in column B is greater",
+      "solution": "**Answer:** (B) The quantity in column B is greater\n\nEvaluating $Z = 4x + 3y$ at the corner points: $Z(0,0)=0$, $Z(0,40)=120$, $Z(20,40)=200$, $Z(60,20)=300$, $Z(60,0)=240$.\nMaximum of $Z$ is $300 < 325$, so Column B is greater."
+    },
+    {
+      "id": "ex-12-27",
+      "num": "12.27",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The feasible solution for a LPP is shown in Fig. 12.12. Let Z = 3x – 4y be the objective function. Minimum of Z occurs at",
+      "options": [
+        {
+          "key": "a",
+          "text": "(0, 0)"
+        },
+        {
+          "key": "b",
+          "text": "(0, 8)"
+        },
+        {
+          "key": "c",
+          "text": "(5, 0)"
+        },
+        {
+          "key": "d",
+          "text": "(4, 10)"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $(0, 8)$",
+      "solution": "**Answer:** (B) $(0, 8)$\n\nEvaluating $Z = 3x - 4y$ at the corner points of Fig. 12.12: $Z(0,0) = 0$, $Z(5,0) = 15$, $Z(6,5) = -2$, $Z(6,8) = -14$, $Z(4,10) = -28$, $Z(0,8) = -32$. Minimum occurs at $(0, 8)$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCwxOTYuMCAyMDQuNywxOTYuMCAyMzYuNCwxMzEuMiAyMzYuNCw5Mi4zIDE3Mi45LDY2LjQgNDYuMCw5Mi4zIiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjYiIHkxPSIxOTYiIHgyPSIyOTYiIHkyPSIxOTYiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxsaW5lIHgxPSI0NiIgeTE9IjIxMiIgeDI9IjQ2IiB5Mj0iMjQiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjMwMCIgeT0iMjAwIiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjIwOSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48Y2lyY2xlIGN4PSI0Ni4wIiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjQwLjAiIHk9IjIxMC4wIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJlbmQiPigwLDApPC90ZXh0PjxjaXJjbGUgY3g9IjIwNC43IiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjIxMC43IiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPig1LDApPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi40IiBjeT0iMTMxLjIiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjI0Mi40IiB5PSIxMjQuMiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPig2LDUpPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi40IiBjeT0iOTIuMyIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMjQyLjQiIHk9Ijg1LjMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4oNiw4KTwvdGV4dD48Y2lyY2xlIGN4PSIxNzIuOSIgY3k9IjY2LjQiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjE3OC45IiB5PSI1OS40IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJzdGFydCI+KDQsMTApPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSI5Mi4zIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSI0Mi4wIiB5PSI4NS4zIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJlbmQiPigwLDgpPC90ZXh0Pjx0ZXh0IHg9IjE2MC4wIiB5PSIxNyIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GaWcuIDEyLjEyOiBGZWFzaWJsZSBSZWdpb248L3RleHQ+PC9zdmc+",
+      "figureCaption": "Fig. 12.12"
+    },
+    {
+      "id": "ex-12-28",
+      "num": "12.28",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Refer to Exercise 27. Maximum of Z occurs at",
+      "options": [
+        {
+          "key": "a",
+          "text": "(5, 0)"
+        },
+        {
+          "key": "b",
+          "text": "(6, 5)"
+        },
+        {
+          "key": "c",
+          "text": "(6, 8)"
+        },
+        {
+          "key": "d",
+          "text": "(4, 10)"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $(5, 0)$",
+      "solution": "**Answer:** (A) $(5, 0)$\n\nFrom the corner-point values of $Z = 3x - 4y$ in Fig. 12.12, the maximum value is $15$, occurring at $(5, 0)$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCwxOTYuMCAyMDQuNywxOTYuMCAyMzYuNCwxMzEuMiAyMzYuNCw5Mi4zIDE3Mi45LDY2LjQgNDYuMCw5Mi4zIiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjYiIHkxPSIxOTYiIHgyPSIyOTYiIHkyPSIxOTYiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxsaW5lIHgxPSI0NiIgeTE9IjIxMiIgeDI9IjQ2IiB5Mj0iMjQiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjMwMCIgeT0iMjAwIiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjIwOSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48Y2lyY2xlIGN4PSI0Ni4wIiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjQwLjAiIHk9IjIxMC4wIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJlbmQiPigwLDApPC90ZXh0PjxjaXJjbGUgY3g9IjIwNC43IiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjIxMC43IiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPig1LDApPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi40IiBjeT0iMTMxLjIiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjI0Mi40IiB5PSIxMjQuMiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPig2LDUpPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi40IiBjeT0iOTIuMyIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMjQyLjQiIHk9Ijg1LjMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4oNiw4KTwvdGV4dD48Y2lyY2xlIGN4PSIxNzIuOSIgY3k9IjY2LjQiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjE3OC45IiB5PSI1OS40IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJzdGFydCI+KDQsMTApPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSI5Mi4zIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSI0Mi4wIiB5PSI4NS4zIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJlbmQiPigwLDgpPC90ZXh0Pjx0ZXh0IHg9IjE2MC4wIiB5PSIxNyIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GaWcuIDEyLjEyOiBGZWFzaWJsZSBSZWdpb248L3RleHQ+PC9zdmc+",
+      "figureCaption": "Fig. 12.12"
+    },
+    {
+      "id": "ex-12-29",
+      "num": "12.29",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Refer to Exercise 27. (Maximum value of Z + Minimum value of Z) is equal to",
+      "options": [
+        {
+          "key": "a",
+          "text": "13"
+        },
+        {
+          "key": "b",
+          "text": "1"
+        },
+        {
+          "key": "c",
+          "text": "– 13"
+        },
+        {
+          "key": "d",
+          "text": "– 17"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) $-17$",
+      "solution": "**Answer:** (D) $-17$\n\nMaximum of $Z = 15$ at $(5, 0)$ and Minimum of $Z = -32$ at $(0, 8)$. Their sum is $15 + (-32) = -17$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCwxOTYuMCAyMDQuNywxOTYuMCAyMzYuNCwxMzEuMiAyMzYuNCw5Mi4zIDE3Mi45LDY2LjQgNDYuMCw5Mi4zIiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMjIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48bGluZSB4MT0iMjYiIHkxPSIxOTYiIHgyPSIyOTYiIHkyPSIxOTYiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxsaW5lIHgxPSI0NiIgeTE9IjIxMiIgeDI9IjQ2IiB5Mj0iMjQiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjMwMCIgeT0iMjAwIiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPng8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjE4IiBmb250LXNpemU9IjEyIiBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnk8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjIwOSIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+TzwvdGV4dD48Y2lyY2xlIGN4PSI0Ni4wIiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjQwLjAiIHk9IjIxMC4wIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJlbmQiPigwLDApPC90ZXh0PjxjaXJjbGUgY3g9IjIwNC43IiBjeT0iMTk2LjAiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjIxMC43IiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPig1LDApPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi40IiBjeT0iMTMxLjIiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjI0Mi40IiB5PSIxMjQuMiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPig2LDUpPC90ZXh0PjxjaXJjbGUgY3g9IjIzNi40IiBjeT0iOTIuMyIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iMjQyLjQiIHk9Ijg1LjMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4oNiw4KTwvdGV4dD48Y2lyY2xlIGN4PSIxNzIuOSIgY3k9IjY2LjQiIHI9IjMuNiIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjE3OC45IiB5PSI1OS40IiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJzdGFydCI+KDQsMTApPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSI5Mi4zIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSI0Mi4wIiB5PSI4NS4zIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJlbmQiPigwLDgpPC90ZXh0Pjx0ZXh0IHg9IjE2MC4wIiB5PSIxNyIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GaWcuIDEyLjEyOiBGZWFzaWJsZSBSZWdpb248L3RleHQ+PC9zdmc+",
+      "figureCaption": "Fig. 12.12"
+    },
+    {
+      "id": "ex-12-30",
+      "num": "12.30",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "The feasible region for an LPP is shown in the Fig. 12.13. Let F = 3x – 4y be the objective function. Maximum value of F is.",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "8"
+        },
+        {
+          "key": "c",
+          "text": "12"
+        },
+        {
+          "key": "d",
+          "text": "– 18"
+        }
+      ],
+      "answer": "c",
+      "answerText": "(C) $12$",
+      "solution": "**Answer:** (C) $12$\n\nAt corner points $(0, 0)$, $(0, 4)$, and $(12, 6)$ of Fig. 12.13, $F = 3x - 4y$ gives $0$, $-16$, and $12$. The open half-plane $3x - 4y > 12$ does not intersect the feasible region, so Maximum $F = 12$.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCw3OC4yIDQ2LjAsMTQ4LjkgNDYuMCwxOTYuMCAyMzYuNCwxMjUuMyAyMzYuNCw2Ni40IiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMTYiIHN0cm9rZT0ibm9uZSIvPjxwb2x5bGluZSBwb2ludHM9IjQ2LjAsNzguMiA0Ni4wLDE0OC45IDQ2LjAsMTk2LjAgMjM2LjQsMTI1LjMgMjM2LjQsNjYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIyNiIgeTE9IjE5NiIgeDI9IjI5NiIgeTI9IjE5NiIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjQ2IiB5MT0iMjEyIiB4Mj0iNDYiIHkyPSIyNCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzAwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSI0MiIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIzNiIgeT0iMjA5IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSIxNDguOSIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNDIuMCIgeT0iMTQxLjkiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+KDAsNCk8L3RleHQ+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjE5Ni4wIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSI0MC4wIiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0iZW5kIj4oMCwwKTwvdGV4dD48Y2lyY2xlIGN4PSIyMzYuNCIgY3k9IjEyNS4zIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIyNDIuNCIgeT0iMTE4LjMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4oMTIsNik8L3RleHQ+PHRleHQgeD0iMTYwLjAiIHk9IjE3IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpZy4gMTIuMTM6IFVuYm91bmRlZCBGZWFzaWJsZSBSZWdpb248L3RleHQ+PC9zdmc+",
+      "figureCaption": "Fig. 12.13"
+    },
+    {
+      "id": "ex-12-31",
+      "num": "12.31",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Refer to Exercise 30. Minimum value of F is",
+      "options": [
+        {
+          "key": "a",
+          "text": "0"
+        },
+        {
+          "key": "b",
+          "text": "– 16"
+        },
+        {
+          "key": "c",
+          "text": "12"
+        },
+        {
+          "key": "d",
+          "text": "does not exist"
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) does not exist",
+      "solution": "**Answer:** (D) does not exist\n\nBecause the feasible region in Fig. 12.13 is unbounded upward, $3x - 4y < -16$ shares infinitely many points with it, so $F$ has no minimum value.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjMwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIzMCIgc3R5bGU9ImZvbnQtZmFtaWx5OnN5c3RlbS11aSwtYXBwbGUtc3lzdGVtLFNlZ29lIFVJLFJvYm90byxzYW5zLXNlcmlmO2JhY2tncm91bmQ6I2ZmZmZmZiI+PGRlZnM+CiAgPG1hcmtlciBpZD0iYXJyIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjNDc1NTY5Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyVGVhbCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTTAsMSBMOSw1IEwwLDkgeiIgZmlsbD0iIzBkOTQ4OCIvPjwvbWFya2VyPgogIDxtYXJrZXIgaWQ9ImFyckJsdWUiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiMwMjg0YzciLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJSb3NlIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNMCwxIEw5LDUgTDAsOSB6IiBmaWxsPSIjZTExZDQ4Ii8+PC9tYXJrZXI+CiAgPG1hcmtlciBpZD0iYXJyQW1iZXIiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiNkOTc3MDYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhcnJWaW9sZXQiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvLXN0YXJ0LXJldmVyc2UiPjxwYXRoIGQ9Ik0wLDEgTDksNSBMMCw5IHoiIGZpbGw9IiM3YzNhZWQiLz48L21hcmtlcj4KPC9kZWZzPjxwb2x5Z29uIHBvaW50cz0iNDYuMCw3OC4yIDQ2LjAsMTQ4LjkgNDYuMCwxOTYuMCAyMzYuNCwxMjUuMyAyMzYuNCw2Ni40IiBmaWxsPSIjMGQ5NDg4IiBmaWxsLW9wYWNpdHk9IjAuMTYiIHN0cm9rZT0ibm9uZSIvPjxwb2x5bGluZSBwb2ludHM9IjQ2LjAsNzguMiA0Ni4wLDE0OC45IDQ2LjAsMTk2LjAgMjM2LjQsMTI1LjMgMjM2LjQsNjYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQ5NDg4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxsaW5lIHgxPSIyNiIgeTE9IjE5NiIgeDI9IjI5NiIgeTI9IjE5NiIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PGxpbmUgeDE9IjQ2IiB5MT0iMjEyIiB4Mj0iNDYiIHkyPSIyNCIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEuNSIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzAwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+eDwvdGV4dD48dGV4dCB4PSI0MiIgeT0iMTgiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+eTwvdGV4dD48dGV4dCB4PSIzNiIgeT0iMjA5IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5PPC90ZXh0PjxjaXJjbGUgY3g9IjQ2LjAiIGN5PSIxNDguOSIgcj0iMy42IiBmaWxsPSIjZTExZDQ4Ii8+PHRleHQgeD0iNDIuMCIgeT0iMTQxLjkiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9ImVuZCI+KDAsNCk8L3RleHQ+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjE5Ni4wIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSI0MC4wIiB5PSIyMTAuMCIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMGYxNzJhIiB0ZXh0LWFuY2hvcj0iZW5kIj4oMCwwKTwvdGV4dD48Y2lyY2xlIGN4PSIyMzYuNCIgY3k9IjEyNS4zIiByPSIzLjYiIGZpbGw9IiNlMTFkNDgiLz48dGV4dCB4PSIyNDIuNCIgeT0iMTE4LjMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzBmMTcyYSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4oMTIsNik8L3RleHQ+PHRleHQgeD0iMTYwLjAiIHk9IjE3IiBmb250LXNpemU9IjExLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwZjE3MmEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpZy4gMTIuMTM6IFVuYm91bmRlZCBGZWFzaWJsZSBSZWdpb248L3RleHQ+PC9zdmc+",
+      "figureCaption": "Fig. 12.13"
+    },
+    {
+      "id": "ex-12-32",
+      "num": "12.32",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Corner points of the feasible region for an LPP are (0, 2), (3, 0), (6, 0), (6, 8) and (0, 5). Let F = 4x + 6y be the objective function. The Minimum value of F occurs at",
+      "options": [
+        {
+          "key": "a",
+          "text": "(0, 2) only"
+        },
+        {
+          "key": "b",
+          "text": "(3, 0) only"
+        },
+        {
+          "key": "c",
+          "text": "the mid point of the line sgment joining the points (0, 2) and (3, 0) only"
+        },
+        {
+          "key": "d",
+          "text": "any point on the line segment joining the points (0, 2) and (3, 0)."
+        }
+      ],
+      "answer": "d",
+      "answerText": "(D) any point on the line segment joining $(0, 2)$ and $(3, 0)$",
+      "solution": "**Answer:** (D) any point on the line segment joining $(0, 2)$ and $(3, 0)$\n\nEvaluating $F = 4x + 6y$ at the corner points gives $F(0,2) = 12$, $F(3,0) = 12$, $F(6,0) = 24$, $F(6,8) = 72$, $F(0,5) = 30$. Since the minimum value $12$ occurs at two adjacent corner points $(0, 2)$ and $(3, 0)$, it occurs at every point on the line segment joining them."
+    },
+    {
+      "id": "ex-12-33",
+      "num": "12.33",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Refer to Exercise 32, Maximum of F – Minimum of F =",
+      "options": [
+        {
+          "key": "a",
+          "text": "60"
+        },
+        {
+          "key": "b",
+          "text": "48"
+        },
+        {
+          "key": "c",
+          "text": "42"
+        },
+        {
+          "key": "d",
+          "text": "18"
+        }
+      ],
+      "answer": "a",
+      "answerText": "(A) $60$",
+      "solution": "**Answer:** (A) $60$\n\nFrom Q32, Maximum of $F = 72$ at $(6, 8)$ and Minimum of $F = 12$. Hence $\\text{Max} - \\text{Min} = 72 - 12 = 60$."
+    },
+    {
+      "id": "ex-12-34",
+      "num": "12.34",
+      "tag": "MCQ",
+      "type": "single",
+      "difficulty": "Easy",
+      "question": "Corner points of the feasible region determined by the system of linear constraints are $(0, 3)$, $(1, 1)$ and $(3, 0)$. Let $Z = px + qy$, where $p, q > 0$. Condition on $p$ and $q$ so that the minimum of $Z$ occurs at $(3, 0)$ and $(1, 1)$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "$p = 2q$"
+        },
+        {
+          "key": "b",
+          "text": "$p = \\dfrac{q}{2}$"
+        },
+        {
+          "key": "c",
+          "text": "$p = 3q$"
+        },
+        {
+          "key": "d",
+          "text": "$p = q$"
+        }
+      ],
+      "answer": "b",
+      "answerText": "(B) $p = \\dfrac{q}{2}$",
+      "solution": "**Answer:** (B) $p = \\dfrac{q}{2}$\n\nSince $Z$ attains the same minimum at $(3, 0)$ and $(1, 1)$, we have $Z(3, 0) = Z(1, 1) \\Rightarrow 3p = p + q \\Rightarrow 2p = q \\Rightarrow p = \\dfrac{q}{2}$."
+    },
+    {
+      "id": "ex-12-35",
+      "num": "12.35",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In a LPP, the linear inequalities or restrictions on the variables are called _________.",
+      "options": [],
+      "answer": "Linear constraints",
+      "answerText": "Linear constraints",
+      "solution": "**Answer:** Linear constraints\n\nIn a linear programming problem, the linear inequalities or restrictions imposed on the decision variables are called linear constraints."
+    },
+    {
+      "id": "ex-12-36",
+      "num": "12.36",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In a LPP, the objective function is always _________",
+      "options": [],
+      "answer": "Linear",
+      "answerText": "Linear",
+      "solution": "**Answer:** Linear\n\nBy definition, the objective function $Z = ax + by$ in a linear programming problem is always a linear function of the decision variables."
+    },
+    {
+      "id": "ex-12-37",
+      "num": "12.37",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the feasible region for a LPP is _________, then the optimal value of the objective function Z = ax + by may or may not exist.",
+      "options": [],
+      "answer": "Unbounded",
+      "answerText": "Unbounded",
+      "solution": "**Answer:** Unbounded\n\nFor a bounded feasible region, both maximum and minimum always exist; if the feasible region is unbounded, an optimal value may or may not exist."
+    },
+    {
+      "id": "ex-12-38",
+      "num": "12.38",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In a LPP if the objective function Z = ax + by has the same maximum value on two corner points of the feasible region, then every point on the line segment joining these two points give the same _________ value.",
+      "options": [],
+      "answer": "Maximum",
+      "answerText": "Maximum",
+      "solution": "**Answer:** Maximum\n\nBy the Fundamental Theorem of Linear Programming, if $Z = ax + by$ attains the same maximum value at two corner points, every point on the line segment joining them yields the same maximum value."
+    },
+    {
+      "id": "ex-12-39",
+      "num": "12.39",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A feasible region of a system of linear inequalities is said to be _________ if it can be enclosed within a circle.",
+      "options": [],
+      "answer": "Bounded",
+      "answerText": "Bounded",
+      "solution": "**Answer:** Bounded\n\nA feasible region is called bounded if it can be enclosed within a circle of finite radius."
+    },
+    {
+      "id": "ex-12-40",
+      "num": "12.40",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "A corner point of a feasible region is a point in the region which is the _________ of two boundary lines.",
+      "options": [],
+      "answer": "Intersection",
+      "answerText": "Intersection",
+      "solution": "**Answer:** Intersection\n\nA corner point (vertex) of a feasible region is a point in the region that is the intersection of two boundary lines."
+    },
+    {
+      "id": "ex-12-41",
+      "num": "12.41",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The feasible region for an LPP is always a _________ polygon.",
+      "options": [],
+      "answer": "Convex",
+      "answerText": "Convex",
+      "solution": "**Answer:** Convex\n\nEvery feasible region of a linear programming problem is an intersection of half-planes, hence always a convex polygon (or convex polygonal region)."
+    },
+    {
+      "id": "ex-12-42",
+      "num": "12.42",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "If the feasible region for a LPP is unbounded, maximum or minimum of the objective function Z = ax + by may or may not exist.",
+      "options": [],
+      "answer": "True",
+      "answerText": "True",
+      "solution": "**Answer:** True\n\nWhen a feasible region is unbounded, an objective function $Z = ax + by$ may attain a finite optimum or grow without bound (no optimum)."
+    },
+    {
+      "id": "ex-12-43",
+      "num": "12.43",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "Maximum value of the objective function Z = ax + by in a LPP always occurs at only one corner point of the feasible region.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\nIf the maximum value occurs at two adjacent corner points, it occurs at infinitely many points along the entire line segment joining them."
+    },
+    {
+      "id": "ex-12-44",
+      "num": "12.44",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In a LPP, the minimum value of the objective function Z = ax + by is always 0 if origin is one of the corner point of the feasible region.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\nIf $a$ or $b$ is negative (e.g., $Z = -3x + 4y$ at $(4, 0)$ gives $-12 < 0$), the minimum value can be negative even when $(0, 0)$ is a corner point."
+    },
+    {
+      "id": "ex-12-45",
+      "num": "12.45",
+      "tag": "True/False",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "In a LPP, the maximum value of the objective function Z = ax + by is always finite.",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Answer:** False\n\nIf the feasible region is unbounded (e.g., $x, y \\ge 0$ with $Z = x + y$), the objective function can grow arbitrarily large and has no finite maximum."
+    }
+  ]
+}
