@@ -3,7 +3,7 @@
   "chapterId": "ch10-straight-lines",
   "chapterTitle": "Straight Lines",
   "section": "exemplar",
-  "count": 58,
+  "count": 59,
   "questions": [
     {
       "id": "ex-10-1",
@@ -1019,6 +1019,18 @@
       "answer": "False",
       "answerText": "False",
       "solution": "False. Slopes are $m_1 = \\dfrac{6 - (-4)}{-2 - 3} = -2$ and $m_2 = \\dfrac{-18 - 6}{9 - (-3)} = -2$. Since $m_1 = m_2$, the lines are parallel, not perpendicular."
+    },
+    {
+      "id": "ex-10-57",
+      "num": "10.57",
+      "tag": "Matching",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Match Column C1 with Column C2. (a) Points P and Q on $x+5y=13$ at a distance of 2 units from $12x-5y+26=0$. (b) Point on $x+y=4$ at a unit distance from $4x+3y-10=0$. (c) Point on the line joining $A(-2,5)$ and $B(3,1)$ such that $AP=PQ=QB$. Column C2: (i) $(3,1),(-7,11)$; (ii) $\\left(-\\dfrac{1}{3},\\dfrac{11}{3}\\right),\\left(\\dfrac{4}{3},\\dfrac{7}{3}\\right)$; (iii) $\\left(1,\\dfrac{12}{5}\\right),\\left(-3,\\dfrac{16}{5}\\right)$.",
+      "answer": "(a) ↔ (iii); (b) ↔ (i); (c) ↔ (ii)",
+      "answerText": "(a) ↔ (iii); (b) ↔ (i); (c) ↔ (ii)",
+      "solution": "**Concept:** Use the point-to-line distance formula, and the section formula for a point dividing a join.\n\n**(a)** The points on $x+5y=13$ at distance 2 from $12x-5y+26=0$ are $\\left(1,\\dfrac{12}{5}\\right)$ and $\\left(-3,\\dfrac{16}{5}\\right)$. So (a) matches (iii).\n\n**(b)** The points on $x+y=4$ at unit distance from $4x+3y-10=0$ are $(3,1)$ and $(-7,11)$. So (b) matches (i).\n\n**(c)** $AP=PQ=QB$ means the required points divide $AB$ in the ratios $1:2$ and $2:1$. Those points are $\\left(-\\dfrac{1}{3},\\dfrac{11}{3}\\right)$ and $\\left(\\dfrac{4}{3},\\dfrac{7}{3}\\right)$. So (c) matches (ii).\n\n**Final Answer:** (a) ↔ (iii); (b) ↔ (i); (c) ↔ (ii)",
+      "options": []
     },
     {
       "id": "ex-10-58",

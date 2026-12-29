@@ -3,7 +3,7 @@
   "chapterId": "ch1-relations-and-functions",
   "chapterTitle": "Relations and Functions",
   "section": "exemplar",
-  "count": 61,
+  "count": 62,
   "questions": [
     {
       "id": "ex-1-1",
@@ -1031,11 +1031,27 @@
       "tag": "Fill in Blanks",
       "type": "subjective",
       "difficulty": "Easy",
-      "question": "State True or False: (57) Let $A = \\{0, 1\\}$ and $\\mathbb{N}$ be the set of natural numbers. Then the mapping $f : \\mathbb{N} \\to A$ defined by $f(2n - 1) = 0$, $f(2n) = 1$, $\\forall\\, n \\in \\mathbb{N}$, is onto. (58) The relation $R$ on the set $A = \\{1, 2, 3\\}$ defined as $R = \\{(1, 1), (1, 2), (2, 1), (3, 3)\\}$ is reflexive, symmetric and transitive.",
+      "question": "Let $A = \\{0, 1\\}$ and $\\mathbb{N}$ be the set of natural numbers. Then the mapping $f : \\mathbb{N} \\to A$ defined by $f(2n - 1) = 0$, $f(2n) = 1$, $\\forall\\, n \\in \\mathbb{N}$, is onto",
       "options": [],
       "answer": "True",
       "answerText": "True",
-      "solution": "**(57)** **True.** Every element of $A = \\{0, 1\\}$ has a pre-image in $\\mathbb{N}$: every odd natural number maps to $0$ and every even natural number maps to $1$. Hence $f$ is onto.\n\n**(58)** **False.** $R = \\{(1, 1), (1, 2), (2, 1), (3, 3)\\}$ does not contain $(2, 2)$, so $R$ is not reflexive."
+      "solution": "**Concept:** Use the definition or identity that matches this question.\n\n**True.** Every element of $A = \\{0, 1\\}$ has a pre-image in $\\mathbb{N}$: every odd natural number maps to $0$ and every even natural number maps to $1$. Hence $f$ is onto\n\n**Final Answer:** True",
+      "aliases": [
+        "ex-1-57"
+      ]
+    },
+    {
+      "id": "ex-1-58",
+      "num": "1.58",
+      "tag": "Fill in Blanks",
+      "type": "subjective",
+      "difficulty": "Easy",
+      "question": "The relation $R$ on the set $A = \\{1, 2, 3\\}$ defined as $R = \\{(1, 1), (1, 2), (2, 1), (3, 3)\\}$ is reflexive, symmetric and transitive",
+      "options": [],
+      "answer": "False",
+      "answerText": "False",
+      "solution": "**Concept:** A reflexive relation on $A$ must contain $(a,a)$ for every $a\\in A$.\n\n$R=\\{(1,1),(1,2),(2,1),(3,3)\\}$ does not contain $(2,2)$, so $R$ is not reflexive. Hence the statement is false.\n\n**Final Answer:** False",
+      "aliasOf": "ex-1-57"
     },
     {
       "id": "ex-1-59",
