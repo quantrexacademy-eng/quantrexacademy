@@ -3,7 +3,7 @@
   "chapterId": "ch8-electromagnetic-waves",
   "chapterTitle": "Electromagnetic Waves",
   "section": "exemplar",
-  "count": 30,
+  "count": 32,
   "questions": [
     {
       "id": "ex-8-1",
@@ -587,6 +587,20 @@
       "solution": "In a plane EM wave, $\\vec{E}$ is purely **transverse** and oscillates sinusoidally, so the time-average of the electric force $q\\vec{E}$ over a full cycle is **zero**—it cannot push charges forward along the wave direction. However, $\\vec{E}$ accelerates charges transversely with velocity $\\vec{v}$ in phase with $\\vec{E}$, doing work ($q\\vec{E}\\cdot\\vec{v} > 0$) and transferring energy.\n\nSimultaneously, the wave's magnetic field $\\vec{B}$ acts on this induced transverse velocity via $q(\\vec{v} \\times \\vec{B})$, which points **along the direction of wave propagation** and has a non-zero cycle average—giving rise to **radiation pressure**."
     },
     {
+      "id": "ex-8-28",
+      "num": "8.28",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "An infinitely long thin wire carrying a uniform linear static charge density $\\lambda$ is placed along the $z$-axis (Fig. 8.1). The wire is set into motion along its length with a uniform velocity $\\mathbf{v} = v\\hat{k}$. Calculate the Poynting vector $\\mathbf{S} = \\dfrac{1}{\\mu_0}(\\mathbf{E}\\times\\mathbf{B})$.",
+      "answer": "$\\mathbf{S} = \\dfrac{\\lambda^2 v}{4\\pi^2\\varepsilon_0 s^2}\\hat{k}$",
+      "answerText": "$\\mathbf{S} = \\dfrac{\\lambda^2 v}{4\\pi^2 \\varepsilon_0 s^2}\\,\\hat{k}$ for $\\lambda > 0$ and $v > 0$",
+      "solution": "**Concept:** A moving charged wire is a current $I = \\lambda v$. The static charge gives a radial electric field, and the current gives an azimuthal magnetic field.\n\nAt distance $s$ from the axis,\n$$E = \\dfrac{\\lambda}{2\\pi\\varepsilon_0 s}, \\qquad B = \\dfrac{\\mu_0 \\lambda v}{2\\pi s}.$$\nFor $\\lambda > 0$ and motion along $+z$, $\\mathbf{E}\\times\\mathbf{B}$ points along $+z$. Therefore\n$$S = \\dfrac{EB}{\\mu_0} = \\dfrac{\\lambda^2 v}{4\\pi^2\\varepsilon_0 s^2}.$$\n\n**Final Answer:** $\\mathbf{S} = \\dfrac{\\lambda^2 v}{4\\pi^2\\varepsilon_0 s^2}\\hat{k}$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMjAwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDaGFyZ2VkIHdpcmUgYWxvbmcgeiBtb3Zpbmcgd2l0aCB2ZWxvY2l0eSB2Ij4KPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjI1OCIgaGVpZ2h0PSIxOTgiIHJ4PSI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNjYmQ1ZTEiLz4KPGxpbmUgeDE9IjQwIiB5MT0iMTYwIiB4Mj0iMTUwIiB5Mj0iMTYwIiBzdHJva2U9IiM2NDc0OGIiLz48dGV4dCB4PSIxNTQiIHk9IjE2NCIgZm9udC1zaXplPSIxMiI+eTwvdGV4dD4KPGxpbmUgeDE9IjcwIiB5MT0iMTgwIiB4Mj0iNzAiIHkyPSI3MCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PHRleHQgeD0iNTYiIHk9IjE4NiIgZm9udC1zaXplPSIxMiI+eDwvdGV4dD4KPGxpbmUgeDE9IjcwIiB5MT0iMTYwIiB4Mj0iNzAiIHkyPSIyOCIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjIuMiIvPjx0ZXh0IHg9Ijc2IiB5PSIyNiIgZm9udC1zaXplPSIxMiI+ejwvdGV4dD4KPGxpbmUgeDE9IjcwIiB5MT0iMTIwIiB4Mj0iNzAiIHkyPSI3OCIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjEuNiIgbWFya2VyLWVuZD0idXJsKCN2KSIvPgo8dGV4dCB4PSI3NiIgeT0iOTYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNkYzI2MjYiPnY8L3RleHQ+CjxjaXJjbGUgY3g9IjEzMCIgY3k9IjEyMCIgcj0iMyIgZmlsbD0iIzBmNzY2ZSIvPgo8dGV4dCB4PSIxMzYiIHk9IjExNiIgZm9udC1zaXplPSIxMSI+czwvdGV4dD4KPHRleHQgeD0iODYiIHk9IjQ4IiBmb250LXNpemU9IjExIj7OuywgbW92aW5nIHdpcmU8L3RleHQ+Cjx0ZXh0IHg9Ijc4IiB5PSIxOTQiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPkZpZy4gOC4xPC90ZXh0Pgo8ZGVmcz48bWFya2VyIGlkPSJ2IiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMSBMMTAgNSBMMCA5IHoiIGZpbGw9IiNkYzI2MjYiLz48L21hcmtlcj48L2RlZnM+Cjwvc3ZnPg==",
+      "figureCaption": "Fig. 8.1",
+      "options": []
+    },
+    {
       "id": "ex-8-29",
       "num": "8.29",
       "tag": "LA",
@@ -597,6 +611,18 @@
       "answer": "$\\dfrac{J_d^0}{J_c^0} = 2\\pi\\nu \\varepsilon \\rho \\approx 0.445$ (about $4/9$ or $44.5\\%$)",
       "answerText": "$0.445$ ($\\approx 44.5\\%$)",
       "solution": "Electric field between the plates is $E(t) = \\dfrac{V_0}{d}\\sin(2\\pi\\nu t)$.\n\n- Conduction current density: $J_c = \\dfrac{E}{\\rho} = \\dfrac{V_0}{\\rho d}\\sin(2\\pi\\nu t) \\implies J_c^0 = \\dfrac{V_0}{\\rho d}$.\n- Displacement current density: $J_d = \\varepsilon\\dfrac{\\partial E}{\\partial t} = \\dfrac{2\\pi\\nu \\varepsilon V_0}{d}\\cos(2\\pi\\nu t) \\implies J_d^0 = \\dfrac{2\\pi\\nu \\varepsilon V_0}{d}$.\n\nRatio of amplitudes:\n$$\\dfrac{J_d^0}{J_c^0} = 2\\pi\\nu \\varepsilon \\rho = 2\\pi(4 \\times 10^8)(80 \\times 8.854 \\times 10^{-12})(0.25) = 0.445 \\approx \\dfrac{4}{9}.$$\n\n**Answer:** $0.445$ (approx. $44.5\\%$)."
+    },
+    {
+      "id": "ex-8-30",
+      "num": "8.30",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A long straight cable of length $l$ is placed symmetrically along the $z$-axis and has radius $a$ ($a \\ll l$). The cable consists of a thin wire and a co-axial conducting tube. An alternating current $I(t) = I_0\\sin(2\\pi\\nu t)$ flows down the central thin wire and returns along the co-axial conducting tube. The induced electric field at a distance $s$ from the wire inside the cable is $\\mathbf{E}(s,t) = \\mu_0 I_0\\nu\\cos(2\\pi\\nu t)\\ln(s/a)\\,\\hat{k}$. (i) Calculate the displacement current density inside the cable. (ii) Integrate the displacement current density across the cross-section of the cable to find the total displacement current $I_d$. (iii) Compare the conduction current $I_0$ with the displacement current $I_d^0$.",
+      "answer": "See solution",
+      "answerText": "$J_d = -\\dfrac{2\\pi I_0\\nu^2}{c^2}\\sin(2\\pi\\nu t)\\ln(s/a)$; $I_d^0 \\ll I_0$ for ordinary cable sizes",
+      "solution": "**Concept:** Displacement current density is $J_d = \\varepsilon_0 \\partial E/\\partial t$.\n\n**(i)** Differentiating the given field,\n$$J_d = -\\varepsilon_0\\mu_0 I_0\\nu\\,(2\\pi\\nu)\\sin(2\\pi\\nu t)\\ln(s/a) = -\\dfrac{2\\pi I_0\\nu^2}{c^2}\\sin(2\\pi\\nu t)\\ln\\!\\left(\\dfrac{s}{a}\\right).$$\n\n**(ii)** Integrate over the annular cross-section, $I_d = \\int_0^a J_d\\, 2\\pi s\\, ds$. The integral of $s\\ln(s/a)$ from $0$ to $a$ is $-a^2/4$, so the amplitude of $I_d$ is of order $I_0 (\\nu a/c)^2$.\n\n**(iii)** For a cable, $a$ is tiny compared with $c/\\nu$, so $I_d^0 \\ll I_0$. The conduction current dominates.\n\n**Final Answer:** $J_d$ as above; total displacement current is much smaller than $I_0$.",
+      "options": []
     },
     {
       "id": "ex-8-31",

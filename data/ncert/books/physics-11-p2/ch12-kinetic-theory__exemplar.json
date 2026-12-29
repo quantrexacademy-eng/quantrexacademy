@@ -3,7 +3,7 @@
   "chapterId": "ch12-kinetic-theory",
   "chapterTitle": "Kinetic Theory",
   "section": "exemplar",
-  "count": 30,
+  "count": 31,
   "questions": [
     {
       "id": "ex-13-1",
@@ -263,6 +263,37 @@
       ],
       "answerText": "(b),(d)",
       "solution": "The standard kinetic theory derivation assumes molecules experience no long-range forces and that their velocity distribution is isotropic. With ionized hydrogen and a positively charged face $ABCD$, the ions experience electrostatic forces **(b)**, and the preferred electric-field direction destroys isotropy **(d)**.\n\nCorrect options: **(b), (d)**."
+    },
+    {
+      "id": "ex-13-10",
+      "num": "13.10",
+      "tag": "MCQ I",
+      "type": "single",
+      "difficulty": "Medium",
+      "question": "Diatomic molecules like hydrogen have energies due to both translational as well as rotational motion. From the equation in kinetic theory $E = \\dfrac{3}{2}pV$, $E$ is",
+      "options": [
+        {
+          "key": "a",
+          "text": "the total energy per unit volume."
+        },
+        {
+          "key": "b",
+          "text": "only the translational part of energy because rotational energy is very small compared to the translational energy."
+        },
+        {
+          "key": "c",
+          "text": "only the translational part of the energy because during collisions with the wall pressure relates to change in linear momentum."
+        },
+        {
+          "key": "d",
+          "text": "the translational part of the energy because rotational energies of molecules can be of either sign and its average over all the molecules is zero."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "answerText": "(c)",
+      "solution": "**Concept:** Pressure comes from the change in linear momentum when molecules hit the wall. Rotation does not contribute to that momentum change.\n\nSo $pV = \\dfrac23 E_{\\text{trans}}$ and $E = \\dfrac32 pV$ is only the translational kinetic energy, even though a diatomic molecule also has rotational energy.\n\n**Final Answer:** (c)"
     },
     {
       "id": "ex-13-11",

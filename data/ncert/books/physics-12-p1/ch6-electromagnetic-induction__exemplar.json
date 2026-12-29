@@ -3,7 +3,7 @@
   "chapterId": "ch6-electromagnetic-induction",
   "chapterTitle": "Electromagnetic Induction",
   "section": "exemplar",
-  "count": 29,
+  "count": 32,
   "questions": [
     {
       "id": "ex-6-1",
@@ -394,6 +394,20 @@
       "solution": "As the bar magnet falls through the metallic pipe, the changing magnetic flux induces **eddy currents** in the walls of the pipe. By Lenz's law, these eddy currents exert an upward retarding magnetic force opposing the magnet's motion, so its downward acceleration is strictly less than $g$ and it takes longer to fall. No eddy currents are induced by the unmagnetised iron bar, which falls freely with acceleration $g$."
     },
     {
+      "id": "ex-6-17",
+      "num": "6.17",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A magnetic field in a certain region is given by $\\mathbf{B} = B_0 \\cos(\\omega t)\\,\\hat{k}$ and a coil of radius $a$ with resistance $R$ is placed in the $x$-$y$ plane with its centre at the origin (Fig. 6.6). Find the magnitude and the direction of the current at $(a, 0, 0)$ at $t = \\pi/(2\\omega)$, $t = \\pi/\\omega$ and $t = 3\\pi/(2\\omega)$.",
+      "answer": "$\\dfrac{B_0\\pi a^2\\omega}{R}$, $0$, $\\dfrac{B_0\\pi a^2\\omega}{R}$ with reversed sense",
+      "answerText": "$I = \\dfrac{B_0 \\pi a^2 \\omega}{R}\\sin(\\omega t)$; magnitudes $\\dfrac{B_0\\pi a^2\\omega}{R}$, $0$, $\\dfrac{B_0\\pi a^2\\omega}{R}$",
+      "solution": "**Concept:** Flux through the coil is $\\Phi = B_0\\pi a^2\\cos(\\omega t)$. Induced emf is $-d\\Phi/dt$.\n\n$$\\varepsilon = B_0\\pi a^2\\omega\\sin(\\omega t), \\qquad I = \\dfrac{B_0\\pi a^2\\omega}{R}\\sin(\\omega t).$$\n\nAt $t = \\pi/(2\\omega)$, $|I| = B_0\\pi a^2\\omega/R$. At $t = \\pi/\\omega$, $I = 0$. At $t = 3\\pi/(2\\omega)$, the magnitude is the same as at the first instant and the current is reversed. The sense follows Lenz's law: the current opposes the change in flux.\n\n**Final Answer:** magnitudes $\\dfrac{B_0\\pi a^2\\omega}{R}$, $0$, $\\dfrac{B_0\\pi a^2\\omega}{R}$, with the third current opposite to the first.",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMjAwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDaXJjdWxhciBjb2lsIGluIHRoZSB4LXkgcGxhbmUiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMjU4IiBoZWlnaHQ9IjE5OCIgcng9IjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2NiZDVlMSIvPgo8bGluZSB4MT0iMzAiIHkxPSIxMTAiIHgyPSIyMzAiIHkyPSIxMTAiIHN0cm9rZT0iIzY0NzQ4YiIgbWFya2VyLWVuZD0idXJsKCN4KSIvPgo8bGluZSB4MT0iMTMwIiB5MT0iMTgwIiB4Mj0iMTMwIiB5Mj0iMjgiIHN0cm9rZT0iIzY0NzQ4YiIgbWFya2VyLWVuZD0idXJsKCN4KSIvPgo8dGV4dCB4PSIyMzQiIHk9IjExNCIgZm9udC1zaXplPSIxMiI+eDwvdGV4dD48dGV4dCB4PSIxMzYiIHk9IjI2IiBmb250LXNpemU9IjEyIj55PC90ZXh0Pgo8Y2lyY2xlIGN4PSIxMzAiIGN5PSIxMTAiIHI9IjUyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMiIvPgo8Y2lyY2xlIGN4PSIxODIiIGN5PSIxMTAiIHI9IjMuNSIgZmlsbD0iI2RjMjYyNiIvPgo8dGV4dCB4PSIxODgiIHk9IjEwNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iI2RjMjYyNiI+KGEsMCwwKTwvdGV4dD4KPHRleHQgeD0iMTA4IiB5PSIxMTQiIGZvbnQtc2l6ZT0iMTEiPk88L3RleHQ+Cjx0ZXh0IHg9IjE1MCIgeT0iNDgiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMwZjc2NmUiPkIgPSBCMCBjb3Moz4l0KSBrPC90ZXh0Pgo8dGV4dCB4PSI5NiIgeT0iMTkyIiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5GaWcuIDYuNjwvdGV4dD4KPGRlZnM+PG1hcmtlciBpZD0ieCIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI4IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDEgTDEwIDUgTDAgOSB6IiBmaWxsPSIjNjQ3NDhiIi8+PC9tYXJrZXI+PC9kZWZzPgo8L3N2Zz4=",
+      "figureCaption": "Fig. 6.6",
+      "options": []
+    },
+    {
       "id": "ex-6-18",
       "num": "6.18",
       "tag": "VSA",
@@ -404,6 +418,20 @@
       "answer": "Yes; since $\\oint \\vec{B}\\cdot d\\vec{S} = 0$ (no magnetic monopoles), the closed surface formed by $S_1$ and $S_2$ has zero net flux, so $\\Phi_{S_1} = \\Phi_{S_2}$.",
       "answerText": "Yes, by Gauss's law for magnetism ($\\oint \\vec{B}\\cdot d\\vec{S} = 0$), $\\Phi_{S_1} = \\Phi_{S_2}$.",
       "solution": "**Yes**, both surfaces yield the exact same magnetic flux.\n\nThe two open surfaces $S_1$ and $S_2$ sharing the boundary $C$ together form a closed surface $S = S_1 \\cup S_2$. Because magnetic field lines are continuous closed loops (no magnetic monopoles), Gauss's law for magnetism gives\n$$\\oint_S \\vec{B}\\cdot d\\vec{S} = \\Phi_{S_1} - \\Phi_{S_2} = 0 \\implies \\Phi_{S_1} = \\Phi_{S_2}$$\n(every field line entering through $S_1$ must exit through $S_2$)."
+    },
+    {
+      "id": "ex-6-19",
+      "num": "6.19",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "Find the current in the wire for the configuration shown in Fig. 6.8. Wire $PQ$ has negligible resistance. $\\mathbf{B}$, the magnetic field, is coming out of the paper. $\\theta$ is a fixed angle made by $PQ$ travelling smoothly over two conducting parallel wires separated by a distance $d$.",
+      "answer": "$I = \\dfrac{B d v}{R}$",
+      "answerText": "$I = \\dfrac{B d v}{R}$",
+      "solution": "**Concept:** Motional emf depends on the rate at which the circuit area grows. The rails are a distance $d$ apart and $PQ$ moves at speed $v$, so $\\dfrac{dA}{dt} = d\\,v$.\n\n$$\\varepsilon = B d v, \\qquad I = \\dfrac{B d v}{R}.$$\n\nThe fixed angle $\\theta$ changes the length of $PQ$, but $PQ$ has negligible resistance and the rail separation perpendicular to $\\mathbf{v}$ is still $d$. The current flows so as to oppose the increase of flux.\n\n**Final Answer:** $\\dfrac{B d v}{R}$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTgwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE4MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTbGlkaW5nIHJvZCBQUSBvbiByYWlscyBpbiBtYWduZXRpYyBmaWVsZCI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzMTgiIGhlaWdodD0iMTc4IiByeD0iOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjY2JkNWUxIi8+CjxsaW5lIHgxPSI1MCIgeTE9IjQwIiB4Mj0iMjgwIiB5Mj0iNDAiIHN0cm9rZT0iIzBmNzY2ZSIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxsaW5lIHgxPSI1MCIgeTE9IjEzMCIgeDI9IjI4MCIgeTI9IjEzMCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIiLz4KPGxpbmUgeDE9IjUwIiB5MT0iNDAiIHgyPSI1MCIgeTI9IjEzMCIgc3Ryb2tlPSIjMGY3NjZlIiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iNDAiIHk9Ijc0IiB3aWR0aD0iMjAiIGhlaWdodD0iMjIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2I0NTMwOSIvPjx0ZXh0IHg9IjQ0IiB5PSI4OSIgZm9udC1zaXplPSIxMSI+UjwvdGV4dD4KPGxpbmUgeDE9IjE1MCIgeTE9IjEzMCIgeDI9IjIxMCIgeTI9IjQwIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMi40Ii8+Cjx0ZXh0IHg9IjEzOCIgeT0iMTQ2IiBmb250LXNpemU9IjEyIj5RPC90ZXh0Pjx0ZXh0IHg9IjIxNCIgeT0iMzYiIGZvbnQtc2l6ZT0iMTIiPlA8L3RleHQ+Cjx0ZXh0IHg9IjE2OCIgeT0iMTI0IiBmb250LXNpemU9IjEyIiBmaWxsPSIjYjQ1MzA5Ij7OuDwvdGV4dD4KPGxpbmUgeDE9IjIxMCIgeTE9IjcwIiB4Mj0iMjUwIiB5Mj0iNzAiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjdikiLz4KPHRleHQgeD0iMjUyIiB5PSI2NiIgZm9udC1zaXplPSIxMiIgZmlsbD0iI2RjMjYyNiI+djwvdGV4dD4KPHRleHQgeD0iMjUwIiB5PSIxMDAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM0MzM4Y2EiPkIg4oqZPC90ZXh0Pgo8dGV4dCB4PSIxMjAiIHk9IjE2NiIgZm9udC1zaXplPSIxMSI+ZDwvdGV4dD4KPGxpbmUgeDE9IjI5MiIgeTE9IjQwIiB4Mj0iMjkyIiB5Mj0iMTMwIiBzdHJva2U9IiM2NDc0OGIiLz4KPHRleHQgeD0iMTAwIiB5PSIyMCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzQ3NTU2OSI+RmlnLiA2Ljg8L3RleHQ+CjxkZWZzPjxtYXJrZXIgaWQ9InYiIHZpZXdCb3g9IjAgMCAxMCAxMCIgcmVmWD0iOCIgcmVmWT0iNSIgbWFya2VyV2lkdGg9IjYiIG1hcmtlckhlaWdodD0iNiIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCAxIEwxMCA1IEwwIDkgeiIgZmlsbD0iI2RjMjYyNiIvPjwvbWFya2VyPjwvZGVmcz4KPC9zdmc+",
+      "figureCaption": "Fig. 6.8",
+      "options": []
     },
     {
       "id": "ex-6-20",
@@ -491,6 +519,20 @@
       "answer": "$Q = \\dfrac{\\mu_0 I_0 L_1}{2\\pi R}\\ln\\!\\left(\\dfrac{L_2 + x}{x}\\right)$",
       "answerText": "$Q = \\dfrac{\\mu_0 I_0 L_1}{2\\pi R}\\ln\\!\\left(1 + \\dfrac{L_2}{x}\\right)$",
       "solution": "Total induced charge depends only on the net change in magnetic flux: $Q = \\int_0^T I_{\\text{ind}}\\,dt = \\dfrac{|\\Delta\\Phi|}{R}$.\n\nInitial flux at $t = 0$ (when $I = I_0$) is\n$$\\Phi_i = \\int_x^{x + L_2} \\dfrac{\\mu_0 I_0}{2\\pi r}\\,L_1\\,dr = \\dfrac{\\mu_0 I_0 L_1}{2\\pi}\\ln\\!\\left(\\dfrac{L_2 + x}{x}\\right),$$\nand final flux at $t = T$ (when $I = 0$) is $\\Phi_f = 0$. Therefore,\n$$Q = \\dfrac{\\Phi_i - \\Phi_f}{R} = \\dfrac{\\mu_0 I_0 L_1}{2\\pi R}\\ln\\!\\left(\\dfrac{L_2 + x}{x}\\right).$$"
+    },
+    {
+      "id": "ex-6-27",
+      "num": "6.27",
+      "tag": "LA",
+      "type": "subjective",
+      "difficulty": "Hard",
+      "question": "A magnetic field $\\mathbf{B}$ is confined to a region $r \\le a$ and points out of the paper (the $z$-axis), $r = 0$ being the centre of the circular region. A charged ring (charge $= Q$) of radius $b$, $b > a$ and mass $m$ lies in the $x$-$y$ plane with its centre at the origin. The ring is free to rotate and is at rest. The magnetic field is brought to zero in time $\\Delta t$. Find the angular velocity $\\omega$ of the ring after the field vanishes.",
+      "answer": "$\\omega = \\dfrac{Q a^2 B}{2 m b^2}$",
+      "answerText": "$\\omega = \\dfrac{Q a^2 B}{2 m b^2}$",
+      "solution": "**Concept:** A changing magnetic flux produces an induced electric field. That field exerts a torque on the charged ring.\n\nFlux through the ring equals the flux through the field region: $\\Phi = B\\pi a^2$. While the field falls,\n$$\\oint \\mathbf{E}\\cdot d\\mathbf{l} = \\pi a^2 \\dfrac{B}{\\Delta t} \\implies E = \\dfrac{a^2 B}{2 b \\Delta t}.$$\n\nTangential force on the ring is $QE$. Angular impulse equals the change in angular momentum:\n$$QE\\, b\\, \\Delta t = m b^2 \\omega \\implies \\omega = \\dfrac{Q a^2 B}{2 m b^2}.$$\n\n**Final Answer:** $\\dfrac{Q a^2 B}{2 m b^2}$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMjAwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDaGFyZ2VkIHJpbmcgYXJvdW5kIGEgY29uZmluZWQgbWFnbmV0aWMgZmllbGQiPgo8cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMjU4IiBoZWlnaHQ9IjE5OCIgcng9IjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2NiZDVlMSIvPgo8Y2lyY2xlIGN4PSIxMzAiIGN5PSIxMDAiIHI9IjM2IiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxjaXJjbGUgY3g9IjEzMCIgY3k9IjEwMCIgcj0iNjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I0NTMwOSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KPHRleHQgeD0iMTE4IiB5PSIxMDQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxZDRlZDgiPkIg4oqZPC90ZXh0Pgo8dGV4dCB4PSIxNjgiIHk9Ijc4IiBmb250LXNpemU9IjExIj5hPC90ZXh0Pgo8dGV4dCB4PSIyMDAiIHk9IjcwIiBmb250LXNpemU9IjExIiBmaWxsPSIjYjQ1MzA5Ij5iLCBRLCBtPC90ZXh0Pgo8dGV4dCB4PSI3MCIgeT0iMTg2IiBmb250LXNpemU9IjExIiBmaWxsPSIjNDc1NTY5Ij5CIGV4aXN0cyBvbmx5IGZvciByIOKJpCBhOyByaW5nIHJhZGl1cyBiICZndDsgYTwvdGV4dD4KPC9zdmc+",
+      "figureCaption": "Charged ring around the field region",
+      "options": []
     },
     {
       "id": "ex-6-28",

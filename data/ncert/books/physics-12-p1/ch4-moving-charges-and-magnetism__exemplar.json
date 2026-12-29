@@ -3,7 +3,7 @@
   "chapterId": "ch4-moving-charges-and-magnetism",
   "chapterTitle": "Moving Charges and Magnetism",
   "section": "exemplar",
-  "count": 28,
+  "count": 29,
   "questions": [
     {
       "id": "ex-4-1",
@@ -460,6 +460,20 @@
       "answer": "No; force on $d\\vec{l}_1$ due to $d\\vec{l}_2$ is zero, while force on $d\\vec{l}_2$ due to $d\\vec{l}_1$ is non-zero ($-\\dfrac{\\mu_0 I^2 (dl)^2}{4\\pi R^2}\\hat{i}$).",
       "answerText": "No: $d\\vec{F}_{12} = \\vec{0}$ while $d\\vec{F}_{21} \\ne \\vec{0}$.",
       "solution": "Consider $d\\vec{l}_1 = dl\\,\\hat{i}$ at $(0,0,0)$ and $d\\vec{l}_2 = dl\\,\\hat{j}$ at $(0, R, 0)$:\n\n- Force on $d\\vec{l}_1$ due to $d\\vec{l}_2$: Position vector from $2$ to $1$ is $\\vec{r}_{21} = -R\\hat{j}$, parallel to $d\\vec{l}_2 = dl\\,\\hat{j}$. Thus $d\\vec{B}_2 \\propto d\\vec{l}_2 \\times \\vec{r}_{21} = \\vec{0}$, so $d\\vec{F}_{12} = \\vec{0}$.\n- Force on $d\\vec{l}_2$ due to $d\\vec{l}_1$: Position vector from $1$ to $2$ is $\\vec{r}_{12} = R\\hat{j}$. By Biot-Savart law,\n$$d\\vec{B}_1 = \\dfrac{\\mu_0 I}{4\\pi}\\dfrac{(dl\\,\\hat{i}) \\times (R\\hat{j})}{R^3} = \\dfrac{\\mu_0 I\\,dl}{4\\pi R^2}\\hat{k}.$$\nForce on $d\\vec{l}_2$:\n$$d\\vec{F}_{21} = I (dl\\,\\hat{j}) \\times d\\vec{B}_1 = \\dfrac{\\mu_0 I^2 (dl)^2}{4\\pi R^2}\\hat{i} \\ne \\vec{0}.$$\n\nSince $d\\vec{F}_{12} \\ne -d\\vec{F}_{21}$, magnetic forces between isolated current elements do **not** obey Newton's third law (though complete closed circuits do)."
+    },
+    {
+      "id": "ex-4-21",
+      "num": "4.21",
+      "tag": "SA",
+      "type": "subjective",
+      "difficulty": "Medium",
+      "question": "A multirange voltmeter can be constructed by using a galvanometer circuit as shown in Fig. 4.2. We want to construct a voltmeter that can measure $2\\text{ V}$, $20\\text{ V}$ and $200\\text{ V}$ using a galvanometer of resistance $10\\,\\Omega$ and that produces maximum deflection for current of $1\\text{ mA}$. Find $R_1$, $R_2$ and $R_3$ that have to be used.",
+      "answer": "$R_1 = 1990\\,\\Omega$, $R_2 = 18000\\,\\Omega$, $R_3 = 180000\\,\\Omega$",
+      "answerText": "$R_1 = 1990\\,\\Omega$, $R_2 = 1.8 \\times 10^{4}\\,\\Omega$, $R_3 = 1.8 \\times 10^{5}\\,\\Omega$",
+      "solution": "**Concept:** Full-scale current is $I_g = 1\\text{ mA} = 10^{-3}\\text{ A}$. The series resistance is chosen so that this current flows at the selected voltage.\n\nFor $2\\text{ V}$: $R_G + R_1 = 2/10^{-3} = 2000\\,\\Omega$, so $R_1 = 1990\\,\\Omega$.\n\nFor $20\\text{ V}$: total resistance $= 20000\\,\\Omega$, so $R_1 + R_2 = 19990\\,\\Omega$ and $R_2 = 18000\\,\\Omega$.\n\nFor $200\\text{ V}$: total resistance $= 200000\\,\\Omega$, so $R_3 = 180000\\,\\Omega$.\n\n**Final Answer:** $1990\\,\\Omega$, $18000\\,\\Omega$, $180000\\,\\Omega$",
+      "figure": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMTUwIiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjE1MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJNdWx0aXJhbmdlIHZvbHRtZXRlciB3aXRoIGdhbHZhbm9tZXRlciBhbmQgdGhyZWUgc2VyaWVzIHJlc2lzdG9ycyI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzMzgiIGhlaWdodD0iMTQ4IiByeD0iOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjY2JkNWUxIi8+CjxjaXJjbGUgY3g9IjQ4IiBjeT0iNzAiIHI9IjE4IiBmaWxsPSIjZWZmNmZmIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMS42Ii8+Cjx0ZXh0IHg9IjQyIiB5PSI3NSIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzFkNGVkOCI+RzwvdGV4dD4KPGxpbmUgeDE9IjY2IiB5MT0iNzAiIHgyPSI5NiIgeTI9IjcwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CjxyZWN0IHg9Ijk2IiB5PSI1OCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwZjc2NmUiLz48dGV4dCB4PSIxMDQiIHk9Ijc0IiBmb250LXNpemU9IjExIj5SMTwvdGV4dD4KPGxpbmUgeDE9IjEzMiIgeTE9IjcwIiB4Mj0iMTYyIiB5Mj0iNzAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMTYyIiB5PSI1OCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwZjc2NmUiLz48dGV4dCB4PSIxNzAiIHk9Ijc0IiBmb250LXNpemU9IjExIj5SMjwvdGV4dD4KPGxpbmUgeDE9IjE5OCIgeTE9IjcwIiB4Mj0iMjI4IiB5Mj0iNzAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHJlY3QgeD0iMjI4IiB5PSI1OCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwZjc2NmUiLz48dGV4dCB4PSIyMzYiIHk9Ijc0IiBmb250LXNpemU9IjExIj5SMzwvdGV4dD4KPGxpbmUgeDE9IjQ4IiB5MT0iODgiIHgyPSI0OCIgeTI9IjExOCIgc3Ryb2tlPSIjMzM0MTU1Ii8+PGNpcmNsZSBjeD0iNDgiIGN5PSIxMjQiIHI9IjQiIGZpbGw9IiMzMzQxNTUiLz4KPGxpbmUgeDE9IjEzMiIgeTE9IjcwIiB4Mj0iMTMyIiB5Mj0iMTE4IiBzdHJva2U9IiMzMzQxNTUiLz48Y2lyY2xlIGN4PSIxMzIiIGN5PSIxMjQiIHI9IjQiIGZpbGw9IiMzMzQxNTUiLz48dGV4dCB4PSIxMjIiIHk9IjE0MCIgZm9udC1zaXplPSIxMSI+MlY8L3RleHQ+CjxsaW5lIHgxPSIxOTgiIHkxPSI3MCIgeDI9IjE5OCIgeTI9IjExOCIgc3Ryb2tlPSIjMzM0MTU1Ii8+PGNpcmNsZSBjeD0iMTk4IiBjeT0iMTI0IiByPSI0IiBmaWxsPSIjMzM0MTU1Ii8+PHRleHQgeD0iMTg2IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTEiPjIwVjwvdGV4dD4KPGxpbmUgeDE9IjI2NCIgeTE9IjcwIiB4Mj0iMzAwIiB5Mj0iNzAiIHN0cm9rZT0iIzMzNDE1NSIvPjxsaW5lIHgxPSIzMDAiIHkxPSI3MCIgeDI9IjMwMCIgeTI9IjExOCIgc3Ryb2tlPSIjMzM0MTU1Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTI0IiByPSI0IiBmaWxsPSIjMzM0MTU1Ii8+PHRleHQgeD0iMjg0IiB5PSIxNDAiIGZvbnQtc2l6ZT0iMTEiPjIwMFY8L3RleHQ+Cjx0ZXh0IHg9IjEyMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM0NzU1NjkiPkZpZy4gNC4yPC90ZXh0Pgo8L3N2Zz4=",
+      "figureCaption": "Fig. 4.2",
+      "options": []
     },
     {
       "id": "ex-4-22",
