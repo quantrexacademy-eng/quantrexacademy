@@ -28,9 +28,9 @@
       "difficulty": "Medium",
       "question": "$\\dfrac{|x - 2| - 1}{|x - 2| - 2} \\le 0$",
       "options": [],
-      "answer": "$[0, 1] \\cup [3, 4]$",
-      "answerText": "$[0, 1] \\cup [3, 4]$",
-      "solution": "**Concept:** Use the definition or identity that matches this question.\n\nLet $t = |x - 2|$: $\\dfrac{t - 1}{t - 2} \\le 0 \\implies 1 \\le t < 2 \\implies x \\in (0, 1] \\cup [3, 4)$.\n-\n\n**Final Answer:** $[0, 1] \\cup [3, 4]$",
+      "answer": "$(0, 1] \\cup [3, 4)$",
+      "answerText": "$(0, 1] \\cup [3, 4)$",
+      "solution": "**Concept:** Let $t=|x-2|$. The denominator cannot be zero, so $t\\ne 2$.\n\n$$\\dfrac{t-1}{t-2}\\le 0 \\implies 1\\le t<2.$$\n\nSo $1\\le |x-2|<2$, which gives $x\\in(0,1]\\cup[3,4)$. The endpoints $x=0$ and $x=4$ are excluded because the denominator becomes zero.\n\nNCERT key mein $[0,1]\\cup[3,4]$ diya hai, sahi uttar $(0,1]\\cup[3,4)$ hai.\n\n**Final Answer:** $(0,1]\\cup[3,4)$",
       "aliasOf": "ex-6-1"
     },
     {
